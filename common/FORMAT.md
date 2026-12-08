@@ -38,7 +38,9 @@
 | 台本＋プレゼンの試合前レポート | [templates/report-template.md](templates/report-template.md) | 証拠と判定条件を残す正式記録 | ノエル |
 | アニメーション／fmlens再生 | [assets/animation-format.md](assets/animation-format.md) | 毎回同じ見え方で場面を共有 | リリ（指示はノエル） |
 | 要素ストック（ピッチ・選手・ボール） | [assets/README.md](assets/README.md) | 描き直さず実寸・統一デザイン | リリ／ノエル |
-| 共通サッカー言語 | [templates/football-language.md](templates/football-language.md) | 同じ言葉で同じ場面を指す | 全員（新語はユーザーのみ） |
+| 共通サッカー言語 | [templates/football-language.md](templates/football-language.md) | 同じ言葉で同じ場面を指す。語の定義と状況のみ（原則・方針はゲームモデル） | 全員（新語はユーザーのみ） |
+| ゲームモデル（プレーモデル）【仮バージョン】 | [templates/game-model.md](templates/game-model.md) | 目的階層と手段→状況→優位→結果、4局面の原則。選手名・特定ポジションは書かず役割と状況で書く。語の定義は言語シートが正。仮バージョンで少しずつ作る | ノエル作成、ルチル精査、統括統合 |
+| ゲームモデル・テンプレート | [templates/game-model-template.md](templates/game-model-template.md) | 前半は記入骨格、後半は作成ルール（仮バージョン、抽象化、原則カード、言語シート整合） | ノエル作成、ルチル精査、統括統合 |
 | 試合シート | [templates/match-sheet-template.md](templates/match-sheet-template.md) | 試合ごとの予測・検証・還元 | ノエル |
 | チームシート | [templates/team-sheet-template.md](templates/team-sheet-template.md) | 相手知識の蓄積（元データ） | ミエル／ノエル |
 | 試合ルーティン要約 | [match-routine-template.md](match-routine-template.md) | 試合前後の最小チェック | 統括 |
@@ -51,8 +53,10 @@ GitHubミラー対応: `files/FORMAT.md`→`common/FORMAT.md`、
 `files/small-tasks-procedures.md`→`common/small-tasks-procedures.md`、
 `files/overnight-routine.md`→`common/overnight-routine.md`、
 `files/ROUTINE.md`→`common/ROUTINE.md`、
-`files/templates/*`→`common/templates/*`、
-`files/assets/*`→`common/assets/*`。
+`files/assets/*`→`common/assets/*`、
+`files/templates/game-model.md`→`seasons/2029-30/templates/game-model.md`、
+`files/templates/game-model-template.md`→`common/templates/game-model-template.md`、
+`files/templates/football-language.md`→`common/templates/football-language.md`。
 
 ## 2. 統合ワークフロー（1試合の流れ）
 
@@ -68,6 +72,8 @@ PREP、アクションタイトル、検証は定性4つ、末尾モチベーシ
 6. ユーザー指示のタイミングで統括が提出。修正は方向性議論→メモ。
 7. 試合中、ユーザーは定性検証4つ程度を2Dで見る。定量はツール。
 8. 試合後、台本を正として判定し、シートへ還元。未検証は再確認。
+   試合シートには「今節検証する原則はゲームモデルのどの項目か」を記入し、
+   判定の要約と原則の状態更新をゲームモデルへ反映する。
 
 ## 3. 精査結果：矛盾・版ずれ（要修正、優先順）
 
