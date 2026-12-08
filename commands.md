@@ -145,3 +145,10 @@ Restart-Service tvnserver
 Stop-Service tvnserver
 Start-Process "C:\Program Files\TightVNC\tvnserver.exe" -ArgumentList "-run"
 ```
+
+### TightVNC確認
+```powershell
+Get-Process tvnserver -ErrorAction SilentlyContinue
+Get-NetTCPConnection -LocalPort 5900 -State Listen -ErrorAction SilentlyContinue
+& "C:\Program Files\TightVNC\tvnserver.exe" -run
+```
