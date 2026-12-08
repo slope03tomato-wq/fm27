@@ -26,7 +26,8 @@
 
 | 領域 | 正本文書 | 目的 | 主担当 |
 |---|---|---|---|
-| 運用全体・試合ルーティン・バックグラウンド | [ROUTINE.md](ROUTINE.md) | いつ何を回すか、優先順位、承認 | 統括 |
+| 就寝中ルーティン（夜間・朝・バックグラウンド統合） | [overnight-routine.md](overnight-routine.md) | 就寝中に作業して朝報告する1本の流れ、優先順位、承認束ね、cronの扱い | 統括 |
+| 運用全体・試合ルーティン | [ROUTINE.md](ROUTINE.md) | 試合前後の回し方、チームシート、データの流れ（就寝中ルーティンは overnight-routine.md が正） | 統括 |
 | 担当・議論の回し方 | [templates/agent-roster.md](templates/agent-roster.md) | 誰が何をし、誰がチェックするか | 統括 |
 | プレゼン構成・デザイン・PREP | [templates/presentation-template.md](templates/presentation-template.md) | 結論が一目で分かる送付資料 | ノエル作成、統括・ルチル確認 |
 | 台本＋プレゼンの試合前レポート | [templates/report-template.md](templates/report-template.md) | 証拠と判定条件を残す正式記録 | ノエル |
@@ -38,6 +39,7 @@
 | 試合ルーティン要約 | [match-routine-template.md](match-routine-template.md) | 試合前後の最小チェック | 統括 |
 
 GitHubミラー対応: `files/FORMAT.md`→`common/FORMAT.md`、
+`files/overnight-routine.md`→`common/overnight-routine.md`、
 `files/ROUTINE.md`→`common/ROUTINE.md`、
 `files/templates/*`→`common/templates/*`、
 `files/assets/*`→`common/assets/*`。
@@ -147,7 +149,7 @@ report に一本化し、言語文書は用語だけにする。
 | 要素ストック | 合格 | 台帳・定義・コードが揃い、再現手段がある |
 | サッカー言語 | 合格 | 新語ルールと数値条件が明確。数値作法は分離推奨 |
 | 資料ワークフロー | 合格 | 作成・チェック・提出タイミングが固定済み |
-| バックグラウンド | 条件付き合格 | 役割・優先・報告は固定。旧リストとの二重を解消 |
+| バックグラウンド | 条件付き合格 | 役割・優先・報告は固定。2026-12-08に夜間・朝と統合し overnight-routine.md を正本化。旧リストとの二重は参照化で解消 |
 | 試合後・補強・議事録 | 不足 | 型が無い／薄い（5節参照） |
 
 事前の失敗要因として最も効いた A（構成表の版ずれ）は書き換えで解消した。
