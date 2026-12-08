@@ -58,6 +58,12 @@
     background:var(--gold);color:var(--navy-deep);font-weight:900;margin-right:7px;vertical-align:-6px;
     font-family:var(--sans);font-size:14px}
   .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:13px;font-size:13px;font-weight:700;color:var(--muted)}
+  .roster{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  .roster .card{padding:12px 15px}
+  .roster h2{font-size:15px}
+  .roster p{font-size:13px;line-height:1.85}
+  .roster b{color:var(--gold);font-variant-numeric:tabular-nums}
+  @media(max-width:820px){.roster{grid-template-columns:1fr}}
   .dot{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--gold);vertical-align:-2px;margin-right:5px}
   footer{margin-top:16px;padding-top:12px;border-top:1px solid rgba(133,151,178,.4);
     font-size:12.5px;line-height:1.75;color:var(--muted)}
@@ -96,7 +102,25 @@
     <span><i class="dot" style="background:#FFD400"></i>ボール</span>
     <span>◐ 金色の扇形＝Tochitaniが内側へ入る向き（模式）</span>
     <span>▨ 金色ハッチ＝条件ゾーン</span>
+    <span>アイコン内の数字＝背番号表示（下記の扱い参照）</span>
   </div>
+
+  <!-- 背番号の扱い: 先発22人の実背番号は手元資料で確認できていないため、
+       アイコン内の数字はポジション番号（布陣順1〜11）であり実背番号ではない。
+       実背番号が確認でき次第、その選手だけ実番号に差し替える。捏造しない。 -->
+  <section class="roster" aria-label="番号と選手の対応表">
+    <article class="card">
+      <h2>ノジマ（スチールブルー）番号対応</h2>
+      <p><b>1</b> Iwasaki（GK）　<b>2</b> Shimabukuro（右SB）　<b>3</b> Kitahara（左WB）　<b>4</b> Tsutsui（CB）　<b>5</b> Sokolowska（CB）　<b>6</b> Barreiros（DM）　<b>7</b> Tomoe（右W）　<b>8</b> Hazekawa（CM）　<b>9</b> Otake（CF）　<b>10</b> Sasai（AP）　<b>11</b> Viklund（左IF）</p>
+    </article>
+    <article class="card">
+      <h2>浦和（深紺・金縁／GKは金）番号対応</h2>
+      <p><b>1</b> Peña（GK）　<b>2</b> Sakurai（右WB）　<b>3</b> Tochitani（左WB）　<b>4</b> Araújo（右CB）　<b>5</b> Hammond（中央CB）　<b>6</b> Nagashima（左CB）　<b>7</b> Takarada（DMCR）　<b>8</b> Takatsuka（DMCL）　<b>9</b> Smothers（CF）　<b>10</b> Ito（右AM）　<b>11</b> Sakakibara（左AM）</p>
+    </article>
+  </section>
+  <p style="font-size:12.5px;color:var(--muted);line-height:1.7;margin:10px 2px 0">
+    ※ アイコン内の数字は背番号表示です。ただし先発22人の実背番号は手元資料で確認できていないため、ここでは<strong>ポジション番号（布陣順1〜11、実背番号ではありません）</strong>を使っています。実背番号が確認できた選手から実番号に差し替えます。両チームとも1〜11を使うため、チームはアイコンの色で区別してください。
+  </p>
 
   <section class="grid">
     <article class="card">
@@ -120,7 +144,7 @@
   <footer>
     ※ 本図は戦術理解のための模式図です。選手位置・移動軌跡・到達時刻は実測値ではなく、座標の捏造を避けるため相対的な配置のみを示しています。
     条件ゾーンの「深さ5m以内・幅14–22m」は判定条件の表示であり、ピッチ図の縮尺は厳密な実測スケールではありません。<br>
-    再生仕様：キーフレーム間を補間し、実時間速度（1倍速）で再生。選手・ボールがほぼ静止する区間は描画をスキップします。
+    再生仕様：両チーム11人ずつ全選手を描き、全員が局面に応じて動きます。選手アイコンは小さくし、名前ではなく番号をアイコン内に表示します（番号の扱いは対応表の下記参照）。キーフレーム間を補間し、実時間速度（1倍速）で再生。選手・ボールがほぼ静止する区間は描画をスキップします。
   </footer>
 </div>
 
@@ -179,21 +203,37 @@
     const farStart = {x: 700, y: 128};
     const farEnd   = {x: 918, y: 168};
     const far = branch === "A" ? lerpPt(farStart, farEnd, seg(t, 0.42, 0.82))
-                               : lerpPt(farStart, {x: 884, y: 196}, k3);
+                               : lerpPt(farStart, {x: 902, y: 172}, k3);
     const cf = lerpPt({x: 806, y: 330}, {x: 952, y: 318}, Math.max(k2 * .55, k3));
     const ap = lerpPt({x: 668, y: 356}, {x: 856, y: 392}, Math.max(k1 * .6, k3 * .9));
     const sb = lerpPt({x: 520, y: 540}, {x: 716, y: 548}, k1);
+    // Remaining Nojima players: everybody moves with the phase (rest defence
+    // pushes up, far-side WB advances, midfield shifts toward the ball side).
+    const kAll = seg(t, 0.05, 0.88);
+    const nGk = lerpPt({x: 108, y: 320}, {x: 156, y: 338}, kAll);          // 1 Iwasaki
+    const kitahara = branch === "A"
+      ? lerpPt({x: 428, y: 122}, {x: 664, y: 150}, seg(t, 0.30, 0.92))     // 3 overlap far side
+      : lerpPt({x: 428, y: 122}, {x: 612, y: 142}, kAll);                  // 3 Kitahara
+    const tsutsui = lerpPt({x: 298, y: 252}, {x: 434, y: 268}, kAll);      // 4 Tsutsui
+    const sokolowska = lerpPt({x: 298, y: 392}, {x: 448, y: 388}, kAll);   // 5 Sokolowska
+    const barreiros = lerpPt({x: 452, y: 326}, {x: 588, y: 342}, kAll);    // 6 Barreiros
+    const hazekawa = lerpPt({x: 558, y: 252}, {x: 702, y: 284}, Math.max(k1 * .7, kAll)); // 8 Hazekawa
 
     // Urawa 3-4-2-1 (defending right goal): 3CB + WB shown in final third,
     // remaining shape hinted faintly. Left side = bottom (vs Nojima right).
     const lwb = lerpPt({x: 872, y: 470}, {x: 884, y: 512}, k1);      // steps out
     const lcb = lerpPt({x: 936, y: 438}, {x: 918, y: 472}, Math.max(k1, k2 * .8));
-    const ccb = lerpPt({x: 958, y: 322}, {x: 948, y: 330}, k2);
-    const rcb = lerpPt({x: 936, y: 206}, {x: 928, y: 224}, k2);
-    const rwb = lerpPt({x: 864, y: 164}, {x: 884, y: 196}, Math.max(k2, k3));
+    const ccb = lerpPt({x: 958, y: 322}, {x: 938, y: 350}, k2);
+    const rcb = lerpPt({x: 936, y: 206}, {x: 916, y: 234}, k2);
+    const rwb = lerpPt({x: 864, y: 164}, {x: 876, y: 208}, Math.max(k2, k3));
     const dm1 = lerpPt({x: 792, y: 268}, {x: 828, y: 292}, k2);
     const dm2 = lerpPt({x: 792, y: 386}, {x: 840, y: 420}, Math.max(k1, k2));
     const gk  = lerpPt({x: 1016, y: 320}, {x: 1004, y: branch === "B" ? 356 : 292}, k3);
+    // Urawa front three also move (no static shadow players): Ito tracks the
+    // far side, Sakakibara comes inside toward the ball, Smothers drops in.
+    const ito = lerpPt({x: 560, y: 252}, {x: 644, y: 226}, kAll);          // 10 Ito
+    const sakakibara = lerpPt({x: 560, y: 392}, {x: 664, y: 438}, Math.max(k1, kAll)); // 11 Sakakibara
+    const smothers = lerpPt({x: 428, y: 322}, {x: 512, y: 300}, kAll);     // 9 Smothers
 
     // Twist: right-footed Tochitani (LWB) cuts inside; Nagashima (left-footed LCB) must provide width.
     const twist = seg(t, 0.34, 0.62); // delayed re-opening of the hips
@@ -223,8 +263,9 @@
       }
     }
 
-    return {wide, far, cf, ap, sb, lwb, lcb, ccb, rcb, rwb, dm1, dm2, gk,
-            ball, ballAir, twist, k1, k2, k3};
+    return {wide, far, cf, ap, sb, nGk, kitahara, tsutsui, sokolowska,
+            barreiros, hazekawa, lwb, lcb, ccb, rcb, rwb, dm1, dm2, gk,
+            ito, sakakibara, smothers, ball, ballAir, twist, k1, k2, k3};
   }
 
   function drawPitch() {
@@ -263,8 +304,8 @@
     ctx.fillText("浦和ゴール", gx - 12, P.y + 28);
     ctx.textAlign = "left";
     ctx.font = "700 14px sans-serif";
-    ctx.fillText("画面下＝ノジマ右／浦和左（Tomoe・Shimabukuro 対 Tochitani・Sakakibara・Nagashima）", P.x + 14, P.y + P.h - 14);
-    ctx.fillText("画面上＝ノジマ左／浦和右（Viklund・Kitahara 対 Sakurai・Ito・Araújo）", P.x + 14, P.y + 52);
+    ctx.fillText("画面下＝ノジマ右／浦和左", P.x + 14, P.y + P.h - 14);
+    ctx.fillText("画面上＝ノジマ左／浦和右", P.x + 14, P.y + 52);
   }
 
   function drawZone(active) {
@@ -312,34 +353,30 @@
     ctx.restore();
   }
 
-  function player(p, color, dark, label, opts = {}) {
+  // Small player icon (radius 11) with the shirt/position number inside.
+  // No name label on the icon; number->name mapping is in the roster below.
+  function player(p, color, dark, num, numColor, opts = {}) {
+    const R = 11;
     // shadow
-    ctx.beginPath(); ctx.ellipse(p.x, p.y + 17, 17, 6, 0, 0, Math.PI * 2);
+    ctx.beginPath(); ctx.ellipse(p.x, p.y + 12, 12, 4, 0, 0, Math.PI * 2);
     ctx.fillStyle = "rgba(0,0,0,.28)"; ctx.fill();
     // body-orientation wedge (right-footed LWB cutting inside)
     if (opts.wedge !== undefined) {
       const base = lerp(-2.55, -1.55, opts.wedge); // delayed hip re-opening
       ctx.beginPath(); ctx.moveTo(p.x, p.y);
-      ctx.arc(p.x, p.y, 40, base, base + 0.85); ctx.closePath();
+      ctx.arc(p.x, p.y, 30, base, base + 0.85); ctx.closePath();
       ctx.fillStyle = "rgba(196,147,99,.45)"; ctx.fill();
       ctx.strokeStyle = "rgba(196,147,99,.95)"; ctx.lineWidth = 2; ctx.stroke();
       // curved "re-open" arrow
-      ctx.beginPath(); ctx.arc(p.x, p.y, 48, base + .1, base + .95);
+      ctx.beginPath(); ctx.arc(p.x, p.y, 37, base + .1, base + .95);
       ctx.strokeStyle = "#C49363"; ctx.lineWidth = 3; ctx.stroke();
     }
-    ctx.beginPath(); ctx.arc(p.x, p.y, 16, 0, Math.PI * 2);
+    ctx.beginPath(); ctx.arc(p.x, p.y, R, 0, Math.PI * 2);
     ctx.fillStyle = color; ctx.fill();
-    ctx.lineWidth = 3; ctx.strokeStyle = dark; ctx.stroke();
-    ctx.beginPath(); ctx.arc(p.x - 5, p.y - 6, 5, 0, Math.PI * 2);
-    ctx.fillStyle = "rgba(255,255,255,.55)"; ctx.fill();
-    if (label) {
-      ctx.font = "800 13px sans-serif"; ctx.textAlign = "center";
-      const w = ctx.measureText(label).width + 12;
-      ctx.fillStyle = "rgba(11,37,53,.88)";
-      roundRect(p.x - w / 2, p.y + 20, w, 21, 7); ctx.fill();
-      ctx.fillStyle = "#fff"; ctx.fillText(label, p.x, p.y + 35);
-      ctx.textAlign = "left";
-    }
+    ctx.lineWidth = 2.5; ctx.strokeStyle = dark; ctx.stroke();
+    ctx.font = "900 11px sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.fillStyle = numColor; ctx.fillText(String(num), p.x, p.y + 0.5);
+    ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
   }
 
   function callout(x, y, lines, anchor) {
@@ -374,29 +411,34 @@
             {x: zone.x + 34, y: zone.y + zone.h - 34}, "#C49363", 4, true);
     }
 
-    // Faint remaining Urawa shape (2 shadow forwards of 3-4-2-1, schematic)
-    ctx.save(); ctx.globalAlpha = .38;
-    player({x: 560, y: 252}, "#0B2535", "#C49363", "Ito（浦和右AM）");
-    player({x: 560, y: 392}, "#0B2535", "#C49363", "Sakakibara（浦和左AM）");
-    player({x: 452, y: 322}, "#0B2535", "#C49363", "Smothers");
-    ctx.restore();
+    // All 22 players, all moving. Numbers are position numbers (see roster).
+    // Urawa (navy/gold, GK gold): 1 Peña 2 Sakurai 3 Tochitani 4 Araújo
+    // 5 Hammond 6 Nagashima 7 Takarada 8 Takatsuka 9 Smothers 10 Ito 11 Sakakibara
+    player(s.ito, "#0B2535", "#C49363", 10, "#EEF2F6");
+    player(s.sakakibara, "#0B2535", "#C49363", 11, "#EEF2F6");
+    player(s.smothers, "#0B2535", "#C49363", 9, "#EEF2F6");
+    player(s.rwb, "#0B2535", "#C49363", 2, "#EEF2F6");
+    player(s.rcb, "#0B2535", "#C49363", 4, "#EEF2F6");
+    player(s.ccb, "#0B2535", "#C49363", 5, "#EEF2F6");
+    player(s.lcb, "#0B2535", "#C49363", 6, "#EEF2F6");
+    player(s.lwb, "#0B2535", "#C49363", 3, "#EEF2F6", {wedge: s.twist});
+    player(s.dm1, "#0B2535", "#C49363", 7, "#EEF2F6");
+    player(s.dm2, "#0B2535", "#C49363", 8, "#EEF2F6");
+    player(s.gk, "#C49363", "#0B2535", 1, "#0B2535");
 
-    // Urawa back line + DMs
-    player(s.rwb, "#0B2535", "#C49363", "Sakurai（浦和右WB）");
-    player(s.rcb, "#0B2535", "#C49363", "Araújo（浦和右CB）");
-    player(s.ccb, "#0B2535", "#C49363", "Hammond（中央CB）");
-    player(s.lcb, "#0B2535", "#C49363", "Nagashima（左CB・左利き）");
-    player(s.lwb, "#0B2535", "#C49363", "Tochitani（左WB・右利き）", {wedge: s.twist});
-    player(s.dm1, "#0B2535", "#C49363", "Takarada（DMCR）");
-    player(s.dm2, "#0B2535", "#C49363", "Takatsuka（DMCL）");
-    player(s.gk, "#C49363", "#0B2535", "Peña（GK）");
-
-    // Nojima
-    player(s.sb, "#8597B2", "#0B2535", "Shimabukuro（右SB）");
-    player(s.ap, "#8597B2", "#0B2535", "Sasai（AP）");
-    player(s.cf, "#8597B2", "#0B2535", "Otake（CF）");
-    player(s.far, "#8597B2", "#0B2535", "Viklund（左IF・ファー）");
-    player(s.wide, "#8597B2", "#0B2535", "Tomoe（右W）");
+    // Nojima (steel/navy): 1 Iwasaki 2 Shimabukuro 3 Kitahara 4 Tsutsui
+    // 5 Sokolowska 6 Barreiros 7 Tomoe 8 Hazekawa 9 Otake 10 Sasai 11 Viklund
+    player(s.nGk, "#8597B2", "#0B2535", 1, "#0B2535");
+    player(s.kitahara, "#8597B2", "#0B2535", 3, "#0B2535");
+    player(s.tsutsui, "#8597B2", "#0B2535", 4, "#0B2535");
+    player(s.sokolowska, "#8597B2", "#0B2535", 5, "#0B2535");
+    player(s.barreiros, "#8597B2", "#0B2535", 6, "#0B2535");
+    player(s.hazekawa, "#8597B2", "#0B2535", 8, "#0B2535");
+    player(s.sb, "#8597B2", "#0B2535", 2, "#0B2535");
+    player(s.ap, "#8597B2", "#0B2535", 10, "#0B2535");
+    player(s.cf, "#8597B2", "#0B2535", 9, "#0B2535");
+    player(s.far, "#8597B2", "#0B2535", 11, "#0B2535");
+    player(s.wide, "#8597B2", "#0B2535", 7, "#0B2535");
 
     // Ball (yellow, lifts with shadow separation on flight)
     const lift = s.ballAir * 26;
@@ -410,7 +452,7 @@
 
     // Explanatory callouts by phase
     if (t >= 0.10 && t < 0.42) {
-      callout(520, 58, ["利き足のねじれ（画面下）", "Tochitani・Sakakibaraが内側へ入り、幅が空白になる"], s.lwb);
+      callout(520, 58, ["利き足のねじれ（画面下）", "浦和3 Tochitani・11 Sakakibaraが内側へ入り、幅が空白になる"], s.lwb);
     } else if (branch === "B" && t >= 0.42 && t < 0.64) {
       callout(520, 58, ["選択B：条件ゾーンへ到達できたら", "浮かせずミドルボールのクロス"], s.wide);
     } else if (branch === "B" && t >= 0.64) {
@@ -448,7 +490,10 @@
       const t = clamp01(elapsed / DURATION);
       const s = scene(t);
       // Static-frame skip: if nothing meaningful moved, skip the redraw.
-      const sig = [s.ball, s.wide, s.lwb, s.far]
+      const sig = [s.ball, s.wide, s.far, s.cf, s.ap, s.sb, s.nGk, s.kitahara,
+                   s.tsutsui, s.sokolowska, s.barreiros, s.hazekawa, s.lwb,
+                   s.lcb, s.ccb, s.rcb, s.rwb, s.dm1, s.dm2, s.gk, s.ito,
+                   s.sakakibara, s.smothers]
         .map(p => Math.round(p.x * 2) + "," + Math.round(p.y * 2)).join("|") + branch;
       if (sig !== lastSignature) {
         lastSignature = sig;
