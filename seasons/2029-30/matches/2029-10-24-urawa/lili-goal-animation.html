@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>リリ映像: 79:42 Viklund得点場面（模式図）</title>
+<style>body{background:#0B2535;color:#E8EEF4;font-family:sans-serif;margin:24px}h1{font-family:serif;color:#C49363}canvas{background:#1E5C3A;border:2px solid #8597B2}</style></head>
+<body><h1>79:42 Viklund得点場面（fmlens保持者遷移に基づく模式図）</h1>
+<p>ノジマ攻撃→右 / 画面上＝ノジマ左・浦和右 / 画面下＝ノジマ右・浦和左 / 再生 x1（リアルタイム）/ 全22人表示（相手は平均ポジション基準の模式配置）</p>
+<canvas id="c" width="1120" height="760"></canvas>
+<p>経路: Shimabukuro→Sokołowska→Ohashi→Nagao→Kamogawa→Tomoe→Shimabukuro→Tomoeクロス（ハイボール）→Viklund中央フィニッシュ。対応スライド: 試合後プレゼン得点場面。</p>
+<script>
+const cv=document.getElementById('c'),x=cv.getContext('2d');
+// pitch 105x68 mapped: px = 60+ (ay+50.325)/100.65*1000 ; py = 380 - lx/34.3125*320 (lx+ = Nojima left = screen top)
+function P(lx,ay){return [60+(ay+50.325)/100.65*1000, 380-lx/34.3125*320];}
+const nojima=[[1,-0.16,-44.94],[17,-18.49,-3.75],[4,-7.09,-12.2],[2,5.72,-11.02],[3,14.91,-1.39],[15,4.6,5.59],[12,-8.01,9.18],[16,-2.38,-0.71],[32,-17.89,10.94],[14,10.24,12.78],[10,-1.72,14.74]];
+const urawa=[[1,0.11,45.11],[15,4.56,21.71],[14,4.56,20.64],[13,-11.85,18.89],[28,17.92,11.96],[6,6.67,7.19],[20,-4.41,10.87],[3,-19.91,14.3],[5,12.74,-2.09],[8,-14.55,3.37],[10,-5.55,-4.36]];
+// ball keyframes [t sec from 79:10, lx, ay]
+const ball=[[0,-35.69,-11.62],[3,-31.75,-15.47],[8,-2.6,-23.35],[10,4.04,-14.17],[12,7.72,1.47],[18,-31.26,25.88],[25,-28.64,25.14],[27,-24.95,40.59],[29,-26.46,51.02],[32,3.17,47.94],[34,3.17,47.94]];
+function ballAt(t){for(let i=0;i<ball.length-1;i++){let a=ball[i],b=ball[i+1];if(t>=a[0]&&t<=b[0]){let f=(t-a[0])/(b[0]-a[0]||1);return[a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f];}}return[ball.at(-1)[1],ball.at(-1)[2]];}
+function pitch(){x.fillStyle='#1E5C3A';x.fillRect(0,0,1120,760);x.strokeStyle='#fff';x.lineWidth=2;
+ let[a,b]=P(34.3125,-50.325),[c,d]=P(-34.3125,50.325);x.strokeRect(a,b,c-a,d-b);
+ let[m1,m2]=P(34.3125,0),[m3,m4]=P(-34.3125,0);x.beginPath();x.moveTo(m1,m2);x.lineTo(m3,m4);x.stroke();
+ let[ccx,ccy]=P(0,0);x.beginPath();x.arc(ccx,ccy,9.15/100.65*1000,0,7);x.stroke();
+ // penalty boxes approx real dims
+ for(let s of[-1,1]){let[x1,y1]=P(20.16,s*50.325),[x2,y2]=P(-20.16,s*(50.325-16.5));x.strokeRect(Math.min(x1,x2),y1,Math.abs(x2-x1),y2-y1);}
+ x.fillStyle='#E8EEF4';x.font='16px sans-serif';x.fillText('画面上＝ノジマ左／浦和右',70,30);x.fillText('画面下＝ノジマ右／浦和左',70,745);x.fillText('ノジマ攻撃 →',980,30);}
+function player(n,lx,ay,team,t){let[px,py]=P(lx,ay); // slight drift toward ball side for movement
+ let[blx,bay]=ballAt(t);px+=(bay-ay)*0.6;py+=(lx-blx)*0.3;
+ x.beginPath();x.arc(px,py,11,0,7);x.fillStyle=team=='n'?'#8597B2':'#0B2535';x.fill();x.strokeStyle=team=='n'?'#0B2535':'#C49363';x.stroke();
+ x.fillStyle='#fff';x.font='bold 11px sans-serif';x.textAlign='center';x.fillText(n,px,py+4);x.textAlign='left';}
+let start=performance.now();
+function frame(now){let t=((now-start)/1000)%36;pitch();
+ urawa.forEach(p=>player(p[0],p[1],p[2],'u',t));nojima.forEach(p=>player(p[0],p[1],p[2],'n',t));
+ // Viklund arrival override near end
+ if(t>27){let f=Math.min(1,(t-27)/5);player(14,10.24+(3.17-10.24)*f,12.78+(47.94-12.78)*f,'n',t);}
+ let[blx,bay]=ballAt(t),[bx,by]=P(blx,bay);x.beginPath();x.arc(bx,by,9,0,7);x.fillStyle='#FFD400';x.fill();x.strokeStyle='#0B2535';x.stroke();
+ x.fillStyle='#E8EEF4';x.font='20px sans-serif';x.fillText('79:'+String(10+Math.floor(Math.min(t,32))).padStart(2,'0')+'  再生 x1',70,60);
+ requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+</script></body></html>
