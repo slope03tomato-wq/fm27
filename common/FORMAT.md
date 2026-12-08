@@ -37,6 +37,7 @@
 | 試合シート | [templates/match-sheet-template.md](templates/match-sheet-template.md) | 試合ごとの予測・検証・還元 | ノエル |
 | チームシート | [templates/team-sheet-template.md](templates/team-sheet-template.md) | 相手知識の蓄積（元データ） | ミエル／ノエル |
 | 試合ルーティン要約 | [match-routine-template.md](match-routine-template.md) | 試合前後の最小チェック | 統括 |
+| サッカー分析の観点 | [football-analysis-perspectives.md](football-analysis-perspectives.md) | 4局面＋セットプレー、データと映像、仮説と反証、クロス偏重回避、補強含意を定期更新する成果品 | ノエル／ルチル／ミエル、統括統合 |
 
 GitHubミラー対応: `files/FORMAT.md`→`common/FORMAT.md`、
 `files/overnight-routine.md`→`common/overnight-routine.md`、
