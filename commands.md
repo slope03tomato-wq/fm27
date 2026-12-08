@@ -192,3 +192,9 @@ $ini = "C:\Program Files\uvnc\UltraVNC\ultravnc.ini"
 (Get-Content $ini) -replace 'AuthRequired=1','AuthRequired=0' -replace '^passwd=.*','passwd=' -replace '^passwd2=.*','passwd2=' | Set-Content $ini
 Start-Process "C:\Program Files\uvnc\UltraVNC\winvnc.exe"
 ```
+
+### ultravnc.iniを探す
+```powershell
+Get-ChildItem "C:\Program Files\uvnc" -Recurse -Filter ultravnc.ini -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName
+Get-ChildItem "C:\ProgramData" -Recurse -Filter ultravnc.ini -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName
+```
