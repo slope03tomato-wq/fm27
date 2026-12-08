@@ -130,3 +130,6 @@ Stop-Service tvnserver
 
 常駐させず、使うときだけ起動する。止めれば即座に遮断できる。
 操作中はマウス／キーに触れない。割り込みたいときは声をかけるかサービスを停止する。
+
+### 認証なし設定（Tailscale内限定）
+TightVNC Serverの設定で、Primary passwordを空にし、認証なしを許可する。接続元はClaudeのTailscale IPだけに制限し、セッション時だけ起動する。
