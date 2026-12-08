@@ -184,3 +184,11 @@ Get-ChildItem "C:\Program Files" -Recurse -Filter winvnc.exe -ErrorAction Silent
 Stop-Service tvnserver -ErrorAction SilentlyContinue
 Start-Process "C:\Program Files\uvnc\UltraVNC\winvnc.exe"
 ```
+
+### UltraVNC認証なし（管理者PowerShell）
+```powershell
+Stop-Process -Name winvnc -Force -ErrorAction SilentlyContinue
+$ini = "C:\Program Files\uvnc\UltraVNC\ultravnc.ini"
+(Get-Content $ini) -replace 'AuthRequired=1','AuthRequired=0' -replace '^passwd=.*','passwd=' -replace '^passwd2=.*','passwd2=' | Set-Content $ini
+Start-Process "C:\Program Files\uvnc\UltraVNC\winvnc.exe"
+```
