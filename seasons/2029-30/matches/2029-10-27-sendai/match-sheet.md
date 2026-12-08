@@ -100,3 +100,11 @@ Salvador（右）・Endo（左）／Tsujisawa。Hirano離脱、Amano発熱で微
 Salvador右対Kitahara、Endo左対Shimabukuroのマッチアップが確定。
 詳細はチームシート `files/teams/mynavi-sendai.md` 10節。
 状態: 骨格から試合前データありへ更新。判定線はレポート作成時に固定する。
+
+## ユーザー決定（2026-12-09朝）
+- 45分変更はしない（現行維持）。幅を広げる＋Kitahara前進は
+  既定にも変更カードにもしない。
+- Sasai主戦場はファイナルサード右ハーフスペース固定。
+  中央受領を増やす設定変更は行わない。
+- Sasai出場上限は設けず展開次第。負荷は観察項目として記録する。
+- 詳細は `files/meetings/2026-12-09-morning-decisions.md`。
