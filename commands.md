@@ -178,3 +178,9 @@ Start-Process "C:\Program Files\uvnc bvba\UltraVNC\winvnc.exe"
 ```powershell
 Get-ChildItem "C:\Program Files" -Recurse -Filter winvnc.exe -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName
 ```
+
+### UltraVNC起動（正しいパス）
+```powershell
+Stop-Service tvnserver -ErrorAction SilentlyContinue
+Start-Process "C:\Program Files\uvnc\UltraVNC\winvnc.exe"
+```
