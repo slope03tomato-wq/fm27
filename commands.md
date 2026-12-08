@@ -160,3 +160,9 @@ Stop-Process -Name tvnserver -Force -ErrorAction SilentlyContinue
 Start-Service tvnserver
 Get-NetTCPConnection -LocalPort 5900 -State Listen
 ```
+
+### UltraVNCを試す（管理者PowerShell）
+```powershell
+winget install --id UltraVNC.UltraVNC -e
+```
+インストール後、UltraVNC Serverを起動し、認証なし・接続元制限を設定する。
