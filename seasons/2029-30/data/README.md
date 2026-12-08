@@ -19,3 +19,4 @@
 - 浦和予想スタメン/GK画面: 2
 - 今季ノジマ選手能力値CSV: 2
 - 昨季自チーム選手スタッツCSV: 1
+- fmlens/: FMMatchLensアーカイブ7試合（ローカル保管が正、GitHubへは上げない）。READMEと要約、MANIFEST-fmlens.csvのみGitHubへ置く。抽出環境は tools/fmlens/。

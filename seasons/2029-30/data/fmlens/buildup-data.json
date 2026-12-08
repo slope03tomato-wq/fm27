@@ -1,0 +1,4447 @@
+{
+ "generatedFrom": [
+  "2029-08-26-Nojima_Stella_Sagamihara-vs-AC_Nagano_Parceiro-3-0_14_mhiq.fmlens",
+  "2029-09-01-Albirex_Niigata-vs-Nojima_Stella_Sagamihara-0-2_13_doir.fmlens",
+  "2029-09-16-Nojima_Stella_Sagamihara-vs-Nippon_TV_Tokyo_Beleza-0-0_12_82da.fmlens",
+  "2029-09-26-Cerezo_Osaka_Yanmar-vs-Nojima_Stella_Sagamihara-1-4_11_wjyw.fmlens",
+  "2029-10-07-Nojima_Stella_Sagamihara-vs-Chifure_AS_Elfen_Saitama-1-0_10_naf3.fmlens",
+  "2029-10-13-Nojima_Stella_Sagamihara-vs-JEF_United_Chiba-1-1_9_7fz8.fmlens",
+  "2029-10-20-_______________-vs-____________-3-1_8_pzu9.fmlens"
+ ],
+ "note": "ay>0=相手陣、lx>0=左サイド。保持者遷移はパス受け手の推定（ルーズボール回収を含む）。period 3（PK戦等）は除外。",
+ "matches": [
+  {
+   "date": "2029-08-26",
+   "home": "Nojima Stella Sagamihara",
+   "away": "AC Nagano Parceiro",
+   "score": "3-0",
+   "passes": 570,
+   "passesCompleted": 507,
+   "transitions": 460,
+   "shape": {
+    "in": {
+     "width": 45.1,
+     "length": 35.2,
+     "centroidAy": 2.7
+    },
+    "out": {
+     "width": 36.5,
+     "length": 27.4,
+     "centroidAy": -4.4
+    }
+   },
+   "buildup": {
+    "n": 43,
+    "reachedHalfway": 30,
+    "reachedFinalThird": 22,
+    "reachedBox": 13,
+    "withShot": 2,
+    "xg": 0.38,
+    "lostOwnThird": 0,
+    "lostMidThird": 7,
+    "lostFinalThird": 11
+   },
+   "avg": {
+    "Iwasaki": {
+     "unit": "GK",
+     "in": {
+      "n": 9658,
+      "lx": 0,
+      "ay": -45
+     },
+     "out": {
+      "n": 12504,
+      "lx": -0.1,
+      "ay": -44.6
+     }
+    },
+    "Shimabukuro": {
+     "unit": "DF",
+     "in": {
+      "n": 9658,
+      "lx": -19.5,
+      "ay": -2.7
+     },
+     "out": {
+      "n": 12504,
+      "lx": -16.5,
+      "ay": -11.3
+     }
+    },
+    "Sokolowska": {
+     "unit": "DF",
+     "in": {
+      "n": 9658,
+      "lx": -8.6,
+      "ay": -12.1
+     },
+     "out": {
+      "n": 12504,
+      "lx": -6.1,
+      "ay": -16.7
+     }
+    },
+    "Tsutsui": {
+     "unit": "DF",
+     "in": {
+      "n": 9011,
+      "lx": 7.3,
+      "ay": -11.9
+     },
+     "out": {
+      "n": 11224,
+      "lx": 5.1,
+      "ay": -16.5
+     }
+    },
+    "Kitahara": {
+     "unit": "DF",
+     "in": {
+      "n": 7933,
+      "lx": 18.5,
+      "ay": 0.9
+     },
+     "out": {
+      "n": 10230,
+      "lx": 15.9,
+      "ay": -10.8
+     }
+    },
+    "Hazekawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 9658,
+      "lx": 5.8,
+      "ay": 4.8
+     },
+     "out": {
+      "n": 12504,
+      "lx": 4.3,
+      "ay": -0.2
+     }
+    },
+    "Sasai": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 9658,
+      "lx": -7.4,
+      "ay": 10
+     },
+     "out": {
+      "n": 12504,
+      "lx": -6.9,
+      "ay": 1.1
+     }
+    },
+    "Barreiros": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 6954,
+      "lx": 0.5,
+      "ay": -2.5
+     },
+     "out": {
+      "n": 9054,
+      "lx": -2.2,
+      "ay": -5.9
+     }
+    },
+    "Tomoe": {
+     "unit": "前線",
+     "in": {
+      "n": 6954,
+      "lx": -19.3,
+      "ay": 11.3
+     },
+     "out": {
+      "n": 9054,
+      "lx": -15.9,
+      "ay": 3.7
+     }
+    },
+    "Viklund": {
+     "unit": "前線",
+     "in": {
+      "n": 9658,
+      "lx": 6.8,
+      "ay": 13.7
+     },
+     "out": {
+      "n": 12504,
+      "lx": 8,
+      "ay": 5.7
+     }
+    },
+    "Otake": {
+     "unit": "前線",
+     "in": {
+      "n": 7933,
+      "lx": -1,
+      "ay": 18.2
+     },
+     "out": {
+      "n": 10230,
+      "lx": -1.2,
+      "ay": 6.2
+     }
+    },
+    "Nakao": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 2704,
+      "lx": -3.9,
+      "ay": -5.2
+     },
+     "out": {
+      "n": 3450,
+      "lx": 2.8,
+      "ay": -3.5
+     }
+    },
+    "Shinbori": {
+     "unit": "前線",
+     "in": {
+      "n": 2704,
+      "lx": 12.9,
+      "ay": 12.8
+     },
+     "out": {
+      "n": 3450,
+      "lx": 15.7,
+      "ay": 7.2
+     }
+    },
+    "Kiryu": {
+     "unit": "DF",
+     "in": {
+      "n": 1725,
+      "lx": -17.8,
+      "ay": 10.6
+     },
+     "out": {
+      "n": 2274,
+      "lx": -6.4,
+      "ay": 2.5
+     }
+    },
+    "Nagao": {
+     "unit": "DF",
+     "in": {
+      "n": 1725,
+      "lx": 20.9,
+      "ay": -0.6
+     },
+     "out": {
+      "n": 2274,
+      "lx": 20.5,
+      "ay": -11.9
+     }
+    },
+    "Ohashi": {
+     "unit": "DF",
+     "in": {
+      "n": 647,
+      "lx": 9.4,
+      "ay": -15.7
+     },
+     "out": {
+      "n": 1280,
+      "lx": 5.2,
+      "ay": -17
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-09-01",
+   "home": "Albirex Niigata",
+   "away": "Nojima Stella Sagamihara",
+   "score": "0-2",
+   "passes": 462,
+   "passesCompleted": 408,
+   "transitions": 380,
+   "shape": {
+    "in": {
+     "width": 44.2,
+     "length": 34.1,
+     "centroidAy": -0.2
+    },
+    "out": {
+     "width": 34.2,
+     "length": 24.8,
+     "centroidAy": -9.2
+    }
+   },
+   "buildup": {
+    "n": 51,
+    "reachedHalfway": 24,
+    "reachedFinalThird": 16,
+    "reachedBox": 12,
+    "withShot": 2,
+    "xg": 0.16,
+    "lostOwnThird": 1,
+    "lostMidThird": 12,
+    "lostFinalThird": 8
+   },
+   "avg": {
+    "Iwasaki": {
+     "unit": "GK",
+     "in": {
+      "n": 9700,
+      "lx": 0.1,
+      "ay": -45.9
+     },
+     "out": {
+      "n": 12458,
+      "lx": -0.3,
+      "ay": -44.7
+     }
+    },
+    "Shimabukuro": {
+     "unit": "DF",
+     "in": {
+      "n": 9166,
+      "lx": -17.7,
+      "ay": -3.9
+     },
+     "out": {
+      "n": 10803,
+      "lx": -14.4,
+      "ay": -15
+     }
+    },
+    "Sokolowska": {
+     "unit": "DF",
+     "in": {
+      "n": 9700,
+      "lx": -7.4,
+      "ay": -13.6
+     },
+     "out": {
+      "n": 12458,
+      "lx": -5.6,
+      "ay": -19.7
+     }
+    },
+    "Tsutsui": {
+     "unit": "DF",
+     "in": {
+      "n": 9700,
+      "lx": 7.3,
+      "ay": -13.7
+     },
+     "out": {
+      "n": 12458,
+      "lx": 3.6,
+      "ay": -19.8
+     }
+    },
+    "Kitahara": {
+     "unit": "DF",
+     "in": {
+      "n": 9166,
+      "lx": 17,
+      "ay": -1.4
+     },
+     "out": {
+      "n": 10803,
+      "lx": 12.9,
+      "ay": -14
+     }
+    },
+    "Hazekawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 6752,
+      "lx": 6.3,
+      "ay": 2.7
+     },
+     "out": {
+      "n": 7943,
+      "lx": 3.7,
+      "ay": -3.3
+     }
+    },
+    "Sasai": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 9700,
+      "lx": -4.8,
+      "ay": 7.1
+     },
+     "out": {
+      "n": 12458,
+      "lx": -6,
+      "ay": -4.1
+     }
+    },
+    "Barreiros": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 9700,
+      "lx": 0,
+      "ay": -6.1
+     },
+     "out": {
+      "n": 12458,
+      "lx": -1.5,
+      "ay": -12
+     }
+    },
+    "Tomoe": {
+     "unit": "前線",
+     "in": {
+      "n": 8842,
+      "lx": -18.9,
+      "ay": 8
+     },
+     "out": {
+      "n": 10462,
+      "lx": -16.6,
+      "ay": -1.8
+     }
+    },
+    "Viklund": {
+     "unit": "前線",
+     "in": {
+      "n": 6752,
+      "lx": 14.6,
+      "ay": 13
+     },
+     "out": {
+      "n": 7943,
+      "lx": 13.3,
+      "ay": 2.9
+     }
+    },
+    "Otake": {
+     "unit": "前線",
+     "in": {
+      "n": 9700,
+      "lx": 0.2,
+      "ay": 13.7
+     },
+     "out": {
+      "n": 12458,
+      "lx": -1.7,
+      "ay": 0.6
+     }
+    },
+    "Nakao": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 2948,
+      "lx": -0.3,
+      "ay": -4.6
+     },
+     "out": {
+      "n": 4515,
+      "lx": 2.3,
+      "ay": -8.7
+     }
+    },
+    "Shinbori": {
+     "unit": "前線",
+     "in": {
+      "n": 2948,
+      "lx": 10.3,
+      "ay": 5.7
+     },
+     "out": {
+      "n": 4515,
+      "lx": 12.3,
+      "ay": -5.8
+     }
+    },
+    "Hamada": {
+     "unit": "前線",
+     "in": {
+      "n": 858,
+      "lx": -24.3,
+      "ay": -2.6
+     },
+     "out": {
+      "n": 1996,
+      "lx": -17.2,
+      "ay": -0.4
+     }
+    },
+    "Kiryu": {
+     "unit": "DF",
+     "in": {
+      "n": 534,
+      "lx": -23.5,
+      "ay": -22.8
+     },
+     "out": {
+      "n": 1655,
+      "lx": -17.2,
+      "ay": -19.7
+     }
+    },
+    "Nagao": {
+     "unit": "DF",
+     "in": {
+      "n": 534,
+      "lx": 15,
+      "ay": -19.8
+     },
+     "out": {
+      "n": 1655,
+      "lx": 8.4,
+      "ay": -19.9
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-09-16",
+   "home": "Nojima Stella Sagamihara",
+   "away": "Nippon TV Tokyo Beleza",
+   "score": "0-0",
+   "passes": 566,
+   "passesCompleted": 495,
+   "transitions": 462,
+   "shape": {
+    "in": {
+     "width": 46.4,
+     "length": 34.9,
+     "centroidAy": 1
+    },
+    "out": {
+     "width": 36.7,
+     "length": 27.7,
+     "centroidAy": -4.4
+    }
+   },
+   "buildup": {
+    "n": 52,
+    "reachedHalfway": 41,
+    "reachedFinalThird": 34,
+    "reachedBox": 21,
+    "withShot": 1,
+    "xg": 0.09,
+    "lostOwnThird": 1,
+    "lostMidThird": 5,
+    "lostFinalThird": 11
+   },
+   "avg": {
+    "Ikeda": {
+     "unit": "GK",
+     "in": {
+      "n": 10338,
+      "lx": -0.2,
+      "ay": -46
+     },
+     "out": {
+      "n": 11981,
+      "lx": -0.1,
+      "ay": -44.5
+     }
+    },
+    "Shimabukuro": {
+     "unit": "DF",
+     "in": {
+      "n": 10338,
+      "lx": -20.1,
+      "ay": -3.8
+     },
+     "out": {
+      "n": 11981,
+      "lx": -15.7,
+      "ay": -11.7
+     }
+    },
+    "Sokolowska": {
+     "unit": "DF",
+     "in": {
+      "n": 10338,
+      "lx": -8.3,
+      "ay": -13.5
+     },
+     "out": {
+      "n": 11981,
+      "lx": -5.5,
+      "ay": -16.4
+     }
+    },
+    "Tsutsui": {
+     "unit": "DF",
+     "in": {
+      "n": 5634,
+      "lx": 9.1,
+      "ay": -15.6
+     },
+     "out": {
+      "n": 5435,
+      "lx": 4.4,
+      "ay": -15.2
+     }
+    },
+    "Kitahara": {
+     "unit": "DF",
+     "in": {
+      "n": 6791,
+      "lx": 21.6,
+      "ay": -5.4
+     },
+     "out": {
+      "n": 7614,
+      "lx": 16.4,
+      "ay": -11.6
+     }
+    },
+    "Hazekawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 6791,
+      "lx": 6.5,
+      "ay": -0.4
+     },
+     "out": {
+      "n": 7614,
+      "lx": 5.3,
+      "ay": 0
+     }
+    },
+    "Sasai": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 10338,
+      "lx": -6.3,
+      "ay": 7.7
+     },
+     "out": {
+      "n": 11981,
+      "lx": -5,
+      "ay": 1.8
+     }
+    },
+    "Barreiros": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 10338,
+      "lx": 0.8,
+      "ay": -1.9
+     },
+     "out": {
+      "n": 11981,
+      "lx": 1.1,
+      "ay": -2.6
+     }
+    },
+    "Hamada": {
+     "unit": "前線",
+     "in": {
+      "n": 6816,
+      "lx": -20.8,
+      "ay": 6.8
+     },
+     "out": {
+      "n": 7992,
+      "lx": -14.8,
+      "ay": 4.9
+     }
+    },
+    "Viklund": {
+     "unit": "前線",
+     "in": {
+      "n": 10338,
+      "lx": 13.4,
+      "ay": 12.5
+     },
+     "out": {
+      "n": 11981,
+      "lx": 13.5,
+      "ay": 5.1
+     }
+    },
+    "Otake": {
+     "unit": "前線",
+     "in": {
+      "n": 9099,
+      "lx": -0.2,
+      "ay": 14.3
+     },
+     "out": {
+      "n": 9860,
+      "lx": 0.5,
+      "ay": 7.8
+     }
+    },
+    "Ohashi": {
+     "unit": "DF",
+     "in": {
+      "n": 4704,
+      "lx": 6.2,
+      "ay": -10.9
+     },
+     "out": {
+      "n": 6546,
+      "lx": 6,
+      "ay": -17.1
+     }
+    },
+    "Nagao": {
+     "unit": "DF",
+     "in": {
+      "n": 3547,
+      "lx": 17.6,
+      "ay": 2
+     },
+     "out": {
+      "n": 4367,
+      "lx": 11.9,
+      "ay": -13
+     }
+    },
+    "Nakao": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 3547,
+      "lx": -5.5,
+      "ay": -0.7
+     },
+     "out": {
+      "n": 4367,
+      "lx": -3.7,
+      "ay": -6.9
+     }
+    },
+    "Tomoe": {
+     "unit": "前線",
+     "in": {
+      "n": 3522,
+      "lx": -15.3,
+      "ay": 17.8
+     },
+     "out": {
+      "n": 3989,
+      "lx": -9.1,
+      "ay": 2.5
+     }
+    },
+    "Kiryu": {
+     "unit": "DF",
+     "in": {
+      "n": 1239,
+      "lx": -14.4,
+      "ay": 21
+     },
+     "out": {
+      "n": 2121,
+      "lx": -17.5,
+      "ay": -1.4
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-09-26",
+   "home": "Cerezo Osaka Yanmar",
+   "away": "Nojima Stella Sagamihara",
+   "score": "1-4",
+   "passes": 629,
+   "passesCompleted": 557,
+   "transitions": 502,
+   "shape": {
+    "in": {
+     "width": 45.3,
+     "length": 34.5,
+     "centroidAy": -0.6
+    },
+    "out": {
+     "width": 34.5,
+     "length": 25.4,
+     "centroidAy": -9.2
+    }
+   },
+   "buildup": {
+    "n": 61,
+    "reachedHalfway": 44,
+    "reachedFinalThird": 27,
+    "reachedBox": 17,
+    "withShot": 2,
+    "xg": 0.61,
+    "lostOwnThird": 0,
+    "lostMidThird": 14,
+    "lostFinalThird": 9
+   },
+   "avg": {
+    "Iwasaki": {
+     "unit": "GK",
+     "in": {
+      "n": 10334,
+      "lx": -0.8,
+      "ay": -45.7
+     },
+     "out": {
+      "n": 11779,
+      "lx": 0.2,
+      "ay": -45.2
+     }
+    },
+    "Shimabukuro": {
+     "unit": "DF",
+     "in": {
+      "n": 10334,
+      "lx": -19.9,
+      "ay": -5.2
+     },
+     "out": {
+      "n": 11779,
+      "lx": -13.7,
+      "ay": -15.2
+     }
+    },
+    "Tsutsui": {
+     "unit": "DF",
+     "in": {
+      "n": 6125,
+      "lx": -9.2,
+      "ay": -16.4
+     },
+     "out": {
+      "n": 7105,
+      "lx": -3.1,
+      "ay": -20.5
+     }
+    },
+    "Sokolowska": {
+     "unit": "DF",
+     "in": {
+      "n": 10334,
+      "lx": 7.5,
+      "ay": -15
+     },
+     "out": {
+      "n": 11779,
+      "lx": 5.7,
+      "ay": -19.7
+     }
+    },
+    "Kitahara": {
+     "unit": "DF",
+     "in": {
+      "n": 6971,
+      "lx": 17.9,
+      "ay": -3.8
+     },
+     "out": {
+      "n": 8322,
+      "lx": 16.2,
+      "ay": -14.1
+     }
+    },
+    "Hazekawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 10334,
+      "lx": 5.5,
+      "ay": 0.9
+     },
+     "out": {
+      "n": 11779,
+      "lx": 5.1,
+      "ay": -5.3
+     }
+    },
+    "Sasai": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 10334,
+      "lx": -7.1,
+      "ay": 7
+     },
+     "out": {
+      "n": 11779,
+      "lx": -3.8,
+      "ay": -3.5
+     }
+    },
+    "Barreiros": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 5354,
+      "lx": -2.9,
+      "ay": -7.1
+     },
+     "out": {
+      "n": 5395,
+      "lx": 0.5,
+      "ay": -10.6
+     }
+    },
+    "Tomoe": {
+     "unit": "前線",
+     "in": {
+      "n": 5354,
+      "lx": -22.3,
+      "ay": 7.3
+     },
+     "out": {
+      "n": 5395,
+      "lx": -14.9,
+      "ay": -1.7
+     }
+    },
+    "Viklund": {
+     "unit": "前線",
+     "in": {
+      "n": 7950,
+      "lx": 13.4,
+      "ay": 10.7
+     },
+     "out": {
+      "n": 9555,
+      "lx": 12.2,
+      "ay": -2.2
+     }
+    },
+    "Otake": {
+     "unit": "前線",
+     "in": {
+      "n": 10334,
+      "lx": -0.3,
+      "ay": 14.3
+     },
+     "out": {
+      "n": 11779,
+      "lx": 0.5,
+      "ay": -0.1
+     }
+    },
+    "Nakao": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 4980,
+      "lx": 0.9,
+      "ay": -6.7
+     },
+     "out": {
+      "n": 6384,
+      "lx": 0.7,
+      "ay": -10.5
+     }
+    },
+    "Hamada": {
+     "unit": "前線",
+     "in": {
+      "n": 4980,
+      "lx": -4,
+      "ay": 11
+     },
+     "out": {
+      "n": 6384,
+      "lx": -5.4,
+      "ay": -1.1
+     }
+    },
+    "Ohashi": {
+     "unit": "DF",
+     "in": {
+      "n": 4209,
+      "lx": -7.2,
+      "ay": -16
+     },
+     "out": {
+      "n": 4674,
+      "lx": -6.1,
+      "ay": -18.4
+     }
+    },
+    "Nagao": {
+     "unit": "DF",
+     "in": {
+      "n": 3363,
+      "lx": 17.5,
+      "ay": -3.9
+     },
+     "out": {
+      "n": 3457,
+      "lx": 12.7,
+      "ay": -14.1
+     }
+    },
+    "Kiryu": {
+     "unit": "DF",
+     "in": {
+      "n": 2384,
+      "lx": -19.1,
+      "ay": 8.1
+     },
+     "out": {
+      "n": 2224,
+      "lx": -13.6,
+      "ay": -0.9
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-10-07",
+   "home": "Nojima Stella Sagamihara",
+   "away": "Chifure AS Elfen Saitama",
+   "score": "1-0",
+   "passes": 457,
+   "passesCompleted": 396,
+   "transitions": 393,
+   "shape": {
+    "in": {
+     "width": 45.5,
+     "length": 36.2,
+     "centroidAy": 4.5
+    },
+    "out": {
+     "width": 35.9,
+     "length": 28,
+     "centroidAy": -2.7
+    }
+   },
+   "buildup": {
+    "n": 50,
+    "reachedHalfway": 38,
+    "reachedFinalThird": 28,
+    "reachedBox": 16,
+    "withShot": 1,
+    "xg": 0.11,
+    "lostOwnThird": 2,
+    "lostMidThird": 5,
+    "lostFinalThird": 12
+   },
+   "avg": {
+    "Iwasaki": {
+     "unit": "GK",
+     "in": {
+      "n": 11158,
+      "lx": 0.1,
+      "ay": -45.6
+     },
+     "out": {
+      "n": 10795,
+      "lx": 0.2,
+      "ay": -43.9
+     }
+    },
+    "Shimabukuro": {
+     "unit": "DF",
+     "in": {
+      "n": 9270,
+      "lx": -16.8,
+      "ay": 1.3
+     },
+     "out": {
+      "n": 9667,
+      "lx": -13.5,
+      "ay": -10.2
+     }
+    },
+    "Ohashi": {
+     "unit": "DF",
+     "in": {
+      "n": 11158,
+      "lx": -6.8,
+      "ay": -9.7
+     },
+     "out": {
+      "n": 10795,
+      "lx": -4.9,
+      "ay": -15
+     }
+    },
+    "Tsutsui": {
+     "unit": "DF",
+     "in": {
+      "n": 11158,
+      "lx": 5.8,
+      "ay": -7.3
+     },
+     "out": {
+      "n": 10795,
+      "lx": 6.4,
+      "ay": -14.7
+     }
+    },
+    "Kitahara": {
+     "unit": "DF",
+     "in": {
+      "n": 9270,
+      "lx": 14.9,
+      "ay": -0.1
+     },
+     "out": {
+      "n": 9667,
+      "lx": 14.6,
+      "ay": -9.9
+     }
+    },
+    "Hazekawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 6484,
+      "lx": 7.6,
+      "ay": 5.3
+     },
+     "out": {
+      "n": 7887,
+      "lx": 8.2,
+      "ay": -2.4
+     }
+    },
+    "Sasai": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 7273,
+      "lx": -4.3,
+      "ay": 11.4
+     },
+     "out": {
+      "n": 8369,
+      "lx": -4,
+      "ay": 0.9
+     }
+    },
+    "Barreiros": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 11158,
+      "lx": -1.6,
+      "ay": 0.1
+     },
+     "out": {
+      "n": 10795,
+      "lx": 1.1,
+      "ay": -2.1
+     }
+    },
+    "Tomoe": {
+     "unit": "前線",
+     "in": {
+      "n": 7273,
+      "lx": -18.7,
+      "ay": 11.5
+     },
+     "out": {
+      "n": 8369,
+      "lx": -15,
+      "ay": 4.3
+     }
+    },
+    "Viklund": {
+     "unit": "前線",
+     "in": {
+      "n": 11158,
+      "lx": 14,
+      "ay": 15.1
+     },
+     "out": {
+      "n": 10795,
+      "lx": 15.9,
+      "ay": 6.5
+     }
+    },
+    "Otake": {
+     "unit": "前線",
+     "in": {
+      "n": 11158,
+      "lx": -0.1,
+      "ay": 17.3
+     },
+     "out": {
+      "n": 10795,
+      "lx": 1.8,
+      "ay": 7.8
+     }
+    },
+    "Kamogawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 4674,
+      "lx": 9.8,
+      "ay": 12.9
+     },
+     "out": {
+      "n": 2908,
+      "lx": 7.8,
+      "ay": 8
+     }
+    },
+    "Nakao": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 3885,
+      "lx": -2.6,
+      "ay": 4.8
+     },
+     "out": {
+      "n": 2426,
+      "lx": 0.1,
+      "ay": 6.3
+     }
+    },
+    "Hamada": {
+     "unit": "前線",
+     "in": {
+      "n": 3885,
+      "lx": -16.1,
+      "ay": 14.9
+     },
+     "out": {
+      "n": 2426,
+      "lx": -14.6,
+      "ay": 12
+     }
+    },
+    "Kiryu": {
+     "unit": "DF",
+     "in": {
+      "n": 1888,
+      "lx": -12.1,
+      "ay": -5.9
+     },
+     "out": {
+      "n": 1128,
+      "lx": -13.6,
+      "ay": 0.6
+     }
+    },
+    "Nagao": {
+     "unit": "DF",
+     "in": {
+      "n": 1888,
+      "lx": 16.5,
+      "ay": -5.7
+     },
+     "out": {
+      "n": 1128,
+      "lx": 17.1,
+      "ay": 0.5
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-10-13",
+   "home": "Nojima Stella Sagamihara",
+   "away": "JEF United Chiba",
+   "score": "1-1",
+   "passes": 529,
+   "passesCompleted": 480,
+   "transitions": 447,
+   "shape": {
+    "in": {
+     "width": 46.6,
+     "length": 34.7,
+     "centroidAy": 3.7
+    },
+    "out": {
+     "width": 37.9,
+     "length": 28.4,
+     "centroidAy": -2.6
+    }
+   },
+   "buildup": {
+    "n": 42,
+    "reachedHalfway": 31,
+    "reachedFinalThird": 24,
+    "reachedBox": 15,
+    "withShot": 0,
+    "xg": 0,
+    "lostOwnThird": 0,
+    "lostMidThird": 6,
+    "lostFinalThird": 5
+   },
+   "avg": {
+    "Iwasaki": {
+     "unit": "GK",
+     "in": {
+      "n": 11471,
+      "lx": -0.8,
+      "ay": -46
+     },
+     "out": {
+      "n": 11022,
+      "lx": 0.1,
+      "ay": -44.1
+     }
+    },
+    "Shimabukuro": {
+     "unit": "DF",
+     "in": {
+      "n": 11471,
+      "lx": -16.4,
+      "ay": -0.1
+     },
+     "out": {
+      "n": 11022,
+      "lx": -16.5,
+      "ay": -10.1
+     }
+    },
+    "Sokolowska": {
+     "unit": "DF",
+     "in": {
+      "n": 11471,
+      "lx": -8.8,
+      "ay": -7.2
+     },
+     "out": {
+      "n": 11022,
+      "lx": -5.2,
+      "ay": -14.2
+     }
+    },
+    "Tsutsui": {
+     "unit": "DF",
+     "in": {
+      "n": 11471,
+      "lx": 6,
+      "ay": -8.3
+     },
+     "out": {
+      "n": 11022,
+      "lx": 5.2,
+      "ay": -14.7
+     }
+    },
+    "Kitahara": {
+     "unit": "DF",
+     "in": {
+      "n": 9652,
+      "lx": 14.6,
+      "ay": 0.9
+     },
+     "out": {
+      "n": 9310,
+      "lx": 18.1,
+      "ay": -10.1
+     }
+    },
+    "Hazekawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 7860,
+      "lx": 5.2,
+      "ay": 9.2
+     },
+     "out": {
+      "n": 7563,
+      "lx": 6.8,
+      "ay": 3.4
+     }
+    },
+    "Sasai": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 11471,
+      "lx": -6.8,
+      "ay": 9.7
+     },
+     "out": {
+      "n": 11022,
+      "lx": -4.1,
+      "ay": 3.5
+     }
+    },
+    "Barreiros": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 9652,
+      "lx": -1,
+      "ay": -4
+     },
+     "out": {
+      "n": 9310,
+      "lx": 1.5,
+      "ay": -5.5
+     }
+    },
+    "Tomoe": {
+     "unit": "前線",
+     "in": {
+      "n": 11471,
+      "lx": -14.3,
+      "ay": 12.2
+     },
+     "out": {
+      "n": 11022,
+      "lx": -9.6,
+      "ay": 7.5
+     }
+    },
+    "Viklund": {
+     "unit": "前線",
+     "in": {
+      "n": 484,
+      "lx": 20.8,
+      "ay": 22.6
+     },
+     "out": {
+      "n": 86,
+      "lx": 21.7,
+      "ay": 40.3
+     }
+    },
+    "Otake": {
+     "unit": "前線",
+     "in": {
+      "n": 7860,
+      "lx": 0.2,
+      "ay": 19.6
+     },
+     "out": {
+      "n": 7563,
+      "lx": 1.8,
+      "ay": 8.9
+     }
+    },
+    "Hamada": {
+     "unit": "前線",
+     "in": {
+      "n": 10987,
+      "lx": 13.3,
+      "ay": 13.5
+     },
+     "out": {
+      "n": 10936,
+      "lx": 15.4,
+      "ay": 6.8
+     }
+    },
+    "Kiryu": {
+     "unit": "DF",
+     "in": {
+      "n": 3611,
+      "lx": -18.3,
+      "ay": 6
+     },
+     "out": {
+      "n": 3459,
+      "lx": -16,
+      "ay": 5.6
+     }
+    },
+    "Kamogawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 3611,
+      "lx": 7.6,
+      "ay": 4.8
+     },
+     "out": {
+      "n": 3459,
+      "lx": 4.9,
+      "ay": 3.2
+     }
+    },
+    "Nagao": {
+     "unit": "DF",
+     "in": {
+      "n": 1819,
+      "lx": 17.4,
+      "ay": -10.7
+     },
+     "out": {
+      "n": 1712,
+      "lx": 13.2,
+      "ay": -12.4
+     }
+    },
+    "Nakao": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 1819,
+      "lx": 3.6,
+      "ay": -12.1
+     },
+     "out": {
+      "n": 1712,
+      "lx": -2.9,
+      "ay": -9.2
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-10-20",
+   "home": "日テレ・東京ヴェルディベレーザ",
+   "away": "ノジマステラ神奈川相模原",
+   "score": "3-1",
+   "passes": 488,
+   "passesCompleted": 424,
+   "transitions": 397,
+   "shape": {
+    "in": {
+     "width": 44.5,
+     "length": 36.1,
+     "centroidAy": 0.1
+    },
+    "out": {
+     "width": 33.9,
+     "length": 26,
+     "centroidAy": -10.3
+    }
+   },
+   "buildup": {
+    "n": 47,
+    "reachedHalfway": 34,
+    "reachedFinalThird": 25,
+    "reachedBox": 14,
+    "withShot": 0,
+    "xg": 0,
+    "lostOwnThird": 0,
+    "lostMidThird": 1,
+    "lostFinalThird": 11
+   },
+   "avg": {
+    "Iwasaki": {
+     "unit": "GK",
+     "in": {
+      "n": 9437,
+      "lx": -1.6,
+      "ay": -45.1
+     },
+     "out": {
+      "n": 12542,
+      "lx": -0.2,
+      "ay": -45.4
+     }
+    },
+    "Shimabukuro": {
+     "unit": "DF",
+     "in": {
+      "n": 6097,
+      "lx": -18.4,
+      "ay": -2.8
+     },
+     "out": {
+      "n": 8179,
+      "lx": -13.7,
+      "ay": -21.4
+     }
+    },
+    "Sokolowska": {
+     "unit": "DF",
+     "in": {
+      "n": 9437,
+      "lx": -8.9,
+      "ay": -14.8
+     },
+     "out": {
+      "n": 12542,
+      "lx": -5.2,
+      "ay": -21.5
+     }
+    },
+    "Tsutsui": {
+     "unit": "DF",
+     "in": {
+      "n": 9437,
+      "lx": 6.3,
+      "ay": -14.1
+     },
+     "out": {
+      "n": 12542,
+      "lx": 4.5,
+      "ay": -21.5
+     }
+    },
+    "Kitahara": {
+     "unit": "DF",
+     "in": {
+      "n": 6993,
+      "lx": 16.1,
+      "ay": 0.3
+     },
+     "out": {
+      "n": 9060,
+      "lx": 12.9,
+      "ay": -19.1
+     }
+    },
+    "Barreiros": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 7413,
+      "lx": 5.3,
+      "ay": 1.4
+     },
+     "out": {
+      "n": 9293,
+      "lx": 4.4,
+      "ay": -9.6
+     }
+    },
+    "Sasai": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 9437,
+      "lx": -8,
+      "ay": 6
+     },
+     "out": {
+      "n": 12542,
+      "lx": -4.3,
+      "ay": -4.8
+     }
+    },
+    "Hazekawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 6993,
+      "lx": 0.2,
+      "ay": -3.3
+     },
+     "out": {
+      "n": 9060,
+      "lx": -1.1,
+      "ay": -13
+     }
+    },
+    "Tomoe": {
+     "unit": "前線",
+     "in": {
+      "n": 9437,
+      "lx": -19.6,
+      "ay": 6.8
+     },
+     "out": {
+      "n": 12542,
+      "lx": -14.1,
+      "ay": -2.5
+     }
+    },
+    "Viklund": {
+     "unit": "前線",
+     "in": {
+      "n": 6097,
+      "lx": 12.4,
+      "ay": 13.6
+     },
+     "out": {
+      "n": 8179,
+      "lx": 11.5,
+      "ay": -8.7
+     }
+    },
+    "Otake": {
+     "unit": "前線",
+     "in": {
+      "n": 9437,
+      "lx": -0.5,
+      "ay": 14.9
+     },
+     "out": {
+      "n": 12542,
+      "lx": -0.3,
+      "ay": -0.9
+     }
+    },
+    "Kiryu": {
+     "unit": "DF",
+     "in": {
+      "n": 3340,
+      "lx": -20,
+      "ay": -7.6
+     },
+     "out": {
+      "n": 4363,
+      "lx": -18.2,
+      "ay": -7
+     }
+    },
+    "Hamada": {
+     "unit": "前線",
+     "in": {
+      "n": 3340,
+      "lx": 12.5,
+      "ay": 9.2
+     },
+     "out": {
+      "n": 4363,
+      "lx": 11.9,
+      "ay": 9.9
+     }
+    },
+    "Nagao": {
+     "unit": "DF",
+     "in": {
+      "n": 2444,
+      "lx": 20.3,
+      "ay": -4.7
+     },
+     "out": {
+      "n": 3482,
+      "lx": 16.5,
+      "ay": -7.8
+     }
+    },
+    "Nakao": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 2444,
+      "lx": -0.4,
+      "ay": -10.7
+     },
+     "out": {
+      "n": 3482,
+      "lx": -0.8,
+      "ay": -3.3
+     }
+    },
+    "Kamogawa": {
+     "unit": "DM/CM",
+     "in": {
+      "n": 2024,
+      "lx": 1,
+      "ay": 0.8
+     },
+     "out": {
+      "n": 3249,
+      "lx": 3.7,
+      "ay": 1.9
+     }
+    }
+   }
+  }
+ ],
+ "aggregate": {
+  "avgPositions": {
+   "Iwasaki": {
+    "unit": "GK",
+    "in": {
+     "frames": 61758,
+     "lx": -0.5,
+     "ay": -45.6
+    },
+    "out": {
+     "frames": 71100,
+     "lx": 0,
+     "ay": -44.7
+    }
+   },
+   "Shimabukuro": {
+    "unit": "DF",
+    "in": {
+     "frames": 66334,
+     "lx": -18.4,
+     "ay": -2.4
+    },
+    "out": {
+     "frames": 75935,
+     "lx": -15,
+     "ay": -13.3
+    }
+   },
+   "Sokolowska": {
+    "unit": "DF",
+    "in": {
+     "frames": 60938,
+     "lx": -5.7,
+     "ay": -12.6
+    },
+    "out": {
+     "frames": 72286,
+     "lx": -3.7,
+     "ay": -18.1
+    }
+   },
+   "Tsutsui": {
+    "unit": "DF",
+    "in": {
+     "frames": 62536,
+     "lx": 5.2,
+     "ay": -11.8
+    },
+    "out": {
+     "frames": 70581,
+     "lx": 4.1,
+     "ay": -17.7
+    }
+   },
+   "Kitahara": {
+    "unit": "DF",
+    "in": {
+     "frames": 56776,
+     "lx": 17,
+     "ay": -1
+    },
+    "out": {
+     "frames": 65006,
+     "lx": 15.2,
+     "ay": -12.8
+    }
+   },
+   "Hazekawa": {
+    "unit": "DM/CM",
+    "in": {
+     "frames": 54872,
+     "lx": 5.3,
+     "ay": 2.8
+    },
+    "out": {
+     "frames": 64350,
+     "lx": 4.5,
+     "ay": -3.1
+    }
+   },
+   "Sasai": {
+    "unit": "DM/CM",
+    "in": {
+     "frames": 68211,
+     "lx": -6.5,
+     "ay": 8.3
+    },
+    "out": {
+     "frames": 80655,
+     "lx": -4.9,
+     "ay": -0.9
+    }
+   },
+   "Barreiros": {
+    "unit": "DM/CM",
+    "in": {
+     "frames": 60569,
+     "lx": 0.1,
+     "ay": -2.7
+    },
+    "out": {
+     "frames": 68286,
+     "lx": 0.6,
+     "ay": -6.7
+    }
+   },
+   "Tomoe": {
+    "unit": "前線",
+    "in": {
+     "frames": 52853,
+     "lx": -18.2,
+     "ay": 10.2
+    },
+    "out": {
+     "frames": 60833,
+     "lx": -13.8,
+     "ay": 1.7
+    }
+   },
+   "Viklund": {
+    "unit": "前線",
+    "in": {
+     "frames": 52437,
+     "lx": 12.4,
+     "ay": 13.3
+    },
+    "out": {
+     "frames": 61043,
+     "lx": 12.3,
+     "ay": 2.2
+    }
+   },
+   "Otake": {
+    "unit": "前線",
+    "in": {
+     "frames": 65521,
+     "lx": -0.2,
+     "ay": 15.9
+    },
+    "out": {
+     "frames": 75227,
+     "lx": 0.1,
+     "ay": 3.8
+    }
+   },
+   "Nakao": {
+    "unit": "DM/CM",
+    "in": {
+     "frames": 22327,
+     "lx": -1.4,
+     "ay": -4.2
+    },
+    "out": {
+     "frames": 26336,
+     "lx": 0,
+     "ay": -6.1
+    }
+   },
+   "Shinbori": {
+    "unit": "前線",
+    "in": {
+     "frames": 5652,
+     "lx": 11.5,
+     "ay": 9.1
+    },
+    "out": {
+     "frames": 7965,
+     "lx": 13.8,
+     "ay": -0.2
+    }
+   },
+   "Kiryu": {
+    "unit": "DF",
+    "in": {
+     "frames": 14721,
+     "lx": -17.8,
+     "ay": 2.5
+    },
+    "out": {
+     "frames": 17224,
+     "lx": -15.1,
+     "ay": -2.5
+    }
+   },
+   "Nagao": {
+    "unit": "DF",
+    "in": {
+     "frames": 15320,
+     "lx": 18.1,
+     "ay": -3.9
+    },
+    "out": {
+     "frames": 18075,
+     "lx": 14.1,
+     "ay": -11.8
+    }
+   },
+   "Ohashi": {
+    "unit": "DF",
+    "in": {
+     "frames": 20718,
+     "lx": -3.4,
+     "ay": -11.4
+    },
+    "out": {
+     "frames": 23295,
+     "lx": -1.5,
+     "ay": -16.4
+    }
+   },
+   "Hamada": {
+    "unit": "前線",
+    "in": {
+     "frames": 30866,
+     "lx": -1.9,
+     "ay": 10.9
+    },
+    "out": {
+     "frames": 34097,
+     "lx": -0.1,
+     "ay": 5.2
+    }
+   },
+   "Ikeda": {
+    "unit": "GK",
+    "in": {
+     "frames": 10338,
+     "lx": -0.2,
+     "ay": -46
+    },
+    "out": {
+     "frames": 11981,
+     "lx": -0.1,
+     "ay": -44.5
+    }
+   },
+   "Kamogawa": {
+    "unit": "DM/CM",
+    "in": {
+     "frames": 10309,
+     "lx": 7.3,
+     "ay": 7.7
+    },
+    "out": {
+     "frames": 9616,
+     "lx": 5.4,
+     "ay": 4.2
+    }
+   }
+  },
+  "transitions": 3041,
+  "passesCompleted": 3267,
+  "edges": [
+   {
+    "from": "Shimabukuro",
+    "to": "Tomoe",
+    "n": 108,
+    "avgDist": 14.4,
+    "avgDAy": 13,
+    "avgDLx": -3
+   },
+   {
+    "from": "Kitahara",
+    "to": "Viklund",
+    "n": 83,
+    "avgDist": 16.8,
+    "avgDAy": 14.6,
+    "avgDLx": -1
+   },
+   {
+    "from": "Tomoe",
+    "to": "Sasai",
+    "n": 67,
+    "avgDist": 12.1,
+    "avgDAy": 3,
+    "avgDLx": 8.4
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Tsutsui",
+    "n": 65,
+    "avgDist": 18.1,
+    "avgDAy": -3.2,
+    "avgDLx": 14.7
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Sokolowska",
+    "n": 61,
+    "avgDist": 19.4,
+    "avgDAy": -2.5,
+    "avgDLx": -13.8
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Shimabukuro",
+    "n": 59,
+    "avgDist": 15.7,
+    "avgDAy": 6.3,
+    "avgDLx": -13.2
+   },
+   {
+    "from": "Kitahara",
+    "to": "Hazekawa",
+    "n": 58,
+    "avgDist": 11.4,
+    "avgDAy": 0.2,
+    "avgDLx": -7.5
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Kitahara",
+    "n": 57,
+    "avgDist": 16.1,
+    "avgDAy": 7.1,
+    "avgDLx": 12.7
+   },
+   {
+    "from": "Sasai",
+    "to": "Tomoe",
+    "n": 57,
+    "avgDist": 15.4,
+    "avgDAy": 7.4,
+    "avgDLx": -11
+   },
+   {
+    "from": "Tomoe",
+    "to": "Shimabukuro",
+    "n": 54,
+    "avgDist": 11.9,
+    "avgDAy": -9.6,
+    "avgDLx": 0.3
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Barreiros",
+    "n": 52,
+    "avgDist": 9.2,
+    "avgDAy": -1.2,
+    "avgDLx": -3.9
+   },
+   {
+    "from": "Viklund",
+    "to": "Kitahara",
+    "n": 52,
+    "avgDist": 11.2,
+    "avgDAy": -3.7,
+    "avgDLx": 2.1
+   },
+   {
+    "from": "Barreiros",
+    "to": "Kitahara",
+    "n": 49,
+    "avgDist": 15.5,
+    "avgDAy": 4.9,
+    "avgDLx": 12.8
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Viklund",
+    "n": 48,
+    "avgDist": 18,
+    "avgDAy": 13.4,
+    "avgDLx": 7.8
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Hazekawa",
+    "n": 47,
+    "avgDist": 14.8,
+    "avgDAy": 13.5,
+    "avgDLx": 0.2
+   },
+   {
+    "from": "Barreiros",
+    "to": "Hazekawa",
+    "n": 47,
+    "avgDist": 9.2,
+    "avgDAy": 3.3,
+    "avgDLx": 2.8
+   },
+   {
+    "from": "Kitahara",
+    "to": "Barreiros",
+    "n": 47,
+    "avgDist": 12.3,
+    "avgDAy": -3.1,
+    "avgDLx": -8
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Kitahara",
+    "n": 46,
+    "avgDist": 14.1,
+    "avgDAy": 3.5,
+    "avgDLx": 10.5
+   },
+   {
+    "from": "Kitahara",
+    "to": "Tsutsui",
+    "n": 43,
+    "avgDist": 13,
+    "avgDAy": -7.2,
+    "avgDLx": -7.6
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Sokolowska",
+    "n": 41,
+    "avgDist": 11.7,
+    "avgDAy": -6.6,
+    "avgDLx": 8
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Sasai",
+    "n": 40,
+    "avgDist": 12.9,
+    "avgDAy": 8.6,
+    "avgDLx": 5.6
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Hamada",
+    "n": 38,
+    "avgDist": 17.4,
+    "avgDAy": 15.6,
+    "avgDLx": -1.9
+   },
+   {
+    "from": "Viklund",
+    "to": "Hazekawa",
+    "n": 36,
+    "avgDist": 11.3,
+    "avgDAy": -5.4,
+    "avgDLx": -6
+   },
+   {
+    "from": "Sasai",
+    "to": "Shimabukuro",
+    "n": 33,
+    "avgDist": 12.4,
+    "avgDAy": -4.8,
+    "avgDLx": -9.8
+   },
+   {
+    "from": "Barreiros",
+    "to": "Sasai",
+    "n": 32,
+    "avgDist": 13.4,
+    "avgDAy": 10.4,
+    "avgDLx": -4.3
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Barreiros",
+    "n": 32,
+    "avgDist": 10.8,
+    "avgDAy": 0.6,
+    "avgDLx": 9
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Tsutsui",
+    "n": 31,
+    "avgDist": 15.7,
+    "avgDAy": 7.1,
+    "avgDLx": 11.7
+   },
+   {
+    "from": "Sasai",
+    "to": "Hazekawa",
+    "n": 30,
+    "avgDist": 12.4,
+    "avgDAy": -1.6,
+    "avgDLx": 9.5
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Barreiros",
+    "n": 30,
+    "avgDist": 13,
+    "avgDAy": 10.3,
+    "avgDLx": -1.1
+   },
+   {
+    "from": "Sasai",
+    "to": "Otake",
+    "n": 30,
+    "avgDist": 11.5,
+    "avgDAy": 8.6,
+    "avgDLx": 3.2
+   },
+   {
+    "from": "Barreiros",
+    "to": "Shimabukuro",
+    "n": 27,
+    "avgDist": 14.4,
+    "avgDAy": 1.5,
+    "avgDLx": -12.8
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Sasai",
+    "n": 27,
+    "avgDist": 15.4,
+    "avgDAy": 8.1,
+    "avgDLx": -8.1
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Sasai",
+    "n": 26,
+    "avgDist": 14.8,
+    "avgDAy": 14.1,
+    "avgDLx": -1.5
+   },
+   {
+    "from": "Otake",
+    "to": "Viklund",
+    "n": 25,
+    "avgDist": 14.6,
+    "avgDAy": 5.8,
+    "avgDLx": 10.9
+   },
+   {
+    "from": "Viklund",
+    "to": "Otake",
+    "n": 24,
+    "avgDist": 13.2,
+    "avgDAy": 6.2,
+    "avgDLx": -8.8
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Kiryu",
+    "n": 23,
+    "avgDist": 16.2,
+    "avgDAy": 14.1,
+    "avgDLx": -4.2
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Sokolowska",
+    "n": 22,
+    "avgDist": 15.6,
+    "avgDAy": 9.2,
+    "avgDLx": -5.3
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Tsutsui",
+    "n": 22,
+    "avgDist": 15.2,
+    "avgDAy": -11.9,
+    "avgDLx": 3
+   },
+   {
+    "from": "Sasai",
+    "to": "Barreiros",
+    "n": 22,
+    "avgDist": 13.5,
+    "avgDAy": -9.7,
+    "avgDLx": 5.4
+   },
+   {
+    "from": "Barreiros",
+    "to": "Tsutsui",
+    "n": 21,
+    "avgDist": 13.6,
+    "avgDAy": -10.1,
+    "avgDLx": -1.3
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Hazekawa",
+    "n": 20,
+    "avgDist": 14.5,
+    "avgDAy": 11.9,
+    "avgDLx": 5.3
+   },
+   {
+    "from": "Otake",
+    "to": "Tomoe",
+    "n": 20,
+    "avgDist": 22.1,
+    "avgDAy": 7.6,
+    "avgDLx": -20.1
+   },
+   {
+    "from": "Barreiros",
+    "to": "Sokolowska",
+    "n": 19,
+    "avgDist": 14.4,
+    "avgDAy": -8.9,
+    "avgDLx": -2.6
+   },
+   {
+    "from": "Hamada",
+    "to": "Sasai",
+    "n": 19,
+    "avgDist": 13.7,
+    "avgDAy": 3.3,
+    "avgDLx": 4.7
+   },
+   {
+    "from": "Viklund",
+    "to": "Barreiros",
+    "n": 18,
+    "avgDist": 14.5,
+    "avgDAy": -8,
+    "avgDLx": -10.6
+   },
+   {
+    "from": "Tomoe",
+    "to": "Barreiros",
+    "n": 18,
+    "avgDist": 15.4,
+    "avgDAy": -4.4,
+    "avgDLx": 13.1
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Nakao",
+    "n": 18,
+    "avgDist": 12.8,
+    "avgDAy": -2.5,
+    "avgDLx": 9
+   },
+   {
+    "from": "Kiryu",
+    "to": "Tomoe",
+    "n": 18,
+    "avgDist": 16.4,
+    "avgDAy": 13.1,
+    "avgDLx": 2.8
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Iwasaki",
+    "n": 17,
+    "avgDist": 21,
+    "avgDAy": -14.7,
+    "avgDLx": 3.2
+   },
+   {
+    "from": "Ohashi",
+    "to": "Shimabukuro",
+    "n": 17,
+    "avgDist": 18.5,
+    "avgDAy": 7.3,
+    "avgDLx": -15.6
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Otake",
+    "n": 16,
+    "avgDist": 15.7,
+    "avgDAy": 14.1,
+    "avgDLx": -2.7
+   },
+   {
+    "from": "Kiryu",
+    "to": "Sasai",
+    "n": 16,
+    "avgDist": 14.8,
+    "avgDAy": 7.7,
+    "avgDLx": 7.7
+   },
+   {
+    "from": "Barreiros",
+    "to": "Otake",
+    "n": 15,
+    "avgDist": 13.2,
+    "avgDAy": 11.6,
+    "avgDLx": -0.8
+   },
+   {
+    "from": "Kitahara",
+    "to": "Hamada",
+    "n": 15,
+    "avgDist": 18.2,
+    "avgDAy": 12.9,
+    "avgDLx": 3.9
+   },
+   {
+    "from": "Barreiros",
+    "to": "Viklund",
+    "n": 14,
+    "avgDist": 18.1,
+    "avgDAy": 13.5,
+    "avgDLx": 10.1
+   },
+   {
+    "from": "Otake",
+    "to": "Sasai",
+    "n": 14,
+    "avgDist": 12.2,
+    "avgDAy": 4,
+    "avgDLx": -6.3
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Barreiros",
+    "n": 14,
+    "avgDist": 10.4,
+    "avgDAy": 6,
+    "avgDLx": 6.5
+   },
+   {
+    "from": "Sasai",
+    "to": "Viklund",
+    "n": 14,
+    "avgDist": 21.1,
+    "avgDAy": 10,
+    "avgDLx": 15.5
+   },
+   {
+    "from": "Tomoe",
+    "to": "Otake",
+    "n": 14,
+    "avgDist": 25.7,
+    "avgDAy": 17.7,
+    "avgDLx": 16.3
+   },
+   {
+    "from": "Otake",
+    "to": "Hazekawa",
+    "n": 14,
+    "avgDist": 11.5,
+    "avgDAy": -4.4,
+    "avgDLx": 2.7
+   },
+   {
+    "from": "Hamada",
+    "to": "Shimabukuro",
+    "n": 14,
+    "avgDist": 12.5,
+    "avgDAy": -11.6,
+    "avgDLx": 1
+   },
+   {
+    "from": "Ohashi",
+    "to": "Sokolowska",
+    "n": 14,
+    "avgDist": 17.9,
+    "avgDAy": -3.3,
+    "avgDLx": 1.5
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Hamada",
+    "n": 14,
+    "avgDist": 15.9,
+    "avgDAy": 10.2,
+    "avgDLx": 10.8
+   },
+   {
+    "from": "Nakao",
+    "to": "Sasai",
+    "n": 13,
+    "avgDist": 13.7,
+    "avgDAy": 10.7,
+    "avgDLx": -6.2
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Shimabukuro",
+    "n": 13,
+    "avgDist": 19.2,
+    "avgDAy": 8.7,
+    "avgDLx": -15.5
+   },
+   {
+    "from": "Otake",
+    "to": "Hamada",
+    "n": 13,
+    "avgDist": 18.1,
+    "avgDAy": 6,
+    "avgDLx": -0.6
+   },
+   {
+    "from": "Nakao",
+    "to": "Shimabukuro",
+    "n": 12,
+    "avgDist": 12,
+    "avgDAy": 1.6,
+    "avgDLx": -10.7
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Kitahara",
+    "n": 12,
+    "avgDist": 31.9,
+    "avgDAy": 16.7,
+    "avgDLx": 26.4
+   },
+   {
+    "from": "Hamada",
+    "to": "Barreiros",
+    "n": 12,
+    "avgDist": 11.7,
+    "avgDAy": -4.2,
+    "avgDLx": 3.4
+   },
+   {
+    "from": "Hamada",
+    "to": "Hazekawa",
+    "n": 12,
+    "avgDist": 10.3,
+    "avgDAy": -0.2,
+    "avgDLx": -6.5
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Iwasaki",
+    "n": 11,
+    "avgDist": 20.2,
+    "avgDAy": -11.5,
+    "avgDLx": -12.7
+   },
+   {
+    "from": "Barreiros",
+    "to": "Tomoe",
+    "n": 11,
+    "avgDist": 19,
+    "avgDAy": 9.5,
+    "avgDLx": -14.7
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Tomoe",
+    "n": 11,
+    "avgDist": 33.6,
+    "avgDAy": 17.6,
+    "avgDLx": -27.9
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Tomoe",
+    "n": 11,
+    "avgDist": 24.8,
+    "avgDAy": 20.9,
+    "avgDLx": -11.4
+   },
+   {
+    "from": "Sasai",
+    "to": "Sokolowska",
+    "n": 11,
+    "avgDist": 13.7,
+    "avgDAy": -11,
+    "avgDLx": -1.2
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Nakao",
+    "n": 11,
+    "avgDist": 7.7,
+    "avgDAy": -3.5,
+    "avgDLx": -5.3
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Kiryu",
+    "n": 11,
+    "avgDist": 15.2,
+    "avgDAy": 11.7,
+    "avgDLx": -6.1
+   },
+   {
+    "from": "Kiryu",
+    "to": "Shimabukuro",
+    "n": 11,
+    "avgDist": 11,
+    "avgDAy": -8.3,
+    "avgDLx": 2.9
+   },
+   {
+    "from": "Sasai",
+    "to": "Kiryu",
+    "n": 11,
+    "avgDist": 15.7,
+    "avgDAy": 9.3,
+    "avgDLx": -9.4
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Shimabukuro",
+    "n": 11,
+    "avgDist": 17.4,
+    "avgDAy": -3.2,
+    "avgDLx": -15.7
+   },
+   {
+    "from": "Sasai",
+    "to": "Hamada",
+    "n": 11,
+    "avgDist": 19.2,
+    "avgDAy": 9.8,
+    "avgDLx": -6.3
+   },
+   {
+    "from": "Ohashi",
+    "to": "Barreiros",
+    "n": 11,
+    "avgDist": 11.9,
+    "avgDAy": 9.1,
+    "avgDLx": 5.7
+   },
+   {
+    "from": "Viklund",
+    "to": "Sasai",
+    "n": 10,
+    "avgDist": 20.3,
+    "avgDAy": 6.7,
+    "avgDLx": -11.6
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Kitahara",
+    "n": 10,
+    "avgDist": 17.7,
+    "avgDAy": 2.9,
+    "avgDLx": 16.8
+   },
+   {
+    "from": "Kitahara",
+    "to": "Tomoe",
+    "n": 10,
+    "avgDist": 30.8,
+    "avgDAy": 5.3,
+    "avgDLx": -20
+   },
+   {
+    "from": "Nakao",
+    "to": "Hazekawa",
+    "n": 10,
+    "avgDist": 9.1,
+    "avgDAy": 4.1,
+    "avgDLx": 4.6
+   },
+   {
+    "from": "Barreiros",
+    "to": "Hamada",
+    "n": 10,
+    "avgDist": 17.9,
+    "avgDAy": 13.4,
+    "avgDLx": -2.7
+   },
+   {
+    "from": "Hamada",
+    "to": "Nagao",
+    "n": 10,
+    "avgDist": 11.9,
+    "avgDAy": -2.6,
+    "avgDLx": -2.3
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Sokolowska",
+    "n": 9,
+    "avgDist": 18.3,
+    "avgDAy": -13.3,
+    "avgDLx": -9.4
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Sasai",
+    "n": 9,
+    "avgDist": 12.6,
+    "avgDAy": 9.5,
+    "avgDLx": -1.9
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Hazekawa",
+    "n": 9,
+    "avgDist": 19.9,
+    "avgDAy": 1.9,
+    "avgDLx": 19.4
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Otake",
+    "n": 9,
+    "avgDist": 18,
+    "avgDAy": 14.6,
+    "avgDLx": 9.3
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Nakao",
+    "n": 9,
+    "avgDist": 11.9,
+    "avgDAy": 8.5,
+    "avgDLx": 4.8
+   },
+   {
+    "from": "Kitahara",
+    "to": "Otake",
+    "n": 9,
+    "avgDist": 19.3,
+    "avgDAy": 17,
+    "avgDLx": -5.4
+   },
+   {
+    "from": "Nakao",
+    "to": "Tomoe",
+    "n": 9,
+    "avgDist": 16.9,
+    "avgDAy": 12.9,
+    "avgDLx": -8.2
+   },
+   {
+    "from": "Ikeda",
+    "to": "Sokolowska",
+    "n": 9,
+    "avgDist": 15.9,
+    "avgDAy": 9,
+    "avgDLx": -10.3
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Ohashi",
+    "n": 9,
+    "avgDist": 18.6,
+    "avgDAy": -2,
+    "avgDLx": -9.2
+   },
+   {
+    "from": "Nagao",
+    "to": "Hamada",
+    "n": 9,
+    "avgDist": 19,
+    "avgDAy": 12.7,
+    "avgDLx": 0.9
+   },
+   {
+    "from": "Hamada",
+    "to": "Kitahara",
+    "n": 9,
+    "avgDist": 9.9,
+    "avgDAy": -3.8,
+    "avgDLx": 0.4
+   },
+   {
+    "from": "Tomoe",
+    "to": "Kiryu",
+    "n": 9,
+    "avgDist": 12.4,
+    "avgDAy": -5.6,
+    "avgDLx": -2.8
+   },
+   {
+    "from": "Viklund",
+    "to": "Tomoe",
+    "n": 8,
+    "avgDist": 41.5,
+    "avgDAy": 12.6,
+    "avgDLx": -38.9
+   },
+   {
+    "from": "Sasai",
+    "to": "Kitahara",
+    "n": 8,
+    "avgDist": 17.8,
+    "avgDAy": 4.5,
+    "avgDLx": 1.8
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Shinbori",
+    "n": 8,
+    "avgDist": 18.8,
+    "avgDAy": 13,
+    "avgDLx": 9.5
+   },
+   {
+    "from": "Nagao",
+    "to": "Nakao",
+    "n": 8,
+    "avgDist": 12.5,
+    "avgDAy": -1.4,
+    "avgDLx": -9.3
+   },
+   {
+    "from": "Tomoe",
+    "to": "Sokolowska",
+    "n": 8,
+    "avgDist": 22.9,
+    "avgDAy": -15.4,
+    "avgDLx": 14.8
+   },
+   {
+    "from": "Kitahara",
+    "to": "Sasai",
+    "n": 8,
+    "avgDist": 17.9,
+    "avgDAy": 2.7,
+    "avgDLx": 7
+   },
+   {
+    "from": "Barreiros",
+    "to": "Ohashi",
+    "n": 8,
+    "avgDist": 14,
+    "avgDAy": -11,
+    "avgDLx": -5.4
+   },
+   {
+    "from": "Nagao",
+    "to": "Viklund",
+    "n": 8,
+    "avgDist": 15.7,
+    "avgDAy": 13.9,
+    "avgDLx": 3.2
+   },
+   {
+    "from": "Sasai",
+    "to": "Nakao",
+    "n": 8,
+    "avgDist": 8.6,
+    "avgDAy": -5.9,
+    "avgDLx": 4.2
+   },
+   {
+    "from": "Ohashi",
+    "to": "Sasai",
+    "n": 8,
+    "avgDist": 18.7,
+    "avgDAy": 16.5,
+    "avgDLx": -5
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Ohashi",
+    "n": 8,
+    "avgDist": 13.1,
+    "avgDAy": -6.2,
+    "avgDLx": 11
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Hamada",
+    "n": 8,
+    "avgDist": 29.4,
+    "avgDAy": 21.5,
+    "avgDLx": 19.7
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Iwasaki",
+    "n": 7,
+    "avgDist": 24.5,
+    "avgDAy": -18.4,
+    "avgDLx": 14.6
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Viklund",
+    "n": 7,
+    "avgDist": 20.3,
+    "avgDAy": 16.7,
+    "avgDLx": 7.5
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Nagao",
+    "n": 7,
+    "avgDist": 19.7,
+    "avgDAy": 5,
+    "avgDLx": 18.6
+   },
+   {
+    "from": "Nakao",
+    "to": "Kiryu",
+    "n": 7,
+    "avgDist": 28.2,
+    "avgDAy": 13.6,
+    "avgDLx": -23.1
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Nakao",
+    "n": 7,
+    "avgDist": 13.4,
+    "avgDAy": 8.3,
+    "avgDLx": -5.4
+   },
+   {
+    "from": "Tomoe",
+    "to": "Nakao",
+    "n": 7,
+    "avgDist": 11.7,
+    "avgDAy": -5.4,
+    "avgDLx": 8.2
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Hamada",
+    "n": 7,
+    "avgDist": 24.8,
+    "avgDAy": 20,
+    "avgDLx": -14.5
+   },
+   {
+    "from": "Kitahara",
+    "to": "Shimabukuro",
+    "n": 7,
+    "avgDist": 16.9,
+    "avgDAy": -2.6,
+    "avgDLx": 0.6
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Tsutsui",
+    "n": 7,
+    "avgDist": 16.9,
+    "avgDAy": -6.5,
+    "avgDLx": 13.4
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Ohashi",
+    "n": 7,
+    "avgDist": 18.9,
+    "avgDAy": -1.5,
+    "avgDLx": -18.6
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Shimabukuro",
+    "n": 6,
+    "avgDist": 21.4,
+    "avgDAy": 13.3,
+    "avgDLx": -16.5
+   },
+   {
+    "from": "Otake",
+    "to": "Barreiros",
+    "n": 6,
+    "avgDist": 9.3,
+    "avgDAy": -7.4,
+    "avgDLx": -4.3
+   },
+   {
+    "from": "Nakao",
+    "to": "Tsutsui",
+    "n": 6,
+    "avgDist": 14.2,
+    "avgDAy": -8.8,
+    "avgDLx": 9.1
+   },
+   {
+    "from": "Nakao",
+    "to": "Otake",
+    "n": 6,
+    "avgDist": 14.8,
+    "avgDAy": 13.7,
+    "avgDLx": 0.8
+   },
+   {
+    "from": "Nagao",
+    "to": "Tsutsui",
+    "n": 6,
+    "avgDist": 10.9,
+    "avgDAy": -6.9,
+    "avgDLx": -7.9
+   },
+   {
+    "from": "Otake",
+    "to": "Kitahara",
+    "n": 6,
+    "avgDist": 15.3,
+    "avgDAy": -6.7,
+    "avgDLx": 7.3
+   },
+   {
+    "from": "Otake",
+    "to": "Shimabukuro",
+    "n": 6,
+    "avgDist": 18.7,
+    "avgDAy": -8.8,
+    "avgDLx": -13.6
+   },
+   {
+    "from": "Nakao",
+    "to": "Ohashi",
+    "n": 6,
+    "avgDist": 20.7,
+    "avgDAy": -10.5,
+    "avgDLx": 4.6
+   },
+   {
+    "from": "Ohashi",
+    "to": "Nakao",
+    "n": 6,
+    "avgDist": 10.9,
+    "avgDAy": 4.8,
+    "avgDLx": -1.9
+   },
+   {
+    "from": "Hamada",
+    "to": "Nakao",
+    "n": 6,
+    "avgDist": 14.6,
+    "avgDAy": -3.8,
+    "avgDLx": 3.9
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Kiryu",
+    "n": 6,
+    "avgDist": 14.8,
+    "avgDAy": 3,
+    "avgDLx": -13.1
+   },
+   {
+    "from": "Ohashi",
+    "to": "Tsutsui",
+    "n": 6,
+    "avgDist": 20,
+    "avgDAy": 1,
+    "avgDLx": 19.2
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Kamogawa",
+    "n": 6,
+    "avgDist": 15.3,
+    "avgDAy": 14.9,
+    "avgDLx": 0.4
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Viklund",
+    "n": 6,
+    "avgDist": 17,
+    "avgDAy": 7.8,
+    "avgDLx": 0.4
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Hazekawa",
+    "n": 5,
+    "avgDist": 38.6,
+    "avgDAy": 38.4,
+    "avgDLx": -3.5
+   },
+   {
+    "from": "Tomoe",
+    "to": "Hazekawa",
+    "n": 5,
+    "avgDist": 14.6,
+    "avgDAy": 1.5,
+    "avgDLx": 11.3
+   },
+   {
+    "from": "Nagao",
+    "to": "Hazekawa",
+    "n": 5,
+    "avgDist": 13.9,
+    "avgDAy": 3.3,
+    "avgDLx": -5
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Nagao",
+    "n": 5,
+    "avgDist": 9.9,
+    "avgDAy": 3.3,
+    "avgDLx": 8.1
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Ohashi",
+    "n": 5,
+    "avgDist": 17.6,
+    "avgDAy": 10.8,
+    "avgDLx": -9.2
+   },
+   {
+    "from": "Tomoe",
+    "to": "Kitahara",
+    "n": 5,
+    "avgDist": 25.4,
+    "avgDAy": -2.3,
+    "avgDLx": 15
+   },
+   {
+    "from": "Nakao",
+    "to": "Barreiros",
+    "n": 5,
+    "avgDist": 10.5,
+    "avgDAy": 1,
+    "avgDLx": 7.1
+   },
+   {
+    "from": "Barreiros",
+    "to": "Nakao",
+    "n": 5,
+    "avgDist": 9.1,
+    "avgDAy": -5,
+    "avgDLx": 2.3
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Otake",
+    "n": 5,
+    "avgDist": 15.3,
+    "avgDAy": 14.8,
+    "avgDLx": 0.6
+   },
+   {
+    "from": "Hamada",
+    "to": "Otake",
+    "n": 5,
+    "avgDist": 18.2,
+    "avgDAy": 7.8,
+    "avgDLx": -6.7
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Hamada",
+    "n": 5,
+    "avgDist": 18,
+    "avgDAy": 6.5,
+    "avgDLx": 2.5
+   },
+   {
+    "from": "Kiryu",
+    "to": "Sokolowska",
+    "n": 5,
+    "avgDist": 14.8,
+    "avgDAy": -8.9,
+    "avgDLx": 10.7
+   },
+   {
+    "from": "Viklund",
+    "to": "Tsutsui",
+    "n": 4,
+    "avgDist": 22.2,
+    "avgDAy": -20.8,
+    "avgDLx": -3.7
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Otake",
+    "n": 4,
+    "avgDist": 59.5,
+    "avgDAy": 58.8,
+    "avgDLx": 3.3
+   },
+   {
+    "from": "Sasai",
+    "to": "Tsutsui",
+    "n": 4,
+    "avgDist": 17.4,
+    "avgDAy": -11.4,
+    "avgDLx": -7.6
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Viklund",
+    "n": 4,
+    "avgDist": 21.1,
+    "avgDAy": 18.4,
+    "avgDLx": 1.9
+   },
+   {
+    "from": "Nakao",
+    "to": "Sokolowska",
+    "n": 4,
+    "avgDist": 14.5,
+    "avgDAy": -5.9,
+    "avgDLx": -10.4
+   },
+   {
+    "from": "Shinbori",
+    "to": "Hazekawa",
+    "n": 4,
+    "avgDist": 11.1,
+    "avgDAy": -9.2,
+    "avgDLx": -5.2
+   },
+   {
+    "from": "Viklund",
+    "to": "Nakao",
+    "n": 4,
+    "avgDist": 13,
+    "avgDAy": -10.3,
+    "avgDLx": -3.1
+   },
+   {
+    "from": "Kitahara",
+    "to": "Nakao",
+    "n": 4,
+    "avgDist": 11.9,
+    "avgDAy": 1.4,
+    "avgDLx": -7
+   },
+   {
+    "from": "Kitahara",
+    "to": "Shinbori",
+    "n": 4,
+    "avgDist": 25.5,
+    "avgDAy": 25.3,
+    "avgDLx": 1.3
+   },
+   {
+    "from": "Kitahara",
+    "to": "Sokolowska",
+    "n": 4,
+    "avgDist": 20.2,
+    "avgDAy": -10.7,
+    "avgDLx": -16.6
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Ikeda",
+    "n": 4,
+    "avgDist": 17.2,
+    "avgDAy": -13,
+    "avgDLx": 7.8
+   },
+   {
+    "from": "Ikeda",
+    "to": "Tsutsui",
+    "n": 4,
+    "avgDist": 16.9,
+    "avgDAy": 7.6,
+    "avgDLx": 13.7
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Ikeda",
+    "n": 4,
+    "avgDist": 22.6,
+    "avgDAy": -15.8,
+    "avgDLx": -14
+   },
+   {
+    "from": "Otake",
+    "to": "Sokolowska",
+    "n": 4,
+    "avgDist": 16.1,
+    "avgDAy": -13.5,
+    "avgDLx": -4.1
+   },
+   {
+    "from": "Kiryu",
+    "to": "Nakao",
+    "n": 4,
+    "avgDist": 19.6,
+    "avgDAy": -11.7,
+    "avgDLx": 3.3
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Otake",
+    "n": 4,
+    "avgDist": 12.7,
+    "avgDAy": 11.9,
+    "avgDLx": -1.5
+   },
+   {
+    "from": "Nakao",
+    "to": "Hamada",
+    "n": 4,
+    "avgDist": 24.8,
+    "avgDAy": 10.9,
+    "avgDLx": -1.7
+   },
+   {
+    "from": "Nagao",
+    "to": "Sokolowska",
+    "n": 4,
+    "avgDist": 14.2,
+    "avgDAy": -9.2,
+    "avgDLx": -10.1
+   },
+   {
+    "from": "Tomoe",
+    "to": "Viklund",
+    "n": 4,
+    "avgDist": 31.5,
+    "avgDAy": 7.2,
+    "avgDLx": 28.1
+   },
+   {
+    "from": "Viklund",
+    "to": "Kamogawa",
+    "n": 4,
+    "avgDist": 24.8,
+    "avgDAy": 17.3,
+    "avgDLx": 0.4
+   },
+   {
+    "from": "Hamada",
+    "to": "Tomoe",
+    "n": 4,
+    "avgDist": 31.5,
+    "avgDAy": 12.4,
+    "avgDLx": -27.5
+   },
+   {
+    "from": "Tomoe",
+    "to": "Hamada",
+    "n": 4,
+    "avgDist": 44.2,
+    "avgDAy": 20.5,
+    "avgDLx": 38.6
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Barreiros",
+    "n": 3,
+    "avgDist": 34.7,
+    "avgDAy": 34.5,
+    "avgDLx": -3.6
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Sasai",
+    "n": 3,
+    "avgDist": 35.8,
+    "avgDAy": 34.8,
+    "avgDLx": -6.6
+   },
+   {
+    "from": "Kitahara",
+    "to": "Iwasaki",
+    "n": 3,
+    "avgDist": 22.3,
+    "avgDAy": -15.7,
+    "avgDLx": -15.8
+   },
+   {
+    "from": "Shinbori",
+    "to": "Kitahara",
+    "n": 3,
+    "avgDist": 10.9,
+    "avgDAy": -3.5,
+    "avgDLx": 2.6
+   },
+   {
+    "from": "Otake",
+    "to": "Tsutsui",
+    "n": 3,
+    "avgDist": 26.6,
+    "avgDAy": -24.5,
+    "avgDLx": -7.4
+   },
+   {
+    "from": "Viklund",
+    "to": "Shimabukuro",
+    "n": 3,
+    "avgDist": 27.4,
+    "avgDAy": -0.3,
+    "avgDLx": -18.5
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Viklund",
+    "n": 3,
+    "avgDist": 18.7,
+    "avgDAy": 13.1,
+    "avgDLx": -10.2
+   },
+   {
+    "from": "Otake",
+    "to": "Shinbori",
+    "n": 3,
+    "avgDist": 10.3,
+    "avgDAy": 2.3,
+    "avgDLx": 9.4
+   },
+   {
+    "from": "Ohashi",
+    "to": "Hazekawa",
+    "n": 3,
+    "avgDist": 10.2,
+    "avgDAy": 10,
+    "avgDLx": 0.7
+   },
+   {
+    "from": "Viklund",
+    "to": "Kiryu",
+    "n": 3,
+    "avgDist": 36.7,
+    "avgDAy": 16.4,
+    "avgDLx": -32.7
+   },
+   {
+    "from": "Shinbori",
+    "to": "Barreiros",
+    "n": 3,
+    "avgDist": 13.5,
+    "avgDAy": -9.2,
+    "avgDLx": -9.9
+   },
+   {
+    "from": "Viklund",
+    "to": "Hamada",
+    "n": 3,
+    "avgDist": 35.1,
+    "avgDAy": 16.8,
+    "avgDLx": -28.7
+   },
+   {
+    "from": "Hamada",
+    "to": "Viklund",
+    "n": 3,
+    "avgDist": 35.2,
+    "avgDAy": 12.3,
+    "avgDLx": 30.7
+   },
+   {
+    "from": "Kitahara",
+    "to": "Ohashi",
+    "n": 3,
+    "avgDist": 19.3,
+    "avgDAy": -6.8,
+    "avgDLx": -15.3
+   },
+   {
+    "from": "Nagao",
+    "to": "Barreiros",
+    "n": 3,
+    "avgDist": 11.7,
+    "avgDAy": 0.6,
+    "avgDLx": -11.6
+   },
+   {
+    "from": "Ohashi",
+    "to": "Kiryu",
+    "n": 3,
+    "avgDist": 15.5,
+    "avgDAy": 11.6,
+    "avgDLx": -5.6
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Kitahara",
+    "n": 3,
+    "avgDist": 11.2,
+    "avgDAy": 4.7,
+    "avgDLx": -9.9
+   },
+   {
+    "from": "Viklund",
+    "to": "Sokolowska",
+    "n": 3,
+    "avgDist": 14.9,
+    "avgDAy": -14.1,
+    "avgDLx": -2.9
+   },
+   {
+    "from": "Sasai",
+    "to": "Nagao",
+    "n": 3,
+    "avgDist": 35.7,
+    "avgDAy": 3.4,
+    "avgDLx": 30.1
+   },
+   {
+    "from": "Kiryu",
+    "to": "Hazekawa",
+    "n": 3,
+    "avgDist": 12.5,
+    "avgDAy": -1.2,
+    "avgDLx": 12.1
+   },
+   {
+    "from": "Ohashi",
+    "to": "Kitahara",
+    "n": 3,
+    "avgDist": 25.9,
+    "avgDAy": 3.7,
+    "avgDLx": 25.5
+   },
+   {
+    "from": "Barreiros",
+    "to": "Kamogawa",
+    "n": 3,
+    "avgDist": 14.8,
+    "avgDAy": 9,
+    "avgDLx": 2.9
+   },
+   {
+    "from": "Kitahara",
+    "to": "Kamogawa",
+    "n": 3,
+    "avgDist": 18.3,
+    "avgDAy": 17.2,
+    "avgDLx": -3.1
+   },
+   {
+    "from": "Nakao",
+    "to": "Kamogawa",
+    "n": 3,
+    "avgDist": 10.8,
+    "avgDAy": 5.9,
+    "avgDLx": 9
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Kiryu",
+    "n": 3,
+    "avgDist": 27,
+    "avgDAy": 10.3,
+    "avgDLx": -24.5
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Nagao",
+    "n": 3,
+    "avgDist": 11.2,
+    "avgDAy": -2.7,
+    "avgDLx": 8.8
+   },
+   {
+    "from": "Hamada",
+    "to": "Tsutsui",
+    "n": 3,
+    "avgDist": 17.6,
+    "avgDAy": -17.3,
+    "avgDLx": -2.7
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Tsutsui",
+    "n": 3,
+    "avgDist": 10.8,
+    "avgDAy": -8.8,
+    "avgDLx": 4.3
+   },
+   {
+    "from": "Barreiros",
+    "to": "Iwasaki",
+    "n": 2,
+    "avgDist": 30.1,
+    "avgDAy": -18.6,
+    "avgDLx": -23.3
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Shinbori",
+    "n": 2,
+    "avgDist": 7.7,
+    "avgDAy": 7.5,
+    "avgDLx": 0.1
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Iwasaki",
+    "n": 2,
+    "avgDist": 17.3,
+    "avgDAy": -17,
+    "avgDLx": -2.8
+   },
+   {
+    "from": "Nakao",
+    "to": "Kitahara",
+    "n": 2,
+    "avgDist": 9.4,
+    "avgDAy": 6.6,
+    "avgDLx": 6.6
+   },
+   {
+    "from": "Otake",
+    "to": "Nakao",
+    "n": 2,
+    "avgDist": 7.2,
+    "avgDAy": -6.6,
+    "avgDLx": -1.4
+   },
+   {
+    "from": "Nakao",
+    "to": "Nagao",
+    "n": 2,
+    "avgDist": 16.3,
+    "avgDAy": -2.6,
+    "avgDLx": 13.3
+   },
+   {
+    "from": "Nagao",
+    "to": "Ohashi",
+    "n": 2,
+    "avgDist": 12.4,
+    "avgDAy": -10.3,
+    "avgDLx": -6.6
+   },
+   {
+    "from": "Tsutsui",
+    "to": "Tomoe",
+    "n": 2,
+    "avgDist": 45.3,
+    "avgDAy": 26.1,
+    "avgDLx": -35.8
+   },
+   {
+    "from": "Hamada",
+    "to": "Ohashi",
+    "n": 2,
+    "avgDist": 14.1,
+    "avgDAy": -11.6,
+    "avgDLx": 8
+   },
+   {
+    "from": "Ohashi",
+    "to": "Nagao",
+    "n": 2,
+    "avgDist": 27.7,
+    "avgDAy": 5.1,
+    "avgDLx": 26.4
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Nagao",
+    "n": 2,
+    "avgDist": 21.5,
+    "avgDAy": 5.4,
+    "avgDLx": 17
+   },
+   {
+    "from": "Kiryu",
+    "to": "Ohashi",
+    "n": 2,
+    "avgDist": 17.4,
+    "avgDAy": -11.4,
+    "avgDLx": 13.1
+   },
+   {
+    "from": "Ohashi",
+    "to": "Iwasaki",
+    "n": 2,
+    "avgDist": 22.2,
+    "avgDAy": -20.1,
+    "avgDLx": 9.1
+   },
+   {
+    "from": "Ohashi",
+    "to": "Tomoe",
+    "n": 2,
+    "avgDist": 28.9,
+    "avgDAy": 21.1,
+    "avgDLx": -19.8
+   },
+   {
+    "from": "Kiryu",
+    "to": "Hamada",
+    "n": 2,
+    "avgDist": 14.3,
+    "avgDAy": 12,
+    "avgDLx": -2.2
+   },
+   {
+    "from": "Viklund",
+    "to": "Nagao",
+    "n": 2,
+    "avgDist": 10,
+    "avgDAy": -8.2,
+    "avgDLx": 4.2
+   },
+   {
+    "from": "Hamada",
+    "to": "Kiryu",
+    "n": 2,
+    "avgDist": 25.8,
+    "avgDAy": 10.5,
+    "avgDLx": -18.5
+   },
+   {
+    "from": "Nagao",
+    "to": "Kamogawa",
+    "n": 2,
+    "avgDist": 12.4,
+    "avgDAy": 11.3,
+    "avgDLx": -4.4
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Tomoe",
+    "n": 2,
+    "avgDist": 10,
+    "avgDAy": 7.1,
+    "avgDLx": -7
+   },
+   {
+    "from": "Hamada",
+    "to": "Kamogawa",
+    "n": 2,
+    "avgDist": 17.2,
+    "avgDAy": -0.6,
+    "avgDLx": -17.1
+   },
+   {
+    "from": "Kiryu",
+    "to": "Tsutsui",
+    "n": 2,
+    "avgDist": 24.9,
+    "avgDAy": -3.1,
+    "avgDLx": 22.4
+   },
+   {
+    "from": "Nagao",
+    "to": "Otake",
+    "n": 2,
+    "avgDist": 20.9,
+    "avgDAy": 20,
+    "avgDLx": -3.4
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Tomoe",
+    "n": 1,
+    "avgDist": 48.9,
+    "avgDAy": 44.7,
+    "avgDLx": -19.8
+   },
+   {
+    "from": "Shinbori",
+    "to": "Viklund",
+    "n": 1,
+    "avgDist": 36.4,
+    "avgDAy": 22.4,
+    "avgDLx": -28.7
+   },
+   {
+    "from": "Shinbori",
+    "to": "Nakao",
+    "n": 1,
+    "avgDist": 15,
+    "avgDAy": -0.7,
+    "avgDLx": -15
+   },
+   {
+    "from": "Shinbori",
+    "to": "Tsutsui",
+    "n": 1,
+    "avgDist": 15.2,
+    "avgDAy": -12.5,
+    "avgDLx": -8.6
+   },
+   {
+    "from": "Sokolowska",
+    "to": "Shinbori",
+    "n": 1,
+    "avgDist": 21,
+    "avgDAy": 14.1,
+    "avgDLx": 15.6
+   },
+   {
+    "from": "Kiryu",
+    "to": "Viklund",
+    "n": 1,
+    "avgDist": 10.6,
+    "avgDAy": 2.7,
+    "avgDLx": 10.2
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Viklund",
+    "n": 1,
+    "avgDist": 51.5,
+    "avgDAy": 46.8,
+    "avgDLx": 21.6
+   },
+   {
+    "from": "Tomoe",
+    "to": "Tsutsui",
+    "n": 1,
+    "avgDist": 23.1,
+    "avgDAy": -4.1,
+    "avgDLx": -22.7
+   },
+   {
+    "from": "Viklund",
+    "to": "Iwasaki",
+    "n": 1,
+    "avgDist": 33,
+    "avgDAy": -29.7,
+    "avgDLx": -14.3
+   },
+   {
+    "from": "Nakao",
+    "to": "Shinbori",
+    "n": 1,
+    "avgDist": 13.3,
+    "avgDAy": 11.9,
+    "avgDLx": 6
+   },
+   {
+    "from": "Shinbori",
+    "to": "Hamada",
+    "n": 1,
+    "avgDist": 25.9,
+    "avgDAy": 19.5,
+    "avgDLx": -17.1
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Shinbori",
+    "n": 1,
+    "avgDist": 39.2,
+    "avgDAy": 34.4,
+    "avgDLx": 18.8
+   },
+   {
+    "from": "Shinbori",
+    "to": "Otake",
+    "n": 1,
+    "avgDist": 10.3,
+    "avgDAy": 6,
+    "avgDLx": -8.4
+   },
+   {
+    "from": "Sasai",
+    "to": "Shinbori",
+    "n": 1,
+    "avgDist": 63.5,
+    "avgDAy": 37.9,
+    "avgDLx": 51
+   },
+   {
+    "from": "Shinbori",
+    "to": "Nagao",
+    "n": 1,
+    "avgDist": 8.7,
+    "avgDAy": 8.2,
+    "avgDLx": -2.9
+   },
+   {
+    "from": "Shimabukuro",
+    "to": "Ikeda",
+    "n": 1,
+    "avgDist": 12.3,
+    "avgDAy": -5.9,
+    "avgDLx": 10.8
+   },
+   {
+    "from": "Hamada",
+    "to": "Sokolowska",
+    "n": 1,
+    "avgDist": 23.9,
+    "avgDAy": -16.1,
+    "avgDLx": 17.6
+   },
+   {
+    "from": "Ikeda",
+    "to": "Sasai",
+    "n": 1,
+    "avgDist": 33.5,
+    "avgDAy": 32.6,
+    "avgDLx": -7.6
+   },
+   {
+    "from": "Ikeda",
+    "to": "Barreiros",
+    "n": 1,
+    "avgDist": 12.1,
+    "avgDAy": 5.3,
+    "avgDLx": 10.9
+   },
+   {
+    "from": "Ikeda",
+    "to": "Ohashi",
+    "n": 1,
+    "avgDist": 18.4,
+    "avgDAy": 16.2,
+    "avgDLx": 8.7
+   },
+   {
+    "from": "Ikeda",
+    "to": "Nakao",
+    "n": 1,
+    "avgDist": 14.5,
+    "avgDAy": 10.1,
+    "avgDLx": -10.4
+   },
+   {
+    "from": "Tomoe",
+    "to": "Nagao",
+    "n": 1,
+    "avgDist": 44.8,
+    "avgDAy": -14.2,
+    "avgDLx": 42.5
+   },
+   {
+    "from": "Nakao",
+    "to": "Ikeda",
+    "n": 1,
+    "avgDist": 19.2,
+    "avgDAy": -18.3,
+    "avgDLx": -5.8
+   },
+   {
+    "from": "Ikeda",
+    "to": "Shimabukuro",
+    "n": 1,
+    "avgDist": 24.5,
+    "avgDAy": 17,
+    "avgDLx": -17.7
+   },
+   {
+    "from": "Sasai",
+    "to": "Iwasaki",
+    "n": 1,
+    "avgDist": 20.9,
+    "avgDAy": -11.5,
+    "avgDLx": 17.5
+   },
+   {
+    "from": "Ohashi",
+    "to": "Hamada",
+    "n": 1,
+    "avgDist": 17.7,
+    "avgDAy": 14.2,
+    "avgDLx": -10.5
+   },
+   {
+    "from": "Hazekawa",
+    "to": "Ohashi",
+    "n": 1,
+    "avgDist": 0.6,
+    "avgDAy": 0.4,
+    "avgDLx": -0.5
+   },
+   {
+    "from": "Nakao",
+    "to": "Viklund",
+    "n": 1,
+    "avgDist": 10.3,
+    "avgDAy": 7.5,
+    "avgDLx": 7.1
+   },
+   {
+    "from": "Otake",
+    "to": "Kiryu",
+    "n": 1,
+    "avgDist": 18.7,
+    "avgDAy": 7,
+    "avgDLx": -17.3
+   },
+   {
+    "from": "Nagao",
+    "to": "Iwasaki",
+    "n": 1,
+    "avgDist": 20,
+    "avgDAy": -15.1,
+    "avgDLx": -13.1
+   },
+   {
+    "from": "Sasai",
+    "to": "Ohashi",
+    "n": 1,
+    "avgDist": 12.6,
+    "avgDAy": -12.4,
+    "avgDLx": -2.3
+   },
+   {
+    "from": "Viklund",
+    "to": "Ohashi",
+    "n": 1,
+    "avgDist": 15.3,
+    "avgDAy": -13.3,
+    "avgDLx": -7.6
+   },
+   {
+    "from": "Tomoe",
+    "to": "Ohashi",
+    "n": 1,
+    "avgDist": 6.3,
+    "avgDAy": -5.9,
+    "avgDLx": -2.2
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Kitahara",
+    "n": 1,
+    "avgDist": 10.7,
+    "avgDAy": -7.1,
+    "avgDLx": 8
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Otake",
+    "n": 1,
+    "avgDist": 10.1,
+    "avgDAy": 9.4,
+    "avgDLx": -3.7
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Barreiros",
+    "n": 1,
+    "avgDist": 12.4,
+    "avgDAy": -9.2,
+    "avgDLx": -8.3
+   },
+   {
+    "from": "Otake",
+    "to": "Kamogawa",
+    "n": 1,
+    "avgDist": 11.8,
+    "avgDAy": -5.7,
+    "avgDLx": 10.3
+   },
+   {
+    "from": "Kiryu",
+    "to": "Barreiros",
+    "n": 1,
+    "avgDist": 14.7,
+    "avgDAy": 14.6,
+    "avgDLx": 1.7
+   },
+   {
+    "from": "Barreiros",
+    "to": "Kiryu",
+    "n": 1,
+    "avgDist": 11.1,
+    "avgDAy": -7,
+    "avgDLx": -8.6
+   },
+   {
+    "from": "Sasai",
+    "to": "Kamogawa",
+    "n": 1,
+    "avgDist": 38.2,
+    "avgDAy": 18.5,
+    "avgDLx": 33.4
+   },
+   {
+    "from": "Barreiros",
+    "to": "Nagao",
+    "n": 1,
+    "avgDist": 10,
+    "avgDAy": -7.2,
+    "avgDLx": 7
+   },
+   {
+    "from": "Iwasaki",
+    "to": "Nakao",
+    "n": 1,
+    "avgDist": 11.8,
+    "avgDAy": 3.3,
+    "avgDLx": 11.3
+   },
+   {
+    "from": "Kamogawa",
+    "to": "Sokolowska",
+    "n": 1,
+    "avgDist": 20.4,
+    "avgDAy": -14.1,
+    "avgDLx": -14.8
+   },
+   {
+    "from": "Otake",
+    "to": "Nagao",
+    "n": 1,
+    "avgDist": 15.9,
+    "avgDAy": 13.5,
+    "avgDLx": 8.4
+   }
+  ],
+  "touch": {
+   "Sasai": 539,
+   "Hazekawa": 594,
+   "Otake": 264,
+   "Viklund": 399,
+   "Iwasaki": 142,
+   "Tsutsui": 516,
+   "Kitahara": 567,
+   "Sokolowska": 497,
+   "Shimabukuro": 622,
+   "Tomoe": 472,
+   "Barreiros": 544,
+   "Nakao": 194,
+   "Shinbori": 37,
+   "Kiryu": 145,
+   "Nagao": 90,
+   "Ohashi": 135,
+   "Hamada": 249,
+   "Ikeda": 28,
+   "Kamogawa": 48
+  },
+  "transitionZones": {
+   "自陣から": 959,
+   "中盤から": 1403,
+   "敵陣から": 679
+  },
+  "transitionDirection": {
+   "横/維持": 930,
+   "前進(5m超)": 1386,
+   "後退(5m超)": 725
+  },
+  "spells": {
+   "n": 770,
+   "reachedHalfway": 658,
+   "reachedFinalThird": 541,
+   "reachedBox": 401,
+   "withShot": 25,
+   "xg": 4.13,
+   "lostOwnThird": 5,
+   "lostMidThird": 68,
+   "lostFinalThird": 189
+  },
+  "buildup": {
+   "n": 346,
+   "reachedHalfway": 242,
+   "reachedFinalThird": 176,
+   "reachedBox": 108,
+   "withShot": 8,
+   "xg": 1.35,
+   "lostOwnThird": 4,
+   "lostMidThird": 50,
+   "lostFinalThird": 67,
+   "halfwayChannel": {
+    "中央": 51,
+    "左": 96,
+    "右": 95
+   },
+   "finalThirdChannel": {
+    "左": 67,
+    "右": 85,
+    "中央": 24
+   },
+   "firstHolder": {
+    "Sasai": 15,
+    "Iwasaki": 82,
+    "Tsutsui": 26,
+    "Sokolowska": 28,
+    "Shimabukuro": 49,
+    "Barreiros": 17,
+    "Hazekawa": 12,
+    "Kitahara": 39,
+    "Shinbori": 4,
+    "Viklund": 8,
+    "Nakao": 2,
+    "Otake": 7,
+    "Tomoe": 10,
+    "Kiryu": 3,
+    "Ikeda": 18,
+    "Hamada": 6,
+    "Ohashi": 9,
+    "Nagao": 5,
+    "Kamogawa": 1
+   },
+   "unitPaths": [
+    [
+     "GK",
+     41
+    ],
+    [
+     "DF",
+     25
+    ],
+    [
+     "DF>前線",
+     17
+    ],
+    [
+     "DF>DM/CM>前線",
+     15
+    ],
+    [
+     "GK>DF>前線",
+     14
+    ],
+    [
+     "前線",
+     13
+    ],
+    [
+     "DM/CM>前線",
+     11
+    ],
+    [
+     "DM/CM",
+     7
+    ],
+    [
+     "DF>DM/CM",
+     6
+    ],
+    [
+     "DF>前線>DM/CM",
+     6
+    ],
+    [
+     "DF>GK>DF>前線",
+     4
+    ],
+    [
+     "GK>DM/CM",
+     4
+    ],
+    [
+     "DF>GK",
+     4
+    ],
+    [
+     "GK>DF>前線>DM/CM",
+     4
+    ],
+    [
+     "DF>DM/CM>DF",
+     4
+    ]
+   ],
+   "gkStart": {
+    "n": 100,
+    "reachedHalfway": 62,
+    "reachedFinalThird": 40,
+    "reachedBox": 23,
+    "withShot": 1,
+    "xg": 0.3,
+    "lostOwnThird": 1,
+    "lostMidThird": 15,
+    "lostFinalThird": 16,
+    "nextHolder": {
+     "Tsutsui": 16,
+     "Sokolowska": 14,
+     "Kitahara": 11,
+     "Sasai": 2,
+     "Tomoe": 1,
+     "Otake": 1,
+     "Hazekawa": 2,
+     "Barreiros": 4,
+     "Nakao": 2,
+     "Shimabukuro": 2,
+     "Ohashi": 4
+    }
+   },
+   "gkDistribution": {
+    "n": 113,
+    "to": {
+     "Tsutsui": 35,
+     "Sokolowska": 31,
+     "Barreiros": 4,
+     "Shimabukuro": 7,
+     "Otake": 4,
+     "Sasai": 4,
+     "Tomoe": 1,
+     "Hazekawa": 5,
+     "Kitahara": 12,
+     "Ohashi": 6,
+     "Viklund": 1,
+     "Shinbori": 1,
+     "Nakao": 2
+    },
+    "avgDist": 22.4,
+    "longOver40m": 14
+   },
+   "successfulExamples": [
+    {
+     "match": "2029-09-26",
+     "period": 1,
+     "startAy": -26.9,
+     "maxAy": 47.7,
+     "holders": [
+      "Tomoe",
+      "Barreiros",
+      "Hazekawa"
+     ],
+     "xg": 0.56,
+     "shots": 1
+    },
+    {
+     "match": "2029-08-26",
+     "period": 2,
+     "startAy": -53.1,
+     "maxAy": 48.7,
+     "holders": [
+      "Iwasaki",
+      "Tsutsui",
+      "Kitahara",
+      "Viklund",
+      "Barreiros",
+      "Hazekawa",
+      "Barreiros",
+      "Sasai"
+     ],
+     "xg": 0.3,
+     "shots": 1
+    },
+    {
+     "match": "2029-09-01",
+     "period": 2,
+     "startAy": -37.6,
+     "maxAy": 49.3,
+     "holders": [
+      "Otake",
+      "Tomoe",
+      "Shimabukuro",
+      "Barreiros",
+      "Sasai",
+      "Tomoe"
+     ],
+     "xg": 0.12,
+     "shots": 1
+    },
+    {
+     "match": "2029-10-07",
+     "period": 1,
+     "startAy": -21.6,
+     "maxAy": 51.7,
+     "holders": [
+      "Barreiros",
+      "Hazekawa",
+      "Viklund",
+      "Kitahara",
+      "Otake"
+     ],
+     "xg": 0.11,
+     "shots": 1
+    },
+    {
+     "match": "2029-09-16",
+     "period": 1,
+     "startAy": -35.6,
+     "maxAy": 52.9,
+     "holders": [
+      "Sokolowska",
+      "Ikeda",
+      "Tsutsui",
+      "Viklund",
+      "Kitahara",
+      "Viklund",
+      "Hazekawa",
+      "Sasai"
+     ],
+     "xg": 0.09,
+     "shots": 1
+    },
+    {
+     "match": "2029-08-26",
+     "period": 1,
+     "startAy": -22.1,
+     "maxAy": 53,
+     "holders": [
+      "Hazekawa",
+      "Barreiros",
+      "Otake",
+      "Viklund",
+      "Kitahara",
+      "Barreiros",
+      "Kitahara",
+      "Barreiros",
+      "Hazekawa",
+      "Barreiros",
+      "Kitahara",
+      "Viklund",
+      "Sasai"
+     ],
+     "xg": 0.08,
+     "shots": 1
+    },
+    {
+     "match": "2029-09-26",
+     "period": 2,
+     "startAy": -41.6,
+     "maxAy": 51,
+     "holders": [
+      "Sokolowska",
+      "Iwasaki",
+      "Shimabukuro",
+      "Hamada",
+      "Nakao",
+      "Shimabukuro",
+      "Hamada",
+      "Sasai",
+      "Hazekawa"
+     ],
+     "xg": 0.05,
+     "shots": 1
+    },
+    {
+     "match": "2029-09-01",
+     "period": 2,
+     "startAy": -32.6,
+     "maxAy": 52,
+     "holders": [
+      "Shimabukuro",
+      "Sokolowska",
+      "Tsutsui",
+      "Hazekawa",
+      "Viklund",
+      "Tomoe"
+     ],
+     "xg": 0.04,
+     "shots": 1
+    }
+   ],
+   "failedExamples": [
+    {
+     "match": "2029-09-01",
+     "period": 1,
+     "startAy": -32.9,
+     "maxAy": -19.8,
+     "endAy": -19,
+     "holders": [
+      "Barreiros"
+     ]
+    },
+    {
+     "match": "2029-09-16",
+     "period": 1,
+     "startAy": -50.2,
+     "maxAy": -30.6,
+     "endAy": -30.5,
+     "holders": [
+      "Ikeda"
+     ]
+    },
+    {
+     "match": "2029-10-07",
+     "period": 1,
+     "startAy": -21.6,
+     "maxAy": -21.6,
+     "endAy": -19.6,
+     "holders": [
+      "Shimabukuro"
+     ]
+    },
+    {
+     "match": "2029-10-07",
+     "period": 1,
+     "startAy": -47.9,
+     "maxAy": -38.9,
+     "endAy": -36.5,
+     "holders": [
+      "Shimabukuro"
+     ]
+    }
+   ]
+  }
+ }
+}

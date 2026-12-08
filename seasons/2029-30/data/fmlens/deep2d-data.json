@@ -1,0 +1,842 @@
+{
+ "note": "bandは試合進行6分割の近似。A=低く深い供給(maxZ<0.6m,ay>ゴール35m以内)、C=エリア内味方2人以下、B-high=maxZ>1.8mかつ味方3人以上、B-low=それ以外。CKはコーナー近傍除外分。",
+ "matches": [
+  {
+   "date": "2029-08-26",
+   "home": "Nojima Stella Sagamihara",
+   "away": "AC Nagano Parceiro",
+   "score": "3-0",
+   "crosses": 21,
+   "pockets": 0,
+   "condSeries": {
+    "Barreiros": [
+     99,
+     91,
+     84,
+     82,
+     76,
+     null
+    ],
+    "Hazekawa": [
+     100,
+     92,
+     85,
+     83,
+     77,
+     71
+    ],
+    "Sasai": [
+     100,
+     93,
+     86,
+     86,
+     80,
+     74
+    ],
+    "Kitahara": [
+     98,
+     92,
+     85,
+     84,
+     78,
+     null
+    ],
+    "Otake": [
+     100,
+     93,
+     87,
+     86,
+     80,
+     null
+    ]
+   }
+  },
+  {
+   "date": "2029-09-01",
+   "home": "Albirex Niigata",
+   "away": "Nojima Stella Sagamihara",
+   "score": "0-2",
+   "crosses": 26,
+   "pockets": 1,
+   "condSeries": {
+    "Barreiros": [
+     96,
+     90,
+     83,
+     81,
+     76,
+     70
+    ],
+    "Hazekawa": [
+     95,
+     89,
+     82,
+     81,
+     null,
+     null
+    ],
+    "Sasai": [
+     96,
+     90,
+     84,
+     85,
+     79,
+     75
+    ],
+    "Kitahara": [
+     96,
+     91,
+     85,
+     85,
+     79,
+     74
+    ],
+    "Otake": [
+     96,
+     91,
+     86,
+     85,
+     79,
+     73
+    ]
+   }
+  },
+  {
+   "date": "2029-09-16",
+   "home": "Nojima Stella Sagamihara",
+   "away": "Nippon TV Tokyo Beleza",
+   "score": "0-0",
+   "crosses": 30,
+   "pockets": 0,
+   "condSeries": {
+    "Barreiros": [
+     96,
+     91,
+     85,
+     84,
+     78,
+     73
+    ],
+    "Hazekawa": [
+     94,
+     88,
+     82,
+     79,
+     null,
+     null
+    ],
+    "Sasai": [
+     96,
+     91,
+     85,
+     84,
+     79,
+     73
+    ],
+    "Kitahara": [
+     93,
+     88,
+     78,
+     78,
+     null,
+     null
+    ],
+    "Otake": [
+     97,
+     91,
+     86,
+     85,
+     79,
+     74
+    ]
+   }
+  },
+  {
+   "date": "2029-09-26",
+   "home": "Cerezo Osaka Yanmar",
+   "away": "Nojima Stella Sagamihara",
+   "score": "1-4",
+   "crosses": 24,
+   "pockets": 1,
+   "condSeries": {
+    "Barreiros": [
+     95,
+     87,
+     80,
+     null,
+     null,
+     null
+    ],
+    "Hazekawa": [
+     94,
+     88,
+     82,
+     81,
+     76,
+     70
+    ],
+    "Sasai": [
+     93,
+     86,
+     81,
+     80,
+     74,
+     66
+    ],
+    "Kitahara": [
+     94,
+     87,
+     81,
+     80,
+     75,
+     null
+    ],
+    "Otake": [
+     94,
+     87,
+     82,
+     81,
+     76,
+     70
+    ]
+   }
+  },
+  {
+   "date": "2029-10-07",
+   "home": "Nojima Stella Sagamihara",
+   "away": "Chifure AS Elfen Saitama",
+   "score": "1-0",
+   "crosses": 48,
+   "pockets": 0,
+   "condSeries": {
+    "Barreiros": [
+     97,
+     90,
+     84,
+     84,
+     78,
+     70
+    ],
+    "Hazekawa": [
+     97,
+     91,
+     84,
+     81,
+     null,
+     null
+    ],
+    "Sasai": [
+     95,
+     88,
+     82,
+     82,
+     76,
+     null
+    ],
+    "Kitahara": [
+     96,
+     90,
+     84,
+     84,
+     79,
+     73
+    ],
+    "Otake": [
+     96,
+     89,
+     84,
+     83,
+     76,
+     71
+    ]
+   }
+  },
+  {
+   "date": "2029-10-13",
+   "home": "Nojima Stella Sagamihara",
+   "away": "JEF United Chiba",
+   "score": "1-1",
+   "crosses": 30,
+   "pockets": 0,
+   "condSeries": {
+    "Barreiros": [
+     95,
+     90,
+     85,
+     84,
+     78,
+     71
+    ],
+    "Hazekawa": [
+     93,
+     87,
+     81,
+     80,
+     74,
+     null
+    ],
+    "Sasai": [
+     96,
+     91,
+     85,
+     84,
+     79,
+     73
+    ],
+    "Kitahara": [
+     96,
+     91,
+     86,
+     86,
+     81,
+     75
+    ],
+    "Otake": [
+     96,
+     90,
+     84,
+     82,
+     76,
+     null
+    ]
+   }
+  },
+  {
+   "date": "2029-10-20",
+   "home": "日テレ・東京ヴェルディベレーザ",
+   "away": "ノジマステラ神奈川相模原",
+   "score": "3-1",
+   "crosses": 18,
+   "pockets": 0,
+   "condSeries": {
+    "Barreiros": [
+     97,
+     90,
+     83,
+     82,
+     77,
+     null
+    ],
+    "Hazekawa": [
+     97,
+     90,
+     84,
+     83,
+     76,
+     null
+    ],
+    "Sasai": [
+     96,
+     89,
+     85,
+     84,
+     79,
+     73
+    ],
+    "Kitahara": [
+     97,
+     91,
+     86,
+     86,
+     81,
+     null
+    ],
+    "Otake": [
+     97,
+     92,
+     86,
+     86,
+     81,
+     74
+    ]
+   }
+  }
+ ],
+ "cross": {
+  "total": 197,
+  "open": 152,
+  "ck": 45,
+  "byCls": {
+   "B-high": {
+    "n": 88,
+    "completed": 14,
+    "compRate": 15.9,
+    "shotSoon": 8,
+    "xgSoon": 1.42,
+    "medZ": 4.08,
+    "medSpeed": 2.7,
+    "medNearest": 4.9,
+    "medMates": 4,
+    "medOpps": 8
+   },
+   "A": {
+    "n": 23,
+    "completed": 3,
+    "compRate": 13,
+    "shotSoon": 1,
+    "xgSoon": 0.28,
+    "medZ": 0.14,
+    "medSpeed": 1.4,
+    "medNearest": 2.8,
+    "medMates": 4,
+    "medOpps": 8
+   },
+   "C": {
+    "n": 18,
+    "completed": 2,
+    "compRate": 11.1,
+    "shotSoon": 1,
+    "xgSoon": 0.19,
+    "medZ": 2.41,
+    "medSpeed": 3.2,
+    "medNearest": 4.3,
+    "medMates": 2,
+    "medOpps": 5
+   },
+   "B-low": {
+    "n": 23,
+    "completed": 7,
+    "compRate": 30.4,
+    "shotSoon": 6,
+    "xgSoon": 1.94,
+    "medZ": 0.87,
+    "medSpeed": 1.4,
+    "medNearest": 3.2,
+    "medMates": 4,
+    "medOpps": 8
+   }
+  },
+  "byPlayer": {
+   "Viklund": {
+    "n": 24,
+    "completed": 5,
+    "compRate": 20.8,
+    "shotSoon": 2,
+    "xgSoon": 0.85,
+    "medZ": 3.28,
+    "medSpeed": 3.1,
+    "medNearest": 5,
+    "medMates": 4,
+    "medOpps": 8,
+    "cls": {
+     "B-high": 15,
+     "A": 2,
+     "B-low": 4,
+     "C": 3
+    }
+   },
+   "Sasai": {
+    "n": 27,
+    "completed": 4,
+    "compRate": 14.8,
+    "shotSoon": 2,
+    "xgSoon": 0.23,
+    "medZ": 3.15,
+    "medSpeed": 1.3,
+    "medNearest": 3.8,
+    "medMates": 3,
+    "medOpps": 8,
+    "cls": {
+     "A": 2,
+     "B-high": 14,
+     "C": 3,
+     "B-low": 8
+    }
+   },
+   "Tomoe": {
+    "n": 39,
+    "completed": 6,
+    "compRate": 15.4,
+    "shotSoon": 2,
+    "xgSoon": 0.54,
+    "medZ": 3.36,
+    "medSpeed": 2,
+    "medNearest": 3.5,
+    "medMates": 4,
+    "medOpps": 7,
+    "cls": {
+     "B-high": 26,
+     "C": 7,
+     "A": 3,
+     "B-low": 3
+    }
+   },
+   "Kitahara": {
+    "n": 13,
+    "completed": 2,
+    "compRate": 15.4,
+    "shotSoon": 3,
+    "xgSoon": 0.37,
+    "medZ": 2.34,
+    "medSpeed": 2,
+    "medNearest": 2.7,
+    "medMates": 5,
+    "medOpps": 9,
+    "cls": {
+     "A": 4,
+     "B-high": 6,
+     "B-low": 2,
+     "C": 1
+    }
+   },
+   "Kiryu": {
+    "n": 12,
+    "completed": 2,
+    "compRate": 16.7,
+    "shotSoon": 2,
+    "xgSoon": 0.83,
+    "medZ": 2.4,
+    "medSpeed": 2.6,
+    "medNearest": 3,
+    "medMates": 4,
+    "medOpps": 8,
+    "cls": {
+     "B-high": 7,
+     "B-low": 1,
+     "A": 4
+    }
+   },
+   "Hamada": {
+    "n": 21,
+    "completed": 4,
+    "compRate": 19,
+    "shotSoon": 3,
+    "xgSoon": 0.91,
+    "medZ": 3.33,
+    "medSpeed": 1.5,
+    "medNearest": 5,
+    "medMates": 4,
+    "medOpps": 8,
+    "cls": {
+     "A": 4,
+     "B-high": 11,
+     "C": 3,
+     "B-low": 3
+    }
+   }
+  },
+  "bySide": {
+   "左": {
+    "n": 44,
+    "completed": 8,
+    "compRate": 18.2,
+    "shotSoon": 6,
+    "xgSoon": 1.36,
+    "medZ": 2.8,
+    "medSpeed": 2.8,
+    "medNearest": 3.9,
+    "medMates": 4,
+    "medOpps": 8,
+    "cls": {
+     "B-high": 24,
+     "A": 10,
+     "B-low": 6,
+     "C": 4
+    }
+   },
+   "右": {
+    "n": 108,
+    "completed": 18,
+    "compRate": 16.7,
+    "shotSoon": 10,
+    "xgSoon": 2.47,
+    "medZ": 3.33,
+    "medSpeed": 1.9,
+    "medNearest": 4,
+    "medMates": 4,
+    "medOpps": 8,
+    "cls": {
+     "A": 13,
+     "B-high": 64,
+     "C": 14,
+     "B-low": 17
+    }
+   }
+  },
+  "byBand": {
+   "0": {
+    "n": 33,
+    "completed": 4,
+    "compRate": 12.1,
+    "shotSoon": 1,
+    "xgSoon": 0.17,
+    "medZ": 3.28,
+    "medSpeed": 1.6,
+    "medNearest": 3.8,
+    "medMates": 4,
+    "medOpps": 7
+   },
+   "1": {
+    "n": 22,
+    "completed": 0,
+    "compRate": 0,
+    "shotSoon": 0,
+    "xgSoon": 0,
+    "medZ": 3.76,
+    "medSpeed": 2,
+    "medNearest": 3.9,
+    "medMates": 4,
+    "medOpps": 8
+   },
+   "2": {
+    "n": 21,
+    "completed": 5,
+    "compRate": 23.8,
+    "shotSoon": 3,
+    "xgSoon": 0.48,
+    "medZ": 4.08,
+    "medSpeed": 2.7,
+    "medNearest": 3.5,
+    "medMates": 5,
+    "medOpps": 8
+   },
+   "3": {
+    "n": 22,
+    "completed": 7,
+    "compRate": 31.8,
+    "shotSoon": 6,
+    "xgSoon": 1.35,
+    "medZ": 3.09,
+    "medSpeed": 3,
+    "medNearest": 4.9,
+    "medMates": 4,
+    "medOpps": 8
+   },
+   "4": {
+    "n": 23,
+    "completed": 2,
+    "compRate": 8.7,
+    "shotSoon": 1,
+    "xgSoon": 0.47,
+    "medZ": 1.72,
+    "medSpeed": 1.5,
+    "medNearest": 3.8,
+    "medMates": 3,
+    "medOpps": 8
+   },
+   "5": {
+    "n": 31,
+    "completed": 8,
+    "compRate": 25.8,
+    "shotSoon": 5,
+    "xgSoon": 1.36,
+    "medZ": 2.43,
+    "medSpeed": 1.7,
+    "medNearest": 4.3,
+    "medMates": 4,
+    "medOpps": 7
+   }
+  },
+  "speedSplit": {
+   "running": {
+    "n": 64,
+    "completed": 13,
+    "compRate": 20.3,
+    "shotSoon": 9,
+    "xgSoon": 1.93,
+    "medZ": 3.39,
+    "medSpeed": 5.1,
+    "medNearest": 5.5,
+    "medMates": 4,
+    "medOpps": 8
+   },
+   "slow": {
+    "n": 88,
+    "completed": 13,
+    "compRate": 14.8,
+    "shotSoon": 7,
+    "xgSoon": 1.9,
+    "medZ": 2.92,
+    "medSpeed": 0.4,
+    "medNearest": 3.7,
+    "medMates": 4,
+    "medOpps": 8
+   }
+  },
+  "pressureSplit": {
+   "close": {
+    "n": 49,
+    "completed": 9,
+    "compRate": 18.4,
+    "shotSoon": 6,
+    "xgSoon": 1.46,
+    "medZ": 1.72,
+    "medSpeed": 1.6,
+    "medNearest": 2.2,
+    "medMates": 4,
+    "medOpps": 8
+   },
+   "free": {
+    "n": 103,
+    "completed": 17,
+    "compRate": 16.5,
+    "shotSoon": 10,
+    "xgSoon": 2.37,
+    "medZ": 3.33,
+    "medSpeed": 2.8,
+    "medNearest": 5.9,
+    "medMates": 4,
+    "medOpps": 8
+   }
+  },
+  "densitySplit": {
+   "dense": {
+    "n": 90,
+    "completed": 15,
+    "compRate": 16.7,
+    "shotSoon": 13,
+    "xgSoon": 3.2,
+    "medZ": 3.39,
+    "medSpeed": 2.6,
+    "medNearest": 3.9,
+    "medMates": 4,
+    "medOpps": 9
+   },
+   "sparse": {
+    "n": 62,
+    "completed": 11,
+    "compRate": 17.7,
+    "shotSoon": 3,
+    "xgSoon": 0.63,
+    "medZ": 2.76,
+    "medSpeed": 1.7,
+    "medNearest": 4,
+    "medMates": 3,
+    "medOpps": 7
+   }
+  }
+ },
+ "pocket": {
+  "episodes": 2,
+  "list": [
+   {
+    "match": "2029-09-01",
+    "period": 1,
+    "startTick": 6315,
+    "frames": 7,
+    "maxAy": 32.4,
+    "maxGap": 18.5,
+    "endTick": 6321
+   },
+   {
+    "match": "2029-09-26",
+    "period": 2,
+    "startTick": 15792,
+    "frames": 5,
+    "maxAy": 27.1,
+    "maxGap": 13.4,
+    "endTick": 15796
+   }
+  ],
+  "sasaiReceives": 293,
+  "deepReceives": 156,
+  "aheadOfOtake": 10,
+  "deepOutcomes": {
+   "shot": 7,
+   "keyPass": 6,
+   "cross": 17
+  },
+  "aheadOutcomes": {
+   "shot": 1,
+   "keyPass": 0,
+   "cross": 3
+  },
+  "receiveFrom": {
+   "Tomoe": 67,
+   "Shimabukuro": 40,
+   "Barreiros": 32,
+   "Hazekawa": 27,
+   "Sokolowska": 26,
+   "Hamada": 19,
+   "Kiryu": 16,
+   "Otake": 14,
+   "Nakao": 13,
+   "Viklund": 10,
+   "Tsutsui": 9,
+   "Kitahara": 8,
+   "Ohashi": 8,
+   "Iwasaki": 3,
+   "Ikeda": 1
+  }
+ },
+ "midfield": [
+  {
+   "band": 0,
+   "bh": 11.45,
+   "bs": 15.02,
+   "hs": 15.64,
+   "area": 63.68,
+   "cond": {
+    "Barreiros": 93.2,
+    "Hazekawa": 92.48,
+    "Sasai": 92.9,
+    "Kitahara": 93.07
+   }
+  },
+  {
+   "band": 1,
+   "bh": 11.97,
+   "bs": 14.85,
+   "hs": 14.97,
+   "area": 64.06,
+   "cond": {
+    "Barreiros": 86.77,
+    "Hazekawa": 86.11,
+    "Sasai": 87,
+    "Kitahara": 86.72
+   }
+  },
+  {
+   "band": 2,
+   "bh": 12.22,
+   "bs": 14.77,
+   "hs": 14.94,
+   "area": 68.15,
+   "cond": {
+    "Barreiros": 80.89,
+    "Hazekawa": 80.16,
+    "Sasai": 81.84,
+    "Kitahara": 81.67
+   }
+  },
+  {
+   "band": 3,
+   "bh": 13.14,
+   "bs": 17.06,
+   "hs": 15.36,
+   "area": 77.21,
+   "cond": {
+    "Barreiros": 79.81,
+    "Hazekawa": 78.1,
+    "Sasai": 80.57,
+    "Kitahara": 80.59
+   }
+  },
+  {
+   "band": 4,
+   "bh": 11.72,
+   "bs": 14.03,
+   "hs": 14.63,
+   "area": 61.78,
+   "cond": {
+    "Barreiros": 74.59,
+    "Hazekawa": 73.81,
+    "Sasai": 75.29,
+    "Kitahara": 76.48
+   }
+  },
+  {
+   "band": 5,
+   "bh": null,
+   "bs": 14.78,
+   "hs": 14.95,
+   "area": null,
+   "cond": {
+    "Barreiros": 68.68,
+    "Hazekawa": 67.49,
+    "Sasai": 69.82,
+    "Kitahara": 73.35
+   }
+  }
+ ]
+}
