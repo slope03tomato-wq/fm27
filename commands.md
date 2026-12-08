@@ -133,3 +133,9 @@ Stop-Service tvnserver
 
 ### 認証なし設定（Tailscale内限定）
 TightVNC Serverの設定で、Primary passwordを空にし、認証なしを許可する。接続元はClaudeのTailscale IPだけに制限し、セッション時だけ起動する。
+
+### VNC認証を無効化（管理者PowerShell）
+```powershell
+Set-ItemProperty -Path "HKLM:\SOFTWARE\TightVNC\Server" -Name UseVncAuthentication -Value 0
+Restart-Service tvnserver
+```
