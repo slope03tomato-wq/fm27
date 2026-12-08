@@ -22,3 +22,4 @@ WEリーグ12全チームの分析シート。各チームシートが元デー�
 ## テンプレート
 - [チームシート・テンプレート](templates/team-sheet-template.md)
 - [試合分析シート・テンプレート](templates/match-sheet-template.md)
+- [元データ](data/README.md)
