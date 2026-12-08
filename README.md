@@ -7,6 +7,7 @@
 - [チームシートテンプレート](common/templates/team-sheet-template.md)
 - [試合シートテンプレート](common/templates/match-sheet-template.md)
 - [PCコマンド](commands.md)
+- [AIキャリア環境設計](common/ai-manager-career.md)
 
 ## 2029-30シーズン
 - [シーズン概要](seasons/2029-30/README.md)
