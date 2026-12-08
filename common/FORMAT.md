@@ -16,6 +16,11 @@
 - 資料の二層: 台本（証拠・数値・留保・判定条件、正）と
 プレゼン（結論と図、送付用）。アニメーションは補足資料。
 - 戦術提案は助言であり、現状維持が既定。数試合の共有観察で判断。
+- 考察の順番は必須（2026-12-09ユーザー指示、正本は
+  football-analysis-perspectives.md 第6節）: 課題かもしれない→
+  2D場面ピックアップ→得点／失点へのつながり確認→解決のための
+  戦術設定案→統括が優先度の高い解決策のみピックアップ→
+  最後に試すのはユーザー。順番が分からなくなったらユーザーに聞く。
 - データ集約先は GitHub、バイナリはローカルが正でテキストをストック。
 - 手続き負担を減らす: 承認・確認は選択式で束ねる、提出は指示時。
 
@@ -37,10 +42,11 @@
 | 試合シート | [templates/match-sheet-template.md](templates/match-sheet-template.md) | 試合ごとの予測・検証・還元 | ノエル |
 | チームシート | [templates/team-sheet-template.md](templates/team-sheet-template.md) | 相手知識の蓄積（元データ） | ミエル／ノエル |
 | 試合ルーティン要約 | [match-routine-template.md](match-routine-template.md) | 試合前後の最小チェック | 統括 |
-| サッカー分析の観点 | [football-analysis-perspectives.md](football-analysis-perspectives.md) | 4局面＋セットプレー、データと映像、仮説と反証、クロス偏重回避、補強含意を定期更新する成果品 | ノエル／ルチル／ミエル、統括統合 |
+| サッカー分析の観点 | [football-analysis-perspectives.md](football-analysis-perspectives.md) | 4局面＋セットプレー、データと映像、仮説と反証、考察の順番、クロス偏重回避、補強含意を定期更新する成果品 | ノエル／ルチル／ミエル、統括統合 |
 | 小さな作業の手順書 | [small-tasks-procedures.md](small-tasks-procedures.md) | OneDrive取得→分類→保管→削除、fmlens保管、Otter確認、GitHubまとめプッシュ等を毎回同じ順番で効率良く行う | 統括（作業ごとに担当明示） |
 
 GitHubミラー対応: `files/FORMAT.md`→`common/FORMAT.md`、
+`files/football-analysis-perspectives.md`→`common/football-analysis-perspectives.md`、
 `files/small-tasks-procedures.md`→`common/small-tasks-procedures.md`、
 `files/overnight-routine.md`→`common/overnight-routine.md`、
 `files/ROUTINE.md`→`common/ROUTINE.md`、
