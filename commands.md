@@ -139,3 +139,9 @@ TightVNC Serverの設定で、Primary passwordを空にし、認証なしを許�
 Set-ItemProperty -Path "HKLM:\SOFTWARE\TightVNC\Server" -Name UseVncAuthentication -Value 0
 Restart-Service tvnserver
 ```
+
+### TightVNCをユーザーセッションで起動（管理者PowerShellでサービス停止後、通常PowerShell）
+```powershell
+Stop-Service tvnserver
+Start-Process "C:\Program Files\TightVNC\tvnserver.exe" -ArgumentList "-run"
+```
