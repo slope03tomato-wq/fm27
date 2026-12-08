@@ -173,3 +173,8 @@ Stop-Service tvnserver -ErrorAction SilentlyContinue
 Start-Process "C:\Program Files\uvnc bvba\UltraVNC\winvnc.exe"
 ```
 起動後、タスクトレイのUltraVNCアイコンから設定を開き、パスワードを設定する。
+
+### UltraVNCの場所を探す
+```powershell
+Get-ChildItem "C:\Program Files" -Recurse -Filter winvnc.exe -ErrorAction SilentlyContinue | Select-Object -ExpandProperty FullName
+```
