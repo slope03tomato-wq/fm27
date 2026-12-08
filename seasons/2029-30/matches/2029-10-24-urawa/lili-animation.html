@@ -92,7 +92,7 @@
   </div>
 
   <div class="stage">
-    <canvas id="pitch" width="1120" height="640" role="img"
+    <canvas id="pitch" width="1120" height="760" role="img"
       aria-label="模式図アニメーション。浦和の左サイド守備の身体の向きのねじれに対し、ノジマ右ワイドがファーサイドへの対角パス、またはゴールラインから深さ5メートル以内で幅14から22メートルの条件ゾーンへ到達してミドルボールのクロスを上げる二つの選択を示す。"></canvas>
   </div>
 
@@ -143,7 +143,7 @@
 
   <footer>
     ※ 本図は戦術理解のための模式図です。選手位置・移動軌跡・到達時刻は実測値ではなく、座標の捏造を避けるため相対的な配置のみを示しています。
-    条件ゾーンの「深さ5m以内・幅14–22m」は判定条件の表示であり、ピッチ図の縮尺は厳密な実測スケールではありません。<br>
+    ピッチは全面表示で105×68mの実寸比率（要素ストック files/assets/ の共通定義）です。条件ゾーンは定義どおり深さ5m以内×中央から幅14–22mの範囲（x 100–105m・y 48–56m）に描いています。<br>
     再生仕様：両チーム11人ずつ全選手を描き、全員が局面に応じて動きます。選手アイコンは小さくし、名前ではなく番号をアイコン内に表示します（番号の扱いは対応表の下記参照）。キーフレーム間を補間し、実時間速度（1倍速）で再生。選手・ボールがほぼ静止する区間は描画をスキップします。
   </footer>
 </div>
@@ -159,19 +159,25 @@
   const branchABtn = document.getElementById("branchA");
   const branchBBtn = document.getElementById("branchB");
 
-  // Pitch geometry (schematic, attacking left -> right; Nojima right flank = bottom)
-  const P = {x:56, y:44, w:1008, h:552};
-  const gx = P.x + P.w;                 // goal line (right)
-  const cy = P.y + P.h / 2;
-  // Conditional zone: schematic rendering of depth<=5m band near goal line,
-  // width 14-22m band on the right flank. Not a measured scale.
-  const zone = {x: gx - 86, y: cy + 118, w: 86, h: 128};
+  // Common full-pitch definition (files/assets/pitch-definition.json,
+  // pitch.js, pitch-full.svg). Coordinates are metres: x 0..105
+  // (left goal line -> right goal line), y 0..68 (top -> bottom touchline).
+  // Nojima attacks right; screen top = Nojima left / Urawa right,
+  // screen bottom = Nojima right / Urawa left. One scale for both axes.
+  const S = 9.6;                       // px per metre (105m -> 1008px)
+  const OX = 56, OY = 40;              // pitch top-left in canvas px
+  const X = m => OX + m * S, Y = m => OY + m * S;
+  const PT = p => ({x: X(p.x), y: Y(p.y)});
+  // Conditional zone (definition): depth <=5m from the attacking goal line
+  // and 14-22m from the centre toward the right flank (screen bottom):
+  // x 100..105m, y 48..56m.
+  const zone = {x0: 100, y0: 48, x1: 105, y1: 56};
 
-  let branch = "B";           // "A" diagonal / "B" conditional zone + cross
+  let branch = "B";
   let playing = true;
   let t0 = performance.now();
   let pausedAt = 0;
-  const DURATION = 9000;      // ms, real-time speed
+  const DURATION = 9000;
   let lastSignature = "";
 
   const clamp01 = v => Math.max(0, Math.min(1, v));
@@ -179,7 +185,6 @@
   const seg = (t, a, b) => smooth((t - a) / (b - a));
   const lerp = (a, b, k) => a + (b - a) * k;
   const lerpPt = (a, b, k) => ({x: lerp(a.x, b.x, k), y: lerp(a.y, b.y, k)});
-  // Quadratic bezier point (for ball flight / diagonal / cross arcs)
   const quad = (a, c, b, k) => {
     const u = 1 - k;
     return {x: u*u*a.x + 2*u*k*c.x + k*k*b.x,
@@ -187,344 +192,289 @@
   };
 
   function scene(t) {
-    // t: 0..1 over the whole sequence. All positions are schematic keyframes.
-    const k1 = seg(t, 0.00, 0.30);   // receive + Urawa left side steps out
-    const k2 = seg(t, 0.30, 0.58);   // decision / drive or diagonal
-    const k3 = seg(t, 0.58, 0.82);   // cross or far-side receive
-    const k4 = seg(t, 0.82, 1.00);   // finish / settle
-
-    const wideStart = {x: 640, y: 512};
-    const wideMid   = {x: 820, y: 520};
-    const wideZone  = {x: zone.x + 40, y: zone.y + zone.h - 26}; // inside zone
-    let wide = lerpPt(wideStart, wideMid, k1);
-    if (branch === "B") wide = lerpPt(wide, wideZone, k2);
-    else wide = lerpPt(wide, {x: 852, y: 486}, k2); // cut inside to play diagonal
-
-    const farStart = {x: 700, y: 128};
-    const farEnd   = {x: 918, y: 168};
-    const far = branch === "A" ? lerpPt(farStart, farEnd, seg(t, 0.42, 0.82))
-                               : lerpPt(farStart, {x: 902, y: 172}, k3);
-    const cf = lerpPt({x: 806, y: 330}, {x: 952, y: 318}, Math.max(k2 * .55, k3));
-    const ap = lerpPt({x: 668, y: 356}, {x: 856, y: 392}, Math.max(k1 * .6, k3 * .9));
-    const sb = lerpPt({x: 520, y: 540}, {x: 716, y: 548}, k1);
-    // Remaining Nojima players: everybody moves with the phase (rest defence
-    // pushes up, far-side WB advances, midfield shifts toward the ball side).
+    // All positions are schematic keyframes in metres (not measured).
+    const k1 = seg(t, 0.00, 0.30);
+    const k2 = seg(t, 0.30, 0.58);
+    const k3 = seg(t, 0.58, 0.82);
+    const k4 = seg(t, 0.82, 1.00);
     const kAll = seg(t, 0.05, 0.88);
-    const nGk = lerpPt({x: 108, y: 320}, {x: 156, y: 338}, kAll);          // 1 Iwasaki
+
+    // Nojima (attacking right)
+    const wideZone = {x: 102, y: 52};            // inside conditional zone
+    let wide = lerpPt({x:61,y:59}, {x:79,y:60}, k1);          // 7 Tomoe
+    wide = branch === "B" ? lerpPt(wide, wideZone, k2)
+                          : lerpPt(wide, {x:84,y:55}, k2);    // cut inside
+    const far = branch === "A"
+      ? lerpPt({x:67,y:10}, {x:93,y:15}, seg(t,0.42,0.82))    // 11 Viklund
+      : lerpPt({x:67,y:10}, {x:91,y:16}, k3);
+    const cf = lerpPt({x:77,y:33}, {x:96,y:32}, Math.max(k2*.55,k3)); // 9 Otake
+    const ap = lerpPt({x:62,y:38}, {x:83,y:41}, Math.max(k1*.6,k3*.9)); // 10 Sasai
+    const sb = lerpPt({x:46,y:61}, {x:67,y:62}, k1);          // 2 Shimabukuro
+    const nGk = lerpPt({x:6,y:34}, {x:14,y:36}, kAll);        // 1 Iwasaki
     const kitahara = branch === "A"
-      ? lerpPt({x: 428, y: 122}, {x: 664, y: 150}, seg(t, 0.30, 0.92))     // 3 overlap far side
-      : lerpPt({x: 428, y: 122}, {x: 612, y: 142}, kAll);                  // 3 Kitahara
-    const tsutsui = lerpPt({x: 298, y: 252}, {x: 434, y: 268}, kAll);      // 4 Tsutsui
-    const sokolowska = lerpPt({x: 298, y: 392}, {x: 448, y: 388}, kAll);   // 5 Sokolowska
-    const barreiros = lerpPt({x: 452, y: 326}, {x: 588, y: 342}, kAll);    // 6 Barreiros
-    const hazekawa = lerpPt({x: 558, y: 252}, {x: 702, y: 284}, Math.max(k1 * .7, kAll)); // 8 Hazekawa
+      ? lerpPt({x:36,y:9}, {x:70,y:12}, seg(t,0.30,0.92))     // 3 Kitahara
+      : lerpPt({x:36,y:9}, {x:60,y:11}, kAll);
+    const tsutsui = lerpPt({x:24,y:26}, {x:38,y:28}, kAll);   // 4 Tsutsui
+    const sokolowska = lerpPt({x:24,y:42}, {x:40,y:41}, kAll);// 5 Sokolowska
+    const barreiros = lerpPt({x:40,y:34}, {x:56,y:36}, kAll); // 6 Barreiros
+    const hazekawa = lerpPt({x:50,y:25}, {x:67,y:29}, Math.max(k1*.7,kAll)); // 8
 
-    // Urawa 3-4-2-1 (defending right goal): 3CB + WB shown in final third,
-    // remaining shape hinted faintly. Left side = bottom (vs Nojima right).
-    const lwb = lerpPt({x: 872, y: 470}, {x: 884, y: 512}, k1);      // steps out
-    const lcb = lerpPt({x: 936, y: 438}, {x: 918, y: 472}, Math.max(k1, k2 * .8));
-    const ccb = lerpPt({x: 958, y: 322}, {x: 938, y: 350}, k2);
-    const rcb = lerpPt({x: 936, y: 206}, {x: 916, y: 234}, k2);
-    const rwb = lerpPt({x: 864, y: 164}, {x: 876, y: 208}, Math.max(k2, k3));
-    const dm1 = lerpPt({x: 792, y: 268}, {x: 828, y: 292}, k2);
-    const dm2 = lerpPt({x: 792, y: 386}, {x: 840, y: 420}, Math.max(k1, k2));
-    const gk  = lerpPt({x: 1016, y: 320}, {x: 1004, y: branch === "B" ? 356 : 292}, k3);
-    // Urawa front three also move (no static shadow players): Ito tracks the
-    // far side, Sakakibara comes inside toward the ball, Smothers drops in.
-    const ito = lerpPt({x: 560, y: 252}, {x: 644, y: 226}, kAll);          // 10 Ito
-    const sakakibara = lerpPt({x: 560, y: 392}, {x: 664, y: 438}, Math.max(k1, kAll)); // 11 Sakakibara
-    const smothers = lerpPt({x: 428, y: 322}, {x: 512, y: 300}, kAll);     // 9 Smothers
+    // Urawa 3-4-2-1 (defending the right goal; left side = screen bottom)
+    const lwb = lerpPt({x:84,y:56}, {x:88,y:57}, k1);         // 3 Tochitani
+    const lcb = lerpPt({x:91,y:46}, {x:89,y:49}, Math.max(k1,k2*.8)); // 6 Nagashima
+    const ccb = lerpPt({x:93,y:34}, {x:91,y:37}, k2);         // 5 Hammond
+    const rcb = lerpPt({x:91,y:22}, {x:89,y:25}, k2);         // 4 Araujo
+    const rwb = lerpPt({x:84,y:12}, {x:86,y:17}, Math.max(k2,k3)); // 2 Sakurai
+    const dm1 = lerpPt({x:76,y:27}, {x:80,y:30}, k2);         // 7 Takarada
+    const dm2 = lerpPt({x:76,y:41}, {x:82,y:45}, Math.max(k1,k2)); // 8 Takatsuka
+    const gk = lerpPt({x:102,y:34}, {x:100,y:branch==="B"?38:30}, k3); // 1 Pena
+    const ito = lerpPt({x:54,y:25}, {x:63,y:22}, kAll);       // 10 Ito
+    const sakakibara = lerpPt({x:54,y:43}, {x:65,y:47}, Math.max(k1,kAll)); // 11
+    const smothers = lerpPt({x:40,y:33}, {x:50,y:31}, kAll);  // 9 Smothers
 
-    // Twist: right-footed Tochitani (LWB) cuts inside; Nagashima (left-footed LCB) must provide width.
-    const twist = seg(t, 0.34, 0.62); // delayed re-opening of the hips
+    const twist = seg(t, 0.34, 0.62);
 
-    // Ball path
     let ball, ballAir = 0;
     if (t < 0.30) {
-      ball = lerpPt({x: sb.x + 22, y: sb.y - 8}, {x: wide.x + 20, y: wide.y - 6}, seg(t, 0.02, 0.28));
+      ball = lerpPt({x:sb.x+2,y:sb.y-1}, {x:wide.x+2,y:wide.y-1}, seg(t,0.02,0.28));
     } else if (branch === "B") {
-      if (t < 0.58) ball = {x: wide.x + 20, y: wide.y - 6};
-      else if (t < 0.82) { // medium-low cross: shallow arc, fast
-        ball = quad({x: wideZone.x + 16, y: wideZone.y - 8},
-                    {x: 1006, y: 452},
-                    {x: cf.x + 18, y: cf.y + 4}, k3);
-        ballAir = Math.sin(k3 * Math.PI) * 0.55;
-      } else {
-        ball = lerpPt({x: cf.x + 18, y: cf.y + 4}, {x: gx - 6, y: 300}, k4);
-      }
+      if (t < 0.58) ball = {x:wide.x+2, y:wide.y-1};
+      else if (t < 0.82) {
+        ball = quad({x:wideZone.x+1,y:wideZone.y-1}, {x:100,y:47},
+                    {x:cf.x+1.5,y:cf.y}, k3);
+        ballAir = Math.sin(k3*Math.PI)*0.55;
+      } else ball = lerpPt({x:cf.x+1.5,y:cf.y}, {x:104.5,y:32}, k4);
     } else {
-      if (t < 0.42) ball = {x: wide.x + 20, y: wide.y - 6};
-      else if (t < 0.82) { // far-side diagonal: higher, longer arc
-        const k = seg(t, 0.42, 0.82);
-        ball = quad({x: 872, y: 480}, {x: 760, y: 250}, {x: far.x + 16, y: far.y + 8}, k);
-        ballAir = Math.sin(k * Math.PI);
-      } else {
-        ball = lerpPt({x: far.x + 16, y: far.y + 8}, {x: far.x + 52, y: far.y + 30}, k4);
-      }
+      if (t < 0.42) ball = {x:wide.x+2, y:wide.y-1};
+      else if (t < 0.82) {
+        const k = seg(t,0.42,0.82);
+        ball = quad({x:86,y:54}, {x:74,y:30}, {x:far.x+1.5,y:far.y+1}, k);
+        ballAir = Math.sin(k*Math.PI);
+      } else ball = lerpPt({x:far.x+1.5,y:far.y+1}, {x:far.x+5,y:far.y+3}, k4);
     }
-
-    return {wide, far, cf, ap, sb, nGk, kitahara, tsutsui, sokolowska,
-            barreiros, hazekawa, lwb, lcb, ccb, rcb, rwb, dm1, dm2, gk,
-            ito, sakakibara, smothers, ball, ballAir, twist, k1, k2, k3};
+    return {wide,far,cf,ap,sb,nGk,kitahara,tsutsui,sokolowska,barreiros,
+            hazekawa,lwb,lcb,ccb,rcb,rwb,dm1,dm2,gk,ito,sakakibara,
+            smothers,ball,ballAir,twist};
   }
 
   function drawPitch() {
-    // Mowing stripes
-    for (let i = 0; i < 12; i++) {
+    for (let i = 0; i < 20; i++) {
       ctx.fillStyle = i % 2 ? "#1E5C34" : "#174A2A";
-      ctx.fillRect(P.x + (P.w / 12) * i, P.y, P.w / 12 + 1, P.h);
+      ctx.fillRect(X(i*5.25), Y(0), 5.25*S+1, 68*S);
     }
-    ctx.strokeStyle = "rgba(255,255,255,.92)";
-    ctx.lineWidth = 3;
-    ctx.strokeRect(P.x, P.y, P.w, P.h);
-    // Halfway + centre circle (partially visible schematic)
-    ctx.beginPath(); ctx.moveTo(P.x + P.w * .18, P.y); ctx.lineTo(P.x + P.w * .18, P.y + P.h); ctx.stroke();
-    ctx.beginPath(); ctx.arc(P.x + P.w * .18, cy, 74, -Math.PI / 2, Math.PI / 2); ctx.stroke();
-    // Penalty box / six-yard / spot / arc
-    ctx.strokeRect(gx - 300, cy - 198, 300, 396);
-    ctx.strokeRect(gx - 112, cy - 104, 112, 208);
-    ctx.beginPath(); ctx.arc(gx - 204, cy, 4, 0, Math.PI * 2); ctx.fillStyle = "#fff"; ctx.fill();
-    ctx.beginPath(); ctx.arc(gx - 204, cy, 74, Math.PI * .72, Math.PI * 1.28); ctx.stroke();
-    // Goal
-    ctx.fillStyle = "#fff"; ctx.fillRect(gx, cy - 52, 14, 104);
-    ctx.strokeRect(gx, cy - 52, 14, 104);
-    // Lane guides (5 lanes, faint)
-    ctx.save();
-    ctx.strokeStyle = "rgba(255,255,255,.16)"; ctx.lineWidth = 1.5; ctx.setLineDash([7, 9]);
-    for (let i = 1; i < 5; i++) {
-      const y = P.y + (P.h / 5) * i;
-      ctx.beginPath(); ctx.moveTo(P.x, y); ctx.lineTo(gx, y); ctx.stroke();
-    }
+    ctx.strokeStyle = "rgba(255,255,255,.92)"; ctx.lineWidth = 2.5;
+    ctx.strokeRect(X(0), Y(0), 105*S, 68*S);
+    const line = (ax,ay,bx,by) => {ctx.beginPath();ctx.moveTo(X(ax),Y(ay));ctx.lineTo(X(bx),Y(by));ctx.stroke();};
+    line(52.5,0,52.5,68);
+    ctx.beginPath(); ctx.arc(X(52.5),Y(34),9.15*S,0,Math.PI*2); ctx.stroke();
+    const box = (x0,y0,x1,y1) => ctx.strokeRect(X(x0),Y(y0),(x1-x0)*S,(y1-y0)*S);
+    box(0,13.84,16.5,54.16); box(88.5,13.84,105,54.16);   // penalty areas
+    box(0,24.84,5.5,43.16);  box(99.5,24.84,105,43.16);   // goal areas
+    const a = Math.acos((16.5-11)/9.15);                   // arcs: outside box only
+    ctx.beginPath(); ctx.arc(X(11),Y(34),9.15*S,-a,a); ctx.stroke();
+    ctx.beginPath(); ctx.arc(X(94),Y(34),9.15*S,Math.PI-a,Math.PI+a); ctx.stroke();
+    [[0,0,0],[105,0,Math.PI/2],[105,68,Math.PI],[0,68,Math.PI*1.5]].forEach(([cx,cy,st])=>{
+      ctx.beginPath(); ctx.arc(X(cx),Y(cy),S,st,st+Math.PI/2); ctx.stroke();});
+    ctx.fillStyle = "#fff";                                // goals 7.32m wide
+    ctx.fillRect(X(-1.5),Y(30.34),1.5*S,7.32*S);
+    ctx.fillRect(X(105),Y(30.34),1.5*S,7.32*S);
+    [52.5,11,94].forEach(x=>{ctx.beginPath();ctx.arc(X(x),Y(34),3.5,0,Math.PI*2);ctx.fill();});
+    ctx.save();                                            // 5 lanes + thirds
+    ctx.strokeStyle="rgba(255,255,255,.16)"; ctx.lineWidth=1.5; ctx.setLineDash([7,9]);
+    [13.6,27.2,40.8,54.4].forEach(y=>line(0,y,105,y));
+    [35,70].forEach(x=>line(x,0,x,68));
     ctx.restore();
-    // Attack direction
-    ctx.fillStyle = "rgba(255,255,255,.9)";
-    ctx.font = "800 17px sans-serif"; ctx.textAlign = "left";
-    ctx.fillText("ノジマ攻撃 →", P.x + 14, P.y + 28);
+    // Labels in the margins, never crossing pitch lines
+    ctx.fillStyle = "#EEF2F6"; ctx.font = "800 16px sans-serif"; ctx.textAlign = "left";
+    ctx.fillText("画面上＝ノジマ左／浦和右", X(0), 24);
+    ctx.textAlign = "center";
+    ctx.fillText("ノジマ攻撃 →", X(52.5), 24);
     ctx.textAlign = "right";
-    ctx.fillText("浦和ゴール", gx - 12, P.y + 28);
-    ctx.textAlign = "left";
-    ctx.font = "700 14px sans-serif";
-    ctx.fillText("画面下＝ノジマ右／浦和左", P.x + 14, P.y + P.h - 14);
-    ctx.fillText("画面上＝ノジマ左／浦和右", P.x + 14, P.y + 52);
+    ctx.fillText("浦和ゴール", X(105), 24);
+    ctx.textAlign = "left"; ctx.font = "700 14px sans-serif";
+    ctx.fillText("画面下＝ノジマ右／浦和左", X(0), Y(68)+26);
+    ctx.fillText("ノジマゴール", X(0), Y(68)+48);
   }
 
   function drawZone(active) {
+    const x0=X(zone.x0), y0=Y(zone.y0), w=(zone.x1-zone.x0)*S, h=(zone.y1-zone.y0)*S;
     ctx.save();
-    ctx.beginPath(); ctx.rect(zone.x, zone.y, zone.w, zone.h); ctx.clip();
+    ctx.beginPath(); ctx.rect(x0,y0,w,h); ctx.clip();
     ctx.fillStyle = active ? "rgba(196,147,99,.38)" : "rgba(196,147,99,.18)";
-    ctx.fillRect(zone.x, zone.y, zone.w, zone.h);
+    ctx.fillRect(x0,y0,w,h);
     ctx.strokeStyle = "rgba(196,147,99,.80)"; ctx.lineWidth = 5;
-    for (let x = zone.x - zone.h; x < zone.x + zone.w; x += 18) {
-      ctx.beginPath(); ctx.moveTo(x, zone.y + zone.h); ctx.lineTo(x + zone.h, zone.y); ctx.stroke();
+    for (let x = x0-h; x < x0+w; x += 18) {
+      ctx.beginPath(); ctx.moveTo(x,y0+h); ctx.lineTo(x+h,y0); ctx.stroke();
     }
     ctx.restore();
     ctx.strokeStyle = "#C49363"; ctx.lineWidth = active ? 4 : 2.5;
-    ctx.setLineDash([8, 6]); ctx.strokeRect(zone.x, zone.y, zone.w, zone.h); ctx.setLineDash([]);
-    // Dimension callouts (conditions, not measured scale)
-    ctx.fillStyle = "#0B2535";
+    ctx.setLineDash([8,6]); ctx.strokeRect(x0,y0,w,h); ctx.setLineDash([]);
     ctx.font = "800 14px sans-serif"; ctx.textAlign = "right";
-    const label = "条件ゾーン：深さ5m以内 × 幅14–22m";
+    const label = "条件ゾーン：深さ5m以内 × 中央から幅14–22m";
     const tw = ctx.measureText(label).width + 18;
     ctx.fillStyle = "rgba(196,147,99,.97)";
-    roundRect(zone.x - tw + 6, zone.y + zone.h + 10, tw, 28, 8); ctx.fill();
-    ctx.fillStyle = "#0B2535"; ctx.fillText(label, zone.x - 3, zone.y + zone.h + 29);
+    roundRect(X(105)-tw, Y(68)+8, tw, 28, 8); ctx.fill();
+    ctx.fillStyle = "#0B2535"; ctx.fillText(label, X(105)-9, Y(68)+27);
     ctx.textAlign = "left";
   }
 
-  function roundRect(x, y, w, h, r) {
+  function roundRect(x,y,w,h,r){
     ctx.beginPath();
-    ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r);
-    ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r);
-    ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+    ctx.moveTo(x+r,y); ctx.arcTo(x+w,y,x+w,y+h,r);
+    ctx.arcTo(x+w,y+h,x,y+h,r); ctx.arcTo(x,y+h,x,y,r);
+    ctx.arcTo(x,y,x+w,y,r); ctx.closePath();
   }
-
-  function arrow(from, to, color, width, dashed) {
-    ctx.save();
-    ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = width;
-    if (dashed) ctx.setLineDash([10, 8]);
-    ctx.beginPath(); ctx.moveTo(from.x, from.y); ctx.lineTo(to.x, to.y); ctx.stroke();
+  function arrow(fromM,toM,color,width){
+    const from=PT(fromM), to=PT(toM);
+    ctx.save(); ctx.strokeStyle=color; ctx.fillStyle=color; ctx.lineWidth=width;
+    ctx.setLineDash([10,8]);
+    ctx.beginPath(); ctx.moveTo(from.x,from.y); ctx.lineTo(to.x,to.y); ctx.stroke();
     ctx.setLineDash([]);
-    const a = Math.atan2(to.y - from.y, to.x - from.x);
-    ctx.beginPath();
-    ctx.moveTo(to.x, to.y);
-    ctx.lineTo(to.x - 16 * Math.cos(a - .42), to.y - 16 * Math.sin(a - .42));
-    ctx.lineTo(to.x - 16 * Math.cos(a + .42), to.y - 16 * Math.sin(a + .42));
-    ctx.closePath(); ctx.fill();
-    ctx.restore();
+    const a=Math.atan2(to.y-from.y,to.x-from.x);
+    ctx.beginPath(); ctx.moveTo(to.x,to.y);
+    ctx.lineTo(to.x-16*Math.cos(a-.42),to.y-16*Math.sin(a-.42));
+    ctx.lineTo(to.x-16*Math.cos(a+.42),to.y-16*Math.sin(a+.42));
+    ctx.closePath(); ctx.fill(); ctx.restore();
   }
-
-  // Small player icon (radius 11) with the shirt/position number inside.
-  // No name label on the icon; number->name mapping is in the roster below.
-  function player(p, color, dark, num, numColor, opts = {}) {
-    const R = 11;
-    // shadow
-    ctx.beginPath(); ctx.ellipse(p.x, p.y + 12, 12, 4, 0, 0, Math.PI * 2);
-    ctx.fillStyle = "rgba(0,0,0,.28)"; ctx.fill();
-    // body-orientation wedge (right-footed LWB cutting inside)
+  // Small icon (radius 11) with number inside; no name label.
+  function player(posM,color,dark,num,numColor,opts={}){
+    const p=PT(posM), R=11;
+    ctx.beginPath(); ctx.ellipse(p.x,p.y+12,12,4,0,0,Math.PI*2);
+    ctx.fillStyle="rgba(0,0,0,.28)"; ctx.fill();
     if (opts.wedge !== undefined) {
-      const base = lerp(-2.55, -1.55, opts.wedge); // delayed hip re-opening
-      ctx.beginPath(); ctx.moveTo(p.x, p.y);
-      ctx.arc(p.x, p.y, 30, base, base + 0.85); ctx.closePath();
-      ctx.fillStyle = "rgba(196,147,99,.45)"; ctx.fill();
-      ctx.strokeStyle = "rgba(196,147,99,.95)"; ctx.lineWidth = 2; ctx.stroke();
-      // curved "re-open" arrow
-      ctx.beginPath(); ctx.arc(p.x, p.y, 37, base + .1, base + .95);
-      ctx.strokeStyle = "#C49363"; ctx.lineWidth = 3; ctx.stroke();
+      const base=lerp(-2.55,-1.55,opts.wedge);
+      ctx.beginPath(); ctx.moveTo(p.x,p.y);
+      ctx.arc(p.x,p.y,30,base,base+0.85); ctx.closePath();
+      ctx.fillStyle="rgba(196,147,99,.45)"; ctx.fill();
+      ctx.strokeStyle="rgba(196,147,99,.95)"; ctx.lineWidth=2; ctx.stroke();
+      ctx.beginPath(); ctx.arc(p.x,p.y,37,base+.1,base+.95);
+      ctx.strokeStyle="#C49363"; ctx.lineWidth=3; ctx.stroke();
     }
-    ctx.beginPath(); ctx.arc(p.x, p.y, R, 0, Math.PI * 2);
-    ctx.fillStyle = color; ctx.fill();
-    ctx.lineWidth = 2.5; ctx.strokeStyle = dark; ctx.stroke();
-    ctx.font = "900 11px sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.fillStyle = numColor; ctx.fillText(String(num), p.x, p.y + 0.5);
-    ctx.textAlign = "left"; ctx.textBaseline = "alphabetic";
+    ctx.beginPath(); ctx.arc(p.x,p.y,R,0,Math.PI*2);
+    ctx.fillStyle=color; ctx.fill(); ctx.lineWidth=2.5; ctx.strokeStyle=dark; ctx.stroke();
+    ctx.font="900 11px sans-serif"; ctx.textAlign="center"; ctx.textBaseline="middle";
+    ctx.fillStyle=numColor; ctx.fillText(String(num),p.x,p.y+0.5);
+    ctx.textAlign="left"; ctx.textBaseline="alphabetic";
+  }
+  function callout(x,y,lines,anchorM){
+    ctx.font="800 15px sans-serif";
+    const w=Math.max(...lines.map(s=>ctx.measureText(s).width))+24;
+    const h=lines.length*21+16, anchor=PT(anchorM);
+    if (anchorM) {
+      ctx.beginPath(); ctx.moveTo(x+w/2,y+h); ctx.lineTo(anchor.x,anchor.y);
+      ctx.strokeStyle="rgba(196,147,99,.85)"; ctx.lineWidth=2; ctx.setLineDash([5,5]); ctx.stroke(); ctx.setLineDash([]);
+    }
+    ctx.fillStyle="rgba(11,37,53,.94)"; ctx.strokeStyle="#C49363"; ctx.lineWidth=2.5;
+    roundRect(x,y,w,h,12); ctx.fill(); ctx.stroke();
+    ctx.fillStyle="#EEF2F6";
+    lines.forEach((s,i)=>ctx.fillText(s,x+12,y+27+i*21));
   }
 
-  function callout(x, y, lines, anchor) {
-    ctx.font = "800 15px sans-serif";
-    const w = Math.max(...lines.map(s => ctx.measureText(s).width)) + 24;
-    const h = lines.length * 21 + 16;
-    ctx.fillStyle = "rgba(11,37,53,.94)";
-    ctx.strokeStyle = "#C49363"; ctx.lineWidth = 2.5;
-    roundRect(x, y, w, h, 12); ctx.fill(); ctx.stroke();
-    if (anchor) {
-      ctx.beginPath(); ctx.moveTo(x + w / 2, y + h); ctx.lineTo(anchor.x, anchor.y);
-      ctx.strokeStyle = "rgba(196,147,99,.85)"; ctx.lineWidth = 2; ctx.setLineDash([5, 5]); ctx.stroke(); ctx.setLineDash([]);
-    }
-    ctx.fillStyle = "#EEF2F6";
-    lines.forEach((s, i) => ctx.fillText(s, x + 12, y + 27 + i * 21));
-  }
-
-  function draw(s, t) {
-    ctx.clearRect(0, 0, W, H);
+  function draw(s,t){
+    ctx.clearRect(0,0,W,H);
+    ctx.fillStyle="#0B2535"; ctx.fillRect(0,0,W,H);
     drawPitch();
-    drawZone(branch === "B" && t > 0.30);
-
-    // Decision guides
-    if (branch === "A" && t > 0.24) {
-      ctx.save(); ctx.strokeStyle = "rgba(255,255,255,.85)"; ctx.lineWidth = 3; ctx.setLineDash([4, 10]);
-      ctx.beginPath(); ctx.moveTo(872, 480); ctx.quadraticCurveTo(760, 250, s.far.x + 16, s.far.y + 8); ctx.stroke();
+    drawZone(branch==="B" && t>0.30);
+    if (branch==="A" && t>0.24) {
+      ctx.save(); ctx.strokeStyle="rgba(255,255,255,.85)"; ctx.lineWidth=3; ctx.setLineDash([4,10]);
+      const a=PT({x:86,y:54}), c=PT({x:74,y:30}), b=PT({x:s.far.x+1.5,y:s.far.y+1});
+      ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.quadraticCurveTo(c.x,c.y,b.x,b.y); ctx.stroke();
       ctx.restore();
-      arrow({x: 872, y: 480}, {x: 806, y: 338}, "rgba(255,255,255,.0)", 1, false); // no-op keep layering simple
     }
-    if (branch === "B" && t > 0.24 && t < 0.62) {
-      arrow({x: s.wide.x + 26, y: s.wide.y - 14},
-            {x: zone.x + 34, y: zone.y + zone.h - 34}, "#C49363", 4, true);
-    }
+    if (branch==="B" && t>0.24 && t<0.62)
+      arrow({x:s.wide.x+2.5,y:s.wide.y-1.5},{x:101,y:53},"#C49363",4);
 
     // All 22 players, all moving. Numbers are position numbers (see roster).
-    // Urawa (navy/gold, GK gold): 1 Peña 2 Sakurai 3 Tochitani 4 Araújo
-    // 5 Hammond 6 Nagashima 7 Takarada 8 Takatsuka 9 Smothers 10 Ito 11 Sakakibara
-    player(s.ito, "#0B2535", "#C49363", 10, "#EEF2F6");
-    player(s.sakakibara, "#0B2535", "#C49363", 11, "#EEF2F6");
-    player(s.smothers, "#0B2535", "#C49363", 9, "#EEF2F6");
-    player(s.rwb, "#0B2535", "#C49363", 2, "#EEF2F6");
-    player(s.rcb, "#0B2535", "#C49363", 4, "#EEF2F6");
-    player(s.ccb, "#0B2535", "#C49363", 5, "#EEF2F6");
-    player(s.lcb, "#0B2535", "#C49363", 6, "#EEF2F6");
-    player(s.lwb, "#0B2535", "#C49363", 3, "#EEF2F6", {wedge: s.twist});
-    player(s.dm1, "#0B2535", "#C49363", 7, "#EEF2F6");
-    player(s.dm2, "#0B2535", "#C49363", 8, "#EEF2F6");
-    player(s.gk, "#C49363", "#0B2535", 1, "#0B2535");
+    player(s.ito,"#0B2535","#C49363",10,"#EEF2F6");
+    player(s.sakakibara,"#0B2535","#C49363",11,"#EEF2F6");
+    player(s.smothers,"#0B2535","#C49363",9,"#EEF2F6");
+    player(s.rwb,"#0B2535","#C49363",2,"#EEF2F6");
+    player(s.rcb,"#0B2535","#C49363",4,"#EEF2F6");
+    player(s.ccb,"#0B2535","#C49363",5,"#EEF2F6");
+    player(s.lcb,"#0B2535","#C49363",6,"#EEF2F6");
+    player(s.lwb,"#0B2535","#C49363",3,"#EEF2F6",{wedge:s.twist});
+    player(s.dm1,"#0B2535","#C49363",7,"#EEF2F6");
+    player(s.dm2,"#0B2535","#C49363",8,"#EEF2F6");
+    player(s.gk,"#C49363","#0B2535",1,"#0B2535");
+    player(s.nGk,"#8597B2","#0B2535",1,"#0B2535");
+    player(s.kitahara,"#8597B2","#0B2535",3,"#0B2535");
+    player(s.tsutsui,"#8597B2","#0B2535",4,"#0B2535");
+    player(s.sokolowska,"#8597B2","#0B2535",5,"#0B2535");
+    player(s.barreiros,"#8597B2","#0B2535",6,"#0B2535");
+    player(s.hazekawa,"#8597B2","#0B2535",8,"#0B2535");
+    player(s.sb,"#8597B2","#0B2535",2,"#0B2535");
+    player(s.ap,"#8597B2","#0B2535",10,"#0B2535");
+    player(s.cf,"#8597B2","#0B2535",9,"#0B2535");
+    player(s.far,"#8597B2","#0B2535",11,"#0B2535");
+    player(s.wide,"#8597B2","#0B2535",7,"#0B2535");
 
-    // Nojima (steel/navy): 1 Iwasaki 2 Shimabukuro 3 Kitahara 4 Tsutsui
-    // 5 Sokolowska 6 Barreiros 7 Tomoe 8 Hazekawa 9 Otake 10 Sasai 11 Viklund
-    player(s.nGk, "#8597B2", "#0B2535", 1, "#0B2535");
-    player(s.kitahara, "#8597B2", "#0B2535", 3, "#0B2535");
-    player(s.tsutsui, "#8597B2", "#0B2535", 4, "#0B2535");
-    player(s.sokolowska, "#8597B2", "#0B2535", 5, "#0B2535");
-    player(s.barreiros, "#8597B2", "#0B2535", 6, "#0B2535");
-    player(s.hazekawa, "#8597B2", "#0B2535", 8, "#0B2535");
-    player(s.sb, "#8597B2", "#0B2535", 2, "#0B2535");
-    player(s.ap, "#8597B2", "#0B2535", 10, "#0B2535");
-    player(s.cf, "#8597B2", "#0B2535", 9, "#0B2535");
-    player(s.far, "#8597B2", "#0B2535", 11, "#0B2535");
-    player(s.wide, "#8597B2", "#0B2535", 7, "#0B2535");
+    const b=PT(s.ball), lift=s.ballAir*26;
+    ctx.beginPath(); ctx.ellipse(b.x,b.y+8,11-s.ballAir*3,4,0,0,Math.PI*2);
+    ctx.fillStyle="rgba(0,0,0,.35)"; ctx.fill();
+    ctx.beginPath(); ctx.arc(b.x,b.y-lift,11+s.ballAir*3,0,Math.PI*2);
+    ctx.fillStyle="#FFD400"; ctx.fill(); ctx.lineWidth=2.5; ctx.strokeStyle="#0B2535"; ctx.stroke();
+    ctx.beginPath(); ctx.arc(b.x-4,b.y-lift-4,3.5,0,Math.PI*2);
+    ctx.fillStyle="rgba(255,255,255,.85)"; ctx.fill();
 
-    // Ball (yellow, lifts with shadow separation on flight)
-    const lift = s.ballAir * 26;
-    ctx.beginPath(); ctx.ellipse(s.ball.x, s.ball.y + 8, 11 - s.ballAir * 3, 4, 0, 0, Math.PI * 2);
-    ctx.fillStyle = "rgba(0,0,0,.35)"; ctx.fill();
-    ctx.beginPath(); ctx.arc(s.ball.x, s.ball.y - lift, 11 + s.ballAir * 3, 0, Math.PI * 2);
-    ctx.fillStyle = "#FFD400"; ctx.fill();
-    ctx.lineWidth = 2.5; ctx.strokeStyle = "#0B2535"; ctx.stroke();
-    ctx.beginPath(); ctx.arc(s.ball.x - 4, s.ball.y - lift - 4, 3.5, 0, Math.PI * 2);
-    ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.fill();
+    if (t>=0.10 && t<0.42)
+      callout(400,58,["利き足のねじれ（画面下）","浦和3 Tochitani・11 Sakakibaraが内側へ入り、幅が空白になる"],s.lwb);
+    else if (branch==="B" && t>=0.42 && t<0.64)
+      callout(400,58,["選択B：条件ゾーンへ到達できたら","浮かせずミドルボールのクロス"],s.wide);
+    else if (branch==="B" && t>=0.64)
+      callout(400,58,["ミドルボールのクロス","ニア〜中央、CFの前へ"],s.cf);
+    else if (branch==="A" && t>=0.42 && t<0.84)
+      callout(330,58,["選択A：ファーサイド対角","3CBがスライドし切る前に逆サイドへ"],s.far);
+    else if (branch==="A" && t>=0.84)
+      callout(330,58,["ファーサイドで1対1","ここから縦かカットイン"],s.far);
 
-    // Explanatory callouts by phase
-    if (t >= 0.10 && t < 0.42) {
-      callout(520, 58, ["利き足のねじれ（画面下）", "浦和3 Tochitani・11 Sakakibaraが内側へ入り、幅が空白になる"], s.lwb);
-    } else if (branch === "B" && t >= 0.42 && t < 0.64) {
-      callout(520, 58, ["選択B：条件ゾーンへ到達できたら", "浮かせずミドルボールのクロス"], s.wide);
-    } else if (branch === "B" && t >= 0.64) {
-      callout(520, 58, ["ミドルボールのクロス", "ニア〜中央、CFの前へ"], s.cf);
-    } else if (branch === "A" && t >= 0.42 && t < 0.84) {
-      callout(430, 58, ["選択A：ファーサイド対角", "3CBがスライドし切る前に逆サイドへ"], s.far);
-    } else if (branch === "A" && t >= 0.84) {
-      callout(430, 58, ["ファーサイドで1対1", "ここから縦かカットイン"], s.far);
-    }
-
-    // Schematic watermark
-    ctx.save();
-    ctx.translate(W - 18, H - 16); ctx.textAlign = "right";
-    ctx.font = "800 14px sans-serif"; ctx.fillStyle = "rgba(255,255,255,.88)";
-    ctx.fillText("模式図｜実測座標ではありません", 0, 0);
+    ctx.save(); ctx.textAlign="right"; ctx.font="800 14px sans-serif";
+    ctx.fillStyle="rgba(238,242,246,.92)";
+    ctx.fillText("模式図｜選手位置は実測座標ではありません（ピッチは105×68m実寸比率）",W-18,H-16);
     ctx.restore();
   }
 
-  function phaseText(t) {
-    if (t < 0.30) return "局面 1｜右ワイドで受ける：浦和左WB／左CBが外へ出る";
-    if (t < 0.58) return branch === "B"
-      ? "局面 2｜ねじれの遅れを使って条件ゾーンへ運ぶ"
-      : "局面 2｜ボール側へ寄せ切って、対角の角度を作る";
-    if (t < 0.82) return branch === "B"
-      ? "局面 3｜条件ゾーン到達 → ミドルボールのクロス"
-      : "局面 3｜ファーサイドへ対角パス";
-    return branch === "B"
-      ? "局面 4｜CFがニア〜中央で合わせる"
-      : "局面 4｜ファーサイドで受けて1対1";
+  function phaseText(t){
+    if (t<0.30) return "局面 1｜右ワイドで受ける：浦和左WB／左CBが外へ出る";
+    if (t<0.58) return branch==="B" ? "局面 2｜ねじれの遅れを使って条件ゾーンへ運ぶ"
+                                    : "局面 2｜ボール側へ寄せ切って、対角の角度を作る";
+    if (t<0.82) return branch==="B" ? "局面 3｜条件ゾーン到達 → ミドルボールのクロス"
+                                    : "局面 3｜ファーサイドへ対角パス";
+    return branch==="B" ? "局面 4｜CFがニア〜中央で合わせる"
+                        : "局面 4｜ファーサイドで受けて1対1";
   }
-
-  function frame(now) {
+  function frame(now){
     if (playing) {
-      const elapsed = (now - t0) % (DURATION + 1400); // brief hold, then loop
-      const t = clamp01(elapsed / DURATION);
-      const s = scene(t);
-      // Static-frame skip: if nothing meaningful moved, skip the redraw.
-      const sig = [s.ball, s.wide, s.far, s.cf, s.ap, s.sb, s.nGk, s.kitahara,
-                   s.tsutsui, s.sokolowska, s.barreiros, s.hazekawa, s.lwb,
-                   s.lcb, s.ccb, s.rcb, s.rwb, s.dm1, s.dm2, s.gk, s.ito,
-                   s.sakakibara, s.smothers]
-        .map(p => Math.round(p.x * 2) + "," + Math.round(p.y * 2)).join("|") + branch;
-      if (sig !== lastSignature) {
-        lastSignature = sig;
-        draw(s, t);
-        phaseLabel.textContent = phaseText(t);
-      }
+      const elapsed=(now-t0)%(DURATION+1400);
+      const t=clamp01(elapsed/DURATION), s=scene(t);
+      const sig=[s.ball,s.wide,s.far,s.cf,s.ap,s.sb,s.nGk,s.kitahara,s.tsutsui,
+                 s.sokolowska,s.barreiros,s.hazekawa,s.lwb,s.lcb,s.ccb,s.rcb,
+                 s.rwb,s.dm1,s.dm2,s.gk,s.ito,s.sakakibara,s.smothers]
+        .map(p=>Math.round(p.x*20)+","+Math.round(p.y*20)).join("|")+branch;
+      if (sig!==lastSignature){ lastSignature=sig; draw(s,t); phaseLabel.textContent=phaseText(t); }
     }
     requestAnimationFrame(frame);
   }
-
-  function restart() {
-    t0 = performance.now(); lastSignature = "";
-    if (!playing) { playing = true; playBtn.textContent = "⏸ 一時停止"; playBtn.classList.add("active"); }
+  function restart(){
+    t0=performance.now(); lastSignature="";
+    if(!playing){playing=true;playBtn.textContent="⏸ 一時停止";playBtn.classList.add("active");}
   }
-  playBtn.addEventListener("click", () => {
-    if (playing) { playing = false; pausedAt = performance.now(); playBtn.textContent = "▶ 再生"; playBtn.classList.remove("active"); }
-    else { playing = true; t0 += performance.now() - pausedAt; playBtn.textContent = "⏸ 一時停止"; playBtn.classList.add("active"); }
+  playBtn.addEventListener("click",()=>{
+    if(playing){playing=false;pausedAt=performance.now();playBtn.textContent="▶ 再生";playBtn.classList.remove("active");}
+    else{playing=true;t0+=performance.now()-pausedAt;playBtn.textContent="⏸ 一時停止";playBtn.classList.add("active");}
   });
-  document.getElementById("restartBtn").addEventListener("click", restart);
-  function setBranch(b) {
-    branch = b;
-    branchABtn.classList.toggle("active", b === "A");
-    branchBBtn.classList.toggle("active", b === "B");
+  document.getElementById("restartBtn").addEventListener("click",restart);
+  function setBranch(b){
+    branch=b;
+    branchABtn.classList.toggle("active",b==="A");
+    branchBBtn.classList.toggle("active",b==="B");
     restart();
   }
-  branchABtn.addEventListener("click", () => setBranch("A"));
-  branchBBtn.addEventListener("click", () => setBranch("B"));
-
-  draw(scene(0), 0);
+  branchABtn.addEventListener("click",()=>setBranch("A"));
+  branchBBtn.addEventListener("click",()=>setBranch("B"));
+  draw(scene(0),0);
   requestAnimationFrame(frame);
 })();
 </script>
+
 </body>
 </html>

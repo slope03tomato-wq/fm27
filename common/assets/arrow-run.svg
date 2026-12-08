@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -16 48 32" role="img" aria-label="Run arrow (solid gold)">
+<title>Run arrow (solid gold)</title>
+<defs><marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C49363"/></marker></defs>
+<path d="M 0 0 L 38 0" fill="none" stroke="#C49363" stroke-width="2.6"  marker-end="url(#head)"/>
+</svg>

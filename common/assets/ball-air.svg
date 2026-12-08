@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -42 32 58" role="img" aria-label="Ball in the air">
+<title>Ball in the air (shadow stays on ground)</title>
+<!-- Ground point is (0,10); ball centre lifted for cross/long-ball scenes. Scale lift with ball height. -->
+<ellipse cx="0" cy="10" rx="8" ry="3" fill="#000000" fill-opacity="0.3"/>
+<circle cx="0" cy="-26" r="12" fill="#FFD400" stroke="#0B2535" stroke-width="2.5"/>
+<circle cx="-4" cy="-30" r="3.5" fill="#FFFFFF" fill-opacity="0.85"/>
+</svg>

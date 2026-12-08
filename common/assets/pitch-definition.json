@@ -1,0 +1,168 @@
+{
+  "name": "fm27 common pitch definition",
+  "version": "2026-12-08",
+  "coordinate_system": {
+    "unit": "metre",
+    "origin": "top-left corner of pitch",
+    "x": "0=left goal line, 105=right goal line",
+    "y": "0=top touchline, 68=bottom touchline",
+    "note": "For Nojima attacking right: screen top=Nojima left/Urawa right, screen bottom=Nojima right/Urawa left. Flip x/y explicitly for other orientations; do not redraw dimensions."
+  },
+  "pitch": {
+    "length_m": 105,
+    "width_m": 68,
+    "halfway_x_m": 52.5,
+    "centre": [
+      52.5,
+      34
+    ],
+    "centre_circle_radius_m": 9.15,
+    "corner_arc_radius_m": 1
+  },
+  "penalty_area": {
+    "depth_m": 16.5,
+    "width_m": 40.32,
+    "y_range_m": [
+      13.84,
+      54.16
+    ]
+  },
+  "goal_area": {
+    "depth_m": 5.5,
+    "width_m": 18.32,
+    "y_range_m": [
+      24.84,
+      43.16
+    ]
+  },
+  "penalty_spot": {
+    "distance_from_goal_line_m": 11,
+    "arc_radius_m": 9.15,
+    "arc": "draw only the part outside the penalty area"
+  },
+  "goal": {
+    "width_m": 7.32,
+    "y_range_m": [
+      30.34,
+      37.66
+    ],
+    "drawn_depth_m": 1.5
+  },
+  "guides": {
+    "five_lanes_y_m": [
+      13.6,
+      27.2,
+      40.8,
+      54.4
+    ],
+    "thirds_x_m": [
+      35,
+      70
+    ],
+    "style": "faint dashed, optional"
+  },
+  "conditional_zone_example": {
+    "definition": "depth <=5m from attacking goal line and 14-22m from centre toward the flank",
+    "right_flank_bottom": {
+      "x_range_m": [
+        100,
+        105
+      ],
+      "y_range_m": [
+        48,
+        56
+      ]
+    }
+  },
+  "colours": {
+    "navy": "#0B2535",
+    "steel": "#8597B2",
+    "gold": "#C49363",
+    "warn_red_only": "#D64541",
+    "pitch_dark": "#174A2A",
+    "pitch_light": "#1E5C34",
+    "ball": "#FFD400",
+    "line": "#FFFFFF"
+  },
+  "player_icon": {
+    "radius_px_at_1120_canvas": 11,
+    "label": "shirt number inside; if real number unconfirmed use position number plus roster, never invent",
+    "nojima": {
+      "fill": "#8597B2",
+      "stroke": "#0B2535",
+      "number": "#0B2535"
+    },
+    "opponent": {
+      "fill": "#0B2535",
+      "stroke": "#C49363",
+      "number": "#EEF2F6"
+    },
+    "opponent_gk": {
+      "fill": "#C49363",
+      "stroke": "#0B2535",
+      "number": "#0B2535"
+    }
+  },
+  "ball": {
+    "fill": "#FFD400",
+    "stroke": "#0B2535",
+    "radius_px_at_1120_canvas": 11
+  },
+  "rendering": {
+    "scale": "use one px-per-metre scale for x and y",
+    "line_width": "may be exaggerated for legibility; positions/dimensions must stay true",
+    "full_pitch_default": true
+  },
+  "views": {
+    "note": "Cropped views keep metre coordinates; gold dashed edge = crop, not a pitch line. Display range is labelled in each SVG. Full pitch remains the default for animation.",
+    "pitch-full.svg": [
+      0,
+      105
+    ],
+    "pitch-half-attacking.svg": [
+      52.5,
+      105
+    ],
+    "pitch-half-defensive.svg": [
+      0,
+      52.5
+    ],
+    "pitch-final-third.svg": [
+      70,
+      105
+    ],
+    "pitch-final-third-entry.svg": [
+      60,
+      105
+    ],
+    "pitch-middle-third.svg": [
+      35,
+      70
+    ],
+    "pitch-defensive-third.svg": [
+      0,
+      35
+    ],
+    "pitch-defensive-third-exit.svg": [
+      0,
+      45
+    ]
+  },
+  "parts": [
+    "player-icon.svg",
+    "player-nojima.svg",
+    "player-opponent.svg",
+    "player-gk.svg",
+    "ball.svg",
+    "ball-air.svg",
+    "zone-conditional.svg",
+    "zone-lane.svg",
+    "sector.svg",
+    "arrow-pass.svg",
+    "arrow-run.svg",
+    "arrow-cross.svg",
+    "highlight-ring.svg",
+    "label-pill.svg"
+  ],
+  "overlay_code": "pitch.js: drawZone/drawSector/drawArrow; pitch.py: draw_zone/draw_sector/draw_arrow (metre coordinates)"
+}

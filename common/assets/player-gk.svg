@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -16 32 32" role="img" aria-label="Goalkeeper icon (gold)">
+<title>Goalkeeper icon (gold)</title>
+<!-- Radius 11 units (11px at 1120px canvas). Replace number with real shirt number if confirmed; otherwise position number plus roster. Never invent a real number. -->
+<ellipse cx="0" cy="12" rx="12" ry="4" fill="#000000" fill-opacity="0.28"/>
+<circle cx="0" cy="0" r="11" fill="#C49363" stroke="#0B2535" stroke-width="2.5"/>
+<text x="0" y="0.5" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="900" fill="#0B2535">1</text>
+</svg>

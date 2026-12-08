@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -34 40 68" role="img" aria-label="Sector / pressing shadow">
+<title>Sector (pressing shadow / cover shadow)</title>
+<!-- Apex at origin (player position), radius 30 units, opening 0.85 rad toward +x. Rotate to the pressing direction; scale radius in metres when overlaid on a pitch. -->
+<path d="M 0 0 L 27.4 -12.4 A 30 30 0 0 1 27.4 12.4 Z" fill="#C49363" fill-opacity="0.4" stroke="#C49363" stroke-width="1.6"/>
+<path d="M 33.8 -15.3 A 37 37 0 0 1 33.8 15.3" fill="none" stroke="#C49363" stroke-width="2.4"/>
+</svg>
