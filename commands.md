@@ -166,3 +166,10 @@ Get-NetTCPConnection -LocalPort 5900 -State Listen
 winget install --id uvncbvba.UltraVNC -e
 ```
 インストール後、UltraVNC Serverを起動し、認証なし・接続元制限を設定する。
+
+### UltraVNC起動（管理者PowerShell）
+```powershell
+Stop-Service tvnserver -ErrorAction SilentlyContinue
+Start-Process "C:\Program Files\uvnc bvba\UltraVNC\winvnc.exe"
+```
+起動後、タスクトレイのUltraVNCアイコンから設定を開き、パスワードを設定する。
