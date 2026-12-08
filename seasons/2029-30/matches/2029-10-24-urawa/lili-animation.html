@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>浦和戦スカウティング｜左利き足ねじれとノジマ右ワイドの2択（模式図）</title>
+<title>浦和戦スカウティング｜利き足のねじれとノジマ右ワイドの2択（模式図）</title>
 <style>
   :root{
     --ink:#10231a; --paper:#f4f1e6; --nojima:#00a6a6; --nojima-dark:#006d77;
@@ -45,8 +45,8 @@
 <div class="wrap">
   <header>
     <div>
-      <h1>浦和3-4-2-1「左利き足のねじれ」× ノジマ右ワイド
-        <span class="sub">ファーサイド対角か、条件ゾーン到達からの中低球クロスか</span>
+      <h1>浦和3-4-2-1「利き足のねじれ」× ノジマ右ワイド
+        <span class="sub">ファーサイド対角か、条件ゾーン到達からのミドルボールのクロスか</span>
       </h1>
     </div>
     <div class="badge">⚠ <b>模式図</b>｜実測座標ではありません</div>
@@ -55,38 +55,38 @@
   <div class="controls" aria-label="アニメーション操作">
     <button id="playBtn" class="active" type="button">⏸ 一時停止</button>
     <button id="restartBtn" type="button">↺ 最初から</button>
-    <button id="branchB" class="branch active" type="button">選択B：条件ゾーン → 中低球クロス</button>
+    <button id="branchB" class="branch active" type="button">選択B：条件ゾーン → ミドルボールのクロス</button>
     <button id="branchA" class="branch" type="button">選択A：ファーサイド対角</button>
     <div class="phase" id="phaseLabel">局面 1｜右ワイドで受ける</div>
   </div>
 
   <div class="stage">
     <canvas id="pitch" width="1120" height="640" role="img"
-      aria-label="模式図アニメーション。浦和の左サイド守備の身体の向きのねじれに対し、ノジマ右ワイドがファーサイドへの対角パス、またはゴールラインから深さ5メートル以内で幅14から22メートルの条件ゾーンへ到達して中低球クロスを上げる二つの選択を示す。"></canvas>
+      aria-label="模式図アニメーション。浦和の左サイド守備の身体の向きのねじれに対し、ノジマ右ワイドがファーサイドへの対角パス、またはゴールラインから深さ5メートル以内で幅14から22メートルの条件ゾーンへ到達してミドルボールのクロスを上げる二つの選択を示す。"></canvas>
   </div>
 
   <div class="legend">
     <span><i class="dot" style="background:#00a6a6"></i>ノジマ</span>
     <span><i class="dot" style="background:#d7263d"></i>浦和（3-4-2-1）</span>
     <span><i class="dot" style="background:#ffd400"></i>ボール</span>
-    <span>◐ 黄色の扇形＝左利き選手の身体・利き足の向き（模式）</span>
+    <span>◐ 黄色の扇形＝Tochitaniが内側へ入る向き（模式）</span>
     <span>▨ 黄色ハッチ＝条件ゾーン</span>
   </div>
 
   <section class="grid">
     <article class="card">
       <h2><span class="num">1</span>ねじれが生まれる場所</h2>
-      <p>浦和の左WB／左CBが左利きだと、ノジマ右ワイドへの対応で<strong>外側を切る身体の向き</strong>と、内側へ戻す一歩目の向きが一致しにくい。ここではその「開き直し」の遅れだけを誇張して描く。</p>
+      <p>浦和のTochitani（右利きの左WB）とSakakibara（右利き・左足が苦手な左AM）は内側へ入りたがり、左ワイドの幅はNagashima（左利きの左CB）の持ち出しに依存する。ここでは幅の空白と、内側へ入る動きだけを誇張して描く。</p>
     </article>
     <article class="card">
       <h2><span class="num">2</span>選択A：ファーサイド対角</h2>
       <p>左サイドがボール側へ寄り切ったら、無理に縦へ行かず<strong>ファーサイドの対角</strong>へ。浦和の3CBがスライドし切る前に、逆サイドの1対1を作る選択。</p>
     </article>
     <article class="card">
-      <h2><span class="num">3</span>選択B：条件ゾーン → 中低球</h2>
+      <h2><span class="num">3</span>選択B：条件ゾーン → ミドルボール</h2>
       <ul>
         <li>到達条件：<strong>深さ5m以内 × 幅14–22m帯</strong></li>
-        <li>到達できたら浮き球ではなく<strong>中低球</strong>でニア〜中央へ</li>
+        <li>到達できたら浮き球ではなく<strong>ミドルボール</strong>でニア〜中央へ</li>
         <li>到達できない位置からの無理なクロスは選ばない</li>
       </ul>
     </article>
@@ -170,7 +170,7 @@
     const dm2 = lerpPt({x: 792, y: 386}, {x: 840, y: 420}, Math.max(k1, k2));
     const gk  = lerpPt({x: 1016, y: 320}, {x: 1004, y: branch === "B" ? 356 : 292}, k3);
 
-    // Body-orientation "twist": left-footed LWB/LCB wedge rotates late.
+    // Twist: right-footed Tochitani (LWB) cuts inside; Nagashima (left-footed LCB) must provide width.
     const twist = seg(t, 0.34, 0.62); // delayed re-opening of the hips
 
     // Ball path
@@ -238,8 +238,8 @@
     ctx.fillText("浦和ゴール", gx - 12, P.y + 28);
     ctx.textAlign = "left";
     ctx.font = "700 14px sans-serif";
-    ctx.fillText("ノジマ右ワイド（画面下）", P.x + 14, P.y + P.h - 14);
-    ctx.fillText("ファーサイド（画面上）", P.x + 14, P.y + 52);
+    ctx.fillText("画面下＝ノジマ右／浦和左（Tomoe・Shimabukuro 対 Tochitani・Sakakibara・Nagashima）", P.x + 14, P.y + P.h - 14);
+    ctx.fillText("画面上＝ノジマ左／浦和右（Viklund・Kitahara 対 Sakurai・Ito・Araújo）", P.x + 14, P.y + 52);
   }
 
   function drawZone(active) {
@@ -291,7 +291,7 @@
     // shadow
     ctx.beginPath(); ctx.ellipse(p.x, p.y + 17, 17, 6, 0, 0, Math.PI * 2);
     ctx.fillStyle = "rgba(0,0,0,.28)"; ctx.fill();
-    // body-orientation wedge (left-foot twist)
+    // body-orientation wedge (right-footed LWB cutting inside)
     if (opts.wedge !== undefined) {
       const base = lerp(-2.55, -1.55, opts.wedge); // delayed hip re-opening
       ctx.beginPath(); ctx.moveTo(p.x, p.y);
@@ -351,27 +351,27 @@
 
     // Faint remaining Urawa shape (2 shadow forwards of 3-4-2-1, schematic)
     ctx.save(); ctx.globalAlpha = .38;
-    player({x: 560, y: 252}, "#d7263d", "#8f1023", "浦和2シャドー");
-    player({x: 560, y: 392}, "#d7263d", "#8f1023", "");
-    player({x: 452, y: 322}, "#d7263d", "#8f1023", "浦和1トップ");
+    player({x: 560, y: 252}, "#d7263d", "#8f1023", "Ito（浦和右AM）");
+    player({x: 560, y: 392}, "#d7263d", "#8f1023", "Sakakibara（浦和左AM）");
+    player({x: 452, y: 322}, "#d7263d", "#8f1023", "Smothers");
     ctx.restore();
 
     // Urawa back line + DMs
-    player(s.rwb, "#d7263d", "#8f1023", "右WB");
-    player(s.rcb, "#d7263d", "#8f1023", "右CB");
-    player(s.ccb, "#d7263d", "#8f1023", "中央CB");
-    player(s.lcb, "#d7263d", "#8f1023", "左CB（左利き）", {wedge: s.twist});
-    player(s.lwb, "#d7263d", "#8f1023", "左WB（左利き）", {wedge: s.twist});
-    player(s.dm1, "#d7263d", "#8f1023", "DM");
-    player(s.dm2, "#d7263d", "#8f1023", "DM");
-    player(s.gk, "#f4f1e6", "#10231a", "GK");
+    player(s.rwb, "#d7263d", "#8f1023", "Sakurai（浦和右WB）");
+    player(s.rcb, "#d7263d", "#8f1023", "Araújo（浦和右CB）");
+    player(s.ccb, "#d7263d", "#8f1023", "Hammond（中央CB）");
+    player(s.lcb, "#d7263d", "#8f1023", "Nagashima（左CB・左利き）");
+    player(s.lwb, "#d7263d", "#8f1023", "Tochitani（左WB・右利き）", {wedge: s.twist});
+    player(s.dm1, "#d7263d", "#8f1023", "Takarada（DMCR）");
+    player(s.dm2, "#d7263d", "#8f1023", "Takatsuka（DMCL）");
+    player(s.gk, "#f4f1e6", "#10231a", "Peña（GK）");
 
     // Nojima
-    player(s.sb, "#00a6a6", "#006d77", "右SB");
-    player(s.ap, "#00a6a6", "#006d77", "AP");
-    player(s.cf, "#00a6a6", "#006d77", "CF");
-    player(s.far, "#00a6a6", "#006d77", "ファーサイド");
-    player(s.wide, "#00a6a6", "#006d77", "右ワイド");
+    player(s.sb, "#00a6a6", "#006d77", "Shimabukuro（右SB）");
+    player(s.ap, "#00a6a6", "#006d77", "Sasai（AP）");
+    player(s.cf, "#00a6a6", "#006d77", "Otake（CF）");
+    player(s.far, "#00a6a6", "#006d77", "Viklund（左IF・ファー）");
+    player(s.wide, "#00a6a6", "#006d77", "Tomoe（右W）");
 
     // Ball (yellow, lifts with shadow separation on flight)
     const lift = s.ballAir * 26;
@@ -385,11 +385,11 @@
 
     // Explanatory callouts by phase
     if (t >= 0.10 && t < 0.42) {
-      callout(560, 58, ["左利き足のねじれ", "外を切る向き → 内へ戻す一歩が遅れる"], s.lwb);
+      callout(520, 58, ["利き足のねじれ（画面下）", "Tochitani・Sakakibaraが内側へ入り、幅が空白になる"], s.lwb);
     } else if (branch === "B" && t >= 0.42 && t < 0.64) {
-      callout(520, 58, ["選択B：条件ゾーンへ到達できたら", "浮かせず中低球クロス"], s.wide);
+      callout(520, 58, ["選択B：条件ゾーンへ到達できたら", "浮かせずミドルボールのクロス"], s.wide);
     } else if (branch === "B" && t >= 0.64) {
-      callout(520, 58, ["中低球クロス", "ニア〜中央、CFの前へ"], s.cf);
+      callout(520, 58, ["ミドルボールのクロス", "ニア〜中央、CFの前へ"], s.cf);
     } else if (branch === "A" && t >= 0.42 && t < 0.84) {
       callout(430, 58, ["選択A：ファーサイド対角", "3CBがスライドし切る前に逆サイドへ"], s.far);
     } else if (branch === "A" && t >= 0.84) {
@@ -410,7 +410,7 @@
       ? "局面 2｜ねじれの遅れを使って条件ゾーンへ運ぶ"
       : "局面 2｜ボール側へ寄せ切って、対角の角度を作る";
     if (t < 0.82) return branch === "B"
-      ? "局面 3｜条件ゾーン到達 → 中低球クロス"
+      ? "局面 3｜条件ゾーン到達 → ミドルボールのクロス"
       : "局面 3｜ファーサイドへ対角パス";
     return branch === "B"
       ? "局面 4｜CFがニア〜中央で合わせる"
