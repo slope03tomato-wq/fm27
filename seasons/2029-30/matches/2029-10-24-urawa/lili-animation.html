@@ -5,46 +5,71 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>浦和戦スカウティング｜利き足のねじれとノジマ右ワイドの2択（模式図）</title>
 <style>
+  /* レポートシートと統一したデザイン（2026-12-08）
+     深紺 #0B2535 / スチールブルー #8597B2 / 金 #C49363 / 赤 #D64541 は警告のみ。
+     表紙イラストの世界観（雨の夜のスタジアム）に合わせ、見出しはセリフ体。
+     ピッチ色背景・黄色ボールはアニメーション標準仕様として維持する。 */
   :root{
-    --ink:#10231a; --paper:#f4f1e6; --nojima:#00a6a6; --nojima-dark:#006d77;
-    --urawa:#d7263d; --urawa-dark:#8f1023; --ball:#ffd400; --accent:#ffb703;
+    --navy:#0B2535; --navy-deep:#071826; --steel:#8597B2; --gold:#C49363;
+    --warn:#D64541; --paper:#EEF2F6; --ink:#E8EEF4; --muted:#B9C6D4;
+    --nojima:#8597B2; --nojima-dark:#0B2535;
+    --urawa:#0B2535; --urawa-dark:#C49363;
+    --ball:#FFD400;
+    --serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+    --sans:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:#e9e4d3;color:var(--ink);
-    font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif}
-  .wrap{max-width:1180px;margin:0 auto;padding:22px 18px 34px}
-  header{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:12px}
-  h1{font-size:clamp(22px,3.4vw,38px);line-height:1.25;margin:0;letter-spacing:.02em}
-  h1 .sub{display:block;font-size:clamp(14px,1.8vw,19px);font-weight:700;color:#40534a;margin-top:6px}
-  .badge{background:#10231a;color:#fff;border-radius:999px;padding:8px 14px;font-weight:800;font-size:13px;white-space:nowrap}
-  .badge b{color:var(--ball)}
-  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
-  button{appearance:none;border:2px solid #10231a;background:#fff;color:#10231a;border-radius:999px;
-    padding:10px 18px;font:inherit;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #10231a}
-  button:active{transform:translateY(2px);box-shadow:0 1px 0 #10231a}
-  button.active{background:var(--ball)}
-  button.branch.active{background:var(--nojima);color:#fff}
-  .phase{margin-left:auto;font-weight:800;background:#fff;border:2px solid #10231a;border-radius:12px;padding:9px 14px;min-height:44px}
-  .stage{background:#1d6b35;border:3px solid #10231a;border-radius:18px;overflow:hidden;
-    box-shadow:0 14px 34px rgba(16,35,26,.28)}
+  body{margin:0;color:var(--ink);font-family:var(--sans);
+    background:
+      radial-gradient(1100px 520px at 85% -10%, rgba(196,147,99,.20), transparent 60%),
+      radial-gradient(900px 600px at -10% 0%, rgba(133,151,178,.28), transparent 55%),
+      linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+    min-height:100vh}
+  .wrap{max-width:1180px;margin:0 auto;padding:26px 18px 38px}
+  header{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;
+    margin-bottom:14px;padding-bottom:16px;border-bottom:2px solid var(--gold)}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:.28em;color:var(--gold);margin:0 0 8px}
+  h1{font-family:var(--serif);font-size:clamp(24px,3.6vw,40px);line-height:1.3;margin:0;letter-spacing:.03em;color:#fff}
+  h1 .sub{display:block;font-family:var(--sans);font-size:clamp(14px,1.8vw,19px);font-weight:700;color:var(--steel);margin-top:8px;letter-spacing:.02em}
+  .badge{background:transparent;color:#F2B8B5;border:1.5px solid var(--warn);border-radius:999px;
+    padding:8px 14px;font-weight:800;font-size:13px;white-space:nowrap}
+  .badge b{color:#fff}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0}
+  button{appearance:none;border:1.5px solid var(--steel);background:rgba(133,151,178,.14);color:var(--ink);
+    border-radius:999px;padding:10px 18px;font:inherit;font-weight:800;cursor:pointer;
+    transition:background .15s,border-color .15s,color .15s}
+  button:hover{border-color:var(--gold)}
+  button:active{transform:translateY(1px)}
+  button.active{background:var(--gold);border-color:var(--gold);color:var(--navy-deep)}
+  button.branch.active{background:var(--steel);border-color:var(--steel);color:var(--navy-deep)}
+  .phase{margin-left:auto;font-weight:800;background:rgba(11,37,53,.72);color:var(--paper);
+    border:1.5px solid var(--gold);border-radius:12px;padding:9px 14px;min-height:44px}
+  .stage{background:#174A2A;border:2px solid var(--gold);border-radius:18px;overflow:hidden;
+    box-shadow:0 18px 40px rgba(0,0,0,.45)}
   canvas{display:block;width:100%;height:auto}
   .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
-  .card{background:var(--paper);border:2px solid #10231a;border-radius:16px;padding:14px 16px}
-  .card h2{margin:0 0 8px;font-size:17px}
-  .card p,.card li{font-size:14px;line-height:1.65}
+  .card{background:rgba(133,151,178,.12);border:1px solid rgba(133,151,178,.55);
+    border-top:3px solid var(--gold);border-radius:14px;padding:15px 17px}
+  .card h2{font-family:var(--serif);margin:0 0 8px;font-size:18px;color:#fff;letter-spacing:.03em}
+  .card p,.card li{font-size:14px;line-height:1.7;color:var(--ink)}
   .card p{margin:0}.card ul{margin:0;padding-left:1.2em}
+  .card strong{color:var(--gold)}
   .num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;
-    background:#10231a;color:var(--ball);font-weight:900;margin-right:6px;vertical-align:-6px}
-  .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-size:13px;font-weight:700}
-  .dot{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid #10231a;vertical-align:-2px;margin-right:5px}
-  footer{margin-top:14px;font-size:12.5px;line-height:1.7;color:#40534a}
+    background:var(--gold);color:var(--navy-deep);font-weight:900;margin-right:7px;vertical-align:-6px;
+    font-family:var(--sans);font-size:14px}
+  .legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:13px;font-size:13px;font-weight:700;color:var(--muted)}
+  .dot{display:inline-block;width:14px;height:14px;border-radius:50%;border:2px solid var(--gold);vertical-align:-2px;margin-right:5px}
+  footer{margin-top:16px;padding-top:12px;border-top:1px solid rgba(133,151,178,.4);
+    font-size:12.5px;line-height:1.75;color:var(--muted)}
   @media(max-width:820px){.grid{grid-template-columns:1fr}.phase{margin-left:0;width:100%}}
 </style>
+
 </head>
 <body>
 <div class="wrap">
   <header>
     <div>
+      <p class="kicker">NOJIMA STELLA ｜ 試合前スカウティング</p>
       <h1>浦和3-4-2-1「利き足のねじれ」× ノジマ右ワイド
         <span class="sub">ファーサイド対角か、条件ゾーン到達からのミドルボールのクロスか</span>
       </h1>
@@ -66,11 +91,11 @@
   </div>
 
   <div class="legend">
-    <span><i class="dot" style="background:#00a6a6"></i>ノジマ</span>
-    <span><i class="dot" style="background:#d7263d"></i>浦和（3-4-2-1）</span>
-    <span><i class="dot" style="background:#ffd400"></i>ボール</span>
-    <span>◐ 黄色の扇形＝Tochitaniが内側へ入る向き（模式）</span>
-    <span>▨ 黄色ハッチ＝条件ゾーン</span>
+    <span><i class="dot" style="background:#8597B2"></i>ノジマ</span>
+    <span><i class="dot" style="background:#0B2535"></i>浦和（3-4-2-1）</span>
+    <span><i class="dot" style="background:#FFD400"></i>ボール</span>
+    <span>◐ 金色の扇形＝Tochitaniが内側へ入る向き（模式）</span>
+    <span>▨ 金色ハッチ＝条件ゾーン</span>
   </div>
 
   <section class="grid">
@@ -205,7 +230,7 @@
   function drawPitch() {
     // Mowing stripes
     for (let i = 0; i < 12; i++) {
-      ctx.fillStyle = i % 2 ? "#22753c" : "#1d6b35";
+      ctx.fillStyle = i % 2 ? "#1E5C34" : "#174A2A";
       ctx.fillRect(P.x + (P.w / 12) * i, P.y, P.w / 12 + 1, P.h);
     }
     ctx.strokeStyle = "rgba(255,255,255,.92)";
@@ -245,23 +270,23 @@
   function drawZone(active) {
     ctx.save();
     ctx.beginPath(); ctx.rect(zone.x, zone.y, zone.w, zone.h); ctx.clip();
-    ctx.fillStyle = active ? "rgba(255,212,0,.34)" : "rgba(255,212,0,.16)";
+    ctx.fillStyle = active ? "rgba(196,147,99,.38)" : "rgba(196,147,99,.18)";
     ctx.fillRect(zone.x, zone.y, zone.w, zone.h);
-    ctx.strokeStyle = "rgba(255,212,0,.75)"; ctx.lineWidth = 5;
+    ctx.strokeStyle = "rgba(196,147,99,.80)"; ctx.lineWidth = 5;
     for (let x = zone.x - zone.h; x < zone.x + zone.w; x += 18) {
       ctx.beginPath(); ctx.moveTo(x, zone.y + zone.h); ctx.lineTo(x + zone.h, zone.y); ctx.stroke();
     }
     ctx.restore();
-    ctx.strokeStyle = "#ffd400"; ctx.lineWidth = active ? 4 : 2.5;
+    ctx.strokeStyle = "#C49363"; ctx.lineWidth = active ? 4 : 2.5;
     ctx.setLineDash([8, 6]); ctx.strokeRect(zone.x, zone.y, zone.w, zone.h); ctx.setLineDash([]);
     // Dimension callouts (conditions, not measured scale)
-    ctx.fillStyle = "#10231a";
+    ctx.fillStyle = "#0B2535";
     ctx.font = "800 14px sans-serif"; ctx.textAlign = "right";
     const label = "条件ゾーン：深さ5m以内 × 幅14–22m";
     const tw = ctx.measureText(label).width + 18;
-    ctx.fillStyle = "rgba(255,212,0,.95)";
+    ctx.fillStyle = "rgba(196,147,99,.97)";
     roundRect(zone.x - tw + 6, zone.y + zone.h + 10, tw, 28, 8); ctx.fill();
-    ctx.fillStyle = "#10231a"; ctx.fillText(label, zone.x - 3, zone.y + zone.h + 29);
+    ctx.fillStyle = "#0B2535"; ctx.fillText(label, zone.x - 3, zone.y + zone.h + 29);
     ctx.textAlign = "left";
   }
 
@@ -296,11 +321,11 @@
       const base = lerp(-2.55, -1.55, opts.wedge); // delayed hip re-opening
       ctx.beginPath(); ctx.moveTo(p.x, p.y);
       ctx.arc(p.x, p.y, 40, base, base + 0.85); ctx.closePath();
-      ctx.fillStyle = "rgba(255,212,0,.42)"; ctx.fill();
-      ctx.strokeStyle = "rgba(255,212,0,.9)"; ctx.lineWidth = 2; ctx.stroke();
+      ctx.fillStyle = "rgba(196,147,99,.45)"; ctx.fill();
+      ctx.strokeStyle = "rgba(196,147,99,.95)"; ctx.lineWidth = 2; ctx.stroke();
       // curved "re-open" arrow
       ctx.beginPath(); ctx.arc(p.x, p.y, 48, base + .1, base + .95);
-      ctx.strokeStyle = "#ffd400"; ctx.lineWidth = 3; ctx.stroke();
+      ctx.strokeStyle = "#C49363"; ctx.lineWidth = 3; ctx.stroke();
     }
     ctx.beginPath(); ctx.arc(p.x, p.y, 16, 0, Math.PI * 2);
     ctx.fillStyle = color; ctx.fill();
@@ -310,7 +335,7 @@
     if (label) {
       ctx.font = "800 13px sans-serif"; ctx.textAlign = "center";
       const w = ctx.measureText(label).width + 12;
-      ctx.fillStyle = "rgba(16,35,26,.82)";
+      ctx.fillStyle = "rgba(11,37,53,.88)";
       roundRect(p.x - w / 2, p.y + 20, w, 21, 7); ctx.fill();
       ctx.fillStyle = "#fff"; ctx.fillText(label, p.x, p.y + 35);
       ctx.textAlign = "left";
@@ -321,14 +346,14 @@
     ctx.font = "800 15px sans-serif";
     const w = Math.max(...lines.map(s => ctx.measureText(s).width)) + 24;
     const h = lines.length * 21 + 16;
-    ctx.fillStyle = "rgba(244,241,230,.96)";
-    ctx.strokeStyle = "#10231a"; ctx.lineWidth = 2.5;
+    ctx.fillStyle = "rgba(11,37,53,.94)";
+    ctx.strokeStyle = "#C49363"; ctx.lineWidth = 2.5;
     roundRect(x, y, w, h, 12); ctx.fill(); ctx.stroke();
     if (anchor) {
       ctx.beginPath(); ctx.moveTo(x + w / 2, y + h); ctx.lineTo(anchor.x, anchor.y);
-      ctx.strokeStyle = "rgba(16,35,26,.75)"; ctx.lineWidth = 2; ctx.setLineDash([5, 5]); ctx.stroke(); ctx.setLineDash([]);
+      ctx.strokeStyle = "rgba(196,147,99,.85)"; ctx.lineWidth = 2; ctx.setLineDash([5, 5]); ctx.stroke(); ctx.setLineDash([]);
     }
-    ctx.fillStyle = "#10231a";
+    ctx.fillStyle = "#EEF2F6";
     lines.forEach((s, i) => ctx.fillText(s, x + 12, y + 27 + i * 21));
   }
 
@@ -346,40 +371,40 @@
     }
     if (branch === "B" && t > 0.24 && t < 0.62) {
       arrow({x: s.wide.x + 26, y: s.wide.y - 14},
-            {x: zone.x + 34, y: zone.y + zone.h - 34}, "#ffd400", 4, true);
+            {x: zone.x + 34, y: zone.y + zone.h - 34}, "#C49363", 4, true);
     }
 
     // Faint remaining Urawa shape (2 shadow forwards of 3-4-2-1, schematic)
     ctx.save(); ctx.globalAlpha = .38;
-    player({x: 560, y: 252}, "#d7263d", "#8f1023", "Ito（浦和右AM）");
-    player({x: 560, y: 392}, "#d7263d", "#8f1023", "Sakakibara（浦和左AM）");
-    player({x: 452, y: 322}, "#d7263d", "#8f1023", "Smothers");
+    player({x: 560, y: 252}, "#0B2535", "#C49363", "Ito（浦和右AM）");
+    player({x: 560, y: 392}, "#0B2535", "#C49363", "Sakakibara（浦和左AM）");
+    player({x: 452, y: 322}, "#0B2535", "#C49363", "Smothers");
     ctx.restore();
 
     // Urawa back line + DMs
-    player(s.rwb, "#d7263d", "#8f1023", "Sakurai（浦和右WB）");
-    player(s.rcb, "#d7263d", "#8f1023", "Araújo（浦和右CB）");
-    player(s.ccb, "#d7263d", "#8f1023", "Hammond（中央CB）");
-    player(s.lcb, "#d7263d", "#8f1023", "Nagashima（左CB・左利き）");
-    player(s.lwb, "#d7263d", "#8f1023", "Tochitani（左WB・右利き）", {wedge: s.twist});
-    player(s.dm1, "#d7263d", "#8f1023", "Takarada（DMCR）");
-    player(s.dm2, "#d7263d", "#8f1023", "Takatsuka（DMCL）");
-    player(s.gk, "#f4f1e6", "#10231a", "Peña（GK）");
+    player(s.rwb, "#0B2535", "#C49363", "Sakurai（浦和右WB）");
+    player(s.rcb, "#0B2535", "#C49363", "Araújo（浦和右CB）");
+    player(s.ccb, "#0B2535", "#C49363", "Hammond（中央CB）");
+    player(s.lcb, "#0B2535", "#C49363", "Nagashima（左CB・左利き）");
+    player(s.lwb, "#0B2535", "#C49363", "Tochitani（左WB・右利き）", {wedge: s.twist});
+    player(s.dm1, "#0B2535", "#C49363", "Takarada（DMCR）");
+    player(s.dm2, "#0B2535", "#C49363", "Takatsuka（DMCL）");
+    player(s.gk, "#C49363", "#0B2535", "Peña（GK）");
 
     // Nojima
-    player(s.sb, "#00a6a6", "#006d77", "Shimabukuro（右SB）");
-    player(s.ap, "#00a6a6", "#006d77", "Sasai（AP）");
-    player(s.cf, "#00a6a6", "#006d77", "Otake（CF）");
-    player(s.far, "#00a6a6", "#006d77", "Viklund（左IF・ファー）");
-    player(s.wide, "#00a6a6", "#006d77", "Tomoe（右W）");
+    player(s.sb, "#8597B2", "#0B2535", "Shimabukuro（右SB）");
+    player(s.ap, "#8597B2", "#0B2535", "Sasai（AP）");
+    player(s.cf, "#8597B2", "#0B2535", "Otake（CF）");
+    player(s.far, "#8597B2", "#0B2535", "Viklund（左IF・ファー）");
+    player(s.wide, "#8597B2", "#0B2535", "Tomoe（右W）");
 
     // Ball (yellow, lifts with shadow separation on flight)
     const lift = s.ballAir * 26;
     ctx.beginPath(); ctx.ellipse(s.ball.x, s.ball.y + 8, 11 - s.ballAir * 3, 4, 0, 0, Math.PI * 2);
     ctx.fillStyle = "rgba(0,0,0,.35)"; ctx.fill();
     ctx.beginPath(); ctx.arc(s.ball.x, s.ball.y - lift, 11 + s.ballAir * 3, 0, Math.PI * 2);
-    ctx.fillStyle = "#ffd400"; ctx.fill();
-    ctx.lineWidth = 2.5; ctx.strokeStyle = "#10231a"; ctx.stroke();
+    ctx.fillStyle = "#FFD400"; ctx.fill();
+    ctx.lineWidth = 2.5; ctx.strokeStyle = "#0B2535"; ctx.stroke();
     ctx.beginPath(); ctx.arc(s.ball.x - 4, s.ball.y - lift - 4, 3.5, 0, Math.PI * 2);
     ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.fill();
 
