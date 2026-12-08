@@ -44,6 +44,7 @@
 | 試合ルーティン要約 | [match-routine-template.md](match-routine-template.md) | 試合前後の最小チェック | 統括 |
 | サッカー分析の観点 | [football-analysis-perspectives.md](football-analysis-perspectives.md) | 4局面＋セットプレー、データと映像、仮説と反証、考察の順番、クロス偏重回避、補強含意を定期更新する成果品 | ノエル／ルチル／ミエル、統括統合 |
 | 小さな作業の手順書 | [small-tasks-procedures.md](small-tasks-procedures.md) | OneDrive取得→分類→保管→削除、fmlens保管、Otter確認、GitHubまとめプッシュ等を毎回同じ順番で効率良く行う | 統括（作業ごとに担当明示） |
+| 2D課題→検証→解決策（2029-30） | [2d-issues-verification-solutions-2029-30.md](2d-issues-verification-solutions-2029-30.md) | 課題かもしれない→2D場面→得点／失点へのつながり→戦術設定案の順で18件を蓄積し、統括が優先解決策だけ実行候補に絞る。最後に試すのはユーザー | ノエル中心、ミエル・ルチル精査、統括ピックアップ |
 
 GitHubミラー対応: `files/FORMAT.md`→`common/FORMAT.md`、
 `files/football-analysis-perspectives.md`→`common/football-analysis-perspectives.md`、
