@@ -1,0 +1,190 @@
+{
+  "format_version": 1,
+  "main_title": "fm27 2D分析プレゼン",
+  "canvas": {
+    "width": 1280,
+    "height": 720
+  },
+  "deck_css": "deck.css",
+  "theme": {
+    "id": "general_ink_navy",
+    "css_variables": {
+      "--slide-bg": "#0B2535",
+      "--slide-fg": "#E6E9EF",
+      "--slide-primary": "#8597B2",
+      "--slide-accent": "#C49363",
+      "--slide-muted": "color-mix(in srgb, var(--slide-fg) 80%, var(--slide-bg))",
+      "--slide-font-display": "\"Source Serif 4\", serif",
+      "--slide-font-body": "\"Inter\", sans-serif"
+    }
+  },
+  "slides": [
+    {
+      "index": 0,
+      "id": "cover",
+      "page_title": "fm27 2D分析8試合・4局面の結論だけ",
+      "path": "cover.html",
+      "layout": "cover"
+    },
+    {
+      "index": 1,
+      "id": "verdict-map",
+      "page_title": "解決が必要な要点は、3つだけ",
+      "path": "verdict-map.html",
+      "layout": "bento"
+    },
+    {
+      "index": 2,
+      "id": "season-overview",
+      "page_title": "8試合の収支は、はっきり黒字だ",
+      "path": "season-overview.html",
+      "layout": "hero-stats"
+    },
+    {
+      "index": 3,
+      "id": "possession",
+      "page_title": "中央は滞在しない。一瞬で使う場所",
+      "path": "possession.html",
+      "layout": "headline-bullets"
+    },
+    {
+      "index": 4,
+      "id": "buildup-routes",
+      "page_title": "ビルドアップは、左右で役割が違う",
+      "path": "buildup-routes.html",
+      "layout": "bento"
+    },
+    {
+      "index": 5,
+      "id": "zone-map",
+      "page_title": "進入はワイド、仕上げは中央への戻し",
+      "path": "zone-map.html",
+      "layout": "steps"
+    },
+    {
+      "index": 6,
+      "id": "sasai-connection",
+      "page_title": "Sasaiは、中央で受けたときだけ接続点になる",
+      "path": "sasai-connection.html",
+      "layout": "headline-bullets"
+    },
+    {
+      "index": 7,
+      "id": "winger-value",
+      "page_title": "左の価値は量ではない。対角の一本だ",
+      "path": "winger-value.html",
+      "layout": "headline-bullets"
+    },
+    {
+      "index": 8,
+      "id": "crossing",
+      "page_title": "主犯は無理上げではない。B-highだ",
+      "path": "crossing.html",
+      "layout": "comparison"
+    },
+    {
+      "index": 9,
+      "id": "cross-bands",
+      "page_title": "効くのは、中低球の帯だけだ",
+      "path": "cross-bands.html",
+      "layout": "steps"
+    },
+    {
+      "index": 10,
+      "id": "cross-abc",
+      "page_title": "クロスは、上げる瞬間の状況で判定する",
+      "path": "cross-abc.html",
+      "layout": "hero-stats"
+    },
+    {
+      "index": 11,
+      "id": "defense",
+      "page_title": "守備は「中央を空けない」に集約する",
+      "path": "defense.html",
+      "layout": "gallery"
+    },
+    {
+      "index": 12,
+      "id": "press-distance",
+      "page_title": "形は高い。でも寄せは、まだ遠い",
+      "path": "press-distance.html",
+      "layout": "hero-stats"
+    },
+    {
+      "index": 13,
+      "id": "line-gaps",
+      "page_title": "ラインが下がる時間帯に、被xGが集まる",
+      "path": "line-gaps.html",
+      "layout": "comparison"
+    },
+    {
+      "index": 14,
+      "id": "left-leak",
+      "page_title": "被クロスの漏れは、左だけだ",
+      "path": "left-leak.html",
+      "layout": "hero-stats"
+    },
+    {
+      "index": 15,
+      "id": "setpiece-defense",
+      "path": "setpiece-defense.html",
+      "layout": "statement"
+    },
+    {
+      "index": 16,
+      "id": "transition",
+      "page_title": "奪回15秒が、最大の武器",
+      "path": "transition.html",
+      "layout": "two-column"
+    },
+    {
+      "index": 17,
+      "id": "attack-transition",
+      "page_title": "奪う場所で、武器の形が変わる",
+      "path": "attack-transition.html",
+      "layout": "comparison"
+    },
+    {
+      "index": 18,
+      "id": "defense-transition",
+      "page_title": "高い位置で失うのは、安全だ",
+      "path": "defense-transition.html",
+      "layout": "gallery"
+    },
+    {
+      "index": 19,
+      "id": "midfield-load",
+      "page_title": "中盤の疲労が、プレスを買っている",
+      "path": "midfield-load.html",
+      "layout": "two-column"
+    },
+    {
+      "index": 20,
+      "id": "hypotheses",
+      "page_title": "仮説の判定 — 何を信じて、何を捨てるか",
+      "path": "hypotheses.html",
+      "layout": "bento"
+    },
+    {
+      "index": 21,
+      "id": "rejected-lessons",
+      "page_title": "捨てた仮説が、次の無駄を消す",
+      "path": "rejected-lessons.html",
+      "layout": "gallery"
+    },
+    {
+      "index": 22,
+      "id": "pending-tests",
+      "page_title": "保留は、止める条件まで決めてある",
+      "path": "pending-tests.html",
+      "layout": "hero-stats"
+    },
+    {
+      "index": 23,
+      "id": "next-match",
+      "page_title": "浦和戦では、この5点だけ見る",
+      "path": "next-match.html",
+      "layout": "closing"
+    }
+  ]
+}
