@@ -1,0 +1,12 @@
+date,competition,opponent,venue,score_nojima,score_opponent,possession_pct_nojima,xg_nojima,xg_opponent,shots_nojima,shots_opponent,shots_on_target_nojima,shots_on_target_opponent,passes_nojima,passes_opponent,pass_success_nojima,pass_success_opponent,final_third_passes_nojima,final_third_passes_opponent,final_third_arrivals_nojima,final_third_arrivals_opponent,crosses_nojima,crosses_opponent,crosses_completed_nojima,crosses_completed_opponent,corners_nojima,corners_opponent,fouls_nojima,fouls_opponent,source,status,notes
+2029-08-26,,長野,,3,0,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,fmlens記録ありとされる試合。個別スタッツは現行ファイルで未確認
+,,新潟,,0,2,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,fmlens記録ありとされる試合。日付・個別スタッツ未確認
+,カップ,日テレ・東京ヴェルディベレーザ,,0,0,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,fmlens記録ありとされる試合。日付・個別スタッツ未確認
+,,大宮,,0,0,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,fmlens記録ありとされる試合。日付・個別スタッツ未確認
+,,セレッソ大阪ヤンマーレディース,,1,4,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,スコア表記方向は集計記録どおり。要照合
+,,ちふれASエルフェン埼玉,,1,0,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,fmlens記録ありとされる試合。日付・個別スタッツ未確認
+2029-09-30,クラシエカップ,マイナビ仙台レディース,アウェイ,2,0,54,0.76,0.01,,1,,,,,,,,,,,,,,,,,,,仙台チームシート,部分確認,保持率は仙台46%から換算。仙台シュート1本
+2029-10-13,,ジェフ千葉レディース,,1,1,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,fmlens記録ありとされる試合。個別スタッツ未確認
+2029-10-20,WEリーグ,日テレ・東京ヴェルディベレーザ,アウェイ,1,3,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,個別スタッツ未確認
+,,サンフレッチェ広島レジーナ,,3,1,,,,,,,,,,,,,,,,,,,,,,,,集計記録,詳細未確認,fmlens未確認とされる試合。日付・個別スタッツ未確認
+2029-10-24,WEリーグ,三菱重工浦和レッズレディース,ホーム,1,0,55.1,0.556,0.158,5,3,2,2,654,569,575,494,187,83,95,63,31,13,3,1,4,2,5,2,fmlens解析,確認済み,得点79:42 Viklund。保持率はpossessionTime比
