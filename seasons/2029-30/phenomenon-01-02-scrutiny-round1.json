@@ -1,0 +1,475 @@
+{
+  "item1": {
+    "valid_seqs": 955,
+    "threshold_sensitivity": {
+      "20": {
+        "over": {
+          "n": 453,
+          "shot_seqs": 59,
+          "rate_pct": 13.0
+        },
+        "under": {
+          "n": 502,
+          "shot_seqs": 24,
+          "rate_pct": 4.8
+        }
+      },
+      "30": {
+        "over": {
+          "n": 314,
+          "shot_seqs": 50,
+          "rate_pct": 15.9
+        },
+        "under": {
+          "n": 641,
+          "shot_seqs": 33,
+          "rate_pct": 5.1
+        }
+      },
+      "40": {
+        "over": {
+          "n": 198,
+          "shot_seqs": 39,
+          "rate_pct": 19.7
+        },
+        "under": {
+          "n": 757,
+          "shot_seqs": 44,
+          "rate_pct": 5.8
+        }
+      },
+      "45": {
+        "over": {
+          "n": 158,
+          "shot_seqs": 37,
+          "rate_pct": 23.4
+        },
+        "under": {
+          "n": 797,
+          "shot_seqs": 46,
+          "rate_pct": 5.8
+        }
+      },
+      "50": {
+        "over": {
+          "n": 118,
+          "shot_seqs": 31,
+          "rate_pct": 26.3
+        },
+        "under": {
+          "n": 837,
+          "shot_seqs": 52,
+          "rate_pct": 6.2
+        }
+      },
+      "60": {
+        "over": {
+          "n": 78,
+          "shot_seqs": 22,
+          "rate_pct": 28.2
+        },
+        "under": {
+          "n": 877,
+          "shot_seqs": 61,
+          "rate_pct": 7.0
+        }
+      },
+      "75": {
+        "over": {
+          "n": 38,
+          "shot_seqs": 8,
+          "rate_pct": 21.1
+        },
+        "under": {
+          "n": 917,
+          "shot_seqs": 75,
+          "rate_pct": 8.2
+        }
+      }
+    },
+    "first_shot_truncation": {
+      "20": {
+        "over": {
+          "n": 442,
+          "shot_seqs": 48,
+          "rate_pct": 10.9
+        },
+        "under": {
+          "n": 513,
+          "shot_seqs": 35,
+          "rate_pct": 6.8
+        }
+      },
+      "30": {
+        "over": {
+          "n": 297,
+          "shot_seqs": 33,
+          "rate_pct": 11.1
+        },
+        "under": {
+          "n": 658,
+          "shot_seqs": 50,
+          "rate_pct": 7.6
+        }
+      },
+      "40": {
+        "over": {
+          "n": 181,
+          "shot_seqs": 22,
+          "rate_pct": 12.2
+        },
+        "under": {
+          "n": 774,
+          "shot_seqs": 61,
+          "rate_pct": 7.9
+        }
+      },
+      "45": {
+        "over": {
+          "n": 140,
+          "shot_seqs": 19,
+          "rate_pct": 13.6
+        },
+        "under": {
+          "n": 815,
+          "shot_seqs": 64,
+          "rate_pct": 7.9
+        }
+      },
+      "50": {
+        "over": {
+          "n": 103,
+          "shot_seqs": 16,
+          "rate_pct": 15.5
+        },
+        "under": {
+          "n": 852,
+          "shot_seqs": 67,
+          "rate_pct": 7.9
+        }
+      },
+      "60": {
+        "over": {
+          "n": 68,
+          "shot_seqs": 12,
+          "rate_pct": 17.6
+        },
+        "under": {
+          "n": 887,
+          "shot_seqs": 71,
+          "rate_pct": 8.0
+        }
+      },
+      "75": {
+        "over": {
+          "n": 34,
+          "shot_seqs": 4,
+          "rate_pct": 11.8
+        },
+        "under": {
+          "n": 921,
+          "shot_seqs": 79,
+          "rate_pct": 8.6
+        }
+      }
+    },
+    "beleza_excl_over45": {
+      "n": 125,
+      "shot_seqs": 33,
+      "rate_pct": 26.4
+    },
+    "beleza_excl_under45": {
+      "n": 628,
+      "shot_seqs": 37,
+      "rate_pct": 5.9
+    },
+    "start_third_valid": {
+      "自陣サード": {
+        "over45": {
+          "n": 83,
+          "shot_seqs": 11,
+          "rate_pct": 13.3
+        },
+        "under45": {
+          "n": 381,
+          "shot_seqs": 20,
+          "rate_pct": 5.2
+        }
+      },
+      "ミドルサード": {
+        "over45": {
+          "n": 58,
+          "shot_seqs": 21,
+          "rate_pct": 36.2
+        },
+        "under45": {
+          "n": 325,
+          "shot_seqs": 13,
+          "rate_pct": 4.0
+        }
+      },
+      "ファイナルサード": {
+        "over45": {
+          "n": 17,
+          "shot_seqs": 5,
+          "rate_pct": 29.4
+        },
+        "under45": {
+          "n": 91,
+          "shot_seqs": 13,
+          "rate_pct": 14.3
+        }
+      }
+    },
+    "score_long_share_valid": {
+      "リード": {
+        "n": 332,
+        "over45": 55,
+        "share_pct": 16.6
+      },
+      "同点": {
+        "n": 540,
+        "over45": 90,
+        "share_pct": 16.7
+      },
+      "ビハインド": {
+        "n": 83,
+        "over45": 13,
+        "share_pct": 15.7
+      }
+    },
+    "first_shot_hazard": {
+      "0-15秒": {
+        "first_shot_events": 29,
+        "at_risk": 952,
+        "exposure_min": 180.0,
+        "per_100_seq_min": 16.1
+      },
+      "15-30秒": {
+        "first_shot_events": 21,
+        "at_risk": 540,
+        "exposure_min": 102.6,
+        "per_100_seq_min": 20.5
+      },
+      "30-45秒": {
+        "first_shot_events": 13,
+        "at_risk": 297,
+        "exposure_min": 53.7,
+        "per_100_seq_min": 24.2
+      },
+      "45-60秒": {
+        "first_shot_events": 7,
+        "at_risk": 140,
+        "exposure_min": 24.3,
+        "per_100_seq_min": 28.8
+      },
+      "60-90秒": {
+        "first_shot_events": 10,
+        "at_risk": 68,
+        "exposure_min": 18.3,
+        "per_100_seq_min": 54.5
+      }
+    },
+    "landmark_ft_strict_windows": {
+      "0": {
+        "continuing_ft": 108,
+        "shot_next15_all": 15,
+        "ended_in_15s_window_without_shot": 43,
+        "strict_window10s": {
+          "n": 65,
+          "shot_seqs": 5,
+          "rate_pct": 7.7
+        },
+        "strict_window15s": {
+          "n": 54,
+          "shot_seqs": 4,
+          "rate_pct": 7.4
+        },
+        "strict_window30s": {
+          "n": 35,
+          "shot_seqs": 4,
+          "rate_pct": 11.4
+        }
+      },
+      "15": {
+        "continuing_ft": 188,
+        "shot_next15_all": 14,
+        "ended_in_15s_window_without_shot": 102,
+        "strict_window10s": {
+          "n": 98,
+          "shot_seqs": 3,
+          "rate_pct": 3.1
+        },
+        "strict_window15s": {
+          "n": 76,
+          "shot_seqs": 4,
+          "rate_pct": 5.3
+        },
+        "strict_window30s": {
+          "n": 42,
+          "shot_seqs": 5,
+          "rate_pct": 11.9
+        }
+      },
+      "30": {
+        "continuing_ft": 132,
+        "shot_next15_all": 13,
+        "ended_in_15s_window_without_shot": 63,
+        "strict_window10s": {
+          "n": 66,
+          "shot_seqs": 4,
+          "rate_pct": 6.1
+        },
+        "strict_window15s": {
+          "n": 61,
+          "shot_seqs": 5,
+          "rate_pct": 8.2
+        },
+        "strict_window30s": {
+          "n": 25,
+          "shot_seqs": 5,
+          "rate_pct": 20.0
+        }
+      },
+      "45": {
+        "continuing_ft": 91,
+        "shot_next15_all": 6,
+        "ended_in_15s_window_without_shot": 53,
+        "strict_window10s": {
+          "n": 41,
+          "shot_seqs": 1,
+          "rate_pct": 2.4
+        },
+        "strict_window15s": {
+          "n": 33,
+          "shot_seqs": 1,
+          "rate_pct": 3.0
+        },
+        "strict_window30s": {
+          "n": 14,
+          "shot_seqs": 1,
+          "rate_pct": 7.1
+        }
+      },
+      "60": {
+        "continuing_ft": 53,
+        "shot_next15_all": 7,
+        "ended_in_15s_window_without_shot": 24,
+        "strict_window10s": {
+          "n": 31,
+          "shot_seqs": 1,
+          "rate_pct": 3.2
+        },
+        "strict_window15s": {
+          "n": 22,
+          "shot_seqs": 0,
+          "rate_pct": 0.0
+        },
+        "strict_window30s": {
+          "n": 13,
+          "shot_seqs": 1,
+          "rate_pct": 7.7
+        }
+      }
+    }
+  },
+  "item2": {
+    "definition": "主定義（Wyscout式30/15/10m）の完了パス。窓は同一ピリオド・相手保持で打ち切り（既存15秒定義を10/30秒へ拡張）",
+    "kitahara": {
+      "n": 81,
+      "window10s": {
+        "shot_passes": 2,
+        "rate_pct": 2.5,
+        "xg_per_pass": 0.0077,
+        "unique_shots_attributed": 2,
+        "duplicate_attributions": 0
+      },
+      "window15s": {
+        "shot_passes": 2,
+        "rate_pct": 2.5,
+        "xg_per_pass": 0.0077,
+        "unique_shots_attributed": 2,
+        "duplicate_attributions": 0
+      },
+      "window30s": {
+        "shot_passes": 6,
+        "rate_pct": 7.4,
+        "xg_per_pass": 0.0209,
+        "unique_shots_attributed": 5,
+        "duplicate_attributions": 1
+      }
+    },
+    "shimabukuro": {
+      "n": 105,
+      "window10s": {
+        "shot_passes": 9,
+        "rate_pct": 8.6,
+        "xg_per_pass": 0.013,
+        "unique_shots_attributed": 9,
+        "duplicate_attributions": 0
+      },
+      "window15s": {
+        "shot_passes": 11,
+        "rate_pct": 10.5,
+        "xg_per_pass": 0.0192,
+        "unique_shots_attributed": 11,
+        "duplicate_attributions": 0
+      },
+      "window30s": {
+        "shot_passes": 12,
+        "rate_pct": 11.4,
+        "xg_per_pass": 0.0192,
+        "unique_shots_attributed": 12,
+        "duplicate_attributions": 0
+      }
+    },
+    "team_excl_kitahara": {
+      "n": 540,
+      "window10s": {
+        "shot_passes": 48,
+        "rate_pct": 8.9,
+        "xg_per_pass": 0.0133,
+        "unique_shots_attributed": 42,
+        "duplicate_attributions": 7
+      },
+      "window15s": {
+        "shot_passes": 63,
+        "rate_pct": 11.7,
+        "xg_per_pass": 0.0197,
+        "unique_shots_attributed": 51,
+        "duplicate_attributions": 14
+      },
+      "window30s": {
+        "shot_passes": 72,
+        "rate_pct": 13.3,
+        "xg_per_pass": 0.0226,
+        "unique_shots_attributed": 55,
+        "duplicate_attributions": 19
+      }
+    },
+    "team_all": {
+      "n": 621,
+      "window10s": {
+        "shot_passes": 50,
+        "rate_pct": 8.1,
+        "xg_per_pass": 0.0125,
+        "unique_shots_attributed": 44,
+        "duplicate_attributions": 7
+      },
+      "window15s": {
+        "shot_passes": 65,
+        "rate_pct": 10.5,
+        "xg_per_pass": 0.0182,
+        "unique_shots_attributed": 53,
+        "duplicate_attributions": 14
+      },
+      "window30s": {
+        "shot_passes": 78,
+        "rate_pct": 12.6,
+        "xg_per_pass": 0.0223,
+        "unique_shots_attributed": 59,
+        "duplicate_attributions": 21
+      }
+    }
+  }
+}

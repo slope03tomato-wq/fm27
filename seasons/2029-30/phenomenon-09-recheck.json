@@ -1,0 +1,1557 @@
+{
+ "scope": {
+  "matches": 9,
+  "beleza_matches": 2,
+  "source": "winger-brake-sb-acceleration-analysis.json"
+ },
+ "phenomenon": {
+  "receptions": 331,
+  "back": {
+   "k": 104,
+   "n": 331,
+   "pct": 31.4,
+   "wilson95_pct": [
+    26.7,
+    36.6
+   ]
+  },
+  "lateral": {
+   "k": 26,
+   "n": 331,
+   "pct": 7.9,
+   "wilson95_pct": [
+    5.4,
+    11.3
+   ]
+  },
+  "forward": {
+   "k": 82,
+   "n": 331,
+   "pct": 24.8,
+   "wilson95_pct": [
+    20.4,
+    29.7
+   ]
+  },
+  "cross": {
+   "k": 42,
+   "n": 331,
+   "pct": 12.7,
+   "wilson95_pct": [
+    9.5,
+    16.7
+   ]
+  },
+  "no_next": {
+   "k": 75,
+   "n": 331,
+   "pct": 22.7,
+   "wilson95_pct": [
+    18.5,
+    27.5
+   ]
+  },
+  "back_or_lateral_attempt": {
+   "k": 130,
+   "n": 331,
+   "pct": 39.3,
+   "wilson95_pct": [
+    34.2,
+    44.6
+   ]
+  },
+  "return_completed": {
+   "k": 122,
+   "n": 331,
+   "pct": 36.9,
+   "wilson95_pct": [
+    31.8,
+    42.2
+   ]
+  },
+  "hold_median_sec": 3.0,
+  "hold_n": 256,
+  "open_ge5_pct": 67.4,
+  "nearest_opp_median_m": 6.77
+ },
+ "contrasts": {
+  "Viklund左ワイド": {
+   "n": 191,
+   "back": {
+    "k": 74,
+    "n": 191,
+    "pct": 38.7,
+    "wilson95_pct": [
+     32.1,
+     45.8
+    ]
+   },
+   "cross": {
+    "k": 16,
+    "n": 191,
+    "pct": 8.4,
+    "wilson95_pct": [
+     5.2,
+     13.2
+    ]
+   },
+   "forward": {
+    "k": 43,
+    "n": 191,
+    "pct": 22.5,
+    "wilson95_pct": [
+     17.2,
+     28.9
+    ]
+   },
+   "open_ge5_pct": 48.2,
+   "hold_median_sec": 2.5
+  },
+  "Hamada右ワイド": {
+   "n": 68,
+   "back": {
+    "k": 23,
+    "n": 68,
+    "pct": 33.8,
+    "wilson95_pct": [
+     23.7,
+     45.7
+    ]
+   },
+   "cross": {
+    "k": 17,
+    "n": 68,
+    "pct": 25.0,
+    "wilson95_pct": [
+     16.2,
+     36.4
+    ]
+   },
+   "forward": {
+    "k": 15,
+    "n": 68,
+    "pct": 22.1,
+    "wilson95_pct": [
+     13.8,
+     33.3
+    ]
+   },
+   "open_ge5_pct": 67.6,
+   "hold_median_sec": 2.88
+  }
+ },
+ "strata": {
+  "ファイナルサード受領": {
+   "n": 149,
+   "back": {
+    "k": 42,
+    "n": 149,
+    "pct": 28.2,
+    "wilson95_pct": [
+     21.6,
+     35.9
+    ]
+   },
+   "forward": {
+    "k": 24,
+    "n": 149,
+    "pct": 16.1,
+    "wilson95_pct": [
+     11.1,
+     22.8
+    ]
+   },
+   "cross": {
+    "k": 35,
+    "n": 149,
+    "pct": 23.5,
+    "wilson95_pct": [
+     17.4,
+     30.9
+    ]
+   },
+   "open_ge5_pct": 53.0,
+   "shot15_pct": 10.7,
+   "xg15_per": 0.0114
+  },
+  "ミドルサード受領": {
+   "n": 161,
+   "back": {
+    "k": 54,
+    "n": 161,
+    "pct": 33.5,
+    "wilson95_pct": [
+     26.7,
+     41.1
+    ]
+   },
+   "forward": {
+    "k": 50,
+    "n": 161,
+    "pct": 31.1,
+    "wilson95_pct": [
+     24.4,
+     38.6
+    ]
+   },
+   "cross": {
+    "k": 7,
+    "n": 161,
+    "pct": 4.3,
+    "wilson95_pct": [
+     2.1,
+     8.7
+    ]
+   },
+   "open_ge5_pct": 77.6,
+   "shot15_pct": 4.3,
+   "xg15_per": 0.0033
+  },
+  "自陣サード受領": {
+   "n": 21,
+   "back": {
+    "k": 8,
+    "n": 21,
+    "pct": 38.1,
+    "wilson95_pct": [
+     20.8,
+     59.1
+    ]
+   },
+   "forward": {
+    "k": 8,
+    "n": 21,
+    "pct": 38.1,
+    "wilson95_pct": [
+     20.8,
+     59.1
+    ]
+   },
+   "cross": {
+    "k": 0,
+    "n": 21,
+    "pct": 0.0,
+    "wilson95_pct": [
+     0,
+     15.5
+    ]
+   },
+   "open_ge5_pct": 90.5,
+   "shot15_pct": 0.0,
+   "xg15_per": 0.0
+  },
+  "Sasai受けられる位置": {
+   "n": 70,
+   "back": {
+    "k": 19,
+    "n": 70,
+    "pct": 27.1,
+    "wilson95_pct": [
+     18.1,
+     38.5
+    ]
+   },
+   "forward": {
+    "k": 32,
+    "n": 70,
+    "pct": 45.7,
+    "wilson95_pct": [
+     34.6,
+     57.3
+    ]
+   },
+   "cross": {
+    "k": 3,
+    "n": 70,
+    "pct": 4.3,
+    "wilson95_pct": [
+     1.5,
+     11.9
+    ]
+   },
+   "open_ge5_pct": 78.6,
+   "shot15_pct": 2.9,
+   "xg15_per": 0.0061
+  },
+  "Sasai受けられない位置": {
+   "n": 261,
+   "back": {
+    "k": 85,
+    "n": 261,
+    "pct": 32.6,
+    "wilson95_pct": [
+     27.2,
+     38.5
+    ]
+   },
+   "forward": {
+    "k": 50,
+    "n": 261,
+    "pct": 19.2,
+    "wilson95_pct": [
+     14.8,
+     24.4
+    ]
+   },
+   "cross": {
+    "k": 39,
+    "n": 261,
+    "pct": 14.9,
+    "wilson95_pct": [
+     11.1,
+     19.8
+    ]
+   },
+   "open_ge5_pct": 64.4,
+   "shot15_pct": 8.0,
+   "xg15_per": 0.0069
+  },
+  "by_sender": {
+   "shimabukuro": {
+    "reception": {
+     "label": "Tomoe右ワイド受領 Shimabukuroから",
+     "n": 141,
+     "senders": {
+      "Namie Shimabukuro": 141
+     },
+     "end_third": {
+      "ミドルサード": 69,
+      "ファイナルサード": 66,
+      "自陣サード": 6
+     },
+     "end_lane": {
+      "右ワイド": 141
+     },
+     "nearest_opp_median_m": 6.02,
+     "open_ge5_pct": 57.4,
+     "close_le3_pct": 17.0,
+     "nearest_mate_excl_sender_median_m": 13.55,
+     "next_action": {
+      "後ろ向きパス": 43,
+      "前向きパス": 40,
+      "喪失（受け手の次行動なし）": 18,
+      "横向きパス": 15,
+      "クロス": 13,
+      "保持継続（15秒以内に次行動なし）": 12
+     },
+     "next_back_pct": 30.5,
+     "next_lateral_pct": 10.6,
+     "next_forward_pct": 28.4,
+     "next_cross_pct": 9.2,
+     "next_back_or_loss_pct": 43.3,
+     "hold_sec_median": 2.5,
+     "hold_sec_q25": 1.5,
+     "hold_sec_q75": 5.0,
+     "hold_n": 111,
+     "move_ay_max_gain_median_m": 4.57,
+     "move_lx_end_change_median_m": 0.6,
+     "passed_nearest_opp_pct": 71.6,
+     "shot15_pct": 4.3,
+     "xg15_per": 0.0056,
+     "loss15_pct": 57.4
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 Shimabukuroから 受領後15秒",
+     "n": 141,
+     "shot_n": 6,
+     "shot_pct": 4.3,
+     "xg_sum": 0.795,
+     "xg_per": 0.0056,
+     "loss_pct": 57.4,
+     "final_central_hs_pct": 31.9,
+     "left_pct": 7.8,
+     "right_wide_again_pct": 46.1,
+     "completed_passes_median": 1,
+     "first_central_sec_median": 6.25,
+     "max_ay_median_m": 23.02
+    }
+   },
+   "others": {
+    "reception": {
+     "label": "Tomoe右ワイド受領 他者から",
+     "n": 190,
+     "senders": {
+      "Yua Sasai": 73,
+      "Mayu Otake": 20,
+      "Aki Kiryu": 20,
+      "Patrícia Barreiros": 17,
+      "Daria Sokołowska": 16,
+      "Momo Nakao": 11
+     },
+     "end_third": {
+      "ファイナルサード": 83,
+      "自陣サード": 15,
+      "ミドルサード": 92
+     },
+     "end_lane": {
+      "右ワイド": 190
+     },
+     "nearest_opp_median_m": 7.35,
+     "open_ge5_pct": 74.7,
+     "close_le3_pct": 10.0,
+     "nearest_mate_excl_sender_median_m": 12.95,
+     "next_action": {
+      "後ろ向きパス": 61,
+      "前向きパス": 42,
+      "喪失（受け手の次行動なし）": 31,
+      "クロス": 29,
+      "保持継続（15秒以内に次行動なし）": 14,
+      "横向きパス": 11,
+      "シュート": 2
+     },
+     "next_back_pct": 32.1,
+     "next_lateral_pct": 5.8,
+     "next_forward_pct": 22.1,
+     "next_cross_pct": 15.3,
+     "next_back_or_loss_pct": 48.4,
+     "hold_sec_median": 3.25,
+     "hold_sec_q25": 1.5,
+     "hold_sec_q75": 5.25,
+     "hold_n": 145,
+     "move_ay_max_gain_median_m": 6.76,
+     "move_lx_end_change_median_m": 0.7,
+     "passed_nearest_opp_pct": 80.5,
+     "shot15_pct": 8.9,
+     "xg15_per": 0.0076,
+     "loss15_pct": 57.9
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 他者から 受領後15秒",
+     "n": 190,
+     "shot_n": 17,
+     "shot_pct": 8.9,
+     "xg_sum": 1.445,
+     "xg_per": 0.0076,
+     "loss_pct": 57.9,
+     "final_central_hs_pct": 34.7,
+     "left_pct": 10.0,
+     "right_wide_again_pct": 42.1,
+     "completed_passes_median": 1.0,
+     "first_central_sec_median": 6.5,
+     "max_ay_median_m": 29.29
+    }
+   }
+  },
+  "by_score": {
+   "leading": {
+    "reception": {
+     "label": "Tomoe右ワイド受領 リード時",
+     "n": 67,
+     "senders": {
+      "Namie Shimabukuro": 29,
+      "Yua Sasai": 13,
+      "Yuna Hazekawa": 7,
+      "Patrícia Barreiros": 5,
+      "Shuka Kitahara": 4,
+      "Momo Nakao": 2
+     },
+     "end_third": {
+      "ファイナルサード": 32,
+      "ミドルサード": 28,
+      "自陣サード": 7
+     },
+     "end_lane": {
+      "右ワイド": 67
+     },
+     "nearest_opp_median_m": 6.57,
+     "open_ge5_pct": 61.2,
+     "close_le3_pct": 19.4,
+     "nearest_mate_excl_sender_median_m": 13.64,
+     "next_action": {
+      "後ろ向きパス": 23,
+      "喪失（受け手の次行動なし）": 15,
+      "前向きパス": 11,
+      "クロス": 7,
+      "保持継続（15秒以内に次行動なし）": 5,
+      "横向きパス": 4,
+      "シュート": 2
+     },
+     "next_back_pct": 34.3,
+     "next_lateral_pct": 6.0,
+     "next_forward_pct": 16.4,
+     "next_cross_pct": 10.4,
+     "next_back_or_loss_pct": 56.7,
+     "hold_sec_median": 2.75,
+     "hold_sec_q25": 1.5,
+     "hold_sec_q75": 5.0,
+     "hold_n": 47,
+     "move_ay_max_gain_median_m": 5.28,
+     "move_lx_end_change_median_m": 0.68,
+     "passed_nearest_opp_pct": 83.6,
+     "shot15_pct": 11.9,
+     "xg15_per": 0.0112,
+     "loss15_pct": 59.7
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 リード時 受領後15秒",
+     "n": 67,
+     "shot_n": 8,
+     "shot_pct": 11.9,
+     "xg_sum": 0.748,
+     "xg_per": 0.0112,
+     "loss_pct": 59.7,
+     "final_central_hs_pct": 26.9,
+     "left_pct": 7.5,
+     "right_wide_again_pct": 35.8,
+     "completed_passes_median": 1,
+     "first_central_sec_median": 7.12,
+     "max_ay_median_m": 25.79
+    }
+   },
+   "drawing": {
+    "reception": {
+     "label": "Tomoe右ワイド受領 同点時",
+     "n": 227,
+     "senders": {
+      "Namie Shimabukuro": 101,
+      "Yua Sasai": 55,
+      "Mayu Otake": 14,
+      "Daria Sokołowska": 13,
+      "Patrícia Barreiros": 12,
+      "Momo Nakao": 9
+     },
+     "end_third": {
+      "ミドルサード": 104,
+      "ファイナルサード": 110,
+      "自陣サード": 13
+     },
+     "end_lane": {
+      "右ワイド": 227
+     },
+     "nearest_opp_median_m": 6.71,
+     "open_ge5_pct": 68.7,
+     "close_le3_pct": 11.9,
+     "nearest_mate_excl_sender_median_m": 12.91,
+     "next_action": {
+      "後ろ向きパス": 67,
+      "前向きパス": 59,
+      "クロス": 33,
+      "喪失（受け手の次行動なし）": 28,
+      "横向きパス": 20,
+      "保持継続（15秒以内に次行動なし）": 20
+     },
+     "next_back_pct": 29.5,
+     "next_lateral_pct": 8.8,
+     "next_forward_pct": 26.0,
+     "next_cross_pct": 14.5,
+     "next_back_or_loss_pct": 41.9,
+     "hold_sec_median": 3.0,
+     "hold_sec_q25": 1.5,
+     "hold_sec_q75": 5.0,
+     "hold_n": 179,
+     "move_ay_max_gain_median_m": 5.34,
+     "move_lx_end_change_median_m": 0.62,
+     "passed_nearest_opp_pct": 75.8,
+     "shot15_pct": 6.2,
+     "xg15_per": 0.0058,
+     "loss15_pct": 56.4
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 同点時 受領後15秒",
+     "n": 227,
+     "shot_n": 14,
+     "shot_pct": 6.2,
+     "xg_sum": 1.312,
+     "xg_per": 0.0058,
+     "loss_pct": 56.4,
+     "final_central_hs_pct": 37.4,
+     "left_pct": 8.8,
+     "right_wide_again_pct": 46.3,
+     "completed_passes_median": 1,
+     "first_central_sec_median": 6.25,
+     "max_ay_median_m": 27.36
+    }
+   },
+   "trailing": {
+    "reception": {
+     "label": "Tomoe右ワイド受領 ビハインド時",
+     "n": 37,
+     "senders": {
+      "Namie Shimabukuro": 11,
+      "Aki Kiryu": 11,
+      "Yua Sasai": 5,
+      "Mayu Otake": 4,
+      "Daria Sokołowska": 2,
+      "Emma Viklund": 2
+     },
+     "end_third": {
+      "ミドルサード": 29,
+      "ファイナルサード": 7,
+      "自陣サード": 1
+     },
+     "end_lane": {
+      "右ワイド": 37
+     },
+     "nearest_opp_median_m": 8.57,
+     "open_ge5_pct": 70.3,
+     "close_le3_pct": 8.1,
+     "nearest_mate_excl_sender_median_m": 13.9,
+     "next_action": {
+      "後ろ向きパス": 14,
+      "前向きパス": 12,
+      "喪失（受け手の次行動なし）": 6,
+      "横向きパス": 2,
+      "クロス": 2,
+      "保持継続（15秒以内に次行動なし）": 1
+     },
+     "next_back_pct": 37.8,
+     "next_lateral_pct": 5.4,
+     "next_forward_pct": 32.4,
+     "next_cross_pct": 5.4,
+     "next_back_or_loss_pct": 54.1,
+     "hold_sec_median": 3.0,
+     "hold_sec_q25": 1.5,
+     "hold_sec_q75": 6.5,
+     "hold_n": 30,
+     "move_ay_max_gain_median_m": 8.24,
+     "move_lx_end_change_median_m": 0.58,
+     "passed_nearest_opp_pct": 70.3,
+     "shot15_pct": 2.7,
+     "xg15_per": 0.0049,
+     "loss15_pct": 62.2
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 ビハインド時 受領後15秒",
+     "n": 37,
+     "shot_n": 1,
+     "shot_pct": 2.7,
+     "xg_sum": 0.18,
+     "xg_per": 0.0049,
+     "loss_pct": 62.2,
+     "final_central_hs_pct": 21.6,
+     "left_pct": 13.5,
+     "right_wide_again_pct": 43.2,
+     "completed_passes_median": 1,
+     "first_central_sec_median": 4.62,
+     "max_ay_median_m": 9.77
+    }
+   }
+  }
+ },
+ "inner_support": {
+  "inner_dist_median_m": 13.99,
+  "inner_fwd_median_m": -0.97,
+  "inner_fwd_ge0_pct": 42.3,
+  "inner_nearest_opp_median_m": 2.92,
+  "sb_dist_median_m": 13.92,
+  "sb_fwd_median_m": -12.93,
+  "sb_ahead_pct": 1.7,
+  "sb_behind_within15_pct": 68.9
+ },
+ "returns": {
+  "label": "Tomoe右ワイド受領",
+  "reception_n": 331,
+  "return_completed_n": 122,
+  "all_return": {
+   "label": "Tomoe右ワイド受領 戻し全体",
+   "n": 122,
+   "return_receivers": {
+    "Namie Shimabukuro": 51,
+    "Yua Sasai": 31,
+    "Patrícia Barreiros": 15,
+    "Daria Sokołowska": 9,
+    "Aki Kiryu": 8,
+    "Momo Nakao": 5,
+    "Yuna Hazekawa": 2,
+    "Shuka Kitahara": 1
+   },
+   "return_gain_median_m": -8.96,
+   "return_end_lane": {
+    "右ハーフスペース": 43,
+    "右ワイド": 74,
+    "中央": 4,
+    "左ハーフスペース": 1
+   },
+   "return_end_third": {
+    "ミドルサード": 72,
+    "ファイナルサード": 43,
+    "自陣サード": 7
+   },
+   "receiver_next_action": {
+    "前向きパス": 54,
+    "後ろ向きパス": 28,
+    "喪失（受け手の次行動なし）": 14,
+    "保持継続（15秒以内に次行動なし）": 12,
+    "横向きパス": 10,
+    "シュート": 2,
+    "クロス": 2
+   },
+   "after10": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後10秒",
+    "n": 122,
+    "shot_n": 8,
+    "shot_pct": 6.6,
+    "xg_sum": 0.762,
+    "xg_per": 0.0062,
+    "loss_pct": 34.4,
+    "final_central_hs_pct": 33.6,
+    "left_pct": 13.9,
+    "right_wide_again_pct": 50.8,
+    "completed_passes_median": 2.0,
+    "first_central_sec_median": 4.0,
+    "max_ay_median_m": 23.22
+   },
+   "after15": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後15秒",
+    "n": 122,
+    "shot_n": 11,
+    "shot_pct": 9.0,
+    "xg_sum": 0.953,
+    "xg_per": 0.0078,
+    "loss_pct": 51.6,
+    "final_central_hs_pct": 36.9,
+    "left_pct": 18.0,
+    "right_wide_again_pct": 51.6,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 4.75,
+    "max_ay_median_m": 26.09
+   },
+   "after30": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後30秒",
+    "n": 122,
+    "shot_n": 17,
+    "shot_pct": 13.1,
+    "xg_sum": 1.608,
+    "xg_per": 0.0132,
+    "loss_pct": 71.3,
+    "final_central_hs_pct": 41.0,
+    "left_pct": 19.7,
+    "right_wide_again_pct": 54.1,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 5.5,
+    "max_ay_median_m": 29.71
+   }
+  },
+  "back": {
+   "label": "Tomoe右ワイド受領 後ろ向き",
+   "n": 100,
+   "return_receivers": {
+    "Namie Shimabukuro": 48,
+    "Patrícia Barreiros": 14,
+    "Yua Sasai": 13,
+    "Daria Sokołowska": 9,
+    "Aki Kiryu": 8,
+    "Momo Nakao": 5,
+    "Yuna Hazekawa": 2,
+    "Shuka Kitahara": 1
+   },
+   "return_gain_median_m": -11.07,
+   "return_end_lane": {
+    "右ハーフスペース": 30,
+    "右ワイド": 65,
+    "中央": 4,
+    "左ハーフスペース": 1
+   },
+   "return_end_third": {
+    "ミドルサード": 57,
+    "ファイナルサード": 36,
+    "自陣サード": 7
+   },
+   "receiver_next_action": {
+    "前向きパス": 50,
+    "後ろ向きパス": 20,
+    "保持継続（15秒以内に次行動なし）": 10,
+    "喪失（受け手の次行動なし）": 9,
+    "横向きパス": 7,
+    "シュート": 2,
+    "クロス": 2
+   },
+   "after10": {
+    "label": "Tomoe右ワイド受領 後ろ向き 戻し完了後10秒",
+    "n": 100,
+    "shot_n": 7,
+    "shot_pct": 7.0,
+    "xg_sum": 0.762,
+    "xg_per": 0.0076,
+    "loss_pct": 31.0,
+    "final_central_hs_pct": 36.0,
+    "left_pct": 13.0,
+    "right_wide_again_pct": 55.0,
+    "completed_passes_median": 2.0,
+    "first_central_sec_median": 4.0,
+    "max_ay_median_m": 23.63
+   },
+   "after15": {
+    "label": "Tomoe右ワイド受領 後ろ向き 戻し完了後15秒",
+    "n": 100,
+    "shot_n": 9,
+    "shot_pct": 9.0,
+    "xg_sum": 0.953,
+    "xg_per": 0.0095,
+    "loss_pct": 51.0,
+    "final_central_hs_pct": 39.0,
+    "left_pct": 18.0,
+    "right_wide_again_pct": 56.0,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 4.25,
+    "max_ay_median_m": 28.29
+   },
+   "after30": {
+    "label": "Tomoe右ワイド受領 後ろ向き 戻し完了後30秒",
+    "n": 100,
+    "shot_n": 14,
+    "shot_pct": 13.0,
+    "xg_sum": 1.534,
+    "xg_per": 0.0153,
+    "loss_pct": 72.0,
+    "final_central_hs_pct": 43.0,
+    "left_pct": 19.0,
+    "right_wide_again_pct": 58.0,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 4.75,
+    "max_ay_median_m": 30.36
+   }
+  },
+  "lateral": {
+   "label": "Tomoe右ワイド受領 横向き",
+   "n": 22,
+   "return_receivers": {
+    "Yua Sasai": 18,
+    "Namie Shimabukuro": 3,
+    "Patrícia Barreiros": 1
+   },
+   "return_gain_median_m": -0.68,
+   "return_end_lane": {
+    "右ワイド": 9,
+    "右ハーフスペース": 13
+   },
+   "return_end_third": {
+    "ミドルサード": 15,
+    "ファイナルサード": 7
+   },
+   "receiver_next_action": {
+    "後ろ向きパス": 8,
+    "喪失（受け手の次行動なし）": 5,
+    "前向きパス": 4,
+    "横向きパス": 3,
+    "保持継続（15秒以内に次行動なし）": 2
+   },
+   "after10": {
+    "label": "Tomoe右ワイド受領 横向き 戻し完了後10秒",
+    "n": 22,
+    "shot_n": 1,
+    "shot_pct": 4.5,
+    "xg_sum": 0.0,
+    "xg_per": 0.0,
+    "loss_pct": 50.0,
+    "final_central_hs_pct": 22.7,
+    "left_pct": 18.2,
+    "right_wide_again_pct": 31.8,
+    "completed_passes_median": 1.0,
+    "first_central_sec_median": 6.25,
+    "max_ay_median_m": 16.73
+   },
+   "after15": {
+    "label": "Tomoe右ワイド受領 横向き 戻し完了後15秒",
+    "n": 22,
+    "shot_n": 2,
+    "shot_pct": 9.1,
+    "xg_sum": 0.0,
+    "xg_per": 0.0,
+    "loss_pct": 54.5,
+    "final_central_hs_pct": 27.3,
+    "left_pct": 18.2,
+    "right_wide_again_pct": 31.8,
+    "completed_passes_median": 2.0,
+    "first_central_sec_median": 6.88,
+    "max_ay_median_m": 20.05
+   },
+   "after30": {
+    "label": "Tomoe右ワイド受領 横向き 戻し完了後30秒",
+    "n": 22,
+    "shot_n": 3,
+    "shot_pct": 13.6,
+    "xg_sum": 0.074,
+    "xg_per": 0.0034,
+    "loss_pct": 68.2,
+    "final_central_hs_pct": 31.8,
+    "left_pct": 22.7,
+    "right_wide_again_pct": 36.4,
+    "completed_passes_median": 2.0,
+    "first_central_sec_median": 7.5,
+    "max_ay_median_m": 24.53
+   }
+  },
+  "by_receiver": {
+   "Sasai": {
+    "label": "Tomoe右ワイド受領 戻し先Sasai",
+    "n": 31,
+    "return_receivers": {
+     "Yua Sasai": 31
+    },
+    "return_gain_median_m": -1.64,
+    "return_end_lane": {
+     "右ハーフスペース": 19,
+     "右ワイド": 12
+    },
+    "return_end_third": {
+     "ミドルサード": 16,
+     "ファイナルサード": 15
+    },
+    "receiver_next_action": {
+     "後ろ向きパス": 8,
+     "前向きパス": 6,
+     "横向きパス": 5,
+     "喪失（受け手の次行動なし）": 4,
+     "保持継続（15秒以内に次行動なし）": 4,
+     "シュート": 2,
+     "クロス": 2
+    },
+    "after10": {
+     "label": "Tomoe右ワイド受領 戻し先Sasai 戻し完了後10秒",
+     "n": 31,
+     "shot_n": 2,
+     "shot_pct": 6.5,
+     "xg_sum": 0.285,
+     "xg_per": 0.0092,
+     "loss_pct": 41.9,
+     "final_central_hs_pct": 32.3,
+     "left_pct": 12.9,
+     "right_wide_again_pct": 38.7,
+     "completed_passes_median": 1,
+     "first_central_sec_median": 4.0,
+     "max_ay_median_m": 27.39
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 戻し先Sasai 戻し完了後15秒",
+     "n": 31,
+     "shot_n": 4,
+     "shot_pct": 12.9,
+     "xg_sum": 0.359,
+     "xg_per": 0.0116,
+     "loss_pct": 48.4,
+     "final_central_hs_pct": 38.7,
+     "left_pct": 12.9,
+     "right_wide_again_pct": 38.7,
+     "completed_passes_median": 2,
+     "first_central_sec_median": 5.5,
+     "max_ay_median_m": 33.47
+    },
+    "after30": {
+     "label": "Tomoe右ワイド受領 戻し先Sasai 戻し完了後30秒",
+     "n": 31,
+     "shot_n": 5,
+     "shot_pct": 16.1,
+     "xg_sum": 0.433,
+     "xg_per": 0.014,
+     "loss_pct": 64.5,
+     "final_central_hs_pct": 41.9,
+     "left_pct": 12.9,
+     "right_wide_again_pct": 41.9,
+     "completed_passes_median": 2,
+     "first_central_sec_median": 6.25,
+     "max_ay_median_m": 34.44
+    }
+   },
+   "Shimabukuro": {
+    "label": "Tomoe右ワイド受領 戻し先Shimabukuro",
+    "n": 51,
+    "return_receivers": {
+     "Namie Shimabukuro": 51
+    },
+    "return_gain_median_m": -11.79,
+    "return_end_lane": {
+     "右ワイド": 47,
+     "右ハーフスペース": 4
+    },
+    "return_end_third": {
+     "ミドルサード": 25,
+     "ファイナルサード": 22,
+     "自陣サード": 4
+    },
+    "receiver_next_action": {
+     "前向きパス": 27,
+     "後ろ向きパス": 9,
+     "喪失（受け手の次行動なし）": 6,
+     "保持継続（15秒以内に次行動なし）": 5,
+     "横向きパス": 4
+    },
+    "after10": {
+     "label": "Tomoe右ワイド受領 戻し先Shimabukuro 戻し完了後10秒",
+     "n": 51,
+     "shot_n": 5,
+     "shot_pct": 9.8,
+     "xg_sum": 0.459,
+     "xg_per": 0.009,
+     "loss_pct": 37.3,
+     "final_central_hs_pct": 43.1,
+     "left_pct": 7.8,
+     "right_wide_again_pct": 56.9,
+     "completed_passes_median": 2,
+     "first_central_sec_median": 5.5,
+     "max_ay_median_m": 28.65
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 戻し先Shimabukuro 戻し完了後15秒",
+     "n": 51,
+     "shot_n": 6,
+     "shot_pct": 11.8,
+     "xg_sum": 0.576,
+     "xg_per": 0.0113,
+     "loss_pct": 52.9,
+     "final_central_hs_pct": 45.1,
+     "left_pct": 13.7,
+     "right_wide_again_pct": 58.8,
+     "completed_passes_median": 3,
+     "first_central_sec_median": 5.75,
+     "max_ay_median_m": 29.09
+    },
+    "after30": {
+     "label": "Tomoe右ワイド受領 戻し先Shimabukuro 戻し完了後30秒",
+     "n": 51,
+     "shot_n": 7,
+     "shot_pct": 13.7,
+     "xg_sum": 0.81,
+     "xg_per": 0.0159,
+     "loss_pct": 74.5,
+     "final_central_hs_pct": 51.0,
+     "left_pct": 15.7,
+     "right_wide_again_pct": 62.7,
+     "completed_passes_median": 3,
+     "first_central_sec_median": 6.38,
+     "max_ay_median_m": 33.47
+    }
+   },
+   "Barreiros": {
+    "label": "Tomoe右ワイド受領 戻し先Barreiros",
+    "n": 15,
+    "return_receivers": {
+     "Patrícia Barreiros": 15
+    },
+    "return_gain_median_m": -9.34,
+    "return_end_lane": {
+     "右ハーフスペース": 7,
+     "右ワイド": 4,
+     "中央": 4
+    },
+    "return_end_third": {
+     "ファイナルサード": 3,
+     "ミドルサード": 12
+    },
+    "receiver_next_action": {
+     "前向きパス": 10,
+     "後ろ向きパス": 3,
+     "喪失（受け手の次行動なし）": 2
+    },
+    "after10": {
+     "label": "Tomoe右ワイド受領 戻し先Barreiros 戻し完了後10秒",
+     "n": 15,
+     "shot_n": 1,
+     "shot_pct": 6.7,
+     "xg_sum": 0.018,
+     "xg_per": 0.0012,
+     "loss_pct": 46.7,
+     "final_central_hs_pct": 33.3,
+     "left_pct": 13.3,
+     "right_wide_again_pct": 53.3,
+     "completed_passes_median": 2,
+     "first_central_sec_median": 4.0,
+     "max_ay_median_m": 20.43
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 戻し先Barreiros 戻し完了後15秒",
+     "n": 15,
+     "shot_n": 1,
+     "shot_pct": 6.7,
+     "xg_sum": 0.018,
+     "xg_per": 0.0012,
+     "loss_pct": 66.7,
+     "final_central_hs_pct": 40.0,
+     "left_pct": 13.3,
+     "right_wide_again_pct": 53.3,
+     "completed_passes_median": 2,
+     "first_central_sec_median": 4.0,
+     "max_ay_median_m": 26.01
+    },
+    "after30": {
+     "label": "Tomoe右ワイド受領 戻し先Barreiros 戻し完了後30秒",
+     "n": 15,
+     "shot_n": 3,
+     "shot_pct": 20.0,
+     "xg_sum": 0.142,
+     "xg_per": 0.0095,
+     "loss_pct": 80.0,
+     "final_central_hs_pct": 40.0,
+     "left_pct": 13.3,
+     "right_wide_again_pct": 53.3,
+     "completed_passes_median": 2,
+     "first_central_sec_median": 4.0,
+     "max_ay_median_m": 26.01
+    }
+   },
+   "Hazekawa": {
+    "label": "Tomoe右ワイド受領 戻し先Hazekawa",
+    "n": 2,
+    "return_receivers": {
+     "Yuna Hazekawa": 2
+    },
+    "return_gain_median_m": -7.1,
+    "return_end_lane": {
+     "右ワイド": 2
+    },
+    "return_end_third": {
+     "ミドルサード": 2
+    },
+    "receiver_next_action": {
+     "後ろ向きパス": 2
+    },
+    "after10": {
+     "label": "Tomoe右ワイド受領 戻し先Hazekawa 戻し完了後10秒",
+     "n": 2,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 0.0,
+     "final_central_hs_pct": 0.0,
+     "left_pct": 0.0,
+     "right_wide_again_pct": 100.0,
+     "completed_passes_median": 3.5,
+     "first_central_sec_median": null,
+     "max_ay_median_m": 9.36
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 戻し先Hazekawa 戻し完了後15秒",
+     "n": 2,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 50.0,
+     "final_central_hs_pct": 0.0,
+     "left_pct": 0.0,
+     "right_wide_again_pct": 100.0,
+     "completed_passes_median": 3.5,
+     "first_central_sec_median": null,
+     "max_ay_median_m": 9.36
+    },
+    "after30": {
+     "label": "Tomoe右ワイド受領 戻し先Hazekawa 戻し完了後30秒",
+     "n": 2,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 50.0,
+     "final_central_hs_pct": 0.0,
+     "left_pct": 0.0,
+     "right_wide_again_pct": 100.0,
+     "completed_passes_median": 3.5,
+     "first_central_sec_median": null,
+     "max_ay_median_m": 9.36
+    }
+   },
+   "Kitahara": {
+    "label": "Tomoe右ワイド受領 戻し先Kitahara",
+    "n": 1,
+    "return_receivers": {
+     "Shuka Kitahara": 1
+    },
+    "return_gain_median_m": -16.8,
+    "return_end_lane": {
+     "左ハーフスペース": 1
+    },
+    "return_end_third": {
+     "ファイナルサード": 1
+    },
+    "receiver_next_action": {
+     "前向きパス": 1
+    },
+    "after10": {
+     "label": "Tomoe右ワイド受領 戻し先Kitahara 戻し完了後10秒",
+     "n": 1,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 0.0,
+     "final_central_hs_pct": 100.0,
+     "left_pct": 100.0,
+     "right_wide_again_pct": 0.0,
+     "completed_passes_median": 4,
+     "first_central_sec_median": 2.0,
+     "max_ay_median_m": 47.02
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 戻し先Kitahara 戻し完了後15秒",
+     "n": 1,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 0.0,
+     "final_central_hs_pct": 100.0,
+     "left_pct": 100.0,
+     "right_wide_again_pct": 0.0,
+     "completed_passes_median": 6,
+     "first_central_sec_median": 2.0,
+     "max_ay_median_m": 47.02
+    },
+    "after30": {
+     "label": "Tomoe右ワイド受領 戻し先Kitahara 戻し完了後30秒",
+     "n": 1,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 0.0,
+     "final_central_hs_pct": 100.0,
+     "left_pct": 100.0,
+     "right_wide_again_pct": 0.0,
+     "completed_passes_median": 6,
+     "first_central_sec_median": 2.0,
+     "max_ay_median_m": 47.02
+    }
+   },
+   "Sokołowska": {
+    "label": "Tomoe右ワイド受領 戻し先Sokołowska",
+    "n": 9,
+    "return_receivers": {
+     "Daria Sokołowska": 9
+    },
+    "return_gain_median_m": -16.32,
+    "return_end_lane": {
+     "右ハーフスペース": 9
+    },
+    "return_end_third": {
+     "ミドルサード": 7,
+     "自陣サード": 2
+    },
+    "receiver_next_action": {
+     "後ろ向きパス": 4,
+     "前向きパス": 3,
+     "保持継続（15秒以内に次行動なし）": 1,
+     "横向きパス": 1
+    },
+    "after10": {
+     "label": "Tomoe右ワイド受領 戻し先Sokołowska 戻し完了後10秒",
+     "n": 9,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 0.0,
+     "final_central_hs_pct": 0.0,
+     "left_pct": 33.3,
+     "right_wide_again_pct": 44.4,
+     "completed_passes_median": 3,
+     "first_central_sec_median": null,
+     "max_ay_median_m": 9.77
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 戻し先Sokołowska 戻し完了後15秒",
+     "n": 9,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 33.3,
+     "final_central_hs_pct": 0.0,
+     "left_pct": 44.4,
+     "right_wide_again_pct": 44.4,
+     "completed_passes_median": 4,
+     "first_central_sec_median": null,
+     "max_ay_median_m": 9.77
+    },
+    "after30": {
+     "label": "Tomoe右ワイド受領 戻し先Sokołowska 戻し完了後30秒",
+     "n": 9,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 77.8,
+     "final_central_hs_pct": 0.0,
+     "left_pct": 44.4,
+     "right_wide_again_pct": 44.4,
+     "completed_passes_median": 4,
+     "first_central_sec_median": null,
+     "max_ay_median_m": 10.12
+    }
+   },
+   "その他": {
+    "label": "Tomoe右ワイド受領 戻し先その他",
+    "n": 13,
+    "return_receivers": {
+     "Aki Kiryu": 8,
+     "Momo Nakao": 5
+    },
+    "return_gain_median_m": -11.0,
+    "return_end_lane": {
+     "右ワイド": 9,
+     "右ハーフスペース": 4
+    },
+    "return_end_third": {
+     "ファイナルサード": 2,
+     "ミドルサード": 10,
+     "自陣サード": 1
+    },
+    "receiver_next_action": {
+     "前向きパス": 7,
+     "保持継続（15秒以内に次行動なし）": 2,
+     "喪失（受け手の次行動なし）": 2,
+     "後ろ向きパス": 2
+    },
+    "after10": {
+     "label": "Tomoe右ワイド受領 戻し先その他 戻し完了後10秒",
+     "n": 13,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 23.1,
+     "final_central_hs_pct": 23.1,
+     "left_pct": 23.1,
+     "right_wide_again_pct": 53.8,
+     "completed_passes_median": 3,
+     "first_central_sec_median": 3.75,
+     "max_ay_median_m": 14.9
+    },
+    "after15": {
+     "label": "Tomoe右ワイド受領 戻し先その他 戻し完了後15秒",
+     "n": 13,
+     "shot_n": 0,
+     "shot_pct": 0.0,
+     "xg_sum": 0.0,
+     "xg_per": 0.0,
+     "loss_pct": 53.8,
+     "final_central_hs_pct": 23.1,
+     "left_pct": 30.8,
+     "right_wide_again_pct": 53.8,
+     "completed_passes_median": 3,
+     "first_central_sec_median": 3.75,
+     "max_ay_median_m": 14.9
+    },
+    "after30": {
+     "label": "Tomoe右ワイド受領 戻し先その他 戻し完了後30秒",
+     "n": 13,
+     "shot_n": 2,
+     "shot_pct": 7.7,
+     "xg_sum": 0.223,
+     "xg_per": 0.0172,
+     "loss_pct": 69.2,
+     "final_central_hs_pct": 30.8,
+     "left_pct": 38.5,
+     "right_wide_again_pct": 53.8,
+     "completed_passes_median": 3,
+     "first_central_sec_median": 5.38,
+     "max_ay_median_m": 29.77
+    }
+   }
+  }
+ },
+ "next_action_outcomes": {
+  "クロス": {
+   "n": 42,
+   "shot15_pct": 21.4,
+   "xg15_per": 0.0174,
+   "loss15_pct": 83.3,
+   "final_central_hs_pct": 28.6,
+   "left_pct": 7.1
+  },
+  "前向きパス": {
+   "n": 82,
+   "shot15_pct": 4.9,
+   "xg15_per": 0.0066,
+   "loss15_pct": 64.6,
+   "final_central_hs_pct": 45.1,
+   "left_pct": 7.3
+  },
+  "横向きパス": {
+   "n": 26,
+   "shot15_pct": 0.0,
+   "xg15_per": 0.0,
+   "loss15_pct": 53.8,
+   "final_central_hs_pct": 34.6,
+   "left_pct": 15.4
+  },
+  "後ろ向きパス": {
+   "n": 104,
+   "shot15_pct": 5.8,
+   "xg15_per": 0.0072,
+   "loss15_pct": 37.5,
+   "final_central_hs_pct": 40.4,
+   "left_pct": 13.5
+  },
+  "シュート": {
+   "n": 2,
+   "shot15_pct": 100.0,
+   "xg15_per": 0.0435,
+   "loss15_pct": 50.0,
+   "final_central_hs_pct": 100.0,
+   "left_pct": 0.0
+  },
+  "次行動なし": {
+   "n": 75,
+   "shot15_pct": 2.7,
+   "xg15_per": 0.0018,
+   "loss15_pct": 65.3,
+   "final_central_hs_pct": 12.0,
+   "left_pct": 4.0
+  }
+ },
+ "sensitivity": {
+  "all9": {
+   "n": 331,
+   "hold_sec_median": 3.0,
+   "next_back_pct": 31.4,
+   "next_cross_pct": 12.7,
+   "next_forward_pct": 24.8,
+   "shot15_pct": 6.9,
+   "xg15_per": 0.0068,
+   "return_n": 122,
+   "after_return15": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後15秒",
+    "n": 122,
+    "shot_n": 11,
+    "shot_pct": 9.0,
+    "xg_sum": 0.953,
+    "xg_per": 0.0078,
+    "loss_pct": 51.6,
+    "final_central_hs_pct": 36.9,
+    "left_pct": 18.0,
+    "right_wide_again_pct": 51.6,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 4.75,
+    "max_ay_median_m": 26.09
+   },
+   "after_return30": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後30秒",
+    "n": 122,
+    "shot_n": 17,
+    "shot_pct": 13.1,
+    "xg_sum": 1.608,
+    "xg_per": 0.0132,
+    "loss_pct": 71.3,
+    "final_central_hs_pct": 41.0,
+    "left_pct": 19.7,
+    "right_wide_again_pct": 54.1,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 5.5,
+    "max_ay_median_m": 29.71
+   }
+  },
+  "excluding_beleza7": {
+   "n": 263,
+   "hold_sec_median": 3.0,
+   "next_back_pct": 28.9,
+   "next_cross_pct": 14.1,
+   "next_forward_pct": 23.2,
+   "shot15_pct": 7.6,
+   "xg15_per": 0.0078,
+   "return_n": 92,
+   "after_return15": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後15秒",
+    "n": 92,
+    "shot_n": 11,
+    "shot_pct": 12.0,
+    "xg_sum": 0.953,
+    "xg_per": 0.0104,
+    "loss_pct": 50.0,
+    "final_central_hs_pct": 38.0,
+    "left_pct": 17.4,
+    "right_wide_again_pct": 48.9,
+    "completed_passes_median": 2.0,
+    "first_central_sec_median": 4.0,
+    "max_ay_median_m": 27.02
+   },
+   "after_return30": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後30秒",
+    "n": 92,
+    "shot_n": 15,
+    "shot_pct": 15.2,
+    "xg_sum": 1.608,
+    "xg_per": 0.0175,
+    "loss_pct": 68.5,
+    "final_central_hs_pct": 43.5,
+    "left_pct": 19.6,
+    "right_wide_again_pct": 51.1,
+    "completed_passes_median": 2.0,
+    "first_central_sec_median": 4.75,
+    "max_ay_median_m": 30.08
+   }
+  },
+  "beleza_only2": {
+   "n": 68,
+   "hold_sec_median": 2.88,
+   "next_back_pct": 41.2,
+   "next_cross_pct": 7.4,
+   "next_forward_pct": 30.9,
+   "shot15_pct": 4.4,
+   "xg15_per": 0.0026,
+   "return_n": 30,
+   "after_return15": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後15秒",
+    "n": 30,
+    "shot_n": 0,
+    "shot_pct": 0.0,
+    "xg_sum": 0.0,
+    "xg_per": 0.0,
+    "loss_pct": 56.7,
+    "final_central_hs_pct": 33.3,
+    "left_pct": 20.0,
+    "right_wide_again_pct": 60.0,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 7.88,
+    "max_ay_median_m": 23.01
+   },
+   "after_return30": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後30秒",
+    "n": 30,
+    "shot_n": 2,
+    "shot_pct": 6.7,
+    "xg_sum": 0.0,
+    "xg_per": 0.0,
+    "loss_pct": 80.0,
+    "final_central_hs_pct": 33.3,
+    "left_pct": 20.0,
+    "right_wide_again_pct": 63.3,
+    "completed_passes_median": 3.5,
+    "first_central_sec_median": 7.88,
+    "max_ay_median_m": 26.63
+   }
+  }
+ },
+ "sb": {
+  "shimabukuro": {
+   "completed_n": 424,
+   "progressive_n": 105,
+   "progressive_pct": 24.8,
+   "gain_median_m": 9.86,
+   "back_pass_pct": 20.0
+  },
+  "kitahara": {
+   "completed_n": 399,
+   "progressive_n": 81,
+   "progressive_pct": 20.3,
+   "gain_median_m": 2.41,
+   "back_pass_pct": 35.6
+  }
+ },
+ "crosses_tomoe": {
+  "label": "Tomoe右ワイドからのクロス",
+  "n": 54,
+  "nearest_opp_median_m": 4.15,
+  "clean_gt3_n": 40,
+  "clean_gt3_pct": 74.1,
+  "clean_gt5_n": 20,
+  "clean_gt5_pct": 37.0,
+  "nearest_opp_le2_pct": 3.7,
+  "height": {
+   "ハイボール": 37,
+   "ミドルボール": 7,
+   "ローボール": 10
+  },
+  "completed_n": 7,
+  "completed_pct": 13.0,
+  "end_in_box_pct": 90.7,
+  "box_mates_median": 3.0,
+  "box_mates_ge3_pct": 70.4,
+  "xg20_sum": 0.576,
+  "xg20_per": 0.0107,
+  "xg15_sum": 0.996,
+  "zone": {
+   "ファイナルサード右ワイド": 54
+  }
+ }
+}

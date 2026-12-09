@@ -1,0 +1,1754 @@
+{
+ "scope": {
+  "matches": 9,
+  "beleza_matches": 2,
+  "excl_beleza_matches": 7,
+  "note": "9試合 2029-08-26〜2029-10-24。ベレーザ除外は7試合の感度"
+ },
+ "item07": {
+  "sasai_minutes": 838.4,
+  "minutes_rank": 1,
+  "minutes_top5": [
+   {
+    "player": "Sasai",
+    "minutes": 838.4
+   },
+   {
+    "player": "Shimabukuro",
+    "minutes": 778.7
+   },
+   {
+    "player": "Otake",
+    "minutes": 772.2
+   },
+   {
+    "player": "Sokołowska",
+    "minutes": 771.0
+   },
+   {
+    "player": "Iwasaki",
+    "minutes": 769.3
+   }
+  ],
+  "dist_km_per90": 11.32,
+  "fast_m_per90": 2488,
+  "functions": {
+   "receptions": {
+    "label": "受け手",
+    "n": 441,
+    "team_total": 4293,
+    "share_pct": 10.3,
+    "rank": 2,
+    "per90": 47.34,
+    "minutes": 838.4,
+    "next_player": "Hazekawa",
+    "next_n": 463,
+    "next_minutes": 654.5,
+    "next_per90": 63.67
+   },
+   "final_third_receptions": {
+    "label": "ファイナルサード受け手",
+    "n": 188,
+    "team_total": 1284,
+    "share_pct": 14.6,
+    "rank": 1,
+    "per90": 20.18,
+    "minutes": 838.4,
+    "next_player": "Tomoe",
+    "next_n": 181,
+    "next_minutes": 685.9,
+    "next_per90": 23.75
+   },
+   "shots": {
+    "label": "シュート",
+    "n": 11,
+    "team_total": 86,
+    "share_pct": 12.8,
+    "rank": 3,
+    "per90": 1.18,
+    "minutes": 838.4,
+    "next_player": "Otake",
+    "next_n": 15,
+    "next_minutes": 772.2,
+    "next_per90": 1.75
+   },
+   "corner_crosses": {
+    "label": "コーナー",
+    "n": 20,
+    "team_total": 49,
+    "share_pct": 40.8,
+    "rank": 1,
+    "per90": 2.15,
+    "minutes": 838.4,
+    "next_player": "Kitahara",
+    "next_n": 20,
+    "next_minutes": 681.4,
+    "next_per90": 2.64
+   },
+   "open_crosses": {
+    "label": "オープンプレークロス",
+    "n": 27,
+    "team_total": 200,
+    "share_pct": 13.5,
+    "rank": 3,
+    "per90": 2.9,
+    "minutes": 838.4,
+    "next_player": "Tomoe",
+    "next_n": 64,
+    "next_minutes": 685.9,
+    "next_per90": 8.4
+   },
+   "progressive_passes_gain10": {
+    "label": "前進10m以上完了パス",
+    "n": 77,
+    "team_total": 1240,
+    "share_pct": 6.2,
+    "rank": 7,
+    "per90": 8.27,
+    "minutes": 838.4,
+    "next_player": "Shimabukuro",
+    "next_n": 211,
+    "next_minutes": 778.7,
+    "next_per90": 24.39
+   }
+  },
+  "hazekawa_functions": {
+   "receptions": {
+    "label": "受け手",
+    "n": 463,
+    "team_total": 4293,
+    "share_pct": 10.8,
+    "rank": 1,
+    "per90": 63.67,
+    "minutes": 654.5,
+    "next_player": "Sasai",
+    "next_n": 441,
+    "next_minutes": 838.4,
+    "next_per90": 47.34
+   },
+   "final_third_receptions": {
+    "label": "ファイナルサード受け手",
+    "n": 143,
+    "team_total": 1284,
+    "share_pct": 11.1,
+    "rank": 4,
+    "per90": 19.66,
+    "minutes": 654.5,
+    "next_player": "Sasai",
+    "next_n": 188,
+    "next_minutes": 838.4,
+    "next_per90": 20.18
+   },
+   "shots": {
+    "label": "シュート",
+    "n": 10,
+    "team_total": 86,
+    "share_pct": 11.6,
+    "rank": 4,
+    "per90": 1.38,
+    "minutes": 654.5,
+    "next_player": "Otake",
+    "next_n": 15,
+    "next_minutes": 772.2,
+    "next_per90": 1.75
+   },
+   "corner_crosses": {
+    "label": "コーナー",
+    "n": 0,
+    "team_total": 49,
+    "share_pct": 0.0,
+    "rank": 16,
+    "per90": 0.0,
+    "minutes": 654.5,
+    "next_player": "Sasai",
+    "next_n": 20,
+    "next_minutes": 838.4,
+    "next_per90": 2.15
+   },
+   "open_crosses": {
+    "label": "オープンプレークロス",
+    "n": 6,
+    "team_total": 200,
+    "share_pct": 3.0,
+    "rank": 8,
+    "per90": 0.83,
+    "minutes": 654.5,
+    "next_player": "Tomoe",
+    "next_n": 64,
+    "next_minutes": 685.9,
+    "next_per90": 8.4
+   },
+   "progressive_passes_gain10": {
+    "label": "前進10m以上完了パス",
+    "n": 132,
+    "team_total": 1240,
+    "share_pct": 10.6,
+    "rank": 3,
+    "per90": 18.15,
+    "minutes": 654.5,
+    "next_player": "Shimabukuro",
+    "next_n": 211,
+    "next_minutes": 778.7,
+    "next_per90": 24.39
+   }
+  },
+  "hazekawa_minutes": 654.5,
+  "hazekawa_dist_km_per90": 10.95,
+  "reception_zones": {
+   "ミドルサード右ハーフスペース": 86,
+   "ファイナルサード右ハーフスペース": 86,
+   "ミドルサード中央": 77,
+   "ファイナルサード中央": 52,
+   "ファイナルサード右ワイド": 40,
+   "ミドルサード右ワイド": 38,
+   "自陣サード中央": 28,
+   "自陣サード右ハーフスペース": 17,
+   "ファイナルサード左ワイド": 9,
+   "自陣サード右ワイド": 4,
+   "自陣サード左ハーフスペース": 2,
+   "ファイナルサード左ハーフスペース": 1,
+   "ミドルサード左ハーフスペース": 1
+  },
+  "reception_zone_total": 441,
+  "right_halfspace_n": 172,
+  "right_halfspace_pct": 39.0,
+  "recv_nearest_opp_median_m": 4.72,
+  "recv_nearest_opp_lt3_pct": 22.2,
+  "bands": {
+   "0-30分": {
+    "minutes": 270.0,
+    "dist_km_per90": 12.26,
+    "receptions_per90": 56.67,
+    "pass_attempts_per90": 54.67,
+    "pass_completion_pct": 87.2,
+    "receptions_n": 170,
+    "pass_attempts_n": 164,
+    "receptions_index_vs_0_30": 100
+   },
+   "30-60分": {
+    "minutes": 288.7,
+    "dist_km_per90": 10.63,
+    "receptions_per90": 39.6,
+    "pass_attempts_per90": 42.4,
+    "pass_completion_pct": 85.3,
+    "receptions_n": 127,
+    "pass_attempts_n": 136,
+    "receptions_index_vs_0_30": 70
+   },
+   "60-75分": {
+    "minutes": 126.4,
+    "dist_km_per90": 11.49,
+    "receptions_per90": 53.38,
+    "pass_attempts_per90": 49.82,
+    "pass_completion_pct": 81.4,
+    "receptions_n": 75,
+    "pass_attempts_n": 70,
+    "receptions_index_vs_0_30": 94
+   },
+   "75分以降": {
+    "minutes": 153.3,
+    "dist_km_per90": 10.81,
+    "receptions_per90": 40.51,
+    "pass_attempts_per90": 41.69,
+    "pass_completion_pct": 84.5,
+    "receptions_n": 69,
+    "pass_attempts_n": 71,
+    "receptions_index_vs_0_30": 71
+   }
+  },
+  "hazekawa_bands": {
+   "0-30分": {
+    "minutes": 270.0,
+    "dist_km_per90": 11.75,
+    "receptions_per90": 57.67,
+    "pass_attempts_per90": 65.0,
+    "pass_completion_pct": 92.8,
+    "receptions_n": 173,
+    "pass_attempts_n": 195
+   },
+   "30-60分": {
+    "minutes": 288.1,
+    "dist_km_per90": 10.21,
+    "receptions_per90": 64.35,
+    "pass_attempts_per90": 66.54,
+    "pass_completion_pct": 88.3,
+    "receptions_n": 206,
+    "pass_attempts_n": 213
+   },
+   "60-75分": {
+    "minutes": 58.3,
+    "dist_km_per90": 11.42,
+    "receptions_per90": 84.88,
+    "pass_attempts_per90": 94.14,
+    "pass_completion_pct": 91.8,
+    "receptions_n": 55,
+    "pass_attempts_n": 61
+   },
+   "75分以降": {
+    "minutes": 38.1,
+    "dist_km_per90": 10.11,
+    "receptions_per90": 68.5,
+    "pass_attempts_per90": 73.22,
+    "pass_completion_pct": 90.3,
+    "receptions_n": 29,
+    "pass_attempts_n": 31
+   }
+  },
+  "per_match": [
+   {
+    "date": "2029-08-26",
+    "opponent": "AC長野パルセイロ・レディース",
+    "score": "3-0",
+    "minutes": 96.0,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 47.0,
+      "score_start": 0
+     },
+     {
+      "start_min": 47.0,
+      "end_min": 94.0,
+      "score_start": 0
+     }
+    ],
+    "dist_km": 11.7,
+    "receptions": 71,
+    "shots": 3,
+    "corner_crosses": 1
+   },
+   {
+    "date": "2029-09-01",
+    "opponent": "アルビレックス新潟レディース",
+    "score": "2-0",
+    "minutes": 95.9,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 46.9,
+      "score_start": 0
+     },
+     {
+      "start_min": 46.9,
+      "end_min": 94.0,
+      "score_start": 2
+     }
+    ],
+    "dist_km": 11.2,
+    "receptions": 29,
+    "shots": 1,
+    "corner_crosses": 5
+   },
+   {
+    "date": "2029-09-16",
+    "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+    "score": "0-0",
+    "minutes": 97.0,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 48.0,
+      "score_start": 0
+     },
+     {
+      "start_min": 48.0,
+      "end_min": 94.0,
+      "score_start": 0
+     }
+    ],
+    "dist_km": 12.19,
+    "receptions": 52,
+    "shots": 2,
+    "corner_crosses": 3
+   },
+   {
+    "date": "2029-09-22",
+    "opponent": "RB大宮アルディージャWOMEN",
+    "score": "0-0",
+    "minutes": 96.3,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 46.3,
+      "score_start": 0
+     },
+     {
+      "start_min": 46.3,
+      "end_min": 95.0,
+      "score_start": 0
+     }
+    ],
+    "dist_km": 11.74,
+    "receptions": 44,
+    "shots": 0,
+    "corner_crosses": 2
+   },
+   {
+    "date": "2029-09-26",
+    "opponent": "セレッソ大阪ヤンマーレディース",
+    "score": "4-1",
+    "minutes": 96.5,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 47.5,
+      "score_start": 0
+     },
+     {
+      "start_min": 47.5,
+      "end_min": 94.1,
+      "score_start": 1
+     }
+    ],
+    "dist_km": 12.58,
+    "receptions": 57,
+    "shots": 0,
+    "corner_crosses": 1
+   },
+   {
+    "date": "2029-10-07",
+    "opponent": "ちふれASエルフェン埼玉",
+    "score": "1-0",
+    "minutes": 67.5,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 46.0,
+      "score_start": 0
+     },
+     {
+      "start_min": 46.0,
+      "end_min": 66.4,
+      "score_start": 0
+     }
+    ],
+    "dist_km": 9.23,
+    "receptions": 29,
+    "shots": 2,
+    "corner_crosses": 5
+   },
+   {
+    "date": "2029-10-13",
+    "opponent": "ジェフユナイテッド市原・千葉レディース",
+    "score": "1-1",
+    "minutes": 97.0,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 48.0,
+      "score_start": 0
+     },
+     {
+      "start_min": 48.0,
+      "end_min": 94.0,
+      "score_start": 1
+     }
+    ],
+    "dist_km": 11.97,
+    "receptions": 61,
+    "shots": 2,
+    "corner_crosses": 3
+   },
+   {
+    "date": "2029-10-20",
+    "opponent": "日テレ・東京ヴェルディベレーザ",
+    "score": "1-3",
+    "minutes": 96.1,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 47.0,
+      "score_start": 0
+     },
+     {
+      "start_min": 47.0,
+      "end_min": 94.1,
+      "score_start": -1
+     }
+    ],
+    "dist_km": 12.18,
+    "receptions": 32,
+    "shots": 1,
+    "corner_crosses": 0
+   },
+   {
+    "date": "2029-10-24",
+    "opponent": "三菱重工浦和レッズレディース",
+    "score": "1-0",
+    "minutes": 96.0,
+    "segments": [
+     {
+      "start_min": 0.0,
+      "end_min": 47.0,
+      "score_start": 0
+     },
+     {
+      "start_min": 47.0,
+      "end_min": 94.0,
+      "score_start": 0
+     }
+    ],
+    "dist_km": 12.64,
+    "receptions": 66,
+    "shots": 0,
+    "corner_crosses": 0
+   }
+  ],
+  "full_matches": 8,
+  "absence": {
+   "minutes": 29,
+   "shots_per90": 9.31,
+   "xg_per90": 2.66,
+   "opp_shots_per90": 3.1,
+   "opp_xg_per90": 0.34,
+   "passes_completed_per90": 387.93,
+   "final_third_receptions_per90": 90.0,
+   "possession_pct": 58.6,
+   "shots_n": 3,
+   "xg_sum": 0.857
+  },
+  "presence": {
+   "minutes": 827,
+   "shots_per90": 9.03,
+   "xg_per90": 1.44,
+   "opp_shots_per90": 6.75,
+   "opp_xg_per90": 0.95,
+   "passes_completed_per90": 453.59,
+   "final_third_receptions_per90": 136.58,
+   "possession_pct": 44.5,
+   "shots_n": 83,
+   "xg_sum": 13.19
+  },
+  "presence_no_beleza": {
+   "minutes": 637,
+   "shots_per90": 9.61,
+   "xg_per90": 1.66,
+   "opp_shots_per90": 5.79,
+   "opp_xg_per90": 0.73,
+   "passes_completed_per90": 459.04,
+   "final_third_receptions_per90": 142.14,
+   "possession_pct": 45.1,
+   "shots_n": 68,
+   "xg_sum": 11.751
+  },
+  "sasai_by_score": {
+   "リード": {
+    "on": {
+     "minutes": 276,
+     "shots_per90": 11.09,
+     "xg_per90": 1.97,
+     "opp_shots_per90": 7.5,
+     "opp_xg_per90": 1.23,
+     "passes_completed_per90": 444.78,
+     "final_third_receptions_per90": 118.7,
+     "possession_pct": 43.5,
+     "shots_n": 34,
+     "xg_sum": 6.03
+    },
+    "off": {
+     "minutes": 29,
+     "shots_per90": 9.31,
+     "xg_per90": 2.66,
+     "opp_shots_per90": 3.1,
+     "opp_xg_per90": 0.34,
+     "passes_completed_per90": 387.93,
+     "final_third_receptions_per90": 90.0,
+     "possession_pct": 58.6,
+     "shots_n": 3,
+     "xg_sum": 0.857
+    }
+   },
+   "同点": {
+    "on": {
+     "minutes": 466,
+     "shots_per90": 7.92,
+     "xg_per90": 1.18,
+     "opp_shots_per90": 4.64,
+     "opp_xg_per90": 0.46,
+     "passes_completed_per90": 467.58,
+     "final_third_receptions_per90": 157.21,
+     "possession_pct": 45.7,
+     "shots_n": 41,
+     "xg_sum": 6.101
+    },
+    "off": {
+     "minutes": 0
+    }
+   },
+   "ビハインド": {
+    "on": {
+     "minutes": 85,
+     "shots_per90": 8.47,
+     "xg_per90": 1.12,
+     "opp_shots_per90": 15.88,
+     "opp_xg_per90": 2.69,
+     "passes_completed_per90": 405.53,
+     "final_third_receptions_per90": 81.53,
+     "possession_pct": 41.1,
+     "shots_n": 8,
+     "xg_sum": 1.058
+    },
+    "off": {
+     "minutes": 0
+    }
+   }
+  },
+  "hazekawa_by_score": {
+   "リード": {
+    "on": {
+     "minutes": 203,
+     "shots_per90": 14.19,
+     "xg_per90": 2.59,
+     "opp_shots_per90": 6.21,
+     "opp_xg_per90": 1.5,
+     "passes_completed_per90": 477.49,
+     "final_third_receptions_per90": 125.91,
+     "possession_pct": 42.8,
+     "shots_n": 32,
+     "xg_sum": 5.843
+    },
+    "off": {
+     "minutes": 102,
+     "shots_per90": 4.41,
+     "xg_per90": 0.92,
+     "opp_shots_per90": 8.82,
+     "opp_xg_per90": 0.44,
+     "passes_completed_per90": 363.53,
+     "final_third_receptions_per90": 96.18,
+     "possession_pct": 49.3,
+     "shots_n": 5,
+     "xg_sum": 1.045
+    }
+   },
+   "同点": {
+    "on": {
+     "minutes": 377,
+     "shots_per90": 7.16,
+     "xg_per90": 1.03,
+     "opp_shots_per90": 4.54,
+     "opp_xg_per90": 0.44,
+     "passes_completed_per90": 492.73,
+     "final_third_receptions_per90": 161.86,
+     "possession_pct": 46.2,
+     "shots_n": 30,
+     "xg_sum": 4.32
+    },
+    "off": {
+     "minutes": 89,
+     "shots_per90": 11.12,
+     "xg_per90": 1.8,
+     "opp_shots_per90": 5.06,
+     "opp_xg_per90": 0.57,
+     "passes_completed_per90": 361.01,
+     "final_third_receptions_per90": 137.53,
+     "possession_pct": 43.6,
+     "shots_n": 11,
+     "xg_sum": 1.782
+    }
+   },
+   "ビハインド": {
+    "on": {
+     "minutes": 58,
+     "shots_per90": 9.31,
+     "xg_per90": 1.59,
+     "opp_shots_per90": 18.62,
+     "opp_xg_per90": 3.73,
+     "passes_completed_per90": 437.59,
+     "final_third_receptions_per90": 96.21,
+     "possession_pct": 41.6,
+     "shots_n": 6,
+     "xg_sum": 1.022
+    },
+    "off": {
+     "minutes": 27,
+     "shots_per90": 6.67,
+     "xg_per90": 0.12,
+     "opp_shots_per90": 10.0,
+     "opp_xg_per90": 0.47,
+     "passes_completed_per90": 336.67,
+     "final_third_receptions_per90": 50.0,
+     "possession_pct": 39.9,
+     "shots_n": 2,
+     "xg_sum": 0.036
+    }
+   }
+  },
+  "hazekawa_presence": {
+   "minutes": 638,
+   "shots_per90": 9.59,
+   "xg_per90": 1.58,
+   "opp_shots_per90": 6.35,
+   "opp_xg_per90": 1.07,
+   "passes_completed_per90": 482.87,
+   "final_third_receptions_per90": 144.45,
+   "possession_pct": 44.7,
+   "shots_n": 68,
+   "xg_sum": 11.184
+  },
+  "hazekawa_absence": {
+   "minutes": 218,
+   "shots_per90": 7.43,
+   "xg_per90": 1.18,
+   "opp_shots_per90": 7.43,
+   "opp_xg_per90": 0.5,
+   "passes_completed_per90": 359.17,
+   "final_third_receptions_per90": 107.34,
+   "possession_pct": 45.8,
+   "shots_n": 18,
+   "xg_sum": 2.863
+  },
+  "both_presence": {
+   "両方出場": {
+    "minutes": 638,
+    "shots_per90": 9.59,
+    "xg_per90": 1.58,
+    "opp_shots_per90": 6.35,
+    "opp_xg_per90": 1.07,
+    "passes_completed_per90": 482.87,
+    "final_third_receptions_per90": 144.45,
+    "possession_pct": 44.7,
+    "shots_n": 68,
+    "xg_sum": 11.184
+   },
+   "両方出場_no_beleza": {
+    "minutes": 511,
+    "shots_per90": 10.22,
+    "xg_per90": 1.76,
+    "opp_shots_per90": 5.11,
+    "opp_xg_per90": 0.8,
+    "passes_completed_per90": 482.94,
+    "final_third_receptions_per90": 150.41,
+    "possession_pct": 45.2,
+    "shots_n": 58,
+    "xg_sum": 10.009
+   },
+   "Sasaiのみ": {
+    "minutes": 189,
+    "shots_per90": 7.14,
+    "xg_per90": 0.96,
+    "opp_shots_per90": 8.1,
+    "opp_xg_per90": 0.52,
+    "passes_completed_per90": 354.76,
+    "final_third_receptions_per90": 110.0,
+    "possession_pct": 43.8,
+    "shots_n": 15,
+    "xg_sum": 2.006
+   },
+   "Sasaiのみ_no_beleza": {
+    "minutes": 126,
+    "shots_per90": 7.14,
+    "xg_per90": 1.24,
+    "opp_shots_per90": 8.57,
+    "opp_xg_per90": 0.41,
+    "passes_completed_per90": 362.14,
+    "final_third_receptions_per90": 108.57,
+    "possession_pct": 44.9,
+    "shots_n": 10,
+    "xg_sum": 1.742
+   },
+   "Hazekawaのみ": {
+    "minutes": 0
+   },
+   "Hazekawaのみ_no_beleza": {
+    "minutes": 0
+   },
+   "両方不在": {
+    "minutes": 29,
+    "shots_per90": 9.31,
+    "xg_per90": 2.66,
+    "opp_shots_per90": 3.1,
+    "opp_xg_per90": 0.34,
+    "passes_completed_per90": 387.93,
+    "final_third_receptions_per90": 90.0,
+    "possession_pct": 58.6,
+    "shots_n": 3,
+    "xg_sum": 0.857
+   },
+   "両方不在_no_beleza": {
+    "minutes": 29,
+    "shots_per90": 9.31,
+    "xg_per90": 2.66,
+    "opp_shots_per90": 3.1,
+    "opp_xg_per90": 0.34,
+    "passes_completed_per90": 387.93,
+    "final_third_receptions_per90": 90.0,
+    "possession_pct": 58.6,
+    "shots_n": 3,
+    "xg_sum": 0.857
+   }
+  },
+  "minutes_no_beleza": 645.3,
+  "functions_no_beleza_per90": {
+   "pass_attempts": 49.23,
+   "passes_completed": 41.56,
+   "receptions": 49.79,
+   "central_or_halfspace_receptions": 39.89,
+   "reception_loss30_n": 39.47,
+   "reception_loss10_n": 23.99,
+   "reception_loss15_n": 31.52,
+   "final_third_receptions": 21.2,
+   "open_crosses": 2.79,
+   "reception_shot10_n": 4.04,
+   "reception_shot15_n": 4.74,
+   "reception_shot30_n": 6.28,
+   "progressive_passes_gain10": 8.65,
+   "pass_shot10_n": 3.63,
+   "pass_shot15_n": 4.46,
+   "pass_shot30_n": 5.86,
+   "passes_into_final_third": 2.93,
+   "shots": 1.12,
+   "corner_crosses": 2.37
+  },
+  "hazekawa_minutes_no_beleza": 521.9,
+  "hazekawa_functions_no_beleza_per90": {
+   "receptions": 61.4,
+   "central_or_halfspace_receptions": 49.32,
+   "reception_loss15_n": 33.8,
+   "reception_loss30_n": 48.12,
+   "pass_attempts": 66.92,
+   "passes_completed": 61.22,
+   "progressive_passes_gain10": 17.42,
+   "reception_loss10_n": 23.11,
+   "final_third_receptions": 19.83,
+   "reception_shot15_n": 7.42,
+   "reception_shot30_n": 9.66,
+   "pass_shot15_n": 7.07,
+   "pass_shot30_n": 8.97,
+   "passes_into_final_third": 7.76,
+   "open_crosses": 1.03,
+   "reception_shot10_n": 5.86,
+   "pass_shot10_n": 5.86,
+   "shots": 1.38
+  },
+  "alternatives": {
+   "Sasai": {
+    "minutes": 838.4,
+    "receptions_per90": 47.34,
+    "final_third_receptions_per90": 20.18,
+    "shots_per90": 1.18,
+    "corner_per90": 2.15,
+    "progressive_per90": 8.27
+   },
+   "Hazekawa": {
+    "minutes": 654.5,
+    "receptions_per90": 63.67,
+    "final_third_receptions_per90": 19.66,
+    "shots_per90": 1.38,
+    "corner_per90": 0,
+    "progressive_per90": 18.15
+   },
+   "Nakao": {
+    "minutes": 278.1,
+    "receptions_per90": 50.81,
+    "final_third_receptions_per90": 15.53,
+    "shots_per90": 1.94,
+    "corner_per90": 0,
+    "progressive_per90": 13.27
+   },
+   "Kiryu": {
+    "minutes": 170.6,
+    "receptions_per90": 51.19,
+    "final_third_receptions_per90": 16.89,
+    "shots_per90": 1.58,
+    "corner_per90": 0,
+    "progressive_per90": 13.72
+   },
+   "Hamada": {
+    "minutes": 346.0,
+    "receptions_per90": 48.38,
+    "final_third_receptions_per90": 22.63,
+    "shots_per90": 2.08,
+    "corner_per90": 0,
+    "progressive_per90": 4.42
+   },
+   "Kamogawa": {
+    "minutes": 141.9,
+    "receptions_per90": 39.96,
+    "final_third_receptions_per90": 10.78,
+    "shots_per90": 0.63,
+    "corner_per90": 4.44,
+    "progressive_per90": 5.71
+   },
+   "Kitahara": {
+    "minutes": 681.4,
+    "receptions_per90": 53.36,
+    "final_third_receptions_per90": 20.21,
+    "shots_per90": 0.13,
+    "corner_per90": 2.64,
+    "progressive_per90": 15.59
+   }
+  },
+  "hazekawa_sub_window": {
+   "n_matches": 7,
+   "before_shots_per90": 15.4,
+   "after_shots_per90": 6.9,
+   "increased_matches": 2
+  }
+ },
+ "item08": {
+  "all9": {
+   "相手": {
+    "n": 320,
+    "long_n": 131,
+    "long_pct": 40.9,
+    "short_n": 91,
+    "middle_n": 98,
+    "excl_type24": {
+     "n": 277,
+     "long_n": 88,
+     "long_pct": 31.8,
+     "short_n": 91,
+     "middle_n": 98
+    },
+    "type24_n": 43,
+    "by_press_distance": {
+     "5m未満": {
+      "n": 3,
+      "long_n": 1,
+      "long_pct": 33.3,
+      "short_n": 1,
+      "middle_n": 1
+     },
+     "5-10m": {
+      "n": 44,
+      "long_n": 24,
+      "long_pct": 54.5,
+      "short_n": 9,
+      "middle_n": 11
+     },
+     "10-15m": {
+      "n": 175,
+      "long_n": 78,
+      "long_pct": 44.6,
+      "short_n": 53,
+      "middle_n": 44
+     },
+     "15m以上": {
+      "n": 98,
+      "long_n": 28,
+      "long_pct": 28.6,
+      "short_n": 28,
+      "middle_n": 42
+     }
+    },
+    "press_m_median": 13.2,
+    "long_landing_lane": {
+     "中央": {
+      "n": 53,
+      "recovery_nojima": 18,
+      "recovery_opp": 28,
+      "recovery_unknown": 7,
+      "nojima_xg15": 0.408,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 34.0
+     },
+     "ハーフスペース": {
+      "n": 30,
+      "recovery_nojima": 4,
+      "recovery_opp": 23,
+      "recovery_unknown": 3,
+      "nojima_xg15": 0.748,
+      "opp_xg15": 0.286,
+      "recovery_nojima_pct": 13.3
+     },
+     "ワイド": {
+      "n": 48,
+      "recovery_nojima": 4,
+      "recovery_opp": 35,
+      "recovery_unknown": 9,
+      "nojima_xg15": 1.303,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 8.3
+     }
+    }
+   },
+   "ノジマ": {
+    "n": 193,
+    "long_n": 81,
+    "long_pct": 42.0,
+    "short_n": 51,
+    "middle_n": 61,
+    "excl_type24": {
+     "n": 186,
+     "long_n": 74,
+     "long_pct": 39.8,
+     "short_n": 51,
+     "middle_n": 61
+    },
+    "type24_n": 7,
+    "by_press_distance": {
+     "5m未満": {
+      "n": 4,
+      "long_n": 1,
+      "long_pct": 25.0,
+      "short_n": 1,
+      "middle_n": 2
+     },
+     "5-10m": {
+      "n": 21,
+      "long_n": 11,
+      "long_pct": 52.4,
+      "short_n": 3,
+      "middle_n": 7
+     },
+     "10-15m": {
+      "n": 77,
+      "long_n": 31,
+      "long_pct": 40.3,
+      "short_n": 22,
+      "middle_n": 24
+     },
+     "15m以上": {
+      "n": 91,
+      "long_n": 38,
+      "long_pct": 41.8,
+      "short_n": 25,
+      "middle_n": 28
+     }
+    },
+    "press_m_median": 14.6,
+    "long_landing_lane": {
+     "中央": {
+      "n": 44,
+      "recovery_nojima": 23,
+      "recovery_opp": 18,
+      "recovery_unknown": 3,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.348,
+      "recovery_nojima_pct": 52.3
+     },
+     "ハーフスペース": {
+      "n": 17,
+      "recovery_nojima": 8,
+      "recovery_opp": 6,
+      "recovery_unknown": 3,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.054,
+      "recovery_nojima_pct": 47.1
+     },
+     "ワイド": {
+      "n": 20,
+      "recovery_nojima": 16,
+      "recovery_opp": 2,
+      "recovery_unknown": 2,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.084,
+      "recovery_nojima_pct": 80.0
+     }
+    }
+   },
+   "back": {
+    "相手": {
+     "n": 556,
+     "reached_final": 268,
+     "reached_final_pct": 48.2,
+     "regain_shot15": 16,
+     "regain_xg15": 3.239,
+     "by_first_dist": {
+      "ショート": {
+       "n": 215,
+       "reached_final": 117,
+       "reached_final_pct": 54.4,
+       "regain_shot15": 6,
+       "regain_xg15": 1.333
+      },
+      "ミドル": {
+       "n": 122,
+       "reached_final": 64,
+       "reached_final_pct": 52.5,
+       "regain_shot15": 1,
+       "regain_xg15": 0.0
+      },
+      "ロング": {
+       "n": 112,
+       "reached_final": 42,
+       "reached_final_pct": 37.5,
+       "regain_shot15": 4,
+       "regain_xg15": 0.965
+      },
+      "配球なし": {
+       "n": 107,
+       "reached_final": 45,
+       "reached_final_pct": 42.1,
+       "regain_shot15": 5,
+       "regain_xg15": 0.941
+      }
+     }
+    },
+    "ノジマ": {
+     "n": 462,
+     "reached_final": 263,
+     "reached_final_pct": 56.9,
+     "regain_shot15": 10,
+     "regain_xg15": 0.861,
+     "by_first_dist": {
+      "ショート": {
+       "n": 160,
+       "reached_final": 111,
+       "reached_final_pct": 69.4,
+       "regain_shot15": 5,
+       "regain_xg15": 0.396
+      },
+      "ミドル": {
+       "n": 91,
+       "reached_final": 70,
+       "reached_final_pct": 76.9,
+       "regain_shot15": 1,
+       "regain_xg15": 0.0
+      },
+      "ロング": {
+       "n": 116,
+       "reached_final": 42,
+       "reached_final_pct": 36.2,
+       "regain_shot15": 2,
+       "regain_xg15": 0.212
+      },
+      "配球なし": {
+       "n": 95,
+       "reached_final": 40,
+       "reached_final_pct": 42.1,
+       "regain_shot15": 2,
+       "regain_xg15": 0.253
+      }
+     }
+    }
+   }
+  },
+  "excl_beleza": {
+   "相手": {
+    "n": 233,
+    "long_n": 101,
+    "long_pct": 43.3,
+    "short_n": 65,
+    "middle_n": 67,
+    "excl_type24": {
+     "n": 197,
+     "long_n": 65,
+     "long_pct": 33.0,
+     "short_n": 65,
+     "middle_n": 67
+    },
+    "type24_n": 36,
+    "by_press_distance": {
+     "5m未満": {
+      "n": 1,
+      "long_n": 1,
+      "long_pct": 100.0,
+      "short_n": 0,
+      "middle_n": 0
+     },
+     "5-10m": {
+      "n": 32,
+      "long_n": 18,
+      "long_pct": 56.2,
+      "short_n": 6,
+      "middle_n": 8
+     },
+     "10-15m": {
+      "n": 123,
+      "long_n": 58,
+      "long_pct": 47.2,
+      "short_n": 35,
+      "middle_n": 30
+     },
+     "15m以上": {
+      "n": 77,
+      "long_n": 24,
+      "long_pct": 31.2,
+      "short_n": 24,
+      "middle_n": 29
+     }
+    },
+    "press_m_median": 13.2,
+    "long_landing_lane": {
+     "中央": {
+      "n": 41,
+      "recovery_nojima": 16,
+      "recovery_opp": 22,
+      "recovery_unknown": 3,
+      "nojima_xg15": 0.263,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 39.0
+     },
+     "ハーフスペース": {
+      "n": 22,
+      "recovery_nojima": 4,
+      "recovery_opp": 15,
+      "recovery_unknown": 3,
+      "nojima_xg15": 0.748,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 18.2
+     },
+     "ワイド": {
+      "n": 38,
+      "recovery_nojima": 4,
+      "recovery_opp": 26,
+      "recovery_unknown": 8,
+      "nojima_xg15": 0.99,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 10.5
+     }
+    }
+   },
+   "ノジマ": {
+    "n": 139,
+    "long_n": 64,
+    "long_pct": 46.0,
+    "short_n": 32,
+    "middle_n": 43,
+    "excl_type24": {
+     "n": 133,
+     "long_n": 58,
+     "long_pct": 43.6,
+     "short_n": 32,
+     "middle_n": 43
+    },
+    "type24_n": 6,
+    "by_press_distance": {
+     "5m未満": {
+      "n": 4,
+      "long_n": 1,
+      "long_pct": 25.0,
+      "short_n": 1,
+      "middle_n": 2
+     },
+     "5-10m": {
+      "n": 21,
+      "long_n": 11,
+      "long_pct": 52.4,
+      "short_n": 3,
+      "middle_n": 7
+     },
+     "10-15m": {
+      "n": 53,
+      "long_n": 22,
+      "long_pct": 41.5,
+      "short_n": 15,
+      "middle_n": 16
+     },
+     "15m以上": {
+      "n": 61,
+      "long_n": 30,
+      "long_pct": 49.2,
+      "short_n": 13,
+      "middle_n": 18
+     }
+    },
+    "press_m_median": 14.1,
+    "long_landing_lane": {
+     "中央": {
+      "n": 34,
+      "recovery_nojima": 21,
+      "recovery_opp": 11,
+      "recovery_unknown": 2,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.307,
+      "recovery_nojima_pct": 61.8
+     },
+     "ハーフスペース": {
+      "n": 11,
+      "recovery_nojima": 8,
+      "recovery_opp": 2,
+      "recovery_unknown": 1,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.054,
+      "recovery_nojima_pct": 72.7
+     },
+     "ワイド": {
+      "n": 19,
+      "recovery_nojima": 16,
+      "recovery_opp": 1,
+      "recovery_unknown": 2,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.084,
+      "recovery_nojima_pct": 84.2
+     }
+    }
+   },
+   "back": {
+    "相手": {
+     "n": 445,
+     "reached_final": 206,
+     "reached_final_pct": 46.3,
+     "regain_shot15": 15,
+     "regain_xg15": 3.239,
+     "by_first_dist": {
+      "ショート": {
+       "n": 170,
+       "reached_final": 89,
+       "reached_final_pct": 52.4,
+       "regain_shot15": 5,
+       "regain_xg15": 1.333
+      },
+      "ミドル": {
+       "n": 95,
+       "reached_final": 50,
+       "reached_final_pct": 52.6,
+       "regain_shot15": 1,
+       "regain_xg15": 0.0
+      },
+      "ロング": {
+       "n": 91,
+       "reached_final": 29,
+       "reached_final_pct": 31.9,
+       "regain_shot15": 4,
+       "regain_xg15": 0.965
+      },
+      "配球なし": {
+       "n": 89,
+       "reached_final": 38,
+       "reached_final_pct": 42.7,
+       "regain_shot15": 5,
+       "regain_xg15": 0.941
+      }
+     }
+    },
+    "ノジマ": {
+     "n": 355,
+     "reached_final": 201,
+     "reached_final_pct": 56.6,
+     "regain_shot15": 7,
+     "regain_xg15": 0.615,
+     "by_first_dist": {
+      "ショート": {
+       "n": 126,
+       "reached_final": 85,
+       "reached_final_pct": 67.5,
+       "regain_shot15": 3,
+       "regain_xg15": 0.325
+      },
+      "ミドル": {
+       "n": 69,
+       "reached_final": 50,
+       "reached_final_pct": 72.5,
+       "regain_shot15": 1,
+       "regain_xg15": 0.0
+      },
+      "ロング": {
+       "n": 92,
+       "reached_final": 37,
+       "reached_final_pct": 40.2,
+       "regain_shot15": 2,
+       "regain_xg15": 0.037
+      },
+      "配球なし": {
+       "n": 68,
+       "reached_final": 29,
+       "reached_final_pct": 42.6,
+       "regain_shot15": 1,
+       "regain_xg15": 0.253
+      }
+     }
+    }
+   }
+  },
+  "beleza_only": {
+   "相手": {
+    "n": 87,
+    "long_n": 30,
+    "long_pct": 34.5,
+    "short_n": 26,
+    "middle_n": 31,
+    "excl_type24": {
+     "n": 80,
+     "long_n": 23,
+     "long_pct": 28.8,
+     "short_n": 26,
+     "middle_n": 31
+    },
+    "type24_n": 7,
+    "by_press_distance": {
+     "5m未満": {
+      "n": 2,
+      "long_n": 0,
+      "long_pct": 0.0,
+      "short_n": 1,
+      "middle_n": 1
+     },
+     "5-10m": {
+      "n": 12,
+      "long_n": 6,
+      "long_pct": 50.0,
+      "short_n": 3,
+      "middle_n": 3
+     },
+     "10-15m": {
+      "n": 52,
+      "long_n": 20,
+      "long_pct": 38.5,
+      "short_n": 18,
+      "middle_n": 14
+     },
+     "15m以上": {
+      "n": 21,
+      "long_n": 4,
+      "long_pct": 19.0,
+      "short_n": 4,
+      "middle_n": 13
+     }
+    },
+    "press_m_median": 12.7,
+    "long_landing_lane": {
+     "中央": {
+      "n": 12,
+      "recovery_nojima": 2,
+      "recovery_opp": 6,
+      "recovery_unknown": 4,
+      "nojima_xg15": 0.145,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 16.7
+     },
+     "ハーフスペース": {
+      "n": 8,
+      "recovery_nojima": 0,
+      "recovery_opp": 8,
+      "recovery_unknown": 0,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.286,
+      "recovery_nojima_pct": 0.0
+     },
+     "ワイド": {
+      "n": 10,
+      "recovery_nojima": 0,
+      "recovery_opp": 9,
+      "recovery_unknown": 1,
+      "nojima_xg15": 0.313,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 0.0
+     }
+    }
+   },
+   "ノジマ": {
+    "n": 54,
+    "long_n": 17,
+    "long_pct": 31.5,
+    "short_n": 19,
+    "middle_n": 18,
+    "excl_type24": {
+     "n": 53,
+     "long_n": 16,
+     "long_pct": 30.2,
+     "short_n": 19,
+     "middle_n": 18
+    },
+    "type24_n": 1,
+    "by_press_distance": {
+     "5m未満": {
+      "n": 0,
+      "long_n": 0,
+      "long_pct": null,
+      "short_n": 0,
+      "middle_n": 0
+     },
+     "5-10m": {
+      "n": 0,
+      "long_n": 0,
+      "long_pct": null,
+      "short_n": 0,
+      "middle_n": 0
+     },
+     "10-15m": {
+      "n": 24,
+      "long_n": 9,
+      "long_pct": 37.5,
+      "short_n": 7,
+      "middle_n": 8
+     },
+     "15m以上": {
+      "n": 30,
+      "long_n": 8,
+      "long_pct": 26.7,
+      "short_n": 12,
+      "middle_n": 10
+     }
+    },
+    "press_m_median": 15.9,
+    "long_landing_lane": {
+     "中央": {
+      "n": 10,
+      "recovery_nojima": 2,
+      "recovery_opp": 7,
+      "recovery_unknown": 1,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.041,
+      "recovery_nojima_pct": 20.0
+     },
+     "ハーフスペース": {
+      "n": 6,
+      "recovery_nojima": 0,
+      "recovery_opp": 4,
+      "recovery_unknown": 2,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 0.0
+     },
+     "ワイド": {
+      "n": 1,
+      "recovery_nojima": 0,
+      "recovery_opp": 1,
+      "recovery_unknown": 0,
+      "nojima_xg15": 0.0,
+      "opp_xg15": 0.0,
+      "recovery_nojima_pct": 0.0
+     }
+    }
+   },
+   "back": {
+    "相手": {
+     "n": 111,
+     "reached_final": 62,
+     "reached_final_pct": 55.9,
+     "regain_shot15": 1,
+     "regain_xg15": 0.0,
+     "by_first_dist": {
+      "ショート": {
+       "n": 45,
+       "reached_final": 28,
+       "reached_final_pct": 62.2,
+       "regain_shot15": 1,
+       "regain_xg15": 0.0
+      },
+      "ミドル": {
+       "n": 27,
+       "reached_final": 14,
+       "reached_final_pct": 51.9,
+       "regain_shot15": 0,
+       "regain_xg15": 0.0
+      },
+      "ロング": {
+       "n": 21,
+       "reached_final": 13,
+       "reached_final_pct": 61.9,
+       "regain_shot15": 0,
+       "regain_xg15": 0.0
+      },
+      "配球なし": {
+       "n": 18,
+       "reached_final": 7,
+       "reached_final_pct": 38.9,
+       "regain_shot15": 0,
+       "regain_xg15": 0.0
+      }
+     }
+    },
+    "ノジマ": {
+     "n": 107,
+     "reached_final": 62,
+     "reached_final_pct": 57.9,
+     "regain_shot15": 3,
+     "regain_xg15": 0.246,
+     "by_first_dist": {
+      "ショート": {
+       "n": 34,
+       "reached_final": 26,
+       "reached_final_pct": 76.5,
+       "regain_shot15": 2,
+       "regain_xg15": 0.071
+      },
+      "ミドル": {
+       "n": 22,
+       "reached_final": 20,
+       "reached_final_pct": 90.9,
+       "regain_shot15": 0,
+       "regain_xg15": 0.0
+      },
+      "ロング": {
+       "n": 24,
+       "reached_final": 5,
+       "reached_final_pct": 20.8,
+       "regain_shot15": 0,
+       "regain_xg15": 0.175
+      },
+      "配球なし": {
+       "n": 27,
+       "reached_final": 11,
+       "reached_final_pct": 40.7,
+       "regain_shot15": 1,
+       "regain_xg15": 0.0
+      }
+     }
+    }
+   }
+  },
+  "regains_by_third": {
+   "ファイナルサード": {
+    "n": 51,
+    "shot15": 5,
+    "xg15": 1.03,
+    "shot_rate_pct": 9.8
+   },
+   "ミドルサード": {
+    "n": 342,
+    "shot15": 9,
+    "xg15": 1.854,
+    "shot_rate_pct": 2.6
+   },
+   "自陣サード": {
+    "n": 461,
+    "shot15": 5,
+    "xg15": 0.878,
+    "shot_rate_pct": 1.1
+   }
+  },
+  "regains_opp_half": {
+   "n": 159,
+   "shot15": 11,
+   "xg15": 2.407
+  },
+  "escapes": {
+   "中央": {
+    "n": 908,
+    "cross_any": 95,
+    "cross_any_pct": 10.5,
+    "shot15": 75,
+    "xg15": 6.037,
+    "xg_per100": 0.66
+   },
+   "ハーフスペース": {
+    "n": 998,
+    "cross_any": 109,
+    "cross_any_pct": 10.9,
+    "shot15": 72,
+    "xg15": 7.298,
+    "xg_per100": 0.73
+   },
+   "ワイド": {
+    "n": 1531,
+    "cross_any": 215,
+    "cross_any_pct": 14.0,
+    "shot15": 79,
+    "xg15": 8.524,
+    "xg_per100": 0.56
+   },
+   "ワイド・自陣サード": {
+    "n": 514,
+    "cross_any": 120,
+    "cross_any_pct": 23.3,
+    "shot15": 44,
+    "xg15": 4.879,
+    "xg_per100": 0.95
+   },
+   "ワイド・lx+側": {
+    "n": 764,
+    "cross_any": 122,
+    "cross_any_pct": 16.0,
+    "shot15": 49,
+    "xg15": 6.916,
+    "xg_per100": 0.91
+   },
+   "ワイド・lx-側": {
+    "n": 767,
+    "cross_any": 93,
+    "cross_any_pct": 12.1,
+    "shot15": 30,
+    "xg15": 1.608,
+    "xg_per100": 0.21
+   }
+  },
+  "by_opponent": {
+   "AC長野パルセイロ・レディース": {
+    "opp_gk": {
+     "n": 39,
+     "long_n": 16,
+     "long_pct": 41.0,
+     "short_n": 11,
+     "middle_n": 12
+    },
+    "opp_back_n": 67,
+    "opp_back_reached_final_pct": 47.8
+   },
+   "RB大宮アルディージャWOMEN": {
+    "opp_gk": {
+     "n": 42,
+     "long_n": 21,
+     "long_pct": 50.0,
+     "short_n": 4,
+     "middle_n": 17
+    },
+    "opp_back_n": 67,
+    "opp_back_reached_final_pct": 25.4
+   },
+   "ちふれASエルフェン埼玉": {
+    "opp_gk": {
+     "n": 28,
+     "long_n": 17,
+     "long_pct": 60.7,
+     "short_n": 6,
+     "middle_n": 5
+    },
+    "opp_back_n": 72,
+    "opp_back_reached_final_pct": 56.9
+   },
+   "アルビレックス新潟レディース": {
+    "opp_gk": {
+     "n": 24,
+     "long_n": 8,
+     "long_pct": 33.3,
+     "short_n": 15,
+     "middle_n": 1
+    },
+    "opp_back_n": 43,
+    "opp_back_reached_final_pct": 53.5
+   },
+   "ジェフユナイテッド市原・千葉レディース": {
+    "opp_gk": {
+     "n": 39,
+     "long_n": 10,
+     "long_pct": 25.6,
+     "short_n": 12,
+     "middle_n": 17
+    },
+    "opp_back_n": 60,
+    "opp_back_reached_final_pct": 40.0
+   },
+   "セレッソ大阪ヤンマーレディース": {
+    "opp_gk": {
+     "n": 26,
+     "long_n": 15,
+     "long_pct": 57.7,
+     "short_n": 5,
+     "middle_n": 6
+    },
+    "opp_back_n": 55,
+    "opp_back_reached_final_pct": 61.8
+   },
+   "三菱重工浦和レッズレディース": {
+    "opp_gk": {
+     "n": 35,
+     "long_n": 14,
+     "long_pct": 40.0,
+     "short_n": 12,
+     "middle_n": 9
+    },
+    "opp_back_n": 81,
+    "opp_back_reached_final_pct": 43.2
+   },
+   "日テレ・東京ヴェルディベレーザ": {
+    "opp_gk": {
+     "n": 43,
+     "long_n": 14,
+     "long_pct": 32.6,
+     "short_n": 16,
+     "middle_n": 13
+    },
+    "opp_back_n": 45,
+    "opp_back_reached_final_pct": 51.1
+   },
+   "日テレ・東京ヴェルディベレーザ（カップ）": {
+    "opp_gk": {
+     "n": 44,
+     "long_n": 16,
+     "long_pct": 36.4,
+     "short_n": 10,
+     "middle_n": 18
+    },
+    "opp_back_n": 66,
+    "opp_back_reached_final_pct": 59.1
+   }
+  },
+  "fm_tackles_total": {
+   "nojima_won": 120,
+   "nojima_att": 149
+  }
+ }
+}

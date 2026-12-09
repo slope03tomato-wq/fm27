@@ -1,0 +1,866 @@
+{
+ "scope": "9試合・相手オープンプレークロス試行128本（既存明細の再計算）",
+ "score_state": {
+  "左": {
+   "ビハインド": {
+    "n": 8,
+    "completed": 4,
+    "xg15": 0.575,
+    "xg15_per": 0.0719,
+    "goals15": 1,
+    "shots15_dedup": 3
+   },
+   "リード": {
+    "n": 25,
+    "completed": 1,
+    "xg15": 0.41,
+    "xg15_per": 0.0164,
+    "goals15": 1,
+    "shots15_dedup": 1
+   },
+   "同点": {
+    "n": 34,
+    "completed": 6,
+    "xg15": 0.627,
+    "xg15_per": 0.0184,
+    "goals15": 0,
+    "shots15_dedup": 5
+   }
+  },
+  "右": {
+   "ビハインド": {
+    "n": 9,
+    "completed": 3,
+    "xg15": 0.096,
+    "xg15_per": 0.0107,
+    "goals15": 0,
+    "shots15_dedup": 1
+   },
+   "リード": {
+    "n": 22,
+    "completed": 3,
+    "xg15": 0.265,
+    "xg15_per": 0.012,
+    "goals15": 0,
+    "shots15_dedup": 3
+   },
+   "同点": {
+    "n": 30,
+    "completed": 2,
+    "xg15": 0.172,
+    "xg15_per": 0.0057,
+    "goals15": 0,
+    "shots15_dedup": 1
+   }
+  }
+ },
+ "time_band": {
+  "左": {
+   "0-30分": {
+    "n": 20,
+    "completed": 4,
+    "xg15": 0.255,
+    "xg15_per": 0.0128,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "30-60分": {
+    "n": 27,
+    "completed": 3,
+    "xg15": 0.779,
+    "xg15_per": 0.0289,
+    "goals15": 1,
+    "shots15_dedup": 4
+   },
+   "60分以降": {
+    "n": 20,
+    "completed": 4,
+    "xg15": 0.578,
+    "xg15_per": 0.0289,
+    "goals15": 1,
+    "shots15_dedup": 3
+   }
+  },
+  "右": {
+   "0-30分": {
+    "n": 24,
+    "completed": 3,
+    "xg15": 0.234,
+    "xg15_per": 0.0097,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "30-60分": {
+    "n": 17,
+    "completed": 2,
+    "xg15": 0.096,
+    "xg15_per": 0.0056,
+    "goals15": 0,
+    "shots15_dedup": 1
+   },
+   "60分以降": {
+    "n": 20,
+    "completed": 3,
+    "xg15": 0.203,
+    "xg15_per": 0.0101,
+    "goals15": 0,
+    "shots15_dedup": 2
+   }
+  }
+ },
+ "height": {
+  "左": {
+   "ハイボール": {
+    "n": 42,
+    "completed": 8,
+    "xg15": 1.202,
+    "xg15_per": 0.0286,
+    "goals15": 1,
+    "shots15_dedup": 8
+   },
+   "ミドルボール": {
+    "n": 9,
+    "completed": 1,
+    "xg15": 0.41,
+    "xg15_per": 0.0456,
+    "goals15": 1,
+    "shots15_dedup": 1
+   },
+   "ローボール": {
+    "n": 16,
+    "completed": 2,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   }
+  },
+  "右": {
+   "ハイボール": {
+    "n": 28,
+    "completed": 2,
+    "xg15": 0.127,
+    "xg15_per": 0.0045,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "ミドルボール": {
+    "n": 12,
+    "completed": 3,
+    "xg15": 0.234,
+    "xg15_per": 0.0195,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "ローボール": {
+    "n": 21,
+    "completed": 3,
+    "xg15": 0.172,
+    "xg15_per": 0.0082,
+    "goals15": 0,
+    "shots15_dedup": 1
+   }
+  }
+ },
+ "origin_lane": {
+  "左": {
+   "ハーフスペース": {
+    "n": 12,
+    "completed": 1,
+    "xg15": 0.114,
+    "xg15_per": 0.0095,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "ワイド": {
+    "n": 55,
+    "completed": 10,
+    "xg15": 1.498,
+    "xg15_per": 0.0272,
+    "goals15": 2,
+    "shots15_dedup": 7
+   }
+  },
+  "右": {
+   "ハーフスペース": {
+    "n": 18,
+    "completed": 1,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   },
+   "ワイド": {
+    "n": 43,
+    "completed": 7,
+    "xg15": 0.533,
+    "xg15_per": 0.0124,
+    "goals15": 0,
+    "shots15_dedup": 5
+   }
+  }
+ },
+ "completed_split": {
+  "左/完了": {
+   "n": 11,
+   "completed": 11,
+   "xg15": 1.612,
+   "xg15_per": 0.1465,
+   "goals15": 2,
+   "shots15_dedup": 8,
+   "nearest_def_end_median_m": 6.08,
+   "box_def_median": 5,
+   "box_atk_median": 4,
+   "gk_dist_end_median_m": 10.99
+  },
+  "左/未完了": {
+   "n": 56,
+   "completed": 0,
+   "xg15": 0.0,
+   "xg15_per": 0.0,
+   "goals15": 0,
+   "shots15_dedup": 1,
+   "nearest_def_end_median_m": 5.13,
+   "box_def_median": 4.0,
+   "box_atk_median": 3.0,
+   "gk_dist_end_median_m": 7.77
+  },
+  "右/完了": {
+   "n": 8,
+   "completed": 8,
+   "xg15": 0.502,
+   "xg15_per": 0.0628,
+   "goals15": 0,
+   "shots15_dedup": 4,
+   "nearest_def_end_median_m": 2.5,
+   "box_def_median": 4.5,
+   "box_atk_median": 3.5,
+   "gk_dist_end_median_m": 12.05
+  },
+  "右/未完了": {
+   "n": 53,
+   "completed": 0,
+   "xg15": 0.031,
+   "xg15_per": 0.0006,
+   "goals15": 0,
+   "shots15_dedup": 1,
+   "nearest_def_end_median_m": 4.89,
+   "box_def_median": 5,
+   "box_atk_median": 3,
+   "gk_dist_end_median_m": 8.12
+  }
+ },
+ "gk_distance_bins_high_ball": {
+  "左": {
+   "6m未満": {
+    "n": 14,
+    "completed": 1,
+    "xg15": 0.369,
+    "xg15_per": 0.0264,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "6m以上8m未満": {
+    "n": 7,
+    "completed": 1,
+    "xg15": 0.322,
+    "xg15_per": 0.046,
+    "goals15": 0,
+    "shots15_dedup": 1
+   },
+   "8m以上": {
+    "n": 21,
+    "completed": 6,
+    "xg15": 0.511,
+    "xg15_per": 0.0243,
+    "goals15": 1,
+    "shots15_dedup": 5
+   }
+  },
+  "右": {
+   "6m未満": {
+    "n": 11,
+    "completed": 0,
+    "xg15": 0.031,
+    "xg15_per": 0.0028,
+    "goals15": 0,
+    "shots15_dedup": 1
+   },
+   "6m以上8m未満": {
+    "n": 4,
+    "completed": 0,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   },
+   "8m以上": {
+    "n": 13,
+    "completed": 2,
+    "xg15": 0.096,
+    "xg15_per": 0.0074,
+    "goals15": 0,
+    "shots15_dedup": 1
+   }
+  }
+ },
+ "end_lane_side": {
+  "左": {
+   "ワイド/右": 5,
+   "中央/中央": 54,
+   "ハーフスペース/右": 2,
+   "ワイド/左": 2,
+   "ハーフスペース/左": 4
+  },
+  "右": {
+   "ハーフスペース/左": 4,
+   "中央/中央": 51,
+   "ハーフスペース/右": 3,
+   "ワイド/左": 2,
+   "ワイド/右": 1
+  }
+ },
+ "kicker_pressure": {
+  "左": {
+   "最寄り守備者3m以内": {
+    "n": 21,
+    "completed": 4,
+    "xg15": 0.674,
+    "xg15_per": 0.0321,
+    "goals15": 0,
+    "shots15_dedup": 4
+   },
+   "最寄り守備者3m超": {
+    "n": 46,
+    "completed": 7,
+    "xg15": 0.938,
+    "xg15_per": 0.0204,
+    "goals15": 2,
+    "shots15_dedup": 5
+   }
+  },
+  "右": {
+   "最寄り守備者3m以内": {
+    "n": 24,
+    "completed": 2,
+    "xg15": 0.203,
+    "xg15_per": 0.0085,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "最寄り守備者3m超": {
+    "n": 37,
+    "completed": 6,
+    "xg15": 0.33,
+    "xg15_per": 0.0089,
+    "goals15": 0,
+    "shots15_dedup": 3
+   }
+  }
+ },
+ "origin_lane_x_height": {
+  "左": {
+   "ワイド/ハイボール": {
+    "n": 38,
+    "completed": 7,
+    "xg15": 1.088,
+    "xg15_per": 0.0286,
+    "goals15": 1,
+    "shots15_dedup": 6
+   },
+   "ワイド/ミドルボール": {
+    "n": 5,
+    "completed": 1,
+    "xg15": 0.41,
+    "xg15_per": 0.082,
+    "goals15": 1,
+    "shots15_dedup": 1
+   },
+   "ワイド/ローボール": {
+    "n": 12,
+    "completed": 2,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   },
+   "ハーフスペース/ハイボール": {
+    "n": 4,
+    "completed": 1,
+    "xg15": 0.114,
+    "xg15_per": 0.0285,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "ハーフスペース/ミドルボール": {
+    "n": 4,
+    "completed": 0,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   },
+   "ハーフスペース/ローボール": {
+    "n": 4,
+    "completed": 0,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   }
+  },
+  "右": {
+   "ワイド/ハイボール": {
+    "n": 26,
+    "completed": 2,
+    "xg15": 0.127,
+    "xg15_per": 0.0049,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "ワイド/ミドルボール": {
+    "n": 8,
+    "completed": 3,
+    "xg15": 0.234,
+    "xg15_per": 0.0292,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "ワイド/ローボール": {
+    "n": 9,
+    "completed": 2,
+    "xg15": 0.172,
+    "xg15_per": 0.0191,
+    "goals15": 0,
+    "shots15_dedup": 1
+   },
+   "ハーフスペース/ハイボール": {
+    "n": 2,
+    "completed": 0,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   },
+   "ハーフスペース/ミドルボール": {
+    "n": 4,
+    "completed": 0,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   },
+   "ハーフスペース/ローボール": {
+    "n": 12,
+    "completed": 1,
+    "xg15": 0.0,
+    "xg15_per": 0.0,
+    "goals15": 0,
+    "shots15_dedup": 0
+   }
+  }
+ },
+ "belezza_split_wide_high": {
+  "ベレーザ2試合": {
+   "左": {
+    "n": 12,
+    "completed": 5,
+    "xg15": 0.897,
+    "xg15_per": 0.0747,
+    "goals15": 1,
+    "shots15_dedup": 4
+   },
+   "右": {
+    "n": 12,
+    "completed": 2,
+    "xg15": 0.096,
+    "xg15_per": 0.008,
+    "goals15": 0,
+    "shots15_dedup": 1
+   }
+  },
+  "ベレーザ除外7試合": {
+   "左": {
+    "n": 26,
+    "completed": 2,
+    "xg15": 0.191,
+    "xg15_per": 0.0073,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "右": {
+    "n": 14,
+    "completed": 0,
+    "xg15": 0.031,
+    "xg15_per": 0.0022,
+    "goals15": 0,
+    "shots15_dedup": 1
+   }
+  }
+ },
+ "leave_one_match_out": {
+  "2029-08-26": {
+   "左": {
+    "n": 59,
+    "completed": 11,
+    "xg15": 1.612,
+    "xg15_per": 0.0273,
+    "goals15": 2,
+    "shots15_dedup": 9
+   },
+   "右": {
+    "n": 59,
+    "completed": 8,
+    "xg15": 0.533,
+    "xg15_per": 0.009,
+    "goals15": 0,
+    "shots15_dedup": 5
+   },
+   "xg15_per_diff_left_minus_right": 0.0183
+  },
+  "2029-09-01": {
+   "左": {
+    "n": 61,
+    "completed": 11,
+    "xg15": 1.612,
+    "xg15_per": 0.0264,
+    "goals15": 2,
+    "shots15_dedup": 9
+   },
+   "右": {
+    "n": 53,
+    "completed": 7,
+    "xg15": 0.533,
+    "xg15_per": 0.0101,
+    "goals15": 0,
+    "shots15_dedup": 5
+   },
+   "xg15_per_diff_left_minus_right": 0.0164
+  },
+  "2029-09-16": {
+   "左": {
+    "n": 57,
+    "completed": 8,
+    "xg15": 1.29,
+    "xg15_per": 0.0226,
+    "goals15": 2,
+    "shots15_dedup": 7
+   },
+   "右": {
+    "n": 53,
+    "completed": 8,
+    "xg15": 0.533,
+    "xg15_per": 0.0101,
+    "goals15": 0,
+    "shots15_dedup": 5
+   },
+   "xg15_per_diff_left_minus_right": 0.0126
+  },
+  "2029-09-22": {
+   "左": {
+    "n": 60,
+    "completed": 10,
+    "xg15": 1.562,
+    "xg15_per": 0.026,
+    "goals15": 2,
+    "shots15_dedup": 8
+   },
+   "右": {
+    "n": 57,
+    "completed": 8,
+    "xg15": 0.533,
+    "xg15_per": 0.0094,
+    "goals15": 0,
+    "shots15_dedup": 5
+   },
+   "xg15_per_diff_left_minus_right": 0.0167
+  },
+  "2029-09-26": {
+   "左": {
+    "n": 58,
+    "completed": 10,
+    "xg15": 1.202,
+    "xg15_per": 0.0207,
+    "goals15": 1,
+    "shots15_dedup": 8
+   },
+   "右": {
+    "n": 53,
+    "completed": 6,
+    "xg15": 0.268,
+    "xg15_per": 0.0051,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "xg15_per_diff_left_minus_right": 0.0157
+  },
+  "2029-10-07": {
+   "左": {
+    "n": 62,
+    "completed": 11,
+    "xg15": 1.612,
+    "xg15_per": 0.026,
+    "goals15": 2,
+    "shots15_dedup": 9
+   },
+   "右": {
+    "n": 58,
+    "completed": 8,
+    "xg15": 0.533,
+    "xg15_per": 0.0092,
+    "goals15": 0,
+    "shots15_dedup": 5
+   },
+   "xg15_per_diff_left_minus_right": 0.0168
+  },
+  "2029-10-13": {
+   "左": {
+    "n": 61,
+    "completed": 9,
+    "xg15": 1.357,
+    "xg15_per": 0.0222,
+    "goals15": 2,
+    "shots15_dedup": 7
+   },
+   "右": {
+    "n": 50,
+    "completed": 7,
+    "xg15": 0.361,
+    "xg15_per": 0.0072,
+    "goals15": 0,
+    "shots15_dedup": 4
+   },
+   "xg15_per_diff_left_minus_right": 0.015
+  },
+  "2029-10-20": {
+   "左": {
+    "n": 57,
+    "completed": 7,
+    "xg15": 1.037,
+    "xg15_per": 0.0182,
+    "goals15": 1,
+    "shots15_dedup": 6
+   },
+   "右": {
+    "n": 49,
+    "completed": 4,
+    "xg15": 0.437,
+    "xg15_per": 0.0089,
+    "goals15": 0,
+    "shots15_dedup": 4
+   },
+   "xg15_per_diff_left_minus_right": 0.0093
+  },
+  "2029-10-24": {
+   "左": {
+    "n": 61,
+    "completed": 11,
+    "xg15": 1.612,
+    "xg15_per": 0.0264,
+    "goals15": 2,
+    "shots15_dedup": 9
+   },
+   "右": {
+    "n": 56,
+    "completed": 8,
+    "xg15": 0.533,
+    "xg15_per": 0.0095,
+    "goals15": 0,
+    "shots15_dedup": 5
+   },
+   "xg15_per_diff_left_minus_right": 0.0169
+  }
+ },
+ "kicker_pressure_thresholds": {
+  "2m": {
+   "左": {
+    "以内": {
+     "n": 5,
+     "completed": 1,
+     "xg15": 0.05,
+     "xg15_per": 0.01,
+     "goals15": 0,
+     "shots15_dedup": 1
+    },
+    "超": {
+     "n": 62,
+     "completed": 10,
+     "xg15": 1.562,
+     "xg15_per": 0.0252,
+     "goals15": 2,
+     "shots15_dedup": 8
+    }
+   },
+   "右": {
+    "以内": {
+     "n": 9,
+     "completed": 0,
+     "xg15": 0.0,
+     "xg15_per": 0.0,
+     "goals15": 0,
+     "shots15_dedup": 0
+    },
+    "超": {
+     "n": 52,
+     "completed": 8,
+     "xg15": 0.533,
+     "xg15_per": 0.0103,
+     "goals15": 0,
+     "shots15_dedup": 5
+    }
+   }
+  },
+  "3m": {
+   "左": {
+    "以内": {
+     "n": 21,
+     "completed": 4,
+     "xg15": 0.674,
+     "xg15_per": 0.0321,
+     "goals15": 0,
+     "shots15_dedup": 4
+    },
+    "超": {
+     "n": 46,
+     "completed": 7,
+     "xg15": 0.938,
+     "xg15_per": 0.0204,
+     "goals15": 2,
+     "shots15_dedup": 5
+    }
+   },
+   "右": {
+    "以内": {
+     "n": 24,
+     "completed": 2,
+     "xg15": 0.203,
+     "xg15_per": 0.0085,
+     "goals15": 0,
+     "shots15_dedup": 2
+    },
+    "超": {
+     "n": 37,
+     "completed": 6,
+     "xg15": 0.33,
+     "xg15_per": 0.0089,
+     "goals15": 0,
+     "shots15_dedup": 3
+    }
+   }
+  },
+  "4m": {
+   "左": {
+    "以内": {
+     "n": 33,
+     "completed": 4,
+     "xg15": 0.674,
+     "xg15_per": 0.0204,
+     "goals15": 0,
+     "shots15_dedup": 4
+    },
+    "超": {
+     "n": 34,
+     "completed": 7,
+     "xg15": 0.938,
+     "xg15_per": 0.0276,
+     "goals15": 2,
+     "shots15_dedup": 5
+    }
+   },
+   "右": {
+    "以内": {
+     "n": 33,
+     "completed": 4,
+     "xg15": 0.203,
+     "xg15_per": 0.0062,
+     "goals15": 0,
+     "shots15_dedup": 2
+    },
+    "超": {
+     "n": 28,
+     "completed": 4,
+     "xg15": 0.33,
+     "xg15_per": 0.0118,
+     "goals15": 0,
+     "shots15_dedup": 3
+    }
+   }
+  },
+  "5m": {
+   "左": {
+    "以内": {
+     "n": 39,
+     "completed": 6,
+     "xg15": 0.88,
+     "xg15_per": 0.0226,
+     "goals15": 1,
+     "shots15_dedup": 5
+    },
+    "超": {
+     "n": 28,
+     "completed": 5,
+     "xg15": 0.732,
+     "xg15_per": 0.0261,
+     "goals15": 1,
+     "shots15_dedup": 4
+    }
+   },
+   "右": {
+    "以内": {
+     "n": 41,
+     "completed": 5,
+     "xg15": 0.299,
+     "xg15_per": 0.0073,
+     "goals15": 0,
+     "shots15_dedup": 3
+    },
+    "超": {
+     "n": 20,
+     "completed": 3,
+     "xg15": 0.234,
+     "xg15_per": 0.0117,
+     "goals15": 0,
+     "shots15_dedup": 2
+    }
+   }
+  }
+ },
+ "exit_candidate_at_cross": {
+  "左": {
+   "候補あり": {
+    "n": 15,
+    "completed": 3,
+    "xg15": 0.322,
+    "xg15_per": 0.0215,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "候補なし": {
+    "n": 52,
+    "completed": 8,
+    "xg15": 1.29,
+    "xg15_per": 0.0248,
+    "goals15": 2,
+    "shots15_dedup": 7
+   }
+  },
+  "右": {
+   "候補あり": {
+    "n": 11,
+    "completed": 1,
+    "xg15": 0.05,
+    "xg15_per": 0.0045,
+    "goals15": 0,
+    "shots15_dedup": 2
+   },
+   "候補なし": {
+    "n": 50,
+    "completed": 7,
+    "xg15": 0.483,
+    "xg15_per": 0.0097,
+    "goals15": 0,
+    "shots15_dedup": 3
+   }
+  }
+ }
+}

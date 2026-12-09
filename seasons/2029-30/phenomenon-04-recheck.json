@@ -1,0 +1,380 @@
+{
+ "scope": "9試合・ボックス守備254局面／鏡像336局面／クリア154本（既存明細の再計算）",
+ "box_all": {
+  "n": 254,
+  "exit_candidate_pct": 19.3,
+  "front_median_m_from_center_own_side": 22.7,
+  "seq_xg_per": 0.0253,
+  "seq_goals": 4,
+  "reach_middle_15_pct": 59.5,
+  "reach_final_15_pct": 21.8,
+  "team_length_median_m": 22.4
+ },
+ "mirror_all": {
+  "n": 336,
+  "exit_candidate_pct": 58.9,
+  "front_median_m_from_center_own_side": 15.4,
+  "seq_xg_per": 0.0377,
+  "seq_goals": 13,
+  "reach_middle_15_pct": 62.0,
+  "reach_final_15_pct": 19.5,
+  "team_length_median_m": 30.9
+ },
+ "box_no_belezza": {
+  "n": 185,
+  "exit_candidate_pct": 17.3,
+  "front_median_m_from_center_own_side": 22.6,
+  "seq_xg_per": 0.0161,
+  "seq_goals": 2,
+  "reach_middle_15_pct": 58.7,
+  "reach_final_15_pct": 21.2,
+  "team_length_median_m": 22.3
+ },
+ "mirror_no_belezza": {
+  "n": 261,
+  "exit_candidate_pct": 55.2,
+  "front_median_m_from_center_own_side": 15.8,
+  "seq_xg_per": 0.0442,
+  "seq_goals": 12,
+  "reach_middle_15_pct": 63.7,
+  "reach_final_15_pct": 21.6,
+  "team_length_median_m": 30.9
+ },
+ "box_by_score_state": {
+  "ビハインド": {
+   "n": 30,
+   "exit_candidate_pct": 23.3,
+   "front_median_m_from_center_own_side": 22.9,
+   "seq_xg_per": 0.0894,
+   "seq_goals": 2,
+   "reach_middle_15_pct": 60.0,
+   "reach_final_15_pct": 20.0,
+   "team_length_median_m": 22.3
+  },
+  "リード": {
+   "n": 99,
+   "exit_candidate_pct": 21.2,
+   "front_median_m_from_center_own_side": 22.7,
+   "seq_xg_per": 0.0175,
+   "seq_goals": 2,
+   "reach_middle_15_pct": 54.1,
+   "reach_final_15_pct": 19.4,
+   "team_length_median_m": 22.9
+  },
+  "同点": {
+   "n": 125,
+   "exit_candidate_pct": 16.8,
+   "front_median_m_from_center_own_side": 22.7,
+   "seq_xg_per": 0.0161,
+   "seq_goals": 0,
+   "reach_middle_15_pct": 63.7,
+   "reach_final_15_pct": 24.2,
+   "team_length_median_m": 22.0
+  }
+ },
+ "clear_by_score_state": {
+  "ビハインド": {
+   "n": 19,
+   "kept_pct": 5.3,
+   "own_third_landings": 13,
+   "opp_shot_15": 2
+  },
+  "リード": {
+   "n": 60,
+   "kept_pct": 43.3,
+   "own_third_landings": 27,
+   "opp_shot_15": 2
+  },
+  "同点": {
+   "n": 75,
+   "kept_pct": 44.0,
+   "own_third_landings": 26,
+   "opp_shot_15": 1
+  }
+ },
+ "box_by_time_band": {
+  "0-30分": {
+   "n": 84,
+   "exit_candidate_pct": 14.3,
+   "front_median_m_from_center_own_side": 24.3,
+   "seq_xg_per": 0.0316,
+   "seq_goals": 0,
+   "reach_middle_15_pct": 63.1,
+   "reach_final_15_pct": 19.0,
+   "team_length_median_m": 21.9
+  },
+  "30-60分": {
+   "n": 84,
+   "exit_candidate_pct": 16.7,
+   "front_median_m_from_center_own_side": 22.2,
+   "seq_xg_per": 0.031,
+   "seq_goals": 3,
+   "reach_middle_15_pct": 63.9,
+   "reach_final_15_pct": 24.1,
+   "team_length_median_m": 22.7
+  },
+  "60分以降": {
+   "n": 86,
+   "exit_candidate_pct": 26.7,
+   "front_median_m_from_center_own_side": 22.5,
+   "seq_xg_per": 0.0137,
+   "seq_goals": 1,
+   "reach_middle_15_pct": 51.8,
+   "reach_final_15_pct": 22.4,
+   "team_length_median_m": 22.9
+  }
+ },
+ "clear_by_time_band": {
+  "0-30分": {
+   "n": 55,
+   "kept_pct": 38.2,
+   "own_third_landings": 20,
+   "opp_shot_15": 3
+  },
+  "30-60分": {
+   "n": 48,
+   "kept_pct": 31.2,
+   "own_third_landings": 26,
+   "opp_shot_15": 2
+  },
+  "60分以降": {
+   "n": 51,
+   "kept_pct": 47.1,
+   "own_third_landings": 20,
+   "opp_shot_15": 0
+  }
+ },
+ "box_by_duration": {
+  "15秒以下": {
+   "n": 47,
+   "exit_candidate_pct": 38.3,
+   "front_median_m_from_center_own_side": 17.9,
+   "seq_xg_per": 0.0077,
+   "seq_goals": 0,
+   "reach_middle_15_pct": 61.7,
+   "reach_final_15_pct": 25.5,
+   "team_length_median_m": 25.5
+  },
+  "15秒超30秒以下": {
+   "n": 56,
+   "exit_candidate_pct": 23.2,
+   "front_median_m_from_center_own_side": 21.0,
+   "seq_xg_per": 0.0099,
+   "seq_goals": 1,
+   "reach_middle_15_pct": 60.7,
+   "reach_final_15_pct": 26.8,
+   "team_length_median_m": 23.4
+  },
+  "30秒超60秒以下": {
+   "n": 70,
+   "exit_candidate_pct": 14.3,
+   "front_median_m_from_center_own_side": 23.2,
+   "seq_xg_per": 0.0082,
+   "seq_goals": 0,
+   "reach_middle_15_pct": 51.4,
+   "reach_final_15_pct": 12.9,
+   "team_length_median_m": 22.1
+  },
+  "60秒超": {
+   "n": 80,
+   "exit_candidate_pct": 10.0,
+   "front_median_m_from_center_own_side": 25.1,
+   "seq_xg_per": 0.0618,
+   "seq_goals": 3,
+   "reach_middle_15_pct": 64.1,
+   "reach_final_15_pct": 24.4,
+   "team_length_median_m": 20.1
+  }
+ },
+ "exit_candidate_count": {
+  "nojima": {
+   "0": 205,
+   "1": 16,
+   "5": 9,
+   "2": 13,
+   "3": 9,
+   "4": 1,
+   "6": 1
+  },
+  "mirror": {
+   "4": 4,
+   "0": 138,
+   "2": 51,
+   "1": 130,
+   "3": 10,
+   "5": 2,
+   "6": 1
+  }
+ },
+ "clear_start_in_box_x_height": {
+  "エリア内発/ハイボール": {
+   "n": 54,
+   "kept_pct": 20.4,
+   "own_third_landings": 44,
+   "opp_shot_15": 4
+  },
+  "エリア内発/ミドルボール": {
+   "n": 8,
+   "kept_pct": 25.0,
+   "own_third_landings": 5,
+   "opp_shot_15": 0
+  },
+  "エリア内発/ローボール": {
+   "n": 35,
+   "kept_pct": 42.9,
+   "own_third_landings": 16,
+   "opp_shot_15": 1
+  },
+  "エリア外発/ハイボール": {
+   "n": 31,
+   "kept_pct": 41.9,
+   "own_third_landings": 0,
+   "opp_shot_15": 0
+  },
+  "エリア外発/ミドルボール": {
+   "n": 2,
+   "kept_pct": 100.0,
+   "own_third_landings": 0,
+   "opp_shot_15": 0
+  },
+  "エリア外発/ローボール": {
+   "n": 24,
+   "kept_pct": 70.8,
+   "own_third_landings": 1,
+   "opp_shot_15": 0
+  }
+ },
+ "clear_start_in_box_x_exit": {
+  "エリア内発/候補あり": {
+   "n": 12,
+   "kept_pct": 58.3,
+   "own_third_landings": 5,
+   "opp_shot_15": 0
+  },
+  "エリア内発/候補なし": {
+   "n": 85,
+   "kept_pct": 24.7,
+   "own_third_landings": 60,
+   "opp_shot_15": 5
+  },
+  "エリア外発/候補あり": {
+   "n": 34,
+   "kept_pct": 58.8,
+   "own_third_landings": 0,
+   "opp_shot_15": 0
+  },
+  "エリア外発/候補なし": {
+   "n": 23,
+   "kept_pct": 52.2,
+   "own_third_landings": 1,
+   "opp_shot_15": 0
+  }
+ },
+ "duration_unknown": {
+  "box": 1,
+  "mirror": 2,
+  "note": "期間境界で継続時間が負値。継続時間帯層別は253局面"
+ },
+ "exit_threshold_sensitivity": {
+  "中央線から自陣側へ0m以内": {
+   "nojima_pct": 0.8,
+   "mirror_pct": 2.1
+  },
+  "中央線から自陣側へ10m以内": {
+   "nojima_pct": 7.9,
+   "mirror_pct": 21.1
+  },
+  "中央線から自陣側へ16.775m以内": {
+   "nojima_pct": 19.3,
+   "mirror_pct": 58.9
+  },
+  "中央線から自陣側へ20m以内": {
+   "nojima_pct": 34.6,
+   "mirror_pct": 77.1
+  },
+  "中央線から自陣側へ23.4m以内": {
+   "nojima_pct": 55.1,
+   "mirror_pct": 85.7
+  }
+ },
+ "clear_landing_third_x_lane": {
+  "自陣サード/ワイド": {
+   "n": 36,
+   "kept_pct": 16.7,
+   "own_third_landings": 36,
+   "opp_shot_15": 2
+  },
+  "自陣サード/ハーフスペース": {
+   "n": 22,
+   "kept_pct": 13.6,
+   "own_third_landings": 22,
+   "opp_shot_15": 2
+  },
+  "自陣サード/中央": {
+   "n": 8,
+   "kept_pct": 37.5,
+   "own_third_landings": 8,
+   "opp_shot_15": 0
+  },
+  "ミドルサード/ワイド": {
+   "n": 38,
+   "kept_pct": 57.9,
+   "own_third_landings": 0,
+   "opp_shot_15": 1
+  },
+  "ミドルサード/ハーフスペース": {
+   "n": 22,
+   "kept_pct": 50.0,
+   "own_third_landings": 0,
+   "opp_shot_15": 0
+  },
+  "ミドルサード/中央": {
+   "n": 13,
+   "kept_pct": 30.8,
+   "own_third_landings": 0,
+   "opp_shot_15": 0
+  },
+  "ファイナルサード/ワイド": {
+   "n": 10,
+   "kept_pct": 80.0,
+   "own_third_landings": 0,
+   "opp_shot_15": 0
+  },
+  "ファイナルサード/ハーフスペース": {
+   "n": 4,
+   "kept_pct": 50.0,
+   "own_third_landings": 0,
+   "opp_shot_15": 0
+  },
+  "ファイナルサード/中央": {
+   "n": 1,
+   "kept_pct": 100.0,
+   "own_third_landings": 0,
+   "opp_shot_15": 0
+  }
+ },
+ "reach_denominators": {
+  "候補あり": {
+   "n": 49,
+   "regain_n": 49
+  },
+  "候補なし": {
+   "n": 205,
+   "regain_n": 203
+  }
+ },
+ "clear_belezza_split": {
+  "ベレーザ2試合": {
+   "n": 38,
+   "kept_pct": 18.4,
+   "own_third_landings": 19,
+   "opp_shot_15": 3
+  },
+  "ベレーザ除外7試合": {
+   "n": 116,
+   "kept_pct": 45.7,
+   "own_third_landings": 47,
+   "opp_shot_15": 2
+  }
+ }
+}

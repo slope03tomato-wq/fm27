@@ -1,0 +1,871 @@
+{
+ "item9": {
+  "next_action_sum_check": {
+   "n": 331,
+   "sum": 331,
+   "breakdown": {
+    "後ろ向きパス": 104,
+    "前向きパス": 82,
+    "喪失（受け手の次行動なし）": 49,
+    "クロス": 42,
+    "横向きパス": 26,
+    "保持継続（15秒以内に次行動なし）": 26,
+    "シュート": 2
+   }
+  },
+  "return_definition_sensitivity": {
+   "back_attempt": {
+    "k": 104,
+    "n": 331
+   },
+   "back_completed": {
+    "k": 100,
+    "n": 331
+   },
+   "back_or_lateral_attempt": {
+    "k": 130,
+    "n": 331
+   },
+   "back_or_lateral_completed": {
+    "k": 122,
+    "n": 331
+   },
+   "completion_rate_back": 0.9615,
+   "completion_rate_lateral": 0.8462
+  },
+  "return_window_sensitivity": {
+   "10": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後10秒",
+    "n": 122,
+    "shot_n": 8,
+    "shot_pct": 6.6,
+    "xg_sum": 0.762,
+    "xg_per": 0.0062,
+    "loss_pct": 34.4,
+    "final_central_hs_pct": 33.6,
+    "left_pct": 13.9,
+    "right_wide_again_pct": 50.8,
+    "completed_passes_median": 2.0,
+    "first_central_sec_median": 4.0,
+    "max_ay_median_m": 23.22
+   },
+   "15": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後15秒",
+    "n": 122,
+    "shot_n": 11,
+    "shot_pct": 9.0,
+    "xg_sum": 0.953,
+    "xg_per": 0.0078,
+    "loss_pct": 51.6,
+    "final_central_hs_pct": 36.9,
+    "left_pct": 18.0,
+    "right_wide_again_pct": 51.6,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 4.75,
+    "max_ay_median_m": 26.09
+   },
+   "30": {
+    "label": "Tomoe右ワイド受領 戻し全体 戻し完了後30秒",
+    "n": 122,
+    "shot_n": 17,
+    "shot_pct": 13.1,
+    "xg_sum": 1.608,
+    "xg_per": 0.0132,
+    "loss_pct": 71.3,
+    "final_central_hs_pct": 41.0,
+    "left_pct": 19.7,
+    "right_wide_again_pct": 54.1,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 5.5,
+    "max_ay_median_m": 29.71
+   }
+  },
+  "back_vs_lateral_after15": {
+   "back": {
+    "label": "Tomoe右ワイド受領 後ろ向き 戻し完了後15秒",
+    "n": 100,
+    "shot_n": 9,
+    "shot_pct": 9.0,
+    "xg_sum": 0.953,
+    "xg_per": 0.0095,
+    "loss_pct": 51.0,
+    "final_central_hs_pct": 39.0,
+    "left_pct": 18.0,
+    "right_wide_again_pct": 56.0,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 4.25,
+    "max_ay_median_m": 28.29
+   },
+   "lateral": {
+    "label": "Tomoe右ワイド受領 横向き 戻し完了後15秒",
+    "n": 22,
+    "shot_n": 2,
+    "shot_pct": 9.1,
+    "xg_sum": 0.0,
+    "xg_per": 0.0,
+    "loss_pct": 54.5,
+    "final_central_hs_pct": 27.3,
+    "left_pct": 18.2,
+    "right_wide_again_pct": 31.8,
+    "completed_passes_median": 2.0,
+    "first_central_sec_median": 6.88,
+    "max_ay_median_m": 20.05
+   }
+  },
+  "same_start_reception15": {
+   "クロス": {
+    "label": "Tomoe右ワイド受領 次=クロス 受領後15秒",
+    "n": 42,
+    "shot_n": 9,
+    "shot_pct": 21.4,
+    "xg_sum": 0.731,
+    "xg_per": 0.0174,
+    "loss_pct": 83.3,
+    "final_central_hs_pct": 28.6,
+    "left_pct": 7.1,
+    "right_wide_again_pct": 0.0,
+    "completed_passes_median": 0.0,
+    "first_central_sec_median": 6.25,
+    "max_ay_median_m": 32.45
+   },
+   "前向きパス": {
+    "label": "Tomoe右ワイド受領 次=前向きパス 受領後15秒",
+    "n": 82,
+    "shot_n": 4,
+    "shot_pct": 4.9,
+    "xg_sum": 0.543,
+    "xg_per": 0.0066,
+    "loss_pct": 64.6,
+    "final_central_hs_pct": 45.1,
+    "left_pct": 7.3,
+    "right_wide_again_pct": 50.0,
+    "completed_passes_median": 1.0,
+    "first_central_sec_median": 5.25,
+    "max_ay_median_m": 26.17
+   },
+   "横向きパス": {
+    "label": "Tomoe右ワイド受領 次=横向きパス 受領後15秒",
+    "n": 26,
+    "shot_n": 0,
+    "shot_pct": 0.0,
+    "xg_sum": 0.0,
+    "xg_per": 0.0,
+    "loss_pct": 53.8,
+    "final_central_hs_pct": 34.6,
+    "left_pct": 15.4,
+    "right_wide_again_pct": 65.4,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 7.75,
+    "max_ay_median_m": 20.25
+   },
+   "後ろ向きパス": {
+    "label": "Tomoe右ワイド受領 次=後ろ向きパス 受領後15秒",
+    "n": 104,
+    "shot_n": 6,
+    "shot_pct": 5.8,
+    "xg_sum": 0.744,
+    "xg_per": 0.0072,
+    "loss_pct": 37.5,
+    "final_central_hs_pct": 40.4,
+    "left_pct": 13.5,
+    "right_wide_again_pct": 77.9,
+    "completed_passes_median": 3.0,
+    "first_central_sec_median": 7.0,
+    "max_ay_median_m": 23.63
+   },
+   "シュート": {
+    "label": "Tomoe右ワイド受領 次=シュート 受領後15秒",
+    "n": 2,
+    "shot_n": 2,
+    "shot_pct": 100.0,
+    "xg_sum": 0.087,
+    "xg_per": 0.0435,
+    "loss_pct": 50.0,
+    "final_central_hs_pct": 100.0,
+    "left_pct": 0.0,
+    "right_wide_again_pct": 0.0,
+    "completed_passes_median": 0.0,
+    "first_central_sec_median": 4.25,
+    "max_ay_median_m": 37.69
+   },
+   "次行動なし": {
+    "label": "Tomoe右ワイド受領 次行動なし 受領後15秒",
+    "n": 75,
+    "shot_n": 2,
+    "shot_pct": 2.7,
+    "xg_sum": 0.135,
+    "xg_per": 0.0018,
+    "loss_pct": 65.3,
+    "final_central_hs_pct": 12.0,
+    "left_pct": 4.0,
+    "right_wide_again_pct": 8.0,
+    "completed_passes_median": 0,
+    "first_central_sec_median": 5.5,
+    "max_ay_median_m": 22.53
+   }
+  },
+  "pair_denominators_all_lanes": {
+   "shimabukuro_tomoe": {
+    "n": 157,
+    "end_lane": {
+     "右ワイド": 141,
+     "右ハーフスペース": 16
+    }
+   },
+   "shimabukuro_sasai": {
+    "n": 63,
+    "end_lane": {
+     "右ハーフスペース": 38,
+     "中央": 10,
+     "右ワイド": 15
+    }
+   },
+   "tomoe_sasai": {
+    "n": 110,
+    "end_lane": {
+     "右ハーフスペース": 63,
+     "右ワイド": 37,
+     "中央": 7,
+     "左ハーフスペース": 2,
+     "左ワイド": 1
+    }
+   },
+   "tomoe_shimabukuro": {
+    "n": 84,
+    "end_lane": {
+     "右ワイド": 70,
+     "右ハーフスペース": 13,
+     "中央": 1
+    }
+   },
+   "sasai_tomoe": {
+    "n": 86,
+    "end_lane": {
+     "右ワイド": 73,
+     "右ハーフスペース": 11,
+     "中央": 2
+    }
+   },
+   "kitahara_viklund": {
+    "n": 113,
+    "end_lane": {
+     "左ワイド": 96,
+     "左ハーフスペース": 17
+    }
+   },
+   "kitahara_hazekawa": {
+    "n": 90,
+    "end_lane": {
+     "左ワイド": 37,
+     "左ハーフスペース": 43,
+     "中央": 10
+    }
+   }
+  },
+  "cross54_vs_next_action42": {
+   "crosses_final_third_right_wide": {
+    "label": "Tomoe右ワイドからのクロス",
+    "n": 54,
+    "nearest_opp_median_m": 4.15,
+    "clean_gt3_n": 40,
+    "clean_gt3_pct": 74.1,
+    "clean_gt5_n": 20,
+    "clean_gt5_pct": 37.0,
+    "nearest_opp_le2_pct": 3.7,
+    "height": {
+     "ハイボール": 37,
+     "ミドルボール": 7,
+     "ローボール": 10
+    },
+    "completed_n": 7,
+    "completed_pct": 13.0,
+    "end_in_box_pct": 90.7,
+    "box_mates_median": 3.0,
+    "box_mates_ge3_pct": 70.4,
+    "xg20_sum": 0.576,
+    "xg20_per": 0.0107,
+    "xg15_sum": 0.996,
+    "zone": {
+     "ファイナルサード右ワイド": 54
+    }
+   },
+   "next_action_cross": 42
+  },
+  "fisher_exact_reference_only_cluster_unadjusted": {
+   "sasai_available_forward_32of70_vs_50of261": 1.7e-05,
+   "sasai_available_back_19of70_vs_85of261": 0.46873,
+   "tomoe_back_vs_viklund": 0.103175,
+   "tomoe_cross_vs_hamada": 0.013997,
+   "beleza_back_vs_excl": 0.057633
+  }
+ },
+ "item10": {
+  "per_match_fm_match": [
+   {
+    "date": "2029-08-26",
+    "fm": [
+     3,
+     1
+    ],
+    "detail": [
+     3,
+     1
+    ],
+    "match": true
+   },
+   {
+    "date": "2029-09-01",
+    "fm": [
+     6,
+     5
+    ],
+    "detail": [
+     6,
+     5
+    ],
+    "match": true
+   },
+   {
+    "date": "2029-09-16",
+    "fm": [
+     3,
+     2
+    ],
+    "detail": [
+     3,
+     2
+    ],
+    "match": true
+   },
+   {
+    "date": "2029-09-22",
+    "fm": [
+     6,
+     9
+    ],
+    "detail": [
+     6,
+     9
+    ],
+    "match": true
+   },
+   {
+    "date": "2029-09-26",
+    "fm": [
+     4,
+     8
+    ],
+    "detail": [
+     4,
+     8
+    ],
+    "match": true
+   },
+   {
+    "date": "2029-10-07",
+    "fm": [
+     11,
+     2
+    ],
+    "detail": [
+     11,
+     2
+    ],
+    "match": true
+   },
+   {
+    "date": "2029-10-13",
+    "fm": [
+     6,
+     2
+    ],
+    "detail": [
+     6,
+     2
+    ],
+    "match": true
+   },
+   {
+    "date": "2029-10-20",
+    "fm": [
+     6,
+     11
+    ],
+    "detail": [
+     6,
+     11
+    ],
+    "match": true
+   },
+   {
+    "date": "2029-10-24",
+    "fm": [
+     4,
+     2
+    ],
+    "detail": [
+     4,
+     2
+    ],
+    "match": true
+   }
+  ],
+  "height_threshold_sensitivity_own15s": {
+   "1.2": {
+    "le": {
+     "n": 1,
+     "shots": 0,
+     "corners_with_shot": 0,
+     "xg": 0.0
+    },
+    "gt": {
+     "n": 48,
+     "shots": 9,
+     "corners_with_shot": 9,
+     "xg": 0.72
+    }
+   },
+   "1.5": {
+    "le": {
+     "n": 3,
+     "shots": 0,
+     "corners_with_shot": 0,
+     "xg": 0.0
+    },
+    "gt": {
+     "n": 46,
+     "shots": 9,
+     "corners_with_shot": 9,
+     "xg": 0.72
+    }
+   },
+   "1.8": {
+    "le": {
+     "n": 7,
+     "shots": 0,
+     "corners_with_shot": 0,
+     "xg": 0.0
+    },
+    "gt": {
+     "n": 42,
+     "shots": 9,
+     "corners_with_shot": 9,
+     "xg": 0.72
+    }
+   },
+   "2.0": {
+    "le": {
+     "n": 8,
+     "shots": 0,
+     "corners_with_shot": 0,
+     "xg": 0.0
+    },
+    "gt": {
+     "n": 41,
+     "shots": 9,
+     "corners_with_shot": 9,
+     "xg": 0.72
+    }
+   },
+   "2.5": {
+    "le": {
+     "n": 14,
+     "shots": 1,
+     "corners_with_shot": 1,
+     "xg": 0.106
+    },
+    "gt": {
+     "n": 35,
+     "shots": 8,
+     "corners_with_shot": 8,
+     "xg": 0.614
+    }
+   },
+   "3.0": {
+    "le": {
+     "n": 25,
+     "shots": 3,
+     "corners_with_shot": 3,
+     "xg": 0.137
+    },
+    "gt": {
+     "n": 24,
+     "shots": 6,
+     "corners_with_shot": 6,
+     "xg": 0.583
+    }
+   }
+  },
+  "own_max_h_sorted_low": [
+   1.08,
+   1.42,
+   1.5,
+   1.53,
+   1.6,
+   1.62,
+   1.63,
+   1.98,
+   2.03,
+   2.06,
+   2.14,
+   2.24
+  ],
+  "kicker_x_height": {
+   "Emma Viklund": {
+    "n": 2,
+    "height": {
+     "ハイボール": 2
+    },
+    "shot15": 2,
+    "xg15": 0.34
+   },
+   "Miho Kamogawa": {
+    "n": 7,
+    "height": {
+     "ハイボール": 7
+    },
+    "shot15": 2,
+    "xg15": 0.033
+   },
+   "Shuka Kitahara": {
+    "n": 20,
+    "height": {
+     "ミドルボール": 5,
+     "ハイボール": 15
+    },
+    "shot15": 2,
+    "xg15": 0.137
+   },
+   "Yua Sasai": {
+    "n": 20,
+    "height": {
+     "ハイボール": 18,
+     "ミドルボール": 2
+    },
+    "shot15": 3,
+    "xg15": 0.21
+   }
+  },
+  "window_sensitivity": {
+   "own_all": {
+    "10s": {
+     "n": 49,
+     "shots": 6,
+     "corners_with_shot": 6,
+     "xg": 0.541
+    },
+    "15s": {
+     "n": 49,
+     "shots": 9,
+     "corners_with_shot": 9,
+     "xg": 0.72
+    },
+    "20s": {
+     "n": 49,
+     "shots": 10,
+     "corners_with_shot": 10,
+     "xg": 0.836
+    },
+    "30s": {
+     "n": 49,
+     "shots": 10,
+     "corners_with_shot": 10,
+     "xg": 0.836
+    },
+    "15s_cut_at_loss": {
+     "shots": 9,
+     "xg": 0.72,
+     "goals": 2
+    }
+   },
+   "own_excl_beleza": {
+    "10s": {
+     "n": 40,
+     "shots": 3,
+     "corners_with_shot": 3,
+     "xg": 0.51
+    },
+    "15s": {
+     "n": 40,
+     "shots": 6,
+     "corners_with_shot": 6,
+     "xg": 0.656
+    },
+    "20s": {
+     "n": 40,
+     "shots": 7,
+     "corners_with_shot": 7,
+     "xg": 0.769
+    },
+    "30s": {
+     "n": 40,
+     "shots": 7,
+     "corners_with_shot": 7,
+     "xg": 0.769
+    },
+    "15s_cut_at_loss": {
+     "shots": 6,
+     "xg": 0.656,
+     "goals": 2
+    }
+   },
+   "opp_all": {
+    "10s": {
+     "n": 42,
+     "shots": 6,
+     "corners_with_shot": 5,
+     "xg": 0.727
+    },
+    "15s": {
+     "n": 42,
+     "shots": 7,
+     "corners_with_shot": 6,
+     "xg": 1.188
+    },
+    "20s": {
+     "n": 42,
+     "shots": 7,
+     "corners_with_shot": 6,
+     "xg": 1.188
+    },
+    "30s": {
+     "n": 42,
+     "shots": 9,
+     "corners_with_shot": 8,
+     "xg": 1.557
+    },
+    "15s_cut_at_loss": {
+     "shots": 7,
+     "xg": 0.973,
+     "goals": 0
+    }
+   },
+   "opp_excl_beleza": {
+    "10s": {
+     "n": 29,
+     "shots": 3,
+     "corners_with_shot": 3,
+     "xg": 0.03
+    },
+    "15s": {
+     "n": 29,
+     "shots": 3,
+     "corners_with_shot": 3,
+     "xg": 0.339
+    },
+    "20s": {
+     "n": 29,
+     "shots": 3,
+     "corners_with_shot": 3,
+     "xg": 0.339
+    },
+    "30s": {
+     "n": 29,
+     "shots": 3,
+     "corners_with_shot": 3,
+     "xg": 0.339
+    },
+    "15s_cut_at_loss": {
+     "shots": 3,
+     "xg": 0.124,
+     "goals": 0
+    }
+   },
+   "own_by_height": {
+    "ハイボール": {
+     "10s": {
+      "n": 42,
+      "shots": 6,
+      "corners_with_shot": 6,
+      "xg": 0.541
+     },
+     "15s": {
+      "n": 42,
+      "shots": 9,
+      "corners_with_shot": 9,
+      "xg": 0.72
+     },
+     "20s": {
+      "n": 42,
+      "shots": 10,
+      "corners_with_shot": 10,
+      "xg": 0.836
+     },
+     "30s": {
+      "n": 42,
+      "shots": 10,
+      "corners_with_shot": 10,
+      "xg": 0.836
+     },
+     "15s_cut_at_loss": {
+      "shots": 9,
+      "xg": 0.72,
+      "goals": 2
+     }
+    },
+    "ミドルボール": {
+     "10s": {
+      "n": 7,
+      "shots": 0,
+      "corners_with_shot": 0,
+      "xg": 0.0
+     },
+     "15s": {
+      "n": 7,
+      "shots": 0,
+      "corners_with_shot": 0,
+      "xg": 0.0
+     },
+     "20s": {
+      "n": 7,
+      "shots": 0,
+      "corners_with_shot": 0,
+      "xg": 0.0
+     },
+     "30s": {
+      "n": 7,
+      "shots": 0,
+      "corners_with_shot": 0,
+      "xg": 0.0
+     },
+     "15s_cut_at_loss": {
+      "shots": 0,
+      "xg": 0.0,
+      "goals": 0
+     }
+    }
+   },
+   "own_by_kicker": {
+    "Emma Viklund": {
+     "10s": {
+      "n": 2,
+      "shots": 1,
+      "corners_with_shot": 1,
+      "xg": 0.34
+     },
+     "15s": {
+      "n": 2,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.34
+     },
+     "20s": {
+      "n": 2,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.421
+     },
+     "30s": {
+      "n": 2,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.421
+     },
+     "15s_cut_at_loss": {
+      "shots": 2,
+      "xg": 0.34,
+      "goals": 1
+     }
+    },
+    "Miho Kamogawa": {
+     "10s": {
+      "n": 7,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.0
+     },
+     "15s": {
+      "n": 7,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.033
+     },
+     "20s": {
+      "n": 7,
+      "shots": 3,
+      "corners_with_shot": 3,
+      "xg": 0.056
+     },
+     "30s": {
+      "n": 7,
+      "shots": 3,
+      "corners_with_shot": 3,
+      "xg": 0.056
+     },
+     "15s_cut_at_loss": {
+      "shots": 2,
+      "xg": 0.033,
+      "goals": 0
+     }
+    },
+    "Shuka Kitahara": {
+     "10s": {
+      "n": 20,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.137
+     },
+     "15s": {
+      "n": 20,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.137
+     },
+     "20s": {
+      "n": 20,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.137
+     },
+     "30s": {
+      "n": 20,
+      "shots": 2,
+      "corners_with_shot": 2,
+      "xg": 0.137
+     },
+     "15s_cut_at_loss": {
+      "shots": 2,
+      "xg": 0.137,
+      "goals": 0
+     }
+    },
+    "Yua Sasai": {
+     "10s": {
+      "n": 20,
+      "shots": 1,
+      "corners_with_shot": 1,
+      "xg": 0.064
+     },
+     "15s": {
+      "n": 20,
+      "shots": 3,
+      "corners_with_shot": 3,
+      "xg": 0.21
+     },
+     "20s": {
+      "n": 20,
+      "shots": 3,
+      "corners_with_shot": 3,
+      "xg": 0.222
+     },
+     "30s": {
+      "n": 20,
+      "shots": 3,
+      "corners_with_shot": 3,
+      "xg": 0.222
+     },
+     "15s_cut_at_loss": {
+      "shots": 3,
+      "xg": 0.21,
+      "goals": 1
+     }
+    }
+   }
+  },
+  "fisher_exact_reference_only_cluster_unadjusted": {
+   "middle_shot_0of7_vs_high_9of42": 0.32208,
+   "own_any_9of49_vs_opp_6of42": 0.77812,
+   "completed_shot_3of6_vs_6of43": 0.066743
+  }
+ }
+}

@@ -1,0 +1,722 @@
+{
+ "scope": {
+  "matches": 9,
+  "beleza_matches": 2,
+  "corners_detail": 91,
+  "source": "press-and-corner-analysis.json detail.corners"
+ },
+ "own_all": {
+  "n": 49,
+  "shot15": 9,
+  "shot_any15": 9,
+  "shot_any15_rate": {
+   "k": 9,
+   "n": 49,
+   "pct": 18.4,
+   "wilson95_pct": [
+    10.0,
+    31.4
+   ]
+  },
+  "xg15": 0.72,
+  "xg_per": 0.0147,
+  "goal15": 2,
+  "shot30": 10,
+  "xg30": 0.836,
+  "completed": 6,
+  "land_in_box": 49
+ },
+ "opp_all": {
+  "n": 42,
+  "shot15": 7,
+  "shot_any15": 6,
+  "shot_any15_rate": {
+   "k": 6,
+   "n": 42,
+   "pct": 14.3,
+   "wilson95_pct": [
+    6.7,
+    27.8
+   ]
+  },
+  "xg15": 1.188,
+  "xg_per": 0.0283,
+  "goal15": 0,
+  "shot30": 9,
+  "xg30": 1.557,
+  "completed": 15,
+  "land_in_box": 30
+ },
+ "own_excl_beleza": {
+  "n": 40,
+  "shot15": 6,
+  "shot_any15": 6,
+  "shot_any15_rate": {
+   "k": 6,
+   "n": 40,
+   "pct": 15.0,
+   "wilson95_pct": [
+    7.1,
+    29.1
+   ]
+  },
+  "xg15": 0.656,
+  "xg_per": 0.0164,
+  "goal15": 2,
+  "shot30": 7,
+  "xg30": 0.769,
+  "completed": 4,
+  "land_in_box": 40
+ },
+ "opp_excl_beleza": {
+  "n": 29,
+  "shot15": 3,
+  "shot_any15": 3,
+  "shot_any15_rate": {
+   "k": 3,
+   "n": 29,
+   "pct": 10.3,
+   "wilson95_pct": [
+    3.6,
+    26.4
+   ]
+  },
+  "xg15": 0.339,
+  "xg_per": 0.0117,
+  "goal15": 0,
+  "shot30": 3,
+  "xg30": 0.339,
+  "completed": 5,
+  "land_in_box": 27
+ },
+ "own_beleza": {
+  "n": 9,
+  "shot15": 3,
+  "shot_any15": 3,
+  "shot_any15_rate": {
+   "k": 3,
+   "n": 9,
+   "pct": 33.3,
+   "wilson95_pct": [
+    12.1,
+    64.6
+   ]
+  },
+  "xg15": 0.064,
+  "xg_per": 0.0071,
+  "goal15": 0,
+  "shot30": 3,
+  "xg30": 0.067,
+  "completed": 2,
+  "land_in_box": 9
+ },
+ "opp_beleza": {
+  "n": 13,
+  "shot15": 4,
+  "shot_any15": 3,
+  "shot_any15_rate": {
+   "k": 3,
+   "n": 13,
+   "pct": 23.1,
+   "wilson95_pct": [
+    8.2,
+    50.3
+   ]
+  },
+  "xg15": 0.849,
+  "xg_per": 0.0653,
+  "goal15": 0,
+  "shot30": 6,
+  "xg30": 1.218,
+  "completed": 10,
+  "land_in_box": 3
+ },
+ "opp_direct": {
+  "n": 30,
+  "shot15": 6,
+  "shot_any15": 5,
+  "shot_any15_rate": {
+   "k": 5,
+   "n": 30,
+   "pct": 16.7,
+   "wilson95_pct": [
+    7.3,
+    33.6
+   ]
+  },
+  "xg15": 1.036,
+  "xg_per": 0.0345,
+  "goal15": 0,
+  "shot30": 6,
+  "xg30": 1.036,
+  "completed": 3,
+  "land_in_box": 30
+ },
+ "opp_short": {
+  "n": 12,
+  "shot15": 1,
+  "shot_any15": 1,
+  "shot_any15_rate": {
+   "k": 1,
+   "n": 12,
+   "pct": 8.3,
+   "wilson95_pct": [
+    1.5,
+    35.4
+   ]
+  },
+  "xg15": 0.152,
+  "xg_per": 0.0127,
+  "goal15": 0,
+  "shot30": 3,
+  "xg30": 0.521,
+  "completed": 12,
+  "land_in_box": 0
+ },
+ "own_by_height": {
+  "ハイボール": {
+   "n": 42,
+   "shot15": 9,
+   "shot_any15": 9,
+   "shot_any15_rate": {
+    "k": 9,
+    "n": 42,
+    "pct": 21.4,
+    "wilson95_pct": [
+     11.7,
+     35.9
+    ]
+   },
+   "xg15": 0.72,
+   "xg_per": 0.0171,
+   "goal15": 2,
+   "shot30": 10,
+   "xg30": 0.836,
+   "completed": 5,
+   "land_in_box": 42
+  },
+  "ミドルボール": {
+   "n": 7,
+   "shot15": 0,
+   "shot_any15": 0,
+   "shot_any15_rate": {
+    "k": 0,
+    "n": 7,
+    "pct": 0.0,
+    "wilson95_pct": [
+     0,
+     35.4
+    ]
+   },
+   "xg15": 0.0,
+   "xg_per": 0.0,
+   "goal15": 0,
+   "shot30": 0,
+   "xg30": 0.0,
+   "completed": 1,
+   "land_in_box": 7
+  }
+ },
+ "own_by_kicker": {
+  "Emma Viklund": {
+   "n": 2,
+   "shot15": 2,
+   "shot_any15": 2,
+   "shot_any15_rate": {
+    "k": 2,
+    "n": 2,
+    "pct": 100.0,
+    "wilson95_pct": [
+     34.2,
+     100
+    ]
+   },
+   "xg15": 0.34,
+   "xg_per": 0.17,
+   "goal15": 1,
+   "shot30": 2,
+   "xg30": 0.421,
+   "completed": 0,
+   "land_in_box": 2
+  },
+  "Miho Kamogawa": {
+   "n": 7,
+   "shot15": 2,
+   "shot_any15": 2,
+   "shot_any15_rate": {
+    "k": 2,
+    "n": 7,
+    "pct": 28.6,
+    "wilson95_pct": [
+     8.2,
+     64.1
+    ]
+   },
+   "xg15": 0.033,
+   "xg_per": 0.0047,
+   "goal15": 0,
+   "shot30": 3,
+   "xg30": 0.056,
+   "completed": 1,
+   "land_in_box": 7
+  },
+  "Shuka Kitahara": {
+   "n": 20,
+   "shot15": 2,
+   "shot_any15": 2,
+   "shot_any15_rate": {
+    "k": 2,
+    "n": 20,
+    "pct": 10.0,
+    "wilson95_pct": [
+     2.8,
+     30.1
+    ]
+   },
+   "xg15": 0.137,
+   "xg_per": 0.0069,
+   "goal15": 0,
+   "shot30": 2,
+   "xg30": 0.137,
+   "completed": 4,
+   "land_in_box": 20
+  },
+  "Yua Sasai": {
+   "n": 20,
+   "shot15": 3,
+   "shot_any15": 3,
+   "shot_any15_rate": {
+    "k": 3,
+    "n": 20,
+    "pct": 15.0,
+    "wilson95_pct": [
+     5.2,
+     36.0
+    ]
+   },
+   "xg15": 0.21,
+   "xg_per": 0.0105,
+   "goal15": 1,
+   "shot30": 3,
+   "xg30": 0.222,
+   "completed": 1,
+   "land_in_box": 20
+  }
+ },
+ "own_by_completed": {
+  "完了": {
+   "n": 6,
+   "shot15": 3,
+   "shot_any15": 3,
+   "shot_any15_rate": {
+    "k": 3,
+    "n": 6,
+    "pct": 50.0,
+    "wilson95_pct": [
+     18.8,
+     81.2
+    ]
+   },
+   "xg15": 0.201,
+   "xg_per": 0.0335,
+   "goal15": 0,
+   "shot30": 3,
+   "xg30": 0.201,
+   "completed": 6,
+   "land_in_box": 6
+  },
+  "未完了": {
+   "n": 43,
+   "shot15": 6,
+   "shot_any15": 6,
+   "shot_any15_rate": {
+    "k": 6,
+    "n": 43,
+    "pct": 14.0,
+    "wilson95_pct": [
+     6.6,
+     27.3
+    ]
+   },
+   "xg15": 0.519,
+   "xg_per": 0.0121,
+   "goal15": 2,
+   "shot30": 7,
+   "xg30": 0.635,
+   "completed": 0,
+   "land_in_box": 43
+  }
+ },
+ "own_by_land_lane": {
+  "ハーフスペース": {
+   "n": 4,
+   "shot15": 1,
+   "shot_any15": 1,
+   "shot_any15_rate": {
+    "k": 1,
+    "n": 4,
+    "pct": 25.0,
+    "wilson95_pct": [
+     4.6,
+     69.9
+    ]
+   },
+   "xg15": 0.106,
+   "xg_per": 0.0265,
+   "goal15": 0,
+   "shot30": 1,
+   "xg30": 0.106,
+   "completed": 4,
+   "land_in_box": 4
+  },
+  "中央": {
+   "n": 45,
+   "shot15": 8,
+   "shot_any15": 8,
+   "shot_any15_rate": {
+    "k": 8,
+    "n": 45,
+    "pct": 17.8,
+    "wilson95_pct": [
+     9.3,
+     31.3
+    ]
+   },
+   "xg15": 0.614,
+   "xg_per": 0.0136,
+   "goal15": 2,
+   "shot30": 9,
+   "xg30": 0.73,
+   "completed": 2,
+   "land_in_box": 45
+  }
+ },
+ "own_by_box_atk": {
+  "エリア内味方4人": {
+   "n": 1,
+   "shot15": 0,
+   "shot_any15": 0,
+   "shot_any15_rate": {
+    "k": 0,
+    "n": 1,
+    "pct": 0.0,
+    "wilson95_pct": [
+     0,
+     79.3
+    ]
+   },
+   "xg15": 0.0,
+   "xg_per": 0.0,
+   "goal15": 0,
+   "shot30": 0,
+   "xg30": 0.0,
+   "completed": 0,
+   "land_in_box": 1
+  },
+  "エリア内味方5人": {
+   "n": 7,
+   "shot15": 3,
+   "shot_any15": 3,
+   "shot_any15_rate": {
+    "k": 3,
+    "n": 7,
+    "pct": 42.9,
+    "wilson95_pct": [
+     15.8,
+     75.0
+    ]
+   },
+   "xg15": 0.34,
+   "xg_per": 0.0486,
+   "goal15": 1,
+   "shot30": 3,
+   "xg30": 0.433,
+   "completed": 1,
+   "land_in_box": 7
+  },
+  "エリア内味方6人": {
+   "n": 41,
+   "shot15": 6,
+   "shot_any15": 6,
+   "shot_any15_rate": {
+    "k": 6,
+    "n": 41,
+    "pct": 14.6,
+    "wilson95_pct": [
+     6.9,
+     28.4
+    ]
+   },
+   "xg15": 0.38,
+   "xg_per": 0.0093,
+   "goal15": 1,
+   "shot30": 7,
+   "xg30": 0.403,
+   "completed": 5,
+   "land_in_box": 41
+  }
+ },
+ "own_by_box_diff": {
+  "人数差-3": {
+   "n": 8,
+   "shot15": 1,
+   "shot_any15": 1,
+   "shot_any15_rate": {
+    "k": 1,
+    "n": 8,
+    "pct": 12.5,
+    "wilson95_pct": [
+     2.2,
+     47.1
+    ]
+   },
+   "xg15": 0.0,
+   "xg_per": 0.0,
+   "goal15": 0,
+   "shot30": 1,
+   "xg30": 0.012,
+   "completed": 1,
+   "land_in_box": 8
+  },
+  "人数差-4": {
+   "n": 38,
+   "shot15": 7,
+   "shot_any15": 7,
+   "shot_any15_rate": {
+    "k": 7,
+    "n": 38,
+    "pct": 18.4,
+    "wilson95_pct": [
+     9.2,
+     33.4
+    ]
+   },
+   "xg15": 0.38,
+   "xg_per": 0.01,
+   "goal15": 1,
+   "shot30": 8,
+   "xg30": 0.484,
+   "completed": 4,
+   "land_in_box": 38
+  },
+  "人数差-5": {
+   "n": 3,
+   "shot15": 1,
+   "shot_any15": 1,
+   "shot_any15_rate": {
+    "k": 1,
+    "n": 3,
+    "pct": 33.3,
+    "wilson95_pct": [
+     6.1,
+     79.2
+    ]
+   },
+   "xg15": 0.34,
+   "xg_per": 0.1133,
+   "goal15": 1,
+   "shot30": 1,
+   "xg30": 0.34,
+   "completed": 1,
+   "land_in_box": 3
+  }
+ },
+ "own_land_lx_abs_median": 4.6,
+ "own_max_h_median": 2.95,
+ "own_dist_median": 30.9,
+ "own_box_atk_median": 6,
+ "own_box_def_ex_gk_median": 10,
+ "opp_box_atk_median": 6.0,
+ "opp_box_def_ex_gk_median": 10.0,
+ "own_by_match": {
+  "2029-08-26 AC長野パルセイロ・レディース": {
+   "n": 3,
+   "shot15": 1,
+   "shot_any15": 1,
+   "shot_any15_rate": {
+    "k": 1,
+    "n": 3,
+    "pct": 33.3,
+    "wilson95_pct": [
+     6.1,
+     79.2
+    ]
+   },
+   "xg15": 0.0,
+   "xg_per": 0.0,
+   "goal15": 0,
+   "shot30": 1,
+   "xg30": 0.012,
+   "completed": 0,
+   "land_in_box": 3
+  },
+  "2029-09-01 アルビレックス新潟レディース": {
+   "n": 6,
+   "shot15": 2,
+   "shot_any15": 2,
+   "shot_any15_rate": {
+    "k": 2,
+    "n": 6,
+    "pct": 33.3,
+    "wilson95_pct": [
+     9.7,
+     70.0
+    ]
+   },
+   "xg15": 0.21,
+   "xg_per": 0.035,
+   "goal15": 1,
+   "shot30": 2,
+   "xg30": 0.21,
+   "completed": 1,
+   "land_in_box": 6
+  },
+  "2029-09-16 日テレ・東京ヴェルディベレーザ（カップ）": {
+   "n": 3,
+   "shot15": 0,
+   "shot_any15": 0,
+   "shot_any15_rate": {
+    "k": 0,
+    "n": 3,
+    "pct": 0.0,
+    "wilson95_pct": [
+     0,
+     56.2
+    ]
+   },
+   "xg15": 0.0,
+   "xg_per": 0.0,
+   "goal15": 0,
+   "shot30": 0,
+   "xg30": 0.0,
+   "completed": 0,
+   "land_in_box": 3
+  },
+  "2029-09-22 RB大宮アルディージャWOMEN": {
+   "n": 6,
+   "shot15": 0,
+   "shot_any15": 0,
+   "shot_any15_rate": {
+    "k": 0,
+    "n": 6,
+    "pct": 0.0,
+    "wilson95_pct": [
+     0,
+     39.0
+    ]
+   },
+   "xg15": 0.0,
+   "xg_per": 0.0,
+   "goal15": 0,
+   "shot30": 0,
+   "xg30": 0.0,
+   "completed": 0,
+   "land_in_box": 6
+  },
+  "2029-09-26 セレッソ大阪ヤンマーレディース": {
+   "n": 4,
+   "shot15": 1,
+   "shot_any15": 1,
+   "shot_any15_rate": {
+    "k": 1,
+    "n": 4,
+    "pct": 25.0,
+    "wilson95_pct": [
+     4.6,
+     69.9
+    ]
+   },
+   "xg15": 0.34,
+   "xg_per": 0.085,
+   "goal15": 1,
+   "shot30": 1,
+   "xg30": 0.34,
+   "completed": 0,
+   "land_in_box": 4
+  },
+  "2029-10-07 ちふれASエルフェン埼玉": {
+   "n": 11,
+   "shot15": 2,
+   "shot_any15": 2,
+   "shot_any15_rate": {
+    "k": 2,
+    "n": 11,
+    "pct": 18.2,
+    "wilson95_pct": [
+     5.1,
+     47.7
+    ]
+   },
+   "xg15": 0.106,
+   "xg_per": 0.0096,
+   "goal15": 0,
+   "shot30": 2,
+   "xg30": 0.187,
+   "completed": 3,
+   "land_in_box": 11
+  },
+  "2029-10-13 ジェフユナイテッド市原・千葉レディース": {
+   "n": 6,
+   "shot15": 0,
+   "shot_any15": 0,
+   "shot_any15_rate": {
+    "k": 0,
+    "n": 6,
+    "pct": 0.0,
+    "wilson95_pct": [
+     0,
+     39.0
+    ]
+   },
+   "xg15": 0.0,
+   "xg_per": 0.0,
+   "goal15": 0,
+   "shot30": 0,
+   "xg30": 0.0,
+   "completed": 0,
+   "land_in_box": 6
+  },
+  "2029-10-20 日テレ・東京ヴェルディベレーザ": {
+   "n": 6,
+   "shot15": 3,
+   "shot_any15": 3,
+   "shot_any15_rate": {
+    "k": 3,
+    "n": 6,
+    "pct": 50.0,
+    "wilson95_pct": [
+     18.8,
+     81.2
+    ]
+   },
+   "xg15": 0.064,
+   "xg_per": 0.0107,
+   "goal15": 0,
+   "shot30": 3,
+   "xg30": 0.067,
+   "completed": 2,
+   "land_in_box": 6
+  },
+  "2029-10-24 三菱重工浦和レッズレディース": {
+   "n": 4,
+   "shot15": 0,
+   "shot_any15": 0,
+   "shot_any15_rate": {
+    "k": 0,
+    "n": 4,
+    "pct": 0.0,
+    "wilson95_pct": [
+     0,
+     49.0
+    ]
+   },
+   "xg15": 0.0,
+   "xg_per": 0.0,
+   "goal15": 0,
+   "shot30": 1,
+   "xg30": 0.02,
+   "completed": 0,
+   "land_in_box": 4
+  }
+ }
+}

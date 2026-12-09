@@ -1,0 +1,1687 @@
+{
+ "definition": {
+  "matches": 9,
+  "sequence": "long-possessionと同一",
+  "touch": "イベント主体(パス試行/クロス/シュート)または完了パス受け手",
+  "before_ft": "ボール初回ファイナルサード進入フレームより前。到達なしは全区間。開始時FTは到達前区間なし"
+ },
+ "n_sequences": 955,
+ "kitahara_before_ft": {
+  "9matches": {
+   "touched": {
+    "n": 196,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 5.1,
+    "wilson95": [
+     2.8,
+     9.1
+    ],
+    "xg_per_seq": 0.0096,
+    "dur_median_s": 31.6,
+    "ft_arrive_pct": 78.1,
+    "opp_shot15after_pct": 2.0
+   },
+   "not_touched": {
+    "n": 759,
+    "shot_seqs": 73,
+    "shots": 76,
+    "rate_pct": 9.6,
+    "wilson95": [
+     7.7,
+     11.9
+    ],
+    "xg_per_seq": 0.014,
+    "dur_median_s": 15.5,
+    "ft_arrive_pct": 64.7,
+    "opp_shot15after_pct": 1.3
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "8matches_excl_urawa": {
+   "touched": {
+    "n": 163,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 6.1,
+    "wilson95": [
+     3.4,
+     10.9
+    ],
+    "xg_per_seq": 0.0115,
+    "dur_median_s": 32.0,
+    "ft_arrive_pct": 77.3,
+    "opp_shot15after_pct": 2.5
+   },
+   "not_touched": {
+    "n": 670,
+    "shot_seqs": 68,
+    "shots": 71,
+    "rate_pct": 10.1,
+    "wilson95": [
+     8.1,
+     12.7
+    ],
+    "xg_per_seq": 0.0153,
+    "dur_median_s": 15.4,
+    "ft_arrive_pct": 63.7,
+    "opp_shot15after_pct": 1.3
+   },
+   "all": {
+    "n": 833,
+    "shot_seqs": 78,
+    "shots": 81,
+    "rate_pct": 9.4,
+    "wilson95": [
+     7.6,
+     11.5
+    ],
+    "xg_per_seq": 0.0145,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 66.4,
+    "opp_shot15after_pct": 1.6
+   }
+  },
+  "beleza_excl": {
+   "touched": {
+    "n": 172,
+    "shot_seqs": 9,
+    "shots": 9,
+    "rate_pct": 5.2,
+    "wilson95": [
+     2.8,
+     9.6
+    ],
+    "xg_per_seq": 0.0098,
+    "dur_median_s": 31.0,
+    "ft_arrive_pct": 77.3,
+    "opp_shot15after_pct": 2.3
+   },
+   "not_touched": {
+    "n": 581,
+    "shot_seqs": 61,
+    "shots": 62,
+    "rate_pct": 10.5,
+    "wilson95": [
+     8.3,
+     13.3
+    ],
+    "xg_per_seq": 0.0171,
+    "dur_median_s": 15.5,
+    "ft_arrive_pct": 64.9,
+    "opp_shot15after_pct": 1.2
+   },
+   "all": {
+    "n": 753,
+    "shot_seqs": 70,
+    "shots": 71,
+    "rate_pct": 9.3,
+    "wilson95": [
+     7.4,
+     11.6
+    ],
+    "xg_per_seq": 0.0154,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.7,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "start_not_ft": {
+   "touched": {
+    "n": 196,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 5.1,
+    "wilson95": [
+     2.8,
+     9.1
+    ],
+    "xg_per_seq": 0.0096,
+    "dur_median_s": 31.6,
+    "ft_arrive_pct": 78.1,
+    "opp_shot15after_pct": 2.0
+   },
+   "not_touched": {
+    "n": 651,
+    "shot_seqs": 55,
+    "shots": 56,
+    "rate_pct": 8.4,
+    "wilson95": [
+     6.5,
+     10.8
+    ],
+    "xg_per_seq": 0.0112,
+    "dur_median_s": 15.5,
+    "ft_arrive_pct": 58.8,
+    "opp_shot15after_pct": 1.5
+   },
+   "all": {
+    "n": 847,
+    "shot_seqs": 65,
+    "shots": 66,
+    "rate_pct": 7.7,
+    "wilson95": [
+     6.1,
+     9.7
+    ],
+    "xg_per_seq": 0.0108,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 63.3,
+    "opp_shot15after_pct": 1.7
+   }
+  },
+  "arrive_ft_only": {
+   "touched": {
+    "n": 153,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 6.5,
+    "wilson95": [
+     3.6,
+     11.6
+    ],
+    "xg_per_seq": 0.0123,
+    "dur_median_s": 33.8,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 491,
+    "shot_seqs": 73,
+    "shots": 76,
+    "rate_pct": 14.9,
+    "wilson95": [
+     12.0,
+     18.3
+    ],
+    "xg_per_seq": 0.0217,
+    "dur_median_s": 21.0,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.4
+   },
+   "all": {
+    "n": 644,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 12.9,
+    "wilson95": [
+     10.5,
+     15.7
+    ],
+    "xg_per_seq": 0.0194,
+    "dur_median_s": 24.8,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.3
+   }
+  },
+  "start_not_ft_and_arrive": {
+   "touched": {
+    "n": 153,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 6.5,
+    "wilson95": [
+     3.6,
+     11.6
+    ],
+    "xg_per_seq": 0.0123,
+    "dur_median_s": 33.8,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 383,
+    "shot_seqs": 55,
+    "shots": 56,
+    "rate_pct": 14.4,
+    "wilson95": [
+     11.2,
+     18.2
+    ],
+    "xg_per_seq": 0.019,
+    "dur_median_s": 22.2,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.5
+   },
+   "all": {
+    "n": 536,
+    "shot_seqs": 65,
+    "shots": 66,
+    "rate_pct": 12.1,
+    "wilson95": [
+     9.6,
+     15.2
+    ],
+    "xg_per_seq": 0.0171,
+    "dur_median_s": 26.0,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.4
+   }
+  }
+ },
+ "kitahara_any": {
+  "touched": {
+   "n": 291,
+   "shot_seqs": 32,
+   "shots": 34,
+   "rate_pct": 11.0,
+   "wilson95": [
+    7.9,
+    15.1
+   ],
+   "xg_per_seq": 0.0168,
+   "dur_median_s": 31.0,
+   "ft_arrive_pct": 85.2,
+   "opp_shot15after_pct": 1.4
+  },
+  "not_touched": {
+   "n": 664,
+   "shot_seqs": 51,
+   "shots": 52,
+   "rate_pct": 7.7,
+   "wilson95": [
+    5.9,
+    10.0
+   ],
+   "xg_per_seq": 0.0115,
+   "dur_median_s": 13.2,
+   "ft_arrive_pct": 59.6,
+   "opp_shot15after_pct": 1.5
+  },
+  "all": {
+   "n": 955,
+   "shot_seqs": 83,
+   "shots": 86,
+   "rate_pct": 8.7,
+   "wilson95": [
+    7.1,
+    10.6
+   ],
+   "xg_per_seq": 0.0131,
+   "dur_median_s": 18.5,
+   "ft_arrive_pct": 67.4,
+   "opp_shot15after_pct": 1.5
+  }
+ },
+ "kitahara_before_ft_actor_only": {
+  "touched": {
+   "n": 187,
+   "shot_seqs": 10,
+   "shots": 10,
+   "rate_pct": 5.3,
+   "wilson95": [
+    2.9,
+    9.6
+   ],
+   "xg_per_seq": 0.01,
+   "dur_median_s": 32.5,
+   "ft_arrive_pct": 77.5,
+   "opp_shot15after_pct": 2.1
+  },
+  "not_touched": {
+   "n": 768,
+   "shot_seqs": 73,
+   "shots": 76,
+   "rate_pct": 9.5,
+   "wilson95": [
+    7.6,
+    11.8
+   ],
+   "xg_per_seq": 0.0139,
+   "dur_median_s": 15.5,
+   "ft_arrive_pct": 65.0,
+   "opp_shot15after_pct": 1.3
+  },
+  "all": {
+   "n": 955,
+   "shot_seqs": 83,
+   "shots": 86,
+   "rate_pct": 8.7,
+   "wilson95": [
+    7.1,
+    10.6
+   ],
+   "xg_per_seq": 0.0131,
+   "dur_median_s": 18.5,
+   "ft_arrive_pct": 67.4,
+   "opp_shot15after_pct": 1.5
+  }
+ },
+ "by_start_third": {
+  "自陣サード": {
+   "touched": {
+    "n": 120,
+    "shot_seqs": 5,
+    "shots": 5,
+    "rate_pct": 4.2,
+    "wilson95": [
+     1.8,
+     9.4
+    ],
+    "xg_per_seq": 0.01,
+    "dur_median_s": 33.8,
+    "ft_arrive_pct": 70.0,
+    "opp_shot15after_pct": 3.3
+   },
+   "not_touched": {
+    "n": 344,
+    "shot_seqs": 26,
+    "shots": 26,
+    "rate_pct": 7.6,
+    "wilson95": [
+     5.2,
+     10.8
+    ],
+    "xg_per_seq": 0.0081,
+    "dur_median_s": 19.6,
+    "ft_arrive_pct": 49.7,
+    "opp_shot15after_pct": 1.7
+   },
+   "all": {
+    "n": 464,
+    "shot_seqs": 31,
+    "shots": 31,
+    "rate_pct": 6.7,
+    "wilson95": [
+     4.7,
+     9.3
+    ],
+    "xg_per_seq": 0.0086,
+    "dur_median_s": 24.8,
+    "ft_arrive_pct": 55.0,
+    "opp_shot15after_pct": 2.2
+   }
+  },
+  "ミドルサード": {
+   "touched": {
+    "n": 76,
+    "shot_seqs": 5,
+    "shots": 5,
+    "rate_pct": 6.6,
+    "wilson95": [
+     2.8,
+     14.5
+    ],
+    "xg_per_seq": 0.0088,
+    "dur_median_s": 26.4,
+    "ft_arrive_pct": 90.8,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 307,
+    "shot_seqs": 29,
+    "shots": 30,
+    "rate_pct": 9.4,
+    "wilson95": [
+     6.7,
+     13.2
+    ],
+    "xg_per_seq": 0.0146,
+    "dur_median_s": 10.2,
+    "ft_arrive_pct": 69.1,
+    "opp_shot15after_pct": 1.3
+   },
+   "all": {
+    "n": 383,
+    "shot_seqs": 34,
+    "shots": 35,
+    "rate_pct": 8.9,
+    "wilson95": [
+     6.4,
+     12.1
+    ],
+    "xg_per_seq": 0.0135,
+    "dur_median_s": 13.5,
+    "ft_arrive_pct": 73.4,
+    "opp_shot15after_pct": 1.0
+   }
+  },
+  "ファイナルサード": {
+   "touched": {
+    "n": 0,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": null,
+    "wilson95": null,
+    "xg_per_seq": null,
+    "dur_median_s": null,
+    "ft_arrive_pct": null,
+    "opp_shot15after_pct": null
+   },
+   "not_touched": {
+    "n": 108,
+    "shot_seqs": 18,
+    "shots": 20,
+    "rate_pct": 16.7,
+    "wilson95": [
+     10.8,
+     24.8
+    ],
+    "xg_per_seq": 0.0311,
+    "dur_median_s": 15.1,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.0
+   },
+   "all": {
+    "n": 108,
+    "shot_seqs": 18,
+    "shots": 20,
+    "rate_pct": 16.7,
+    "wilson95": [
+     10.8,
+     24.8
+    ],
+    "xg_per_seq": 0.0311,
+    "dur_median_s": 15.1,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.0
+   }
+  }
+ },
+ "by_duration": {
+  "0-10s": {
+   "touched": {
+    "n": 15,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": 0.0,
+    "wilson95": [
+     0,
+     20.4
+    ],
+    "xg_per_seq": 0.0,
+    "dur_median_s": 8.8,
+    "ft_arrive_pct": 46.7,
+    "opp_shot15after_pct": 6.7
+   },
+   "not_touched": {
+    "n": 288,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 3.5,
+    "wilson95": [
+     1.9,
+     6.3
+    ],
+    "xg_per_seq": 0.0071,
+    "dur_median_s": 3.5,
+    "ft_arrive_pct": 38.9,
+    "opp_shot15after_pct": 2.1
+   },
+   "all": {
+    "n": 303,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 3.3,
+    "wilson95": [
+     1.8,
+     6.0
+    ],
+    "xg_per_seq": 0.0068,
+    "dur_median_s": 4.0,
+    "ft_arrive_pct": 39.3,
+    "opp_shot15after_pct": 2.3
+   }
+  },
+  "10-20s": {
+   "touched": {
+    "n": 36,
+    "shot_seqs": 1,
+    "shots": 1,
+    "rate_pct": 2.8,
+    "wilson95": [
+     0.5,
+     14.2
+    ],
+    "xg_per_seq": 0.0088,
+    "dur_median_s": 15.9,
+    "ft_arrive_pct": 75.0,
+    "opp_shot15after_pct": 2.8
+   },
+   "not_touched": {
+    "n": 159,
+    "shot_seqs": 13,
+    "shots": 13,
+    "rate_pct": 8.2,
+    "wilson95": [
+     4.8,
+     13.5
+    ],
+    "xg_per_seq": 0.0076,
+    "dur_median_s": 14.8,
+    "ft_arrive_pct": 75.5,
+    "opp_shot15after_pct": 1.9
+   },
+   "all": {
+    "n": 195,
+    "shot_seqs": 14,
+    "shots": 14,
+    "rate_pct": 7.2,
+    "wilson95": [
+     4.3,
+     11.7
+    ],
+    "xg_per_seq": 0.0078,
+    "dur_median_s": 14.8,
+    "ft_arrive_pct": 75.4,
+    "opp_shot15after_pct": 2.1
+   }
+  },
+  "20-45s": {
+   "touched": {
+    "n": 84,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": 0.0,
+    "wilson95": [
+     0,
+     4.4
+    ],
+    "xg_per_seq": 0.0,
+    "dur_median_s": 29.9,
+    "ft_arrive_pct": 75.0,
+    "opp_shot15after_pct": 2.4
+   },
+   "not_touched": {
+    "n": 211,
+    "shot_seqs": 22,
+    "shots": 22,
+    "rate_pct": 10.4,
+    "wilson95": [
+     7.0,
+     15.3
+    ],
+    "xg_per_seq": 0.0103,
+    "dur_median_s": 31.0,
+    "ft_arrive_pct": 77.7,
+    "opp_shot15after_pct": 0.0
+   },
+   "all": {
+    "n": 295,
+    "shot_seqs": 22,
+    "shots": 22,
+    "rate_pct": 7.5,
+    "wilson95": [
+     5.0,
+     11.0
+    ],
+    "xg_per_seq": 0.0073,
+    "dur_median_s": 30.5,
+    "ft_arrive_pct": 76.9,
+    "opp_shot15after_pct": 0.7
+   }
+  },
+  "45-s": {
+   "touched": {
+    "n": 61,
+    "shot_seqs": 9,
+    "shots": 9,
+    "rate_pct": 14.8,
+    "wilson95": [
+     8.0,
+     25.7
+    ],
+    "xg_per_seq": 0.0255,
+    "dur_median_s": 58.8,
+    "ft_arrive_pct": 91.8,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 101,
+    "shot_seqs": 28,
+    "shots": 31,
+    "rate_pct": 27.7,
+    "wilson95": [
+     19.9,
+     37.1
+    ],
+    "xg_per_seq": 0.0517,
+    "dur_median_s": 59.0,
+    "ft_arrive_pct": 94.1,
+    "opp_shot15after_pct": 1.0
+   },
+   "all": {
+    "n": 162,
+    "shot_seqs": 37,
+    "shots": 40,
+    "rate_pct": 22.8,
+    "wilson95": [
+     17.0,
+     29.9
+    ],
+    "xg_per_seq": 0.0419,
+    "dur_median_s": 58.8,
+    "ft_arrive_pct": 93.2,
+    "opp_shot15after_pct": 0.6
+   }
+  }
+ },
+ "by_score": {
+  "-2": {
+   "touched": {
+    "n": 4,
+    "shot_seqs": 1,
+    "shots": 1,
+    "rate_pct": 25.0,
+    "wilson95": [
+     4.6,
+     69.9
+    ],
+    "xg_per_seq": 0.0491,
+    "dur_median_s": 32.1,
+    "ft_arrive_pct": 100.0,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 41,
+    "shot_seqs": 3,
+    "shots": 3,
+    "rate_pct": 7.3,
+    "wilson95": [
+     2.5,
+     19.4
+    ],
+    "xg_per_seq": 0.0052,
+    "dur_median_s": 14.5,
+    "ft_arrive_pct": 58.5,
+    "opp_shot15after_pct": 2.4
+   },
+   "all": {
+    "n": 45,
+    "shot_seqs": 4,
+    "shots": 4,
+    "rate_pct": 8.9,
+    "wilson95": [
+     3.5,
+     20.7
+    ],
+    "xg_per_seq": 0.0091,
+    "dur_median_s": 15.5,
+    "ft_arrive_pct": 62.2,
+    "opp_shot15after_pct": 2.2
+   }
+  },
+  "-1": {
+   "touched": {
+    "n": 7,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": 0.0,
+    "wilson95": [
+     0,
+     35.4
+    ],
+    "xg_per_seq": 0.0,
+    "dur_median_s": 47.8,
+    "ft_arrive_pct": 85.7,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 31,
+    "shot_seqs": 2,
+    "shots": 4,
+    "rate_pct": 6.5,
+    "wilson95": [
+     1.8,
+     20.7
+    ],
+    "xg_per_seq": 0.0108,
+    "dur_median_s": 15.2,
+    "ft_arrive_pct": 58.1,
+    "opp_shot15after_pct": 3.2
+   },
+   "all": {
+    "n": 38,
+    "shot_seqs": 2,
+    "shots": 4,
+    "rate_pct": 5.3,
+    "wilson95": [
+     1.5,
+     17.3
+    ],
+    "xg_per_seq": 0.0088,
+    "dur_median_s": 19.9,
+    "ft_arrive_pct": 63.2,
+    "opp_shot15after_pct": 2.6
+   }
+  },
+  "0": {
+   "touched": {
+    "n": 119,
+    "shot_seqs": 5,
+    "shots": 5,
+    "rate_pct": 4.2,
+    "wilson95": [
+     1.8,
+     9.5
+    ],
+    "xg_per_seq": 0.0038,
+    "dur_median_s": 32.0,
+    "ft_arrive_pct": 78.2,
+    "opp_shot15after_pct": 1.7
+   },
+   "not_touched": {
+    "n": 421,
+    "shot_seqs": 36,
+    "shots": 36,
+    "rate_pct": 8.6,
+    "wilson95": [
+     6.2,
+     11.6
+    ],
+    "xg_per_seq": 0.0111,
+    "dur_median_s": 14.8,
+    "ft_arrive_pct": 68.6,
+    "opp_shot15after_pct": 0.7
+   },
+   "all": {
+    "n": 540,
+    "shot_seqs": 41,
+    "shots": 41,
+    "rate_pct": 7.6,
+    "wilson95": [
+     5.6,
+     10.1
+    ],
+    "xg_per_seq": 0.0095,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 70.7,
+    "opp_shot15after_pct": 0.9
+   }
+  },
+  "1": {
+   "touched": {
+    "n": 44,
+    "shot_seqs": 2,
+    "shots": 2,
+    "rate_pct": 4.5,
+    "wilson95": [
+     1.3,
+     15.1
+    ],
+    "xg_per_seq": 0.0119,
+    "dur_median_s": 34.2,
+    "ft_arrive_pct": 79.5,
+    "opp_shot15after_pct": 2.3
+   },
+   "not_touched": {
+    "n": 136,
+    "shot_seqs": 17,
+    "shots": 18,
+    "rate_pct": 12.5,
+    "wilson95": [
+     8.0,
+     19.1
+    ],
+    "xg_per_seq": 0.0199,
+    "dur_median_s": 13.5,
+    "ft_arrive_pct": 61.8,
+    "opp_shot15after_pct": 2.9
+   },
+   "all": {
+    "n": 180,
+    "shot_seqs": 19,
+    "shots": 20,
+    "rate_pct": 10.6,
+    "wilson95": [
+     6.9,
+     15.9
+    ],
+    "xg_per_seq": 0.0179,
+    "dur_median_s": 18.1,
+    "ft_arrive_pct": 66.1,
+    "opp_shot15after_pct": 2.8
+   }
+  },
+  "2": {
+   "touched": {
+    "n": 22,
+    "shot_seqs": 2,
+    "shots": 2,
+    "rate_pct": 9.1,
+    "wilson95": [
+     2.5,
+     27.8
+    ],
+    "xg_per_seq": 0.0318,
+    "dur_median_s": 27.2,
+    "ft_arrive_pct": 68.2,
+    "opp_shot15after_pct": 4.5
+   },
+   "not_touched": {
+    "n": 90,
+    "shot_seqs": 8,
+    "shots": 8,
+    "rate_pct": 8.9,
+    "wilson95": [
+     4.6,
+     16.6
+    ],
+    "xg_per_seq": 0.0186,
+    "dur_median_s": 16.4,
+    "ft_arrive_pct": 56.7,
+    "opp_shot15after_pct": 0.0
+   },
+   "all": {
+    "n": 112,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 8.9,
+    "wilson95": [
+     4.9,
+     15.7
+    ],
+    "xg_per_seq": 0.0212,
+    "dur_median_s": 17.8,
+    "ft_arrive_pct": 58.9,
+    "opp_shot15after_pct": 0.9
+   }
+  },
+  "3": {
+   "touched": {
+    "n": 0,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": null,
+    "wilson95": null,
+    "xg_per_seq": null,
+    "dur_median_s": null,
+    "ft_arrive_pct": null,
+    "opp_shot15after_pct": null
+   },
+   "not_touched": {
+    "n": 40,
+    "shot_seqs": 7,
+    "shots": 7,
+    "rate_pct": 17.5,
+    "wilson95": [
+     8.7,
+     32.0
+    ],
+    "xg_per_seq": 0.0259,
+    "dur_median_s": 22.2,
+    "ft_arrive_pct": 62.5,
+    "opp_shot15after_pct": 2.5
+   },
+   "all": {
+    "n": 40,
+    "shot_seqs": 7,
+    "shots": 7,
+    "rate_pct": 17.5,
+    "wilson95": [
+     8.7,
+     32.0
+    ],
+    "xg_per_seq": 0.0259,
+    "dur_median_s": 22.2,
+    "ft_arrive_pct": 62.5,
+    "opp_shot15after_pct": 2.5
+   }
+  }
+ },
+ "other_players_before_ft": {
+  "Shimabukuro": {
+   "touched": {
+    "n": 230,
+    "shot_seqs": 25,
+    "shots": 26,
+    "rate_pct": 10.9,
+    "wilson95": [
+     7.5,
+     15.6
+    ],
+    "xg_per_seq": 0.0151,
+    "dur_median_s": 31.4,
+    "ft_arrive_pct": 78.3,
+    "opp_shot15after_pct": 0.4
+   },
+   "not_touched": {
+    "n": 725,
+    "shot_seqs": 58,
+    "shots": 60,
+    "rate_pct": 8.0,
+    "wilson95": [
+     6.2,
+     10.2
+    ],
+    "xg_per_seq": 0.0125,
+    "dur_median_s": 14.2,
+    "ft_arrive_pct": 64.0,
+    "opp_shot15after_pct": 1.8
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "Tsutsui": {
+   "touched": {
+    "n": 196,
+    "shot_seqs": 21,
+    "shots": 21,
+    "rate_pct": 10.7,
+    "wilson95": [
+     7.1,
+     15.8
+    ],
+    "xg_per_seq": 0.0136,
+    "dur_median_s": 34.6,
+    "ft_arrive_pct": 79.6,
+    "opp_shot15after_pct": 2.6
+   },
+   "not_touched": {
+    "n": 759,
+    "shot_seqs": 62,
+    "shots": 65,
+    "rate_pct": 8.2,
+    "wilson95": [
+     6.4,
+     10.3
+    ],
+    "xg_per_seq": 0.013,
+    "dur_median_s": 14.8,
+    "ft_arrive_pct": 64.3,
+    "opp_shot15after_pct": 1.2
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "Sokołowska": {
+   "touched": {
+    "n": 191,
+    "shot_seqs": 26,
+    "shots": 26,
+    "rate_pct": 13.6,
+    "wilson95": [
+     9.5,
+     19.2
+    ],
+    "xg_per_seq": 0.0166,
+    "dur_median_s": 33.5,
+    "ft_arrive_pct": 79.6,
+    "opp_shot15after_pct": 1.0
+   },
+   "not_touched": {
+    "n": 764,
+    "shot_seqs": 57,
+    "shots": 60,
+    "rate_pct": 7.5,
+    "wilson95": [
+     5.8,
+     9.5
+    ],
+    "xg_per_seq": 0.0123,
+    "dur_median_s": 15.2,
+    "ft_arrive_pct": 64.4,
+    "opp_shot15after_pct": 1.6
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "Barreiros": {
+   "touched": {
+    "n": 192,
+    "shot_seqs": 20,
+    "shots": 21,
+    "rate_pct": 10.4,
+    "wilson95": [
+     6.8,
+     15.5
+    ],
+    "xg_per_seq": 0.0166,
+    "dur_median_s": 29.4,
+    "ft_arrive_pct": 76.0,
+    "opp_shot15after_pct": 2.1
+   },
+   "not_touched": {
+    "n": 763,
+    "shot_seqs": 63,
+    "shots": 65,
+    "rate_pct": 8.3,
+    "wilson95": [
+     6.5,
+     10.4
+    ],
+    "xg_per_seq": 0.0122,
+    "dur_median_s": 16.2,
+    "ft_arrive_pct": 65.3,
+    "opp_shot15after_pct": 1.3
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "Hazekawa": {
+   "touched": {
+    "n": 210,
+    "shot_seqs": 20,
+    "shots": 21,
+    "rate_pct": 9.5,
+    "wilson95": [
+     6.2,
+     14.3
+    ],
+    "xg_per_seq": 0.0153,
+    "dur_median_s": 28.8,
+    "ft_arrive_pct": 79.0,
+    "opp_shot15after_pct": 1.9
+   },
+   "not_touched": {
+    "n": 745,
+    "shot_seqs": 63,
+    "shots": 65,
+    "rate_pct": 8.5,
+    "wilson95": [
+     6.7,
+     10.7
+    ],
+    "xg_per_seq": 0.0125,
+    "dur_median_s": 16.0,
+    "ft_arrive_pct": 64.2,
+    "opp_shot15after_pct": 1.3
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "Viklund": {
+   "touched": {
+    "n": 192,
+    "shot_seqs": 20,
+    "shots": 20,
+    "rate_pct": 10.4,
+    "wilson95": [
+     6.8,
+     15.5
+    ],
+    "xg_per_seq": 0.0193,
+    "dur_median_s": 26.8,
+    "ft_arrive_pct": 82.3,
+    "opp_shot15after_pct": 1.6
+   },
+   "not_touched": {
+    "n": 763,
+    "shot_seqs": 63,
+    "shots": 66,
+    "rate_pct": 8.3,
+    "wilson95": [
+     6.5,
+     10.4
+    ],
+    "xg_per_seq": 0.0116,
+    "dur_median_s": 16.0,
+    "ft_arrive_pct": 63.7,
+    "opp_shot15after_pct": 1.4
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "Sasai": {
+   "touched": {
+    "n": 245,
+    "shot_seqs": 25,
+    "shots": 25,
+    "rate_pct": 10.2,
+    "wilson95": [
+     7.0,
+     14.6
+    ],
+    "xg_per_seq": 0.0164,
+    "dur_median_s": 28.2,
+    "ft_arrive_pct": 80.4,
+    "opp_shot15after_pct": 2.0
+   },
+   "not_touched": {
+    "n": 710,
+    "shot_seqs": 58,
+    "shots": 61,
+    "rate_pct": 8.2,
+    "wilson95": [
+     6.4,
+     10.4
+    ],
+    "xg_per_seq": 0.012,
+    "dur_median_s": 15.4,
+    "ft_arrive_pct": 63.0,
+    "opp_shot15after_pct": 1.3
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  },
+  "Tomoe": {
+   "touched": {
+    "n": 224,
+    "shot_seqs": 25,
+    "shots": 26,
+    "rate_pct": 11.2,
+    "wilson95": [
+     7.7,
+     16.0
+    ],
+    "xg_per_seq": 0.0175,
+    "dur_median_s": 27.4,
+    "ft_arrive_pct": 81.2,
+    "opp_shot15after_pct": 0.4
+   },
+   "not_touched": {
+    "n": 731,
+    "shot_seqs": 58,
+    "shots": 60,
+    "rate_pct": 7.9,
+    "wilson95": [
+     6.2,
+     10.1
+    ],
+    "xg_per_seq": 0.0118,
+    "dur_median_s": 15.8,
+    "ft_arrive_pct": 63.2,
+    "opp_shot15after_pct": 1.8
+   },
+   "all": {
+    "n": 955,
+    "shot_seqs": 83,
+    "shots": 86,
+    "rate_pct": 8.7,
+    "wilson95": [
+     7.1,
+     10.6
+    ],
+    "xg_per_seq": 0.0131,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 67.4,
+    "opp_shot15after_pct": 1.5
+   }
+  }
+ },
+ "by_match": {
+  "2029-08-26": {
+   "touched": {
+    "n": 17,
+    "shot_seqs": 1,
+    "shots": 1,
+    "rate_pct": 5.9,
+    "wilson95": [
+     1.0,
+     27.0
+    ],
+    "xg_per_seq": 0.0179,
+    "dur_median_s": 37.0,
+    "ft_arrive_pct": 88.2,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 83,
+    "shot_seqs": 7,
+    "shots": 7,
+    "rate_pct": 8.4,
+    "wilson95": [
+     4.1,
+     16.4
+    ],
+    "xg_per_seq": 0.0146,
+    "dur_median_s": 16.2,
+    "ft_arrive_pct": 71.1,
+    "opp_shot15after_pct": 1.2
+   },
+   "all": {
+    "n": 100,
+    "shot_seqs": 8,
+    "shots": 8,
+    "rate_pct": 8.0,
+    "wilson95": [
+     4.1,
+     15.0
+    ],
+    "xg_per_seq": 0.0152,
+    "dur_median_s": 18.8,
+    "ft_arrive_pct": 74.0,
+    "opp_shot15after_pct": 1.0
+   }
+  },
+  "2029-09-01": {
+   "touched": {
+    "n": 33,
+    "shot_seqs": 2,
+    "shots": 2,
+    "rate_pct": 6.1,
+    "wilson95": [
+     1.7,
+     19.6
+    ],
+    "xg_per_seq": 0.0096,
+    "dur_median_s": 29.8,
+    "ft_arrive_pct": 66.7,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 69,
+    "shot_seqs": 8,
+    "shots": 9,
+    "rate_pct": 11.6,
+    "wilson95": [
+     6.0,
+     21.2
+    ],
+    "xg_per_seq": 0.0146,
+    "dur_median_s": 16.8,
+    "ft_arrive_pct": 43.5,
+    "opp_shot15after_pct": 0.0
+   },
+   "all": {
+    "n": 102,
+    "shot_seqs": 10,
+    "shots": 11,
+    "rate_pct": 9.8,
+    "wilson95": [
+     5.4,
+     17.1
+    ],
+    "xg_per_seq": 0.013,
+    "dur_median_s": 19.2,
+    "ft_arrive_pct": 51.0,
+    "opp_shot15after_pct": 0.0
+   }
+  },
+  "2029-09-16": {
+   "touched": {
+    "n": 13,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": 0.0,
+    "wilson95": [
+     0,
+     22.8
+    ],
+    "xg_per_seq": 0.0,
+    "dur_median_s": 48.2,
+    "ft_arrive_pct": 76.9,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 96,
+    "shot_seqs": 6,
+    "shots": 6,
+    "rate_pct": 6.2,
+    "wilson95": [
+     2.9,
+     13.0
+    ],
+    "xg_per_seq": 0.0015,
+    "dur_median_s": 14.2,
+    "ft_arrive_pct": 68.8,
+    "opp_shot15after_pct": 0.0
+   },
+   "all": {
+    "n": 109,
+    "shot_seqs": 6,
+    "shots": 6,
+    "rate_pct": 5.5,
+    "wilson95": [
+     2.5,
+     11.5
+    ],
+    "xg_per_seq": 0.0013,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 69.7,
+    "opp_shot15after_pct": 0.0
+   }
+  },
+  "2029-09-22": {
+   "touched": {
+    "n": 22,
+    "shot_seqs": 2,
+    "shots": 2,
+    "rate_pct": 9.1,
+    "wilson95": [
+     2.5,
+     27.8
+    ],
+    "xg_per_seq": 0.0016,
+    "dur_median_s": 36.2,
+    "ft_arrive_pct": 77.3,
+    "opp_shot15after_pct": 4.5
+   },
+   "not_touched": {
+    "n": 86,
+    "shot_seqs": 8,
+    "shots": 8,
+    "rate_pct": 9.3,
+    "wilson95": [
+     4.8,
+     17.3
+    ],
+    "xg_per_seq": 0.0107,
+    "dur_median_s": 14.0,
+    "ft_arrive_pct": 70.9,
+    "opp_shot15after_pct": 2.3
+   },
+   "all": {
+    "n": 108,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 9.3,
+    "wilson95": [
+     5.1,
+     16.2
+    ],
+    "xg_per_seq": 0.0088,
+    "dur_median_s": 16.8,
+    "ft_arrive_pct": 72.2,
+    "opp_shot15after_pct": 2.8
+   }
+  },
+  "2029-09-26": {
+   "touched": {
+    "n": 15,
+    "shot_seqs": 2,
+    "shots": 2,
+    "rate_pct": 13.3,
+    "wilson95": [
+     3.7,
+     37.9
+    ],
+    "xg_per_seq": 0.0467,
+    "dur_median_s": 43.8,
+    "ft_arrive_pct": 80.0,
+    "opp_shot15after_pct": 6.7
+   },
+   "not_touched": {
+    "n": 95,
+    "shot_seqs": 12,
+    "shots": 12,
+    "rate_pct": 12.6,
+    "wilson95": [
+     7.4,
+     20.8
+    ],
+    "xg_per_seq": 0.0256,
+    "dur_median_s": 16.5,
+    "ft_arrive_pct": 57.9,
+    "opp_shot15after_pct": 1.1
+   },
+   "all": {
+    "n": 110,
+    "shot_seqs": 14,
+    "shots": 14,
+    "rate_pct": 12.7,
+    "wilson95": [
+     7.7,
+     20.2
+    ],
+    "xg_per_seq": 0.0285,
+    "dur_median_s": 18.5,
+    "ft_arrive_pct": 60.9,
+    "opp_shot15after_pct": 1.8
+   }
+  },
+  "2029-10-07": {
+   "touched": {
+    "n": 30,
+    "shot_seqs": 1,
+    "shots": 1,
+    "rate_pct": 3.3,
+    "wilson95": [
+     0.6,
+     16.7
+    ],
+    "xg_per_seq": 0.0035,
+    "dur_median_s": 25.9,
+    "ft_arrive_pct": 76.7,
+    "opp_shot15after_pct": 3.3
+   },
+   "not_touched": {
+    "n": 84,
+    "shot_seqs": 12,
+    "shots": 12,
+    "rate_pct": 14.3,
+    "wilson95": [
+     8.4,
+     23.3
+    ],
+    "xg_per_seq": 0.0263,
+    "dur_median_s": 12.4,
+    "ft_arrive_pct": 69.0,
+    "opp_shot15after_pct": 1.2
+   },
+   "all": {
+    "n": 114,
+    "shot_seqs": 13,
+    "shots": 13,
+    "rate_pct": 11.4,
+    "wilson95": [
+     6.8,
+     18.5
+    ],
+    "xg_per_seq": 0.0203,
+    "dur_median_s": 17.8,
+    "ft_arrive_pct": 71.1,
+    "opp_shot15after_pct": 1.8
+   }
+  },
+  "2029-10-13": {
+   "touched": {
+    "n": 22,
+    "shot_seqs": 1,
+    "shots": 1,
+    "rate_pct": 4.5,
+    "wilson95": [
+     0.8,
+     21.8
+    ],
+    "xg_per_seq": 0.0098,
+    "dur_median_s": 33.8,
+    "ft_arrive_pct": 77.3,
+    "opp_shot15after_pct": 4.5
+   },
+   "not_touched": {
+    "n": 75,
+    "shot_seqs": 9,
+    "shots": 9,
+    "rate_pct": 12.0,
+    "wilson95": [
+     6.4,
+     21.3
+    ],
+    "xg_per_seq": 0.0231,
+    "dur_median_s": 18.2,
+    "ft_arrive_pct": 66.7,
+    "opp_shot15after_pct": 1.3
+   },
+   "all": {
+    "n": 97,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 10.3,
+    "wilson95": [
+     5.7,
+     17.9
+    ],
+    "xg_per_seq": 0.0201,
+    "dur_median_s": 26.2,
+    "ft_arrive_pct": 69.1,
+    "opp_shot15after_pct": 2.1
+   }
+  },
+  "2029-10-20": {
+   "touched": {
+    "n": 11,
+    "shot_seqs": 1,
+    "shots": 1,
+    "rate_pct": 9.1,
+    "wilson95": [
+     1.6,
+     37.7
+    ],
+    "xg_per_seq": 0.0178,
+    "dur_median_s": 43.2,
+    "ft_arrive_pct": 90.9,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 82,
+    "shot_seqs": 6,
+    "shots": 8,
+    "rate_pct": 7.3,
+    "wilson95": [
+     3.4,
+     15.1
+    ],
+    "xg_per_seq": 0.0069,
+    "dur_median_s": 15.4,
+    "ft_arrive_pct": 58.5,
+    "opp_shot15after_pct": 3.7
+   },
+   "all": {
+    "n": 93,
+    "shot_seqs": 7,
+    "shots": 9,
+    "rate_pct": 7.5,
+    "wilson95": [
+     3.7,
+     14.7
+    ],
+    "xg_per_seq": 0.0082,
+    "dur_median_s": 17.2,
+    "ft_arrive_pct": 62.4,
+    "opp_shot15after_pct": 3.2
+   }
+  },
+  "2029-10-24": {
+   "touched": {
+    "n": 33,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": 0.0,
+    "wilson95": [
+     0,
+     10.4
+    ],
+    "xg_per_seq": 0.0,
+    "dur_median_s": 30.0,
+    "ft_arrive_pct": 81.8,
+    "opp_shot15after_pct": 0.0
+   },
+   "not_touched": {
+    "n": 89,
+    "shot_seqs": 5,
+    "shots": 5,
+    "rate_pct": 5.6,
+    "wilson95": [
+     2.4,
+     12.5
+    ],
+    "xg_per_seq": 0.0047,
+    "dur_median_s": 15.5,
+    "ft_arrive_pct": 71.9,
+    "opp_shot15after_pct": 1.1
+   },
+   "all": {
+    "n": 122,
+    "shot_seqs": 5,
+    "shots": 5,
+    "rate_pct": 4.1,
+    "wilson95": [
+     1.8,
+     9.2
+    ],
+    "xg_per_seq": 0.0035,
+    "dur_median_s": 17.5,
+    "ft_arrive_pct": 74.6,
+    "opp_shot15after_pct": 0.8
+   }
+  }
+ }
+}
