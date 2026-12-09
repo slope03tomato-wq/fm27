@@ -1,0 +1,7127 @@
+{
+ "scope": {
+  "matches": 9,
+  "dates": [
+   "2029-10-24",
+   "2029-08-26",
+   "2029-09-01",
+   "2029-09-16",
+   "2029-09-22",
+   "2029-09-26",
+   "2029-10-07",
+   "2029-10-13",
+   "2029-10-20"
+  ],
+  "opponents": [
+   "三菱重工浦和レッズレディース",
+   "AC長野パルセイロ・レディース",
+   "アルビレックス新潟レディース",
+   "日テレ・東京ヴェルディベレーザ（カップ）",
+   "RB大宮アルディージャWOMEN",
+   "セレッソ大阪ヤンマーレディース",
+   "ちふれASエルフェン埼玉",
+   "ジェフユナイテッド市原・千葉レディース",
+   "日テレ・東京ヴェルディベレーザ"
+  ],
+  "nojima_completed_passes": 4293,
+  "nojima_pass_attempts": 4834,
+  "nojima_open_crosses": 200,
+  "minutes": {
+   "Uruha Iwasaki": 772.0,
+   "Namie Shimabukuro": 781.8,
+   "Daria Sokołowska": 773.7,
+   "Riko Tsutsui": 757.6,
+   "Shuka Kitahara": 684.4,
+   "Yuna Hazekawa": 657.6,
+   "Yua Sasai": 841.5,
+   "Patrícia Barreiros": 688.8,
+   "Moe Tomoe": 688.4,
+   "Emma Viklund": 655.3,
+   "Mayu Otake": 775.3,
+   "Amaia Peña": 96.3,
+   "Laís Araújo": 88.2,
+   "Natalie Hammond": 96.3,
+   "Reina Nagashima": 96.3,
+   "Madoka Sakurai": 96.3,
+   "Saori Takarada": 96.3,
+   "Ena Takatsuka": 96.3,
+   "Miu Tochitani": 96.3,
+   "Miki Ito": 96.3,
+   "Kotono Sakakibara": 66.2,
+   "Abby Smothers": 55.0,
+   "Akimi Kawafune": 41.3,
+   "Momo Nakao": 278.4,
+   "Yurara Hamada": 346.9,
+   "Miho Kamogawa": 141.9,
+   "Yuna Takahashi": 30.1,
+   "Sakurako Ohashi": 207.5,
+   "Nonoka Nagao": 185.0,
+   "Wakaba Goto": 8.2,
+   "Aki Kiryu": 170.6,
+   "Momoka Ikeda": 97.4
+  }
+ },
+ "pass_matrix": {
+  "kitahara_all_completed": {
+   "n": 399,
+   "receivers": {
+    "Emma Viklund": 113,
+    "Yuna Hazekawa": 90,
+    "Patrícia Barreiros": 59,
+    "Riko Tsutsui": 54,
+    "Yurara Hamada": 16,
+    "Momo Nakao": 14,
+    "Moe Tomoe": 10,
+    "Namie Shimabukuro": 8,
+    "Mayu Otake": 7,
+    "Daria Sokołowska": 6,
+    "Uruha Iwasaki": 5,
+    "Miho Kamogawa": 5,
+    "Yua Sasai": 5,
+    "未同定": 4,
+    "Sakurako Ohashi": 2,
+    "Aki Kiryu": 1
+   }
+  },
+  "kitahara_attempts": {
+   "n": 448,
+   "receivers": {
+    "Emma Viklund": 113,
+    "Yuna Hazekawa": 90,
+    "Patrícia Barreiros": 59,
+    "Riko Tsutsui": 54,
+    "未同定": 53,
+    "Yurara Hamada": 16,
+    "Momo Nakao": 14,
+    "Moe Tomoe": 10,
+    "Namie Shimabukuro": 8,
+    "Mayu Otake": 7,
+    "Daria Sokołowska": 6,
+    "Uruha Iwasaki": 5,
+    "Miho Kamogawa": 5,
+    "Yua Sasai": 5,
+    "Sakurako Ohashi": 2,
+    "Aki Kiryu": 1
+   }
+  },
+  "kitahara_progressive": {
+   "n": 81,
+   "receivers": {
+    "Emma Viklund": 63,
+    "Yuna Hazekawa": 6,
+    "Mayu Otake": 4,
+    "Yurara Hamada": 3,
+    "Moe Tomoe": 2,
+    "未同定": 2,
+    "Miho Kamogawa": 1
+   }
+  },
+  "kitahara_left_start": {
+   "n": 369,
+   "receivers": {
+    "Emma Viklund": 110,
+    "Yuna Hazekawa": 86,
+    "Patrícia Barreiros": 57,
+    "Riko Tsutsui": 53,
+    "Yurara Hamada": 15,
+    "Momo Nakao": 11,
+    "Mayu Otake": 7,
+    "Daria Sokołowska": 6,
+    "Uruha Iwasaki": 5,
+    "Moe Tomoe": 5,
+    "Miho Kamogawa": 4,
+    "Namie Shimabukuro": 3,
+    "未同定": 3,
+    "Yua Sasai": 3,
+    "Sakurako Ohashi": 1
+   }
+  },
+  "kitahara_left_wide_start": {
+   "n": 293,
+   "receivers": {
+    "Emma Viklund": 93,
+    "Yuna Hazekawa": 70,
+    "Patrícia Barreiros": 48,
+    "Riko Tsutsui": 43,
+    "Yurara Hamada": 12,
+    "Momo Nakao": 9,
+    "Mayu Otake": 5,
+    "Daria Sokołowska": 3,
+    "Miho Kamogawa": 3,
+    "Moe Tomoe": 2,
+    "未同定": 2,
+    "Uruha Iwasaki": 1,
+    "Sakurako Ohashi": 1,
+    "Namie Shimabukuro": 1
+   }
+  },
+  "kitahara_middle_final_start": {
+   "n": 296,
+   "receivers": {
+    "Emma Viklund": 85,
+    "Yuna Hazekawa": 76,
+    "Patrícia Barreiros": 50,
+    "Riko Tsutsui": 30,
+    "Momo Nakao": 12,
+    "Yurara Hamada": 9,
+    "Namie Shimabukuro": 8,
+    "Moe Tomoe": 8,
+    "Mayu Otake": 5,
+    "Yua Sasai": 5,
+    "Miho Kamogawa": 4,
+    "Daria Sokołowska": 1,
+    "未同定": 1,
+    "Sakurako Ohashi": 1,
+    "Aki Kiryu": 1
+   }
+  },
+  "shimabukuro_all_completed": {
+   "n": 424,
+   "receivers": {
+    "Moe Tomoe": 157,
+    "Yua Sasai": 63,
+    "Patrícia Barreiros": 40,
+    "Yurara Hamada": 37,
+    "Daria Sokołowska": 35,
+    "Aki Kiryu": 22,
+    "Momo Nakao": 16,
+    "Yuna Hazekawa": 11,
+    "Uruha Iwasaki": 10,
+    "Mayu Otake": 8,
+    "Sakurako Ohashi": 8,
+    "Riko Tsutsui": 6,
+    "Shuka Kitahara": 4,
+    "Emma Viklund": 4,
+    "Miho Kamogawa": 2,
+    "Momoka Ikeda": 1
+   }
+  },
+  "shimabukuro_progressive": {
+   "n": 105,
+   "receivers": {
+    "Moe Tomoe": 60,
+    "Yurara Hamada": 17,
+    "Yua Sasai": 16,
+    "Aki Kiryu": 8,
+    "Mayu Otake": 2,
+    "Emma Viklund": 1,
+    "Miho Kamogawa": 1
+   }
+  },
+  "shimabukuro_right_start": {
+   "n": 403,
+   "receivers": {
+    "Moe Tomoe": 153,
+    "Yua Sasai": 60,
+    "Patrícia Barreiros": 39,
+    "Daria Sokołowska": 35,
+    "Yurara Hamada": 35,
+    "Aki Kiryu": 21,
+    "Momo Nakao": 14,
+    "Yuna Hazekawa": 10,
+    "Uruha Iwasaki": 8,
+    "Sakurako Ohashi": 8,
+    "Mayu Otake": 6,
+    "Riko Tsutsui": 5,
+    "Emma Viklund": 4,
+    "Shuka Kitahara": 3,
+    "Miho Kamogawa": 1,
+    "Momoka Ikeda": 1
+   }
+  },
+  "hazekawa_receipts": {
+   "n": 463,
+   "senders": {
+    "Shuka Kitahara": 90,
+    "Patrícia Barreiros": 79,
+    "Riko Tsutsui": 65,
+    "Emma Viklund": 62,
+    "Yua Sasai": 44,
+    "Mayu Otake": 32,
+    "Daria Sokołowska": 23,
+    "Momo Nakao": 19,
+    "Yurara Hamada": 14,
+    "Namie Shimabukuro": 11,
+    "Nonoka Nagao": 6,
+    "Moe Tomoe": 5,
+    "未同定": 4,
+    "Uruha Iwasaki": 3,
+    "Sakurako Ohashi": 3,
+    "Aki Kiryu": 3
+   },
+   "end_zone": {
+    "ミドルサード左ハーフスペース": 99,
+    "ミドルサード中央": 98,
+    "ファイナルサード中央": 66,
+    "ミドルサード左ワイド": 57,
+    "ファイナルサード左ハーフスペース": 52,
+    "ファイナルサード左ワイド": 24,
+    "自陣サード左ハーフスペース": 22,
+    "自陣サード中央": 15,
+    "ミドルサード右ハーフスペース": 14,
+    "自陣サード左ワイド": 7,
+    "ミドルサード右ワイド": 4,
+    "自陣サード右ハーフスペース": 3,
+    "ファイナルサード右ハーフスペース": 1,
+    "自陣サード右ワイド": 1
+   },
+   "summary": {
+    "label": "Hazekawa全受領",
+    "n": 463,
+    "senders": {
+     "Shuka Kitahara": 90,
+     "Patrícia Barreiros": 79,
+     "Riko Tsutsui": 65,
+     "Emma Viklund": 62,
+     "Yua Sasai": 44,
+     "Mayu Otake": 32,
+     "Daria Sokołowska": 23,
+     "Momo Nakao": 19,
+     "Yurara Hamada": 14,
+     "Namie Shimabukuro": 11,
+     "Nonoka Nagao": 6,
+     "Moe Tomoe": 5,
+     "未同定": 4,
+     "Uruha Iwasaki": 3,
+     "Sakurako Ohashi": 3,
+     "Aki Kiryu": 3
+    },
+    "end_lane": {
+     "ハーフスペース": 191,
+     "ワイド": 93,
+     "中央": 179
+    },
+    "end_third": {
+     "自陣サード": 48,
+     "ミドルサード": 272,
+     "ファイナルサード": 143
+    },
+    "nearest_opp_median_m": 5.15,
+    "nearest_opp_ge5_pct": 52.3,
+    "nearest_opp_le3_pct": 17.3,
+    "nearest_mate_median_m": 8.29,
+    "nearest_mate_excl_sender_median_m": 9.58,
+    "next_action": {
+     "前向きパス": 213,
+     "後ろ向きパス": 94,
+     "喪失（受け手の次行動なし）": 73,
+     "横向きパス": 41,
+     "保持継続（15秒以内に次行動なし）": 33,
+     "シュート": 5,
+     "クロス": 4
+    },
+    "next_back_or_loss_pct": 36.1,
+    "next_forward_or_cross_or_shot_pct": 47.9,
+    "move_ay_max_gain_median_m": 0.57,
+    "move_ay_end_change_median_m": 0.43,
+    "move_lx_end_change_median_m": -0.19,
+    "move_sec_median": 1.25,
+    "move_ay_max_gain_ge5_pct": 18.8,
+    "passed_nearest_opp_pct": 43.2,
+    "passed_nearest_opp_by2_pct": 34.6,
+    "shot15_n": 44,
+    "shot15_pct": 9.5,
+    "xg15_sum": 6.807,
+    "xg15_per": 0.0147,
+    "loss15_pct": 55.7,
+    "cross_next_n": 4,
+    "cross_next": {
+     "label": "Hazekawa全受領 次行動クロス",
+     "n": 4,
+     "nearest_opp_median_m": 3.25,
+     "clean_gt3_n": 2,
+     "clean_gt3_pct": 50.0,
+     "clean_gt5_n": 1,
+     "clean_gt5_pct": 25.0,
+     "nearest_opp_le2_pct": 50.0,
+     "height": {
+      "ローボール": 2,
+      "ハイボール": 1,
+      "ミドルボール": 1
+     },
+     "completed_n": 1,
+     "completed_pct": 25.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 4.5,
+     "box_mates_ge3_pct": 100.0,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ハーフスペース": 3,
+      "ファイナルサード左ワイド": 1
+     }
+    }
+   }
+  },
+  "sasai_receipts": {
+   "n": 441,
+   "senders": {
+    "Moe Tomoe": 110,
+    "Namie Shimabukuro": 63,
+    "Patrícia Barreiros": 45,
+    "Daria Sokołowska": 43,
+    "Yuna Hazekawa": 43,
+    "Mayu Otake": 26,
+    "Momo Nakao": 21,
+    "Yurara Hamada": 21,
+    "Aki Kiryu": 18,
+    "Riko Tsutsui": 13,
+    "Emma Viklund": 13,
+    "Sakurako Ohashi": 10,
+    "Uruha Iwasaki": 8,
+    "Shuka Kitahara": 5,
+    "Miho Kamogawa": 2
+   },
+   "end_zone": {
+    "ミドルサード右ハーフスペース": 86,
+    "ファイナルサード右ハーフスペース": 86,
+    "ミドルサード中央": 77,
+    "ファイナルサード中央": 52,
+    "ファイナルサード右ワイド": 40,
+    "ミドルサード右ワイド": 38,
+    "自陣サード中央": 28,
+    "自陣サード右ハーフスペース": 17,
+    "ファイナルサード左ワイド": 9,
+    "自陣サード右ワイド": 4,
+    "自陣サード左ハーフスペース": 2,
+    "ファイナルサード左ハーフスペース": 1,
+    "ミドルサード左ハーフスペース": 1
+   },
+   "summary": {
+    "label": "Sasai全受領",
+    "n": 441,
+    "senders": {
+     "Moe Tomoe": 110,
+     "Namie Shimabukuro": 63,
+     "Patrícia Barreiros": 45,
+     "Daria Sokołowska": 43,
+     "Yuna Hazekawa": 43,
+     "Mayu Otake": 26,
+     "Momo Nakao": 21,
+     "Yurara Hamada": 21,
+     "Aki Kiryu": 18,
+     "Riko Tsutsui": 13,
+     "Emma Viklund": 13,
+     "Sakurako Ohashi": 10,
+     "Uruha Iwasaki": 8,
+     "Shuka Kitahara": 5,
+     "Miho Kamogawa": 2
+    },
+    "end_lane": {
+     "中央": 157,
+     "ハーフスペース": 193,
+     "ワイド": 91
+    },
+    "end_third": {
+     "自陣サード": 51,
+     "ミドルサード": 202,
+     "ファイナルサード": 188
+    },
+    "nearest_opp_median_m": 4.72,
+    "nearest_opp_ge5_pct": 45.8,
+    "nearest_opp_le3_pct": 22.2,
+    "nearest_mate_median_m": 9.17,
+    "nearest_mate_excl_sender_median_m": 10.55,
+    "next_action": {
+     "前向きパス": 148,
+     "後ろ向きパス": 100,
+     "喪失（受け手の次行動なし）": 87,
+     "横向きパス": 44,
+     "保持継続（15秒以内に次行動なし）": 40,
+     "クロス": 16,
+     "シュート": 6
+    },
+    "next_back_or_loss_pct": 42.4,
+    "next_forward_or_cross_or_shot_pct": 38.5,
+    "move_ay_max_gain_median_m": 1.35,
+    "move_ay_end_change_median_m": 0.72,
+    "move_lx_end_change_median_m": -0.06,
+    "move_sec_median": 2.0,
+    "move_ay_max_gain_ge5_pct": 31.5,
+    "passed_nearest_opp_pct": 56.9,
+    "passed_nearest_opp_by2_pct": 45.8,
+    "shot15_n": 34,
+    "shot15_pct": 7.7,
+    "xg15_sum": 4.585,
+    "xg15_per": 0.0104,
+    "loss15_pct": 62.1,
+    "cross_next_n": 16,
+    "cross_next": {
+     "label": "Sasai全受領 次行動クロス",
+     "n": 16,
+     "nearest_opp_median_m": 3.22,
+     "clean_gt3_n": 10,
+     "clean_gt3_pct": 62.5,
+     "clean_gt5_n": 2,
+     "clean_gt5_pct": 12.5,
+     "nearest_opp_le2_pct": 25.0,
+     "height": {
+      "ミドルボール": 4,
+      "ハイボール": 5,
+      "ローボール": 7
+     },
+     "completed_n": 2,
+     "completed_pct": 12.5,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3.0,
+     "box_mates_ge3_pct": 75.0,
+     "xg20_sum": 0.124,
+     "xg20_per": 0.0077,
+     "xg15_sum": 0.367,
+     "zone": {
+      "ファイナルサード右ハーフスペース": 7,
+      "ファイナルサード右ワイド": 7,
+      "ファイナルサード左ハーフスペース": 2
+     }
+    }
+   }
+  },
+  "hazekawa_from_kitahara": {
+   "label": "Kitahara→Hazekawa",
+   "n": 90,
+   "senders": {
+    "Shuka Kitahara": 90
+   },
+   "end_lane": {
+    "ワイド": 37,
+    "ハーフスペース": 43,
+    "中央": 10
+   },
+   "end_third": {
+    "ファイナルサード": 39,
+    "ミドルサード": 44,
+    "自陣サード": 7
+   },
+   "nearest_opp_median_m": 4.89,
+   "nearest_opp_ge5_pct": 47.8,
+   "nearest_opp_le3_pct": 13.3,
+   "nearest_mate_median_m": 8.04,
+   "nearest_mate_excl_sender_median_m": 8.59,
+   "next_action": {
+    "前向きパス": 39,
+    "後ろ向きパス": 21,
+    "喪失（受け手の次行動なし）": 12,
+    "保持継続（15秒以内に次行動なし）": 8,
+    "横向きパス": 7,
+    "クロス": 2,
+    "シュート": 1
+   },
+   "next_back_or_loss_pct": 36.7,
+   "next_forward_or_cross_or_shot_pct": 46.7,
+   "move_ay_max_gain_median_m": 0.54,
+   "move_ay_end_change_median_m": 0.47,
+   "move_lx_end_change_median_m": -0.01,
+   "move_sec_median": 1.25,
+   "move_ay_max_gain_ge5_pct": 18.9,
+   "passed_nearest_opp_pct": 43.3,
+   "passed_nearest_opp_by2_pct": 38.9,
+   "shot15_n": 8,
+   "shot15_pct": 8.9,
+   "xg15_sum": 0.68,
+   "xg15_per": 0.0076,
+   "loss15_pct": 53.3,
+   "cross_next_n": 2,
+   "cross_next": {
+    "label": "Kitahara→Hazekawa 次行動クロス",
+    "n": 2,
+    "nearest_opp_median_m": 5.27,
+    "clean_gt3_n": 2,
+    "clean_gt3_pct": 100.0,
+    "clean_gt5_n": 1,
+    "clean_gt5_pct": 50.0,
+    "nearest_opp_le2_pct": 0.0,
+    "height": {
+     "ローボール": 1,
+     "ミドルボール": 1
+    },
+    "completed_n": 0,
+    "completed_pct": 0.0,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 4.5,
+    "box_mates_ge3_pct": 100.0,
+    "xg20_sum": 0.0,
+    "xg20_per": 0.0,
+    "xg15_sum": 0.0,
+    "zone": {
+     "ファイナルサード左ハーフスペース": 2
+    }
+   }
+  },
+  "hazekawa_from_others": {
+   "label": "他者→Hazekawa",
+   "n": 373,
+   "senders": {
+    "Patrícia Barreiros": 79,
+    "Riko Tsutsui": 65,
+    "Emma Viklund": 62,
+    "Yua Sasai": 44,
+    "Mayu Otake": 32,
+    "Daria Sokołowska": 23,
+    "Momo Nakao": 19,
+    "Yurara Hamada": 14,
+    "Namie Shimabukuro": 11,
+    "Nonoka Nagao": 6,
+    "Moe Tomoe": 5,
+    "未同定": 4,
+    "Uruha Iwasaki": 3,
+    "Sakurako Ohashi": 3,
+    "Aki Kiryu": 3
+   },
+   "end_lane": {
+    "ハーフスペース": 148,
+    "ワイド": 56,
+    "中央": 169
+   },
+   "end_third": {
+    "自陣サード": 41,
+    "ミドルサード": 228,
+    "ファイナルサード": 104
+   },
+   "nearest_opp_median_m": 5.28,
+   "nearest_opp_ge5_pct": 53.4,
+   "nearest_opp_le3_pct": 18.2,
+   "nearest_mate_median_m": 8.36,
+   "nearest_mate_excl_sender_median_m": 9.76,
+   "next_action": {
+    "前向きパス": 174,
+    "後ろ向きパス": 73,
+    "喪失（受け手の次行動なし）": 61,
+    "横向きパス": 34,
+    "保持継続（15秒以内に次行動なし）": 25,
+    "シュート": 4,
+    "クロス": 2
+   },
+   "next_back_or_loss_pct": 35.9,
+   "next_forward_or_cross_or_shot_pct": 48.3,
+   "move_ay_max_gain_median_m": 0.58,
+   "move_ay_end_change_median_m": 0.41,
+   "move_lx_end_change_median_m": -0.23,
+   "move_sec_median": 1.25,
+   "move_ay_max_gain_ge5_pct": 18.8,
+   "passed_nearest_opp_pct": 43.2,
+   "passed_nearest_opp_by2_pct": 33.5,
+   "shot15_n": 36,
+   "shot15_pct": 9.7,
+   "xg15_sum": 6.128,
+   "xg15_per": 0.0164,
+   "loss15_pct": 56.3,
+   "cross_next_n": 2,
+   "cross_next": {
+    "label": "他者→Hazekawa 次行動クロス",
+    "n": 2,
+    "nearest_opp_median_m": 1.67,
+    "clean_gt3_n": 0,
+    "clean_gt3_pct": 0.0,
+    "clean_gt5_n": 0,
+    "clean_gt5_pct": 0.0,
+    "nearest_opp_le2_pct": 100.0,
+    "height": {
+     "ハイボール": 1,
+     "ローボール": 1
+    },
+    "completed_n": 1,
+    "completed_pct": 50.0,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 4.0,
+    "box_mates_ge3_pct": 100.0,
+    "xg20_sum": 0.0,
+    "xg20_per": 0.0,
+    "xg15_sum": 0.0,
+    "zone": {
+     "ファイナルサード左ワイド": 1,
+     "ファイナルサード左ハーフスペース": 1
+    }
+   }
+  },
+  "sasai_from_shimabukuro": {
+   "label": "Shimabukuro→Sasai",
+   "n": 63,
+   "senders": {
+    "Namie Shimabukuro": 63
+   },
+   "end_lane": {
+    "ハーフスペース": 38,
+    "中央": 10,
+    "ワイド": 15
+   },
+   "end_third": {
+    "ファイナルサード": 27,
+    "ミドルサード": 29,
+    "自陣サード": 7
+   },
+   "nearest_opp_median_m": 4.73,
+   "nearest_opp_ge5_pct": 47.6,
+   "nearest_opp_le3_pct": 23.8,
+   "nearest_mate_median_m": 9.9,
+   "nearest_mate_excl_sender_median_m": 10.1,
+   "next_action": {
+    "前向きパス": 19,
+    "喪失（受け手の次行動なし）": 14,
+    "後ろ向きパス": 13,
+    "保持継続（15秒以内に次行動なし）": 10,
+    "横向きパス": 6,
+    "クロス": 1
+   },
+   "next_back_or_loss_pct": 42.9,
+   "next_forward_or_cross_or_shot_pct": 31.7,
+   "move_ay_max_gain_median_m": 3.83,
+   "move_ay_end_change_median_m": 3.28,
+   "move_lx_end_change_median_m": -0.51,
+   "move_sec_median": 2.5,
+   "move_ay_max_gain_ge5_pct": 46.0,
+   "passed_nearest_opp_pct": 60.3,
+   "passed_nearest_opp_by2_pct": 52.4,
+   "shot15_n": 5,
+   "shot15_pct": 7.9,
+   "xg15_sum": 0.493,
+   "xg15_per": 0.0078,
+   "loss15_pct": 55.6,
+   "cross_next_n": 1,
+   "cross_next": {
+    "label": "Shimabukuro→Sasai 次行動クロス",
+    "n": 1,
+    "nearest_opp_median_m": 3.55,
+    "clean_gt3_n": 1,
+    "clean_gt3_pct": 100.0,
+    "clean_gt5_n": 0,
+    "clean_gt5_pct": 0.0,
+    "nearest_opp_le2_pct": 0.0,
+    "height": {
+     "ハイボール": 1
+    },
+    "completed_n": 0,
+    "completed_pct": 0.0,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 3,
+    "box_mates_ge3_pct": 100.0,
+    "xg20_sum": 0.0,
+    "xg20_per": 0.0,
+    "xg15_sum": 0.0,
+    "zone": {
+     "ファイナルサード右ワイド": 1
+    }
+   }
+  },
+  "viklund_from_kitahara": {
+   "label": "Kitahara→Viklund",
+   "n": 113,
+   "senders": {
+    "Shuka Kitahara": 113
+   },
+   "end_lane": {
+    "ワイド": 96,
+    "ハーフスペース": 17
+   },
+   "end_third": {
+    "ファイナルサード": 57,
+    "ミドルサード": 51,
+    "自陣サード": 5
+   },
+   "nearest_opp_median_m": 4.37,
+   "nearest_opp_ge5_pct": 33.6,
+   "nearest_opp_le3_pct": 15.9,
+   "nearest_mate_median_m": 12.31,
+   "nearest_mate_excl_sender_median_m": 14.39,
+   "next_action": {
+    "後ろ向きパス": 49,
+    "前向きパス": 20,
+    "喪失（受け手の次行動なし）": 14,
+    "保持継続（15秒以内に次行動なし）": 13,
+    "横向きパス": 8,
+    "クロス": 8,
+    "シュート": 1
+   },
+   "next_back_or_loss_pct": 55.8,
+   "next_forward_or_cross_or_shot_pct": 25.7,
+   "move_ay_max_gain_median_m": 6.0,
+   "move_ay_end_change_median_m": 5.38,
+   "move_lx_end_change_median_m": 0.2,
+   "move_sec_median": 2.75,
+   "move_ay_max_gain_ge5_pct": 54.0,
+   "passed_nearest_opp_pct": 71.7,
+   "passed_nearest_opp_by2_pct": 67.3,
+   "shot15_n": 7,
+   "shot15_pct": 6.2,
+   "xg15_sum": 1.409,
+   "xg15_per": 0.0125,
+   "loss15_pct": 53.1,
+   "cross_next_n": 8,
+   "cross_next": {
+    "label": "Kitahara→Viklund 次行動クロス",
+    "n": 8,
+    "nearest_opp_median_m": 2.69,
+    "clean_gt3_n": 4,
+    "clean_gt3_pct": 50.0,
+    "clean_gt5_n": 1,
+    "clean_gt5_pct": 12.5,
+    "nearest_opp_le2_pct": 37.5,
+    "height": {
+     "ミドルボール": 3,
+     "ハイボール": 4,
+     "ローボール": 1
+    },
+    "completed_n": 0,
+    "completed_pct": 0.0,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 3.0,
+    "box_mates_ge3_pct": 62.5,
+    "xg20_sum": 0.0,
+    "xg20_per": 0.0,
+    "xg15_sum": 0.0,
+    "zone": {
+     "ファイナルサード左ワイド": 7,
+     "ファイナルサード左ハーフスペース": 1
+    }
+   }
+  },
+  "tomoe_from_shimabukuro": {
+   "label": "Shimabukuro→Tomoe",
+   "n": 157,
+   "senders": {
+    "Namie Shimabukuro": 157
+   },
+   "end_lane": {
+    "ワイド": 141,
+    "ハーフスペース": 16
+   },
+   "end_third": {
+    "ミドルサード": 72,
+    "ファイナルサード": 78,
+    "自陣サード": 7
+   },
+   "nearest_opp_median_m": 5.96,
+   "nearest_opp_ge5_pct": 57.3,
+   "nearest_opp_le3_pct": 17.8,
+   "nearest_mate_median_m": 11.45,
+   "nearest_mate_excl_sender_median_m": 13.34,
+   "next_action": {
+    "後ろ向きパス": 46,
+    "前向きパス": 43,
+    "喪失（受け手の次行動なし）": 23,
+    "横向きパス": 16,
+    "クロス": 15,
+    "保持継続（15秒以内に次行動なし）": 13,
+    "シュート": 1
+   },
+   "next_back_or_loss_pct": 43.9,
+   "next_forward_or_cross_or_shot_pct": 37.6,
+   "move_ay_max_gain_median_m": 4.56,
+   "move_ay_end_change_median_m": 3.77,
+   "move_lx_end_change_median_m": 0.45,
+   "move_sec_median": 3.0,
+   "move_ay_max_gain_ge5_pct": 47.1,
+   "passed_nearest_opp_pct": 72.0,
+   "passed_nearest_opp_by2_pct": 60.5,
+   "shot15_n": 10,
+   "shot15_pct": 6.4,
+   "xg15_sum": 1.006,
+   "xg15_per": 0.0064,
+   "loss15_pct": 59.2,
+   "cross_next_n": 15,
+   "cross_next": {
+    "label": "Shimabukuro→Tomoe 次行動クロス",
+    "n": 15,
+    "nearest_opp_median_m": 4.3,
+    "clean_gt3_n": 11,
+    "clean_gt3_pct": 73.3,
+    "clean_gt5_n": 4,
+    "clean_gt5_pct": 26.7,
+    "nearest_opp_le2_pct": 13.3,
+    "height": {
+     "ハイボール": 7,
+     "ミドルボール": 3,
+     "ローボール": 5
+    },
+    "completed_n": 1,
+    "completed_pct": 6.7,
+    "end_in_box_pct": 93.3,
+    "box_mates_median": 4,
+    "box_mates_ge3_pct": 93.3,
+    "xg20_sum": 0.385,
+    "xg20_per": 0.0256,
+    "xg15_sum": 0.491,
+    "zone": {
+     "ファイナルサード右ワイド": 11,
+     "ファイナルサード右ハーフスペース": 4
+    }
+   }
+  }
+ },
+ "availability": {
+  "kitahara_to_hazekawa_all": {
+   "主判定 距離30m以内/前進-2m以上/最寄り相手3m以上/コース空き": {
+    "denominator": 399,
+    "available_n": 102,
+    "available_pct": 25.6,
+    "chosen_when_available_n": 36,
+    "not_chosen_n": 66,
+    "not_chosen_receivers": {
+     "Emma Viklund": 23,
+     "Riko Tsutsui": 19,
+     "Patrícia Barreiros": 10,
+     "Yurara Hamada": 5,
+     "Uruha Iwasaki": 3,
+     "Sakurako Ohashi": 2,
+     "Momo Nakao": 2,
+     "Moe Tomoe": 1,
+     "Mayu Otake": 1
+    }
+   },
+   "感度 距離20m以内": {
+    "denominator": 399,
+    "available_n": 97,
+    "available_pct": 24.3,
+    "chosen_when_available_n": 35,
+    "not_chosen_n": 62,
+    "not_chosen_receivers": {
+     "Emma Viklund": 22,
+     "Riko Tsutsui": 18,
+     "Patrícia Barreiros": 9,
+     "Yurara Hamada": 4,
+     "Uruha Iwasaki": 3,
+     "Sakurako Ohashi": 2,
+     "Momo Nakao": 2,
+     "Moe Tomoe": 1,
+     "Mayu Otake": 1
+    }
+   },
+   "感度 最寄り相手2m以上": {
+    "denominator": 399,
+    "available_n": 137,
+    "available_pct": 34.3,
+    "chosen_when_available_n": 43,
+    "not_chosen_n": 94,
+    "not_chosen_receivers": {
+     "Emma Viklund": 30,
+     "Riko Tsutsui": 28,
+     "Patrícia Barreiros": 16,
+     "Yurara Hamada": 8,
+     "Uruha Iwasaki": 3,
+     "Sakurako Ohashi": 2,
+     "Momo Nakao": 2,
+     "Moe Tomoe": 2,
+     "Namie Shimabukuro": 1,
+     "Mayu Otake": 1,
+     "Daria Sokołowska": 1
+    }
+   },
+   "感度 最寄り相手5m以上": {
+    "denominator": 399,
+    "available_n": 49,
+    "available_pct": 12.3,
+    "chosen_when_available_n": 20,
+    "not_chosen_n": 29,
+    "not_chosen_receivers": {
+     "Emma Viklund": 10,
+     "Riko Tsutsui": 8,
+     "Patrícia Barreiros": 5,
+     "Uruha Iwasaki": 2,
+     "Yurara Hamada": 2,
+     "Sakurako Ohashi": 1,
+     "Momo Nakao": 1
+    }
+   },
+   "感度 前進0m以上": {
+    "denominator": 399,
+    "available_n": 88,
+    "available_pct": 22.1,
+    "chosen_when_available_n": 28,
+    "not_chosen_n": 60,
+    "not_chosen_receivers": {
+     "Emma Viklund": 21,
+     "Riko Tsutsui": 18,
+     "Patrícia Barreiros": 8,
+     "Yurara Hamada": 5,
+     "Uruha Iwasaki": 3,
+     "Sakurako Ohashi": 2,
+     "Moe Tomoe": 1,
+     "Momo Nakao": 1,
+     "Mayu Otake": 1
+    }
+   },
+   "感度 前進-5m以上": {
+    "denominator": 399,
+    "available_n": 130,
+    "available_pct": 32.6,
+    "chosen_when_available_n": 46,
+    "not_chosen_n": 84,
+    "not_chosen_receivers": {
+     "Emma Viklund": 32,
+     "Riko Tsutsui": 20,
+     "Patrícia Barreiros": 14,
+     "Yurara Hamada": 5,
+     "Mayu Otake": 3,
+     "Uruha Iwasaki": 3,
+     "Sakurako Ohashi": 2,
+     "Momo Nakao": 2,
+     "Yua Sasai": 2,
+     "Moe Tomoe": 1
+    }
+   },
+   "candidate_position_at_kick": {
+    "n": 359,
+    "dist_median_m": 13.34,
+    "dist_le20_pct": 87.5,
+    "dist_le30_pct": 98.9,
+    "fwd_median_m": 2.34,
+    "fwd_ge0_pct": 58.8,
+    "fwd_ge5_pct": 37.6,
+    "fwd_ge10_pct": 20.3,
+    "fwd_ge15_pct": 8.4,
+    "cand_lx_median_m": 15.95,
+    "cand_lane": {
+     "ハーフスペース": 212,
+     "ワイド": 83,
+     "中央": 64
+    },
+    "cand_side_left_pct": 81.9,
+    "nearest_opp_median_m": 3.79,
+    "nearest_opp_ge3_pct": 64.9,
+    "lane_clear_pct": 77.7
+   },
+   "available_and_chosen": {
+    "n": 36,
+    "dist_median_m": 11.59,
+    "fwd_median_m": 3.91,
+    "cand_lx_median_m": 13.66,
+    "nearest_opp_median_m": 5.24,
+    "receivers": {
+     "Yuna Hazekawa": 36
+    },
+    "sender_zone": {
+     "ミドルサード左ワイド": 13,
+     "ファイナルサード左ワイド": 6,
+     "ミドルサード左ハーフスペース": 5,
+     "自陣サード左ワイド": 4,
+     "ファイナルサード左ハーフスペース": 3,
+     "自陣サード左ハーフスペース": 2
+    }
+   },
+   "available_not_chosen": {
+    "n": 66,
+    "dist_median_m": 13.91,
+    "fwd_median_m": 6.64,
+    "cand_lx_median_m": 14.83,
+    "nearest_opp_median_m": 4.71,
+    "receivers": {
+     "Emma Viklund": 23,
+     "Riko Tsutsui": 19,
+     "Patrícia Barreiros": 10,
+     "Yurara Hamada": 5,
+     "Uruha Iwasaki": 3,
+     "Sakurako Ohashi": 2,
+     "Momo Nakao": 2,
+     "Moe Tomoe": 1,
+     "Mayu Otake": 1
+    },
+    "sender_zone": {
+     "ミドルサード左ワイド": 26,
+     "自陣サード左ワイド": 18,
+     "ミドルサード左ハーフスペース": 7,
+     "自陣サード左ハーフスペース": 6,
+     "ファイナルサード左ワイド": 3,
+     "自陣サード中央": 3
+    }
+   }
+  },
+  "kitahara_to_hazekawa_progressive_only_note": "プログレッシブは結果の分類のため可用性は全完了パスで判定",
+  "shimabukuro_to_sasai_all": {
+   "主判定 距離30m以内/前進-2m以上/最寄り相手3m以上/コース空き": {
+    "denominator": 424,
+    "available_n": 128,
+    "available_pct": 30.2,
+    "chosen_when_available_n": 36,
+    "not_chosen_n": 92,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 43,
+     "Yurara Hamada": 12,
+     "Daria Sokołowska": 11,
+     "Patrícia Barreiros": 6,
+     "Aki Kiryu": 6,
+     "Mayu Otake": 3,
+     "Momo Nakao": 3,
+     "Yuna Hazekawa": 2,
+     "Riko Tsutsui": 2,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Miho Kamogawa": 1,
+     "Emma Viklund": 1
+    }
+   },
+   "感度 距離20m以内": {
+    "denominator": 424,
+    "available_n": 97,
+    "available_pct": 22.9,
+    "chosen_when_available_n": 30,
+    "not_chosen_n": 67,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 32,
+     "Yurara Hamada": 8,
+     "Daria Sokołowska": 7,
+     "Patrícia Barreiros": 4,
+     "Mayu Otake": 3,
+     "Aki Kiryu": 3,
+     "Yuna Hazekawa": 2,
+     "Riko Tsutsui": 2,
+     "Momo Nakao": 2,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Miho Kamogawa": 1,
+     "Emma Viklund": 1
+    }
+   },
+   "感度 最寄り相手2m以上": {
+    "denominator": 424,
+    "available_n": 171,
+    "available_pct": 40.3,
+    "chosen_when_available_n": 45,
+    "not_chosen_n": 126,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 62,
+     "Daria Sokołowska": 15,
+     "Yurara Hamada": 14,
+     "Patrícia Barreiros": 9,
+     "Aki Kiryu": 6,
+     "Momo Nakao": 4,
+     "Yuna Hazekawa": 3,
+     "Mayu Otake": 3,
+     "Riko Tsutsui": 2,
+     "Uruha Iwasaki": 2,
+     "Emma Viklund": 2,
+     "Sakurako Ohashi": 2,
+     "Shuka Kitahara": 1,
+     "Miho Kamogawa": 1
+    }
+   },
+   "感度 最寄り相手5m以上": {
+    "denominator": 424,
+    "available_n": 77,
+    "available_pct": 18.2,
+    "chosen_when_available_n": 25,
+    "not_chosen_n": 52,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 21,
+     "Daria Sokołowska": 9,
+     "Yurara Hamada": 8,
+     "Aki Kiryu": 5,
+     "Yuna Hazekawa": 2,
+     "Momo Nakao": 2,
+     "Uruha Iwasaki": 1,
+     "Patrícia Barreiros": 1,
+     "Sakurako Ohashi": 1,
+     "Riko Tsutsui": 1,
+     "Miho Kamogawa": 1
+    }
+   },
+   "感度 前進0m以上": {
+    "denominator": 424,
+    "available_n": 122,
+    "available_pct": 28.8,
+    "chosen_when_available_n": 36,
+    "not_chosen_n": 86,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 38,
+     "Yurara Hamada": 12,
+     "Daria Sokołowska": 11,
+     "Patrícia Barreiros": 6,
+     "Aki Kiryu": 5,
+     "Mayu Otake": 3,
+     "Momo Nakao": 3,
+     "Yuna Hazekawa": 2,
+     "Riko Tsutsui": 2,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Miho Kamogawa": 1,
+     "Emma Viklund": 1
+    }
+   },
+   "感度 前進-5m以上": {
+    "denominator": 424,
+    "available_n": 131,
+    "available_pct": 30.9,
+    "chosen_when_available_n": 37,
+    "not_chosen_n": 94,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 44,
+     "Daria Sokołowska": 12,
+     "Yurara Hamada": 12,
+     "Patrícia Barreiros": 6,
+     "Aki Kiryu": 6,
+     "Mayu Otake": 3,
+     "Momo Nakao": 3,
+     "Yuna Hazekawa": 2,
+     "Riko Tsutsui": 2,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Miho Kamogawa": 1,
+     "Emma Viklund": 1
+    }
+   },
+   "candidate_position_at_kick": {
+    "n": 411,
+    "dist_median_m": 17.02,
+    "dist_le20_pct": 71.0,
+    "dist_le30_pct": 98.3,
+    "fwd_median_m": 12.42,
+    "fwd_ge0_pct": 95.1,
+    "fwd_ge5_pct": 83.2,
+    "fwd_ge10_pct": 60.8,
+    "fwd_ge15_pct": 33.8,
+    "cand_lx_median_m": -14.71,
+    "cand_lane": {
+     "ハーフスペース": 252,
+     "ワイド": 71,
+     "中央": 88
+    },
+    "cand_side_left_pct": 0.2,
+    "nearest_opp_median_m": 2.96,
+    "nearest_opp_ge3_pct": 49.4,
+    "lane_clear_pct": 62.5
+   },
+   "available_and_chosen": {
+    "n": 36,
+    "dist_median_m": 15.8,
+    "fwd_median_m": 14.05,
+    "cand_lx_median_m": -13.13,
+    "nearest_opp_median_m": 5.74,
+    "receivers": {
+     "Yua Sasai": 36
+    },
+    "sender_zone": {
+     "ミドルサード右ワイド": 10,
+     "ミドルサード右ハーフスペース": 9,
+     "自陣サード右ハーフスペース": 6,
+     "自陣サード右ワイド": 5,
+     "ファイナルサード右ワイド": 3,
+     "ミドルサード中央": 2
+    }
+   },
+   "available_not_chosen": {
+    "n": 92,
+    "dist_median_m": 17.16,
+    "fwd_median_m": 12.54,
+    "cand_lx_median_m": -14.29,
+    "nearest_opp_median_m": 5.29,
+    "receivers": {
+     "Moe Tomoe": 43,
+     "Yurara Hamada": 12,
+     "Daria Sokołowska": 11,
+     "Patrícia Barreiros": 6,
+     "Aki Kiryu": 6,
+     "Mayu Otake": 3,
+     "Momo Nakao": 3,
+     "Yuna Hazekawa": 2,
+     "Riko Tsutsui": 2,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Miho Kamogawa": 1,
+     "Emma Viklund": 1
+    },
+    "sender_zone": {
+     "ミドルサード右ワイド": 27,
+     "自陣サード右ワイド": 25,
+     "ファイナルサード右ワイド": 9,
+     "ミドルサード右ハーフスペース": 9,
+     "自陣サード右ハーフスペース": 8,
+     "ミドルサード中央": 6
+    }
+   }
+  },
+  "kitahara_left_start_to_hazekawa": {
+   "主判定 距離30m以内/前進-2m以上/最寄り相手3m以上/コース空き": {
+    "denominator": 369,
+    "available_n": 94,
+    "available_pct": 25.5,
+    "chosen_when_available_n": 33,
+    "not_chosen_n": 61,
+    "not_chosen_receivers": {
+     "Emma Viklund": 21,
+     "Riko Tsutsui": 19,
+     "Patrícia Barreiros": 9,
+     "Yurara Hamada": 4,
+     "Uruha Iwasaki": 3,
+     "Momo Nakao": 2,
+     "Sakurako Ohashi": 1,
+     "Moe Tomoe": 1,
+     "Mayu Otake": 1
+    }
+   },
+   "感度 距離20m以内": {
+    "denominator": 369,
+    "available_n": 89,
+    "available_pct": 24.1,
+    "chosen_when_available_n": 32,
+    "not_chosen_n": 57,
+    "not_chosen_receivers": {
+     "Emma Viklund": 20,
+     "Riko Tsutsui": 18,
+     "Patrícia Barreiros": 8,
+     "Uruha Iwasaki": 3,
+     "Yurara Hamada": 3,
+     "Momo Nakao": 2,
+     "Sakurako Ohashi": 1,
+     "Moe Tomoe": 1,
+     "Mayu Otake": 1
+    }
+   },
+   "感度 最寄り相手2m以上": {
+    "denominator": 369,
+    "available_n": 127,
+    "available_pct": 34.4,
+    "chosen_when_available_n": 40,
+    "not_chosen_n": 87,
+    "not_chosen_receivers": {
+     "Riko Tsutsui": 28,
+     "Emma Viklund": 28,
+     "Patrícia Barreiros": 14,
+     "Yurara Hamada": 7,
+     "Uruha Iwasaki": 3,
+     "Momo Nakao": 2,
+     "Moe Tomoe": 2,
+     "Sakurako Ohashi": 1,
+     "Mayu Otake": 1,
+     "Daria Sokołowska": 1
+    }
+   },
+   "感度 最寄り相手5m以上": {
+    "denominator": 369,
+    "available_n": 45,
+    "available_pct": 12.2,
+    "chosen_when_available_n": 19,
+    "not_chosen_n": 26,
+    "not_chosen_receivers": {
+     "Emma Viklund": 9,
+     "Riko Tsutsui": 8,
+     "Patrícia Barreiros": 4,
+     "Uruha Iwasaki": 2,
+     "Sakurako Ohashi": 1,
+     "Momo Nakao": 1,
+     "Yurara Hamada": 1
+    }
+   },
+   "感度 前進0m以上": {
+    "denominator": 369,
+    "available_n": 80,
+    "available_pct": 21.7,
+    "chosen_when_available_n": 25,
+    "not_chosen_n": 55,
+    "not_chosen_receivers": {
+     "Emma Viklund": 19,
+     "Riko Tsutsui": 18,
+     "Patrícia Barreiros": 7,
+     "Yurara Hamada": 4,
+     "Uruha Iwasaki": 3,
+     "Sakurako Ohashi": 1,
+     "Moe Tomoe": 1,
+     "Momo Nakao": 1,
+     "Mayu Otake": 1
+    }
+   },
+   "感度 前進-5m以上": {
+    "denominator": 369,
+    "available_n": 120,
+    "available_pct": 32.5,
+    "chosen_when_available_n": 43,
+    "not_chosen_n": 77,
+    "not_chosen_receivers": {
+     "Emma Viklund": 30,
+     "Riko Tsutsui": 19,
+     "Patrícia Barreiros": 13,
+     "Yurara Hamada": 4,
+     "Mayu Otake": 3,
+     "Uruha Iwasaki": 3,
+     "Momo Nakao": 2,
+     "Sakurako Ohashi": 1,
+     "Moe Tomoe": 1,
+     "Yua Sasai": 1
+    }
+   },
+   "candidate_position_at_kick": {
+    "n": 335,
+    "dist_median_m": 13.26,
+    "dist_le20_pct": 89.6,
+    "dist_le30_pct": 99.4,
+    "fwd_median_m": 2.08,
+    "fwd_ge0_pct": 58.2,
+    "fwd_ge5_pct": 37.0,
+    "fwd_ge10_pct": 20.0,
+    "fwd_ge15_pct": 8.4,
+    "cand_lx_median_m": 16.38,
+    "cand_lane": {
+     "ハーフスペース": 206,
+     "ワイド": 83,
+     "中央": 46
+    },
+    "cand_side_left_pct": 86.3,
+    "nearest_opp_median_m": 3.79,
+    "nearest_opp_ge3_pct": 65.1,
+    "lane_clear_pct": 79.1
+   },
+   "available_and_chosen": {
+    "n": 33,
+    "dist_median_m": 12.3,
+    "fwd_median_m": 3.85,
+    "cand_lx_median_m": 15.0,
+    "nearest_opp_median_m": 5.26,
+    "receivers": {
+     "Yuna Hazekawa": 33
+    },
+    "sender_zone": {
+     "ミドルサード左ワイド": 13,
+     "ファイナルサード左ワイド": 6,
+     "ミドルサード左ハーフスペース": 5,
+     "自陣サード左ワイド": 4,
+     "ファイナルサード左ハーフスペース": 3,
+     "自陣サード左ハーフスペース": 2
+    }
+   },
+   "available_not_chosen": {
+    "n": 61,
+    "dist_median_m": 13.89,
+    "fwd_median_m": 6.1,
+    "cand_lx_median_m": 15.15,
+    "nearest_opp_median_m": 4.65,
+    "receivers": {
+     "Emma Viklund": 21,
+     "Riko Tsutsui": 19,
+     "Patrícia Barreiros": 9,
+     "Yurara Hamada": 4,
+     "Uruha Iwasaki": 3,
+     "Momo Nakao": 2,
+     "Sakurako Ohashi": 1,
+     "Moe Tomoe": 1,
+     "Mayu Otake": 1
+    },
+    "sender_zone": {
+     "ミドルサード左ワイド": 26,
+     "自陣サード左ワイド": 18,
+     "ミドルサード左ハーフスペース": 7,
+     "自陣サード左ハーフスペース": 6,
+     "ファイナルサード左ワイド": 3,
+     "ファイナルサード左ハーフスペース": 1
+    }
+   }
+  },
+  "shimabukuro_right_start_to_sasai": {
+   "主判定 距離30m以内/前進-2m以上/最寄り相手3m以上/コース空き": {
+    "denominator": 403,
+    "available_n": 116,
+    "available_pct": 28.8,
+    "chosen_when_available_n": 33,
+    "not_chosen_n": 83,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 41,
+     "Daria Sokołowska": 11,
+     "Yurara Hamada": 10,
+     "Patrícia Barreiros": 6,
+     "Aki Kiryu": 6,
+     "Yuna Hazekawa": 2,
+     "Mayu Otake": 2,
+     "Riko Tsutsui": 1,
+     "Momo Nakao": 1,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Emma Viklund": 1
+    }
+   },
+   "感度 距離20m以内": {
+    "denominator": 403,
+    "available_n": 88,
+    "available_pct": 21.8,
+    "chosen_when_available_n": 27,
+    "not_chosen_n": 61,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 32,
+     "Daria Sokołowska": 7,
+     "Yurara Hamada": 6,
+     "Patrícia Barreiros": 4,
+     "Aki Kiryu": 3,
+     "Yuna Hazekawa": 2,
+     "Mayu Otake": 2,
+     "Riko Tsutsui": 1,
+     "Momo Nakao": 1,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Emma Viklund": 1
+    }
+   },
+   "感度 最寄り相手2m以上": {
+    "denominator": 403,
+    "available_n": 158,
+    "available_pct": 39.2,
+    "chosen_when_available_n": 42,
+    "not_chosen_n": 116,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 60,
+     "Daria Sokołowska": 15,
+     "Yurara Hamada": 12,
+     "Patrícia Barreiros": 9,
+     "Aki Kiryu": 6,
+     "Yuna Hazekawa": 3,
+     "Mayu Otake": 2,
+     "Uruha Iwasaki": 2,
+     "Emma Viklund": 2,
+     "Momo Nakao": 2,
+     "Sakurako Ohashi": 2,
+     "Riko Tsutsui": 1
+    }
+   },
+   "感度 最寄り相手5m以上": {
+    "denominator": 403,
+    "available_n": 66,
+    "available_pct": 16.4,
+    "chosen_when_available_n": 22,
+    "not_chosen_n": 44,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 19,
+     "Daria Sokołowska": 9,
+     "Yurara Hamada": 6,
+     "Aki Kiryu": 5,
+     "Yuna Hazekawa": 2,
+     "Uruha Iwasaki": 1,
+     "Patrícia Barreiros": 1,
+     "Sakurako Ohashi": 1
+    }
+   },
+   "感度 前進0m以上": {
+    "denominator": 403,
+    "available_n": 110,
+    "available_pct": 27.3,
+    "chosen_when_available_n": 33,
+    "not_chosen_n": 77,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 36,
+     "Daria Sokołowska": 11,
+     "Yurara Hamada": 10,
+     "Patrícia Barreiros": 6,
+     "Aki Kiryu": 5,
+     "Yuna Hazekawa": 2,
+     "Mayu Otake": 2,
+     "Riko Tsutsui": 1,
+     "Momo Nakao": 1,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Emma Viklund": 1
+    }
+   },
+   "感度 前進-5m以上": {
+    "denominator": 403,
+    "available_n": 119,
+    "available_pct": 29.5,
+    "chosen_when_available_n": 34,
+    "not_chosen_n": 85,
+    "not_chosen_receivers": {
+     "Moe Tomoe": 42,
+     "Daria Sokołowska": 12,
+     "Yurara Hamada": 10,
+     "Patrícia Barreiros": 6,
+     "Aki Kiryu": 6,
+     "Yuna Hazekawa": 2,
+     "Mayu Otake": 2,
+     "Riko Tsutsui": 1,
+     "Momo Nakao": 1,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Emma Viklund": 1
+    }
+   },
+   "candidate_position_at_kick": {
+    "n": 390,
+    "dist_median_m": 17.19,
+    "dist_le20_pct": 70.5,
+    "dist_le30_pct": 98.2,
+    "fwd_median_m": 12.28,
+    "fwd_ge0_pct": 94.9,
+    "fwd_ge5_pct": 82.8,
+    "fwd_ge10_pct": 60.3,
+    "fwd_ge15_pct": 33.3,
+    "cand_lx_median_m": -15.0,
+    "cand_lane": {
+     "ハーフスペース": 247,
+     "ワイド": 70,
+     "中央": 73
+    },
+    "cand_side_left_pct": 0.3,
+    "nearest_opp_median_m": 2.89,
+    "nearest_opp_ge3_pct": 48.2,
+    "lane_clear_pct": 61.5
+   },
+   "available_and_chosen": {
+    "n": 33,
+    "dist_median_m": 15.81,
+    "fwd_median_m": 13.93,
+    "cand_lx_median_m": -13.31,
+    "nearest_opp_median_m": 5.72,
+    "receivers": {
+     "Yua Sasai": 33
+    },
+    "sender_zone": {
+     "ミドルサード右ワイド": 10,
+     "ミドルサード右ハーフスペース": 9,
+     "自陣サード右ハーフスペース": 6,
+     "自陣サード右ワイド": 5,
+     "ファイナルサード右ワイド": 3
+    }
+   },
+   "available_not_chosen": {
+    "n": 83,
+    "dist_median_m": 17.17,
+    "fwd_median_m": 12.33,
+    "cand_lx_median_m": -15.19,
+    "nearest_opp_median_m": 5.07,
+    "receivers": {
+     "Moe Tomoe": 41,
+     "Daria Sokołowska": 11,
+     "Yurara Hamada": 10,
+     "Patrícia Barreiros": 6,
+     "Aki Kiryu": 6,
+     "Yuna Hazekawa": 2,
+     "Mayu Otake": 2,
+     "Riko Tsutsui": 1,
+     "Momo Nakao": 1,
+     "Uruha Iwasaki": 1,
+     "Sakurako Ohashi": 1,
+     "Emma Viklund": 1
+    },
+    "sender_zone": {
+     "ミドルサード右ワイド": 27,
+     "自陣サード右ワイド": 25,
+     "ファイナルサード右ワイド": 9,
+     "ミドルサード右ハーフスペース": 9,
+     "自陣サード右ハーフスペース": 8,
+     "ファイナルサード右ハーフスペース": 5
+    }
+   }
+  }
+ },
+ "wide_reception": {
+  "viklund_left_wide": {
+   "all": {
+    "label": "Viklund左ワイド受領",
+    "n": 191,
+    "senders": {
+     "Shuka Kitahara": 96,
+     "Yuna Hazekawa": 33,
+     "Mayu Otake": 19,
+     "Patrícia Barreiros": 12,
+     "Yua Sasai": 10,
+     "Nonoka Nagao": 7,
+     "Riko Tsutsui": 6,
+     "Miho Kamogawa": 4,
+     "Yurara Hamada": 2,
+     "Daria Sokołowska": 1,
+     "Moe Tomoe": 1
+    },
+    "end_lane": {
+     "ワイド": 191
+    },
+    "end_third": {
+     "ファイナルサード": 66,
+     "ミドルサード": 115,
+     "自陣サード": 10
+    },
+    "nearest_opp_median_m": 4.94,
+    "nearest_opp_ge5_pct": 48.2,
+    "nearest_opp_le3_pct": 14.1,
+    "nearest_mate_median_m": 12.28,
+    "nearest_mate_excl_sender_median_m": 14.01,
+    "next_action": {
+     "後ろ向きパス": 74,
+     "前向きパス": 43,
+     "喪失（受け手の次行動なし）": 27,
+     "クロス": 16,
+     "保持継続（15秒以内に次行動なし）": 16,
+     "横向きパス": 15
+    },
+    "next_back_or_loss_pct": 52.9,
+    "next_forward_or_cross_or_shot_pct": 30.9,
+    "move_ay_max_gain_median_m": 6.16,
+    "move_ay_end_change_median_m": 5.68,
+    "move_lx_end_change_median_m": 0.17,
+    "move_sec_median": 3.5,
+    "move_ay_max_gain_ge5_pct": 56.5,
+    "passed_nearest_opp_pct": 73.8,
+    "passed_nearest_opp_by2_pct": 67.0,
+    "shot15_n": 11,
+    "shot15_pct": 5.8,
+    "xg15_sum": 2.654,
+    "xg15_per": 0.0139,
+    "loss15_pct": 52.4,
+    "cross_next_n": 16,
+    "cross_next": {
+     "label": "Viklund左ワイド受領 次行動クロス",
+     "n": 16,
+     "nearest_opp_median_m": 3.53,
+     "clean_gt3_n": 11,
+     "clean_gt3_pct": 68.8,
+     "clean_gt5_n": 2,
+     "clean_gt5_pct": 12.5,
+     "nearest_opp_le2_pct": 18.8,
+     "height": {
+      "ハイボール": 8,
+      "ミドルボール": 5,
+      "ローボール": 3
+     },
+     "completed_n": 1,
+     "completed_pct": 6.2,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3.0,
+     "box_mates_ge3_pct": 62.5,
+     "xg20_sum": 0.68,
+     "xg20_per": 0.0425,
+     "xg15_sum": 0.68,
+     "zone": {
+      "ファイナルサード左ワイド": 14,
+      "ファイナルサード左ハーフスペース": 2
+     }
+    }
+   },
+   "open_ge5": {
+    "label": "Viklund左ワイド受領 オープン(最寄り相手5m以上)",
+    "n": 92,
+    "senders": {
+     "Shuka Kitahara": 36,
+     "Yuna Hazekawa": 18,
+     "Mayu Otake": 10,
+     "Yua Sasai": 9,
+     "Patrícia Barreiros": 8,
+     "Riko Tsutsui": 3,
+     "Nonoka Nagao": 3,
+     "Yurara Hamada": 2,
+     "Daria Sokołowska": 1,
+     "Moe Tomoe": 1,
+     "Miho Kamogawa": 1
+    },
+    "end_lane": {
+     "ワイド": 92
+    },
+    "end_third": {
+     "ミドルサード": 65,
+     "ファイナルサード": 21,
+     "自陣サード": 6
+    },
+    "nearest_opp_median_m": 7.02,
+    "nearest_opp_ge5_pct": 100.0,
+    "nearest_opp_le3_pct": 0.0,
+    "nearest_mate_median_m": 12.5,
+    "nearest_mate_excl_sender_median_m": 14.37,
+    "next_action": {
+     "前向きパス": 29,
+     "後ろ向きパス": 27,
+     "喪失（受け手の次行動なし）": 12,
+     "横向きパス": 10,
+     "クロス": 8,
+     "保持継続（15秒以内に次行動なし）": 6
+    },
+    "next_back_or_loss_pct": 42.4,
+    "next_forward_or_cross_or_shot_pct": 40.2,
+    "move_ay_max_gain_median_m": 7.79,
+    "move_ay_end_change_median_m": 7.2,
+    "move_lx_end_change_median_m": 0.09,
+    "move_sec_median": 3.62,
+    "move_ay_max_gain_ge5_pct": 63.0,
+    "passed_nearest_opp_pct": 79.3,
+    "passed_nearest_opp_by2_pct": 76.1,
+    "shot15_n": 7,
+    "shot15_pct": 7.6,
+    "xg15_sum": 1.668,
+    "xg15_per": 0.0181,
+    "loss15_pct": 50.0,
+    "cross_next_n": 8,
+    "cross_next": {
+     "label": "Viklund左ワイド受領 オープン(最寄り相手5m以上) 次行動クロス",
+     "n": 8,
+     "nearest_opp_median_m": 3.98,
+     "clean_gt3_n": 7,
+     "clean_gt3_pct": 87.5,
+     "clean_gt5_n": 1,
+     "clean_gt5_pct": 12.5,
+     "nearest_opp_le2_pct": 12.5,
+     "height": {
+      "ハイボール": 4,
+      "ミドルボール": 3,
+      "ローボール": 1
+     },
+     "completed_n": 1,
+     "completed_pct": 12.5,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3.5,
+     "box_mates_ge3_pct": 62.5,
+     "xg20_sum": 0.68,
+     "xg20_per": 0.085,
+     "xg15_sum": 0.68,
+     "zone": {
+      "ファイナルサード左ワイド": 6,
+      "ファイナルサード左ハーフスペース": 2
+     }
+    }
+   },
+   "mid_3to5": {
+    "label": "Viklund左ワイド受領 最寄り相手3〜5m",
+    "n": 72,
+    "senders": {
+     "Shuka Kitahara": 47,
+     "Yuna Hazekawa": 7,
+     "Mayu Otake": 7,
+     "Riko Tsutsui": 3,
+     "Nonoka Nagao": 3,
+     "Miho Kamogawa": 2,
+     "Patrícia Barreiros": 2,
+     "Yua Sasai": 1
+    },
+    "end_lane": {
+     "ワイド": 72
+    },
+    "end_third": {
+     "ファイナルサード": 29,
+     "ミドルサード": 41,
+     "自陣サード": 2
+    },
+    "nearest_opp_median_m": 3.87,
+    "nearest_opp_ge5_pct": 0.0,
+    "nearest_opp_le3_pct": 0.0,
+    "nearest_mate_median_m": 12.33,
+    "nearest_mate_excl_sender_median_m": 13.75,
+    "next_action": {
+     "後ろ向きパス": 38,
+     "前向きパス": 12,
+     "喪失（受け手の次行動なし）": 8,
+     "保持継続（15秒以内に次行動なし）": 6,
+     "クロス": 5,
+     "横向きパス": 3
+    },
+    "next_back_or_loss_pct": 63.9,
+    "next_forward_or_cross_or_shot_pct": 23.6,
+    "move_ay_max_gain_median_m": 5.23,
+    "move_ay_end_change_median_m": 4.86,
+    "move_lx_end_change_median_m": 0.47,
+    "move_sec_median": 3.0,
+    "move_ay_max_gain_ge5_pct": 51.4,
+    "passed_nearest_opp_pct": 65.3,
+    "passed_nearest_opp_by2_pct": 58.3,
+    "shot15_n": 4,
+    "shot15_pct": 5.6,
+    "xg15_sum": 0.985,
+    "xg15_per": 0.0137,
+    "loss15_pct": 51.4,
+    "cross_next_n": 5,
+    "cross_next": {
+     "label": "Viklund左ワイド受領 最寄り相手3〜5m 次行動クロス",
+     "n": 5,
+     "nearest_opp_median_m": 2.62,
+     "clean_gt3_n": 2,
+     "clean_gt3_pct": 40.0,
+     "clean_gt5_n": 0,
+     "clean_gt5_pct": 0.0,
+     "nearest_opp_le2_pct": 40.0,
+     "height": {
+      "ハイボール": 2,
+      "ミドルボール": 1,
+      "ローボール": 2
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 60.0,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 5
+     }
+    }
+   },
+   "close_le3": {
+    "label": "Viklund左ワイド受領 最寄り相手3m以内",
+    "n": 27,
+    "senders": {
+     "Shuka Kitahara": 13,
+     "Yuna Hazekawa": 8,
+     "Patrícia Barreiros": 2,
+     "Mayu Otake": 2,
+     "Nonoka Nagao": 1,
+     "Miho Kamogawa": 1
+    },
+    "end_lane": {
+     "ワイド": 27
+    },
+    "end_third": {
+     "ミドルサード": 9,
+     "ファイナルサード": 16,
+     "自陣サード": 2
+    },
+    "nearest_opp_median_m": 2.12,
+    "nearest_opp_ge5_pct": 0.0,
+    "nearest_opp_le3_pct": 100.0,
+    "nearest_mate_median_m": 9.87,
+    "nearest_mate_excl_sender_median_m": 13.57,
+    "next_action": {
+     "後ろ向きパス": 9,
+     "喪失（受け手の次行動なし）": 7,
+     "保持継続（15秒以内に次行動なし）": 4,
+     "クロス": 3,
+     "横向きパス": 2,
+     "前向きパス": 2
+    },
+    "next_back_or_loss_pct": 59.3,
+    "next_forward_or_cross_or_shot_pct": 18.5,
+    "move_ay_max_gain_median_m": 3.92,
+    "move_ay_end_change_median_m": 3.21,
+    "move_lx_end_change_median_m": -0.06,
+    "move_sec_median": 2.75,
+    "move_ay_max_gain_ge5_pct": 48.1,
+    "passed_nearest_opp_pct": 77.8,
+    "passed_nearest_opp_by2_pct": 59.3,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_pct": 63.0,
+    "cross_next_n": 3,
+    "cross_next": {
+     "label": "Viklund左ワイド受領 最寄り相手3m以内 次行動クロス",
+     "n": 3,
+     "nearest_opp_median_m": 3.03,
+     "clean_gt3_n": 2,
+     "clean_gt3_pct": 66.7,
+     "clean_gt5_n": 1,
+     "clean_gt5_pct": 33.3,
+     "nearest_opp_le2_pct": 0.0,
+     "height": {
+      "ミドルボール": 1,
+      "ハイボール": 2
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 66.7,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 3
+     }
+    }
+   },
+   "final_third": {
+    "label": "Viklund左ワイド受領 ファイナルサード受領",
+    "n": 66,
+    "senders": {
+     "Shuka Kitahara": 41,
+     "Yuna Hazekawa": 10,
+     "Mayu Otake": 4,
+     "Patrícia Barreiros": 3,
+     "Yurara Hamada": 2,
+     "Nonoka Nagao": 2,
+     "Yua Sasai": 1,
+     "Daria Sokołowska": 1,
+     "Moe Tomoe": 1,
+     "Miho Kamogawa": 1
+    },
+    "end_lane": {
+     "ワイド": 66
+    },
+    "end_third": {
+     "ファイナルサード": 66
+    },
+    "nearest_opp_median_m": 4.25,
+    "nearest_opp_ge5_pct": 31.8,
+    "nearest_opp_le3_pct": 24.2,
+    "nearest_mate_median_m": 12.21,
+    "nearest_mate_excl_sender_median_m": 14.52,
+    "next_action": {
+     "後ろ向きパス": 24,
+     "喪失（受け手の次行動なし）": 13,
+     "前向きパス": 10,
+     "クロス": 10,
+     "保持継続（15秒以内に次行動なし）": 6,
+     "横向きパス": 3
+    },
+    "next_back_or_loss_pct": 56.1,
+    "next_forward_or_cross_or_shot_pct": 30.3,
+    "move_ay_max_gain_median_m": 6.15,
+    "move_ay_end_change_median_m": 5.69,
+    "move_lx_end_change_median_m": 0.8,
+    "move_sec_median": 2.88,
+    "move_ay_max_gain_ge5_pct": 62.1,
+    "passed_nearest_opp_pct": 84.8,
+    "passed_nearest_opp_by2_pct": 74.2,
+    "shot15_n": 7,
+    "shot15_pct": 10.6,
+    "xg15_sum": 1.922,
+    "xg15_per": 0.0291,
+    "loss15_pct": 65.2,
+    "cross_next_n": 10,
+    "cross_next": {
+     "label": "Viklund左ワイド受領 ファイナルサード受領 次行動クロス",
+     "n": 10,
+     "nearest_opp_median_m": 3.03,
+     "clean_gt3_n": 6,
+     "clean_gt3_pct": 60.0,
+     "clean_gt5_n": 0,
+     "clean_gt5_pct": 0.0,
+     "nearest_opp_le2_pct": 20.0,
+     "height": {
+      "ハイボール": 5,
+      "ミドルボール": 3,
+      "ローボール": 2
+     },
+     "completed_n": 1,
+     "completed_pct": 10.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3.0,
+     "box_mates_ge3_pct": 60.0,
+     "xg20_sum": 0.68,
+     "xg20_per": 0.068,
+     "xg15_sum": 0.68,
+     "zone": {
+      "ファイナルサード左ワイド": 9,
+      "ファイナルサード左ハーフスペース": 1
+     }
+    }
+   },
+   "middle_third": {
+    "label": "Viklund左ワイド受領 ミドルサード受領",
+    "n": 115,
+    "senders": {
+     "Shuka Kitahara": 50,
+     "Yuna Hazekawa": 23,
+     "Mayu Otake": 14,
+     "Yua Sasai": 9,
+     "Patrícia Barreiros": 7,
+     "Riko Tsutsui": 5,
+     "Nonoka Nagao": 4,
+     "Miho Kamogawa": 3
+    },
+    "end_lane": {
+     "ワイド": 115
+    },
+    "end_third": {
+     "ミドルサード": 115
+    },
+    "nearest_opp_median_m": 5.42,
+    "nearest_opp_ge5_pct": 56.5,
+    "nearest_opp_le3_pct": 7.8,
+    "nearest_mate_median_m": 12.29,
+    "nearest_mate_excl_sender_median_m": 13.6,
+    "next_action": {
+     "後ろ向きパス": 48,
+     "前向きパス": 27,
+     "喪失（受け手の次行動なし）": 14,
+     "横向きパス": 12,
+     "保持継続（15秒以内に次行動なし）": 8,
+     "クロス": 6
+    },
+    "next_back_or_loss_pct": 53.9,
+    "next_forward_or_cross_or_shot_pct": 28.7,
+    "move_ay_max_gain_median_m": 5.99,
+    "move_ay_end_change_median_m": 5.09,
+    "move_lx_end_change_median_m": 0.09,
+    "move_sec_median": 3.5,
+    "move_ay_max_gain_ge5_pct": 53.0,
+    "passed_nearest_opp_pct": 68.7,
+    "passed_nearest_opp_by2_pct": 65.2,
+    "shot15_n": 4,
+    "shot15_pct": 3.5,
+    "xg15_sum": 0.732,
+    "xg15_per": 0.0064,
+    "loss15_pct": 46.1,
+    "cross_next_n": 6,
+    "cross_next": {
+     "label": "Viklund左ワイド受領 ミドルサード受領 次行動クロス",
+     "n": 6,
+     "nearest_opp_median_m": 4.09,
+     "clean_gt3_n": 5,
+     "clean_gt3_pct": 83.3,
+     "clean_gt5_n": 2,
+     "clean_gt5_pct": 33.3,
+     "nearest_opp_le2_pct": 16.7,
+     "height": {
+      "ハイボール": 3,
+      "ミドルボール": 2,
+      "ローボール": 1
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3.0,
+     "box_mates_ge3_pct": 66.7,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 5,
+      "ファイナルサード左ハーフスペース": 1
+     }
+    }
+   }
+  },
+  "viklund_left_wide_from_kitahara": {
+   "all": {
+    "label": "Viklund左ワイド受領(Kitaharaから)",
+    "n": 96,
+    "senders": {
+     "Shuka Kitahara": 96
+    },
+    "end_lane": {
+     "ワイド": 96
+    },
+    "end_third": {
+     "ファイナルサード": 41,
+     "ミドルサード": 50,
+     "自陣サード": 5
+    },
+    "nearest_opp_median_m": 4.54,
+    "nearest_opp_ge5_pct": 37.5,
+    "nearest_opp_le3_pct": 13.5,
+    "nearest_mate_median_m": 12.51,
+    "nearest_mate_excl_sender_median_m": 14.48,
+    "next_action": {
+     "後ろ向きパス": 43,
+     "前向きパス": 17,
+     "保持継続（15秒以内に次行動なし）": 12,
+     "喪失（受け手の次行動なし）": 11,
+     "クロス": 8,
+     "横向きパス": 5
+    },
+    "next_back_or_loss_pct": 56.2,
+    "next_forward_or_cross_or_shot_pct": 26.0,
+    "move_ay_max_gain_median_m": 6.5,
+    "move_ay_end_change_median_m": 6.26,
+    "move_lx_end_change_median_m": 0.37,
+    "move_sec_median": 3.62,
+    "move_ay_max_gain_ge5_pct": 60.4,
+    "passed_nearest_opp_pct": 76.0,
+    "passed_nearest_opp_by2_pct": 70.8,
+    "shot15_n": 4,
+    "shot15_pct": 4.2,
+    "xg15_sum": 1.01,
+    "xg15_per": 0.0105,
+    "loss15_pct": 51.0,
+    "cross_next_n": 8,
+    "cross_next": {
+     "label": "Viklund左ワイド受領(Kitaharaから) 次行動クロス",
+     "n": 8,
+     "nearest_opp_median_m": 2.69,
+     "clean_gt3_n": 4,
+     "clean_gt3_pct": 50.0,
+     "clean_gt5_n": 1,
+     "clean_gt5_pct": 12.5,
+     "nearest_opp_le2_pct": 37.5,
+     "height": {
+      "ミドルボール": 3,
+      "ハイボール": 4,
+      "ローボール": 1
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3.0,
+     "box_mates_ge3_pct": 62.5,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 7,
+      "ファイナルサード左ハーフスペース": 1
+     }
+    }
+   },
+   "open_ge5": {
+    "label": "Viklund左ワイド受領(Kitaharaから) オープン(最寄り相手5m以上)",
+    "n": 36,
+    "senders": {
+     "Shuka Kitahara": 36
+    },
+    "end_lane": {
+     "ワイド": 36
+    },
+    "end_third": {
+     "ファイナルサード": 11,
+     "ミドルサード": 22,
+     "自陣サード": 3
+    },
+    "nearest_opp_median_m": 5.87,
+    "nearest_opp_ge5_pct": 100.0,
+    "nearest_opp_le3_pct": 0.0,
+    "nearest_mate_median_m": 12.4,
+    "nearest_mate_excl_sender_median_m": 15.69,
+    "next_action": {
+     "後ろ向きパス": 15,
+     "前向きパス": 9,
+     "保持継続（15秒以内に次行動なし）": 5,
+     "喪失（受け手の次行動なし）": 4,
+     "クロス": 2,
+     "横向きパス": 1
+    },
+    "next_back_or_loss_pct": 52.8,
+    "next_forward_or_cross_or_shot_pct": 30.6,
+    "move_ay_max_gain_median_m": 10.29,
+    "move_ay_end_change_median_m": 10.03,
+    "move_lx_end_change_median_m": -0.14,
+    "move_sec_median": 5.12,
+    "move_ay_max_gain_ge5_pct": 69.4,
+    "passed_nearest_opp_pct": 83.3,
+    "passed_nearest_opp_by2_pct": 80.6,
+    "shot15_n": 1,
+    "shot15_pct": 2.8,
+    "xg15_sum": 0.333,
+    "xg15_per": 0.0092,
+    "loss15_pct": 41.7,
+    "cross_next_n": 2,
+    "cross_next": {
+     "label": "Viklund左ワイド受領(Kitaharaから) オープン(最寄り相手5m以上) 次行動クロス",
+     "n": 2,
+     "nearest_opp_median_m": 2.54,
+     "clean_gt3_n": 1,
+     "clean_gt3_pct": 50.0,
+     "clean_gt5_n": 0,
+     "clean_gt5_pct": 0.0,
+     "nearest_opp_le2_pct": 50.0,
+     "height": {
+      "ミドルボール": 1,
+      "ハイボール": 1
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 4.0,
+     "box_mates_ge3_pct": 100.0,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ハーフスペース": 1,
+      "ファイナルサード左ワイド": 1
+     }
+    }
+   },
+   "mid_3to5": {
+    "label": "Viklund左ワイド受領(Kitaharaから) 最寄り相手3〜5m",
+    "n": 47,
+    "senders": {
+     "Shuka Kitahara": 47
+    },
+    "end_lane": {
+     "ワイド": 47
+    },
+    "end_third": {
+     "ファイナルサード": 21,
+     "ミドルサード": 25,
+     "自陣サード": 1
+    },
+    "nearest_opp_median_m": 3.86,
+    "nearest_opp_ge5_pct": 0.0,
+    "nearest_opp_le3_pct": 0.0,
+    "nearest_mate_median_m": 12.47,
+    "nearest_mate_excl_sender_median_m": 14.5,
+    "next_action": {
+     "後ろ向きパス": 25,
+     "前向きパス": 7,
+     "保持継続（15秒以内に次行動なし）": 5,
+     "喪失（受け手の次行動なし）": 4,
+     "横向きパス": 3,
+     "クロス": 3
+    },
+    "next_back_or_loss_pct": 61.7,
+    "next_forward_or_cross_or_shot_pct": 21.3,
+    "move_ay_max_gain_median_m": 5.56,
+    "move_ay_end_change_median_m": 4.84,
+    "move_lx_end_change_median_m": 0.38,
+    "move_sec_median": 2.75,
+    "move_ay_max_gain_ge5_pct": 53.2,
+    "passed_nearest_opp_pct": 66.0,
+    "passed_nearest_opp_by2_pct": 61.7,
+    "shot15_n": 3,
+    "shot15_pct": 6.4,
+    "xg15_sum": 0.677,
+    "xg15_per": 0.0144,
+    "loss15_pct": 51.1,
+    "cross_next_n": 3,
+    "cross_next": {
+     "label": "Viklund左ワイド受領(Kitaharaから) 最寄り相手3〜5m 次行動クロス",
+     "n": 3,
+     "nearest_opp_median_m": 1.83,
+     "clean_gt3_n": 1,
+     "clean_gt3_pct": 33.3,
+     "clean_gt5_n": 0,
+     "clean_gt5_pct": 0.0,
+     "nearest_opp_le2_pct": 66.7,
+     "height": {
+      "ミドルボール": 1,
+      "ローボール": 1,
+      "ハイボール": 1
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 0,
+     "box_mates_ge3_pct": 33.3,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 3
+     }
+    }
+   },
+   "close_le3": {
+    "label": "Viklund左ワイド受領(Kitaharaから) 最寄り相手3m以内",
+    "n": 13,
+    "senders": {
+     "Shuka Kitahara": 13
+    },
+    "end_lane": {
+     "ワイド": 13
+    },
+    "end_third": {
+     "ファイナルサード": 9,
+     "ミドルサード": 3,
+     "自陣サード": 1
+    },
+    "nearest_opp_median_m": 2.27,
+    "nearest_opp_ge5_pct": 0.0,
+    "nearest_opp_le3_pct": 100.0,
+    "nearest_mate_median_m": 13.44,
+    "nearest_mate_excl_sender_median_m": 14.08,
+    "next_action": {
+     "喪失（受け手の次行動なし）": 3,
+     "クロス": 3,
+     "後ろ向きパス": 3,
+     "保持継続（15秒以内に次行動なし）": 2,
+     "横向きパス": 1,
+     "前向きパス": 1
+    },
+    "next_back_or_loss_pct": 46.2,
+    "next_forward_or_cross_or_shot_pct": 30.8,
+    "move_ay_max_gain_median_m": 6.4,
+    "move_ay_end_change_median_m": 5.97,
+    "move_lx_end_change_median_m": 1.23,
+    "move_sec_median": 2.75,
+    "move_ay_max_gain_ge5_pct": 61.5,
+    "passed_nearest_opp_pct": 92.3,
+    "passed_nearest_opp_by2_pct": 76.9,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_pct": 76.9,
+    "cross_next_n": 3,
+    "cross_next": {
+     "label": "Viklund左ワイド受領(Kitaharaから) 最寄り相手3m以内 次行動クロス",
+     "n": 3,
+     "nearest_opp_median_m": 3.03,
+     "clean_gt3_n": 2,
+     "clean_gt3_pct": 66.7,
+     "clean_gt5_n": 1,
+     "clean_gt5_pct": 33.3,
+     "nearest_opp_le2_pct": 0.0,
+     "height": {
+      "ミドルボール": 1,
+      "ハイボール": 2
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 66.7,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 3
+     }
+    }
+   },
+   "final_third": {
+    "label": "Viklund左ワイド受領(Kitaharaから) ファイナルサード受領",
+    "n": 41,
+    "senders": {
+     "Shuka Kitahara": 41
+    },
+    "end_lane": {
+     "ワイド": 41
+    },
+    "end_third": {
+     "ファイナルサード": 41
+    },
+    "nearest_opp_median_m": 4.48,
+    "nearest_opp_ge5_pct": 26.8,
+    "nearest_opp_le3_pct": 22.0,
+    "nearest_mate_median_m": 12.18,
+    "nearest_mate_excl_sender_median_m": 14.89,
+    "next_action": {
+     "後ろ向きパス": 15,
+     "前向きパス": 7,
+     "喪失（受け手の次行動なし）": 7,
+     "クロス": 6,
+     "保持継続（15秒以内に次行動なし）": 5,
+     "横向きパス": 1
+    },
+    "next_back_or_loss_pct": 53.7,
+    "next_forward_or_cross_or_shot_pct": 31.7,
+    "move_ay_max_gain_median_m": 6.4,
+    "move_ay_end_change_median_m": 6.22,
+    "move_lx_end_change_median_m": 1.26,
+    "move_sec_median": 3.0,
+    "move_ay_max_gain_ge5_pct": 68.3,
+    "passed_nearest_opp_pct": 87.8,
+    "passed_nearest_opp_by2_pct": 80.5,
+    "shot15_n": 3,
+    "shot15_pct": 7.3,
+    "xg15_sum": 0.693,
+    "xg15_per": 0.0169,
+    "loss15_pct": 68.3,
+    "cross_next_n": 6,
+    "cross_next": {
+     "label": "Viklund左ワイド受領(Kitaharaから) ファイナルサード受領 次行動クロス",
+     "n": 6,
+     "nearest_opp_median_m": 2.69,
+     "clean_gt3_n": 3,
+     "clean_gt3_pct": 50.0,
+     "clean_gt5_n": 0,
+     "clean_gt5_pct": 0.0,
+     "nearest_opp_le2_pct": 33.3,
+     "height": {
+      "ミドルボール": 2,
+      "ハイボール": 3,
+      "ローボール": 1
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 2.0,
+     "box_mates_ge3_pct": 50.0,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 6
+     }
+    }
+   },
+   "middle_third": {
+    "label": "Viklund左ワイド受領(Kitaharaから) ミドルサード受領",
+    "n": 50,
+    "senders": {
+     "Shuka Kitahara": 50
+    },
+    "end_lane": {
+     "ワイド": 50
+    },
+    "end_third": {
+     "ミドルサード": 50
+    },
+    "nearest_opp_median_m": 4.74,
+    "nearest_opp_ge5_pct": 44.0,
+    "nearest_opp_le3_pct": 6.0,
+    "nearest_mate_median_m": 13.06,
+    "nearest_mate_excl_sender_median_m": 14.47,
+    "next_action": {
+     "後ろ向きパス": 26,
+     "前向きパス": 8,
+     "保持継続（15秒以内に次行動なし）": 6,
+     "横向きパス": 4,
+     "喪失（受け手の次行動なし）": 4,
+     "クロス": 2
+    },
+    "next_back_or_loss_pct": 60.0,
+    "next_forward_or_cross_or_shot_pct": 20.0,
+    "move_ay_max_gain_median_m": 8.83,
+    "move_ay_end_change_median_m": 8.45,
+    "move_lx_end_change_median_m": 0.14,
+    "move_sec_median": 4.0,
+    "move_ay_max_gain_ge5_pct": 54.0,
+    "passed_nearest_opp_pct": 66.0,
+    "passed_nearest_opp_by2_pct": 64.0,
+    "shot15_n": 1,
+    "shot15_pct": 2.0,
+    "xg15_sum": 0.317,
+    "xg15_per": 0.0063,
+    "loss15_pct": 38.0,
+    "cross_next_n": 2,
+    "cross_next": {
+     "label": "Viklund左ワイド受領(Kitaharaから) ミドルサード受領 次行動クロス",
+     "n": 2,
+     "nearest_opp_median_m": 4.22,
+     "clean_gt3_n": 1,
+     "clean_gt3_pct": 50.0,
+     "clean_gt5_n": 1,
+     "clean_gt5_pct": 50.0,
+     "nearest_opp_le2_pct": 50.0,
+     "height": {
+      "ミドルボール": 1,
+      "ハイボール": 1
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3.5,
+     "box_mates_ge3_pct": 100.0,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ハーフスペース": 1,
+      "ファイナルサード左ワイド": 1
+     }
+    }
+   }
+  },
+  "viklund_left_wide_from_others": {
+   "label": "Viklund左ワイド受領(他者から)",
+   "n": 95,
+   "senders": {
+    "Yuna Hazekawa": 33,
+    "Mayu Otake": 19,
+    "Patrícia Barreiros": 12,
+    "Yua Sasai": 10,
+    "Nonoka Nagao": 7,
+    "Riko Tsutsui": 6,
+    "Miho Kamogawa": 4,
+    "Yurara Hamada": 2,
+    "Daria Sokołowska": 1,
+    "Moe Tomoe": 1
+   },
+   "end_lane": {
+    "ワイド": 95
+   },
+   "end_third": {
+    "ミドルサード": 65,
+    "ファイナルサード": 25,
+    "自陣サード": 5
+   },
+   "nearest_opp_median_m": 5.88,
+   "nearest_opp_ge5_pct": 58.9,
+   "nearest_opp_le3_pct": 14.7,
+   "nearest_mate_median_m": 12.14,
+   "nearest_mate_excl_sender_median_m": 13.41,
+   "next_action": {
+    "後ろ向きパス": 31,
+    "前向きパス": 26,
+    "喪失（受け手の次行動なし）": 16,
+    "横向きパス": 10,
+    "クロス": 8,
+    "保持継続（15秒以内に次行動なし）": 4
+   },
+   "next_back_or_loss_pct": 49.5,
+   "next_forward_or_cross_or_shot_pct": 35.8,
+   "move_ay_max_gain_median_m": 5.45,
+   "move_ay_end_change_median_m": 5.09,
+   "move_lx_end_change_median_m": 0.09,
+   "move_sec_median": 3.25,
+   "move_ay_max_gain_ge5_pct": 52.6,
+   "passed_nearest_opp_pct": 71.6,
+   "passed_nearest_opp_by2_pct": 63.2,
+   "shot15_n": 7,
+   "shot15_pct": 7.4,
+   "xg15_sum": 1.644,
+   "xg15_per": 0.0173,
+   "loss15_pct": 53.7,
+   "cross_next_n": 8,
+   "cross_next": {
+    "label": "Viklund左ワイド受領(他者から) 次行動クロス",
+    "n": 8,
+    "nearest_opp_median_m": 3.98,
+    "clean_gt3_n": 7,
+    "clean_gt3_pct": 87.5,
+    "clean_gt5_n": 1,
+    "clean_gt5_pct": 12.5,
+    "nearest_opp_le2_pct": 0.0,
+    "height": {
+     "ハイボール": 4,
+     "ミドルボール": 2,
+     "ローボール": 2
+    },
+    "completed_n": 1,
+    "completed_pct": 12.5,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 3.0,
+    "box_mates_ge3_pct": 62.5,
+    "xg20_sum": 0.68,
+    "xg20_per": 0.085,
+    "xg15_sum": 0.68,
+    "zone": {
+     "ファイナルサード左ワイド": 7,
+     "ファイナルサード左ハーフスペース": 1
+    }
+   }
+  },
+  "viklund_not_left_wide": {
+   "label": "Viklund左ワイド以外受領",
+   "n": 136,
+   "senders": {
+    "Yuna Hazekawa": 50,
+    "Shuka Kitahara": 17,
+    "Mayu Otake": 15,
+    "Yua Sasai": 14,
+    "Patrícia Barreiros": 7,
+    "Riko Tsutsui": 5,
+    "Miho Kamogawa": 5,
+    "Momo Nakao": 5,
+    "Namie Shimabukuro": 4,
+    "Yurara Hamada": 3,
+    "Daria Sokołowska": 3,
+    "Moe Tomoe": 3,
+    "Nonoka Nagao": 2,
+    "Sakurako Ohashi": 1,
+    "未同定": 1,
+    "Aki Kiryu": 1
+   },
+   "end_lane": {
+    "ハーフスペース": 102,
+    "中央": 25,
+    "ワイド": 9
+   },
+   "end_third": {
+    "ミドルサード": 56,
+    "ファイナルサード": 73,
+    "自陣サード": 7
+   },
+   "nearest_opp_median_m": 4.19,
+   "nearest_opp_ge5_pct": 32.4,
+   "nearest_opp_le3_pct": 24.3,
+   "nearest_mate_median_m": 9.84,
+   "nearest_mate_excl_sender_median_m": 10.88,
+   "next_action": {
+    "前向きパス": 38,
+    "後ろ向きパス": 35,
+    "喪失（受け手の次行動なし）": 32,
+    "横向きパス": 13,
+    "保持継続（15秒以内に次行動なし）": 11,
+    "クロス": 4,
+    "シュート": 3
+   },
+   "next_back_or_loss_pct": 49.3,
+   "next_forward_or_cross_or_shot_pct": 33.1,
+   "move_ay_max_gain_median_m": 2.89,
+   "move_ay_end_change_median_m": 2.59,
+   "move_lx_end_change_median_m": -0.29,
+   "move_sec_median": 2.0,
+   "move_ay_max_gain_ge5_pct": 35.3,
+   "passed_nearest_opp_pct": 59.6,
+   "passed_nearest_opp_by2_pct": 49.3,
+   "shot15_n": 16,
+   "shot15_pct": 11.8,
+   "xg15_sum": 2.373,
+   "xg15_per": 0.0174,
+   "loss15_pct": 62.5,
+   "cross_next_n": 4,
+   "cross_next": {
+    "label": "Viklund左ワイド以外受領 次行動クロス",
+    "n": 4,
+    "nearest_opp_median_m": 5.34,
+    "clean_gt3_n": 3,
+    "clean_gt3_pct": 75.0,
+    "clean_gt5_n": 2,
+    "clean_gt5_pct": 50.0,
+    "nearest_opp_le2_pct": 25.0,
+    "height": {
+     "ローボール": 3,
+     "ハイボール": 1
+    },
+    "completed_n": 1,
+    "completed_pct": 25.0,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 3.0,
+    "box_mates_ge3_pct": 50.0,
+    "xg20_sum": 0.0,
+    "xg20_per": 0.0,
+    "xg15_sum": 0.081,
+    "zone": {
+     "ファイナルサード左ハーフスペース": 2,
+     "ファイナルサード左ワイド": 1,
+     "ファイナルサード右ハーフスペース": 1
+    }
+   }
+  },
+  "viklund_all_receipts": {
+   "label": "Viklund全受領",
+   "n": 327,
+   "senders": {
+    "Shuka Kitahara": 113,
+    "Yuna Hazekawa": 83,
+    "Mayu Otake": 34,
+    "Yua Sasai": 24,
+    "Patrícia Barreiros": 19,
+    "Riko Tsutsui": 11,
+    "Miho Kamogawa": 9,
+    "Nonoka Nagao": 9,
+    "Yurara Hamada": 5,
+    "Momo Nakao": 5,
+    "Namie Shimabukuro": 4,
+    "Daria Sokołowska": 4,
+    "Moe Tomoe": 4,
+    "Sakurako Ohashi": 1,
+    "未同定": 1,
+    "Aki Kiryu": 1
+   },
+   "end_lane": {
+    "ワイド": 200,
+    "ハーフスペース": 102,
+    "中央": 25
+   },
+   "end_third": {
+    "ファイナルサード": 139,
+    "ミドルサード": 171,
+    "自陣サード": 17
+   },
+   "nearest_opp_median_m": 4.58,
+   "nearest_opp_ge5_pct": 41.6,
+   "nearest_opp_le3_pct": 18.3,
+   "nearest_mate_median_m": 11.26,
+   "nearest_mate_excl_sender_median_m": 12.94,
+   "next_action": {
+    "後ろ向きパス": 109,
+    "前向きパス": 81,
+    "喪失（受け手の次行動なし）": 59,
+    "横向きパス": 28,
+    "保持継続（15秒以内に次行動なし）": 27,
+    "クロス": 20,
+    "シュート": 3
+   },
+   "next_back_or_loss_pct": 51.4,
+   "next_forward_or_cross_or_shot_pct": 31.8,
+   "move_ay_max_gain_median_m": 4.69,
+   "move_ay_end_change_median_m": 4.37,
+   "move_lx_end_change_median_m": 0.09,
+   "move_sec_median": 2.5,
+   "move_ay_max_gain_ge5_pct": 47.7,
+   "passed_nearest_opp_pct": 67.9,
+   "passed_nearest_opp_by2_pct": 59.6,
+   "shot15_n": 27,
+   "shot15_pct": 8.3,
+   "xg15_sum": 5.026,
+   "xg15_per": 0.0154,
+   "loss15_pct": 56.6,
+   "cross_next_n": 20,
+   "cross_next": {
+    "label": "Viklund全受領 次行動クロス",
+    "n": 20,
+    "nearest_opp_median_m": 3.97,
+    "clean_gt3_n": 14,
+    "clean_gt3_pct": 70.0,
+    "clean_gt5_n": 4,
+    "clean_gt5_pct": 20.0,
+    "nearest_opp_le2_pct": 20.0,
+    "height": {
+     "ハイボール": 9,
+     "ローボール": 6,
+     "ミドルボール": 5
+    },
+    "completed_n": 2,
+    "completed_pct": 10.0,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 3.0,
+    "box_mates_ge3_pct": 60.0,
+    "xg20_sum": 0.68,
+    "xg20_per": 0.034,
+    "xg15_sum": 0.761,
+    "zone": {
+     "ファイナルサード左ワイド": 15,
+     "ファイナルサード左ハーフスペース": 4,
+     "ファイナルサード右ハーフスペース": 1
+    }
+   }
+  },
+  "tomoe_right_wide": {
+   "all": {
+    "label": "Tomoe右ワイド受領",
+    "n": 331,
+    "senders": {
+     "Namie Shimabukuro": 141,
+     "Yua Sasai": 73,
+     "Mayu Otake": 20,
+     "Aki Kiryu": 20,
+     "Patrícia Barreiros": 17,
+     "Daria Sokołowska": 16,
+     "Momo Nakao": 11,
+     "Yuna Hazekawa": 11,
+     "Emma Viklund": 9,
+     "Shuka Kitahara": 6,
+     "Riko Tsutsui": 2,
+     "Uruha Iwasaki": 1,
+     "Miho Kamogawa": 1,
+     "Nonoka Nagao": 1,
+     "Sakurako Ohashi": 1,
+     "Yurara Hamada": 1
+    },
+    "end_lane": {
+     "ワイド": 331
+    },
+    "end_third": {
+     "ミドルサード": 161,
+     "ファイナルサード": 149,
+     "自陣サード": 21
+    },
+    "nearest_opp_median_m": 6.77,
+    "nearest_opp_ge5_pct": 67.4,
+    "nearest_opp_le3_pct": 13.0,
+    "nearest_mate_median_m": 11.55,
+    "nearest_mate_excl_sender_median_m": 13.25,
+    "next_action": {
+     "後ろ向きパス": 104,
+     "前向きパス": 82,
+     "喪失（受け手の次行動なし）": 49,
+     "クロス": 42,
+     "横向きパス": 26,
+     "保持継続（15秒以内に次行動なし）": 26,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 46.2,
+    "next_forward_or_cross_or_shot_pct": 38.1,
+    "move_ay_max_gain_median_m": 5.72,
+    "move_ay_end_change_median_m": 5.06,
+    "move_lx_end_change_median_m": 0.63,
+    "move_sec_median": 3.5,
+    "move_ay_max_gain_ge5_pct": 52.6,
+    "passed_nearest_opp_pct": 76.7,
+    "passed_nearest_opp_by2_pct": 67.4,
+    "shot15_n": 23,
+    "shot15_pct": 6.9,
+    "xg15_sum": 2.238,
+    "xg15_per": 0.0068,
+    "loss15_pct": 57.7,
+    "cross_next_n": 42,
+    "cross_next": {
+     "label": "Tomoe右ワイド受領 次行動クロス",
+     "n": 42,
+     "nearest_opp_median_m": 3.67,
+     "clean_gt3_n": 27,
+     "clean_gt3_pct": 64.3,
+     "clean_gt5_n": 9,
+     "clean_gt5_pct": 21.4,
+     "nearest_opp_le2_pct": 4.8,
+     "height": {
+      "ハイボール": 25,
+      "ミドルボール": 6,
+      "ローボール": 11
+     },
+     "completed_n": 8,
+     "completed_pct": 19.0,
+     "end_in_box_pct": 92.9,
+     "box_mates_median": 4.0,
+     "box_mates_ge3_pct": 78.6,
+     "xg20_sum": 0.731,
+     "xg20_per": 0.0174,
+     "xg15_sum": 1.045,
+     "zone": {
+      "ファイナルサード右ワイド": 34,
+      "ファイナルサード右ハーフスペース": 8
+     }
+    }
+   },
+   "open_ge5": {
+    "label": "Tomoe右ワイド受領 オープン(最寄り相手5m以上)",
+    "n": 223,
+    "senders": {
+     "Namie Shimabukuro": 81,
+     "Yua Sasai": 45,
+     "Mayu Otake": 19,
+     "Daria Sokołowska": 14,
+     "Aki Kiryu": 14,
+     "Patrícia Barreiros": 13,
+     "Yuna Hazekawa": 11,
+     "Emma Viklund": 9,
+     "Momo Nakao": 7,
+     "Shuka Kitahara": 5,
+     "Riko Tsutsui": 2,
+     "Uruha Iwasaki": 1,
+     "Miho Kamogawa": 1,
+     "Sakurako Ohashi": 1
+    },
+    "end_lane": {
+     "ワイド": 223
+    },
+    "end_third": {
+     "ミドルサード": 125,
+     "ファイナルサード": 79,
+     "自陣サード": 19
+    },
+    "nearest_opp_median_m": 8.7,
+    "nearest_opp_ge5_pct": 100.0,
+    "nearest_opp_le3_pct": 0.0,
+    "nearest_mate_median_m": 12.46,
+    "nearest_mate_excl_sender_median_m": 13.57,
+    "next_action": {
+     "後ろ向きパス": 68,
+     "前向きパス": 65,
+     "クロス": 31,
+     "喪失（受け手の次行動なし）": 24,
+     "横向きパス": 18,
+     "保持継続（15秒以内に次行動なし）": 15,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 41.3,
+    "next_forward_or_cross_or_shot_pct": 43.9,
+    "move_ay_max_gain_median_m": 8.08,
+    "move_ay_end_change_median_m": 6.95,
+    "move_lx_end_change_median_m": 0.68,
+    "move_sec_median": 3.75,
+    "move_ay_max_gain_ge5_pct": 58.3,
+    "passed_nearest_opp_pct": 78.9,
+    "passed_nearest_opp_by2_pct": 71.7,
+    "shot15_n": 14,
+    "shot15_pct": 6.3,
+    "xg15_sum": 1.48,
+    "xg15_per": 0.0066,
+    "loss15_pct": 55.2,
+    "cross_next_n": 31,
+    "cross_next": {
+     "label": "Tomoe右ワイド受領 オープン(最寄り相手5m以上) 次行動クロス",
+     "n": 31,
+     "nearest_opp_median_m": 4.01,
+     "clean_gt3_n": 22,
+     "clean_gt3_pct": 71.0,
+     "clean_gt5_n": 8,
+     "clean_gt5_pct": 25.8,
+     "nearest_opp_le2_pct": 3.2,
+     "height": {
+      "ハイボール": 19,
+      "ローボール": 8,
+      "ミドルボール": 4
+     },
+     "completed_n": 4,
+     "completed_pct": 12.9,
+     "end_in_box_pct": 96.8,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 80.6,
+     "xg20_sum": 0.346,
+     "xg20_per": 0.0112,
+     "xg15_sum": 0.365,
+     "zone": {
+      "ファイナルサード右ワイド": 26,
+      "ファイナルサード右ハーフスペース": 5
+     }
+    }
+   },
+   "mid_3to5": {
+    "label": "Tomoe右ワイド受領 最寄り相手3〜5m",
+    "n": 65,
+    "senders": {
+     "Namie Shimabukuro": 36,
+     "Yua Sasai": 18,
+     "Aki Kiryu": 5,
+     "Daria Sokołowska": 2,
+     "Patrícia Barreiros": 2,
+     "Momo Nakao": 1,
+     "Shuka Kitahara": 1
+    },
+    "end_lane": {
+     "ワイド": 65
+    },
+    "end_third": {
+     "ミドルサード": 24,
+     "ファイナルサード": 40,
+     "自陣サード": 1
+    },
+    "nearest_opp_median_m": 4.08,
+    "nearest_opp_ge5_pct": 0.0,
+    "nearest_opp_le3_pct": 0.0,
+    "nearest_mate_median_m": 10.51,
+    "nearest_mate_excl_sender_median_m": 12.91,
+    "next_action": {
+     "後ろ向きパス": 22,
+     "喪失（受け手の次行動なし）": 11,
+     "クロス": 10,
+     "前向きパス": 10,
+     "横向きパス": 7,
+     "保持継続（15秒以内に次行動なし）": 5
+    },
+    "next_back_or_loss_pct": 50.8,
+    "next_forward_or_cross_or_shot_pct": 30.8,
+    "move_ay_max_gain_median_m": 4.71,
+    "move_ay_end_change_median_m": 4.3,
+    "move_lx_end_change_median_m": 0.19,
+    "move_sec_median": 2.75,
+    "move_ay_max_gain_ge5_pct": 46.2,
+    "passed_nearest_opp_pct": 69.2,
+    "passed_nearest_opp_by2_pct": 58.5,
+    "shot15_n": 6,
+    "shot15_pct": 9.2,
+    "xg15_sum": 0.624,
+    "xg15_per": 0.0096,
+    "loss15_pct": 63.1,
+    "cross_next_n": 10,
+    "cross_next": {
+     "label": "Tomoe右ワイド受領 最寄り相手3〜5m 次行動クロス",
+     "n": 10,
+     "nearest_opp_median_m": 2.66,
+     "clean_gt3_n": 4,
+     "clean_gt3_pct": 40.0,
+     "clean_gt5_n": 1,
+     "clean_gt5_pct": 10.0,
+     "nearest_opp_le2_pct": 10.0,
+     "height": {
+      "ミドルボール": 2,
+      "ハイボール": 6,
+      "ローボール": 2
+     },
+     "completed_n": 4,
+     "completed_pct": 40.0,
+     "end_in_box_pct": 80.0,
+     "box_mates_median": 4.0,
+     "box_mates_ge3_pct": 70.0,
+     "xg20_sum": 0.385,
+     "xg20_per": 0.0385,
+     "xg15_sum": 0.68,
+     "zone": {
+      "ファイナルサード右ワイド": 8,
+      "ファイナルサード右ハーフスペース": 2
+     }
+    }
+   },
+   "close_le3": {
+    "label": "Tomoe右ワイド受領 最寄り相手3m以内",
+    "n": 43,
+    "senders": {
+     "Namie Shimabukuro": 24,
+     "Yua Sasai": 10,
+     "Momo Nakao": 3,
+     "Patrícia Barreiros": 2,
+     "Mayu Otake": 1,
+     "Nonoka Nagao": 1,
+     "Yurara Hamada": 1,
+     "Aki Kiryu": 1
+    },
+    "end_lane": {
+     "ワイド": 43
+    },
+    "end_third": {
+     "ファイナルサード": 30,
+     "ミドルサード": 12,
+     "自陣サード": 1
+    },
+    "nearest_opp_median_m": 2.26,
+    "nearest_opp_ge5_pct": 0.0,
+    "nearest_opp_le3_pct": 100.0,
+    "nearest_mate_median_m": 9.23,
+    "nearest_mate_excl_sender_median_m": 10.64,
+    "next_action": {
+     "後ろ向きパス": 14,
+     "喪失（受け手の次行動なし）": 14,
+     "前向きパス": 7,
+     "保持継続（15秒以内に次行動なし）": 6,
+     "横向きパス": 1,
+     "クロス": 1
+    },
+    "next_back_or_loss_pct": 65.1,
+    "next_forward_or_cross_or_shot_pct": 18.6,
+    "move_ay_max_gain_median_m": 1.9,
+    "move_ay_end_change_median_m": 1.62,
+    "move_lx_end_change_median_m": 0.68,
+    "move_sec_median": 2.0,
+    "move_ay_max_gain_ge5_pct": 32.6,
+    "passed_nearest_opp_pct": 76.7,
+    "passed_nearest_opp_by2_pct": 58.1,
+    "shot15_n": 3,
+    "shot15_pct": 7.0,
+    "xg15_sum": 0.134,
+    "xg15_per": 0.0031,
+    "loss15_pct": 62.8,
+    "cross_next_n": 1,
+    "cross_next": {
+     "label": "Tomoe右ワイド受領 最寄り相手3m以内 次行動クロス",
+     "n": 1,
+     "nearest_opp_median_m": 4.66,
+     "clean_gt3_n": 1,
+     "clean_gt3_pct": 100.0,
+     "clean_gt5_n": 0,
+     "clean_gt5_pct": 0.0,
+     "nearest_opp_le2_pct": 0.0,
+     "height": {
+      "ローボール": 1
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 5,
+     "box_mates_ge3_pct": 100.0,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード右ハーフスペース": 1
+     }
+    }
+   },
+   "final_third": {
+    "label": "Tomoe右ワイド受領 ファイナルサード受領",
+    "n": 149,
+    "senders": {
+     "Namie Shimabukuro": 66,
+     "Yua Sasai": 33,
+     "Yuna Hazekawa": 9,
+     "Momo Nakao": 8,
+     "Mayu Otake": 7,
+     "Patrícia Barreiros": 6,
+     "Emma Viklund": 6,
+     "Shuka Kitahara": 4,
+     "Aki Kiryu": 4,
+     "Miho Kamogawa": 1,
+     "Nonoka Nagao": 1,
+     "Riko Tsutsui": 1,
+     "Sakurako Ohashi": 1,
+     "Yurara Hamada": 1,
+     "Daria Sokołowska": 1
+    },
+    "end_lane": {
+     "ワイド": 149
+    },
+    "end_third": {
+     "ファイナルサード": 149
+    },
+    "nearest_opp_median_m": 5.39,
+    "nearest_opp_ge5_pct": 53.0,
+    "nearest_opp_le3_pct": 20.1,
+    "nearest_mate_median_m": 11.2,
+    "nearest_mate_excl_sender_median_m": 13.41,
+    "next_action": {
+     "後ろ向きパス": 42,
+     "クロス": 35,
+     "喪失（受け手の次行動なし）": 26,
+     "前向きパス": 24,
+     "保持継続（15秒以内に次行動なし）": 14,
+     "横向きパス": 7,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 45.6,
+    "next_forward_or_cross_or_shot_pct": 40.3,
+    "move_ay_max_gain_median_m": 4.32,
+    "move_ay_end_change_median_m": 3.56,
+    "move_lx_end_change_median_m": 0.98,
+    "move_sec_median": 3.0,
+    "move_ay_max_gain_ge5_pct": 44.3,
+    "passed_nearest_opp_pct": 75.2,
+    "passed_nearest_opp_by2_pct": 63.8,
+    "shot15_n": 16,
+    "shot15_pct": 10.7,
+    "xg15_sum": 1.704,
+    "xg15_per": 0.0114,
+    "loss15_pct": 66.4,
+    "cross_next_n": 35,
+    "cross_next": {
+     "label": "Tomoe右ワイド受領 ファイナルサード受領 次行動クロス",
+     "n": 35,
+     "nearest_opp_median_m": 3.57,
+     "clean_gt3_n": 23,
+     "clean_gt3_pct": 65.7,
+     "clean_gt5_n": 7,
+     "clean_gt5_pct": 20.0,
+     "nearest_opp_le2_pct": 2.9,
+     "height": {
+      "ミドルボール": 6,
+      "ハイボール": 19,
+      "ローボール": 10
+     },
+     "completed_n": 7,
+     "completed_pct": 20.0,
+     "end_in_box_pct": 94.3,
+     "box_mates_median": 4,
+     "box_mates_ge3_pct": 80.0,
+     "xg20_sum": 0.731,
+     "xg20_per": 0.0209,
+     "xg15_sum": 1.026,
+     "zone": {
+      "ファイナルサード右ワイド": 28,
+      "ファイナルサード右ハーフスペース": 7
+     }
+    }
+   },
+   "middle_third": {
+    "label": "Tomoe右ワイド受領 ミドルサード受領",
+    "n": 161,
+    "senders": {
+     "Namie Shimabukuro": 69,
+     "Yua Sasai": 38,
+     "Aki Kiryu": 15,
+     "Daria Sokołowska": 12,
+     "Mayu Otake": 10,
+     "Patrícia Barreiros": 7,
+     "Emma Viklund": 3,
+     "Momo Nakao": 3,
+     "Yuna Hazekawa": 2,
+     "Uruha Iwasaki": 1,
+     "Riko Tsutsui": 1
+    },
+    "end_lane": {
+     "ワイド": 161
+    },
+    "end_third": {
+     "ミドルサード": 161
+    },
+    "nearest_opp_median_m": 8.34,
+    "nearest_opp_ge5_pct": 77.6,
+    "nearest_opp_le3_pct": 7.5,
+    "nearest_mate_median_m": 11.94,
+    "nearest_mate_excl_sender_median_m": 13.27,
+    "next_action": {
+     "後ろ向きパス": 54,
+     "前向きパス": 50,
+     "喪失（受け手の次行動なし）": 20,
+     "横向きパス": 17,
+     "保持継続（15秒以内に次行動なし）": 12,
+     "クロス": 7,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 46.0,
+    "next_forward_or_cross_or_shot_pct": 36.0,
+    "move_ay_max_gain_median_m": 9.26,
+    "move_ay_end_change_median_m": 9.2,
+    "move_lx_end_change_median_m": 0.4,
+    "move_sec_median": 3.75,
+    "move_ay_max_gain_ge5_pct": 59.0,
+    "passed_nearest_opp_pct": 77.6,
+    "passed_nearest_opp_by2_pct": 69.6,
+    "shot15_n": 7,
+    "shot15_pct": 4.3,
+    "xg15_sum": 0.534,
+    "xg15_per": 0.0033,
+    "loss15_pct": 52.2,
+    "cross_next_n": 7,
+    "cross_next": {
+     "label": "Tomoe右ワイド受領 ミドルサード受領 次行動クロス",
+     "n": 7,
+     "nearest_opp_median_m": 4.01,
+     "clean_gt3_n": 4,
+     "clean_gt3_pct": 57.1,
+     "clean_gt5_n": 2,
+     "clean_gt5_pct": 28.6,
+     "nearest_opp_le2_pct": 14.3,
+     "height": {
+      "ハイボール": 6,
+      "ローボール": 1
+     },
+     "completed_n": 1,
+     "completed_pct": 14.3,
+     "end_in_box_pct": 85.7,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 71.4,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.019,
+     "zone": {
+      "ファイナルサード右ワイド": 6,
+      "ファイナルサード右ハーフスペース": 1
+     }
+    }
+   }
+  },
+  "hamada_all_receipts": {
+   "label": "Hamada全受領",
+   "n": 186,
+   "senders": {
+    "Namie Shimabukuro": 37,
+    "Yuna Hazekawa": 22,
+    "Nonoka Nagao": 18,
+    "Yua Sasai": 18,
+    "Shuka Kitahara": 16,
+    "Mayu Otake": 16,
+    "Miho Kamogawa": 12,
+    "Patrícia Barreiros": 11,
+    "Momo Nakao": 8,
+    "Riko Tsutsui": 7,
+    "Emma Viklund": 6,
+    "Daria Sokołowska": 5,
+    "Moe Tomoe": 5,
+    "Sakurako Ohashi": 3,
+    "未同定": 1,
+    "Aki Kiryu": 1
+   },
+   "end_lane": {
+    "ワイド": 146,
+    "ハーフスペース": 35,
+    "中央": 5
+   },
+   "end_third": {
+    "自陣サード": 11,
+    "ミドルサード": 88,
+    "ファイナルサード": 87
+   },
+   "nearest_opp_median_m": 5.88,
+   "nearest_opp_ge5_pct": 59.7,
+   "nearest_opp_le3_pct": 10.2,
+   "nearest_mate_median_m": 12.48,
+   "nearest_mate_excl_sender_median_m": 13.83,
+   "next_action": {
+    "後ろ向きパス": 61,
+    "前向きパス": 43,
+    "喪失（受け手の次行動なし）": 35,
+    "クロス": 24,
+    "横向きパス": 16,
+    "保持継続（15秒以内に次行動なし）": 4,
+    "シュート": 3
+   },
+   "next_back_or_loss_pct": 51.6,
+   "next_forward_or_cross_or_shot_pct": 37.6,
+   "move_ay_max_gain_median_m": 4.85,
+   "move_ay_end_change_median_m": 4.29,
+   "move_lx_end_change_median_m": 0.1,
+   "move_sec_median": 2.75,
+   "move_ay_max_gain_ge5_pct": 48.9,
+   "passed_nearest_opp_pct": 71.5,
+   "passed_nearest_opp_by2_pct": 64.5,
+   "shot15_n": 16,
+   "shot15_pct": 8.6,
+   "xg15_sum": 2.521,
+   "xg15_per": 0.0136,
+   "loss15_pct": 58.1,
+   "cross_next_n": 24,
+   "cross_next": {
+    "label": "Hamada全受領 次行動クロス",
+    "n": 24,
+    "nearest_opp_median_m": 3.7,
+    "clean_gt3_n": 18,
+    "clean_gt3_pct": 75.0,
+    "clean_gt5_n": 4,
+    "clean_gt5_pct": 16.7,
+    "nearest_opp_le2_pct": 4.2,
+    "height": {
+     "ハイボール": 15,
+     "ローボール": 5,
+     "ミドルボール": 4
+    },
+    "completed_n": 6,
+    "completed_pct": 25.0,
+    "end_in_box_pct": 87.5,
+    "box_mates_median": 3.0,
+    "box_mates_ge3_pct": 58.3,
+    "xg20_sum": 1.373,
+    "xg20_per": 0.0572,
+    "xg15_sum": 1.373,
+    "zone": {
+     "ファイナルサード右ワイド": 15,
+     "ファイナルサード左ワイド": 5,
+     "ファイナルサード右ハーフスペース": 4
+    }
+   }
+  },
+  "hamada_left_wide": {
+   "label": "Hamada左ワイド受領",
+   "n": 78,
+   "senders": {
+    "Nonoka Nagao": 16,
+    "Shuka Kitahara": 14,
+    "Miho Kamogawa": 10,
+    "Yuna Hazekawa": 7,
+    "Momo Nakao": 6,
+    "Riko Tsutsui": 6,
+    "Mayu Otake": 6,
+    "Emma Viklund": 3,
+    "Moe Tomoe": 3,
+    "Sakurako Ohashi": 2,
+    "Namie Shimabukuro": 2,
+    "Yua Sasai": 2,
+    "Patrícia Barreiros": 1
+   },
+   "end_lane": {
+    "ワイド": 78
+   },
+   "end_third": {
+    "自陣サード": 7,
+    "ミドルサード": 42,
+    "ファイナルサード": 29
+   },
+   "nearest_opp_median_m": 6.5,
+   "nearest_opp_ge5_pct": 67.9,
+   "nearest_opp_le3_pct": 6.4,
+   "nearest_mate_median_m": 13.02,
+   "nearest_mate_excl_sender_median_m": 14.1,
+   "next_action": {
+    "後ろ向きパス": 29,
+    "前向きパス": 20,
+    "喪失（受け手の次行動なし）": 18,
+    "クロス": 5,
+    "横向きパス": 5,
+    "保持継続（15秒以内に次行動なし）": 1
+   },
+   "next_back_or_loss_pct": 60.3,
+   "next_forward_or_cross_or_shot_pct": 32.1,
+   "move_ay_max_gain_median_m": 4.63,
+   "move_ay_end_change_median_m": 4.1,
+   "move_lx_end_change_median_m": -0.78,
+   "move_sec_median": 3.25,
+   "move_ay_max_gain_ge5_pct": 47.4,
+   "passed_nearest_opp_pct": 67.9,
+   "passed_nearest_opp_by2_pct": 60.3,
+   "shot15_n": 6,
+   "shot15_pct": 7.7,
+   "xg15_sum": 0.733,
+   "xg15_per": 0.0094,
+   "loss15_pct": 53.8,
+   "cross_next_n": 5,
+   "cross_next": {
+    "label": "Hamada左ワイド受領 次行動クロス",
+    "n": 5,
+    "nearest_opp_median_m": 3.48,
+    "clean_gt3_n": 3,
+    "clean_gt3_pct": 60.0,
+    "clean_gt5_n": 0,
+    "clean_gt5_pct": 0.0,
+    "nearest_opp_le2_pct": 0.0,
+    "height": {
+     "ハイボール": 3,
+     "ローボール": 1,
+     "ミドルボール": 1
+    },
+    "completed_n": 2,
+    "completed_pct": 40.0,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 3,
+    "box_mates_ge3_pct": 80.0,
+    "xg20_sum": 0.128,
+    "xg20_per": 0.0257,
+    "xg15_sum": 0.128,
+    "zone": {
+     "ファイナルサード左ワイド": 5
+    }
+   }
+  },
+  "hamada_right_wide": {
+   "label": "Hamada右ワイド受領",
+   "n": 68,
+   "senders": {
+    "Namie Shimabukuro": 34,
+    "Yua Sasai": 12,
+    "Patrícia Barreiros": 6,
+    "Mayu Otake": 5,
+    "Daria Sokołowska": 5,
+    "Momo Nakao": 2,
+    "未同定": 1,
+    "Yuna Hazekawa": 1,
+    "Emma Viklund": 1,
+    "Sakurako Ohashi": 1
+   },
+   "end_lane": {
+    "ワイド": 68
+   },
+   "end_third": {
+    "ミドルサード": 33,
+    "ファイナルサード": 32,
+    "自陣サード": 3
+   },
+   "nearest_opp_median_m": 6.95,
+   "nearest_opp_ge5_pct": 67.6,
+   "nearest_opp_le3_pct": 7.4,
+   "nearest_mate_median_m": 12.7,
+   "nearest_mate_excl_sender_median_m": 13.91,
+   "next_action": {
+    "後ろ向きパス": 23,
+    "クロス": 17,
+    "前向きパス": 15,
+    "喪失（受け手の次行動なし）": 6,
+    "横向きパス": 5,
+    "保持継続（15秒以内に次行動なし）": 2
+   },
+   "next_back_or_loss_pct": 42.6,
+   "next_forward_or_cross_or_shot_pct": 47.1,
+   "move_ay_max_gain_median_m": 7.93,
+   "move_ay_end_change_median_m": 7.76,
+   "move_lx_end_change_median_m": 1.0,
+   "move_sec_median": 3.5,
+   "move_ay_max_gain_ge5_pct": 60.3,
+   "passed_nearest_opp_pct": 85.3,
+   "passed_nearest_opp_by2_pct": 79.4,
+   "shot15_n": 4,
+   "shot15_pct": 5.9,
+   "xg15_sum": 0.521,
+   "xg15_per": 0.0077,
+   "loss15_pct": 60.3,
+   "cross_next_n": 17,
+   "cross_next": {
+    "label": "Hamada右ワイド受領 次行動クロス",
+    "n": 17,
+    "nearest_opp_median_m": 3.78,
+    "clean_gt3_n": 14,
+    "clean_gt3_pct": 82.4,
+    "clean_gt5_n": 4,
+    "clean_gt5_pct": 23.5,
+    "nearest_opp_le2_pct": 5.9,
+    "height": {
+     "ハイボール": 12,
+     "ローボール": 3,
+     "ミドルボール": 2
+    },
+    "completed_n": 2,
+    "completed_pct": 11.8,
+    "end_in_box_pct": 82.4,
+    "box_mates_median": 2,
+    "box_mates_ge3_pct": 47.1,
+    "xg20_sum": 0.468,
+    "xg20_per": 0.0275,
+    "xg15_sum": 0.468,
+    "zone": {
+     "ファイナルサード右ワイド": 14,
+     "ファイナルサード右ハーフスペース": 3
+    }
+   }
+  }
+ },
+ "crosses": {
+  "Viklund": {
+   "label": "Viklund オープンプレークロス",
+   "n": 31,
+   "nearest_opp_median_m": 4.2,
+   "clean_gt3_n": 23,
+   "clean_gt3_pct": 74.2,
+   "clean_gt5_n": 12,
+   "clean_gt5_pct": 38.7,
+   "nearest_opp_le2_pct": 16.1,
+   "height": {
+    "ハイボール": 18,
+    "ミドルボール": 5,
+    "ローボール": 8
+   },
+   "completed_n": 5,
+   "completed_pct": 16.1,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 3,
+   "box_mates_ge3_pct": 71.0,
+   "xg20_sum": 0.849,
+   "xg20_per": 0.0274,
+   "xg15_sum": 0.929,
+   "zone": {
+    "ファイナルサード左ワイド": 20,
+    "ファイナルサード左ハーフスペース": 5,
+    "ファイナルサード右ワイド": 5,
+    "ファイナルサード右ハーフスペース": 1
+   }
+  },
+  "Viklund_left_wide": {
+   "label": "Viklund 左ワイドからのクロス",
+   "n": 20,
+   "nearest_opp_median_m": 3.97,
+   "clean_gt3_n": 14,
+   "clean_gt3_pct": 70.0,
+   "clean_gt5_n": 6,
+   "clean_gt5_pct": 30.0,
+   "nearest_opp_le2_pct": 15.0,
+   "height": {
+    "ハイボール": 13,
+    "ミドルボール": 4,
+    "ローボール": 3
+   },
+   "completed_n": 2,
+   "completed_pct": 10.0,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 3.0,
+   "box_mates_ge3_pct": 65.0,
+   "xg20_sum": 0.169,
+   "xg20_per": 0.0084,
+   "xg15_sum": 0.169,
+   "zone": {
+    "ファイナルサード左ワイド": 20
+   }
+  },
+  "Viklund_right_wide": {
+   "label": "Viklund 右ワイドからのクロス",
+   "n": 5,
+   "nearest_opp_median_m": 9.82,
+   "clean_gt3_n": 5,
+   "clean_gt3_pct": 100.0,
+   "clean_gt5_n": 5,
+   "clean_gt5_pct": 100.0,
+   "nearest_opp_le2_pct": 0.0,
+   "height": {
+    "ハイボール": 5
+   },
+   "completed_n": 1,
+   "completed_pct": 20.0,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 5,
+   "box_mates_ge3_pct": 80.0,
+   "xg20_sum": 0.0,
+   "xg20_per": 0.0,
+   "xg15_sum": 0.0,
+   "zone": {
+    "ファイナルサード右ワイド": 5
+   }
+  },
+  "Tomoe": {
+   "label": "Tomoe オープンプレークロス",
+   "n": 64,
+   "nearest_opp_median_m": 4.03,
+   "clean_gt3_n": 44,
+   "clean_gt3_pct": 68.8,
+   "clean_gt5_n": 21,
+   "clean_gt5_pct": 32.8,
+   "nearest_opp_le2_pct": 4.7,
+   "height": {
+    "ハイボール": 40,
+    "ミドルボール": 7,
+    "ローボール": 17
+   },
+   "completed_n": 10,
+   "completed_pct": 15.6,
+   "end_in_box_pct": 90.6,
+   "box_mates_median": 3.5,
+   "box_mates_ge3_pct": 75.0,
+   "xg20_sum": 0.923,
+   "xg20_per": 0.0144,
+   "xg15_sum": 1.343,
+   "zone": {
+    "ファイナルサード右ワイド": 54,
+    "ファイナルサード右ハーフスペース": 9,
+    "ファイナルサード左ワイド": 1
+   }
+  },
+  "Tomoe_left_wide": {
+   "label": "Tomoe 左ワイドからのクロス",
+   "n": 1,
+   "nearest_opp_median_m": 9.83,
+   "clean_gt3_n": 1,
+   "clean_gt3_pct": 100.0,
+   "clean_gt5_n": 1,
+   "clean_gt5_pct": 100.0,
+   "nearest_opp_le2_pct": 0.0,
+   "height": {
+    "ハイボール": 1
+   },
+   "completed_n": 0,
+   "completed_pct": 0.0,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 6,
+   "box_mates_ge3_pct": 100.0,
+   "xg20_sum": 0.0,
+   "xg20_per": 0.0,
+   "xg15_sum": 0.0,
+   "zone": {
+    "ファイナルサード左ワイド": 1
+   }
+  },
+  "Tomoe_right_wide": {
+   "label": "Tomoe 右ワイドからのクロス",
+   "n": 54,
+   "nearest_opp_median_m": 4.15,
+   "clean_gt3_n": 40,
+   "clean_gt3_pct": 74.1,
+   "clean_gt5_n": 20,
+   "clean_gt5_pct": 37.0,
+   "nearest_opp_le2_pct": 3.7,
+   "height": {
+    "ハイボール": 37,
+    "ミドルボール": 7,
+    "ローボール": 10
+   },
+   "completed_n": 7,
+   "completed_pct": 13.0,
+   "end_in_box_pct": 90.7,
+   "box_mates_median": 3.0,
+   "box_mates_ge3_pct": 70.4,
+   "xg20_sum": 0.576,
+   "xg20_per": 0.0107,
+   "xg15_sum": 0.996,
+   "zone": {
+    "ファイナルサード右ワイド": 54
+   }
+  },
+  "Hamada": {
+   "label": "Hamada オープンプレークロス",
+   "n": 26,
+   "nearest_opp_median_m": 3.7,
+   "clean_gt3_n": 19,
+   "clean_gt3_pct": 73.1,
+   "clean_gt5_n": 4,
+   "clean_gt5_pct": 15.4,
+   "nearest_opp_le2_pct": 3.8,
+   "height": {
+    "ハイボール": 16,
+    "ローボール": 7,
+    "ミドルボール": 3
+   },
+   "completed_n": 5,
+   "completed_pct": 19.2,
+   "end_in_box_pct": 88.5,
+   "box_mates_median": 3.0,
+   "box_mates_ge3_pct": 65.4,
+   "xg20_sum": 0.905,
+   "xg20_per": 0.0348,
+   "xg15_sum": 0.905,
+   "zone": {
+    "ファイナルサード右ワイド": 14,
+    "ファイナルサード左ワイド": 7,
+    "ファイナルサード右ハーフスペース": 4,
+    "ファイナルサード左ハーフスペース": 1
+   }
+  },
+  "Hamada_left_wide": {
+   "label": "Hamada 左ワイドからのクロス",
+   "n": 7,
+   "nearest_opp_median_m": 3.48,
+   "clean_gt3_n": 4,
+   "clean_gt3_pct": 57.1,
+   "clean_gt5_n": 1,
+   "clean_gt5_pct": 14.3,
+   "nearest_opp_le2_pct": 0.0,
+   "height": {
+    "ハイボール": 4,
+    "ローボール": 2,
+    "ミドルボール": 1
+   },
+   "completed_n": 2,
+   "completed_pct": 28.6,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 3,
+   "box_mates_ge3_pct": 71.4,
+   "xg20_sum": 0.128,
+   "xg20_per": 0.0184,
+   "xg15_sum": 0.128,
+   "zone": {
+    "ファイナルサード左ワイド": 7
+   }
+  },
+  "Hamada_right_wide": {
+   "label": "Hamada 右ワイドからのクロス",
+   "n": 14,
+   "nearest_opp_median_m": 3.62,
+   "clean_gt3_n": 11,
+   "clean_gt3_pct": 78.6,
+   "clean_gt5_n": 3,
+   "clean_gt5_pct": 21.4,
+   "nearest_opp_le2_pct": 7.1,
+   "height": {
+    "ハイボール": 12,
+    "ミドルボール": 1,
+    "ローボール": 1
+   },
+   "completed_n": 2,
+   "completed_pct": 14.3,
+   "end_in_box_pct": 92.9,
+   "box_mates_median": 3.0,
+   "box_mates_ge3_pct": 57.1,
+   "xg20_sum": 0.468,
+   "xg20_per": 0.0334,
+   "xg15_sum": 0.468,
+   "zone": {
+    "ファイナルサード右ワイド": 14
+   }
+  },
+  "Kitahara": {
+   "label": "Kitahara オープンプレークロス",
+   "n": 20,
+   "nearest_opp_median_m": 3.96,
+   "clean_gt3_n": 14,
+   "clean_gt3_pct": 70.0,
+   "clean_gt5_n": 6,
+   "clean_gt5_pct": 30.0,
+   "nearest_opp_le2_pct": 15.0,
+   "height": {
+    "ハイボール": 10,
+    "ミドルボール": 2,
+    "ローボール": 8
+   },
+   "completed_n": 4,
+   "completed_pct": 20.0,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 5.0,
+   "box_mates_ge3_pct": 100.0,
+   "xg20_sum": 0.295,
+   "xg20_per": 0.0147,
+   "xg15_sum": 0.295,
+   "zone": {
+    "ファイナルサード左ワイド": 13,
+    "ファイナルサード左ハーフスペース": 3,
+    "ファイナルサード右ハーフスペース": 2,
+    "ファイナルサード右ワイド": 2
+   }
+  },
+  "Kitahara_left_wide": {
+   "label": "Kitahara 左ワイドからのクロス",
+   "n": 13,
+   "nearest_opp_median_m": 3.69,
+   "clean_gt3_n": 9,
+   "clean_gt3_pct": 69.2,
+   "clean_gt5_n": 4,
+   "clean_gt5_pct": 30.8,
+   "nearest_opp_le2_pct": 7.7,
+   "height": {
+    "ハイボール": 7,
+    "ミドルボール": 2,
+    "ローボール": 4
+   },
+   "completed_n": 4,
+   "completed_pct": 30.8,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 4,
+   "box_mates_ge3_pct": 100.0,
+   "xg20_sum": 0.295,
+   "xg20_per": 0.0227,
+   "xg15_sum": 0.295,
+   "zone": {
+    "ファイナルサード左ワイド": 13
+   }
+  },
+  "Kitahara_right_wide": {
+   "label": "Kitahara 右ワイドからのクロス",
+   "n": 2,
+   "nearest_opp_median_m": 9.94,
+   "clean_gt3_n": 2,
+   "clean_gt3_pct": 100.0,
+   "clean_gt5_n": 2,
+   "clean_gt5_pct": 100.0,
+   "nearest_opp_le2_pct": 0.0,
+   "height": {
+    "ハイボール": 2
+   },
+   "completed_n": 0,
+   "completed_pct": 0.0,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 6.0,
+   "box_mates_ge3_pct": 100.0,
+   "xg20_sum": 0.0,
+   "xg20_per": 0.0,
+   "xg15_sum": 0.0,
+   "zone": {
+    "ファイナルサード右ワイド": 2
+   }
+  },
+  "Sasai": {
+   "label": "Sasai オープンプレークロス",
+   "n": 27,
+   "nearest_opp_median_m": 3.55,
+   "clean_gt3_n": 19,
+   "clean_gt3_pct": 70.4,
+   "clean_gt5_n": 9,
+   "clean_gt5_pct": 33.3,
+   "nearest_opp_le2_pct": 18.5,
+   "height": {
+    "ハイボール": 8,
+    "ミドルボール": 7,
+    "ローボール": 12
+   },
+   "completed_n": 4,
+   "completed_pct": 14.8,
+   "end_in_box_pct": 96.3,
+   "box_mates_median": 3,
+   "box_mates_ge3_pct": 70.4,
+   "xg20_sum": 0.23,
+   "xg20_per": 0.0085,
+   "xg15_sum": 0.473,
+   "zone": {
+    "ファイナルサード右ワイド": 13,
+    "ファイナルサード右ハーフスペース": 12,
+    "ファイナルサード左ハーフスペース": 2
+   }
+  },
+  "Sasai_left_wide": {
+   "label": "Sasai 左ワイドからのクロス",
+   "n": 0
+  },
+  "Sasai_right_wide": {
+   "label": "Sasai 右ワイドからのクロス",
+   "n": 13,
+   "nearest_opp_median_m": 3.55,
+   "clean_gt3_n": 8,
+   "clean_gt3_pct": 61.5,
+   "clean_gt5_n": 4,
+   "clean_gt5_pct": 30.8,
+   "nearest_opp_le2_pct": 15.4,
+   "height": {
+    "ハイボール": 8,
+    "ローボール": 4,
+    "ミドルボール": 1
+   },
+   "completed_n": 2,
+   "completed_pct": 15.4,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 2,
+   "box_mates_ge3_pct": 38.5,
+   "xg20_sum": 0.0,
+   "xg20_per": 0.0,
+   "xg15_sum": 0.243,
+   "zone": {
+    "ファイナルサード右ワイド": 13
+   }
+  },
+  "Hazekawa": {
+   "label": "Hazekawa オープンプレークロス",
+   "n": 6,
+   "nearest_opp_median_m": 4.26,
+   "clean_gt3_n": 4,
+   "clean_gt3_pct": 66.7,
+   "clean_gt5_n": 2,
+   "clean_gt5_pct": 33.3,
+   "nearest_opp_le2_pct": 33.3,
+   "height": {
+    "ローボール": 4,
+    "ハイボール": 1,
+    "ミドルボール": 1
+   },
+   "completed_n": 2,
+   "completed_pct": 33.3,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 4.5,
+   "box_mates_ge3_pct": 100.0,
+   "xg20_sum": 0.0,
+   "xg20_per": 0.0,
+   "xg15_sum": 0.086,
+   "zone": {
+    "ファイナルサード左ハーフスペース": 5,
+    "ファイナルサード左ワイド": 1
+   }
+  },
+  "Hazekawa_left_wide": {
+   "label": "Hazekawa 左ワイドからのクロス",
+   "n": 1,
+   "nearest_opp_median_m": 1.92,
+   "clean_gt3_n": 0,
+   "clean_gt3_pct": 0.0,
+   "clean_gt5_n": 0,
+   "clean_gt5_pct": 0.0,
+   "nearest_opp_le2_pct": 100.0,
+   "height": {
+    "ハイボール": 1
+   },
+   "completed_n": 1,
+   "completed_pct": 100.0,
+   "end_in_box_pct": 100.0,
+   "box_mates_median": 3,
+   "box_mates_ge3_pct": 100.0,
+   "xg20_sum": 0.0,
+   "xg20_per": 0.0,
+   "xg15_sum": 0.0,
+   "zone": {
+    "ファイナルサード左ワイド": 1
+   }
+  },
+  "Hazekawa_right_wide": {
+   "label": "Hazekawa 右ワイドからのクロス",
+   "n": 0
+  },
+  "team_open": {
+   "label": "チーム オープンプレークロス",
+   "n": 200,
+   "nearest_opp_median_m": 3.94,
+   "clean_gt3_n": 140,
+   "clean_gt3_pct": 70.0,
+   "clean_gt5_n": 60,
+   "clean_gt5_pct": 30.0,
+   "nearest_opp_le2_pct": 12.5,
+   "height": {
+    "ハイボール": 106,
+    "ミドルボール": 30,
+    "ローボール": 64
+   },
+   "completed_n": 35,
+   "completed_pct": 17.5,
+   "end_in_box_pct": 93.5,
+   "box_mates_median": 4.0,
+   "box_mates_ge3_pct": 76.0,
+   "xg20_sum": 4.03,
+   "xg20_per": 0.0202,
+   "xg15_sum": 4.868,
+   "zone": {
+    "ファイナルサード右ワイド": 100,
+    "ファイナルサード左ワイド": 48,
+    "ファイナルサード右ハーフスペース": 35,
+    "ファイナルサード左ハーフスペース": 17
+   }
+  },
+  "viklund_cross_route": {
+   "15秒以内の受領なし": 9,
+   "Shuka Kitaharaから受領": 8,
+   "間に他選手の関与あり": 4,
+   "Yuna Hazekawaから受領": 3,
+   "Mayu Otakeから受領": 2,
+   "Yua Sasaiから受領": 2,
+   "Riko Tsutsuiから受領": 1,
+   "Moe Tomoeから受領": 1,
+   "Miho Kamogawaから受領": 1
+  }
+ },
+ "goals": {
+  "team": {
+   "goals_fm": 13,
+   "goals_detected": 13,
+   "xg_fm": 14.039,
+   "shots_fm": 86,
+   "shot_events": 86
+  },
+  "goals": [
+   {
+    "date": "2029-10-24",
+    "tick": 19694,
+    "scorer_pid": 2000257160,
+    "shot_tick": 19691,
+    "shot_lx": 3.1743087768554688,
+    "shot_ay": 47.93710708618164,
+    "scorer": "Emma Viklund"
+   },
+   {
+    "date": "2029-08-26",
+    "tick": 12863,
+    "scorer_pid": 2000335276,
+    "shot_tick": 12859,
+    "shot_lx": -9.217350006103516,
+    "shot_ay": 41.77186965942383,
+    "scorer": "Mayu Otake"
+   },
+   {
+    "date": "2029-08-26",
+    "tick": 16592,
+    "scorer_pid": 2000499814,
+    "shot_tick": 16589,
+    "shot_lx": -7.25766658782959,
+    "shot_ay": 42.88899612426758,
+    "scorer": "Yua Sasai"
+   },
+   {
+    "date": "2029-08-26",
+    "tick": 20544,
+    "scorer_pid": 2000231621,
+    "shot_tick": 20542,
+    "shot_lx": -0.09284661710262299,
+    "shot_ay": 48.552188873291016,
+    "scorer": "Namie Shimabukuro"
+   },
+   {
+    "date": "2029-09-01",
+    "tick": 6327,
+    "scorer_pid": 2000499814,
+    "shot_tick": 6322,
+    "shot_lx": 3.6373958587646484,
+    "shot_ay": 35.976097106933594,
+    "scorer": "Yua Sasai"
+   },
+   {
+    "date": "2029-09-01",
+    "tick": 10713,
+    "scorer_pid": 2000436715,
+    "shot_tick": 10709,
+    "shot_lx": -3.465826988220215,
+    "shot_ay": 38.443824768066406,
+    "scorer": "Moe Tomoe"
+   },
+   {
+    "date": "2029-09-26",
+    "tick": 798,
+    "scorer_pid": 2000335276,
+    "shot_tick": 794,
+    "shot_lx": 7.5244832038879395,
+    "shot_ay": 39.80055618286133,
+    "scorer": "Mayu Otake"
+   },
+   {
+    "date": "2029-09-26",
+    "tick": 3050,
+    "scorer_pid": 2000257160,
+    "shot_tick": 3047,
+    "shot_lx": 1.9963642358779907,
+    "shot_ay": 41.80888366699219,
+    "scorer": "Emma Viklund"
+   },
+   {
+    "date": "2029-09-26",
+    "tick": 15251,
+    "scorer_pid": 2000335276,
+    "shot_tick": 15247,
+    "shot_lx": -4.488091468811035,
+    "shot_ay": 40.44450378417969,
+    "scorer": "Mayu Otake"
+   },
+   {
+    "date": "2029-09-26",
+    "tick": 16290,
+    "scorer_pid": 2000335276,
+    "shot_tick": 16287,
+    "shot_lx": 3.920659303665161,
+    "shot_ay": 47.67569351196289,
+    "scorer": "Mayu Otake"
+   },
+   {
+    "date": "2029-10-07",
+    "tick": 12784,
+    "scorer_pid": 2000335276,
+    "shot_tick": 12782,
+    "shot_lx": 0.39282509684562683,
+    "shot_ay": 49.99553298950195,
+    "scorer": "Mayu Otake"
+   },
+   {
+    "date": "2029-10-13",
+    "tick": 9257,
+    "scorer_pid": 2000436715,
+    "shot_tick": 9250,
+    "shot_lx": -10.853175163269043,
+    "shot_ay": 26.52725601196289,
+    "scorer": "Moe Tomoe"
+   },
+   {
+    "date": "2029-10-20",
+    "tick": 9564,
+    "scorer_pid": 2000335276,
+    "shot_tick": 9560,
+    "shot_lx": -9.150591850280762,
+    "shot_ay": 41.84299850463867,
+    "scorer": "Mayu Otake"
+   }
+  ],
+  "shot_by_player": {
+   "Aki Kiryu": {
+    "shots": 3,
+    "xg20_sum": 0.033,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード中央": 2,
+     "ファイナルサード右ハーフスペース": 1
+    }
+   },
+   "Emma Viklund": {
+    "shots": 8,
+    "xg20_sum": 2.174,
+    "goals": 2,
+    "shot_zone": {
+     "ファイナルサード中央": 5,
+     "ファイナルサード左ハーフスペース": 3
+    }
+   },
+   "Mayu Otake": {
+    "shots": 15,
+    "xg20_sum": 3.985,
+    "goals": 6,
+    "shot_zone": {
+     "ファイナルサード中央": 14,
+     "ファイナルサード右ハーフスペース": 1
+    }
+   },
+   "Miho Kamogawa": {
+    "shots": 1,
+    "xg20_sum": 0.081,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード左ハーフスペース": 1
+    }
+   },
+   "Moe Tomoe": {
+    "shots": 13,
+    "xg20_sum": 1.534,
+    "goals": 2,
+    "shot_zone": {
+     "ファイナルサード中央": 7,
+     "ファイナルサード右ハーフスペース": 6
+    }
+   },
+   "Momo Nakao": {
+    "shots": 6,
+    "xg20_sum": 0.503,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード中央": 4,
+     "ファイナルサード左ハーフスペース": 2
+    }
+   },
+   "Namie Shimabukuro": {
+    "shots": 2,
+    "xg20_sum": 0.787,
+    "goals": 1,
+    "shot_zone": {
+     "ファイナルサード右ハーフスペース": 1,
+     "ファイナルサード中央": 1
+    }
+   },
+   "Nonoka Nagao": {
+    "shots": 1,
+    "xg20_sum": 0.0,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード左ハーフスペース": 1
+    }
+   },
+   "Patrícia Barreiros": {
+    "shots": 6,
+    "xg20_sum": 0.0,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード中央": 4,
+     "ファイナルサード右ハーフスペース": 1,
+     "ファイナルサード左ハーフスペース": 1
+    }
+   },
+   "Riko Tsutsui": {
+    "shots": 1,
+    "xg20_sum": 0.064,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード中央": 1
+    }
+   },
+   "Shuka Kitahara": {
+    "shots": 1,
+    "xg20_sum": 0.0,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード中央": 1
+    }
+   },
+   "Yua Sasai": {
+    "shots": 11,
+    "xg20_sum": 1.591,
+    "goals": 2,
+    "shot_zone": {
+     "ファイナルサード中央": 9,
+     "ファイナルサード右ハーフスペース": 2
+    }
+   },
+   "Yuna Hazekawa": {
+    "shots": 10,
+    "xg20_sum": 1.316,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード中央": 9,
+     "ファイナルサード左ハーフスペース": 1
+    }
+   },
+   "Yurara Hamada": {
+    "shots": 8,
+    "xg20_sum": 0.597,
+    "goals": 0,
+    "shot_zone": {
+     "ファイナルサード中央": 7,
+     "ファイナルサード左ハーフスペース": 1
+    }
+   }
+  },
+  "final_third_left_wide_arrival": {
+   "summary": {
+    "label": "ファイナルサード左ワイド到達",
+    "n": 289,
+    "senders": {
+     "Shuka Kitahara": 73,
+     "Yuna Hazekawa": 60,
+     "Emma Viklund": 49,
+     "Patrícia Barreiros": 32,
+     "Yurara Hamada": 15,
+     "Nonoka Nagao": 15,
+     "Momo Nakao": 10,
+     "Miho Kamogawa": 8,
+     "Mayu Otake": 7,
+     "Yua Sasai": 6,
+     "Moe Tomoe": 6,
+     "Riko Tsutsui": 3,
+     "未同定": 2,
+     "Daria Sokołowska": 1,
+     "Sakurako Ohashi": 1,
+     "Namie Shimabukuro": 1
+    },
+    "end_lane": {
+     "ワイド": 289
+    },
+    "end_third": {
+     "ファイナルサード": 289
+    },
+    "nearest_opp_median_m": 5.25,
+    "nearest_opp_ge5_pct": 54.3,
+    "nearest_opp_le3_pct": 17.0,
+    "nearest_mate_median_m": 10.12,
+    "nearest_mate_excl_sender_median_m": 13.99,
+    "next_action": {
+     "後ろ向きパス": 101,
+     "前向きパス": 61,
+     "喪失（受け手の次行動なし）": 60,
+     "クロス": 30,
+     "横向きパス": 20,
+     "保持継続（15秒以内に次行動なし）": 16,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 55.7,
+    "next_forward_or_cross_or_shot_pct": 31.8,
+    "move_ay_max_gain_median_m": 2.85,
+    "move_ay_end_change_median_m": 2.01,
+    "move_lx_end_change_median_m": -0.46,
+    "move_sec_median": 2.0,
+    "move_ay_max_gain_ge5_pct": 34.6,
+    "passed_nearest_opp_pct": 64.4,
+    "passed_nearest_opp_by2_pct": 52.6,
+    "shot15_n": 37,
+    "shot15_pct": 12.8,
+    "xg15_sum": 3.676,
+    "xg15_per": 0.0127,
+    "loss15_pct": 61.2,
+    "cross_next_n": 30,
+    "cross_next": {
+     "label": "ファイナルサード左ワイド到達 次行動クロス",
+     "n": 30,
+     "nearest_opp_median_m": 3.18,
+     "clean_gt3_n": 18,
+     "clean_gt3_pct": 60.0,
+     "clean_gt5_n": 3,
+     "clean_gt5_pct": 10.0,
+     "nearest_opp_le2_pct": 26.7,
+     "height": {
+      "ハイボール": 15,
+      "ミドルボール": 8,
+      "ローボール": 7
+     },
+     "completed_n": 7,
+     "completed_pct": 23.3,
+     "end_in_box_pct": 93.3,
+     "box_mates_median": 4.0,
+     "box_mates_ge3_pct": 80.0,
+     "xg20_sum": 0.808,
+     "xg20_per": 0.0269,
+     "xg15_sum": 0.808,
+     "zone": {
+      "ファイナルサード左ワイド": 25,
+      "ファイナルサード左ハーフスペース": 5
+     }
+    }
+   },
+   "receivers": {
+    "Shuka Kitahara": 111,
+    "Emma Viklund": 66,
+    "Yurara Hamada": 29,
+    "Yuna Hazekawa": 24,
+    "Nonoka Nagao": 18,
+    "Patrícia Barreiros": 15,
+    "Miho Kamogawa": 9,
+    "Yua Sasai": 9,
+    "Momo Nakao": 3,
+    "未同定": 3,
+    "Moe Tomoe": 1,
+    "Mayu Otake": 1
+   },
+   "shot15_shooters": {
+    "Yua Sasai": 10,
+    "Mayu Otake": 6,
+    "Momo Nakao": 5,
+    "Moe Tomoe": 4,
+    "Yurara Hamada": 4,
+    "Patrícia Barreiros": 2,
+    "Emma Viklund": 2,
+    "Namie Shimabukuro": 1,
+    "Yuna Hazekawa": 1,
+    "Nonoka Nagao": 1,
+    "Shuka Kitahara": 1
+   },
+   "by_receiver": {
+    "Emma Viklund": {
+     "label": "Emma Viklund",
+     "n": 66,
+     "senders": {
+      "Shuka Kitahara": 41,
+      "Yuna Hazekawa": 10,
+      "Mayu Otake": 4,
+      "Patrícia Barreiros": 3,
+      "Yurara Hamada": 2,
+      "Nonoka Nagao": 2,
+      "Yua Sasai": 1,
+      "Daria Sokołowska": 1,
+      "Moe Tomoe": 1,
+      "Miho Kamogawa": 1
+     },
+     "end_lane": {
+      "ワイド": 66
+     },
+     "end_third": {
+      "ファイナルサード": 66
+     },
+     "nearest_opp_median_m": 4.25,
+     "nearest_opp_ge5_pct": 31.8,
+     "nearest_opp_le3_pct": 24.2,
+     "nearest_mate_median_m": 12.21,
+     "nearest_mate_excl_sender_median_m": 14.52,
+     "next_action": {
+      "後ろ向きパス": 24,
+      "喪失（受け手の次行動なし）": 13,
+      "前向きパス": 10,
+      "クロス": 10,
+      "保持継続（15秒以内に次行動なし）": 6,
+      "横向きパス": 3
+     },
+     "next_back_or_loss_pct": 56.1,
+     "next_forward_or_cross_or_shot_pct": 30.3,
+     "move_ay_max_gain_median_m": 6.15,
+     "move_ay_end_change_median_m": 5.69,
+     "move_lx_end_change_median_m": 0.8,
+     "move_sec_median": 2.88,
+     "move_ay_max_gain_ge5_pct": 62.1,
+     "passed_nearest_opp_pct": 84.8,
+     "passed_nearest_opp_by2_pct": 74.2,
+     "shot15_n": 7,
+     "shot15_pct": 10.6,
+     "xg15_sum": 1.922,
+     "xg15_per": 0.0291,
+     "loss15_pct": 65.2,
+     "cross_next_n": 10,
+     "cross_next": {
+      "label": "Emma Viklund 次行動クロス",
+      "n": 10,
+      "nearest_opp_median_m": 3.03,
+      "clean_gt3_n": 6,
+      "clean_gt3_pct": 60.0,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 20.0,
+      "height": {
+       "ハイボール": 5,
+       "ミドルボール": 3,
+       "ローボール": 2
+      },
+      "completed_n": 1,
+      "completed_pct": 10.0,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 3.0,
+      "box_mates_ge3_pct": 60.0,
+      "xg20_sum": 0.68,
+      "xg20_per": 0.068,
+      "xg15_sum": 0.68,
+      "zone": {
+       "ファイナルサード左ワイド": 9,
+       "ファイナルサード左ハーフスペース": 1
+      }
+     }
+    },
+    "Mayu Otake": {
+     "label": "Mayu Otake",
+     "n": 1,
+     "senders": {
+      "Emma Viklund": 1
+     },
+     "end_lane": {
+      "ワイド": 1
+     },
+     "end_third": {
+      "ファイナルサード": 1
+     },
+     "nearest_opp_median_m": 4.33,
+     "nearest_opp_ge5_pct": 0.0,
+     "nearest_opp_le3_pct": 0.0,
+     "nearest_mate_median_m": 9.82,
+     "nearest_mate_excl_sender_median_m": 9.99,
+     "next_action": {
+      "クロス": 1
+     },
+     "next_back_or_loss_pct": 0.0,
+     "next_forward_or_cross_or_shot_pct": 100.0,
+     "move_ay_max_gain_median_m": 3.18,
+     "move_ay_end_change_median_m": 3.18,
+     "move_lx_end_change_median_m": 1.79,
+     "move_sec_median": 3.25,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 100.0,
+     "passed_nearest_opp_by2_pct": 100.0,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 100.0,
+     "cross_next_n": 1,
+     "cross_next": {
+      "label": "Mayu Otake 次行動クロス",
+      "n": 1,
+      "nearest_opp_median_m": 1.57,
+      "clean_gt3_n": 0,
+      "clean_gt3_pct": 0.0,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 100.0,
+      "height": {
+       "ミドルボール": 1
+      },
+      "completed_n": 0,
+      "completed_pct": 0.0,
+      "end_in_box_pct": 0.0,
+      "box_mates_median": 3,
+      "box_mates_ge3_pct": 100.0,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.0,
+      "zone": {
+       "ファイナルサード左ワイド": 1
+      }
+     }
+    },
+    "Miho Kamogawa": {
+     "label": "Miho Kamogawa",
+     "n": 9,
+     "senders": {
+      "Yurara Hamada": 4,
+      "Emma Viklund": 2,
+      "Moe Tomoe": 1,
+      "Nonoka Nagao": 1,
+      "Yua Sasai": 1
+     },
+     "end_lane": {
+      "ワイド": 9
+     },
+     "end_third": {
+      "ファイナルサード": 9
+     },
+     "nearest_opp_median_m": 4.6,
+     "nearest_opp_ge5_pct": 44.4,
+     "nearest_opp_le3_pct": 33.3,
+     "nearest_mate_median_m": 6.98,
+     "nearest_mate_excl_sender_median_m": 17.43,
+     "next_action": {
+      "後ろ向きパス": 4,
+      "保持継続（15秒以内に次行動なし）": 2,
+      "前向きパス": 1,
+      "クロス": 1,
+      "横向きパス": 1
+     },
+     "next_back_or_loss_pct": 44.4,
+     "next_forward_or_cross_or_shot_pct": 22.2,
+     "move_ay_max_gain_median_m": 4.02,
+     "move_ay_end_change_median_m": 3.19,
+     "move_lx_end_change_median_m": -0.33,
+     "move_sec_median": 1.5,
+     "move_ay_max_gain_ge5_pct": 33.3,
+     "passed_nearest_opp_pct": 77.8,
+     "passed_nearest_opp_by2_pct": 77.8,
+     "shot15_n": 1,
+     "shot15_pct": 11.1,
+     "xg15_sum": 0.02,
+     "xg15_per": 0.0022,
+     "loss15_pct": 11.1,
+     "cross_next_n": 1,
+     "cross_next": {
+      "label": "Miho Kamogawa 次行動クロス",
+      "n": 1,
+      "nearest_opp_median_m": 3.75,
+      "clean_gt3_n": 1,
+      "clean_gt3_pct": 100.0,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 0.0,
+      "height": {
+       "ハイボール": 1
+      },
+      "completed_n": 0,
+      "completed_pct": 0.0,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 4,
+      "box_mates_ge3_pct": 100.0,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.0,
+      "zone": {
+       "ファイナルサード左ワイド": 1
+      }
+     }
+    },
+    "Moe Tomoe": {
+     "label": "Moe Tomoe",
+     "n": 1,
+     "senders": {
+      "Patrícia Barreiros": 1
+     },
+     "end_lane": {
+      "ワイド": 1
+     },
+     "end_third": {
+      "ファイナルサード": 1
+     },
+     "nearest_opp_median_m": 2.84,
+     "nearest_opp_ge5_pct": 0.0,
+     "nearest_opp_le3_pct": 100.0,
+     "nearest_mate_median_m": 6.92,
+     "nearest_mate_excl_sender_median_m": 6.92,
+     "next_action": {
+      "喪失（受け手の次行動なし）": 1
+     },
+     "next_back_or_loss_pct": 100.0,
+     "next_forward_or_cross_or_shot_pct": 0.0,
+     "move_ay_max_gain_median_m": 0.0,
+     "move_ay_end_change_median_m": -2.17,
+     "move_lx_end_change_median_m": -1.11,
+     "move_sec_median": 2.0,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 0.0,
+     "passed_nearest_opp_by2_pct": 0.0,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 100.0,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Moe Tomoe 次行動クロス",
+      "n": 0
+     }
+    },
+    "Momo Nakao": {
+     "label": "Momo Nakao",
+     "n": 3,
+     "senders": {
+      "Nonoka Nagao": 2,
+      "Sakurako Ohashi": 1
+     },
+     "end_lane": {
+      "ワイド": 3
+     },
+     "end_third": {
+      "ファイナルサード": 3
+     },
+     "nearest_opp_median_m": 6.43,
+     "nearest_opp_ge5_pct": 66.7,
+     "nearest_opp_le3_pct": 0.0,
+     "nearest_mate_median_m": 7.9,
+     "nearest_mate_excl_sender_median_m": 10.74,
+     "next_action": {
+      "前向きパス": 2,
+      "横向きパス": 1
+     },
+     "next_back_or_loss_pct": 0.0,
+     "next_forward_or_cross_or_shot_pct": 66.7,
+     "move_ay_max_gain_median_m": 1.41,
+     "move_ay_end_change_median_m": 0.1,
+     "move_lx_end_change_median_m": -0.46,
+     "move_sec_median": 1.5,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 66.7,
+     "passed_nearest_opp_by2_pct": 66.7,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 66.7,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Momo Nakao 次行動クロス",
+      "n": 0
+     }
+    },
+    "Nonoka Nagao": {
+     "label": "Nonoka Nagao",
+     "n": 18,
+     "senders": {
+      "Yurara Hamada": 5,
+      "Miho Kamogawa": 3,
+      "Yuna Hazekawa": 3,
+      "Momo Nakao": 3,
+      "未同定": 1,
+      "Yua Sasai": 1,
+      "Emma Viklund": 1,
+      "Mayu Otake": 1
+     },
+     "end_lane": {
+      "ワイド": 18
+     },
+     "end_third": {
+      "ファイナルサード": 18
+     },
+     "nearest_opp_median_m": 6.13,
+     "nearest_opp_ge5_pct": 66.7,
+     "nearest_opp_le3_pct": 16.7,
+     "nearest_mate_median_m": 8.6,
+     "nearest_mate_excl_sender_median_m": 13.43,
+     "next_action": {
+      "喪失（受け手の次行動なし）": 6,
+      "前向きパス": 5,
+      "後ろ向きパス": 4,
+      "横向きパス": 2,
+      "シュート": 1
+     },
+     "next_back_or_loss_pct": 55.6,
+     "next_forward_or_cross_or_shot_pct": 33.3,
+     "move_ay_max_gain_median_m": 1.59,
+     "move_ay_end_change_median_m": 1.25,
+     "move_lx_end_change_median_m": -1.25,
+     "move_sec_median": 1.75,
+     "move_ay_max_gain_ge5_pct": 38.9,
+     "passed_nearest_opp_pct": 66.7,
+     "passed_nearest_opp_by2_pct": 55.6,
+     "shot15_n": 4,
+     "shot15_pct": 22.2,
+     "xg15_sum": 0.062,
+     "xg15_per": 0.0034,
+     "loss15_pct": 77.8,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Nonoka Nagao 次行動クロス",
+      "n": 0
+     }
+    },
+    "Patrícia Barreiros": {
+     "label": "Patrícia Barreiros",
+     "n": 15,
+     "senders": {
+      "Shuka Kitahara": 11,
+      "Yuna Hazekawa": 3,
+      "Emma Viklund": 1
+     },
+     "end_lane": {
+      "ワイド": 15
+     },
+     "end_third": {
+      "ファイナルサード": 15
+     },
+     "nearest_opp_median_m": 6.31,
+     "nearest_opp_ge5_pct": 66.7,
+     "nearest_opp_le3_pct": 6.7,
+     "nearest_mate_median_m": 8.81,
+     "nearest_mate_excl_sender_median_m": 11.28,
+     "next_action": {
+      "前向きパス": 9,
+      "後ろ向きパス": 3,
+      "喪失（受け手の次行動なし）": 2,
+      "クロス": 1
+     },
+     "next_back_or_loss_pct": 33.3,
+     "next_forward_or_cross_or_shot_pct": 66.7,
+     "move_ay_max_gain_median_m": 0.48,
+     "move_ay_end_change_median_m": 0.39,
+     "move_lx_end_change_median_m": 0.24,
+     "move_sec_median": 1.75,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 26.7,
+     "passed_nearest_opp_by2_pct": 6.7,
+     "shot15_n": 2,
+     "shot15_pct": 13.3,
+     "xg15_sum": 0.168,
+     "xg15_per": 0.0112,
+     "loss15_pct": 53.3,
+     "cross_next_n": 1,
+     "cross_next": {
+      "label": "Patrícia Barreiros 次行動クロス",
+      "n": 1,
+      "nearest_opp_median_m": 1.87,
+      "clean_gt3_n": 0,
+      "clean_gt3_pct": 0.0,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 100.0,
+      "height": {
+       "ハイボール": 1
+      },
+      "completed_n": 0,
+      "completed_pct": 0.0,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 4,
+      "box_mates_ge3_pct": 100.0,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.0,
+      "zone": {
+       "ファイナルサード左ワイド": 1
+      }
+     }
+    },
+    "Shuka Kitahara": {
+     "label": "Shuka Kitahara",
+     "n": 111,
+     "senders": {
+      "Emma Viklund": 40,
+      "Yuna Hazekawa": 37,
+      "Patrícia Barreiros": 23,
+      "Momo Nakao": 3,
+      "Riko Tsutsui": 2,
+      "Yurara Hamada": 2,
+      "未同定": 1,
+      "Moe Tomoe": 1,
+      "Yua Sasai": 1,
+      "Mayu Otake": 1
+     },
+     "end_lane": {
+      "ワイド": 111
+     },
+     "end_third": {
+      "ファイナルサード": 111
+     },
+     "nearest_opp_median_m": 6.38,
+     "nearest_opp_ge5_pct": 67.6,
+     "nearest_opp_le3_pct": 9.0,
+     "nearest_mate_median_m": 9.44,
+     "nearest_mate_excl_sender_median_m": 13.89,
+     "next_action": {
+      "後ろ向きパス": 42,
+      "喪失（受け手の次行動なし）": 23,
+      "前向きパス": 22,
+      "クロス": 8,
+      "横向きパス": 8,
+      "保持継続（15秒以内に次行動なし）": 8
+     },
+     "next_back_or_loss_pct": 58.6,
+     "next_forward_or_cross_or_shot_pct": 27.0,
+     "move_ay_max_gain_median_m": 2.63,
+     "move_ay_end_change_median_m": 1.83,
+     "move_lx_end_change_median_m": -0.43,
+     "move_sec_median": 1.75,
+     "move_ay_max_gain_ge5_pct": 29.7,
+     "passed_nearest_opp_pct": 60.4,
+     "passed_nearest_opp_by2_pct": 49.5,
+     "shot15_n": 12,
+     "shot15_pct": 10.8,
+     "xg15_sum": 0.948,
+     "xg15_per": 0.0085,
+     "loss15_pct": 61.3,
+     "cross_next_n": 8,
+     "cross_next": {
+      "label": "Shuka Kitahara 次行動クロス",
+      "n": 8,
+      "nearest_opp_median_m": 3.64,
+      "clean_gt3_n": 5,
+      "clean_gt3_pct": 62.5,
+      "clean_gt5_n": 2,
+      "clean_gt5_pct": 25.0,
+      "nearest_opp_le2_pct": 25.0,
+      "height": {
+       "ハイボール": 3,
+       "ミドルボール": 2,
+       "ローボール": 3
+      },
+      "completed_n": 2,
+      "completed_pct": 25.0,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 4.5,
+      "box_mates_ge3_pct": 100.0,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.0,
+      "zone": {
+       "ファイナルサード左ワイド": 7,
+       "ファイナルサード左ハーフスペース": 1
+      }
+     }
+    },
+    "Yua Sasai": {
+     "label": "Yua Sasai",
+     "n": 9,
+     "senders": {
+      "Yuna Hazekawa": 5,
+      "Shuka Kitahara": 2,
+      "Moe Tomoe": 1,
+      "Yurara Hamada": 1
+     },
+     "end_lane": {
+      "ワイド": 9
+     },
+     "end_third": {
+      "ファイナルサード": 9
+     },
+     "nearest_opp_median_m": 13.55,
+     "nearest_opp_ge5_pct": 77.8,
+     "nearest_opp_le3_pct": 11.1,
+     "nearest_mate_median_m": 15.31,
+     "nearest_mate_excl_sender_median_m": 17.4,
+     "next_action": {
+      "後ろ向きパス": 5,
+      "クロス": 2,
+      "前向きパス": 1,
+      "横向きパス": 1
+     },
+     "next_back_or_loss_pct": 55.6,
+     "next_forward_or_cross_or_shot_pct": 33.3,
+     "move_ay_max_gain_median_m": 0.7,
+     "move_ay_end_change_median_m": 0.3,
+     "move_lx_end_change_median_m": -2.96,
+     "move_sec_median": 2.0,
+     "move_ay_max_gain_ge5_pct": 11.1,
+     "passed_nearest_opp_pct": 66.7,
+     "passed_nearest_opp_by2_pct": 44.4,
+     "shot15_n": 1,
+     "shot15_pct": 11.1,
+     "xg15_sum": 0.146,
+     "xg15_per": 0.0162,
+     "loss15_pct": 66.7,
+     "cross_next_n": 2,
+     "cross_next": {
+      "label": "Yua Sasai 次行動クロス",
+      "n": 2,
+      "nearest_opp_median_m": 4.18,
+      "clean_gt3_n": 2,
+      "clean_gt3_pct": 100.0,
+      "clean_gt5_n": 1,
+      "clean_gt5_pct": 50.0,
+      "nearest_opp_le2_pct": 0.0,
+      "height": {
+       "ミドルボール": 1,
+       "ローボール": 1
+      },
+      "completed_n": 0,
+      "completed_pct": 0.0,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 3.5,
+      "box_mates_ge3_pct": 100.0,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.0,
+      "zone": {
+       "ファイナルサード左ハーフスペース": 2
+      }
+     }
+    },
+    "Yuna Hazekawa": {
+     "label": "Yuna Hazekawa",
+     "n": 24,
+     "senders": {
+      "Shuka Kitahara": 12,
+      "Patrícia Barreiros": 4,
+      "Emma Viklund": 4,
+      "Nonoka Nagao": 2,
+      "Momo Nakao": 1,
+      "Yurara Hamada": 1
+     },
+     "end_lane": {
+      "ワイド": 24
+     },
+     "end_third": {
+      "ファイナルサード": 24
+     },
+     "nearest_opp_median_m": 3.57,
+     "nearest_opp_ge5_pct": 41.7,
+     "nearest_opp_le3_pct": 41.7,
+     "nearest_mate_median_m": 7.7,
+     "nearest_mate_excl_sender_median_m": 11.08,
+     "next_action": {
+      "後ろ向きパス": 8,
+      "前向きパス": 8,
+      "喪失（受け手の次行動なし）": 5,
+      "クロス": 2,
+      "横向きパス": 1
+     },
+     "next_back_or_loss_pct": 54.2,
+     "next_forward_or_cross_or_shot_pct": 41.7,
+     "move_ay_max_gain_median_m": 0.23,
+     "move_ay_end_change_median_m": 0.08,
+     "move_lx_end_change_median_m": -1.06,
+     "move_sec_median": 1.0,
+     "move_ay_max_gain_ge5_pct": 8.3,
+     "passed_nearest_opp_pct": 29.2,
+     "passed_nearest_opp_by2_pct": 16.7,
+     "shot15_n": 5,
+     "shot15_pct": 20.8,
+     "xg15_sum": 0.18,
+     "xg15_per": 0.0075,
+     "loss15_pct": 54.2,
+     "cross_next_n": 2,
+     "cross_next": {
+      "label": "Yuna Hazekawa 次行動クロス",
+      "n": 2,
+      "nearest_opp_median_m": 1.67,
+      "clean_gt3_n": 0,
+      "clean_gt3_pct": 0.0,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 100.0,
+      "height": {
+       "ハイボール": 1,
+       "ローボール": 1
+      },
+      "completed_n": 1,
+      "completed_pct": 50.0,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 4.0,
+      "box_mates_ge3_pct": 100.0,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.0,
+      "zone": {
+       "ファイナルサード左ワイド": 1,
+       "ファイナルサード左ハーフスペース": 1
+      }
+     }
+    },
+    "Yurara Hamada": {
+     "label": "Yurara Hamada",
+     "n": 29,
+     "senders": {
+      "Nonoka Nagao": 8,
+      "Shuka Kitahara": 5,
+      "Miho Kamogawa": 4,
+      "Momo Nakao": 3,
+      "Moe Tomoe": 2,
+      "Yuna Hazekawa": 2,
+      "Mayu Otake": 1,
+      "Namie Shimabukuro": 1,
+      "Patrícia Barreiros": 1,
+      "Yua Sasai": 1,
+      "Riko Tsutsui": 1
+     },
+     "end_lane": {
+      "ワイド": 29
+     },
+     "end_third": {
+      "ファイナルサード": 29
+     },
+     "nearest_opp_median_m": 4.97,
+     "nearest_opp_ge5_pct": 48.3,
+     "nearest_opp_le3_pct": 13.8,
+     "nearest_mate_median_m": 12.86,
+     "nearest_mate_excl_sender_median_m": 16.59,
+     "next_action": {
+      "後ろ向きパス": 10,
+      "喪失（受け手の次行動なし）": 10,
+      "クロス": 4,
+      "前向きパス": 3,
+      "横向きパス": 2
+     },
+     "next_back_or_loss_pct": 69.0,
+     "next_forward_or_cross_or_shot_pct": 24.1,
+     "move_ay_max_gain_median_m": 2.89,
+     "move_ay_end_change_median_m": 2.21,
+     "move_lx_end_change_median_m": -1.7,
+     "move_sec_median": 2.25,
+     "move_ay_max_gain_ge5_pct": 34.5,
+     "passed_nearest_opp_pct": 72.4,
+     "passed_nearest_opp_by2_pct": 55.2,
+     "shot15_n": 5,
+     "shot15_pct": 17.2,
+     "xg15_sum": 0.23,
+     "xg15_per": 0.0079,
+     "loss15_pct": 58.6,
+     "cross_next_n": 4,
+     "cross_next": {
+      "label": "Yurara Hamada 次行動クロス",
+      "n": 4,
+      "nearest_opp_median_m": 3.57,
+      "clean_gt3_n": 3,
+      "clean_gt3_pct": 75.0,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 0.0,
+      "height": {
+       "ハイボール": 3,
+       "ミドルボール": 1
+      },
+      "completed_n": 2,
+      "completed_pct": 50.0,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 3.0,
+      "box_mates_ge3_pct": 75.0,
+      "xg20_sum": 0.128,
+      "xg20_per": 0.0321,
+      "xg15_sum": 0.128,
+      "zone": {
+       "ファイナルサード左ワイド": 4
+      }
+     }
+    },
+    "未同定": {
+     "label": "未同定",
+     "n": 3,
+     "senders": {
+      "Shuka Kitahara": 2,
+      "Yua Sasai": 1
+     },
+     "end_lane": {
+      "ワイド": 3
+     },
+     "end_third": {
+      "ファイナルサード": 3
+     },
+     "nearest_opp_median_m": 7.76,
+     "nearest_opp_ge5_pct": 66.7,
+     "nearest_opp_le3_pct": 0.0,
+     "nearest_mate_median_m": 15.45,
+     "nearest_mate_excl_sender_median_m": 17.14,
+     "next_action": {
+      "クロス": 1,
+      "横向きパス": 1,
+      "後ろ向きパス": 1
+     },
+     "next_back_or_loss_pct": 33.3,
+     "next_forward_or_cross_or_shot_pct": 33.3,
+     "move_ay_max_gain_median_m": 7.06,
+     "move_ay_end_change_median_m": 6.55,
+     "move_lx_end_change_median_m": -1.12,
+     "move_sec_median": 3.0,
+     "move_ay_max_gain_ge5_pct": 100.0,
+     "passed_nearest_opp_pct": 100.0,
+     "passed_nearest_opp_by2_pct": 100.0,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 100.0,
+     "cross_next_n": 1,
+     "cross_next": {
+      "label": "未同定 次行動クロス",
+      "n": 1,
+      "nearest_opp_median_m": 4.81,
+      "clean_gt3_n": 1,
+      "clean_gt3_pct": 100.0,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 0.0,
+      "height": {
+       "ハイボール": 1
+      },
+      "completed_n": 1,
+      "completed_pct": 100.0,
+      "end_in_box_pct": 0.0,
+      "box_mates_median": 1,
+      "box_mates_ge3_pct": 0.0,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.0,
+      "zone": {
+       "ファイナルサード左ワイド": 1
+      }
+     }
+    }
+   }
+  },
+  "final_third_right_wide_arrival": {
+   "summary": {
+    "label": "ファイナルサード右ワイド到達",
+    "n": 327,
+    "senders": {
+     "Namie Shimabukuro": 101,
+     "Yua Sasai": 65,
+     "Moe Tomoe": 49,
+     "Patrícia Barreiros": 18,
+     "Aki Kiryu": 15,
+     "Momo Nakao": 14,
+     "Yuna Hazekawa": 14,
+     "Yurara Hamada": 13,
+     "Emma Viklund": 11,
+     "Mayu Otake": 10,
+     "Daria Sokołowska": 7,
+     "Shuka Kitahara": 5,
+     "Miho Kamogawa": 2,
+     "Nonoka Nagao": 1,
+     "Riko Tsutsui": 1,
+     "Sakurako Ohashi": 1
+    },
+    "end_lane": {
+     "ワイド": 327
+    },
+    "end_third": {
+     "ファイナルサード": 327
+    },
+    "nearest_opp_median_m": 5.91,
+    "nearest_opp_ge5_pct": 58.7,
+    "nearest_opp_le3_pct": 15.9,
+    "nearest_mate_median_m": 10.81,
+    "nearest_mate_excl_sender_median_m": 13.73,
+    "next_action": {
+     "後ろ向きパス": 88,
+     "前向きパス": 66,
+     "クロス": 63,
+     "喪失（受け手の次行動なし）": 61,
+     "保持継続（15秒以内に次行動なし）": 27,
+     "横向きパス": 21,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 45.6,
+    "next_forward_or_cross_or_shot_pct": 39.8,
+    "move_ay_max_gain_median_m": 3.21,
+    "move_ay_end_change_median_m": 2.46,
+    "move_lx_end_change_median_m": 0.65,
+    "move_sec_median": 2.5,
+    "move_ay_max_gain_ge5_pct": 37.0,
+    "passed_nearest_opp_pct": 69.4,
+    "passed_nearest_opp_by2_pct": 58.7,
+    "shot15_n": 27,
+    "shot15_pct": 8.3,
+    "xg15_sum": 3.686,
+    "xg15_per": 0.0113,
+    "loss15_pct": 69.4,
+    "cross_next_n": 63,
+    "cross_next": {
+     "label": "ファイナルサード右ワイド到達 次行動クロス",
+     "n": 63,
+     "nearest_opp_median_m": 3.57,
+     "clean_gt3_n": 44,
+     "clean_gt3_pct": 69.8,
+     "clean_gt5_n": 11,
+     "clean_gt5_pct": 17.5,
+     "nearest_opp_le2_pct": 6.3,
+     "height": {
+      "ミドルボール": 9,
+      "ハイボール": 38,
+      "ローボール": 16
+     },
+     "completed_n": 10,
+     "completed_pct": 15.9,
+     "end_in_box_pct": 95.2,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 73.0,
+     "xg20_sum": 1.396,
+     "xg20_per": 0.0222,
+     "xg15_sum": 1.935,
+     "zone": {
+      "ファイナルサード右ワイド": 52,
+      "ファイナルサード右ハーフスペース": 11
+     }
+    }
+   },
+   "receivers": {
+    "Moe Tomoe": 149,
+    "Namie Shimabukuro": 57,
+    "Yua Sasai": 40,
+    "Yurara Hamada": 32,
+    "Aki Kiryu": 23,
+    "Shuka Kitahara": 11,
+    "Patrícia Barreiros": 5,
+    "Momo Nakao": 3,
+    "Mayu Otake": 2,
+    "Emma Viklund": 2,
+    "Daria Sokołowska": 2,
+    "Miho Kamogawa": 1
+   },
+   "shot15_shooters": {
+    "Mayu Otake": 8,
+    "Emma Viklund": 5,
+    "Yurara Hamada": 5,
+    "Patrícia Barreiros": 3,
+    "Aki Kiryu": 2,
+    "Moe Tomoe": 2,
+    "Yuna Hazekawa": 1,
+    "Yua Sasai": 1
+   },
+   "by_receiver": {
+    "Aki Kiryu": {
+     "label": "Aki Kiryu",
+     "n": 23,
+     "senders": {
+      "Yua Sasai": 6,
+      "Namie Shimabukuro": 5,
+      "Momo Nakao": 3,
+      "Emma Viklund": 2,
+      "Yuna Hazekawa": 2,
+      "Daria Sokołowska": 2,
+      "Shuka Kitahara": 1,
+      "Mayu Otake": 1,
+      "Yurara Hamada": 1
+     },
+     "end_lane": {
+      "ワイド": 23
+     },
+     "end_third": {
+      "ファイナルサード": 23
+     },
+     "nearest_opp_median_m": 5.68,
+     "nearest_opp_ge5_pct": 65.2,
+     "nearest_opp_le3_pct": 13.0,
+     "nearest_mate_median_m": 13.23,
+     "nearest_mate_excl_sender_median_m": 14.77,
+     "next_action": {
+      "喪失（受け手の次行動なし）": 6,
+      "クロス": 6,
+      "後ろ向きパス": 5,
+      "保持継続（15秒以内に次行動なし）": 2,
+      "前向きパス": 2,
+      "横向きパス": 2
+     },
+     "next_back_or_loss_pct": 47.8,
+     "next_forward_or_cross_or_shot_pct": 34.8,
+     "move_ay_max_gain_median_m": 4.16,
+     "move_ay_end_change_median_m": 4.16,
+     "move_lx_end_change_median_m": 0.33,
+     "move_sec_median": 2.5,
+     "move_ay_max_gain_ge5_pct": 39.1,
+     "passed_nearest_opp_pct": 69.6,
+     "passed_nearest_opp_by2_pct": 65.2,
+     "shot15_n": 2,
+     "shot15_pct": 8.7,
+     "xg15_sum": 0.764,
+     "xg15_per": 0.0332,
+     "loss15_pct": 73.9,
+     "cross_next_n": 6,
+     "cross_next": {
+      "label": "Aki Kiryu 次行動クロス",
+      "n": 6,
+      "nearest_opp_median_m": 3.27,
+      "clean_gt3_n": 4,
+      "clean_gt3_pct": 66.7,
+      "clean_gt5_n": 1,
+      "clean_gt5_pct": 16.7,
+      "nearest_opp_le2_pct": 33.3,
+      "height": {
+       "ハイボール": 4,
+       "ミドルボール": 1,
+       "ローボール": 1
+      },
+      "completed_n": 1,
+      "completed_pct": 16.7,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 2.5,
+      "box_mates_ge3_pct": 50.0,
+      "xg20_sum": 0.197,
+      "xg20_per": 0.0329,
+      "xg15_sum": 0.197,
+      "zone": {
+       "ファイナルサード右ワイド": 5,
+       "ファイナルサード右ハーフスペース": 1
+      }
+     }
+    },
+    "Daria Sokołowska": {
+     "label": "Daria Sokołowska",
+     "n": 2,
+     "senders": {
+      "Aki Kiryu": 1,
+      "Namie Shimabukuro": 1
+     },
+     "end_lane": {
+      "ワイド": 2
+     },
+     "end_third": {
+      "ファイナルサード": 2
+     },
+     "nearest_opp_median_m": 11.11,
+     "nearest_opp_ge5_pct": 100.0,
+     "nearest_opp_le3_pct": 0.0,
+     "nearest_mate_median_m": 7.03,
+     "nearest_mate_excl_sender_median_m": 9.49,
+     "next_action": {
+      "前向きパス": 1,
+      "後ろ向きパス": 1
+     },
+     "next_back_or_loss_pct": 50.0,
+     "next_forward_or_cross_or_shot_pct": 50.0,
+     "move_ay_max_gain_median_m": 2.12,
+     "move_ay_end_change_median_m": 2.12,
+     "move_lx_end_change_median_m": -0.43,
+     "move_sec_median": 1.75,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 0.0,
+     "passed_nearest_opp_by2_pct": 0.0,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 100.0,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Daria Sokołowska 次行動クロス",
+      "n": 0
+     }
+    },
+    "Emma Viklund": {
+     "label": "Emma Viklund",
+     "n": 2,
+     "senders": {
+      "Miho Kamogawa": 1,
+      "Momo Nakao": 1
+     },
+     "end_lane": {
+      "ワイド": 2
+     },
+     "end_third": {
+      "ファイナルサード": 2
+     },
+     "nearest_opp_median_m": 5.25,
+     "nearest_opp_ge5_pct": 50.0,
+     "nearest_opp_le3_pct": 0.0,
+     "nearest_mate_median_m": 10.37,
+     "nearest_mate_excl_sender_median_m": 10.37,
+     "next_action": {
+      "後ろ向きパス": 2
+     },
+     "next_back_or_loss_pct": 100.0,
+     "next_forward_or_cross_or_shot_pct": 0.0,
+     "move_ay_max_gain_median_m": 10.64,
+     "move_ay_end_change_median_m": 10.64,
+     "move_lx_end_change_median_m": -2.47,
+     "move_sec_median": 2.62,
+     "move_ay_max_gain_ge5_pct": 100.0,
+     "passed_nearest_opp_pct": 100.0,
+     "passed_nearest_opp_by2_pct": 100.0,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 100.0,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Emma Viklund 次行動クロス",
+      "n": 0
+     }
+    },
+    "Mayu Otake": {
+     "label": "Mayu Otake",
+     "n": 2,
+     "senders": {
+      "Yua Sasai": 1,
+      "Moe Tomoe": 1
+     },
+     "end_lane": {
+      "ワイド": 2
+     },
+     "end_third": {
+      "ファイナルサード": 2
+     },
+     "nearest_opp_median_m": 4.3,
+     "nearest_opp_ge5_pct": 50.0,
+     "nearest_opp_le3_pct": 50.0,
+     "nearest_mate_median_m": 12.77,
+     "nearest_mate_excl_sender_median_m": 12.77,
+     "next_action": {
+      "横向きパス": 1,
+      "喪失（受け手の次行動なし）": 1
+     },
+     "next_back_or_loss_pct": 50.0,
+     "next_forward_or_cross_or_shot_pct": 0.0,
+     "move_ay_max_gain_median_m": 13.39,
+     "move_ay_end_change_median_m": 12.98,
+     "move_lx_end_change_median_m": 3.33,
+     "move_sec_median": 4.0,
+     "move_ay_max_gain_ge5_pct": 100.0,
+     "passed_nearest_opp_pct": 100.0,
+     "passed_nearest_opp_by2_pct": 100.0,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 100.0,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Mayu Otake 次行動クロス",
+      "n": 0
+     }
+    },
+    "Miho Kamogawa": {
+     "label": "Miho Kamogawa",
+     "n": 1,
+     "senders": {
+      "Yua Sasai": 1
+     },
+     "end_lane": {
+      "ワイド": 1
+     },
+     "end_third": {
+      "ファイナルサード": 1
+     },
+     "nearest_opp_median_m": 14.76,
+     "nearest_opp_ge5_pct": 100.0,
+     "nearest_opp_le3_pct": 0.0,
+     "nearest_mate_median_m": 9.54,
+     "nearest_mate_excl_sender_median_m": 9.54,
+     "next_action": {
+      "喪失（受け手の次行動なし）": 1
+     },
+     "next_back_or_loss_pct": 100.0,
+     "next_forward_or_cross_or_shot_pct": 0.0,
+     "move_ay_max_gain_median_m": 0.13,
+     "move_ay_end_change_median_m": -1.46,
+     "move_lx_end_change_median_m": -0.4,
+     "move_sec_median": 2.5,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 0.0,
+     "passed_nearest_opp_by2_pct": 0.0,
+     "shot15_n": 1,
+     "shot15_pct": 100.0,
+     "xg15_sum": 0.033,
+     "xg15_per": 0.0334,
+     "loss15_pct": 100.0,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Miho Kamogawa 次行動クロス",
+      "n": 0
+     }
+    },
+    "Moe Tomoe": {
+     "label": "Moe Tomoe",
+     "n": 149,
+     "senders": {
+      "Namie Shimabukuro": 66,
+      "Yua Sasai": 33,
+      "Yuna Hazekawa": 9,
+      "Momo Nakao": 8,
+      "Mayu Otake": 7,
+      "Patrícia Barreiros": 6,
+      "Emma Viklund": 6,
+      "Shuka Kitahara": 4,
+      "Aki Kiryu": 4,
+      "Miho Kamogawa": 1,
+      "Nonoka Nagao": 1,
+      "Riko Tsutsui": 1,
+      "Sakurako Ohashi": 1,
+      "Yurara Hamada": 1,
+      "Daria Sokołowska": 1
+     },
+     "end_lane": {
+      "ワイド": 149
+     },
+     "end_third": {
+      "ファイナルサード": 149
+     },
+     "nearest_opp_median_m": 5.39,
+     "nearest_opp_ge5_pct": 53.0,
+     "nearest_opp_le3_pct": 20.1,
+     "nearest_mate_median_m": 11.2,
+     "nearest_mate_excl_sender_median_m": 13.41,
+     "next_action": {
+      "後ろ向きパス": 42,
+      "クロス": 35,
+      "喪失（受け手の次行動なし）": 26,
+      "前向きパス": 24,
+      "保持継続（15秒以内に次行動なし）": 14,
+      "横向きパス": 7,
+      "シュート": 1
+     },
+     "next_back_or_loss_pct": 45.6,
+     "next_forward_or_cross_or_shot_pct": 40.3,
+     "move_ay_max_gain_median_m": 4.32,
+     "move_ay_end_change_median_m": 3.56,
+     "move_lx_end_change_median_m": 0.98,
+     "move_sec_median": 3.0,
+     "move_ay_max_gain_ge5_pct": 44.3,
+     "passed_nearest_opp_pct": 75.2,
+     "passed_nearest_opp_by2_pct": 63.8,
+     "shot15_n": 16,
+     "shot15_pct": 10.7,
+     "xg15_sum": 1.704,
+     "xg15_per": 0.0114,
+     "loss15_pct": 66.4,
+     "cross_next_n": 35,
+     "cross_next": {
+      "label": "Moe Tomoe 次行動クロス",
+      "n": 35,
+      "nearest_opp_median_m": 3.57,
+      "clean_gt3_n": 23,
+      "clean_gt3_pct": 65.7,
+      "clean_gt5_n": 7,
+      "clean_gt5_pct": 20.0,
+      "nearest_opp_le2_pct": 2.9,
+      "height": {
+       "ミドルボール": 6,
+       "ハイボール": 19,
+       "ローボール": 10
+      },
+      "completed_n": 7,
+      "completed_pct": 20.0,
+      "end_in_box_pct": 94.3,
+      "box_mates_median": 4,
+      "box_mates_ge3_pct": 80.0,
+      "xg20_sum": 0.731,
+      "xg20_per": 0.0209,
+      "xg15_sum": 1.026,
+      "zone": {
+       "ファイナルサード右ワイド": 28,
+       "ファイナルサード右ハーフスペース": 7
+      }
+     }
+    },
+    "Momo Nakao": {
+     "label": "Momo Nakao",
+     "n": 3,
+     "senders": {
+      "Moe Tomoe": 2,
+      "Namie Shimabukuro": 1
+     },
+     "end_lane": {
+      "ワイド": 3
+     },
+     "end_third": {
+      "ファイナルサード": 3
+     },
+     "nearest_opp_median_m": 4.99,
+     "nearest_opp_ge5_pct": 33.3,
+     "nearest_opp_le3_pct": 33.3,
+     "nearest_mate_median_m": 6.2,
+     "nearest_mate_excl_sender_median_m": 9.36,
+     "next_action": {
+      "前向きパス": 2,
+      "保持継続（15秒以内に次行動なし）": 1
+     },
+     "next_back_or_loss_pct": 0.0,
+     "next_forward_or_cross_or_shot_pct": 66.7,
+     "move_ay_max_gain_median_m": 1.14,
+     "move_ay_end_change_median_m": 1.14,
+     "move_lx_end_change_median_m": 0.31,
+     "move_sec_median": 1.5,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 66.7,
+     "passed_nearest_opp_by2_pct": 33.3,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 33.3,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Momo Nakao 次行動クロス",
+      "n": 0
+     }
+    },
+    "Namie Shimabukuro": {
+     "label": "Namie Shimabukuro",
+     "n": 57,
+     "senders": {
+      "Moe Tomoe": 25,
+      "Yua Sasai": 13,
+      "Patrícia Barreiros": 7,
+      "Aki Kiryu": 3,
+      "Yurara Hamada": 3,
+      "Momo Nakao": 2,
+      "Daria Sokołowska": 2,
+      "Mayu Otake": 1,
+      "Yuna Hazekawa": 1
+     },
+     "end_lane": {
+      "ワイド": 57
+     },
+     "end_third": {
+      "ファイナルサード": 57
+     },
+     "nearest_opp_median_m": 8.36,
+     "nearest_opp_ge5_pct": 78.9,
+     "nearest_opp_le3_pct": 7.0,
+     "nearest_mate_median_m": 9.72,
+     "nearest_mate_excl_sender_median_m": 11.0,
+     "next_action": {
+      "前向きパス": 20,
+      "後ろ向きパス": 14,
+      "喪失（受け手の次行動なし）": 10,
+      "横向きパス": 5,
+      "保持継続（15秒以内に次行動なし）": 4,
+      "クロス": 4
+     },
+     "next_back_or_loss_pct": 42.1,
+     "next_forward_or_cross_or_shot_pct": 42.1,
+     "move_ay_max_gain_median_m": 0.72,
+     "move_ay_end_change_median_m": -0.06,
+     "move_lx_end_change_median_m": 0.31,
+     "move_sec_median": 1.5,
+     "move_ay_max_gain_ge5_pct": 19.3,
+     "passed_nearest_opp_pct": 45.6,
+     "passed_nearest_opp_by2_pct": 35.1,
+     "shot15_n": 4,
+     "shot15_pct": 7.0,
+     "xg15_sum": 0.402,
+     "xg15_per": 0.0071,
+     "loss15_pct": 68.4,
+     "cross_next_n": 4,
+     "cross_next": {
+      "label": "Namie Shimabukuro 次行動クロス",
+      "n": 4,
+      "nearest_opp_median_m": 3.91,
+      "clean_gt3_n": 3,
+      "clean_gt3_pct": 75.0,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 0.0,
+      "height": {
+       "ハイボール": 3,
+       "ローボール": 1
+      },
+      "completed_n": 0,
+      "completed_pct": 0.0,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 5.0,
+      "box_mates_ge3_pct": 100.0,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.0,
+      "zone": {
+       "ファイナルサード右ワイド": 4
+      }
+     }
+    },
+    "Patrícia Barreiros": {
+     "label": "Patrícia Barreiros",
+     "n": 5,
+     "senders": {
+      "Namie Shimabukuro": 3,
+      "Moe Tomoe": 1,
+      "Yurara Hamada": 1
+     },
+     "end_lane": {
+      "ワイド": 5
+     },
+     "end_third": {
+      "ファイナルサード": 5
+     },
+     "nearest_opp_median_m": 8.77,
+     "nearest_opp_ge5_pct": 100.0,
+     "nearest_opp_le3_pct": 0.0,
+     "nearest_mate_median_m": 10.89,
+     "nearest_mate_excl_sender_median_m": 15.74,
+     "next_action": {
+      "前向きパス": 4,
+      "横向きパス": 1
+     },
+     "next_back_or_loss_pct": 0.0,
+     "next_forward_or_cross_or_shot_pct": 80.0,
+     "move_ay_max_gain_median_m": 0.54,
+     "move_ay_end_change_median_m": 0.27,
+     "move_lx_end_change_median_m": 0.79,
+     "move_sec_median": 2.0,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 20.0,
+     "passed_nearest_opp_by2_pct": 20.0,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 100.0,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Patrícia Barreiros 次行動クロス",
+      "n": 0
+     }
+    },
+    "Shuka Kitahara": {
+     "label": "Shuka Kitahara",
+     "n": 11,
+     "senders": {
+      "Yua Sasai": 4,
+      "Moe Tomoe": 3,
+      "Namie Shimabukuro": 2,
+      "Yuna Hazekawa": 1,
+      "Yurara Hamada": 1
+     },
+     "end_lane": {
+      "ワイド": 11
+     },
+     "end_third": {
+      "ファイナルサード": 11
+     },
+     "nearest_opp_median_m": 9.11,
+     "nearest_opp_ge5_pct": 100.0,
+     "nearest_opp_le3_pct": 0.0,
+     "nearest_mate_median_m": 7.47,
+     "nearest_mate_excl_sender_median_m": 13.75,
+     "next_action": {
+      "後ろ向きパス": 5,
+      "前向きパス": 4,
+      "保持継続（15秒以内に次行動なし）": 1,
+      "横向きパス": 1
+     },
+     "next_back_or_loss_pct": 45.5,
+     "next_forward_or_cross_or_shot_pct": 36.4,
+     "move_ay_max_gain_median_m": 0.0,
+     "move_ay_end_change_median_m": -0.21,
+     "move_lx_end_change_median_m": 1.23,
+     "move_sec_median": 1.5,
+     "move_ay_max_gain_ge5_pct": 0.0,
+     "passed_nearest_opp_pct": 45.5,
+     "passed_nearest_opp_by2_pct": 36.4,
+     "shot15_n": 0,
+     "shot15_pct": 0.0,
+     "xg15_sum": 0.0,
+     "xg15_per": 0.0,
+     "loss15_pct": 54.5,
+     "cross_next_n": 0,
+     "cross_next": {
+      "label": "Shuka Kitahara 次行動クロス",
+      "n": 0
+     }
+    },
+    "Yua Sasai": {
+     "label": "Yua Sasai",
+     "n": 40,
+     "senders": {
+      "Moe Tomoe": 17,
+      "Namie Shimabukuro": 8,
+      "Aki Kiryu": 7,
+      "Yurara Hamada": 6,
+      "Emma Viklund": 2
+     },
+     "end_lane": {
+      "ワイド": 40
+     },
+     "end_third": {
+      "ファイナルサード": 40
+     },
+     "nearest_opp_median_m": 4.09,
+     "nearest_opp_ge5_pct": 40.0,
+     "nearest_opp_le3_pct": 25.0,
+     "nearest_mate_median_m": 10.01,
+     "nearest_mate_excl_sender_median_m": 15.83,
+     "next_action": {
+      "後ろ向きパス": 12,
+      "喪失（受け手の次行動なし）": 12,
+      "クロス": 7,
+      "保持継続（15秒以内に次行動なし）": 4,
+      "前向きパス": 3,
+      "横向きパス": 2
+     },
+     "next_back_or_loss_pct": 60.0,
+     "next_forward_or_cross_or_shot_pct": 25.0,
+     "move_ay_max_gain_median_m": 3.87,
+     "move_ay_end_change_median_m": 3.33,
+     "move_lx_end_change_median_m": -0.32,
+     "move_sec_median": 2.25,
+     "move_ay_max_gain_ge5_pct": 35.0,
+     "passed_nearest_opp_pct": 80.0,
+     "passed_nearest_opp_by2_pct": 62.5,
+     "shot15_n": 2,
+     "shot15_pct": 5.0,
+     "xg15_sum": 0.261,
+     "xg15_per": 0.0065,
+     "loss15_pct": 72.5,
+     "cross_next_n": 7,
+     "cross_next": {
+      "label": "Yua Sasai 次行動クロス",
+      "n": 7,
+      "nearest_opp_median_m": 3.19,
+      "clean_gt3_n": 4,
+      "clean_gt3_pct": 57.1,
+      "clean_gt5_n": 0,
+      "clean_gt5_pct": 0.0,
+      "nearest_opp_le2_pct": 14.3,
+      "height": {
+       "ハイボール": 5,
+       "ミドルボール": 1,
+       "ローボール": 1
+      },
+      "completed_n": 1,
+      "completed_pct": 14.3,
+      "end_in_box_pct": 100.0,
+      "box_mates_median": 3,
+      "box_mates_ge3_pct": 57.1,
+      "xg20_sum": 0.0,
+      "xg20_per": 0.0,
+      "xg15_sum": 0.243,
+      "zone": {
+       "ファイナルサード右ワイド": 6,
+       "ファイナルサード右ハーフスペース": 1
+      }
+     }
+    },
+    "Yurara Hamada": {
+     "label": "Yurara Hamada",
+     "n": 32,
+     "senders": {
+      "Namie Shimabukuro": 15,
+      "Yua Sasai": 7,
+      "Patrícia Barreiros": 5,
+      "Daria Sokołowska": 2,
+      "Mayu Otake": 1,
+      "Yuna Hazekawa": 1,
+      "Emma Viklund": 1
+     },
+     "end_lane": {
+      "ワイド": 32
+     },
+     "end_third": {
+      "ファイナルサード": 32
+     },
+     "nearest_opp_median_m": 4.9,
+     "nearest_opp_ge5_pct": 46.9,
+     "nearest_opp_le3_pct": 9.4,
+     "nearest_mate_median_m": 12.75,
+     "nearest_mate_excl_sender_median_m": 14.14,
+     "next_action": {
+      "クロス": 11,
+      "後ろ向きパス": 7,
+      "前向きパス": 6,
+      "喪失（受け手の次行動なし）": 5,
+      "横向きパス": 2,
+      "保持継続（15秒以内に次行動なし）": 1
+     },
+     "next_back_or_loss_pct": 37.5,
+     "next_forward_or_cross_or_shot_pct": 53.1,
+     "move_ay_max_gain_median_m": 5.1,
+     "move_ay_end_change_median_m": 5.1,
+     "move_lx_end_change_median_m": 1.02,
+     "move_sec_median": 2.75,
+     "move_ay_max_gain_ge5_pct": 53.1,
+     "passed_nearest_opp_pct": 90.6,
+     "passed_nearest_opp_by2_pct": 84.4,
+     "shot15_n": 2,
+     "shot15_pct": 6.2,
+     "xg15_sum": 0.521,
+     "xg15_per": 0.0163,
+     "loss15_pct": 75.0,
+     "cross_next_n": 11,
+     "cross_next": {
+      "label": "Yurara Hamada 次行動クロス",
+      "n": 11,
+      "nearest_opp_median_m": 4.3,
+      "clean_gt3_n": 10,
+      "clean_gt3_pct": 90.9,
+      "clean_gt5_n": 3,
+      "clean_gt5_pct": 27.3,
+      "nearest_opp_le2_pct": 0.0,
+      "height": {
+       "ハイボール": 7,
+       "ローボール": 3,
+       "ミドルボール": 1
+      },
+      "completed_n": 1,
+      "completed_pct": 9.1,
+      "end_in_box_pct": 90.9,
+      "box_mates_median": 3,
+      "box_mates_ge3_pct": 63.6,
+      "xg20_sum": 0.468,
+      "xg20_per": 0.0425,
+      "xg15_sum": 0.468,
+      "zone": {
+       "ファイナルサード右ワイド": 9,
+       "ファイナルサード右ハーフスペース": 2
+      }
+     }
+    }
+   }
+  },
+  "kitahara_progressive_shot15_shooters": {
+   "Emma Viklund": 2
+  },
+  "viklund_shots_from_left_wide_receipt15": 1
+ },
+ "pair_profile": {
+  "kitahara_hazekawa": {
+   "label": "Kitahara→Hazekawa",
+   "n": 90,
+   "progressive_n": 6,
+   "progressive_pct": 6.7,
+   "gain_median_m": 0.2,
+   "dist_median_m": 10.49,
+   "start_zone": {
+    "ファイナルサード左ワイド": 31,
+    "ミドルサード左ワイド": 29,
+    "自陣サード左ワイド": 10,
+    "ファイナルサード左ハーフスペース": 7,
+    "ミドルサード左ハーフスペース": 6
+   },
+   "end_zone": {
+    "ミドルサード左ワイド": 22,
+    "ファイナルサード左ハーフスペース": 20,
+    "ミドルサード左ハーフスペース": 20,
+    "ファイナルサード左ワイド": 12,
+    "ファイナルサード中央": 7,
+    "自陣サード左ワイド": 3
+   },
+   "end_third": {
+    "ファイナルサード": 39,
+    "ミドルサード": 44,
+    "自陣サード": 7
+   }
+  },
+  "kitahara_viklund": {
+   "label": "Kitahara→Viklund",
+   "n": 113,
+   "progressive_n": 63,
+   "progressive_pct": 55.8,
+   "gain_median_m": 14.72,
+   "dist_median_m": 16.11,
+   "start_zone": {
+    "ミドルサード左ワイド": 49,
+    "ファイナルサード左ワイド": 24,
+    "自陣サード左ワイド": 20,
+    "自陣サード左ハーフスペース": 6,
+    "ミドルサード左ハーフスペース": 6
+   },
+   "end_zone": {
+    "ミドルサード左ワイド": 50,
+    "ファイナルサード左ワイド": 41,
+    "ファイナルサード左ハーフスペース": 16,
+    "自陣サード左ワイド": 5,
+    "ミドルサード左ハーフスペース": 1
+   },
+   "end_third": {
+    "ファイナルサード": 57,
+    "ミドルサード": 51,
+    "自陣サード": 5
+   }
+  },
+  "shimabukuro_sasai": {
+   "label": "Shimabukuro→Sasai",
+   "n": 63,
+   "progressive_n": 16,
+   "progressive_pct": 25.4,
+   "gain_median_m": 12.39,
+   "dist_median_m": 14.13,
+   "start_zone": {
+    "ミドルサード右ワイド": 14,
+    "ファイナルサード右ワイド": 13,
+    "ミドルサード右ハーフスペース": 13,
+    "自陣サード右ハーフスペース": 9,
+    "自陣サード右ワイド": 7
+   },
+   "end_zone": {
+    "ミドルサード右ハーフスペース": 18,
+    "ファイナルサード右ハーフスペース": 17,
+    "ファイナルサード右ワイド": 8,
+    "ミドルサード右ワイド": 7,
+    "自陣サード中央": 4,
+    "ミドルサード中央": 4
+   },
+   "end_third": {
+    "ファイナルサード": 27,
+    "ミドルサード": 29,
+    "自陣サード": 7
+   }
+  },
+  "shimabukuro_tomoe": {
+   "label": "Shimabukuro→Tomoe",
+   "n": 157,
+   "progressive_n": 60,
+   "progressive_pct": 38.2,
+   "gain_median_m": 12.89,
+   "dist_median_m": 13.88,
+   "start_zone": {
+    "ミドルサード右ワイド": 71,
+    "自陣サード右ワイド": 28,
+    "ファイナルサード右ワイド": 26,
+    "ファイナルサード右ハーフスペース": 14,
+    "ミドルサード右ハーフスペース": 9
+   },
+   "end_zone": {
+    "ミドルサード右ワイド": 69,
+    "ファイナルサード右ワイド": 66,
+    "ファイナルサード右ハーフスペース": 12,
+    "自陣サード右ワイド": 6,
+    "ミドルサード右ハーフスペース": 3,
+    "自陣サード右ハーフスペース": 1
+   },
+   "end_third": {
+    "ミドルサード": 72,
+    "ファイナルサード": 78,
+    "自陣サード": 7
+   }
+  },
+  "viklund_hazekawa": {
+   "label": "Viklund→Hazekawa",
+   "n": 62,
+   "progressive_n": 0,
+   "progressive_pct": 0.0,
+   "gain_median_m": -5.49,
+   "dist_median_m": 9.69,
+   "start_zone": {
+    "ミドルサード左ワイド": 26,
+    "ファイナルサード左ワイド": 15,
+    "ファイナルサード左ハーフスペース": 8,
+    "ファイナルサード中央": 5,
+    "ミドルサード左ハーフスペース": 3
+   },
+   "end_zone": {
+    "ミドルサード左ワイド": 23,
+    "ミドルサード左ハーフスペース": 14,
+    "ファイナルサード中央": 8,
+    "ファイナルサード左ハーフスペース": 7,
+    "ファイナルサード左ワイド": 4,
+    "自陣サード左ハーフスペース": 2
+   },
+   "end_third": {
+    "ミドルサード": 40,
+    "自陣サード": 3,
+    "ファイナルサード": 19
+   }
+  },
+  "tomoe_sasai": {
+   "label": "Tomoe→Sasai",
+   "n": 110,
+   "progressive_n": 20,
+   "progressive_pct": 18.2,
+   "gain_median_m": 2.21,
+   "dist_median_m": 10.64,
+   "start_zone": {
+    "ファイナルサード右ワイド": 50,
+    "ミドルサード右ワイド": 40,
+    "ミドルサード右ハーフスペース": 5,
+    "ファイナルサード右ハーフスペース": 5,
+    "自陣サード右ワイド": 4
+   },
+   "end_zone": {
+    "ファイナルサード右ハーフスペース": 42,
+    "ミドルサード右ハーフスペース": 20,
+    "ミドルサード右ワイド": 18,
+    "ファイナルサード右ワイド": 17,
+    "ファイナルサード中央": 4,
+    "ミドルサード中央": 2
+   },
+   "end_third": {
+    "ミドルサード": 41,
+    "ファイナルサード": 65,
+    "自陣サード": 4
+   }
+  }
+ },
+ "bypass": {
+  "kitahara_progressive_to_viklund_hazekawa_position": {
+   "n": 63,
+   "candidate_on_pitch_n": 60,
+   "available_main_n": 16,
+   "available_main_pct": 26.7,
+   "dist_median_m": 13.16,
+   "fwd_median_m": 0.78,
+   "fwd_ge10_pct": 8.3,
+   "cand_lx_median_m": 15.71,
+   "nearest_opp_median_m": 3.55,
+   "nearest_opp_ge3_pct": 60.0,
+   "lane_clear_pct": 80.0
+  },
+  "kitahara_all_to_viklund_hazekawa_position": {
+   "n": 113,
+   "candidate_on_pitch_n": 105,
+   "available_main_n": 23,
+   "available_main_pct": 21.9,
+   "dist_median_m": 13.17,
+   "fwd_median_m": -1.0,
+   "fwd_ge10_pct": 9.5,
+   "cand_lx_median_m": 16.11,
+   "nearest_opp_median_m": 3.45,
+   "nearest_opp_ge3_pct": 61.9,
+   "lane_clear_pct": 76.2
+  },
+  "shimabukuro_progressive_to_tomoe_sasai_position": {
+   "n": 60,
+   "candidate_on_pitch_n": 60,
+   "available_main_n": 16,
+   "available_main_pct": 26.7,
+   "dist_median_m": 18.9,
+   "fwd_median_m": 14.37,
+   "fwd_ge10_pct": 73.3,
+   "cand_lx_median_m": -14.42,
+   "nearest_opp_median_m": 2.62,
+   "nearest_opp_ge3_pct": 41.7,
+   "lane_clear_pct": 60.0
+  },
+  "shimabukuro_all_to_tomoe_sasai_position": {
+   "n": 157,
+   "candidate_on_pitch_n": 157,
+   "available_main_n": 43,
+   "available_main_pct": 27.4,
+   "dist_median_m": 17.44,
+   "fwd_median_m": 11.11,
+   "fwd_ge10_pct": 53.5,
+   "cand_lx_median_m": -14.5,
+   "nearest_opp_median_m": 2.59,
+   "nearest_opp_ge3_pct": 44.6,
+   "lane_clear_pct": 62.4
+  }
+ },
+ "cross_strata": {
+  "viklund_left_wide": {
+   "label": "Viklund左ワイドクロス",
+   "n": 20,
+   "clean_gt3": {
+    "label": "Viklund左ワイドクロス 最寄り相手3m超",
+    "n": 14,
+    "nearest_opp_median_m": 4.42,
+    "clean_gt3_n": 14,
+    "clean_gt3_pct": 100.0,
+    "clean_gt5_n": 6,
+    "clean_gt5_pct": 42.9,
+    "nearest_opp_le2_pct": 0.0,
+    "height": {
+     "ハイボール": 11,
+     "ミドルボール": 2,
+     "ローボール": 1
+    },
+    "completed_n": 2,
+    "completed_pct": 14.3,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 3.0,
+    "box_mates_ge3_pct": 71.4,
+    "xg20_sum": 0.169,
+    "xg20_per": 0.012,
+    "xg15_sum": 0.169,
+    "zone": {
+     "ファイナルサード左ワイド": 14
+    }
+   },
+   "close_le3": {
+    "label": "Viklund左ワイドクロス 最寄り相手3m以内",
+    "n": 6,
+    "nearest_opp_median_m": 2.09,
+    "clean_gt3_n": 0,
+    "clean_gt3_pct": 0.0,
+    "clean_gt5_n": 0,
+    "clean_gt5_pct": 0.0,
+    "nearest_opp_le2_pct": 50.0,
+    "height": {
+     "ハイボール": 2,
+     "ミドルボール": 2,
+     "ローボール": 2
+    },
+    "completed_n": 0,
+    "completed_pct": 0.0,
+    "end_in_box_pct": 100.0,
+    "box_mates_median": 1.5,
+    "box_mates_ge3_pct": 50.0,
+    "xg20_sum": 0.0,
+    "xg20_per": 0.0,
+    "xg15_sum": 0.0,
+    "zone": {
+     "ファイナルサード左ワイド": 6
+    }
+   },
+   "by_height": {
+    "ローボール": {
+     "label": "Viklund左ワイドクロス ローボール",
+     "n": 3,
+     "nearest_opp_median_m": 1.63,
+     "clean_gt3_n": 1,
+     "clean_gt3_pct": 33.3,
+     "clean_gt5_n": 0,
+     "clean_gt5_pct": 0.0,
+     "nearest_opp_le2_pct": 66.7,
+     "height": {
+      "ローボール": 3
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 0,
+     "box_mates_ge3_pct": 33.3,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 3
+     }
+    },
+    "ミドルボール": {
+     "label": "Viklund左ワイドクロス ミドルボール",
+     "n": 4,
+     "nearest_opp_median_m": 2.98,
+     "clean_gt3_n": 2,
+     "clean_gt3_pct": 50.0,
+     "clean_gt5_n": 0,
+     "clean_gt5_pct": 0.0,
+     "nearest_opp_le2_pct": 25.0,
+     "height": {
+      "ミドルボール": 4
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 1.0,
+     "box_mates_ge3_pct": 25.0,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード左ワイド": 4
+     }
+    },
+    "ハイボール": {
+     "label": "Viklund左ワイドクロス ハイボール",
+     "n": 13,
+     "nearest_opp_median_m": 4.63,
+     "clean_gt3_n": 11,
+     "clean_gt3_pct": 84.6,
+     "clean_gt5_n": 6,
+     "clean_gt5_pct": 46.2,
+     "nearest_opp_le2_pct": 0.0,
+     "height": {
+      "ハイボール": 13
+     },
+     "completed_n": 2,
+     "completed_pct": 15.4,
+     "end_in_box_pct": 100.0,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 84.6,
+     "xg20_sum": 0.169,
+     "xg20_per": 0.013,
+     "xg15_sum": 0.169,
+     "zone": {
+      "ファイナルサード左ワイド": 13
+     }
+    }
+   }
+  },
+  "tomoe_right_wide": {
+   "label": "Tomoe右ワイドクロス",
+   "n": 54,
+   "clean_gt3": {
+    "label": "Tomoe右ワイドクロス 最寄り相手3m超",
+    "n": 40,
+    "nearest_opp_median_m": 5.02,
+    "clean_gt3_n": 40,
+    "clean_gt3_pct": 100.0,
+    "clean_gt5_n": 20,
+    "clean_gt5_pct": 50.0,
+    "nearest_opp_le2_pct": 0.0,
+    "height": {
+     "ハイボール": 30,
+     "ローボール": 6,
+     "ミドルボール": 4
+    },
+    "completed_n": 7,
+    "completed_pct": 17.5,
+    "end_in_box_pct": 92.5,
+    "box_mates_median": 3.0,
+    "box_mates_ge3_pct": 70.0,
+    "xg20_sum": 0.576,
+    "xg20_per": 0.0144,
+    "xg15_sum": 0.996,
+    "zone": {
+     "ファイナルサード右ワイド": 40
+    }
+   },
+   "close_le3": {
+    "label": "Tomoe右ワイドクロス 最寄り相手3m以内",
+    "n": 14,
+    "nearest_opp_median_m": 2.45,
+    "clean_gt3_n": 0,
+    "clean_gt3_pct": 0.0,
+    "clean_gt5_n": 0,
+    "clean_gt5_pct": 0.0,
+    "nearest_opp_le2_pct": 14.3,
+    "height": {
+     "ミドルボール": 3,
+     "ローボール": 4,
+     "ハイボール": 7
+    },
+    "completed_n": 0,
+    "completed_pct": 0.0,
+    "end_in_box_pct": 85.7,
+    "box_mates_median": 3.5,
+    "box_mates_ge3_pct": 71.4,
+    "xg20_sum": 0.0,
+    "xg20_per": 0.0,
+    "xg15_sum": 0.0,
+    "zone": {
+     "ファイナルサード右ワイド": 14
+    }
+   },
+   "by_height": {
+    "ローボール": {
+     "label": "Tomoe右ワイドクロス ローボール",
+     "n": 10,
+     "nearest_opp_median_m": 4.03,
+     "clean_gt3_n": 6,
+     "clean_gt3_pct": 60.0,
+     "clean_gt5_n": 3,
+     "clean_gt5_pct": 30.0,
+     "nearest_opp_le2_pct": 0.0,
+     "height": {
+      "ローボール": 10
+     },
+     "completed_n": 2,
+     "completed_pct": 20.0,
+     "end_in_box_pct": 80.0,
+     "box_mates_median": 2.0,
+     "box_mates_ge3_pct": 50.0,
+     "xg20_sum": 0.192,
+     "xg20_per": 0.0192,
+     "xg15_sum": 0.192,
+     "zone": {
+      "ファイナルサード右ワイド": 10
+     }
+    },
+    "ミドルボール": {
+     "label": "Tomoe右ワイドクロス ミドルボール",
+     "n": 7,
+     "nearest_opp_median_m": 3.25,
+     "clean_gt3_n": 4,
+     "clean_gt3_pct": 57.1,
+     "clean_gt5_n": 1,
+     "clean_gt5_pct": 14.3,
+     "nearest_opp_le2_pct": 14.3,
+     "height": {
+      "ミドルボール": 7
+     },
+     "completed_n": 0,
+     "completed_pct": 0.0,
+     "end_in_box_pct": 85.7,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 57.1,
+     "xg20_sum": 0.0,
+     "xg20_per": 0.0,
+     "xg15_sum": 0.0,
+     "zone": {
+      "ファイナルサード右ワイド": 7
+     }
+    },
+    "ハイボール": {
+     "label": "Tomoe右ワイドクロス ハイボール",
+     "n": 37,
+     "nearest_opp_median_m": 4.33,
+     "clean_gt3_n": 30,
+     "clean_gt3_pct": 81.1,
+     "clean_gt5_n": 16,
+     "clean_gt5_pct": 43.2,
+     "nearest_opp_le2_pct": 2.7,
+     "height": {
+      "ハイボール": 37
+     },
+     "completed_n": 5,
+     "completed_pct": 13.5,
+     "end_in_box_pct": 94.6,
+     "box_mates_median": 3,
+     "box_mates_ge3_pct": 78.4,
+     "xg20_sum": 0.385,
+     "xg20_per": 0.0104,
+     "xg15_sum": 0.805,
+     "zone": {
+      "ファイナルサード右ワイド": 37
+     }
+    }
+   }
+  },
+  "team": {
+   "label": "チーム",
+   "n": 200,
+   "clean_gt3": {
+    "label": "チーム 最寄り相手3m超",
+    "n": 140,
+    "nearest_opp_median_m": 4.65,
+    "clean_gt3_n": 140,
+    "clean_gt3_pct": 100.0,
+    "clean_gt5_n": 60,
+    "clean_gt5_pct": 42.9,
+    "nearest_opp_le2_pct": 0.0,
+    "height": {
+     "ハイボール": 82,
+     "ローボール": 38,
+     "ミドルボール": 20
+    },
+    "completed_n": 26,
+    "completed_pct": 18.6,
+    "end_in_box_pct": 95.0,
+    "box_mates_median": 3.5,
+    "box_mates_ge3_pct": 75.0,
+    "xg20_sum": 3.303,
+    "xg20_per": 0.0236,
+    "xg15_sum": 4.141,
+    "zone": {
+     "ファイナルサード右ワイド": 75,
+     "ファイナルサード左ワイド": 32,
+     "ファイナルサード右ハーフスペース": 22,
+     "ファイナルサード左ハーフスペース": 11
+    }
+   },
+   "close_le3": {
+    "label": "チーム 最寄り相手3m以内",
+    "n": 60,
+    "nearest_opp_median_m": 2.34,
+    "clean_gt3_n": 0,
+    "clean_gt3_pct": 0.0,
+    "clean_gt5_n": 0,
+    "clean_gt5_pct": 0.0,
+    "nearest_opp_le2_pct": 41.7,
+    "height": {
+     "ミドルボール": 10,
+     "ハイボール": 24,
+     "ローボール": 26
+    },
+    "completed_n": 9,
+    "completed_pct": 15.0,
+    "end_in_box_pct": 90.0,
+    "box_mates_median": 4.0,
+    "box_mates_ge3_pct": 78.3,
+    "xg20_sum": 0.727,
+    "xg20_per": 0.0121,
+    "xg15_sum": 0.727,
+    "zone": {
+     "ファイナルサード右ワイド": 25,
+     "ファイナルサード左ワイド": 16,
+     "ファイナルサード右ハーフスペース": 13,
+     "ファイナルサード左ハーフスペース": 6
+    }
+   },
+   "by_height": {
+    "ローボール": {
+     "label": "チーム ローボール",
+     "n": 64,
+     "nearest_opp_median_m": 3.58,
+     "clean_gt3_n": 38,
+     "clean_gt3_pct": 59.4,
+     "clean_gt5_n": 15,
+     "clean_gt5_pct": 23.4,
+     "nearest_opp_le2_pct": 15.6,
+     "height": {
+      "ローボール": 64
+     },
+     "completed_n": 14,
+     "completed_pct": 21.9,
+     "end_in_box_pct": 95.3,
+     "box_mates_median": 4.0,
+     "box_mates_ge3_pct": 81.2,
+     "xg20_sum": 2.051,
+     "xg20_per": 0.032,
+     "xg15_sum": 2.225,
+     "zone": {
+      "ファイナルサード右ハーフスペース": 22,
+      "ファイナルサード右ワイド": 18,
+      "ファイナルサード左ハーフスペース": 14,
+      "ファイナルサード左ワイド": 10
+     }
+    },
+    "ミドルボール": {
+     "label": "チーム ミドルボール",
+     "n": 30,
+     "nearest_opp_median_m": 3.27,
+     "clean_gt3_n": 20,
+     "clean_gt3_pct": 66.7,
+     "clean_gt5_n": 6,
+     "clean_gt5_pct": 20.0,
+     "nearest_opp_le2_pct": 16.7,
+     "height": {
+      "ミドルボール": 30
+     },
+     "completed_n": 4,
+     "completed_pct": 13.3,
+     "end_in_box_pct": 83.3,
+     "box_mates_median": 4.0,
+     "box_mates_ge3_pct": 73.3,
+     "xg20_sum": 1.093,
+     "xg20_per": 0.0364,
+     "xg15_sum": 1.093,
+     "zone": {
+      "ファイナルサード右ハーフスペース": 10,
+      "ファイナルサード右ワイド": 9,
+      "ファイナルサード左ワイド": 8,
+      "ファイナルサード左ハーフスペース": 3
+     }
+    },
+    "ハイボール": {
+     "label": "チーム ハイボール",
+     "n": 106,
+     "nearest_opp_median_m": 4.2,
+     "clean_gt3_n": 82,
+     "clean_gt3_pct": 77.4,
+     "clean_gt5_n": 39,
+     "clean_gt5_pct": 36.8,
+     "nearest_opp_le2_pct": 9.4,
+     "height": {
+      "ハイボール": 106
+     },
+     "completed_n": 17,
+     "completed_pct": 16.0,
+     "end_in_box_pct": 95.3,
+     "box_mates_median": 3.0,
+     "box_mates_ge3_pct": 73.6,
+     "xg20_sum": 0.886,
+     "xg20_per": 0.0084,
+     "xg15_sum": 1.549,
+     "zone": {
+      "ファイナルサード右ワイド": 73,
+      "ファイナルサード左ワイド": 30,
+      "ファイナルサード右ハーフスペース": 3
+     }
+    }
+   }
+  }
+ },
+ "goal_routes": [
+  {
+   "date": "2029-10-24",
+   "scorer": "Emma Viklund",
+   "prior_events": [
+    {
+     "player": "Moe Tomoe",
+     "receiver": "Namie Shimabukuro",
+     "type": 7,
+     "zone": "ファイナルサード右ワイド",
+     "end_zone": "ファイナルサード右ワイド"
+    },
+    {
+     "player": "Namie Shimabukuro",
+     "receiver": "Moe Tomoe",
+     "type": 7,
+     "zone": "ファイナルサード右ワイド",
+     "end_zone": "ファイナルサード右ワイド"
+    },
+    {
+     "player": "Moe Tomoe",
+     "receiver": "Emma Viklund",
+     "type": 12,
+     "zone": "ファイナルサード右ワイド",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-08-26",
+   "scorer": "Mayu Otake",
+   "prior_events": [
+    {
+     "player": "Yua Sasai",
+     "receiver": "",
+     "type": 10,
+     "zone": "ミドルサード中央",
+     "end_zone": "ミドルサード右ワイド"
+    },
+    {
+     "player": "Moe Tomoe",
+     "receiver": "Mayu Otake",
+     "type": 12,
+     "zone": "ファイナルサード右ワイド",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-08-26",
+   "scorer": "Yua Sasai",
+   "prior_events": [
+    {
+     "player": "Yuna Hazekawa",
+     "receiver": "Patrícia Barreiros",
+     "type": 7,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード中央"
+    },
+    {
+     "player": "Patrícia Barreiros",
+     "receiver": "Yuna Hazekawa",
+     "type": 7,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード中央"
+    },
+    {
+     "player": "Yuna Hazekawa",
+     "receiver": "Patrícia Barreiros",
+     "type": 7,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード中央"
+    },
+    {
+     "player": "Patrícia Barreiros",
+     "receiver": "Yua Sasai",
+     "type": 7,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード中央"
+    },
+    {
+     "player": "Yua Sasai",
+     "receiver": "Mayu Otake",
+     "type": 7,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード中央"
+    },
+    {
+     "player": "Mayu Otake",
+     "receiver": "Yua Sasai",
+     "type": 7,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-08-26",
+   "scorer": "Namie Shimabukuro",
+   "prior_events": [
+    {
+     "player": "Yua Sasai",
+     "receiver": "",
+     "type": 10,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-09-01",
+   "scorer": "Yua Sasai",
+   "prior_events": [
+    {
+     "player": "Shuka Kitahara",
+     "receiver": "Emma Viklund",
+     "type": 7,
+     "zone": "自陣サード左ワイド",
+     "end_zone": "ミドルサード左ワイド"
+    },
+    {
+     "player": "Emma Viklund",
+     "receiver": "Mayu Otake",
+     "type": 7,
+     "zone": "ミドルサード左ワイド",
+     "end_zone": "ミドルサード左ハーフスペース"
+    },
+    {
+     "player": "Mayu Otake",
+     "receiver": "Yua Sasai",
+     "type": 7,
+     "zone": "ミドルサード左ハーフスペース",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-09-01",
+   "scorer": "Moe Tomoe",
+   "prior_events": [
+    {
+     "player": "Yua Sasai",
+     "receiver": "",
+     "type": 15,
+     "zone": "ファイナルサード左ワイド",
+     "end_zone": "ファイナルサード中央"
+    },
+    {
+     "player": "Moe Tomoe",
+     "receiver": "Yua Sasai",
+     "type": 7,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード左ワイド"
+    },
+    {
+     "player": "Yua Sasai",
+     "receiver": "Shuka Kitahara",
+     "type": 7,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード左ハーフスペース"
+    },
+    {
+     "player": "Shuka Kitahara",
+     "receiver": "Moe Tomoe",
+     "type": 7,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-09-26",
+   "scorer": "Mayu Otake",
+   "prior_events": [
+    {
+     "player": "Emma Viklund",
+     "receiver": "Shuka Kitahara",
+     "type": 7,
+     "zone": "ファイナルサード左ワイド",
+     "end_zone": "ファイナルサード左ワイド"
+    },
+    {
+     "player": "Shuka Kitahara",
+     "receiver": "Emma Viklund",
+     "type": 7,
+     "zone": "ファイナルサード左ワイド",
+     "end_zone": "ファイナルサード左ワイド"
+    },
+    {
+     "player": "Emma Viklund",
+     "receiver": "Shuka Kitahara",
+     "type": 7,
+     "zone": "ファイナルサード左ワイド",
+     "end_zone": "ファイナルサード左ワイド"
+    },
+    {
+     "player": "Shuka Kitahara",
+     "receiver": "Emma Viklund",
+     "type": 7,
+     "zone": "ファイナルサード左ワイド",
+     "end_zone": "ファイナルサード左ハーフスペース"
+    },
+    {
+     "player": "Emma Viklund",
+     "receiver": "",
+     "type": 10,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード左ハーフスペース"
+    },
+    {
+     "player": "Emma Viklund",
+     "receiver": "Mayu Otake",
+     "type": 7,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-09-26",
+   "scorer": "Emma Viklund",
+   "prior_events": [
+    {
+     "player": "Moe Tomoe",
+     "receiver": "Patrícia Barreiros",
+     "type": 7,
+     "zone": "ミドルサード右ハーフスペース",
+     "end_zone": "ミドルサード左ハーフスペース"
+    },
+    {
+     "player": "Patrícia Barreiros",
+     "receiver": "Yuna Hazekawa",
+     "type": 7,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード左ハーフスペース"
+    },
+    {
+     "player": "Yuna Hazekawa",
+     "receiver": "Emma Viklund",
+     "type": 7,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-09-26",
+   "scorer": "Mayu Otake",
+   "prior_events": [
+    {
+     "player": "Yurara Hamada",
+     "receiver": "Yua Sasai",
+     "type": 7,
+     "zone": "ミドルサード右ワイド",
+     "end_zone": "ファイナルサード右ワイド"
+    },
+    {
+     "player": "Yua Sasai",
+     "receiver": "Emma Viklund",
+     "type": 12,
+     "zone": "ファイナルサード右ワイド",
+     "end_zone": "ファイナルサード左ハーフスペース"
+    },
+    {
+     "player": "Emma Viklund",
+     "receiver": "Yuna Hazekawa",
+     "type": 7,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード中央"
+    },
+    {
+     "player": "Yuna Hazekawa",
+     "receiver": "Namie Shimabukuro",
+     "type": 7,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード右ハーフスペース"
+    },
+    {
+     "player": "Namie Shimabukuro",
+     "receiver": "Mayu Otake",
+     "type": 7,
+     "zone": "ファイナルサード右ハーフスペース",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-09-26",
+   "scorer": "Mayu Otake",
+   "prior_events": [
+    {
+     "player": "Emma Viklund",
+     "receiver": "",
+     "type": 15,
+     "zone": "ファイナルサード右ワイド",
+     "end_zone": "ファイナルサード中央"
+    },
+    {
+     "player": "Namie Shimabukuro",
+     "receiver": "Mayu Otake",
+     "type": 7,
+     "zone": "ファイナルサード中央",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-10-07",
+   "scorer": "Mayu Otake",
+   "prior_events": [
+    {
+     "player": "Yua Sasai",
+     "receiver": "Mayu Otake",
+     "type": 7,
+     "zone": "ミドルサード左ハーフスペース",
+     "end_zone": "ミドルサード中央"
+    },
+    {
+     "player": "Mayu Otake",
+     "receiver": "Moe Tomoe",
+     "type": 7,
+     "zone": "ミドルサード中央",
+     "end_zone": "ファイナルサード右ハーフスペース"
+    },
+    {
+     "player": "Moe Tomoe",
+     "receiver": "Emma Viklund",
+     "type": 7,
+     "zone": "ファイナルサード右ハーフスペース",
+     "end_zone": "ファイナルサード左ワイド"
+    },
+    {
+     "player": "Emma Viklund",
+     "receiver": "Mayu Otake",
+     "type": 12,
+     "zone": "ファイナルサード左ハーフスペース",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  },
+  {
+   "date": "2029-10-13",
+   "scorer": "Moe Tomoe",
+   "prior_events": []
+  },
+  {
+   "date": "2029-10-20",
+   "scorer": "Mayu Otake",
+   "prior_events": [
+    {
+     "player": "Daria Sokołowska",
+     "receiver": "Namie Shimabukuro",
+     "type": 7,
+     "zone": "自陣サード右ハーフスペース",
+     "end_zone": "ミドルサード右ワイド"
+    },
+    {
+     "player": "Namie Shimabukuro",
+     "receiver": "Moe Tomoe",
+     "type": 7,
+     "zone": "ミドルサード右ワイド",
+     "end_zone": "ミドルサード右ワイド"
+    },
+    {
+     "player": "Moe Tomoe",
+     "receiver": "Mayu Otake",
+     "type": 7,
+     "zone": "ファイナルサード右ワイド",
+     "end_zone": "ファイナルサード中央"
+    }
+   ]
+  }
+ ],
+ "attributes_nojima_only": {
+  "Yuna Hazekawa": {
+   "年齢": "26",
+   "ポジション": "DM/MF",
+   "利き足": "右",
+   "加速力": "14",
+   "スピード": "13",
+   "クロス": "7",
+   "ドリブル": "6",
+   "テクニック": "14",
+   "ファーストタッチ": "14",
+   "パス": "14",
+   "決定力": "8",
+   "オフザボール": "12",
+   "運動量": "13",
+   "スタミナ": "9",
+   "強靭さ": "1"
+  },
+  "Yurara Hamada": {
+   "年齢": "23",
+   "ポジション": "MF/AM",
+   "利き足": "右",
+   "加速力": "13",
+   "スピード": "13",
+   "クロス": "11",
+   "ドリブル": "13",
+   "テクニック": "12",
+   "ファーストタッチ": "16",
+   "パス": "10",
+   "決定力": "7",
+   "オフザボール": "16",
+   "運動量": "12",
+   "スタミナ": "12",
+   "強靭さ": "13"
+  },
+  "Patricia Barreiros": {
+   "年齢": "27",
+   "ポジション": "DM/MF",
+   "利き足": "右",
+   "加速力": "15",
+   "スピード": "15",
+   "クロス": "9",
+   "ドリブル": "10",
+   "テクニック": "13",
+   "ファーストタッチ": "15",
+   "パス": "15",
+   "決定力": "8",
+   "オフザボール": "9",
+   "運動量": "13",
+   "スタミナ": "8",
+   "強靭さ": "2"
+  },
+  "Emma Viklund": {
+   "年齢": "28",
+   "ポジション": "MF/AM",
+   "利き足": "左",
+   "加速力": "14",
+   "スピード": "13",
+   "クロス": "9",
+   "ドリブル": "11",
+   "テクニック": "12",
+   "ファーストタッチ": "12",
+   "パス": "11",
+   "決定力": "10",
+   "オフザボール": "12",
+   "運動量": "12",
+   "スタミナ": "13",
+   "強靭さ": "10"
+  },
+  "Riko Tsutsui": {
+   "年齢": "30",
+   "ポジション": "DF",
+   "利き足": "右",
+   "加速力": "11",
+   "スピード": "11",
+   "クロス": "7",
+   "ドリブル": "8",
+   "テクニック": "14",
+   "ファーストタッチ": "11",
+   "パス": "11",
+   "決定力": "8",
+   "オフザボール": "10",
+   "運動量": "10",
+   "スタミナ": "14",
+   "強靭さ": "12"
+  },
+  "Moe Tomoe": {
+   "年齢": "26",
+   "ポジション": "AM/ST",
+   "利き足": "右",
+   "加速力": "13",
+   "スピード": "13",
+   "クロス": "13",
+   "ドリブル": "10",
+   "テクニック": "11",
+   "ファーストタッチ": "11",
+   "パス": "14",
+   "決定力": "10",
+   "オフザボール": "12",
+   "運動量": "11",
+   "スタミナ": "13",
+   "強靭さ": "9"
+  },
+  "Kanami Shinbori": {
+   "年齢": "29",
+   "ポジション": "AM/ST",
+   "利き足": "右",
+   "加速力": "14",
+   "スピード": "15",
+   "クロス": "11",
+   "ドリブル": "11",
+   "テクニック": "13",
+   "ファーストタッチ": "13",
+   "パス": "11",
+   "決定力": "12",
+   "オフザボール": "12",
+   "運動量": "11",
+   "スタミナ": "8",
+   "強靭さ": "3"
+  },
+  "Daria Sokolowska": {
+   "年齢": "26",
+   "ポジション": "DF",
+   "利き足": "右",
+   "加速力": "15",
+   "スピード": "14",
+   "クロス": "8",
+   "ドリブル": "10",
+   "テクニック": "9",
+   "ファーストタッチ": "11",
+   "パス": "11",
+   "決定力": "9",
+   "オフザボール": "10",
+   "運動量": "10",
+   "スタミナ": "11",
+   "強靭さ": "12"
+  },
+  "Miho Kamogawa": {
+   "年齢": "32",
+   "ポジション": "MF/AM/ST",
+   "利き足": "右",
+   "加速力": "14",
+   "スピード": "13",
+   "クロス": "12",
+   "ドリブル": "11",
+   "テクニック": "13",
+   "ファーストタッチ": "13",
+   "パス": "11",
+   "決定力": "11",
+   "オフザボール": "13",
+   "運動量": "10",
+   "スタミナ": "12",
+   "強靭さ": "9"
+  },
+  "Shuka Kitahara": {
+   "年齢": "25",
+   "ポジション": "DF/WB/MF",
+   "利き足": "左",
+   "加速力": "12",
+   "スピード": "13",
+   "クロス": "13",
+   "ドリブル": "13",
+   "テクニック": "14",
+   "ファーストタッチ": "11",
+   "パス": "15",
+   "決定力": "8",
+   "オフザボール": "13",
+   "運動量": "13",
+   "スタミナ": "13",
+   "強靭さ": "4"
+  },
+  "Momo Nakao": {
+   "年齢": "27",
+   "ポジション": "DM/MF",
+   "利き足": "右",
+   "加速力": "12",
+   "スピード": "12",
+   "クロス": "4",
+   "ドリブル": "7",
+   "テクニック": "13",
+   "ファーストタッチ": "12",
+   "パス": "15",
+   "決定力": "8",
+   "オフザボール": "10",
+   "運動量": "9",
+   "スタミナ": "13",
+   "強靭さ": "3"
+  },
+  "Aki Kiryu": {
+   "年齢": "23",
+   "ポジション": "DF/WB/MF/AM",
+   "利き足": "右",
+   "加速力": "11",
+   "スピード": "11",
+   "クロス": "12",
+   "ドリブル": "12",
+   "テクニック": "14",
+   "ファーストタッチ": "13",
+   "パス": "13",
+   "決定力": "7",
+   "オフザボール": "8",
+   "運動量": "12",
+   "スタミナ": "13",
+   "強靭さ": "6"
+  },
+  "Sakurako Ohashi": {
+   "年齢": "25",
+   "ポジション": "DF",
+   "利き足": "右",
+   "加速力": "13",
+   "スピード": "16",
+   "クロス": "7",
+   "ドリブル": "3",
+   "テクニック": "11",
+   "ファーストタッチ": "12",
+   "パス": "12",
+   "決定力": "6",
+   "オフザボール": "11",
+   "運動量": "12",
+   "スタミナ": "9",
+   "強靭さ": "4"
+  },
+  "Mayu Otake": {
+   "年齢": "32",
+   "ポジション": "AM/ST",
+   "利き足": "右",
+   "加速力": "11",
+   "スピード": "11",
+   "クロス": "9",
+   "ドリブル": "12",
+   "テクニック": "13",
+   "ファーストタッチ": "12",
+   "パス": "12",
+   "決定力": "12",
+   "オフザボール": "14",
+   "運動量": "15",
+   "スタミナ": "11",
+   "強靭さ": "14"
+  },
+  "Yua Sasai": {
+   "年齢": "22",
+   "ポジション": "MF/AM",
+   "利き足": "右",
+   "加速力": "12",
+   "スピード": "14",
+   "クロス": "12",
+   "ドリブル": "13",
+   "テクニック": "13",
+   "ファーストタッチ": "12",
+   "パス": "13",
+   "決定力": "16",
+   "オフザボール": "14",
+   "運動量": "13",
+   "スタミナ": "13",
+   "強靭さ": "8"
+  },
+  "Namie Shimabukuro": {
+   "年齢": "31",
+   "ポジション": "DF/WB",
+   "利き足": "右",
+   "加速力": "11",
+   "スピード": "13",
+   "クロス": "11",
+   "ドリブル": "11",
+   "テクニック": "14",
+   "ファーストタッチ": "12",
+   "パス": "14",
+   "決定力": "6",
+   "オフザボール": "11",
+   "運動量": "14",
+   "スタミナ": "12",
+   "強靭さ": "9"
+  }
+ }
+}
