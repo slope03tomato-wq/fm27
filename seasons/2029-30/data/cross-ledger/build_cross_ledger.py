@@ -497,7 +497,27 @@ def main():
     md.append(f"対象 {len(match_stats)}試合、全クロス {len(all_rows)}本"
               f"（ノジマ・オープンプレー {len(nojima_open)}本、相手・オープンプレー {len(opp_open)}本、"
               f"コーナー {len(corners)}本）。確認待ち {len(amb)}本。\n")
-    md.append('## 対象試合と照合\n')
+    fm_nojima = sum(m['teamstat_home'] if m['nojima'] == 'home' else m['teamstat_away'] for m in match_stats)
+    fm_opp = sum(m['teamstat_away'] if m['nojima'] == 'home' else m['teamstat_home'] for m in match_stats)
+    fm_total = fm_nojima + fm_opp
+    n_matches = len(match_stats)
+    md.append('\n## FMシリーズ定義との照合（2026-12-09）\n'
+              'FMの公式マニュアルはクロス能力を「主に、ただし排他的でなく、ワイドな位置から得点位置へボールを入れる熟練度」と説明する。'
+              '試合スタッツのクロス数については、コーナーやセットプレーの供給も含む広い数え方がコミュニティで確認されており、'
+              'Opta式のオープンプレー中心の数え方とは一致しない。公式の統計定義そのものは確認できていないため、'
+              'ここではゲーム内チームスタッツをFM定義の実数として照合する。\n\n'
+              f"- FMゲーム内スタッツ合計：{fm_total}本（{n_matches}試合、両チーム合計{fm_total/n_matches:.1f}本/試合。"
+              f"ノジマ{fm_nojima}本＝{fm_nojima/n_matches:.1f}本/試合、相手{fm_opp}本＝{fm_opp/n_matches:.1f}本/試合）。\n"
+              f"- 台帳明細：{len(all_rows)}本（{len(all_rows)/n_matches:.1f}本/試合）。"
+              f"FM実数の{len(all_rows)/fm_total:.1%}を明細化できており、台帳が数え過ぎているのではなく、"
+              f"{fm_total-len(all_rows)}本（{(fm_total-len(all_rows))/fm_total:.1%}）を取りこぼしている。\n"
+              f"- 内訳：オープンプレー{len(nojima_open)+len(opp_open)}本"
+              f"（{(len(nojima_open)+len(opp_open))/n_matches:.1f}本/試合。ノジマ{len(nojima_open)}本＝{len(nojima_open)/n_matches:.1f}本/試合、"
+              f"相手{len(opp_open)}本＝{len(opp_open)/n_matches:.1f}本/試合）、コーナー{len(corners)}本（{len(corners)/n_matches:.1f}本/試合）。"
+              '「多い」と感じる主因は、FM定義がコーナー等のセットプレー供給を含むことと、ノジマのオープンプレー自体が多いことの両方。\n'
+              f"- 差{fm_total-len(all_rows)}本はイベント種別12/13/15/16以外でFMがクロスに数えた分とみられる。"
+              '明細化できない分は推測で補わず、FM実数と台帳明細を併記する。\n')
+    md.append('\n## 対象試合と照合\n')
     md.append('| 日付 | 相手 | スコア(ノジマ) | 台帳本数 | ノジマ | 相手 | チームスタッツのクロス数(ホーム/アウェイ) |\n'
               '|---|---|---|---:|---:|---:|---|\n')
     for m in match_stats:
