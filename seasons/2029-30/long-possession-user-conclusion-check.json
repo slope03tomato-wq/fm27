@@ -1,0 +1,66 @@
+{
+ "valid_phases": 955,
+ "duration_vs_proximity": {
+  "bins": [
+   {
+    "bin": "0-15秒",
+    "n": 402,
+    "pct_of_all": 42.1,
+    "shot_n": 18,
+    "shot_rate_pct": 4.5,
+    "ft_end_n": 174,
+    "ft_end_pct": 43.3,
+    "median_end_bay_m": 14.6,
+    "median_max_bay_m": 15.3
+   },
+   {
+    "bin": "15-30秒",
+    "n": 235,
+    "pct_of_all": 24.6,
+    "shot_n": 15,
+    "shot_rate_pct": 6.4,
+    "ft_end_n": 175,
+    "ft_end_pct": 74.5,
+    "median_end_bay_m": 34.1,
+    "median_max_bay_m": 41.2
+   },
+   {
+    "bin": "30-45秒",
+    "n": 156,
+    "pct_of_all": 16.3,
+    "shot_n": 13,
+    "shot_rate_pct": 8.3,
+    "ft_end_n": 112,
+    "ft_end_pct": 71.8,
+    "median_end_bay_m": 34.2,
+    "median_max_bay_m": 43.2
+   },
+   {
+    "bin": "45秒以上（ちょうど45秒の4局面を含む）",
+    "n": 162,
+    "pct_of_all": 17.0,
+    "shot_n": 37,
+    "shot_rate_pct": 22.8,
+    "ft_end_n": 147,
+    "ft_end_pct": 90.7,
+    "median_end_bay_m": 38.5,
+    "median_max_bay_m": 50.6
+   }
+  ],
+  "spearman_duration_vs_max_bay": 0.516,
+  "spearman_duration_vs_end_bay": 0.433,
+  "note": "単調な増加（中央値・順位相関）であり、文字どおりの比例（原点を通る直線）ではない。長く続くほど前進できるという機械的要素を含むため、時間の因果効果の証明には使わない。"
+ },
+ "short_completed_attacks": {
+  "phases_under_15s": 402,
+  "pct_of_all": 42.1,
+  "under_15s_with_shot": 18,
+  "under_15s_shot_rate_pct": 4.5,
+  "first_shot_within_15s_phases": 29,
+  "first_shot_within_15s_pct_of_all": 3.0,
+  "regain_phases_with_first_pass": 713,
+  "regain_shot_within_15s": 17,
+  "regain_shot_within_15s_pct": 2.4,
+  "note": "短い局面そのものは42.1%あるが、シュートまで完結する短い局面は少ない。奪取局面は項目5の集計（1本目の方向が記録された713局面）。"
+ }
+}
