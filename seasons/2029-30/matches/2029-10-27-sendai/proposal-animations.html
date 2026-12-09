@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<title>リリ映像: 実行候補3つの提案箇所（模式図）</title>
+<style>body{background:#0B2535;color:#E8EEF4;font-family:sans-serif;margin:24px;max-width:1160px}
+h1{font-family:serif;color:#C49363;font-size:24px}canvas{background:#1E5C3A;border:2px solid #8597B2;max-width:100%}
+button{background:#8597B2;color:#0B2535;border:0;padding:8px 14px;margin:4px;font-weight:bold;cursor:pointer}
+.badge{color:#D64541;font-weight:bold}.small{font-size:13px;line-height:1.6}</style></head>
+<body>
+<h1>実行候補3つの提案箇所 <span class="badge">模式図</span></h1>
+<p>対応資料: 2d-issues-verification-solutions-2029-30.md「統括ピックアップ：実行候補はこの3つだけ」。
+ノジマ攻撃 → 右 ／ 画面上＝ノジマ左・仙台右 ／ 画面下＝ノジマ右・仙台左 ／ 再生 x1（リアルタイム）／ 全22人・全面ピッチ105×68m・背番号表示。</p>
+<div>
+<button onclick="setScene(0)">候補1 危険条件を閉じる</button>
+<button onclick="setScene(1)">候補2 到達後の分岐</button>
+<button onclick="setScene(2)">候補3 2DM片側プレス</button>
+</div>
+<canvas id="c" width="1120" height="760"></canvas>
+<p id="cap"></p>
+<p class="small">番号対応: ノジマは実背番号（1 Iwasaki、3 Kitahara、2 Tsutsui、4 Sokolowska、17 Shimabukuro、16 Barreiros、15 Hazekawa、12 Sasai、14 Viklund、10 Otake、32 Tomoe）。
+仙台は実背番号未確認のためポジション番号（1 Yokobori、2 Osajima、3 Henschen、4 Veefkind、5 Kashimura、6 Sato、7 Imai、8 Briede、9 Salvador、10 Endo、11 Tsujisawa）で、実背番号ではない。
+模式図であり実測座標ではない。パス後の選手はすぐ加速せず、間を置いて動き出す。</p>
+<script>
+const cv=document.getElementById('c'),x=cv.getContext('2d');
+// pitch metres: X 0(left goal)..105(right), Y 0(top)..68(bottom). Nojima attacks right.
+const SX=1000/105, SY=640/68, OX=60, OY=60;
+function P(mx,my){return [OX+mx*SX, OY+my*SY];}
+// base positions [num, mx, my, name]
+const N=[[1,5,34,'Iwasaki'],[3,28,10,'Kitahara'],[2,20,27,'Tsutsui'],[4,20,41,'Sokolowska'],[17,28,58,'Shimabukuro'],
+[16,38,34,'Barreiros'],[15,48,25,'Hazekawa'],[12,55,45,'Sasai'],[14,62,9,'Viklund'],[10,66,34,'Otake'],[32,62,59,'Tomoe']];
+const S=[[1,100,34,'Yokobori'],[2,86,48,'Osajima'],[3,88,34,'Henschen'],[4,86,20,'Veefkind'],[5,74,60,'Kashimura'],
+[6,74,8,'Sato'],[7,66,42,'Imai'],[8,66,26,'Briede'],[9,56,10,'Salvador'],[10,56,58,'Endo'],[11,44,34,'Tsujisawa']];
+// scenes: duration sec, clock start (90-min notation), ball keyframes [t,mx,my], moves {team+num:[[t,mx,my]...]}, notes [[t0,t1,text]], rings [[t0,t1,team,num]]
+const scenes=[
+{dur:16,clock:12*60,title:'候補1: Endo厳しくマーク＋逆足誘導 / Salvador常時プレス＋逆足誘導、Kitaharaプレス強く、左WG帰陣で2人目距離を縮める',
+ ball:[[0,66,42],[2,56,58],[5,60,50],[7,66,42],[9,66,26],[11,56,10],[14,47,6],[16,47,6]],
+ moves:{S10:[[0,56,58],[2,56,58],[5,60,50],[8,58,54]],N17:[[0,28,58],[2,50,56],[5,55,49],[8,48,55]],
+  N12:[[0,55,45],[3,52,48],[6,50,44]],S9:[[0,56,10],[9,56,10],[11,56,10],[14,47,6]],
+  N3:[[0,28,10],[9,40,9],[11,50,9],[14,43,7]],N14:[[0,62,9],[10,55,13],[14,48,13]]},
+ notes:[[0,7,'画面下: Endo(仙台10)が右ハーフスペース入口→Shimabukuro(17)が厳しくマーク、Sasai(12)が2人目で中央を閉じる'],
+        [7,16,'画面上: Salvador(仙台9)が左ワイド深部→Kitahara(3)がプレス、Viklund(14)が戻って2人目の距離を縮める。全体のプレス頻度・ライン・タックルは変えない']],
+ rings:[[0,7,'S',10],[0,7,'N',17],[7,16,'S',9],[7,16,'N',3],[7,16,'N',14]]},
+{dur:12,clock:38*60,title:'候補2: Sasai「キーパスを増やす」/ Tomoe「クロスを上げる頻度を下げる」',
+ ball:[[0,45,34],[2.5,58,46],[5,58,46],[6.5,76,36],[8,76,36],[9.5,94,33],[12,94,33]],
+ moves:{N12:[[0,55,45],[2.5,58,46],[5,58,46],[7,64,43]],N32:[[0,62,59],[3,74,60],[6,82,59],[9,86,56]],
+  N10:[[0,66,34],[4,74,35],[6.5,76,36],[8,76,36],[9.5,88,34]],N14:[[0,62,9],[5,80,14],[9,92,27]],
+  N17:[[0,28,58],[4,52,57],[8,68,55]],S10:[[0,56,58],[4,66,54],[8,76,52]]},
+ notes:[[0,5,'Sasai(12)は右ハーフスペース固定のまま受領。Tomoe(32)は大外で幅を保ち、静止正対のハイボールで終わらせない'],
+        [5,12,'Sasaiから中央のOtake(10)へキーパス→シュート。見るのは到達あたり中央受領とシュート率']],
+ rings:[[0,6,'N',12],[5,10,'N',10],[0,6,'N',32]]},
+{dur:14,clock:15*60,title:'候補3: 15分で前向き近似6回以上かつ次パス前進のときだけ、相手2DM片側に「常にプレス」',
+ ball:[[0,86,34],[2,66,26],[4,74,8],[6,66,26],[8,56,10],[10,66,26],[12,58,18],[14,58,18]],
+ moves:{S8:[[0,66,26],[2,66,26],[4,68,24],[6,66,26],[10,66,26],[12,62,22]],
+  N15:[[0,48,25],[8,54,25],[10,61,25],[12,58,21]],N12:[[0,55,45],[6,54,42],[12,52,40]],
+  N16:[[0,38,34],[8,44,33],[12,46,32]],S7:[[0,66,42],[8,66,40],[12,64,38]]},
+ notes:[[0,8,'条件確認: Briede(仙台8)が前向きに受け、次パスも前進する場面を数える。誘導が機能している間は介入しない'],
+        [8,14,'発動: Hazekawa(15)がBriedeだけに常時プレス。全体のプレス頻度は上げず、WBフリー受領と左ワイド深部到達の悪化をセットで見る']],
+ rings:[[0,14,'S',8],[8,14,'N',15]]}
+];
+let scene=0,start=performance.now();
+function setScene(i){scene=i;start=performance.now();}
+function smooth(f){return f*f*(3-2*f);}
+function interp(keys,t,base){if(!keys)return base;if(t<=keys[0][0])return[keys[0][1],keys[0][2]];
+ for(let i=0;i<keys.length-1;i++){let a=keys[i],b=keys[i+1];
+  if(t>=a[0]&&t<=b[0]){let f=smooth((t-a[0])/((b[0]-a[0])||1));return[a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f];}}
+ let l=keys[keys.length-1];return[l[1],l[2]];}
+function pitch(){x.fillStyle='#1E5C3A';x.fillRect(0,0,1120,760);x.strokeStyle='#fff';x.lineWidth=2;
+ let[a,b]=P(0,0),[c,d]=P(105,68);x.strokeRect(a,b,c-a,d-b);
+ let[m1,m2]=P(52.5,0),[m3,m4]=P(52.5,68);x.beginPath();x.moveTo(m1,m2);x.lineTo(m3,m4);x.stroke();
+ let[ccx,ccy]=P(52.5,34);x.beginPath();x.arc(ccx,ccy,9.15*SX,0,7);x.stroke();
+ for(let s of[0,1]){let gx=s?105:0,dir=s?-1:1;
+  let[x1,y1]=P(gx,34-20.16),[x2,y2]=P(gx+dir*16.5,34+20.16);x.strokeRect(Math.min(x1,x2),y1,Math.abs(x2-x1),y2-y1);
+  let[x3,y3]=P(gx,34-9.16),[x4,y4]=P(gx+dir*5.5,34+9.16);x.strokeRect(Math.min(x3,x4),y3,Math.abs(x4-x3),y4-y3);
+  let[px,py]=P(gx+dir*11,34);x.beginPath();x.arc(px,py,2.5,0,7);x.fillStyle='#fff';x.fill();}
+ x.fillStyle='#E8EEF4';x.font='15px sans-serif';
+ x.fillText('画面上＝ノジマ左／仙台右',70,32);x.fillText('画面下＝ノジマ右／仙台左',70,742);
+ x.fillText('ノジマ攻撃 →',955,32);}
+function drawPlayer(p,team,sc,t,ballPos){
+ let key=team+p[0];let pos=interp(sc.moves[key],t,[p[1],p[2]]);
+ // all players drift slightly with ball (team shape), keyframed players already move
+ let mx=pos[0]+(ballPos[0]-52.5)*0.06,my=pos[1]+(ballPos[1]-34)*0.05;
+ let[px,py]=P(mx,my);
+ let ring=sc.rings.some(r=>t>=r[0]&&t<=r[1]&&r[2]==team&&r[3]==p[0]);
+ if(ring){x.beginPath();x.arc(px,py,17,0,7);x.strokeStyle='#C49363';x.lineWidth=3;x.stroke();}
+ x.beginPath();x.arc(px,py,11,0,7);
+ x.fillStyle=(p[0]==1)?'#C49363':(team=='N'?'#8597B2':'#0B2535');x.fill();
+ x.strokeStyle=team=='N'?'#0B2535':'#C49363';x.lineWidth=2;x.stroke();
+ x.fillStyle='#fff';x.font='bold 11px sans-serif';x.textAlign='center';x.fillText(p[0],px,py+4);x.textAlign='left';}
+function frame(now){let sc=scenes[scene];let t=((now-start)/1000)%(sc.dur+2);if(t>sc.dur)t=sc.dur;
+ pitch();let bp=interp(sc.ball,t,[52.5,34]);
+ S.forEach(p=>drawPlayer(p,'S',sc,t,bp));N.forEach(p=>drawPlayer(p,'N',sc,t,bp));
+ let[bx,by]=P(bp[0],bp[1]);x.beginPath();x.arc(bx,by,9,0,7);x.fillStyle='#FFD400';x.fill();
+ x.strokeStyle='#0B2535';x.lineWidth=2;x.stroke();
+ let clock=sc.clock+Math.floor(t);let mm=String(Math.floor(clock/60)).padStart(2,'0'),ss=String(clock%60).padStart(2,'0');
+ x.fillStyle='#E8EEF4';x.font='bold 19px sans-serif';x.fillText(mm+':'+ss+'  再生 x1（リアルタイム）',70,58);
+ let note=sc.notes.find(n=>t>=n[0]&&t<=n[1]);
+ document.getElementById('cap').textContent=sc.title+'｜'+(note?note[2]:'');
+ requestAnimationFrame(frame);}
+requestAnimationFrame(frame);
+</script></body></html>
