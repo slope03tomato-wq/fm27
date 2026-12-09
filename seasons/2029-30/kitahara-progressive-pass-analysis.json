@@ -1,0 +1,3396 @@
+{
+ "scope": {
+  "matches": 9,
+  "dates": [
+   "2029-10-24",
+   "2029-08-26",
+   "2029-09-01",
+   "2029-09-16",
+   "2029-09-22",
+   "2029-09-26",
+   "2029-10-07",
+   "2029-10-13",
+   "2029-10-20"
+  ],
+  "nojima_completed_passes": 4293,
+  "nojima_attempts": 4834,
+  "fm_nojima_progressive": 478
+ },
+ "calibration": {
+  "completed_err": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "attempt_err": [
+   -6,
+   -3,
+   -4,
+   -3,
+   -7,
+   -1,
+   -4,
+   -6,
+   -2,
+   -6,
+   -1,
+   -3,
+   -3,
+   -1,
+   -2,
+   -6,
+   -15,
+   -5
+  ],
+  "definitions": {
+   "主定義Wyscout式30/15/10": {
+    "total": 1187,
+    "fm_total": 920,
+    "diff": 267,
+    "mae": 14.83,
+    "errs": [
+     34,
+     16,
+     16,
+     9,
+     14,
+     13,
+     16,
+     12,
+     23,
+     5,
+     20,
+     15,
+     13,
+     21,
+     4,
+     5,
+     22,
+     9
+    ]
+   },
+   "感度1 FM近似25/15/10": {
+    "total": 895,
+    "fm_total": 920,
+    "diff": -25,
+    "mae": 4.61,
+    "errs": [
+     -1,
+     6,
+     3,
+     -6,
+     -5,
+     -5,
+     4,
+     -1,
+     3,
+     -3,
+     3,
+     1,
+     -2,
+     0,
+     -10,
+     -15,
+     9,
+     -6
+    ]
+   },
+   "感度2 単純10/5": {
+    "total": 2774,
+    "fm_total": 920,
+    "diff": 1854,
+    "mae": 103.0,
+    "errs": [
+     125,
+     108,
+     113,
+     92,
+     108,
+     76,
+     113,
+     115,
+     87,
+     81,
+     72,
+     119,
+     108,
+     91,
+     101,
+     126,
+     123,
+     96
+    ]
+   },
+   "感度3 単純10m": {
+    "total": 2492,
+    "fm_total": 920,
+    "diff": 1572,
+    "mae": 87.33,
+    "errs": [
+     101,
+     101,
+     88,
+     78,
+     86,
+     66,
+     90,
+     106,
+     71,
+     72,
+     68,
+     92,
+     90,
+     85,
+     86,
+     114,
+     100,
+     78
+    ]
+   },
+   "感度4 単純5m": {
+    "total": 3888,
+    "fm_total": 920,
+    "diff": 2968,
+    "mae": 164.89,
+    "errs": [
+     200,
+     166,
+     163,
+     155,
+     168,
+     134,
+     168,
+     177,
+     130,
+     134,
+     138,
+     194,
+     152,
+     151,
+     155,
+     230,
+     191,
+     162
+    ]
+   }
+  }
+ },
+ "players": {
+  "Kitahara": {
+   "minutes": 684.4,
+   "attempts": 448,
+   "completed": 399,
+   "completion_pct": 89.1,
+   "progressive_main": 81,
+   "progressive_per90": 10.65,
+   "progressive_rate_of_completed_pct": 20.3,
+   "by_def": {
+    "主定義Wyscout式30/15/10": 81,
+    "感度1 FM近似25/15/10": 66,
+    "感度2 単純10/5": 130,
+    "感度3 単純10m": 118,
+    "感度4 単純5m": 163
+   },
+   "crosses": 40,
+   "prog_summary": {
+    "label": "Kitahara",
+    "n": 81,
+    "end_lane": {
+     "ワイド": 62,
+     "ハーフスペース": 17,
+     "中央": 2
+    },
+    "end_third": {
+     "ファイナルサード": 48,
+     "ミドルサード": 31,
+     "自陣サード": 2
+    },
+    "end_value": {
+     "中": 60,
+     "高": 19,
+     "低": 2
+    },
+    "start_third": {
+     "ファイナルサード": 19,
+     "自陣サード": 11,
+     "ミドルサード": 51
+    },
+    "dist_class": {
+     "ショートパス": 13,
+     "ミドルパス": 55,
+     "ロングパス": 13
+    },
+    "gain_median_m": 17.4,
+    "nearest_opp_median_m": 4.48,
+    "nearest_opp_le3_pct": 12.3,
+    "nearest_opp_le5_pct": 65.4,
+    "nearest_mate_median_m": 14.65,
+    "wide_end_pct": 76.5,
+    "wide_and_opp_le5_pct": 46.9,
+    "wide_and_mate_gt10_pct": 75.3,
+    "next_action": {
+     "前向きパス": 8,
+     "後ろ向きパス": 36,
+     "喪失（受け手の次行動なし）": 16,
+     "横向きパス": 7,
+     "保持継続（15秒以内に次行動なし）": 6,
+     "クロス": 7,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 64.2,
+    "shot15_n": 2,
+    "shot15_pct": 2.5,
+    "xg15_sum": 0.623,
+    "xg15_per_pass": 0.0077,
+    "ft15_pct": 85.2,
+    "ft_new15_pct": 27.2,
+    "loss15_n": 45,
+    "loss15_pct": 55.6,
+    "central_loss15_n": 5,
+    "central_loss15_pct": 6.2
+   },
+   "nonprog_summary": {
+    "label": "Kitahara 非プログレッシブ",
+    "n": 318,
+    "end_lane": {
+     "ワイド": 140,
+     "中央": 41,
+     "ハーフスペース": 137
+    },
+    "end_third": {
+     "ファイナルサード": 102,
+     "自陣サード": 67,
+     "ミドルサード": 149
+    },
+    "end_value": {
+     "中": 118,
+     "低": 67,
+     "高": 133
+    },
+    "start_third": {
+     "ファイナルサード": 108,
+     "自陣サード": 92,
+     "ミドルサード": 118
+    },
+    "dist_class": {
+     "ショートパス": 239,
+     "ミドルパス": 74,
+     "ロングパス": 5
+    },
+    "gain_median_m": -0.9,
+    "nearest_opp_median_m": 6.11,
+    "nearest_opp_le3_pct": 8.2,
+    "nearest_opp_le5_pct": 34.6,
+    "nearest_mate_median_m": 10.36,
+    "wide_end_pct": 44.0,
+    "wide_and_opp_le5_pct": 18.6,
+    "wide_and_mate_gt10_pct": 28.0,
+    "next_action": {
+     "後ろ向きパス": 75,
+     "前向きパス": 137,
+     "横向きパス": 37,
+     "クロス": 8,
+     "喪失（受け手の次行動なし）": 35,
+     "保持継続（15秒以内に次行動なし）": 24,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 34.6,
+    "shot15_n": 18,
+    "shot15_pct": 5.7,
+    "xg15_sum": 1.769,
+    "xg15_per_pass": 0.0056,
+    "ft15_pct": 75.5,
+    "ft_new15_pct": 43.4,
+    "loss15_n": 160,
+    "loss15_pct": 50.3,
+    "central_loss15_n": 20,
+    "central_loss15_pct": 6.3
+   },
+   "receivers": {
+    "Emma Viklund": 63,
+    "Yuna Hazekawa": 6,
+    "Mayu Otake": 4,
+    "Yurara Hamada": 3,
+    "Moe Tomoe": 2,
+    "未同定": 2,
+    "Miho Kamogawa": 1
+   },
+   "zone_transition": {
+    "ミドルサード左ワイド→ファイナルサード左ワイド": 19,
+    "ミドルサード左ワイド→ミドルサード左ワイド": 16,
+    "ファイナルサード左ワイド→ファイナルサード左ハーフスペース": 9,
+    "ファイナルサード左ワイド→ファイナルサード左ワイド": 7,
+    "自陣サード左ワイド→ミドルサード左ワイド": 6,
+    "ミドルサード左ハーフスペース→ファイナルサード左ワイド": 5,
+    "自陣サード左ハーフスペース→ミドルサード左ワイド": 2,
+    "ミドルサード左ワイド→ミドルサード左ハーフスペース": 2,
+    "ミドルサード左ワイド→ファイナルサード左ハーフスペース": 2,
+    "ミドルサード左ハーフスペース→ミドルサード左ハーフスペース": 2,
+    "ファイナルサード左ハーフスペース→ファイナルサード左ワイド": 1,
+    "ミドルサード中央→ミドルサード中央": 1
+   }
+  },
+  "Shimabukuro": {
+   "minutes": 781.8,
+   "attempts": 464,
+   "completed": 424,
+   "completion_pct": 91.4,
+   "progressive_main": 105,
+   "progressive_per90": 12.09,
+   "progressive_rate_of_completed_pct": 24.8,
+   "by_def": {
+    "主定義Wyscout式30/15/10": 105,
+    "感度1 FM近似25/15/10": 65,
+    "感度2 単純10/5": 239,
+    "感度3 単純10m": 211,
+    "感度4 単純5m": 276
+   },
+   "crosses": 6,
+   "prog_summary": {
+    "label": "Shimabukuro",
+    "n": 105,
+    "end_lane": {
+     "ワイド": 84,
+     "ハーフスペース": 19,
+     "中央": 2
+    },
+    "end_third": {
+     "ミドルサード": 29,
+     "ファイナルサード": 76
+    },
+    "end_value": {
+     "中": 84,
+     "高": 21
+    },
+    "start_third": {
+     "ミドルサード": 80,
+     "ファイナルサード": 25
+    },
+    "dist_class": {
+     "ショートパス": 45,
+     "ミドルパス": 57,
+     "ロングパス": 3
+    },
+    "gain_median_m": 14.2,
+    "nearest_opp_median_m": 4.95,
+    "nearest_opp_le3_pct": 15.2,
+    "nearest_opp_le5_pct": 51.4,
+    "nearest_mate_median_m": 13.45,
+    "wide_end_pct": 80.0,
+    "wide_and_opp_le5_pct": 41.9,
+    "wide_and_mate_gt10_pct": 69.5,
+    "next_action": {
+     "後ろ向きパス": 27,
+     "クロス": 18,
+     "前向きパス": 29,
+     "横向きパス": 5,
+     "喪失（受け手の次行動なし）": 17,
+     "保持継続（15秒以内に次行動なし）": 7,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 41.9,
+    "shot15_n": 11,
+    "shot15_pct": 10.5,
+    "xg15_sum": 2.015,
+    "xg15_per_pass": 0.0192,
+    "ft15_pct": 95.2,
+    "ft_new15_pct": 24.8,
+    "loss15_n": 68,
+    "loss15_pct": 64.8,
+    "central_loss15_n": 1,
+    "central_loss15_pct": 1.0
+   },
+   "nonprog_summary": {
+    "label": "Shimabukuro 非プログレッシブ",
+    "n": 319,
+    "end_lane": {
+     "ワイド": 168,
+     "ハーフスペース": 99,
+     "中央": 52
+    },
+    "end_third": {
+     "ミドルサード": 162,
+     "ファイナルサード": 81,
+     "自陣サード": 76
+    },
+    "end_value": {
+     "中": 144,
+     "高": 99,
+     "低": 76
+    },
+    "start_third": {
+     "ミドルサード": 118,
+     "ファイナルサード": 73,
+     "自陣サード": 128
+    },
+    "dist_class": {
+     "ショートパス": 224,
+     "ミドルパス": 89,
+     "ロングパス": 6
+    },
+    "gain_median_m": 6.0,
+    "nearest_opp_median_m": 7.33,
+    "nearest_opp_le3_pct": 11.6,
+    "nearest_opp_le5_pct": 28.2,
+    "nearest_mate_median_m": 11.66,
+    "wide_end_pct": 52.7,
+    "wide_and_opp_le5_pct": 13.5,
+    "wide_and_mate_gt10_pct": 41.4,
+    "next_action": {
+     "クロス": 9,
+     "後ろ向きパス": 76,
+     "横向きパス": 37,
+     "保持継続（15秒以内に次行動なし）": 30,
+     "前向きパス": 129,
+     "喪失（受け手の次行動なし）": 38
+    },
+    "next_back_or_loss_pct": 35.7,
+    "shot15_n": 18,
+    "shot15_pct": 5.6,
+    "xg15_sum": 2.479,
+    "xg15_per_pass": 0.0078,
+    "ft15_pct": 73.4,
+    "ft_new15_pct": 48.0,
+    "loss15_n": 153,
+    "loss15_pct": 48.0,
+    "central_loss15_n": 20,
+    "central_loss15_pct": 6.3
+   },
+   "receivers": {
+    "Moe Tomoe": 60,
+    "Yurara Hamada": 17,
+    "Yua Sasai": 16,
+    "Aki Kiryu": 8,
+    "Mayu Otake": 2,
+    "Emma Viklund": 1,
+    "Miho Kamogawa": 1
+   },
+   "zone_transition": {
+    "ミドルサード右ワイド→ファイナルサード右ワイド": 36,
+    "ミドルサード右ワイド→ミドルサード右ワイド": 19,
+    "ファイナルサード右ワイド→ファイナルサード右ワイド": 13,
+    "ミドルサード右ハーフスペース→ファイナルサード右ワイド": 7,
+    "ファイナルサード右ハーフスペース→ファイナルサード右ワイド": 5,
+    "ミドルサード右ハーフスペース→ファイナルサード右ハーフスペース": 4,
+    "ミドルサード右ワイド→ファイナルサード右ハーフスペース": 3,
+    "ファイナルサード右ハーフスペース→ファイナルサード右ハーフスペース": 3,
+    "ファイナルサード右ワイド→ファイナルサード右ハーフスペース": 3,
+    "ミドルサード右ワイド→ミドルサード右ハーフスペース": 2,
+    "ミドルサード右ハーフスペース→ミドルサード右ハーフスペース": 2,
+    "ミドルサード右ハーフスペース→ミドルサード右ワイド": 2
+   }
+  },
+  "Tsutsui": {
+   "minutes": 757.6,
+   "attempts": 421,
+   "completed": 392,
+   "completion_pct": 93.1,
+   "progressive_main": 47,
+   "progressive_per90": 5.58,
+   "progressive_rate_of_completed_pct": 12.0,
+   "by_def": {
+    "主定義Wyscout式30/15/10": 47,
+    "感度1 FM近似25/15/10": 32,
+    "感度2 単純10/5": 168,
+    "感度3 単純10m": 168,
+    "感度4 単純5m": 235
+   },
+   "crosses": 0,
+   "prog_summary": {
+    "label": "Tsutsui",
+    "n": 47,
+    "end_lane": {
+     "中央": 19,
+     "ハーフスペース": 15,
+     "ワイド": 13
+    },
+    "end_third": {
+     "ミドルサード": 38,
+     "ファイナルサード": 9
+    },
+    "end_value": {
+     "高": 34,
+     "中": 13
+    },
+    "start_third": {
+     "ミドルサード": 43,
+     "自陣サード": 4
+    },
+    "dist_class": {
+     "ミドルパス": 34,
+     "ロングパス": 5,
+     "ショートパス": 8
+    },
+    "gain_median_m": 16.5,
+    "nearest_opp_median_m": 5.37,
+    "nearest_opp_le3_pct": 31.9,
+    "nearest_opp_le5_pct": 48.9,
+    "nearest_mate_median_m": 11.18,
+    "wide_end_pct": 27.7,
+    "wide_and_opp_le5_pct": 4.3,
+    "wide_and_mate_gt10_pct": 25.5,
+    "next_action": {
+     "喪失（受け手の次行動なし）": 10,
+     "横向きパス": 3,
+     "後ろ向きパス": 11,
+     "クロス": 1,
+     "前向きパス": 19,
+     "保持継続（15秒以内に次行動なし）": 3
+    },
+    "next_back_or_loss_pct": 44.7,
+    "shot15_n": 5,
+    "shot15_pct": 10.6,
+    "xg15_sum": 0.545,
+    "xg15_per_pass": 0.0116,
+    "ft15_pct": 89.4,
+    "ft_new15_pct": 70.2,
+    "loss15_n": 27,
+    "loss15_pct": 57.4,
+    "central_loss15_n": 2,
+    "central_loss15_pct": 4.3
+   },
+   "nonprog_summary": {
+    "label": "Tsutsui 非プログレッシブ",
+    "n": 345,
+    "end_lane": {
+     "中央": 149,
+     "ハーフスペース": 111,
+     "ワイド": 85
+    },
+    "end_third": {
+     "自陣サード": 169,
+     "ミドルサード": 174,
+     "ファイナルサード": 2
+    },
+    "end_value": {
+     "低": 169,
+     "中": 40,
+     "高": 136
+    },
+    "start_third": {
+     "自陣サード": 205,
+     "ミドルサード": 138,
+     "ファイナルサード": 2
+    },
+    "dist_class": {
+     "ミドルパス": 193,
+     "ショートパス": 141,
+     "ロングパス": 11
+    },
+    "gain_median_m": 6.0,
+    "nearest_opp_median_m": 9.83,
+    "nearest_opp_le3_pct": 2.6,
+    "nearest_opp_le5_pct": 15.4,
+    "nearest_mate_median_m": 12.72,
+    "wide_end_pct": 24.6,
+    "wide_and_opp_le5_pct": 2.6,
+    "wide_and_mate_gt10_pct": 20.6,
+    "next_action": {
+     "後ろ向きパス": 72,
+     "保持継続（15秒以内に次行動なし）": 23,
+     "前向きパス": 198,
+     "喪失（受け手の次行動なし）": 22,
+     "横向きパス": 28,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 27.2,
+    "shot15_n": 10,
+    "shot15_pct": 2.9,
+    "xg15_sum": 0.41,
+    "xg15_per_pass": 0.0012,
+    "ft15_pct": 58.8,
+    "ft_new15_pct": 58.3,
+    "loss15_n": 140,
+    "loss15_pct": 40.6,
+    "central_loss15_n": 28,
+    "central_loss15_pct": 8.1
+   },
+   "receivers": {
+    "Yuna Hazekawa": 18,
+    "Shuka Kitahara": 7,
+    "Patrícia Barreiros": 6,
+    "Miho Kamogawa": 5,
+    "Emma Viklund": 4,
+    "Yua Sasai": 2,
+    "Moe Tomoe": 2,
+    "Namie Shimabukuro": 1,
+    "Mayu Otake": 1,
+    "Yurara Hamada": 1
+   },
+   "zone_transition": {
+    "ミドルサード中央→ミドルサード中央": 11,
+    "ミドルサード左ハーフスペース→ミドルサード左ハーフスペース": 9,
+    "ミドルサード中央→ファイナルサード中央": 4,
+    "ミドルサード中央→ミドルサード左ハーフスペース": 4,
+    "ミドルサード左ハーフスペース→ミドルサード中央": 3,
+    "ミドルサード左ハーフスペース→ミドルサード左ワイド": 3,
+    "自陣サード中央→ミドルサード左ワイド": 2,
+    "ミドルサード左ワイド→ミドルサード左ハーフスペース": 1,
+    "ミドルサード左ワイド→ファイナルサード左ワイド": 1,
+    "自陣サード左ハーフスペース→ミドルサード左ワイド": 1,
+    "ミドルサード右ハーフスペース→ミドルサード中央": 1,
+    "ミドルサード左ワイド→ミドルサード左ワイド": 1
+   }
+  },
+  "Sokołowska": {
+   "minutes": 773.7,
+   "attempts": 389,
+   "completed": 369,
+   "completion_pct": 94.9,
+   "progressive_main": 46,
+   "progressive_per90": 5.35,
+   "progressive_rate_of_completed_pct": 12.5,
+   "by_def": {
+    "主定義Wyscout式30/15/10": 46,
+    "感度1 FM近似25/15/10": 43,
+    "感度2 単純10/5": 125,
+    "感度3 単純10m": 124,
+    "感度4 単純5m": 187
+   },
+   "crosses": 0,
+   "prog_summary": {
+    "label": "Sokołowska",
+    "n": 46,
+    "end_lane": {
+     "ワイド": 20,
+     "ハーフスペース": 14,
+     "中央": 12
+    },
+    "end_third": {
+     "ミドルサード": 26,
+     "ファイナルサード": 20
+    },
+    "end_value": {
+     "中": 20,
+     "高": 26
+    },
+    "start_third": {
+     "ミドルサード": 43,
+     "ファイナルサード": 2,
+     "自陣サード": 1
+    },
+    "dist_class": {
+     "ミドルパス": 35,
+     "ショートパス": 7,
+     "ロングパス": 4
+    },
+    "gain_median_m": 17.9,
+    "nearest_opp_median_m": 6.31,
+    "nearest_opp_le3_pct": 17.4,
+    "nearest_opp_le5_pct": 34.8,
+    "nearest_mate_median_m": 11.9,
+    "wide_end_pct": 43.5,
+    "wide_and_opp_le5_pct": 8.7,
+    "wide_and_mate_gt10_pct": 37.0,
+    "next_action": {
+     "前向きパス": 29,
+     "横向きパス": 3,
+     "後ろ向きパス": 11,
+     "喪失（受け手の次行動なし）": 2,
+     "クロス": 1
+    },
+    "next_back_or_loss_pct": 28.3,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per_pass": 0.0,
+    "ft15_pct": 95.7,
+    "ft_new15_pct": 52.2,
+    "loss15_n": 29,
+    "loss15_pct": 63.0,
+    "central_loss15_n": 1,
+    "central_loss15_pct": 2.2
+   },
+   "nonprog_summary": {
+    "label": "Sokołowska 非プログレッシブ",
+    "n": 323,
+    "end_lane": {
+     "ワイド": 96,
+     "中央": 143,
+     "ハーフスペース": 84
+    },
+    "end_third": {
+     "ミドルサード": 143,
+     "自陣サード": 176,
+     "ファイナルサード": 4
+    },
+    "end_value": {
+     "中": 49,
+     "低": 176,
+     "高": 98
+    },
+    "start_third": {
+     "ミドルサード": 113,
+     "自陣サード": 208,
+     "ファイナルサード": 2
+    },
+    "dist_class": {
+     "ショートパス": 143,
+     "ミドルパス": 174,
+     "ロングパス": 6
+    },
+    "gain_median_m": 3.2,
+    "nearest_opp_median_m": 10.53,
+    "nearest_opp_le3_pct": 1.9,
+    "nearest_opp_le5_pct": 7.7,
+    "nearest_mate_median_m": 13.07,
+    "wide_end_pct": 29.7,
+    "wide_and_opp_le5_pct": 0.6,
+    "wide_and_mate_gt10_pct": 27.2,
+    "next_action": {
+     "前向きパス": 195,
+     "保持継続（15秒以内に次行動なし）": 27,
+     "横向きパス": 27,
+     "後ろ向きパス": 50,
+     "喪失（受け手の次行動なし）": 24
+    },
+    "next_back_or_loss_pct": 22.9,
+    "shot15_n": 10,
+    "shot15_pct": 3.1,
+    "xg15_sum": 0.51,
+    "xg15_per_pass": 0.0016,
+    "ft15_pct": 57.6,
+    "ft_new15_pct": 56.3,
+    "loss15_n": 115,
+    "loss15_pct": 35.6,
+    "central_loss15_n": 22,
+    "central_loss15_pct": 6.8
+   },
+   "receivers": {
+    "Yua Sasai": 14,
+    "Namie Shimabukuro": 9,
+    "Yuna Hazekawa": 8,
+    "Moe Tomoe": 8,
+    "Yurara Hamada": 2,
+    "Aki Kiryu": 2,
+    "Emma Viklund": 1,
+    "Patrícia Barreiros": 1,
+    "Miho Kamogawa": 1
+   },
+   "zone_transition": {
+    "ミドルサード右ハーフスペース→ミドルサード右ワイド": 6,
+    "ミドルサード中央→ミドルサード中央": 6,
+    "ミドルサード中央→ファイナルサード中央": 4,
+    "ミドルサード右ワイド→ファイナルサード右ワイド": 4,
+    "ミドルサード右ワイド→ミドルサード右ワイド": 3,
+    "ミドルサード右ハーフスペース→ミドルサード右ハーフスペース": 3,
+    "ミドルサード中央→ミドルサード右ワイド": 2,
+    "ミドルサード中央→ファイナルサード右ハーフスペース": 2,
+    "ミドルサード右ハーフスペース→ファイナルサード右ハーフスペース": 2,
+    "ミドルサード中央→ミドルサード右ハーフスペース": 2,
+    "ミドルサード右ワイド→ミドルサード右ハーフスペース": 1,
+    "ミドルサード右ワイド→ファイナルサード右ハーフスペース": 1
+   }
+  },
+  "Barreiros": {
+   "minutes": 688.8,
+   "attempts": 437,
+   "completed": 384,
+   "completion_pct": 87.9,
+   "progressive_main": 38,
+   "progressive_per90": 4.97,
+   "progressive_rate_of_completed_pct": 9.9,
+   "by_def": {
+    "主定義Wyscout式30/15/10": 38,
+    "感度1 FM近似25/15/10": 26,
+    "感度2 単純10/5": 125,
+    "感度3 単純10m": 91,
+    "感度4 単純5m": 186
+   },
+   "crosses": 2,
+   "prog_summary": {
+    "label": "Barreiros",
+    "n": 38,
+    "end_lane": {
+     "中央": 10,
+     "ハーフスペース": 11,
+     "ワイド": 17
+    },
+    "end_third": {
+     "ファイナルサード": 30,
+     "ミドルサード": 8
+    },
+    "end_value": {
+     "高": 21,
+     "中": 17
+    },
+    "start_third": {
+     "ミドルサード": 24,
+     "ファイナルサード": 12,
+     "自陣サード": 2
+    },
+    "dist_class": {
+     "ミドルパス": 21,
+     "ショートパス": 10,
+     "ロングパス": 7
+    },
+    "gain_median_m": 15.3,
+    "nearest_opp_median_m": 3.81,
+    "nearest_opp_le3_pct": 39.5,
+    "nearest_opp_le5_pct": 63.2,
+    "nearest_mate_median_m": 11.02,
+    "wide_end_pct": 44.7,
+    "wide_and_opp_le5_pct": 23.7,
+    "wide_and_mate_gt10_pct": 36.8,
+    "next_action": {
+     "喪失（受け手の次行動なし）": 12,
+     "前向きパス": 11,
+     "後ろ向きパス": 7,
+     "シュート": 2,
+     "横向きパス": 3,
+     "クロス": 3
+    },
+    "next_back_or_loss_pct": 50.0,
+    "shot15_n": 8,
+    "shot15_pct": 21.1,
+    "xg15_sum": 0.303,
+    "xg15_per_pass": 0.008,
+    "ft15_pct": 100.0,
+    "ft_new15_pct": 21.1,
+    "loss15_n": 30,
+    "loss15_pct": 78.9,
+    "central_loss15_n": 0,
+    "central_loss15_pct": 0.0
+   },
+   "nonprog_summary": {
+    "label": "Barreiros 非プログレッシブ",
+    "n": 346,
+    "end_lane": {
+     "ハーフスペース": 121,
+     "ワイド": 118,
+     "中央": 107
+    },
+    "end_third": {
+     "自陣サード": 74,
+     "ミドルサード": 181,
+     "ファイナルサード": 91
+    },
+    "end_value": {
+     "低": 74,
+     "高": 182,
+     "中": 90
+    },
+    "start_third": {
+     "自陣サード": 93,
+     "ファイナルサード": 83,
+     "ミドルサード": 170
+    },
+    "dist_class": {
+     "ショートパス": 264,
+     "ミドルパス": 74,
+     "ロングパス": 8
+    },
+    "gain_median_m": 3.8,
+    "nearest_opp_median_m": 6.81,
+    "nearest_opp_le3_pct": 10.4,
+    "nearest_opp_le5_pct": 30.9,
+    "nearest_mate_median_m": 11.91,
+    "wide_end_pct": 34.1,
+    "wide_and_opp_le5_pct": 7.5,
+    "wide_and_mate_gt10_pct": 25.4,
+    "next_action": {
+     "前向きパス": 151,
+     "後ろ向きパス": 80,
+     "喪失（受け手の次行動なし）": 47,
+     "保持継続（15秒以内に次行動なし）": 30,
+     "横向きパス": 35,
+     "シュート": 1,
+     "クロス": 2
+    },
+    "next_back_or_loss_pct": 36.7,
+    "shot15_n": 22,
+    "shot15_pct": 6.4,
+    "xg15_sum": 2.767,
+    "xg15_per_pass": 0.008,
+    "ft15_pct": 75.4,
+    "ft_new15_pct": 49.1,
+    "loss15_n": 168,
+    "loss15_pct": 48.6,
+    "central_loss15_n": 26,
+    "central_loss15_pct": 7.5
+   },
+   "receivers": {
+    "Mayu Otake": 10,
+    "Yurara Hamada": 7,
+    "Yua Sasai": 6,
+    "Moe Tomoe": 5,
+    "Shuka Kitahara": 5,
+    "Emma Viklund": 4,
+    "Yuna Hazekawa": 1
+   },
+   "zone_transition": {
+    "ミドルサード中央→ファイナルサード中央": 6,
+    "ファイナルサード右ワイド→ファイナルサード右ワイド": 3,
+    "ミドルサード左ハーフスペース→ファイナルサード左ワイド": 3,
+    "ファイナルサード中央→ファイナルサード右ワイド": 3,
+    "ミドルサード左ワイド→ファイナルサード左ワイド": 2,
+    "ファイナルサード左ワイド→ファイナルサード左ワイド": 2,
+    "ミドルサード右ハーフスペース→ファイナルサード右ハーフスペース": 2,
+    "ミドルサード左ハーフスペース→ミドルサード右ハーフスペース": 2,
+    "ファイナルサード左ワイド→ファイナルサード左ハーフスペース": 1,
+    "ミドルサード右ハーフスペース→ファイナルサード中央": 1,
+    "ファイナルサード中央→ファイナルサード中央": 1,
+    "ミドルサード左ハーフスペース→ミドルサード左ハーフスペース": 1
+   }
+  },
+  "Iwasaki": {
+   "minutes": 772.0,
+   "attempts": 158,
+   "completed": 123,
+   "completion_pct": 77.8,
+   "progressive_main": 17,
+   "progressive_per90": 1.98,
+   "progressive_rate_of_completed_pct": 13.8,
+   "by_def": {
+    "主定義Wyscout式30/15/10": 17,
+    "感度1 FM近似25/15/10": 20,
+    "感度2 単純10/5": 64,
+    "感度3 単純10m": 64,
+    "感度4 単純5m": 96
+   },
+   "crosses": 0,
+   "prog_summary": {
+    "label": "Iwasaki",
+    "n": 17,
+    "end_lane": {
+     "中央": 14,
+     "ハーフスペース": 3
+    },
+    "end_third": {
+     "ファイナルサード": 3,
+     "ミドルサード": 14
+    },
+    "end_value": {
+     "高": 17
+    },
+    "start_third": {
+     "自陣サード": 17
+    },
+    "dist_class": {
+     "ロングパス": 17
+    },
+    "gain_median_m": 44.8,
+    "nearest_opp_median_m": 1.67,
+    "nearest_opp_le3_pct": 82.4,
+    "nearest_opp_le5_pct": 94.1,
+    "nearest_mate_median_m": 7.26,
+    "wide_end_pct": 0.0,
+    "wide_and_opp_le5_pct": 0.0,
+    "wide_and_mate_gt10_pct": 0.0,
+    "next_action": {
+     "後ろ向きパス": 3,
+     "喪失（受け手の次行動なし）": 11,
+     "保持継続（15秒以内に次行動なし）": 2,
+     "前向きパス": 1
+    },
+    "next_back_or_loss_pct": 82.4,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per_pass": 0.0,
+    "ft15_pct": 41.2,
+    "ft_new15_pct": 23.5,
+    "loss15_n": 14,
+    "loss15_pct": 82.4,
+    "central_loss15_n": 8,
+    "central_loss15_pct": 47.1
+   },
+   "nonprog_summary": {
+    "label": "Iwasaki 非プログレッシブ",
+    "n": 106,
+    "end_lane": {
+     "ワイド": 21,
+     "中央": 23,
+     "ハーフスペース": 62
+    },
+    "end_third": {
+     "自陣サード": 102,
+     "ミドルサード": 4
+    },
+    "end_value": {
+     "低": 102,
+     "中": 1,
+     "高": 3
+    },
+    "start_third": {
+     "自陣サード": 106
+    },
+    "dist_class": {
+     "ロングパス": 14,
+     "ショートパス": 40,
+     "ミドルパス": 52
+    },
+    "gain_median_m": 9.6,
+    "nearest_opp_median_m": 12.71,
+    "nearest_opp_le3_pct": 0.0,
+    "nearest_opp_le5_pct": 0.0,
+    "nearest_mate_median_m": 13.51,
+    "wide_end_pct": 19.8,
+    "wide_and_opp_le5_pct": 0.0,
+    "wide_and_mate_gt10_pct": 18.9,
+    "next_action": {
+     "前向きパス": 85,
+     "横向きパス": 11,
+     "後ろ向きパス": 9,
+     "保持継続（15秒以内に次行動なし）": 1
+    },
+    "next_back_or_loss_pct": 8.5,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per_pass": 0.0,
+    "ft15_pct": 48.1,
+    "ft_new15_pct": 48.1,
+    "loss15_n": 28,
+    "loss15_pct": 26.4,
+    "central_loss15_n": 5,
+    "central_loss15_pct": 4.7
+   },
+   "receivers": {
+    "Yua Sasai": 6,
+    "Mayu Otake": 4,
+    "Yuna Hazekawa": 3,
+    "Patrícia Barreiros": 2,
+    "Moe Tomoe": 1,
+    "未同定": 1
+   },
+   "zone_transition": {
+    "自陣サード中央→ミドルサード中央": 11,
+    "自陣サード中央→ファイナルサード中央": 2,
+    "自陣サード左ハーフスペース→ミドルサード中央": 1,
+    "自陣サード中央→ミドルサード右ハーフスペース": 1,
+    "自陣サード中央→ファイナルサード左ハーフスペース": 1,
+    "自陣サード中央→ミドルサード左ハーフスペース": 1
+   }
+  }
+ },
+ "comparisons": {
+  "kitahara_prog": {
+   "label": "Kitahara",
+   "n": 81,
+   "end_lane": {
+    "ワイド": 62,
+    "ハーフスペース": 17,
+    "中央": 2
+   },
+   "end_third": {
+    "ファイナルサード": 48,
+    "ミドルサード": 31,
+    "自陣サード": 2
+   },
+   "end_value": {
+    "中": 60,
+    "高": 19,
+    "低": 2
+   },
+   "start_third": {
+    "ファイナルサード": 19,
+    "自陣サード": 11,
+    "ミドルサード": 51
+   },
+   "dist_class": {
+    "ショートパス": 13,
+    "ミドルパス": 55,
+    "ロングパス": 13
+   },
+   "gain_median_m": 17.4,
+   "nearest_opp_median_m": 4.48,
+   "nearest_opp_le3_pct": 12.3,
+   "nearest_opp_le5_pct": 65.4,
+   "nearest_mate_median_m": 14.65,
+   "wide_end_pct": 76.5,
+   "wide_and_opp_le5_pct": 46.9,
+   "wide_and_mate_gt10_pct": 75.3,
+   "next_action": {
+    "前向きパス": 8,
+    "後ろ向きパス": 36,
+    "喪失（受け手の次行動なし）": 16,
+    "横向きパス": 7,
+    "保持継続（15秒以内に次行動なし）": 6,
+    "クロス": 7,
+    "シュート": 1
+   },
+   "next_back_or_loss_pct": 64.2,
+   "shot15_n": 2,
+   "shot15_pct": 2.5,
+   "xg15_sum": 0.623,
+   "xg15_per_pass": 0.0077,
+   "ft15_pct": 85.2,
+   "ft_new15_pct": 27.2,
+   "loss15_n": 45,
+   "loss15_pct": 55.6,
+   "central_loss15_n": 5,
+   "central_loss15_pct": 6.2
+  },
+  "shimabukuro_prog": {
+   "label": "Shimabukuro",
+   "n": 105,
+   "end_lane": {
+    "ワイド": 84,
+    "ハーフスペース": 19,
+    "中央": 2
+   },
+   "end_third": {
+    "ミドルサード": 29,
+    "ファイナルサード": 76
+   },
+   "end_value": {
+    "中": 84,
+    "高": 21
+   },
+   "start_third": {
+    "ミドルサード": 80,
+    "ファイナルサード": 25
+   },
+   "dist_class": {
+    "ショートパス": 45,
+    "ミドルパス": 57,
+    "ロングパス": 3
+   },
+   "gain_median_m": 14.2,
+   "nearest_opp_median_m": 4.95,
+   "nearest_opp_le3_pct": 15.2,
+   "nearest_opp_le5_pct": 51.4,
+   "nearest_mate_median_m": 13.45,
+   "wide_end_pct": 80.0,
+   "wide_and_opp_le5_pct": 41.9,
+   "wide_and_mate_gt10_pct": 69.5,
+   "next_action": {
+    "後ろ向きパス": 27,
+    "クロス": 18,
+    "前向きパス": 29,
+    "横向きパス": 5,
+    "喪失（受け手の次行動なし）": 17,
+    "保持継続（15秒以内に次行動なし）": 7,
+    "シュート": 2
+   },
+   "next_back_or_loss_pct": 41.9,
+   "shot15_n": 11,
+   "shot15_pct": 10.5,
+   "xg15_sum": 2.015,
+   "xg15_per_pass": 0.0192,
+   "ft15_pct": 95.2,
+   "ft_new15_pct": 24.8,
+   "loss15_n": 68,
+   "loss15_pct": 64.8,
+   "central_loss15_n": 1,
+   "central_loss15_pct": 1.0
+  },
+  "other_back_prog": {
+   "label": "他の後方選手(Shimabukuro/Tsutsui/Sokołowska/Barreiros/Iwasaki)",
+   "n": 253,
+   "end_lane": {
+    "ワイド": 134,
+    "ハーフスペース": 62,
+    "中央": 57
+   },
+   "end_third": {
+    "ミドルサード": 115,
+    "ファイナルサード": 138
+   },
+   "end_value": {
+    "中": 134,
+    "高": 119
+   },
+   "start_third": {
+    "ミドルサード": 190,
+    "ファイナルサード": 39,
+    "自陣サード": 24
+   },
+   "dist_class": {
+    "ショートパス": 70,
+    "ミドルパス": 147,
+    "ロングパス": 36
+   },
+   "gain_median_m": 16.2,
+   "nearest_opp_median_m": 4.86,
+   "nearest_opp_le3_pct": 26.9,
+   "nearest_opp_le5_pct": 52.6,
+   "nearest_mate_median_m": 11.89,
+   "wide_end_pct": 53.0,
+   "wide_and_opp_le5_pct": 23.3,
+   "wide_and_mate_gt10_pct": 45.8,
+   "next_action": {
+    "後ろ向きパス": 59,
+    "クロス": 23,
+    "前向きパス": 89,
+    "横向きパス": 14,
+    "喪失（受け手の次行動なし）": 52,
+    "保持継続（15秒以内に次行動なし）": 12,
+    "シュート": 4
+   },
+   "next_back_or_loss_pct": 43.9,
+   "shot15_n": 24,
+   "shot15_pct": 9.5,
+   "xg15_sum": 2.862,
+   "xg15_per_pass": 0.0113,
+   "ft15_pct": 91.3,
+   "ft_new15_pct": 37.5,
+   "loss15_n": 168,
+   "loss15_pct": 66.4,
+   "central_loss15_n": 12,
+   "central_loss15_pct": 4.7
+  },
+  "team_prog": {
+   "label": "チーム全体",
+   "n": 621,
+   "end_lane": {
+    "ワイド": 380,
+    "ハーフスペース": 150,
+    "中央": 91
+   },
+   "end_third": {
+    "ミドルサード": 219,
+    "ファイナルサード": 400,
+    "自陣サード": 2
+   },
+   "end_value": {
+    "中": 378,
+    "高": 241,
+    "低": 2
+   },
+   "start_third": {
+    "ミドルサード": 444,
+    "ファイナルサード": 132,
+    "自陣サード": 45
+   },
+   "dist_class": {
+    "ショートパス": 134,
+    "ミドルパス": 361,
+    "ロングパス": 126
+   },
+   "gain_median_m": 16.6,
+   "nearest_opp_median_m": 4.98,
+   "nearest_opp_le3_pct": 20.8,
+   "nearest_opp_le5_pct": 50.7,
+   "nearest_mate_median_m": 13.44,
+   "wide_end_pct": 61.2,
+   "wide_and_opp_le5_pct": 25.1,
+   "wide_and_mate_gt10_pct": 55.2,
+   "next_action": {
+    "後ろ向きパス": 169,
+    "横向きパス": 35,
+    "クロス": 82,
+    "前向きパス": 147,
+    "保持継続（15秒以内に次行動なし）": 41,
+    "喪失（受け手の次行動なし）": 139,
+    "シュート": 8
+   },
+   "next_back_or_loss_pct": 49.6,
+   "shot15_n": 65,
+   "shot15_pct": 10.5,
+   "xg15_sum": 11.279,
+   "xg15_per_pass": 0.0182,
+   "ft15_pct": 91.9,
+   "ft_new15_pct": 28.2,
+   "loss15_n": 403,
+   "loss15_pct": 64.9,
+   "central_loss15_n": 26,
+   "central_loss15_pct": 4.2
+  },
+  "team_excl_kitahara_prog": {
+   "label": "Kitahara以外のチーム",
+   "n": 540,
+   "end_lane": {
+    "ワイド": 318,
+    "ハーフスペース": 133,
+    "中央": 89
+   },
+   "end_third": {
+    "ミドルサード": 188,
+    "ファイナルサード": 352
+   },
+   "end_value": {
+    "中": 318,
+    "高": 222
+   },
+   "start_third": {
+    "ミドルサード": 393,
+    "ファイナルサード": 113,
+    "自陣サード": 34
+   },
+   "dist_class": {
+    "ショートパス": 121,
+    "ミドルパス": 306,
+    "ロングパス": 113
+   },
+   "gain_median_m": 16.5,
+   "nearest_opp_median_m": 5.09,
+   "nearest_opp_le3_pct": 22.0,
+   "nearest_opp_le5_pct": 48.5,
+   "nearest_mate_median_m": 13.07,
+   "wide_end_pct": 58.9,
+   "wide_and_opp_le5_pct": 21.9,
+   "wide_and_mate_gt10_pct": 52.2,
+   "next_action": {
+    "後ろ向きパス": 133,
+    "横向きパス": 28,
+    "クロス": 75,
+    "前向きパス": 139,
+    "保持継続（15秒以内に次行動なし）": 35,
+    "喪失（受け手の次行動なし）": 123,
+    "シュート": 7
+   },
+   "next_back_or_loss_pct": 47.4,
+   "shot15_n": 63,
+   "shot15_pct": 11.7,
+   "xg15_sum": 10.656,
+   "xg15_per_pass": 0.0197,
+   "ft15_pct": 93.0,
+   "ft_new15_pct": 28.3,
+   "loss15_n": 358,
+   "loss15_pct": 66.3,
+   "central_loss15_n": 21,
+   "central_loss15_pct": 3.9
+  },
+  "kitahara_nonprog": {
+   "label": "Kitahara非プログレッシブ",
+   "n": 318,
+   "end_lane": {
+    "ワイド": 140,
+    "中央": 41,
+    "ハーフスペース": 137
+   },
+   "end_third": {
+    "ファイナルサード": 102,
+    "自陣サード": 67,
+    "ミドルサード": 149
+   },
+   "end_value": {
+    "中": 118,
+    "低": 67,
+    "高": 133
+   },
+   "start_third": {
+    "ファイナルサード": 108,
+    "自陣サード": 92,
+    "ミドルサード": 118
+   },
+   "dist_class": {
+    "ショートパス": 239,
+    "ミドルパス": 74,
+    "ロングパス": 5
+   },
+   "gain_median_m": -0.9,
+   "nearest_opp_median_m": 6.11,
+   "nearest_opp_le3_pct": 8.2,
+   "nearest_opp_le5_pct": 34.6,
+   "nearest_mate_median_m": 10.36,
+   "wide_end_pct": 44.0,
+   "wide_and_opp_le5_pct": 18.6,
+   "wide_and_mate_gt10_pct": 28.0,
+   "next_action": {
+    "後ろ向きパス": 75,
+    "前向きパス": 137,
+    "横向きパス": 37,
+    "クロス": 8,
+    "喪失（受け手の次行動なし）": 35,
+    "保持継続（15秒以内に次行動なし）": 24,
+    "シュート": 2
+   },
+   "next_back_or_loss_pct": 34.6,
+   "shot15_n": 18,
+   "shot15_pct": 5.7,
+   "xg15_sum": 1.769,
+   "xg15_per_pass": 0.0056,
+   "ft15_pct": 75.5,
+   "ft_new15_pct": 43.4,
+   "loss15_n": 160,
+   "loss15_pct": 50.3,
+   "central_loss15_n": 20,
+   "central_loss15_pct": 6.3
+  },
+  "kitahara_all_completed": {
+   "label": "Kitahara全完了パス",
+   "n": 399,
+   "end_lane": {
+    "ワイド": 202,
+    "中央": 43,
+    "ハーフスペース": 154
+   },
+   "end_third": {
+    "ファイナルサード": 150,
+    "自陣サード": 69,
+    "ミドルサード": 180
+   },
+   "end_value": {
+    "中": 178,
+    "低": 69,
+    "高": 152
+   },
+   "start_third": {
+    "ファイナルサード": 127,
+    "自陣サード": 103,
+    "ミドルサード": 169
+   },
+   "dist_class": {
+    "ショートパス": 252,
+    "ミドルパス": 129,
+    "ロングパス": 18
+   },
+   "gain_median_m": 2.4,
+   "nearest_opp_median_m": 5.59,
+   "nearest_opp_le3_pct": 9.0,
+   "nearest_opp_le5_pct": 40.9,
+   "nearest_mate_median_m": 11.4,
+   "wide_end_pct": 50.6,
+   "wide_and_opp_le5_pct": 24.3,
+   "wide_and_mate_gt10_pct": 37.6,
+   "next_action": {
+    "前向きパス": 145,
+    "後ろ向きパス": 111,
+    "横向きパス": 44,
+    "クロス": 15,
+    "喪失（受け手の次行動なし）": 51,
+    "保持継続（15秒以内に次行動なし）": 30,
+    "シュート": 3
+   },
+   "next_back_or_loss_pct": 40.6,
+   "shot15_n": 20,
+   "shot15_pct": 5.0,
+   "xg15_sum": 2.392,
+   "xg15_per_pass": 0.006,
+   "ft15_pct": 77.4,
+   "ft_new15_pct": 40.1,
+   "loss15_n": 205,
+   "loss15_pct": 51.4,
+   "central_loss15_n": 25,
+   "central_loss15_pct": 6.3
+  }
+ },
+ "sensitivity": {
+  "主定義Wyscout式30/15/10": {
+   "kitahara": {
+    "label": "Kitahara",
+    "n": 81,
+    "end_lane": {
+     "ワイド": 62,
+     "ハーフスペース": 17,
+     "中央": 2
+    },
+    "end_third": {
+     "ファイナルサード": 48,
+     "ミドルサード": 31,
+     "自陣サード": 2
+    },
+    "end_value": {
+     "中": 60,
+     "高": 19,
+     "低": 2
+    },
+    "start_third": {
+     "ファイナルサード": 19,
+     "自陣サード": 11,
+     "ミドルサード": 51
+    },
+    "dist_class": {
+     "ショートパス": 13,
+     "ミドルパス": 55,
+     "ロングパス": 13
+    },
+    "gain_median_m": 17.4,
+    "nearest_opp_median_m": 4.48,
+    "nearest_opp_le3_pct": 12.3,
+    "nearest_opp_le5_pct": 65.4,
+    "nearest_mate_median_m": 14.65,
+    "wide_end_pct": 76.5,
+    "wide_and_opp_le5_pct": 46.9,
+    "wide_and_mate_gt10_pct": 75.3,
+    "next_action": {
+     "前向きパス": 8,
+     "後ろ向きパス": 36,
+     "喪失（受け手の次行動なし）": 16,
+     "横向きパス": 7,
+     "保持継続（15秒以内に次行動なし）": 6,
+     "クロス": 7,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 64.2,
+    "shot15_n": 2,
+    "shot15_pct": 2.5,
+    "xg15_sum": 0.623,
+    "xg15_per_pass": 0.0077,
+    "ft15_pct": 85.2,
+    "ft_new15_pct": 27.2,
+    "loss15_n": 45,
+    "loss15_pct": 55.6,
+    "central_loss15_n": 5,
+    "central_loss15_pct": 6.2
+   },
+   "shimabukuro": {
+    "label": "Shimabukuro",
+    "n": 105,
+    "end_lane": {
+     "ワイド": 84,
+     "ハーフスペース": 19,
+     "中央": 2
+    },
+    "end_third": {
+     "ミドルサード": 29,
+     "ファイナルサード": 76
+    },
+    "end_value": {
+     "中": 84,
+     "高": 21
+    },
+    "start_third": {
+     "ミドルサード": 80,
+     "ファイナルサード": 25
+    },
+    "dist_class": {
+     "ショートパス": 45,
+     "ミドルパス": 57,
+     "ロングパス": 3
+    },
+    "gain_median_m": 14.2,
+    "nearest_opp_median_m": 4.95,
+    "nearest_opp_le3_pct": 15.2,
+    "nearest_opp_le5_pct": 51.4,
+    "nearest_mate_median_m": 13.45,
+    "wide_end_pct": 80.0,
+    "wide_and_opp_le5_pct": 41.9,
+    "wide_and_mate_gt10_pct": 69.5,
+    "next_action": {
+     "後ろ向きパス": 27,
+     "クロス": 18,
+     "前向きパス": 29,
+     "横向きパス": 5,
+     "喪失（受け手の次行動なし）": 17,
+     "保持継続（15秒以内に次行動なし）": 7,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 41.9,
+    "shot15_n": 11,
+    "shot15_pct": 10.5,
+    "xg15_sum": 2.015,
+    "xg15_per_pass": 0.0192,
+    "ft15_pct": 95.2,
+    "ft_new15_pct": 24.8,
+    "loss15_n": 68,
+    "loss15_pct": 64.8,
+    "central_loss15_n": 1,
+    "central_loss15_pct": 1.0
+   },
+   "team": {
+    "label": "チーム",
+    "n": 621,
+    "end_lane": {
+     "ワイド": 380,
+     "ハーフスペース": 150,
+     "中央": 91
+    },
+    "end_third": {
+     "ミドルサード": 219,
+     "ファイナルサード": 400,
+     "自陣サード": 2
+    },
+    "end_value": {
+     "中": 378,
+     "高": 241,
+     "低": 2
+    },
+    "start_third": {
+     "ミドルサード": 444,
+     "ファイナルサード": 132,
+     "自陣サード": 45
+    },
+    "dist_class": {
+     "ショートパス": 134,
+     "ミドルパス": 361,
+     "ロングパス": 126
+    },
+    "gain_median_m": 16.6,
+    "nearest_opp_median_m": 4.98,
+    "nearest_opp_le3_pct": 20.8,
+    "nearest_opp_le5_pct": 50.7,
+    "nearest_mate_median_m": 13.44,
+    "wide_end_pct": 61.2,
+    "wide_and_opp_le5_pct": 25.1,
+    "wide_and_mate_gt10_pct": 55.2,
+    "next_action": {
+     "後ろ向きパス": 169,
+     "横向きパス": 35,
+     "クロス": 82,
+     "前向きパス": 147,
+     "保持継続（15秒以内に次行動なし）": 41,
+     "喪失（受け手の次行動なし）": 139,
+     "シュート": 8
+    },
+    "next_back_or_loss_pct": 49.6,
+    "shot15_n": 65,
+    "shot15_pct": 10.5,
+    "xg15_sum": 11.279,
+    "xg15_per_pass": 0.0182,
+    "ft15_pct": 91.9,
+    "ft_new15_pct": 28.2,
+    "loss15_n": 403,
+    "loss15_pct": 64.9,
+    "central_loss15_n": 26,
+    "central_loss15_pct": 4.2
+   }
+  },
+  "感度1 FM近似25/15/10": {
+   "kitahara": {
+    "label": "Kitahara",
+    "n": 66,
+    "end_lane": {
+     "ワイド": 50,
+     "ハーフスペース": 16
+    },
+    "end_third": {
+     "ファイナルサード": 41,
+     "ミドルサード": 23,
+     "自陣サード": 2
+    },
+    "end_value": {
+     "中": 48,
+     "高": 16,
+     "低": 2
+    },
+    "start_third": {
+     "ファイナルサード": 19,
+     "ミドルサード": 37,
+     "自陣サード": 10
+    },
+    "dist_class": {
+     "ショートパス": 5,
+     "ミドルパス": 48,
+     "ロングパス": 13
+    },
+    "gain_median_m": 18.6,
+    "nearest_opp_median_m": 4.65,
+    "nearest_opp_le3_pct": 10.6,
+    "nearest_opp_le5_pct": 60.6,
+    "nearest_mate_median_m": 15.37,
+    "wide_end_pct": 75.8,
+    "wide_and_opp_le5_pct": 39.4,
+    "wide_and_mate_gt10_pct": 74.2,
+    "next_action": {
+     "前向きパス": 5,
+     "後ろ向きパス": 29,
+     "喪失（受け手の次行動なし）": 16,
+     "保持継続（15秒以内に次行動なし）": 6,
+     "横向きパス": 3,
+     "クロス": 6,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 68.2,
+    "shot15_n": 2,
+    "shot15_pct": 3.0,
+    "xg15_sum": 0.623,
+    "xg15_per_pass": 0.0094,
+    "ft15_pct": 84.8,
+    "ft_new15_pct": 22.7,
+    "loss15_n": 38,
+    "loss15_pct": 57.6,
+    "central_loss15_n": 4,
+    "central_loss15_pct": 6.1
+   },
+   "shimabukuro": {
+    "label": "Shimabukuro",
+    "n": 65,
+    "end_lane": {
+     "ワイド": 51,
+     "ハーフスペース": 11,
+     "中央": 3
+    },
+    "end_third": {
+     "ファイナルサード": 47,
+     "ミドルサード": 17,
+     "自陣サード": 1
+    },
+    "end_value": {
+     "中": 51,
+     "高": 13,
+     "低": 1
+    },
+    "start_third": {
+     "ファイナルサード": 25,
+     "ミドルサード": 37,
+     "自陣サード": 3
+    },
+    "dist_class": {
+     "ショートパス": 14,
+     "ミドルパス": 46,
+     "ロングパス": 5
+    },
+    "gain_median_m": 16.8,
+    "nearest_opp_median_m": 5.18,
+    "nearest_opp_le3_pct": 13.8,
+    "nearest_opp_le5_pct": 43.1,
+    "nearest_mate_median_m": 12.55,
+    "wide_end_pct": 78.5,
+    "wide_and_opp_le5_pct": 32.3,
+    "wide_and_mate_gt10_pct": 69.2,
+    "next_action": {
+     "クロス": 17,
+     "横向きパス": 2,
+     "前向きパス": 15,
+     "喪失（受け手の次行動なし）": 7,
+     "シュート": 2,
+     "後ろ向きパス": 18,
+     "保持継続（15秒以内に次行動なし）": 4
+    },
+    "next_back_or_loss_pct": 38.5,
+    "shot15_n": 8,
+    "shot15_pct": 12.3,
+    "xg15_sum": 1.874,
+    "xg15_per_pass": 0.0288,
+    "ft15_pct": 95.4,
+    "ft_new15_pct": 24.6,
+    "loss15_n": 41,
+    "loss15_pct": 63.1,
+    "central_loss15_n": 1,
+    "central_loss15_pct": 1.5
+   },
+   "team": {
+    "label": "チーム",
+    "n": 465,
+    "end_lane": {
+     "ハーフスペース": 104,
+     "ワイド": 294,
+     "中央": 67
+    },
+    "end_third": {
+     "ファイナルサード": 299,
+     "ミドルサード": 158,
+     "自陣サード": 8
+    },
+    "end_value": {
+     "高": 170,
+     "中": 287,
+     "低": 8
+    },
+    "start_third": {
+     "ミドルサード": 284,
+     "ファイナルサード": 132,
+     "自陣サード": 49
+    },
+    "dist_class": {
+     "ミドルパス": 293,
+     "ショートパス": 39,
+     "ロングパス": 133
+    },
+    "gain_median_m": 18.6,
+    "nearest_opp_median_m": 5.25,
+    "nearest_opp_le3_pct": 19.6,
+    "nearest_opp_le5_pct": 46.0,
+    "nearest_mate_median_m": 13.7,
+    "wide_end_pct": 63.2,
+    "wide_and_opp_le5_pct": 21.9,
+    "wide_and_mate_gt10_pct": 58.1,
+    "next_action": {
+     "横向きパス": 22,
+     "クロス": 68,
+     "前向きパス": 94,
+     "保持継続（15秒以内に次行動なし）": 32,
+     "喪失（受け手の次行動なし）": 111,
+     "後ろ向きパス": 131,
+     "シュート": 7
+    },
+    "next_back_or_loss_pct": 52.0,
+    "shot15_n": 51,
+    "shot15_pct": 11.0,
+    "xg15_sum": 8.972,
+    "xg15_per_pass": 0.0193,
+    "ft15_pct": 90.8,
+    "ft_new15_pct": 26.9,
+    "loss15_n": 301,
+    "loss15_pct": 64.7,
+    "central_loss15_n": 23,
+    "central_loss15_pct": 4.9
+   }
+  },
+  "感度2 単純10/5": {
+   "kitahara": {
+    "label": "Kitahara",
+    "n": 130,
+    "end_lane": {
+     "ワイド": 97,
+     "ハーフスペース": 27,
+     "中央": 6
+    },
+    "end_third": {
+     "ファイナルサード": 60,
+     "ミドルサード": 59,
+     "自陣サード": 11
+    },
+    "end_value": {
+     "中": 89,
+     "高": 30,
+     "低": 11
+    },
+    "start_third": {
+     "ファイナルサード": 31,
+     "自陣サード": 44,
+     "ミドルサード": 55
+    },
+    "dist_class": {
+     "ショートパス": 37,
+     "ミドルパス": 78,
+     "ロングパス": 15
+    },
+    "gain_median_m": 16.6,
+    "nearest_opp_median_m": 4.6,
+    "nearest_opp_le3_pct": 13.1,
+    "nearest_opp_le5_pct": 57.7,
+    "nearest_mate_median_m": 14.27,
+    "wide_end_pct": 74.6,
+    "wide_and_opp_le5_pct": 40.0,
+    "wide_and_mate_gt10_pct": 71.5,
+    "next_action": {
+     "前向きパス": 20,
+     "後ろ向きパス": 55,
+     "喪失（受け手の次行動なし）": 22,
+     "横向きパス": 11,
+     "保持継続（15秒以内に次行動なし）": 11,
+     "クロス": 10,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 59.2,
+    "shot15_n": 3,
+    "shot15_pct": 2.3,
+    "xg15_sum": 0.657,
+    "xg15_per_pass": 0.0051,
+    "ft15_pct": 80.0,
+    "ft_new15_pct": 34.6,
+    "loss15_n": 69,
+    "loss15_pct": 53.1,
+    "central_loss15_n": 8,
+    "central_loss15_pct": 6.2
+   },
+   "shimabukuro": {
+    "label": "Shimabukuro",
+    "n": 239,
+    "end_lane": {
+     "ワイド": 178,
+     "ハーフスペース": 47,
+     "中央": 14
+    },
+    "end_third": {
+     "ミドルサード": 118,
+     "ファイナルサード": 104,
+     "自陣サード": 17
+    },
+    "end_value": {
+     "中": 171,
+     "高": 51,
+     "低": 17
+    },
+    "start_third": {
+     "ミドルサード": 115,
+     "ファイナルサード": 53,
+     "自陣サード": 71
+    },
+    "dist_class": {
+     "ショートパス": 115,
+     "ミドルパス": 119,
+     "ロングパス": 5
+    },
+    "gain_median_m": 13.7,
+    "nearest_opp_median_m": 5.95,
+    "nearest_opp_le3_pct": 15.5,
+    "nearest_opp_le5_pct": 38.1,
+    "nearest_mate_median_m": 12.91,
+    "wide_end_pct": 74.5,
+    "wide_and_opp_le5_pct": 26.8,
+    "wide_and_mate_gt10_pct": 66.1,
+    "next_action": {
+     "後ろ向きパス": 68,
+     "クロス": 26,
+     "前向きパス": 76,
+     "横向きパス": 19,
+     "喪失（受け手の次行動なし）": 30,
+     "保持継続（15秒以内に次行動なし）": 18,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 41.0,
+    "shot15_n": 20,
+    "shot15_pct": 8.4,
+    "xg15_sum": 3.597,
+    "xg15_per_pass": 0.015,
+    "ft15_pct": 86.2,
+    "ft_new15_pct": 43.5,
+    "loss15_n": 136,
+    "loss15_pct": 56.9,
+    "central_loss15_n": 10,
+    "central_loss15_pct": 4.2
+   },
+   "team": {
+    "label": "チーム",
+    "n": 1416,
+    "end_lane": {
+     "中央": 288,
+     "ワイド": 747,
+     "ハーフスペース": 381
+    },
+    "end_third": {
+     "自陣サード": 194,
+     "ミドルサード": 646,
+     "ファイナルサード": 576
+    },
+    "end_value": {
+     "低": 194,
+     "中": 670,
+     "高": 552
+    },
+    "start_third": {
+     "自陣サード": 458,
+     "ミドルサード": 650,
+     "ファイナルサード": 308
+    },
+    "dist_class": {
+     "ミドルパス": 738,
+     "ショートパス": 513,
+     "ロングパス": 165
+    },
+    "gain_median_m": 14.1,
+    "nearest_opp_median_m": 5.72,
+    "nearest_opp_le3_pct": 16.2,
+    "nearest_opp_le5_pct": 41.2,
+    "nearest_mate_median_m": 12.6,
+    "wide_end_pct": 52.8,
+    "wide_and_opp_le5_pct": 17.4,
+    "wide_and_mate_gt10_pct": 46.3,
+    "next_action": {
+     "後ろ向きパス": 373,
+     "クロス": 107,
+     "横向きパス": 105,
+     "前向きパス": 479,
+     "保持継続（15秒以内に次行動なし）": 92,
+     "喪失（受け手の次行動なし）": 245,
+     "シュート": 15
+    },
+    "next_back_or_loss_pct": 43.6,
+    "shot15_n": 118,
+    "shot15_pct": 8.3,
+    "xg15_sum": 19.01,
+    "xg15_per_pass": 0.0134,
+    "ft15_pct": 82.3,
+    "ft_new15_pct": 41.9,
+    "loss15_n": 812,
+    "loss15_pct": 57.3,
+    "central_loss15_n": 82,
+    "central_loss15_pct": 5.8
+   }
+  },
+  "感度3 単純10m": {
+   "kitahara": {
+    "label": "Kitahara",
+    "n": 118,
+    "end_lane": {
+     "ワイド": 92,
+     "ハーフスペース": 23,
+     "中央": 3
+    },
+    "end_third": {
+     "ファイナルサード": 48,
+     "ミドルサード": 59,
+     "自陣サード": 11
+    },
+    "end_value": {
+     "中": 84,
+     "高": 23,
+     "低": 11
+    },
+    "start_third": {
+     "ファイナルサード": 19,
+     "自陣サード": 44,
+     "ミドルサード": 55
+    },
+    "dist_class": {
+     "ショートパス": 26,
+     "ミドルパス": 77,
+     "ロングパス": 15
+    },
+    "gain_median_m": 17.3,
+    "nearest_opp_median_m": 4.74,
+    "nearest_opp_le3_pct": 9.3,
+    "nearest_opp_le5_pct": 55.1,
+    "nearest_mate_median_m": 14.38,
+    "wide_end_pct": 78.0,
+    "wide_and_opp_le5_pct": 41.5,
+    "wide_and_mate_gt10_pct": 74.6,
+    "next_action": {
+     "前向きパス": 20,
+     "後ろ向きパス": 51,
+     "喪失（受け手の次行動なし）": 19,
+     "横向きパス": 10,
+     "保持継続（15秒以内に次行動なし）": 9,
+     "クロス": 8,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 59.3,
+    "shot15_n": 2,
+    "shot15_pct": 1.7,
+    "xg15_sum": 0.623,
+    "xg15_per_pass": 0.0053,
+    "ft15_pct": 78.0,
+    "ft_new15_pct": 38.1,
+    "loss15_n": 62,
+    "loss15_pct": 52.5,
+    "central_loss15_n": 7,
+    "central_loss15_pct": 5.9
+   },
+   "shimabukuro": {
+    "label": "Shimabukuro",
+    "n": 211,
+    "end_lane": {
+     "ワイド": 163,
+     "ハーフスペース": 37,
+     "中央": 11
+    },
+    "end_third": {
+     "ミドルサード": 118,
+     "ファイナルサード": 76,
+     "自陣サード": 17
+    },
+    "end_value": {
+     "中": 156,
+     "高": 38,
+     "低": 17
+    },
+    "start_third": {
+     "ミドルサード": 115,
+     "ファイナルサード": 25,
+     "自陣サード": 71
+    },
+    "dist_class": {
+     "ショートパス": 88,
+     "ミドルパス": 118,
+     "ロングパス": 5
+    },
+    "gain_median_m": 14.2,
+    "nearest_opp_median_m": 6.34,
+    "nearest_opp_le3_pct": 10.9,
+    "nearest_opp_le5_pct": 34.1,
+    "nearest_mate_median_m": 13.06,
+    "wide_end_pct": 77.3,
+    "wide_and_opp_le5_pct": 26.5,
+    "wide_and_mate_gt10_pct": 68.2,
+    "next_action": {
+     "後ろ向きパス": 57,
+     "クロス": 22,
+     "前向きパス": 73,
+     "横向きパス": 17,
+     "喪失（受け手の次行動なし）": 25,
+     "保持継続（15秒以内に次行動なし）": 15,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 38.9,
+    "shot15_n": 15,
+    "shot15_pct": 7.1,
+    "xg15_sum": 2.254,
+    "xg15_per_pass": 0.0107,
+    "ft15_pct": 84.4,
+    "ft_new15_pct": 49.3,
+    "loss15_n": 121,
+    "loss15_pct": 57.3,
+    "central_loss15_n": 10,
+    "central_loss15_pct": 4.7
+   },
+   "team": {
+    "label": "チーム",
+    "n": 1240,
+    "end_lane": {
+     "中央": 240,
+     "ワイド": 668,
+     "ハーフスペース": 332
+    },
+    "end_third": {
+     "自陣サード": 194,
+     "ミドルサード": 646,
+     "ファイナルサード": 400
+    },
+    "end_value": {
+     "低": 194,
+     "中": 591,
+     "高": 455
+    },
+    "start_third": {
+     "自陣サード": 458,
+     "ミドルサード": 650,
+     "ファイナルサード": 132
+    },
+    "dist_class": {
+     "ミドルパス": 715,
+     "ショートパス": 362,
+     "ロングパス": 163
+    },
+    "gain_median_m": 14.7,
+    "nearest_opp_median_m": 6.01,
+    "nearest_opp_le3_pct": 13.6,
+    "nearest_opp_le5_pct": 37.3,
+    "nearest_mate_median_m": 12.85,
+    "wide_end_pct": 53.9,
+    "wide_and_opp_le5_pct": 16.7,
+    "wide_and_mate_gt10_pct": 48.0,
+    "next_action": {
+     "後ろ向きパス": 322,
+     "クロス": 93,
+     "横向きパス": 86,
+     "前向きパス": 454,
+     "保持継続（15秒以内に次行動なし）": 77,
+     "喪失（受け手の次行動なし）": 199,
+     "シュート": 9
+    },
+    "next_back_or_loss_pct": 42.0,
+    "shot15_n": 85,
+    "shot15_pct": 6.9,
+    "xg15_sum": 12.526,
+    "xg15_per_pass": 0.0101,
+    "ft15_pct": 79.8,
+    "ft_new15_pct": 47.9,
+    "loss15_n": 697,
+    "loss15_pct": 56.2,
+    "central_loss15_n": 80,
+    "central_loss15_pct": 6.5
+   }
+  },
+  "感度4 単純5m": {
+   "kitahara": {
+    "label": "Kitahara",
+    "n": 163,
+    "end_lane": {
+     "ワイド": 116,
+     "ハーフスペース": 38,
+     "中央": 9
+    },
+    "end_third": {
+     "ファイナルサード": 67,
+     "ミドルサード": 81,
+     "自陣サード": 15
+    },
+    "end_value": {
+     "中": 106,
+     "高": 42,
+     "低": 15
+    },
+    "start_third": {
+     "ファイナルサード": 31,
+     "自陣サード": 55,
+     "ミドルサード": 77
+    },
+    "dist_class": {
+     "ショートパス": 67,
+     "ミドルパス": 81,
+     "ロングパス": 15
+    },
+    "gain_median_m": 14.5,
+    "nearest_opp_median_m": 4.72,
+    "nearest_opp_le3_pct": 11.0,
+    "nearest_opp_le5_pct": 55.8,
+    "nearest_mate_median_m": 13.72,
+    "wide_end_pct": 71.2,
+    "wide_and_opp_le5_pct": 38.7,
+    "wide_and_mate_gt10_pct": 65.0,
+    "next_action": {
+     "前向きパス": 36,
+     "後ろ向きパス": 63,
+     "喪失（受け手の次行動なし）": 26,
+     "横向きパス": 13,
+     "保持継続（15秒以内に次行動なし）": 13,
+     "クロス": 11,
+     "シュート": 1
+    },
+    "next_back_or_loss_pct": 54.6,
+    "shot15_n": 3,
+    "shot15_pct": 1.8,
+    "xg15_sum": 0.657,
+    "xg15_per_pass": 0.004,
+    "ft15_pct": 79.1,
+    "ft_new15_pct": 38.7,
+    "loss15_n": 88,
+    "loss15_pct": 54.0,
+    "central_loss15_n": 11,
+    "central_loss15_pct": 6.7
+   },
+   "shimabukuro": {
+    "label": "Shimabukuro",
+    "n": 276,
+    "end_lane": {
+     "ワイド": 202,
+     "ハーフスペース": 55,
+     "中央": 19
+    },
+    "end_third": {
+     "ミドルサード": 136,
+     "ファイナルサード": 116,
+     "自陣サード": 24
+    },
+    "end_value": {
+     "中": 192,
+     "高": 60,
+     "低": 24
+    },
+    "start_third": {
+     "ミドルサード": 144,
+     "ファイナルサード": 53,
+     "自陣サード": 79
+    },
+    "dist_class": {
+     "ショートパス": 144,
+     "ミドルパス": 126,
+     "ロングパス": 6
+    },
+    "gain_median_m": 13.1,
+    "nearest_opp_median_m": 5.95,
+    "nearest_opp_le3_pct": 15.9,
+    "nearest_opp_le5_pct": 38.0,
+    "nearest_mate_median_m": 12.86,
+    "wide_end_pct": 73.2,
+    "wide_and_opp_le5_pct": 27.2,
+    "wide_and_mate_gt10_pct": 63.0,
+    "next_action": {
+     "後ろ向きパス": 78,
+     "クロス": 26,
+     "前向きパス": 94,
+     "横向きパス": 22,
+     "保持継続（15秒以内に次行動なし）": 21,
+     "喪失（受け手の次行動なし）": 33,
+     "シュート": 2
+    },
+    "next_back_or_loss_pct": 40.2,
+    "shot15_n": 23,
+    "shot15_pct": 8.3,
+    "xg15_sum": 3.893,
+    "xg15_per_pass": 0.0141,
+    "ft15_pct": 86.2,
+    "ft_new15_pct": 44.9,
+    "loss15_n": 157,
+    "loss15_pct": 56.9,
+    "central_loss15_n": 10,
+    "central_loss15_pct": 3.6
+   },
+   "team": {
+    "label": "チーム",
+    "n": 1936,
+    "end_lane": {
+     "中央": 426,
+     "ワイド": 963,
+     "ハーフスペース": 547
+    },
+    "end_third": {
+     "自陣サード": 330,
+     "ミドルサード": 966,
+     "ファイナルサード": 640
+    },
+    "end_value": {
+     "低": 330,
+     "中": 834,
+     "高": 772
+    },
+    "start_third": {
+     "自陣サード": 650,
+     "ミドルサード": 978,
+     "ファイナルサード": 308
+    },
+    "dist_class": {
+     "ミドルパス": 848,
+     "ショートパス": 909,
+     "ロングパス": 179
+    },
+    "gain_median_m": 12.1,
+    "nearest_opp_median_m": 5.93,
+    "nearest_opp_le3_pct": 14.3,
+    "nearest_opp_le5_pct": 38.4,
+    "nearest_mate_median_m": 12.38,
+    "wide_end_pct": 49.7,
+    "wide_and_opp_le5_pct": 15.9,
+    "wide_and_mate_gt10_pct": 42.3,
+    "next_action": {
+     "後ろ向きパス": 487,
+     "クロス": 114,
+     "横向きパス": 156,
+     "前向きパス": 729,
+     "保持継続（15秒以内に次行動なし）": 130,
+     "喪失（受け手の次行動なし）": 304,
+     "シュート": 16
+    },
+    "next_back_or_loss_pct": 40.9,
+    "shot15_n": 141,
+    "shot15_pct": 7.3,
+    "xg15_sum": 21.942,
+    "xg15_per_pass": 0.0113,
+    "ft15_pct": 79.1,
+    "ft_new15_pct": 46.3,
+    "loss15_n": 1070,
+    "loss15_pct": 55.3,
+    "central_loss15_n": 110,
+    "central_loss15_pct": 5.7
+   }
+  }
+ },
+ "attempt_progressive": {
+  "Kitahara": {
+   "attempts": 448,
+   "progressive_attempts": 109,
+   "progressive_completed": 81,
+   "progressive_completion_pct": 74.3
+  },
+  "Shimabukuro": {
+   "attempts": 464,
+   "progressive_attempts": 123,
+   "progressive_completed": 105,
+   "progressive_completion_pct": 85.4
+  },
+  "Tsutsui": {
+   "attempts": 421,
+   "progressive_attempts": 56,
+   "progressive_completed": 47,
+   "progressive_completion_pct": 83.9
+  },
+  "Sokołowska": {
+   "attempts": 389,
+   "progressive_attempts": 53,
+   "progressive_completed": 46,
+   "progressive_completion_pct": 86.8
+  },
+  "Barreiros": {
+   "attempts": 437,
+   "progressive_attempts": 67,
+   "progressive_completed": 38,
+   "progressive_completion_pct": 56.7
+  },
+  "Iwasaki": {
+   "attempts": 158,
+   "progressive_attempts": 49,
+   "progressive_completed": 17,
+   "progressive_completion_pct": 34.7
+  },
+  "チーム": {
+   "attempts": 4834,
+   "progressive_attempts": 910,
+   "progressive_completed": 621,
+   "progressive_completion_pct": 68.2
+  }
+ },
+ "kitahara_by_match": [
+  {
+   "date": "2029-08-26",
+   "completed": 48,
+   "progressive": 8
+  },
+  {
+   "date": "2029-09-01",
+   "completed": 55,
+   "progressive": 13
+  },
+  {
+   "date": "2029-09-16",
+   "completed": 29,
+   "progressive": 1
+  },
+  {
+   "date": "2029-09-22",
+   "completed": 46,
+   "progressive": 7
+  },
+  {
+   "date": "2029-09-26",
+   "completed": 40,
+   "progressive": 12
+  },
+  {
+   "date": "2029-10-07",
+   "completed": 46,
+   "progressive": 14
+  },
+  {
+   "date": "2029-10-13",
+   "completed": 41,
+   "progressive": 6
+  },
+  {
+   "date": "2029-10-20",
+   "completed": 29,
+   "progressive": 6
+  },
+  {
+   "date": "2029-10-24",
+   "completed": 65,
+   "progressive": 14
+  }
+ ],
+ "pre_urawa_8": {
+  "kitahara_progressive": 67,
+  "kitahara_minutes": 603.7,
+  "shimabukuro_progressive": 81
+ },
+ "kitahara_prog_by_receiver": {
+  "Emma Viklund": {
+   "label": "Emma Viklund",
+   "n": 63,
+   "end_lane": {
+    "ワイド": 53,
+    "ハーフスペース": 10
+   },
+   "end_third": {
+    "ファイナルサード": 37,
+    "ミドルサード": 25,
+    "自陣サード": 1
+   },
+   "end_value": {
+    "中": 52,
+    "高": 10,
+    "低": 1
+   },
+   "start_third": {
+    "ファイナルサード": 14,
+    "自陣サード": 8,
+    "ミドルサード": 41
+   },
+   "dist_class": {
+    "ショートパス": 8,
+    "ミドルパス": 48,
+    "ロングパス": 7
+   },
+   "gain_median_m": 16.8,
+   "nearest_opp_median_m": 4.41,
+   "nearest_opp_le3_pct": 14.3,
+   "nearest_opp_le5_pct": 68.3,
+   "nearest_mate_median_m": 15.48,
+   "wide_end_pct": 84.1,
+   "wide_and_opp_le5_pct": 54.0,
+   "wide_and_mate_gt10_pct": 84.1,
+   "next_action": {
+    "前向きパス": 5,
+    "後ろ向きパス": 32,
+    "喪失（受け手の次行動なし）": 10,
+    "横向きパス": 4,
+    "保持継続（15秒以内に次行動なし）": 6,
+    "クロス": 5,
+    "シュート": 1
+   },
+   "next_back_or_loss_pct": 66.7,
+   "shot15_n": 2,
+   "shot15_pct": 3.2,
+   "xg15_sum": 0.516,
+   "xg15_per_pass": 0.0082,
+   "ft15_pct": 85.7,
+   "ft_new15_pct": 28.6,
+   "loss15_n": 33,
+   "loss15_pct": 52.4,
+   "central_loss15_n": 4,
+   "central_loss15_pct": 6.3
+  },
+  "Mayu Otake": {
+   "label": "Mayu Otake",
+   "n": 4,
+   "end_lane": {
+    "ハーフスペース": 3,
+    "ワイド": 1
+   },
+   "end_third": {
+    "ミドルサード": 2,
+    "ファイナルサード": 2
+   },
+   "end_value": {
+    "高": 3,
+    "中": 1
+   },
+   "start_third": {
+    "ミドルサード": 2,
+    "ファイナルサード": 1,
+    "自陣サード": 1
+   },
+   "dist_class": {
+    "ミドルパス": 1,
+    "ロングパス": 2,
+    "ショートパス": 1
+   },
+   "gain_median_m": 23.6,
+   "nearest_opp_median_m": 4.08,
+   "nearest_opp_le3_pct": 25.0,
+   "nearest_opp_le5_pct": 100.0,
+   "nearest_mate_median_m": 8.31,
+   "wide_end_pct": 25.0,
+   "wide_and_opp_le5_pct": 25.0,
+   "wide_and_mate_gt10_pct": 0.0,
+   "next_action": {
+    "前向きパス": 1,
+    "喪失（受け手の次行動なし）": 2,
+    "横向きパス": 1
+   },
+   "next_back_or_loss_pct": 50.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.107,
+   "xg15_per_pass": 0.0267,
+   "ft15_pct": 75.0,
+   "ft_new15_pct": 25.0,
+   "loss15_n": 2,
+   "loss15_pct": 50.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "Miho Kamogawa": {
+   "label": "Miho Kamogawa",
+   "n": 1,
+   "end_lane": {
+    "ハーフスペース": 1
+   },
+   "end_third": {
+    "ミドルサード": 1
+   },
+   "end_value": {
+    "高": 1
+   },
+   "start_third": {
+    "ミドルサード": 1
+   },
+   "dist_class": {
+    "ミドルパス": 1
+   },
+   "gain_median_m": 19.4,
+   "nearest_opp_median_m": 3.92,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 100.0,
+   "nearest_mate_median_m": 12.68,
+   "wide_end_pct": 0.0,
+   "wide_and_opp_le5_pct": 0.0,
+   "wide_and_mate_gt10_pct": 0.0,
+   "next_action": {
+    "後ろ向きパス": 1
+   },
+   "next_back_or_loss_pct": 100.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 100.0,
+   "loss15_n": 0,
+   "loss15_pct": 0.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "Moe Tomoe": {
+   "label": "Moe Tomoe",
+   "n": 2,
+   "end_lane": {
+    "ワイド": 2
+   },
+   "end_third": {
+    "ファイナルサード": 2
+   },
+   "end_value": {
+    "中": 2
+   },
+   "start_third": {
+    "ファイナルサード": 1,
+    "ミドルサード": 1
+   },
+   "dist_class": {
+    "ロングパス": 2
+   },
+   "gain_median_m": 16.9,
+   "nearest_opp_median_m": 13.39,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 0.0,
+   "nearest_mate_median_m": 13.8,
+   "wide_end_pct": 100.0,
+   "wide_and_opp_le5_pct": 0.0,
+   "wide_and_mate_gt10_pct": 100.0,
+   "next_action": {
+    "クロス": 1,
+    "前向きパス": 1
+   },
+   "next_back_or_loss_pct": 0.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 0.0,
+   "loss15_n": 2,
+   "loss15_pct": 100.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "Yuna Hazekawa": {
+   "label": "Yuna Hazekawa",
+   "n": 6,
+   "end_lane": {
+    "ハーフスペース": 3,
+    "中央": 2,
+    "ワイド": 1
+   },
+   "end_third": {
+    "ファイナルサード": 3,
+    "ミドルサード": 3
+   },
+   "end_value": {
+    "高": 5,
+    "中": 1
+   },
+   "start_third": {
+    "ファイナルサード": 2,
+    "ミドルサード": 4
+   },
+   "dist_class": {
+    "ミドルパス": 3,
+    "ショートパス": 3
+   },
+   "gain_median_m": 14.7,
+   "nearest_opp_median_m": 5.01,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 50.0,
+   "nearest_mate_median_m": 12.94,
+   "wide_end_pct": 16.7,
+   "wide_and_opp_le5_pct": 16.7,
+   "wide_and_mate_gt10_pct": 16.7,
+   "next_action": {
+    "喪失（受け手の次行動なし）": 2,
+    "後ろ向きパス": 2,
+    "前向きパス": 1,
+    "横向きパス": 1
+   },
+   "next_back_or_loss_pct": 66.7,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 83.3,
+   "ft_new15_pct": 33.3,
+   "loss15_n": 4,
+   "loss15_pct": 66.7,
+   "central_loss15_n": 1,
+   "central_loss15_pct": 16.7
+  },
+  "Yurara Hamada": {
+   "label": "Yurara Hamada",
+   "n": 3,
+   "end_lane": {
+    "ワイド": 3
+   },
+   "end_third": {
+    "自陣サード": 1,
+    "ファイナルサード": 2
+   },
+   "end_value": {
+    "低": 1,
+    "中": 2
+   },
+   "start_third": {
+    "自陣サード": 1,
+    "ミドルサード": 1,
+    "ファイナルサード": 1
+   },
+   "dist_class": {
+    "ロングパス": 1,
+    "ミドルパス": 2
+   },
+   "gain_median_m": 19.8,
+   "nearest_opp_median_m": 5.04,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 33.3,
+   "nearest_mate_median_m": 17.33,
+   "wide_end_pct": 100.0,
+   "wide_and_opp_le5_pct": 33.3,
+   "wide_and_mate_gt10_pct": 100.0,
+   "next_action": {
+    "喪失（受け手の次行動なし）": 2,
+    "後ろ向きパス": 1
+   },
+   "next_back_or_loss_pct": 100.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 66.7,
+   "ft_new15_pct": 0.0,
+   "loss15_n": 2,
+   "loss15_pct": 66.7,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "未同定": {
+   "label": "未同定",
+   "n": 2,
+   "end_lane": {
+    "ワイド": 2
+   },
+   "end_third": {
+    "ファイナルサード": 2
+   },
+   "end_value": {
+    "中": 2
+   },
+   "start_third": {
+    "自陣サード": 1,
+    "ミドルサード": 1
+   },
+   "dist_class": {
+    "ロングパス": 1,
+    "ショートパス": 1
+   },
+   "gain_median_m": 32.5,
+   "nearest_opp_median_m": 7.18,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 50.0,
+   "nearest_mate_median_m": 21.56,
+   "wide_end_pct": 100.0,
+   "wide_and_opp_le5_pct": 50.0,
+   "wide_and_mate_gt10_pct": 100.0,
+   "next_action": {
+    "クロス": 1,
+    "横向きパス": 1
+   },
+   "next_back_or_loss_pct": 0.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 0.0,
+   "loss15_n": 2,
+   "loss15_pct": 100.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  }
+ },
+ "kitahara_prog_by_end_lane": {
+  "ワイド": {
+   "label": "ワイド",
+   "n": 62,
+   "end_lane": {
+    "ワイド": 62
+   },
+   "end_third": {
+    "ファイナルサード": 35,
+    "ミドルサード": 25,
+    "自陣サード": 2
+   },
+   "end_value": {
+    "中": 60,
+    "低": 2
+   },
+   "start_third": {
+    "ファイナルサード": 9,
+    "自陣サード": 11,
+    "ミドルサード": 42
+   },
+   "dist_class": {
+    "ショートパス": 9,
+    "ミドルパス": 42,
+    "ロングパス": 11
+   },
+   "gain_median_m": 17.8,
+   "nearest_opp_median_m": 4.59,
+   "nearest_opp_le3_pct": 12.9,
+   "nearest_opp_le5_pct": 61.3,
+   "nearest_mate_median_m": 16.14,
+   "wide_end_pct": 100.0,
+   "wide_and_opp_le5_pct": 61.3,
+   "wide_and_mate_gt10_pct": 98.4,
+   "next_action": {
+    "前向きパス": 6,
+    "後ろ向きパス": 30,
+    "喪失（受け手の次行動なし）": 10,
+    "保持継続（15秒以内に次行動なし）": 5,
+    "横向きパス": 4,
+    "クロス": 7
+   },
+   "next_back_or_loss_pct": 64.5,
+   "shot15_n": 1,
+   "shot15_pct": 1.6,
+   "xg15_sum": 0.365,
+   "xg15_per_pass": 0.0059,
+   "ft15_pct": 82.3,
+   "ft_new15_pct": 27.4,
+   "loss15_n": 33,
+   "loss15_pct": 53.2,
+   "central_loss15_n": 3,
+   "central_loss15_pct": 4.8
+  },
+  "ハーフスペース": {
+   "label": "ハーフスペース",
+   "n": 17,
+   "end_lane": {
+    "ハーフスペース": 17
+   },
+   "end_third": {
+    "ファイナルサード": 13,
+    "ミドルサード": 4
+   },
+   "end_value": {
+    "高": 17
+   },
+   "start_third": {
+    "ファイナルサード": 10,
+    "ミドルサード": 7
+   },
+   "dist_class": {
+    "ミドルパス": 13,
+    "ショートパス": 2,
+    "ロングパス": 2
+   },
+   "gain_median_m": 17.4,
+   "nearest_opp_median_m": 3.99,
+   "nearest_opp_le3_pct": 11.8,
+   "nearest_opp_le5_pct": 88.2,
+   "nearest_mate_median_m": 12.68,
+   "wide_end_pct": 0.0,
+   "wide_and_opp_le5_pct": 0.0,
+   "wide_and_mate_gt10_pct": 0.0,
+   "next_action": {
+    "喪失（受け手の次行動なし）": 6,
+    "横向きパス": 3,
+    "前向きパス": 1,
+    "後ろ向きパス": 5,
+    "シュート": 1,
+    "保持継続（15秒以内に次行動なし）": 1
+   },
+   "next_back_or_loss_pct": 64.7,
+   "shot15_n": 1,
+   "shot15_pct": 5.9,
+   "xg15_sum": 0.258,
+   "xg15_per_pass": 0.0152,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 23.5,
+   "loss15_n": 11,
+   "loss15_pct": 64.7,
+   "central_loss15_n": 1,
+   "central_loss15_pct": 5.9
+  },
+  "中央": {
+   "label": "中央",
+   "n": 2,
+   "end_lane": {
+    "中央": 2
+   },
+   "end_third": {
+    "ミドルサード": 2
+   },
+   "end_value": {
+    "高": 2
+   },
+   "start_third": {
+    "ミドルサード": 2
+   },
+   "dist_class": {
+    "ショートパス": 2
+   },
+   "gain_median_m": 10.4,
+   "nearest_opp_median_m": 6.13,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 0.0,
+   "nearest_mate_median_m": 13.27,
+   "wide_end_pct": 0.0,
+   "wide_and_opp_le5_pct": 0.0,
+   "wide_and_mate_gt10_pct": 0.0,
+   "next_action": {
+    "後ろ向きパス": 1,
+    "前向きパス": 1
+   },
+   "next_back_or_loss_pct": 50.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 50.0,
+   "ft_new15_pct": 50.0,
+   "loss15_n": 1,
+   "loss15_pct": 50.0,
+   "central_loss15_n": 1,
+   "central_loss15_pct": 50.0
+  }
+ },
+ "kitahara_prog_by_end_third": {
+  "自陣サード": {
+   "label": "自陣サード",
+   "n": 2,
+   "end_lane": {
+    "ワイド": 2
+   },
+   "end_third": {
+    "自陣サード": 2
+   },
+   "end_value": {
+    "低": 2
+   },
+   "start_third": {
+    "自陣サード": 2
+   },
+   "dist_class": {
+    "ロングパス": 2
+   },
+   "gain_median_m": 31.7,
+   "nearest_opp_median_m": 7.78,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 0.0,
+   "nearest_mate_median_m": 13.49,
+   "wide_end_pct": 100.0,
+   "wide_and_opp_le5_pct": 0.0,
+   "wide_and_mate_gt10_pct": 100.0,
+   "next_action": {
+    "後ろ向きパス": 1,
+    "喪失（受け手の次行動なし）": 1
+   },
+   "next_back_or_loss_pct": 100.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 50.0,
+   "ft_new15_pct": 50.0,
+   "loss15_n": 2,
+   "loss15_pct": 100.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "ミドルサード": {
+   "label": "ミドルサード",
+   "n": 31,
+   "end_lane": {
+    "ワイド": 25,
+    "ハーフスペース": 4,
+    "中央": 2
+   },
+   "end_third": {
+    "ミドルサード": 31
+   },
+   "end_value": {
+    "中": 25,
+    "高": 6
+   },
+   "start_third": {
+    "自陣サード": 8,
+    "ミドルサード": 23
+   },
+   "dist_class": {
+    "ミドルパス": 22,
+    "ショートパス": 6,
+    "ロングパス": 3
+   },
+   "gain_median_m": 17.4,
+   "nearest_opp_median_m": 4.85,
+   "nearest_opp_le3_pct": 9.7,
+   "nearest_opp_le5_pct": 58.1,
+   "nearest_mate_median_m": 13.57,
+   "wide_end_pct": 80.6,
+   "wide_and_opp_le5_pct": 48.4,
+   "wide_and_mate_gt10_pct": 77.4,
+   "next_action": {
+    "後ろ向きパス": 18,
+    "横向きパス": 5,
+    "前向きパス": 3,
+    "保持継続（15秒以内に次行動なし）": 2,
+    "喪失（受け手の次行動なし）": 2,
+    "クロス": 1
+   },
+   "next_back_or_loss_pct": 64.5,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 67.7,
+   "ft_new15_pct": 67.7,
+   "loss15_n": 10,
+   "loss15_pct": 32.3,
+   "central_loss15_n": 4,
+   "central_loss15_pct": 12.9
+  },
+  "ファイナルサード": {
+   "label": "ファイナルサード",
+   "n": 48,
+   "end_lane": {
+    "ワイド": 35,
+    "ハーフスペース": 13
+   },
+   "end_third": {
+    "ファイナルサード": 48
+   },
+   "end_value": {
+    "中": 35,
+    "高": 13
+   },
+   "start_third": {
+    "ファイナルサード": 19,
+    "ミドルサード": 28,
+    "自陣サード": 1
+   },
+   "dist_class": {
+    "ショートパス": 7,
+    "ミドルパス": 33,
+    "ロングパス": 8
+   },
+   "gain_median_m": 17.4,
+   "nearest_opp_median_m": 4.42,
+   "nearest_opp_le3_pct": 14.6,
+   "nearest_opp_le5_pct": 72.9,
+   "nearest_mate_median_m": 15.46,
+   "wide_end_pct": 72.9,
+   "wide_and_opp_le5_pct": 47.9,
+   "wide_and_mate_gt10_pct": 72.9,
+   "next_action": {
+    "前向きパス": 5,
+    "後ろ向きパス": 17,
+    "喪失（受け手の次行動なし）": 13,
+    "保持継続（15秒以内に次行動なし）": 4,
+    "クロス": 6,
+    "横向きパス": 2,
+    "シュート": 1
+   },
+   "next_back_or_loss_pct": 62.5,
+   "shot15_n": 2,
+   "shot15_pct": 4.2,
+   "xg15_sum": 0.623,
+   "xg15_per_pass": 0.013,
+   "ft15_pct": 97.9,
+   "ft_new15_pct": 0.0,
+   "loss15_n": 33,
+   "loss15_pct": 68.8,
+   "central_loss15_n": 1,
+   "central_loss15_pct": 2.1
+  }
+ },
+ "shimabukuro_prog_by_receiver": {
+  "Aki Kiryu": {
+   "label": "Aki Kiryu",
+   "n": 8,
+   "end_lane": {
+    "ワイド": 6,
+    "ハーフスペース": 2
+   },
+   "end_third": {
+    "ミドルサード": 3,
+    "ファイナルサード": 5
+   },
+   "end_value": {
+    "中": 6,
+    "高": 2
+   },
+   "start_third": {
+    "ミドルサード": 4,
+    "ファイナルサード": 4
+   },
+   "dist_class": {
+    "ミドルパス": 6,
+    "ショートパス": 2
+   },
+   "gain_median_m": 13.3,
+   "nearest_opp_median_m": 5.48,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 25.0,
+   "nearest_mate_median_m": 12.85,
+   "wide_end_pct": 75.0,
+   "wide_and_opp_le5_pct": 25.0,
+   "wide_and_mate_gt10_pct": 62.5,
+   "next_action": {
+    "前向きパス": 2,
+    "後ろ向きパス": 2,
+    "クロス": 3,
+    "保持継続（15秒以内に次行動なし）": 1
+   },
+   "next_back_or_loss_pct": 25.0,
+   "shot15_n": 1,
+   "shot15_pct": 12.5,
+   "xg15_sum": 0.625,
+   "xg15_per_pass": 0.0781,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 37.5,
+   "loss15_n": 5,
+   "loss15_pct": 62.5,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "Emma Viklund": {
+   "label": "Emma Viklund",
+   "n": 1,
+   "end_lane": {
+    "ワイド": 1
+   },
+   "end_third": {
+    "ミドルサード": 1
+   },
+   "end_value": {
+    "中": 1
+   },
+   "start_third": {
+    "ミドルサード": 1
+   },
+   "dist_class": {
+    "ミドルパス": 1
+   },
+   "gain_median_m": 19.7,
+   "nearest_opp_median_m": 6.99,
+   "nearest_opp_le3_pct": 0.0,
+   "nearest_opp_le5_pct": 0.0,
+   "nearest_mate_median_m": 14.94,
+   "wide_end_pct": 100.0,
+   "wide_and_opp_le5_pct": 0.0,
+   "wide_and_mate_gt10_pct": 100.0,
+   "next_action": {
+    "前向きパス": 1
+   },
+   "next_back_or_loss_pct": 0.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 100.0,
+   "loss15_n": 0,
+   "loss15_pct": 0.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "Mayu Otake": {
+   "label": "Mayu Otake",
+   "n": 2,
+   "end_lane": {
+    "ハーフスペース": 1,
+    "中央": 1
+   },
+   "end_third": {
+    "ファイナルサード": 2
+   },
+   "end_value": {
+    "高": 2
+   },
+   "start_third": {
+    "ミドルサード": 1,
+    "ファイナルサード": 1
+   },
+   "dist_class": {
+    "ロングパス": 1,
+    "ショートパス": 1
+   },
+   "gain_median_m": 29.5,
+   "nearest_opp_median_m": 3.69,
+   "nearest_opp_le3_pct": 50.0,
+   "nearest_opp_le5_pct": 50.0,
+   "nearest_mate_median_m": 8.4,
+   "wide_end_pct": 0.0,
+   "wide_and_opp_le5_pct": 0.0,
+   "wide_and_mate_gt10_pct": 0.0,
+   "next_action": {
+    "後ろ向きパス": 1,
+    "シュート": 1
+   },
+   "next_back_or_loss_pct": 50.0,
+   "shot15_n": 2,
+   "shot15_pct": 100.0,
+   "xg15_sum": 0.317,
+   "xg15_per_pass": 0.1586,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 0.0,
+   "loss15_n": 1,
+   "loss15_pct": 50.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "Miho Kamogawa": {
+   "label": "Miho Kamogawa",
+   "n": 1,
+   "end_lane": {
+    "ハーフスペース": 1
+   },
+   "end_third": {
+    "ミドルサード": 1
+   },
+   "end_value": {
+    "高": 1
+   },
+   "start_third": {
+    "ミドルサード": 1
+   },
+   "dist_class": {
+    "ミドルパス": 1
+   },
+   "gain_median_m": 14.1,
+   "nearest_opp_median_m": 0.9,
+   "nearest_opp_le3_pct": 100.0,
+   "nearest_opp_le5_pct": 100.0,
+   "nearest_mate_median_m": 15.22,
+   "wide_end_pct": 0.0,
+   "wide_and_opp_le5_pct": 0.0,
+   "wide_and_mate_gt10_pct": 0.0,
+   "next_action": {
+    "前向きパス": 1
+   },
+   "next_back_or_loss_pct": 0.0,
+   "shot15_n": 0,
+   "shot15_pct": 0.0,
+   "xg15_sum": 0.0,
+   "xg15_per_pass": 0.0,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 100.0,
+   "loss15_n": 1,
+   "loss15_pct": 100.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "Moe Tomoe": {
+   "label": "Moe Tomoe",
+   "n": 60,
+   "end_lane": {
+    "ワイド": 56,
+    "ハーフスペース": 4
+   },
+   "end_third": {
+    "ミドルサード": 16,
+    "ファイナルサード": 44
+   },
+   "end_value": {
+    "中": 56,
+    "高": 4
+   },
+   "start_third": {
+    "ミドルサード": 45,
+    "ファイナルサード": 15
+   },
+   "dist_class": {
+    "ショートパス": 30,
+    "ミドルパス": 30
+   },
+   "gain_median_m": 14.2,
+   "nearest_opp_median_m": 4.89,
+   "nearest_opp_le3_pct": 16.7,
+   "nearest_opp_le5_pct": 53.3,
+   "nearest_mate_median_m": 13.89,
+   "wide_end_pct": 93.3,
+   "wide_and_opp_le5_pct": 51.7,
+   "wide_and_mate_gt10_pct": 83.3,
+   "next_action": {
+    "後ろ向きパス": 14,
+    "クロス": 10,
+    "前向きパス": 17,
+    "横向きパス": 4,
+    "喪失（受け手の次行動なし）": 10,
+    "シュート": 1,
+    "保持継続（15秒以内に次行動なし）": 4
+   },
+   "next_back_or_loss_pct": 40.0,
+   "shot15_n": 3,
+   "shot15_pct": 5.0,
+   "xg15_sum": 0.508,
+   "xg15_per_pass": 0.0085,
+   "ft15_pct": 95.0,
+   "ft_new15_pct": 25.0,
+   "loss15_n": 37,
+   "loss15_pct": 61.7,
+   "central_loss15_n": 1,
+   "central_loss15_pct": 1.7
+  },
+  "Yua Sasai": {
+   "label": "Yua Sasai",
+   "n": 16,
+   "end_lane": {
+    "ハーフスペース": 11,
+    "ワイド": 4,
+    "中央": 1
+   },
+   "end_third": {
+    "ファイナルサード": 10,
+    "ミドルサード": 6
+   },
+   "end_value": {
+    "高": 12,
+    "中": 4
+   },
+   "start_third": {
+    "ミドルサード": 15,
+    "ファイナルサード": 1
+   },
+   "dist_class": {
+    "ミドルパス": 10,
+    "ショートパス": 5,
+    "ロングパス": 1
+   },
+   "gain_median_m": 14.0,
+   "nearest_opp_median_m": 4.74,
+   "nearest_opp_le3_pct": 12.5,
+   "nearest_opp_le5_pct": 56.2,
+   "nearest_mate_median_m": 11.02,
+   "wide_end_pct": 25.0,
+   "wide_and_opp_le5_pct": 12.5,
+   "wide_and_mate_gt10_pct": 12.5,
+   "next_action": {
+    "後ろ向きパス": 6,
+    "喪失（受け手の次行動なし）": 4,
+    "保持継続（15秒以内に次行動なし）": 1,
+    "前向きパス": 4,
+    "クロス": 1
+   },
+   "next_back_or_loss_pct": 62.5,
+   "shot15_n": 2,
+   "shot15_pct": 12.5,
+   "xg15_sum": 0.018,
+   "xg15_per_pass": 0.0011,
+   "ft15_pct": 87.5,
+   "ft_new15_pct": 25.0,
+   "loss15_n": 12,
+   "loss15_pct": 75.0,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  },
+  "Yurara Hamada": {
+   "label": "Yurara Hamada",
+   "n": 17,
+   "end_lane": {
+    "ワイド": 17
+   },
+   "end_third": {
+    "ファイナルサード": 15,
+    "ミドルサード": 2
+   },
+   "end_value": {
+    "中": 17
+   },
+   "start_third": {
+    "ミドルサード": 13,
+    "ファイナルサード": 4
+   },
+   "dist_class": {
+    "ショートパス": 7,
+    "ミドルパス": 9,
+    "ロングパス": 1
+   },
+   "gain_median_m": 15.6,
+   "nearest_opp_median_m": 4.95,
+   "nearest_opp_le3_pct": 11.8,
+   "nearest_opp_le5_pct": 52.9,
+   "nearest_mate_median_m": 14.11,
+   "wide_end_pct": 100.0,
+   "wide_and_opp_le5_pct": 52.9,
+   "wide_and_mate_gt10_pct": 88.2,
+   "next_action": {
+    "喪失（受け手の次行動なし）": 3,
+    "前向きパス": 4,
+    "後ろ向きパス": 4,
+    "クロス": 4,
+    "保持継続（15秒以内に次行動なし）": 1,
+    "横向きパス": 1
+   },
+   "next_back_or_loss_pct": 41.2,
+   "shot15_n": 3,
+   "shot15_pct": 17.6,
+   "xg15_sum": 0.546,
+   "xg15_per_pass": 0.0321,
+   "ft15_pct": 100.0,
+   "ft_new15_pct": 11.8,
+   "loss15_n": 12,
+   "loss15_pct": 70.6,
+   "central_loss15_n": 0,
+   "central_loss15_pct": 0.0
+  }
+ }
+}
