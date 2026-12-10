@@ -1,0 +1,241 @@
+{
+ "A_opp_by_time_band": {
+  "0-15分": {
+   "n": 152,
+   "shot_seqs": 8,
+   "rate_pct": 5.3,
+   "xg_per_seq": 0.0077,
+   "dur_med": 19.6
+  },
+  "15-30分": {
+   "n": 160,
+   "shot_seqs": 7,
+   "rate_pct": 4.4,
+   "xg_per_seq": 0.0079,
+   "dur_med": 16.6
+  },
+  "30-45分": {
+   "n": 152,
+   "shot_seqs": 9,
+   "rate_pct": 5.9,
+   "xg_per_seq": 0.0111,
+   "dur_med": 20.8
+  },
+  "45-60分": {
+   "n": 171,
+   "shot_seqs": 9,
+   "rate_pct": 5.3,
+   "xg_per_seq": 0.0187,
+   "dur_med": 18.5
+  },
+  "60-75分": {
+   "n": 145,
+   "shot_seqs": 5,
+   "rate_pct": 3.4,
+   "xg_per_seq": 0.0017,
+   "dur_med": 17.2
+  },
+  "75-90+分": {
+   "n": 180,
+   "shot_seqs": 17,
+   "rate_pct": 9.4,
+   "xg_per_seq": 0.0057,
+   "dur_med": 24.8
+  }
+ },
+ "A_noj_by_time_band": {
+  "0-15分": {
+   "n": 158,
+   "shot_seqs": 11,
+   "rate_pct": 7.0,
+   "xg_per_seq": 0.0109,
+   "dur_med": 20.2
+  },
+  "15-30分": {
+   "n": 154,
+   "shot_seqs": 7,
+   "rate_pct": 4.5,
+   "xg_per_seq": 0.0089,
+   "dur_med": 18.5
+  },
+  "30-45分": {
+   "n": 150,
+   "shot_seqs": 13,
+   "rate_pct": 8.7,
+   "xg_per_seq": 0.0135,
+   "dur_med": 18.0
+  },
+  "45-60分": {
+   "n": 175,
+   "shot_seqs": 20,
+   "rate_pct": 11.4,
+   "xg_per_seq": 0.0123,
+   "dur_med": 14.2
+  },
+  "60-75分": {
+   "n": 146,
+   "shot_seqs": 11,
+   "rate_pct": 7.5,
+   "xg_per_seq": 0.0122,
+   "dur_med": 21.0
+  },
+  "75-90+分": {
+   "n": 175,
+   "shot_seqs": 21,
+   "rate_pct": 12.0,
+   "xg_per_seq": 0.0204,
+   "dur_med": 17.0
+  }
+ },
+ "B_opp_by_score_noj": {
+  "リード": {
+   "n": 333,
+   "shot_seqs": 22,
+   "rate_pct": 6.6,
+   "xg_per_seq": 0.011,
+   "dur_med": 22.5
+  },
+  "同点": {
+   "n": 535,
+   "shot_seqs": 23,
+   "rate_pct": 4.3,
+   "xg_per_seq": 0.0046,
+   "dur_med": 17.2
+  },
+  "ビハインド": {
+   "n": 92,
+   "shot_seqs": 10,
+   "rate_pct": 10.9,
+   "xg_per_seq": 0.0269,
+   "dur_med": 25.0
+  }
+ },
+ "F_opp_by_start_third": {
+  "自陣サード": {
+   "n": 558,
+   "shot_seqs": 24,
+   "rate_pct": 4.3,
+   "xg_per_seq": 0.0068,
+   "dur_med": 22.9
+  },
+  "ミドルサード": {
+   "n": 315,
+   "shot_seqs": 20,
+   "rate_pct": 6.3,
+   "xg_per_seq": 0.0091,
+   "dur_med": 13.8
+  },
+  "ファイナルサード": {
+   "n": 87,
+   "shot_seqs": 11,
+   "rate_pct": 12.6,
+   "xg_per_seq": 0.0217,
+   "dur_med": 29.5
+  }
+ },
+ "F_noj_by_start_third": {
+  "自陣サード": {
+   "n": 464,
+   "shot_seqs": 31,
+   "rate_pct": 6.7,
+   "xg_per_seq": 0.0089,
+   "dur_med": 24.8
+  },
+  "ミドルサード": {
+   "n": 385,
+   "shot_seqs": 34,
+   "rate_pct": 8.8,
+   "xg_per_seq": 0.0134,
+   "dur_med": 13.5
+  },
+  "ファイナルサード": {
+   "n": 109,
+   "shot_seqs": 18,
+   "rate_pct": 16.5,
+   "xg_per_seq": 0.0309,
+   "dur_med": 14.0
+  }
+ },
+ "G_noj_by_passes": {
+  "0本": {
+   "n": 958,
+   "shot_seqs": 83,
+   "rate_pct": 8.7,
+   "xg_per_seq": 0.0132,
+   "dur_med": 18.2
+  },
+  "1-2本": {
+   "n": 958,
+   "shot_seqs": 83,
+   "rate_pct": 8.7,
+   "xg_per_seq": 0.0132,
+   "dur_med": 18.2
+  },
+  "3本以上": {
+   "n": 958,
+   "shot_seqs": 83,
+   "rate_pct": 8.7,
+   "xg_per_seq": 0.0132,
+   "dur_med": 18.2
+  }
+ },
+ "C_gk_start": {
+  "all": 80,
+  "long30m": {
+   "n": 43,
+   "shot_seqs": 0,
+   "rate_pct": 0.0,
+   "dur_med": 31.2
+  },
+  "short30m": {
+   "n": 37,
+   "shot_seqs": 5,
+   "rate_pct": 13.5,
+   "dur_med": 40.2
+  },
+  "dist_missing": 0
+ },
+ "D_event_types": {
+  "1": 18,
+  "2": 32,
+  "3": 11,
+  "4": 52,
+  "5": 36,
+  "7": 9447,
+  "8": 420,
+  "9": 79,
+  "10": 485,
+  "11": 234,
+  "12": 63,
+  "13": 57,
+  "14": 23,
+  "15": 256,
+  "16": 31,
+  "18": 71,
+  "19": 49,
+  "20": 22,
+  "23": 30,
+  "24": 393,
+  "25": 138,
+  "26": 214,
+  "27": 57,
+  "28": 233,
+  "29": 241,
+  "31": 477,
+  "34": 191,
+  "35": 24,
+  "36": 32,
+  "37": 29,
+  "38": 15,
+  "39": 9,
+  "45": 8,
+  "47": 51,
+  "52": 1333,
+  "53": 1612,
+  "54": 563
+ },
+ "totals": {
+  "noj_seqs": 958,
+  "opp_seqs": 960
+ }
+}
