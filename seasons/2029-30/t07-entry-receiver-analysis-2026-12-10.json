@@ -1,0 +1,100 @@
+{
+ "denominator": "ノジマ保持局面のうちファイナルサード到達局面（9試合）",
+ "total": 646,
+ "by_lane": {
+  "中央": {
+   "n": 96,
+   "hs_present_pct": 60.4,
+   "hs5_present_pct": 64.6,
+   "hs_open_pct": 37.5,
+   "hs_fwd_pct": 18.8,
+   "hs_in_5s_pct": 64.6,
+   "hs_in_phase_pct": 72.9,
+   "shot_pct": 13.5,
+   "xg_per": 0.034
+  },
+  "ハーフスペース": {
+   "n": 150,
+   "hs_present_pct": 54.0,
+   "hs5_present_pct": 62.7,
+   "hs_open_pct": 40.7,
+   "hs_fwd_pct": 20.7,
+   "hs_in_5s_pct": 100.0,
+   "hs_in_phase_pct": 100.0,
+   "shot_pct": 12.0,
+   "xg_per": 0.0219
+  },
+  "ワイド": {
+   "n": 400,
+   "hs_present_pct": 59.5,
+   "hs5_present_pct": 70.8,
+   "hs_open_pct": 45.5,
+   "hs_fwd_pct": 29.2,
+   "hs_in_5s_pct": 30.2,
+   "hs_in_phase_pct": 68.8,
+   "shot_pct": 13.0,
+   "xg_per": 0.015
+  }
+ },
+ "non_hs_entry": {
+  "agg": {
+   "n": 496,
+   "hs_present_pct": 59.7,
+   "hs5_present_pct": 69.6,
+   "hs_open_pct": 44.0,
+   "hs_fwd_pct": 27.2,
+   "hs_in_5s_pct": 36.9,
+   "hs_in_phase_pct": 69.6,
+   "shot_pct": 13.1,
+   "xg_per": 0.0186
+  },
+  "hs_present_n": 296,
+  "hs_present_and_open_n": 218,
+  "hs_present_but_not_reached_5s_n": 179,
+  "hs_present_reached_5s_n": 117,
+  "hs_absent_n": 200,
+  "first_pass_to_hs": {
+   "None": 153,
+   "True": 24,
+   "False": 119
+  }
+ },
+ "hs_entry_lane_phases": {
+  "n": 150,
+  "hs_present_pct": 54.0,
+  "hs5_present_pct": 62.7,
+  "hs_open_pct": 40.7,
+  "hs_fwd_pct": 20.7,
+  "hs_in_5s_pct": 100.0,
+  "hs_in_phase_pct": 100.0,
+  "shot_pct": 12.0,
+  "xg_per": 0.0219
+ },
+ "wide_exit": {
+  "agg": {
+   "n": 400,
+   "hs_present_pct": 59.5,
+   "hs5_present_pct": 70.8,
+   "hs_open_pct": 45.5,
+   "hs_fwd_pct": 29.2,
+   "hs_in_5s_pct": 30.2,
+   "hs_in_phase_pct": 68.8,
+   "shot_pct": 13.0,
+   "xg_per": 0.015
+  },
+  "pre_lane_5s": {
+   "ハーフスペース": 93,
+   "中央": 52,
+   "ワイド": 255
+  },
+  "crossed_by_pass_pct": 38.2,
+  "band_opp_hs_median": 2.0,
+  "band_mate_hs_median": 1.0,
+  "hs_present_pct": 59.5
+ },
+ "hs_exit_band": {
+  "band_opp_hs_median": 3.0,
+  "band_mate_hs_median": 2.0,
+  "crossed_by_pass_pct": 53.3
+ }
+}

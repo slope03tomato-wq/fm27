@@ -32,7 +32,7 @@ img { max-width: 100%; }
 strong { color: #0B2535; }
 """
 
-IDS = [f"U-{i:02d}" for i in range(1, 20) if i != 3]  # U-03は2026-12-10にユーザー判断で削除済み
+IDS = [f"U-{i:02d}" for i in range(1, 20) if i != 3] + ["T-20"]  # U-03は2026-12-10にユーザー判断で削除済み。T-20は旧U番号のない新規項目のためT-20.md
 
 for uid in IDS:
     md_text = (BASE / f"{uid}.md").read_text(encoding="utf-8")

@@ -1,0 +1,1551 @@
+{
+ "fk_bit4_stoppage_check": {
+  "fk_events": 49,
+  "fk_ball_move_prev3s_median_m": 0.0,
+  "fk_ball_move_prev3s_max_m": 20.21,
+  "fk_stopped_under1m": 44,
+  "normal_stopped_under1m_pct": 1.3,
+  "normal_median_m": 18.51
+ },
+ "ft_phases": {
+  "ノジマ": 646,
+  "相手": 540
+ },
+ "tick_missing_shots": 0,
+ "ノジマ": {
+  "shots": {
+   "n": 86,
+   "in_box": 71,
+   "outside": 15,
+   "outside_pct": 17.4,
+   "by_play": {
+    "FK流れ": {
+     "n": 3,
+     "outside": 1
+    },
+    "FK直接": {
+     "n": 2,
+     "outside": 2
+    },
+    "オープンプレー": {
+     "n": 72,
+     "outside": 11
+    },
+    "コーナー流れ": {
+     "n": 9,
+     "outside": 1
+    }
+   },
+   "by_type_outside": {
+    "2": 4,
+    "4": 4,
+    "3": 3,
+    "5": 3,
+    "1": 1
+   },
+   "outside_dist_goal_line": [
+    16.59,
+    17.22,
+    17.34,
+    17.66,
+    17.86,
+    18.0,
+    18.45,
+    18.53,
+    19.07,
+    20.47,
+    20.81,
+    21.52,
+    23.8,
+    24.62,
+    25.24
+   ]
+  },
+  "outside_classification": {
+   "total": 15,
+   "not_in_any_phase": 0,
+   "phase_but_not_ft": 0,
+   "ft_box_before_shot": 10,
+   "ft_box_only_from_shot_flight": 5,
+   "ft_no_box_at_all": 0
+  },
+  "outside_scenes": [
+   {
+    "date": "2029-08-26",
+    "opponent": "AC長野パルセイロ・レディース",
+    "team": "ノジマ",
+    "minute": 54.1,
+    "type": 2,
+    "flags": 257,
+    "play": "コーナー流れ",
+    "lx": 4.4,
+    "ay": 29.51,
+    "dist_goal_line": 20.81,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     4.75,
+     29.51
+    ],
+    "poss_at_shot": "home",
+    "frame": 13552,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -7.25,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 7,
+    "poss_after_shot": [
+     [
+      "home",
+      8
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-16",
+    "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+    "team": "ノジマ",
+    "minute": 64.1,
+    "type": 4,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 0.49,
+    "ay": 33.1,
+    "dist_goal_line": 17.22,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     0.54,
+     32.99
+    ],
+    "poss_at_shot": "home",
+    "frame": 16179,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -27.25,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 3,
+    "poss_after_shot": [
+     [
+      "home",
+      4
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-16",
+    "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+    "team": "ノジマ",
+    "minute": 87.5,
+    "type": 2,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": -5.45,
+    "ay": 31.88,
+    "dist_goal_line": 18.45,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -4.68,
+     31.98
+    ],
+    "poss_at_shot": "home",
+    "frame": 21798,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -14.5,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 5,
+    "poss_after_shot": [
+     [
+      "home",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-22",
+    "opponent": "RB大宮アルディージャWOMEN",
+    "team": "ノジマ",
+    "minute": 76.4,
+    "type": 3,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": 7.41,
+    "ay": 31.25,
+    "dist_goal_line": 19.07,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     8.04,
+     31.14
+    ],
+    "poss_at_shot": "home",
+    "frame": 18722,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 13,
+    "poss_after_shot": [
+     [
+      "None",
+      8
+     ],
+     [
+      "home",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-26",
+    "opponent": "セレッソ大阪ヤンマーレディース",
+    "team": "ノジマ",
+    "minute": 70.2,
+    "type": 2,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 5.62,
+    "ay": 25.08,
+    "dist_goal_line": 25.24,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     5.84,
+     25.16
+    ],
+    "poss_at_shot": "away",
+    "frame": 17522,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -2.25,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 8,
+    "poss_after_shot": [
+     [
+      "away",
+      9
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-26",
+    "opponent": "セレッソ大阪ヤンマーレディース",
+    "team": "ノジマ",
+    "minute": 89.7,
+    "type": 4,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 12.2,
+    "ay": 29.86,
+    "dist_goal_line": 20.47,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     12.12,
+     29.97
+    ],
+    "poss_at_shot": "away",
+    "frame": 22189,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -9.25,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 5,
+    "poss_after_shot": [
+     [
+      "away",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-26",
+    "opponent": "セレッソ大阪ヤンマーレディース",
+    "team": "ノジマ",
+    "minute": 92.0,
+    "type": 4,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": -7.79,
+    "ay": 32.33,
+    "dist_goal_line": 18.0,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -10.61,
+     36.45
+    ],
+    "poss_at_shot": "away",
+    "frame": 22750,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -4.5,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 157,
+    "poss_after_shot": [
+     [
+      "away",
+      147
+     ],
+     [
+      "None",
+      11
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-07",
+    "opponent": "ちふれASエルフェン埼玉",
+    "team": "ノジマ",
+    "minute": 39.8,
+    "type": 4,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 16.03,
+    "ay": 28.81,
+    "dist_goal_line": 21.52,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     16.13,
+     28.46
+    ],
+    "poss_at_shot": "home",
+    "frame": 9542,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.75,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 5,
+    "poss_after_shot": [
+     [
+      "home",
+      4
+     ],
+     [
+      "None",
+      2
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-13",
+    "opponent": "ジェフユナイテッド市原・千葉レディース",
+    "team": "ノジマ",
+    "minute": 17.4,
+    "type": 5,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": -3.73,
+    "ay": 33.74,
+    "dist_goal_line": 16.59,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -6.79,
+     33.84
+    ],
+    "poss_at_shot": "home",
+    "frame": 4181,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.0,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 211,
+    "poss_after_shot": [
+     [
+      "home",
+      201
+     ],
+     [
+      "None",
+      11
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-13",
+    "opponent": "ジェフユナイテッド市原・千葉レディース",
+    "team": "ノジマ",
+    "minute": 38.5,
+    "type": 1,
+    "flags": 17,
+    "play": "FK直接",
+    "lx": -10.85,
+    "ay": 26.53,
+    "dist_goal_line": 23.8,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -11.02,
+     27.0
+    ],
+    "poss_at_shot": "home",
+    "frame": 9249,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -77.0,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 6,
+    "poss_after_shot": [
+     [
+      "home",
+      7
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-13",
+    "opponent": "ジェフユナイテッド市原・千葉レディース",
+    "team": "ノジマ",
+    "minute": 56.6,
+    "type": 2,
+    "flags": 257,
+    "play": "FK流れ",
+    "lx": 8.89,
+    "ay": 32.98,
+    "dist_goal_line": 17.34,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     8.89,
+     32.32
+    ],
+    "poss_at_shot": "home",
+    "frame": 14379,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 5,
+    "poss_after_shot": [
+     [
+      "home",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-20",
+    "opponent": "日テレ・東京ヴェルディベレーザ",
+    "team": "ノジマ",
+    "minute": 5.3,
+    "type": 3,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 6.48,
+    "ay": 31.8,
+    "dist_goal_line": 18.53,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     6.35,
+     31.65
+    ],
+    "poss_at_shot": "away",
+    "frame": 1275,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -7.75,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 13,
+    "poss_after_shot": [
+     [
+      "None",
+      8
+     ],
+     [
+      "away",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-20",
+    "opponent": "日テレ・東京ヴェルディベレーザ",
+    "team": "ノジマ",
+    "minute": 12.1,
+    "type": 3,
+    "flags": 17,
+    "play": "FK直接",
+    "lx": -13.31,
+    "ay": 32.46,
+    "dist_goal_line": 17.86,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -13.38,
+     32.96
+    ],
+    "poss_at_shot": "away",
+    "frame": 2900,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -31.25,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 142,
+    "poss_after_shot": [
+     [
+      "away",
+      132
+     ],
+     [
+      "None",
+      11
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-24",
+    "opponent": "三菱重工浦和レッズレディース",
+    "team": "ノジマ",
+    "minute": 52.7,
+    "type": 5,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -6.63,
+    "ay": 25.71,
+    "dist_goal_line": 24.62,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -6.53,
+     25.56
+    ],
+    "poss_at_shot": "home",
+    "frame": 13204,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.75,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 318,
+    "poss_after_shot": [
+     [
+      "home",
+      302
+     ],
+     [
+      "None",
+      17
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-24",
+    "opponent": "三菱重工浦和レッズレディース",
+    "team": "ノジマ",
+    "minute": 69.9,
+    "type": 5,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -15.11,
+    "ay": 32.67,
+    "dist_goal_line": 17.66,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -15.03,
+     32.56
+    ],
+    "poss_at_shot": "home",
+    "frame": 17328,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -6.25,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 148,
+    "poss_after_shot": [
+     [
+      "home",
+      136
+     ],
+     [
+      "None",
+      13
+     ]
+    ]
+   }
+  ],
+  "inside_scenes_count": 71,
+  "phases": {
+   "n": 646,
+   "no_box_original": 259,
+   "no_box_original_shots": 0,
+   "no_box_excl_flight": 264,
+   "no_box_excl_flight_shot_phases": 5,
+   "no_box_excl_flight_shots": 5,
+   "pocket_original": 358,
+   "pocket_excl_flight": 353,
+   "pocket_only_by_shot_flight": 5,
+   "no_box_excl_flight_xg_total": 0.605,
+   "box_excl_flight_xg_total": 11.927,
+   "enrich_shots_total": 86
+  }
+ },
+ "相手": {
+  "shots": {
+   "n": 63,
+   "in_box": 41,
+   "outside": 22,
+   "outside_pct": 34.9,
+   "by_play": {
+    "FK流れ": {
+     "n": 1,
+     "outside": 0
+    },
+    "FK直接": {
+     "n": 1,
+     "outside": 1
+    },
+    "オープンプレー": {
+     "n": 54,
+     "outside": 21
+    },
+    "コーナー流れ": {
+     "n": 7,
+     "outside": 0
+    }
+   },
+   "by_type_outside": {
+    "2": 6,
+    "4": 7,
+    "3": 2,
+    "5": 6,
+    "1": 1
+   },
+   "outside_dist_goal_line": [
+    16.97,
+    17.18,
+    17.32,
+    17.73,
+    18.47,
+    18.65,
+    18.78,
+    19.16,
+    19.44,
+    19.53,
+    19.95,
+    20.07,
+    20.16,
+    20.4,
+    20.99,
+    21.93,
+    22.12,
+    22.44,
+    24.01,
+    25.02,
+    27.0,
+    31.14
+   ]
+  },
+  "outside_classification": {
+   "total": 22,
+   "not_in_any_phase": 0,
+   "phase_but_not_ft": 0,
+   "ft_box_before_shot": 3,
+   "ft_box_only_from_shot_flight": 19,
+   "ft_no_box_at_all": 0
+  },
+  "outside_scenes": [
+   {
+    "date": "2029-08-26",
+    "opponent": "AC長野パルセイロ・レディース",
+    "team": "相手",
+    "minute": 93.6,
+    "type": 2,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 7.92,
+    "ay": 30.16,
+    "dist_goal_line": 20.16,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     8.14,
+     29.77
+    ],
+    "poss_at_shot": "away",
+    "frame": 23033,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 5,
+    "poss_after_shot": [
+     [
+      "away",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-01",
+    "opponent": "アルビレックス新潟レディース",
+    "team": "相手",
+    "minute": 63.2,
+    "type": 4,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -6.01,
+    "ay": 26.31,
+    "dist_goal_line": 24.01,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -5.98,
+     25.58
+    ],
+    "poss_at_shot": "home",
+    "frame": 15710,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.75,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 4,
+    "poss_after_shot": [
+     [
+      "home",
+      5
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-01",
+    "opponent": "アルビレックス新潟レディース",
+    "team": "相手",
+    "minute": 80.0,
+    "type": 4,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": 8.16,
+    "ay": 33.35,
+    "dist_goal_line": 16.97,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     8.38,
+     33.01
+    ],
+    "poss_at_shot": "home",
+    "frame": 19736,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.25,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 376,
+    "poss_after_shot": [
+     [
+      "home",
+      375
+     ],
+     [
+      "None",
+      2
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-01",
+    "opponent": "アルビレックス新潟レディース",
+    "team": "相手",
+    "minute": 83.9,
+    "type": 4,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -4.14,
+    "ay": 28.4,
+    "dist_goal_line": 21.93,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -2.69,
+     28.76
+    ],
+    "poss_at_shot": "home",
+    "frame": 20666,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 4,
+    "poss_after_shot": [
+     [
+      "home",
+      3
+     ],
+     [
+      "None",
+      2
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-01",
+    "opponent": "アルビレックス新潟レディース",
+    "team": "相手",
+    "minute": 91.6,
+    "type": 3,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -5.77,
+    "ay": 27.88,
+    "dist_goal_line": 22.44,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -5.6,
+     27.95
+    ],
+    "poss_at_shot": "home",
+    "frame": 22519,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 13,
+    "poss_after_shot": [
+     [
+      "None",
+      8
+     ],
+     [
+      "home",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-16",
+    "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+    "team": "相手",
+    "minute": 43.8,
+    "type": 2,
+    "flags": 17,
+    "play": "FK直接",
+    "lx": -6.57,
+    "ay": 30.88,
+    "dist_goal_line": 19.44,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -6.79,
+     31.34
+    ],
+    "poss_at_shot": "away",
+    "frame": 10501,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 4,
+    "poss_after_shot": [
+     [
+      "away",
+      5
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-16",
+    "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+    "team": "相手",
+    "minute": 69.6,
+    "type": 2,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -9.12,
+    "ay": 31.54,
+    "dist_goal_line": 18.78,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -9.42,
+     31.08
+    ],
+    "poss_at_shot": "away",
+    "frame": 17508,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.75,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 6,
+    "poss_after_shot": [
+     [
+      "away",
+      7
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-22",
+    "opponent": "RB大宮アルディージャWOMEN",
+    "team": "相手",
+    "minute": 22.3,
+    "type": 5,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -2.91,
+    "ay": 28.21,
+    "dist_goal_line": 22.12,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -3.28,
+     28.32
+    ],
+    "poss_at_shot": "away",
+    "frame": 5363,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.75,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 8,
+    "poss_after_shot": [
+     [
+      "None",
+      8
+     ],
+     [
+      "away",
+      1
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-22",
+    "opponent": "RB大宮アルディージャWOMEN",
+    "team": "相手",
+    "minute": 29.1,
+    "type": 5,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": 8.81,
+    "ay": 25.31,
+    "dist_goal_line": 25.02,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     8.66,
+     25.2
+    ],
+    "poss_at_shot": "away",
+    "frame": 6993,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -11.0,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 133,
+    "poss_after_shot": [
+     [
+      "away",
+      118
+     ],
+     [
+      "None",
+      16
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-22",
+    "opponent": "RB大宮アルディージャWOMEN",
+    "team": "相手",
+    "minute": 38.1,
+    "type": 5,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": 7.82,
+    "ay": 32.6,
+    "dist_goal_line": 17.73,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     8.27,
+     32.34
+    ],
+    "poss_at_shot": "away",
+    "frame": 9146,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 192,
+    "poss_after_shot": [
+     [
+      "away",
+      180
+     ],
+     [
+      "None",
+      13
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-22",
+    "opponent": "RB大宮アルディージャWOMEN",
+    "team": "相手",
+    "minute": 79.0,
+    "type": 5,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": -4.44,
+    "ay": 19.19,
+    "dist_goal_line": 31.14,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -4.52,
+     19.05
+    ],
+    "poss_at_shot": "away",
+    "frame": 19364,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 1.25,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 8,
+    "poss_after_shot": [
+     [
+      "None",
+      8
+     ],
+     [
+      "away",
+      1
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-22",
+    "opponent": "RB大宮アルディージャWOMEN",
+    "team": "相手",
+    "minute": 93.7,
+    "type": 4,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 18.01,
+    "ay": 30.8,
+    "dist_goal_line": 19.53,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     18.52,
+     30.91
+    ],
+    "poss_at_shot": "away",
+    "frame": 22873,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.75,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 6,
+    "poss_after_shot": [
+     [
+      "away",
+      4
+     ],
+     [
+      "None",
+      3
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-26",
+    "opponent": "セレッソ大阪ヤンマーレディース",
+    "team": "相手",
+    "minute": 6.2,
+    "type": 2,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": -10.17,
+    "ay": 33.14,
+    "dist_goal_line": 17.18,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -10.3,
+     32.91
+    ],
+    "poss_at_shot": "home",
+    "frame": 1499,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -5.75,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 5,
+    "poss_after_shot": [
+     [
+      "home",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-09-26",
+    "opponent": "セレッソ大阪ヤンマーレディース",
+    "team": "相手",
+    "minute": 82.6,
+    "type": 5,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -14.41,
+    "ay": 29.34,
+    "dist_goal_line": 20.99,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -14.31,
+     29.24
+    ],
+    "poss_at_shot": "home",
+    "frame": 20486,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": true,
+    "box_only_from_shot_frame": false,
+    "first_box_rel_s": -41.25,
+    "pocket_before_shot": true,
+    "pocket_any": true,
+    "phase_frames_after_shot": 292,
+    "poss_after_shot": [
+     [
+      "home",
+      274
+     ],
+     [
+      "None",
+      19
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-07",
+    "opponent": "ちふれASエルフェン埼玉",
+    "team": "相手",
+    "minute": 8.2,
+    "type": 2,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -2.65,
+    "ay": 31.68,
+    "dist_goal_line": 18.65,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -2.05,
+     31.61
+    ],
+    "poss_at_shot": "away",
+    "frame": 1957,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 5,
+    "poss_after_shot": [
+     [
+      "away",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-07",
+    "opponent": "ちふれASエルフェン埼玉",
+    "team": "相手",
+    "minute": 11.0,
+    "type": 4,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -4.87,
+    "ay": 31.16,
+    "dist_goal_line": 19.16,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -5.23,
+     31.25
+    ],
+    "poss_at_shot": "away",
+    "frame": 2631,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 9,
+    "poss_after_shot": [
+     [
+      "None",
+      6
+     ],
+     [
+      "away",
+      4
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-13",
+    "opponent": "ジェフユナイテッド市原・千葉レディース",
+    "team": "相手",
+    "minute": 26.6,
+    "type": 5,
+    "flags": 257,
+    "play": "オープンプレー",
+    "lx": -8.61,
+    "ay": 31.86,
+    "dist_goal_line": 18.47,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -8.53,
+     31.55
+    ],
+    "poss_at_shot": "away",
+    "frame": 6382,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.75,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 153,
+    "poss_after_shot": [
+     [
+      "away",
+      142
+     ],
+     [
+      "None",
+      12
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-13",
+    "opponent": "ジェフユナイテッド市原・千葉レディース",
+    "team": "相手",
+    "minute": 46.2,
+    "type": 4,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": -8.31,
+    "ay": 30.38,
+    "dist_goal_line": 19.95,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -8.25,
+     29.72
+    ],
+    "poss_at_shot": "away",
+    "frame": 11901,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 5,
+    "poss_after_shot": [
+     [
+      "away",
+      6
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-13",
+    "opponent": "ジェフユナイテッド市原・千葉レディース",
+    "team": "相手",
+    "minute": 83.7,
+    "type": 1,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 16.82,
+    "ay": 33.0,
+    "dist_goal_line": 17.32,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     17.49,
+     32.97
+    ],
+    "poss_at_shot": "away",
+    "frame": 20888,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 7,
+    "poss_after_shot": [
+     [
+      "away",
+      8
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-20",
+    "opponent": "日テレ・東京ヴェルディベレーザ",
+    "team": "相手",
+    "minute": 53.7,
+    "type": 4,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": -1.95,
+    "ay": 29.93,
+    "dist_goal_line": 20.4,
+    "lane": "中央",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -0.55,
+     28.87
+    ],
+    "poss_at_shot": "home",
+    "frame": 13450,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 3,
+    "poss_after_shot": [
+     [
+      "home",
+      3
+     ],
+     [
+      "None",
+      1
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-20",
+    "opponent": "日テレ・東京ヴェルディベレーザ",
+    "team": "相手",
+    "minute": 78.0,
+    "type": 3,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": -10.31,
+    "ay": 30.26,
+    "dist_goal_line": 20.07,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     -10.71,
+     30.2
+    ],
+    "poss_at_shot": "home",
+    "frame": 19270,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 0.5,
+    "pocket_before_shot": false,
+    "pocket_any": true,
+    "phase_frames_after_shot": 30,
+    "poss_after_shot": [
+     [
+      "None",
+      16
+     ],
+     [
+      "home",
+      15
+     ]
+    ]
+   },
+   {
+    "date": "2029-10-24",
+    "opponent": "三菱重工浦和レッズレディース",
+    "team": "相手",
+    "minute": 91.0,
+    "type": 2,
+    "flags": 1,
+    "play": "オープンプレー",
+    "lx": 11.33,
+    "ay": 23.32,
+    "dist_goal_line": 27.0,
+    "lane": "ハーフスペース",
+    "shot_in_box": false,
+    "ball_at_tick": [
+     11.57,
+     23.12
+    ],
+    "poss_at_shot": "away",
+    "frame": 22396,
+    "in_phase": true,
+    "phase_arrive_ft": true,
+    "phase_box_any": true,
+    "box_before_shot": false,
+    "box_only_from_shot_frame": true,
+    "first_box_rel_s": 1.0,
+    "pocket_before_shot": false,
+    "pocket_any": false,
+    "phase_frames_after_shot": 7,
+    "poss_after_shot": [
+     [
+      "away",
+      8
+     ]
+    ]
+   }
+  ],
+  "inside_scenes_count": 41,
+  "phases": {
+   "n": 540,
+   "no_box_original": 249,
+   "no_box_original_shots": 0,
+   "no_box_excl_flight": 268,
+   "no_box_excl_flight_shot_phases": 19,
+   "no_box_excl_flight_shots": 19,
+   "pocket_original": 255,
+   "pocket_excl_flight": 248,
+   "pocket_only_by_shot_flight": 7,
+   "no_box_excl_flight_xg_total": 0.933,
+   "box_excl_flight_xg_total": 6.65,
+   "enrich_shots_total": 62
+  }
+ }
+}

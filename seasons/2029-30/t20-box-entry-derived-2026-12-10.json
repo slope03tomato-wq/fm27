@@ -1,0 +1,2188 @@
+{
+ "note": "controlled_pct＝受け手・保持者がいた割合。xG/局面はおおむね「通った割合×通ったときのxG」に分解できる",
+ "decomposition": {
+  "lane": {
+   "ワイド": {
+    "n": 224,
+    "shot_pct": 20.5,
+    "xg_total": 5.752,
+    "xg_per": 0.0257,
+    "controlled_n": 111,
+    "controlled_pct": 49.6,
+    "xg_per_controlled": 0.0517,
+    "xg_per_uncontrolled": 0.0001,
+    "goals": 5
+   },
+   "ハーフスペース": {
+    "n": 73,
+    "shot_pct": 17.8,
+    "xg_total": 2.945,
+    "xg_per": 0.0403,
+    "controlled_n": 30,
+    "controlled_pct": 41.1,
+    "xg_per_controlled": 0.0925,
+    "xg_per_uncontrolled": 0.0039,
+    "goals": 2
+   },
+   "中央": {
+    "n": 45,
+    "shot_pct": 15.6,
+    "xg_total": 2.075,
+    "xg_per": 0.0461,
+    "controlled_n": 26,
+    "controlled_pct": 57.8,
+    "xg_per_controlled": 0.0798,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 2
+   }
+  },
+  "what_choice": {
+   "パス": {
+    "n": 155,
+    "shot_pct": 20.0,
+    "xg_total": 5.951,
+    "xg_per": 0.0384,
+    "controlled_n": 92,
+    "controlled_pct": 59.4,
+    "xg_per_controlled": 0.0647,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 5
+   },
+   "クロス": {
+    "n": 103,
+    "shot_pct": 14.6,
+    "xg_total": 2.207,
+    "xg_per": 0.0214,
+    "controlled_n": 18,
+    "controlled_pct": 17.5,
+    "xg_per_controlled": 0.1218,
+    "xg_per_uncontrolled": 0.0002,
+    "goals": 3
+   },
+   "運び": {
+    "n": 57,
+    "shot_pct": 31.6,
+    "xg_total": 2.445,
+    "xg_per": 0.0429,
+    "controlled_n": 57,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0429,
+    "xg_per_uncontrolled": null,
+    "goals": 1
+   },
+   "こぼれ・その他": {
+    "n": 24,
+    "shot_pct": 8.3,
+    "xg_total": 0.169,
+    "xg_per": 0.007,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.007,
+    "goals": 0
+   },
+   "スローイン": {
+    "n": 3,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  },
+  "what_kick": {
+   "クロス（ワイドから）": {
+    "n": 100,
+    "shot_pct": 14.0,
+    "xg_total": 2.121,
+    "xg_per": 0.0212,
+    "controlled_n": 17,
+    "controlled_pct": 17.0,
+    "xg_per_controlled": 0.1239,
+    "xg_per_uncontrolled": 0.0002,
+    "goals": 3
+   },
+   "パス（ワイドから）": {
+    "n": 77,
+    "shot_pct": 11.7,
+    "xg_total": 1.04,
+    "xg_per": 0.0135,
+    "controlled_n": 40,
+    "controlled_pct": 51.9,
+    "xg_per_controlled": 0.026,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   },
+   "運び": {
+    "n": 57,
+    "shot_pct": 31.6,
+    "xg_total": 2.445,
+    "xg_per": 0.0429,
+    "controlled_n": 57,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0429,
+    "xg_per_uncontrolled": null,
+    "goals": 1
+   },
+   "パス（ハーフスペースから）": {
+    "n": 56,
+    "shot_pct": 26.8,
+    "xg_total": 3.091,
+    "xg_per": 0.0552,
+    "controlled_n": 36,
+    "controlled_pct": 64.3,
+    "xg_per_controlled": 0.0859,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 4
+   },
+   "こぼれ・その他": {
+    "n": 24,
+    "shot_pct": 8.3,
+    "xg_total": 0.169,
+    "xg_per": 0.007,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.007,
+    "goals": 0
+   },
+   "パス（中央から）": {
+    "n": 22,
+    "shot_pct": 31.8,
+    "xg_total": 1.82,
+    "xg_per": 0.0827,
+    "controlled_n": 16,
+    "controlled_pct": 72.7,
+    "xg_per_controlled": 0.1138,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "クロス（ハーフスペースから）": {
+    "n": 3,
+    "shot_pct": 33.3,
+    "xg_total": 0.086,
+    "xg_per": 0.0287,
+    "controlled_n": 1,
+    "controlled_pct": 33.3,
+    "xg_per_controlled": 0.0862,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "スローイン（ワイドから）": {
+    "n": 3,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  },
+  "entry_edge": {
+   "側面の線から": {
+    "n": 194,
+    "shot_pct": 13.4,
+    "xg_total": 2.861,
+    "xg_per": 0.0147,
+    "controlled_n": 79,
+    "controlled_pct": 40.7,
+    "xg_per_controlled": 0.036,
+    "xg_per_uncontrolled": 0.0001,
+    "goals": 2
+   },
+   "手前側の線から": {
+    "n": 130,
+    "shot_pct": 28.5,
+    "xg_total": 7.468,
+    "xg_per": 0.0574,
+    "controlled_n": 83,
+    "controlled_pct": 63.8,
+    "xg_per_controlled": 0.0892,
+    "xg_per_uncontrolled": 0.0015,
+    "goals": 6
+   },
+   "局面開始時すでにエリア内": {
+    "n": 9,
+    "shot_pct": 11.1,
+    "xg_total": 0.101,
+    "xg_per": 0.0112,
+    "controlled_n": 2,
+    "controlled_pct": 22.2,
+    "xg_per_controlled": 0.0,
+    "xg_per_uncontrolled": 0.0144,
+    "goals": 0
+   },
+   "手前側の線と側面の角から": {
+    "n": 9,
+    "shot_pct": 22.2,
+    "xg_total": 0.343,
+    "xg_per": 0.0381,
+    "controlled_n": 3,
+    "controlled_pct": 33.3,
+    "xg_per_controlled": 0.1144,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   }
+  },
+  "where_entry_coarse": {
+   "ポケット": {
+    "n": 305,
+    "shot_pct": 17.7,
+    "xg_total": 7.804,
+    "xg_per": 0.0256,
+    "controlled_n": 148,
+    "controlled_pct": 48.5,
+    "xg_per_controlled": 0.0515,
+    "xg_per_uncontrolled": 0.0012,
+    "goals": 6
+   },
+   "中央エリア": {
+    "n": 37,
+    "shot_pct": 32.4,
+    "xg_total": 2.968,
+    "xg_per": 0.0802,
+    "controlled_n": 19,
+    "controlled_pct": 51.4,
+    "xg_per_controlled": 0.1562,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 3
+   }
+  },
+  "when_ft": {
+   "入口から5秒以内": {
+    "n": 145,
+    "shot_pct": 21.4,
+    "xg_total": 6.153,
+    "xg_per": 0.0424,
+    "controlled_n": 70,
+    "controlled_pct": 48.3,
+    "xg_per_controlled": 0.0855,
+    "xg_per_uncontrolled": 0.0022,
+    "goals": 6
+   },
+   "入口から5〜15秒": {
+    "n": 136,
+    "shot_pct": 17.6,
+    "xg_total": 3.902,
+    "xg_per": 0.0287,
+    "controlled_n": 62,
+    "controlled_pct": 45.6,
+    "xg_per_controlled": 0.0627,
+    "xg_per_uncontrolled": 0.0002,
+    "goals": 2
+   },
+   "入口から15秒超": {
+    "n": 61,
+    "shot_pct": 18.0,
+    "xg_total": 0.717,
+    "xg_per": 0.0118,
+    "controlled_n": 35,
+    "controlled_pct": 57.4,
+    "xg_per_controlled": 0.0205,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   }
+  },
+  "when_transition": {
+   "後方・中盤から15秒超かけて進入（保持）": {
+    "n": 193,
+    "shot_pct": 18.1,
+    "xg_total": 5.097,
+    "xg_per": 0.0264,
+    "controlled_n": 89,
+    "controlled_pct": 46.1,
+    "xg_per_controlled": 0.0571,
+    "xg_per_uncontrolled": 0.0001,
+    "goals": 5
+   },
+   "後方・中盤から15秒以内に進入（速い攻撃）": {
+    "n": 90,
+    "shot_pct": 23.3,
+    "xg_total": 4.032,
+    "xg_per": 0.0448,
+    "controlled_n": 49,
+    "controlled_pct": 54.4,
+    "xg_per_controlled": 0.0823,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 4
+   },
+   "ファイナルサードで奪って進入": {
+    "n": 59,
+    "shot_pct": 16.9,
+    "xg_total": 1.643,
+    "xg_per": 0.0279,
+    "controlled_n": 29,
+    "controlled_pct": 49.2,
+    "xg_per_controlled": 0.0508,
+    "xg_per_uncontrolled": 0.0056,
+    "goals": 0
+   }
+  },
+  "why_opp_box": {
+   "相手3人以下": {
+    "n": 124,
+    "shot_pct": 20.2,
+    "xg_total": 4.804,
+    "xg_per": 0.0387,
+    "controlled_n": 68,
+    "controlled_pct": 54.8,
+    "xg_per_controlled": 0.0706,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 6
+   },
+   "相手4〜5人": {
+    "n": 116,
+    "shot_pct": 17.2,
+    "xg_total": 2.95,
+    "xg_per": 0.0254,
+    "controlled_n": 48,
+    "controlled_pct": 41.4,
+    "xg_per_controlled": 0.0612,
+    "xg_per_uncontrolled": 0.0002,
+    "goals": 2
+   },
+   "相手6人以上": {
+    "n": 102,
+    "shot_pct": 20.6,
+    "xg_total": 3.018,
+    "xg_per": 0.0296,
+    "controlled_n": 51,
+    "controlled_pct": 50.0,
+    "xg_per_controlled": 0.0559,
+    "xg_per_uncontrolled": 0.0033,
+    "goals": 1
+   }
+  },
+  "why_line": {
+   "ラインが深い（ゴールから10m以内）": {
+    "n": 127,
+    "shot_pct": 18.9,
+    "xg_total": 2.959,
+    "xg_per": 0.0233,
+    "controlled_n": 55,
+    "controlled_pct": 43.3,
+    "xg_per_controlled": 0.0523,
+    "xg_per_uncontrolled": 0.0011,
+    "goals": 2
+   },
+   "ラインがエリアの外（16.5m超）": {
+    "n": 118,
+    "shot_pct": 20.3,
+    "xg_total": 4.796,
+    "xg_per": 0.0406,
+    "controlled_n": 66,
+    "controlled_pct": 55.9,
+    "xg_per_controlled": 0.0727,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 6
+   },
+   "ラインがエリア内（10〜16.5m）": {
+    "n": 97,
+    "shot_pct": 18.6,
+    "xg_total": 3.017,
+    "xg_per": 0.0311,
+    "controlled_n": 46,
+    "controlled_pct": 47.4,
+    "xg_per_controlled": 0.0634,
+    "xg_per_uncontrolled": 0.002,
+    "goals": 1
+   }
+  },
+  "score_state": {
+   "同点": {
+    "n": 210,
+    "shot_pct": 16.7,
+    "xg_total": 5.417,
+    "xg_per": 0.0258,
+    "controlled_n": 97,
+    "controlled_pct": 46.2,
+    "xg_per_controlled": 0.054,
+    "xg_per_uncontrolled": 0.0016,
+    "goals": 5
+   },
+   "リード": {
+    "n": 99,
+    "shot_pct": 28.3,
+    "xg_total": 4.669,
+    "xg_per": 0.0472,
+    "controlled_n": 60,
+    "controlled_pct": 60.6,
+    "xg_per_controlled": 0.0778,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 3
+   },
+   "ビハインド": {
+    "n": 33,
+    "shot_pct": 9.1,
+    "xg_total": 0.686,
+    "xg_per": 0.0208,
+    "controlled_n": 10,
+    "controlled_pct": 30.3,
+    "xg_per_controlled": 0.0686,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   }
+  },
+  "ball_height_class": {
+   "ローボール（0.6m未満）": {
+    "n": 208,
+    "shot_pct": 19.7,
+    "xg_total": 6.293,
+    "xg_per": 0.0303,
+    "controlled_n": 122,
+    "controlled_pct": 58.7,
+    "xg_per_controlled": 0.051,
+    "xg_per_uncontrolled": 0.0008,
+    "goals": 5
+   },
+   "ハイボール（1.8m超）": {
+    "n": 101,
+    "shot_pct": 19.8,
+    "xg_total": 3.257,
+    "xg_per": 0.0322,
+    "controlled_n": 38,
+    "controlled_pct": 37.6,
+    "xg_per_controlled": 0.0827,
+    "xg_per_uncontrolled": 0.0018,
+    "goals": 4
+   },
+   "ミドルボール（0.6〜1.8m）": {
+    "n": 33,
+    "shot_pct": 15.2,
+    "xg_total": 1.222,
+    "xg_per": 0.037,
+    "controlled_n": 7,
+    "controlled_pct": 21.2,
+    "xg_per_controlled": 0.1746,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  }
+ },
+ "supply_completion": {
+  "note": "供給イベントのあった進入だけ。has_receiverの割合",
+  "by_choice": {
+   "パス": {
+    "n": 155,
+    "receiver_pct": 59.4
+   },
+   "クロス": {
+    "n": 103,
+    "receiver_pct": 17.5
+   },
+   "スローイン": {
+    "n": 3,
+    "receiver_pct": 0.0
+   }
+  },
+  "pass_by_kick_lane": {
+   "中央": {
+    "n": 22,
+    "receiver_pct": 72.7
+   },
+   "ハーフスペース": {
+    "n": 56,
+    "receiver_pct": 64.3
+   },
+   "ワイド": {
+    "n": 77,
+    "receiver_pct": 51.9
+   }
+  },
+  "by_supplier": {
+   "Moe Tomoe": {
+    "n": 68,
+    "receiver_pct": 35.3,
+    "xg_per": 0.0348
+   },
+   "Emma Viklund": {
+    "n": 33,
+    "receiver_pct": 36.4,
+    "xg_per": 0.016
+   },
+   "Yua Sasai": {
+    "n": 30,
+    "receiver_pct": 46.7,
+    "xg_per": 0.0201
+   },
+   "Shuka Kitahara": {
+    "n": 29,
+    "receiver_pct": 48.3,
+    "xg_per": 0.0279
+   },
+   "Yurara Hamada": {
+    "n": 26,
+    "receiver_pct": 34.6,
+    "xg_per": 0.0255
+   },
+   "Yuna Hazekawa": {
+    "n": 23,
+    "receiver_pct": 65.2,
+    "xg_per": 0.0659
+   },
+   "Namie Shimabukuro": {
+    "n": 13,
+    "receiver_pct": 30.8,
+    "xg_per": 0.0005
+   },
+   "Mayu Otake": {
+    "n": 12,
+    "receiver_pct": 50.0,
+    "xg_per": 0.0582
+   },
+   "Patrícia Barreiros": {
+    "n": 9,
+    "receiver_pct": 22.2,
+    "xg_per": 0.0
+   }
+  }
+ },
+ "edge_x_choice": {
+  "側面の線から": {
+   "パス": {
+    "n": 58,
+    "shot_pct": 15.5,
+    "xg_total": 0.6,
+    "xg_per": 0.0104,
+    "controlled_n": 35,
+    "controlled_pct": 60.3,
+    "xg_per_controlled": 0.0172,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "クロス": {
+    "n": 93,
+    "shot_pct": 11.8,
+    "xg_total": 1.573,
+    "xg_per": 0.0169,
+    "controlled_n": 14,
+    "controlled_pct": 15.1,
+    "xg_per_controlled": 0.1113,
+    "xg_per_uncontrolled": 0.0002,
+    "goals": 2
+   },
+   "運び": {
+    "n": 30,
+    "shot_pct": 20.0,
+    "xg_total": 0.688,
+    "xg_per": 0.0229,
+    "controlled_n": 30,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0229,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "こぼれ・その他": {
+    "n": 10,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "スローイン": {
+    "n": 3,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  },
+  "手前側の線から": {
+   "パス": {
+    "n": 95,
+    "shot_pct": 22.1,
+    "xg_total": 5.199,
+    "xg_per": 0.0547,
+    "controlled_n": 56,
+    "controlled_pct": 58.9,
+    "xg_per_controlled": 0.0928,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 5
+   },
+   "クロス": {
+    "n": 4,
+    "shot_pct": 75.0,
+    "xg_total": 0.443,
+    "xg_per": 0.1106,
+    "controlled_n": 3,
+    "controlled_pct": 75.0,
+    "xg_per_controlled": 0.1475,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "運び": {
+    "n": 24,
+    "shot_pct": 50.0,
+    "xg_total": 1.758,
+    "xg_per": 0.0732,
+    "controlled_n": 24,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0732,
+    "xg_per_uncontrolled": null,
+    "goals": 1
+   },
+   "こぼれ・その他": {
+    "n": 7,
+    "shot_pct": 14.3,
+    "xg_total": 0.068,
+    "xg_per": 0.0097,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0097,
+    "goals": 0
+   }
+  },
+  "局面開始時すでにエリア内": {
+   "運び": {
+    "n": 2,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 2,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "こぼれ・その他": {
+    "n": 7,
+    "shot_pct": 14.3,
+    "xg_total": 0.101,
+    "xg_per": 0.0144,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0144,
+    "goals": 0
+   }
+  },
+  "手前側の線と側面の角から": {
+   "パス": {
+    "n": 2,
+    "shot_pct": 50.0,
+    "xg_total": 0.152,
+    "xg_per": 0.0758,
+    "controlled_n": 1,
+    "controlled_pct": 50.0,
+    "xg_per_controlled": 0.1516,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "クロス": {
+    "n": 6,
+    "shot_pct": 16.7,
+    "xg_total": 0.192,
+    "xg_per": 0.0319,
+    "controlled_n": 1,
+    "controlled_pct": 16.7,
+    "xg_per_controlled": 0.1916,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   },
+   "運び": {
+    "n": 1,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 1,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   }
+  }
+ },
+ "edge_x_lane": {
+  "側面の線から": {
+   "ワイド": {
+    "n": 155,
+    "shot_pct": 13.5,
+    "xg_total": 1.93,
+    "xg_per": 0.0125,
+    "controlled_n": 62,
+    "controlled_pct": 40.0,
+    "xg_per_controlled": 0.0309,
+    "xg_per_uncontrolled": 0.0002,
+    "goals": 1
+   },
+   "ハーフスペース": {
+    "n": 26,
+    "shot_pct": 15.4,
+    "xg_total": 0.879,
+    "xg_per": 0.0338,
+    "controlled_n": 12,
+    "controlled_pct": 46.2,
+    "xg_per_controlled": 0.0733,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   },
+   "中央": {
+    "n": 13,
+    "shot_pct": 7.7,
+    "xg_total": 0.051,
+    "xg_per": 0.0039,
+    "controlled_n": 5,
+    "controlled_pct": 38.5,
+    "xg_per_controlled": 0.0102,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  },
+  "手前側の線から": {
+   "ワイド": {
+    "n": 63,
+    "shot_pct": 36.5,
+    "xg_total": 3.479,
+    "xg_per": 0.0552,
+    "controlled_n": 46,
+    "controlled_pct": 73.0,
+    "xg_per_controlled": 0.0756,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 3
+   },
+   "ハーフスペース": {
+    "n": 39,
+    "shot_pct": 20.5,
+    "xg_total": 1.965,
+    "xg_per": 0.0504,
+    "controlled_n": 17,
+    "controlled_pct": 43.6,
+    "xg_per_controlled": 0.1116,
+    "xg_per_uncontrolled": 0.0031,
+    "goals": 1
+   },
+   "中央": {
+    "n": 28,
+    "shot_pct": 21.4,
+    "xg_total": 2.024,
+    "xg_per": 0.0723,
+    "controlled_n": 20,
+    "controlled_pct": 71.4,
+    "xg_per_controlled": 0.1012,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 2
+   }
+  },
+  "局面開始時すでにエリア内": {
+   "ハーフスペース": {
+    "n": 5,
+    "shot_pct": 20.0,
+    "xg_total": 0.101,
+    "xg_per": 0.0201,
+    "controlled_n": 1,
+    "controlled_pct": 20.0,
+    "xg_per_controlled": 0.0,
+    "xg_per_uncontrolled": 0.0251,
+    "goals": 0
+   },
+   "中央": {
+    "n": 4,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 1,
+    "controlled_pct": 25.0,
+    "xg_per_controlled": 0.0,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  },
+  "手前側の線と側面の角から": {
+   "ワイド": {
+    "n": 6,
+    "shot_pct": 33.3,
+    "xg_total": 0.343,
+    "xg_per": 0.0572,
+    "controlled_n": 3,
+    "controlled_pct": 50.0,
+    "xg_per_controlled": 0.1144,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   },
+   "ハーフスペース": {
+    "n": 3,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  }
+ },
+ "edge_x_kick": {
+  "側面の線から": {
+   "クロス（ワイドから）": {
+    "n": 90,
+    "shot_pct": 11.1,
+    "xg_total": 1.486,
+    "xg_per": 0.0165,
+    "controlled_n": 13,
+    "controlled_pct": 14.4,
+    "xg_per_controlled": 0.1132,
+    "xg_per_uncontrolled": 0.0002,
+    "goals": 2
+   },
+   "パス（ワイドから）": {
+    "n": 51,
+    "shot_pct": 9.8,
+    "xg_total": 0.207,
+    "xg_per": 0.0041,
+    "controlled_n": 28,
+    "controlled_pct": 54.9,
+    "xg_per_controlled": 0.0074,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "運び": {
+    "n": 30,
+    "shot_pct": 20.0,
+    "xg_total": 0.688,
+    "xg_per": 0.0229,
+    "controlled_n": 30,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0229,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "パス（ハーフスペースから）": {
+    "n": 7,
+    "shot_pct": 57.1,
+    "xg_total": 0.393,
+    "xg_per": 0.0561,
+    "controlled_n": 7,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0561,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "こぼれ・その他": {
+    "n": 10,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "クロス（ハーフスペースから）": {
+    "n": 3,
+    "shot_pct": 33.3,
+    "xg_total": 0.086,
+    "xg_per": 0.0287,
+    "controlled_n": 1,
+    "controlled_pct": 33.3,
+    "xg_per_controlled": 0.0862,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "スローイン（ワイドから）": {
+    "n": 3,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  },
+  "手前側の線から": {
+   "クロス（ワイドから）": {
+    "n": 4,
+    "shot_pct": 75.0,
+    "xg_total": 0.443,
+    "xg_per": 0.1106,
+    "controlled_n": 3,
+    "controlled_pct": 75.0,
+    "xg_per_controlled": 0.1475,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "パス（ワイドから）": {
+    "n": 24,
+    "shot_pct": 12.5,
+    "xg_total": 0.681,
+    "xg_per": 0.0284,
+    "controlled_n": 11,
+    "controlled_pct": 45.8,
+    "xg_per_controlled": 0.0619,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   },
+   "運び": {
+    "n": 24,
+    "shot_pct": 50.0,
+    "xg_total": 1.758,
+    "xg_per": 0.0732,
+    "controlled_n": 24,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0732,
+    "xg_per_uncontrolled": null,
+    "goals": 1
+   },
+   "パス（ハーフスペースから）": {
+    "n": 49,
+    "shot_pct": 22.4,
+    "xg_total": 2.698,
+    "xg_per": 0.0551,
+    "controlled_n": 29,
+    "controlled_pct": 59.2,
+    "xg_per_controlled": 0.093,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 4
+   },
+   "こぼれ・その他": {
+    "n": 7,
+    "shot_pct": 14.3,
+    "xg_total": 0.068,
+    "xg_per": 0.0097,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0097,
+    "goals": 0
+   },
+   "パス（中央から）": {
+    "n": 22,
+    "shot_pct": 31.8,
+    "xg_total": 1.82,
+    "xg_per": 0.0827,
+    "controlled_n": 16,
+    "controlled_pct": 72.7,
+    "xg_per_controlled": 0.1138,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   }
+  },
+  "局面開始時すでにエリア内": {
+   "運び": {
+    "n": 2,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 2,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "こぼれ・その他": {
+    "n": 7,
+    "shot_pct": 14.3,
+    "xg_total": 0.101,
+    "xg_per": 0.0144,
+    "controlled_n": 0,
+    "controlled_pct": 0.0,
+    "xg_per_controlled": null,
+    "xg_per_uncontrolled": 0.0144,
+    "goals": 0
+   }
+  },
+  "手前側の線と側面の角から": {
+   "クロス（ワイドから）": {
+    "n": 6,
+    "shot_pct": 16.7,
+    "xg_total": 0.192,
+    "xg_per": 0.0319,
+    "controlled_n": 1,
+    "controlled_pct": 16.7,
+    "xg_per_controlled": 0.1916,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 1
+   },
+   "パス（ワイドから）": {
+    "n": 2,
+    "shot_pct": 50.0,
+    "xg_total": 0.152,
+    "xg_per": 0.0758,
+    "controlled_n": 1,
+    "controlled_pct": 50.0,
+    "xg_per_controlled": 0.1516,
+    "xg_per_uncontrolled": 0.0,
+    "goals": 0
+   },
+   "運び": {
+    "n": 1,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 1,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   }
+  }
+ },
+ "lane_x_edge_share": {
+  "中央": {
+   "手前側の線から": 62.2,
+   "側面の線から": 28.9,
+   "局面開始時すでにエリア内": 8.9,
+   "手前側の線と側面の角から": 0.0
+  },
+  "ハーフスペース": {
+   "手前側の線から": 53.4,
+   "側面の線から": 35.6,
+   "局面開始時すでにエリア内": 6.8,
+   "手前側の線と側面の角から": 4.1
+  },
+  "ワイド": {
+   "手前側の線から": 28.1,
+   "側面の線から": 69.2,
+   "局面開始時すでにエリア内": 0.0,
+   "手前側の線と側面の角から": 2.7
+  }
+ },
+ "choice_x_edge_share": {
+  "パス": {
+   "手前側の線から": 61.3,
+   "側面の線から": 37.4,
+   "局面開始時すでにエリア内": 0.0,
+   "手前側の線と側面の角から": 1.3
+  },
+  "クロス": {
+   "手前側の線から": 3.9,
+   "側面の線から": 90.3,
+   "局面開始時すでにエリア内": 0.0,
+   "手前側の線と側面の角から": 5.8
+  },
+  "運び": {
+   "手前側の線から": 42.1,
+   "側面の線から": 52.6,
+   "局面開始時すでにエリア内": 3.5,
+   "手前側の線と側面の角から": 1.8
+  },
+  "こぼれ・その他": {
+   "手前側の線から": 29.2,
+   "側面の線から": 41.7,
+   "局面開始時すでにエリア内": 29.2,
+   "手前側の線と側面の角から": 0.0
+  }
+ },
+ "standardized_no_throwin": {
+  "note": "スローイン3局面（ワイド入口のみ、xG0）を除く358局面で構成をそろえる",
+  "lane_with_overall_choice_mix": {
+   "中央": {
+    "n": 45,
+    "raw_xg_per": 0.0461,
+    "standardized_xg_per": 0.039,
+    "weights_pct": {
+     "パス": 45.7,
+     "クロス": 30.4,
+     "運び": 16.8,
+     "こぼれ・その他": 7.1
+    },
+    "cell_n": {
+     "パス": 28,
+     "クロス": 5,
+     "運び": 7,
+     "こぼれ・その他": 5
+    }
+   },
+   "ハーフスペース": {
+    "n": 73,
+    "raw_xg_per": 0.0403,
+    "standardized_xg_per": 0.0413,
+    "weights_pct": {
+     "パス": 45.7,
+     "クロス": 30.4,
+     "運び": 16.8,
+     "こぼれ・その他": 7.1
+    },
+    "cell_n": {
+     "パス": 37,
+     "クロス": 17,
+     "運び": 10,
+     "こぼれ・その他": 9
+    }
+   },
+   "ワイド": {
+    "n": 221,
+    "raw_xg_per": 0.026,
+    "standardized_xg_per": 0.026,
+    "weights_pct": {
+     "パス": 45.7,
+     "クロス": 30.4,
+     "運び": 16.8,
+     "こぼれ・その他": 7.1
+    },
+    "cell_n": {
+     "パス": 90,
+     "クロス": 81,
+     "運び": 40,
+     "こぼれ・その他": 10
+    }
+   }
+  },
+  "choice_with_overall_lane_mix": {
+   "パス": {
+    "n": 155,
+    "raw_xg_per": 0.0384,
+    "standardized_xg_per": 0.0372,
+    "weights_pct": {
+     "中央": 13.3,
+     "ハーフスペース": 21.5,
+     "ワイド": 65.2
+    },
+    "cell_n": {
+     "中央": 28,
+     "ハーフスペース": 37,
+     "ワイド": 90
+    }
+   },
+   "クロス": {
+    "n": 103,
+    "raw_xg_per": 0.0214,
+    "standardized_xg_per": 0.021,
+    "weights_pct": {
+     "中央": 13.3,
+     "ハーフスペース": 21.5,
+     "ワイド": 65.2
+    },
+    "cell_n": {
+     "中央": 5,
+     "ハーフスペース": 17,
+     "ワイド": 81
+    }
+   },
+   "運び": {
+    "n": 57,
+    "raw_xg_per": 0.0429,
+    "standardized_xg_per": 0.0438,
+    "weights_pct": {
+     "中央": 13.3,
+     "ハーフスペース": 21.5,
+     "ワイド": 65.2
+    },
+    "cell_n": {
+     "中央": 7,
+     "ハーフスペース": 10,
+     "ワイド": 40
+    }
+   },
+   "こぼれ・その他": {
+    "n": 24,
+    "raw_xg_per": 0.007,
+    "standardized_xg_per": 0.004,
+    "weights_pct": {
+     "中央": 13.3,
+     "ハーフスペース": 21.5,
+     "ワイド": 65.2
+    },
+    "cell_n": {
+     "中央": 5,
+     "ハーフスペース": 9,
+     "ワイド": 10
+    }
+   }
+  },
+  "lane_with_overall_edge_mix": {
+   "中央": {
+    "n": 45,
+    "raw_xg_per": 0.0461,
+    "standardized_xg_per": null,
+    "weights_pct": {
+     "側面の線から": 56.7,
+     "手前側の線から": 38.0,
+     "局面開始時すでにエリア内": 2.6,
+     "手前側の線と側面の角から": 2.6
+    },
+    "cell_n": {
+     "側面の線から": 13,
+     "手前側の線から": 28,
+     "局面開始時すでにエリア内": 4,
+     "手前側の線と側面の角から": 0
+    }
+   },
+   "ハーフスペース": {
+    "n": 73,
+    "raw_xg_per": 0.0403,
+    "standardized_xg_per": 0.0389,
+    "weights_pct": {
+     "側面の線から": 56.7,
+     "手前側の線から": 38.0,
+     "局面開始時すでにエリア内": 2.6,
+     "手前側の線と側面の角から": 2.6
+    },
+    "cell_n": {
+     "側面の線から": 26,
+     "手前側の線から": 39,
+     "局面開始時すでにエリア内": 5,
+     "手前側の線と側面の角から": 3
+    }
+   },
+   "ワイド": {
+    "n": 224,
+    "raw_xg_per": 0.0257,
+    "standardized_xg_per": null,
+    "weights_pct": {
+     "側面の線から": 56.7,
+     "手前側の線から": 38.0,
+     "局面開始時すでにエリア内": 2.6,
+     "手前側の線と側面の角から": 2.6
+    },
+    "cell_n": {
+     "側面の線から": 155,
+     "手前側の線から": 63,
+     "局面開始時すでにエリア内": 0,
+     "手前側の線と側面の角から": 6
+    }
+   }
+  },
+  "choice_with_overall_edge_mix": {
+   "パス": {
+    "n": 155,
+    "raw_xg_per": 0.0384,
+    "standardized_xg_per": null,
+    "weights_pct": {
+     "側面の線から": 56.3,
+     "手前側の線から": 38.3,
+     "局面開始時すでにエリア内": 2.7,
+     "手前側の線と側面の角から": 2.7
+    },
+    "cell_n": {
+     "側面の線から": 58,
+     "手前側の線から": 95,
+     "局面開始時すでにエリア内": 0,
+     "手前側の線と側面の角から": 2
+    }
+   },
+   "クロス": {
+    "n": 103,
+    "raw_xg_per": 0.0214,
+    "standardized_xg_per": null,
+    "weights_pct": {
+     "側面の線から": 56.3,
+     "手前側の線から": 38.3,
+     "局面開始時すでにエリア内": 2.7,
+     "手前側の線と側面の角から": 2.7
+    },
+    "cell_n": {
+     "側面の線から": 93,
+     "手前側の線から": 4,
+     "局面開始時すでにエリア内": 0,
+     "手前側の線と側面の角から": 6
+    }
+   },
+   "運び": {
+    "n": 57,
+    "raw_xg_per": 0.0429,
+    "standardized_xg_per": 0.041,
+    "weights_pct": {
+     "側面の線から": 56.3,
+     "手前側の線から": 38.3,
+     "局面開始時すでにエリア内": 2.7,
+     "手前側の線と側面の角から": 2.7
+    },
+    "cell_n": {
+     "側面の線から": 30,
+     "手前側の線から": 24,
+     "局面開始時すでにエリア内": 2,
+     "手前側の線と側面の角から": 1
+    }
+   },
+   "こぼれ・その他": {
+    "n": 24,
+    "raw_xg_per": 0.007,
+    "standardized_xg_per": null,
+    "weights_pct": {
+     "側面の線から": 56.3,
+     "手前側の線から": 38.3,
+     "局面開始時すでにエリア内": 2.7,
+     "手前側の線と側面の角から": 2.7
+    },
+    "cell_n": {
+     "側面の線から": 10,
+     "手前側の線から": 7,
+     "局面開始時すでにエリア内": 7,
+     "手前側の線と側面の角から": 0
+    }
+   }
+  }
+ },
+ "models": {
+  "入口だけ": {
+   "r2_pct": 0.8,
+   "adj_r2_pct": 0.2,
+   "params": 3,
+   "n": 342
+  },
+  "方法だけ": {
+   "r2_pct": 1.5,
+   "adj_r2_pct": 0.3,
+   "params": 5,
+   "n": 342
+  },
+  "どの線を越えたかだけ": {
+   "r2_pct": 5.1,
+   "adj_r2_pct": 4.3,
+   "params": 4,
+   "n": 342
+  },
+  "方法×蹴ったレーンだけ": {
+   "r2_pct": 5.2,
+   "adj_r2_pct": 3.2,
+   "params": 8,
+   "n": 342
+  },
+  "線＋方法": {
+   "r2_pct": 5.8,
+   "adj_r2_pct": 3.8,
+   "params": 8,
+   "n": 342
+  },
+  "線＋方法×蹴ったレーン": {
+   "r2_pct": 7.0,
+   "adj_r2_pct": 4.2,
+   "params": 11,
+   "n": 342
+  },
+  "線＋方法×蹴ったレーン＋入口": {
+   "r2_pct": 7.1,
+   "adj_r2_pct": 3.7,
+   "params": 13,
+   "n": 342
+  },
+  "線＋方法×蹴ったレーン＋時間＋相手人数": {
+   "r2_pct": 9.1,
+   "adj_r2_pct": 5.2,
+   "params": 15,
+   "n": 342
+  },
+  "線＋方法×蹴ったレーン＋時間＋相手人数＋入口": {
+   "r2_pct": 9.1,
+   "adj_r2_pct": 4.6,
+   "params": 17,
+   "n": 342
+  },
+  "受け手の有無だけ": {
+   "r2_pct": 11.6,
+   "adj_r2_pct": 11.4,
+   "params": 2,
+   "n": 342
+  },
+  "線＋受け手の有無": {
+   "r2_pct": 14.0,
+   "adj_r2_pct": 13.0,
+   "params": 5,
+   "n": 342
+  },
+  "線×方法の全セル": {
+   "r2_pct": 6.7,
+   "adj_r2_pct": 3.0,
+   "params": 14,
+   "n": 342
+  }
+ },
+ "how_by_what": {
+  "パス": {
+   "走って（4.5m/s超）・前向きでない": {
+    "n": 28,
+    "shot_pct": 17.9,
+    "xg_total": 0.877,
+    "xg_per": 0.0313,
+    "controlled_n": 28,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0313,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "走らず（4.5m/s以下）・前向きでない": {
+    "n": 32,
+    "shot_pct": 43.8,
+    "xg_total": 1.666,
+    "xg_per": 0.0521,
+    "controlled_n": 32,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0521,
+    "xg_per_uncontrolled": null,
+    "goals": 3
+   },
+   "走らず（4.5m/s以下）・前向き": {
+    "n": 18,
+    "shot_pct": 38.9,
+    "xg_total": 1.273,
+    "xg_per": 0.0707,
+    "controlled_n": 18,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0707,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "走って（4.5m/s超）・前向き": {
+    "n": 14,
+    "shot_pct": 35.7,
+    "xg_total": 2.135,
+    "xg_per": 0.1525,
+    "controlled_n": 14,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.1525,
+    "xg_per_uncontrolled": null,
+    "goals": 2
+   }
+  },
+  "運び": {
+   "走って（4.5m/s超）・前向きでない": {
+    "n": 18,
+    "shot_pct": 27.8,
+    "xg_total": 0.254,
+    "xg_per": 0.0141,
+    "controlled_n": 18,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0141,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "走らず（4.5m/s以下）・前向きでない": {
+    "n": 11,
+    "shot_pct": 45.5,
+    "xg_total": 0.733,
+    "xg_per": 0.0666,
+    "controlled_n": 11,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0666,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "走らず（4.5m/s以下）・前向き": {
+    "n": 11,
+    "shot_pct": 27.3,
+    "xg_total": 0.318,
+    "xg_per": 0.0289,
+    "controlled_n": 11,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0289,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "走って（4.5m/s超）・前向き": {
+    "n": 17,
+    "shot_pct": 29.4,
+    "xg_total": 1.14,
+    "xg_per": 0.0671,
+    "controlled_n": 17,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0671,
+    "xg_per_uncontrolled": null,
+    "goals": 1
+   }
+  },
+  "クロス": {
+   "走って（4.5m/s超）・前向きでない": {
+    "n": 1,
+    "shot_pct": 100.0,
+    "xg_total": 0.129,
+    "xg_per": 0.1285,
+    "controlled_n": 1,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.1285,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "走らず（4.5m/s以下）・前向きでない": {
+    "n": 2,
+    "shot_pct": 0.0,
+    "xg_total": 0,
+    "xg_per": 0.0,
+    "controlled_n": 2,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.0,
+    "xg_per_uncontrolled": null,
+    "goals": 0
+   },
+   "走らず（4.5m/s以下）・前向き": {
+    "n": 9,
+    "shot_pct": 88.9,
+    "xg_total": 1.294,
+    "xg_per": 0.1438,
+    "controlled_n": 9,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.1438,
+    "xg_per_uncontrolled": null,
+    "goals": 1
+   },
+   "走って（4.5m/s超）・前向き": {
+    "n": 6,
+    "shot_pct": 83.3,
+    "xg_total": 0.77,
+    "xg_per": 0.1283,
+    "controlled_n": 6,
+    "controlled_pct": 100.0,
+    "xg_per_controlled": 0.1283,
+    "xg_per_uncontrolled": null,
+    "goals": 2
+   }
+  }
+ },
+ "forward_fast_scenes": [
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "minute": 51.9,
+   "lane": "中央",
+   "what_choice": "パス",
+   "entry_edge": "手前側の線から",
+   "entrant": "Emma Viklund",
+   "supplier": "Moe Tomoe",
+   "entry_speed_ms": 4.98,
+   "entry_facing_goal_deg": 44.7,
+   "where_reception_region": "エリア外",
+   "xg": 0.68,
+   "shots": 1,
+   "goals": 1
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "minute": 12.7,
+   "lane": "ハーフスペース",
+   "what_choice": "パス",
+   "entry_edge": "手前側の線から",
+   "entrant": "Emma Viklund",
+   "supplier": "Yuna Hazekawa",
+   "entry_speed_ms": 6.11,
+   "entry_facing_goal_deg": 8.9,
+   "where_reception_region": "中央エリア",
+   "xg": 0.5611,
+   "shots": 1,
+   "goals": 1
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "minute": 36.1,
+   "lane": "中央",
+   "what_choice": "パス",
+   "entry_edge": "手前側の線から",
+   "entrant": "Emma Viklund",
+   "supplier": "Yuna Hazekawa",
+   "entry_speed_ms": 7.91,
+   "entry_facing_goal_deg": 68.6,
+   "where_reception_region": "エリア外",
+   "xg": 0.549,
+   "shots": 1,
+   "goals": 0
+  },
+  {
+   "date": "2029-10-13",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "minute": 90.7,
+   "lane": "ワイド",
+   "what_choice": "パス",
+   "entry_edge": "手前側の線から",
+   "entrant": "Aki Kiryu",
+   "supplier": "Momo Nakao",
+   "entry_speed_ms": 5.92,
+   "entry_facing_goal_deg": 25.7,
+   "where_reception_region": "エリア外",
+   "xg": 0.5027,
+   "shots": 1,
+   "goals": 0
+  },
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "minute": 70.2,
+   "lane": "ハーフスペース",
+   "what_choice": "パス",
+   "entry_edge": "手前側の線から",
+   "entrant": "Namie Shimabukuro",
+   "supplier": "Yurara Hamada",
+   "entry_speed_ms": 3.0,
+   "entry_facing_goal_deg": 40.8,
+   "where_reception_region": "エリア外",
+   "xg": 0.468,
+   "shots": 1,
+   "goals": 0
+  },
+  {
+   "date": "2029-10-24",
+   "opponent": "三菱重工浦和レッズレディース",
+   "minute": 79.7,
+   "lane": "ハーフスペース",
+   "what_choice": "クロス",
+   "entry_edge": "側面の線から",
+   "entrant": "Emma Viklund",
+   "supplier": "Moe Tomoe",
+   "entry_speed_ms": 3.16,
+   "entry_facing_goal_deg": 38.4,
+   "where_reception_region": "中央エリア",
+   "xg": 0.3846,
+   "shots": 1,
+   "goals": 1
+  },
+  {
+   "date": "2029-09-01",
+   "opponent": "アルビレックス新潟レディース",
+   "minute": 43.4,
+   "lane": "ワイド",
+   "what_choice": "運び",
+   "entry_edge": "側面の線から",
+   "entrant": "Moe Tomoe",
+   "supplier": null,
+   "entry_speed_ms": 6.97,
+   "entry_facing_goal_deg": 35.4,
+   "where_reception_region": "ポケット",
+   "xg": 0.3463,
+   "shots": 1,
+   "goals": 0
+  },
+  {
+   "date": "2029-09-01",
+   "opponent": "アルビレックス新潟レディース",
+   "minute": 26.3,
+   "lane": "中央",
+   "what_choice": "運び",
+   "entry_edge": "手前側の線から",
+   "entrant": "Yua Sasai",
+   "supplier": null,
+   "entry_speed_ms": 7.71,
+   "entry_facing_goal_deg": 22.4,
+   "where_reception_region": "中央エリア",
+   "xg": 0.3168,
+   "shots": 1,
+   "goals": 1
+  },
+  {
+   "date": "2029-10-20",
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "minute": 17.1,
+   "lane": "ハーフスペース",
+   "what_choice": "パス",
+   "entry_edge": "手前側の線から",
+   "entrant": "Yuna Hazekawa",
+   "supplier": "Mayu Otake",
+   "entry_speed_ms": 2.57,
+   "entry_facing_goal_deg": 74.8,
+   "where_reception_region": "中央エリア",
+   "xg": 0.3097,
+   "shots": 1,
+   "goals": 0
+  },
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "minute": 81.0,
+   "lane": "中央",
+   "what_choice": "運び",
+   "entry_edge": "手前側の線から",
+   "entrant": "Yurara Hamada",
+   "supplier": null,
+   "entry_speed_ms": 6.9,
+   "entry_facing_goal_deg": 32.8,
+   "where_reception_region": "エリア外",
+   "xg": 0.3084,
+   "shots": 1,
+   "goals": 0
+  },
+  {
+   "date": "2029-08-26",
+   "opponent": "AC長野パルセイロ・レディース",
+   "minute": 66.6,
+   "lane": "ワイド",
+   "what_choice": "パス",
+   "entry_edge": "手前側の線から",
+   "entrant": "Patrícia Barreiros",
+   "supplier": "Yuna Hazekawa",
+   "entry_speed_ms": 4.18,
+   "entry_facing_goal_deg": 49.7,
+   "where_reception_region": "エリア外",
+   "xg": 0.3049,
+   "shots": 1,
+   "goals": 1
+  },
+  {
+   "date": "2029-09-22",
+   "opponent": "RB大宮アルディージャWOMEN",
+   "minute": 19.9,
+   "lane": "ワイド",
+   "what_choice": "クロス",
+   "entry_edge": "手前側の線から",
+   "entrant": "Emma Viklund",
+   "supplier": "Moe Tomoe",
+   "entry_speed_ms": 2.88,
+   "entry_facing_goal_deg": 44.3,
+   "where_reception_region": "中央エリア",
+   "xg": 0.2952,
+   "shots": 1,
+   "goals": 0
+  }
+ ],
+ "kick_in_box_detail": [
+  {
+   "date": "2029-08-26",
+   "minute": 20.4,
+   "what_choice": "パス",
+   "kick_lane": "中央",
+   "kick_lx": -2.83,
+   "kick_depth_m": 14.48,
+   "ball_entry_lx": -1.7,
+   "ball_entry_depth_m": 16.48,
+   "has_receiver": true,
+   "xg": 0
+  },
+  {
+   "date": "2029-08-26",
+   "minute": 66.6,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": 13.51,
+   "kick_depth_m": 15.88,
+   "ball_entry_lx": 12.28,
+   "ball_entry_depth_m": 16.08,
+   "has_receiver": true,
+   "xg": 0.3049
+  },
+  {
+   "date": "2029-08-26",
+   "minute": 84.2,
+   "what_choice": "クロス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": 18.59,
+   "kick_depth_m": 10.56,
+   "ball_entry_lx": 20.14,
+   "ball_entry_depth_m": 5.88,
+   "has_receiver": true,
+   "xg": 0.0862
+  },
+  {
+   "date": "2029-09-01",
+   "minute": 4.5,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": -19.49,
+   "kick_depth_m": 14.38,
+   "ball_entry_lx": -19.53,
+   "ball_entry_depth_m": 16.04,
+   "has_receiver": true,
+   "xg": 0
+  },
+  {
+   "date": "2029-09-01",
+   "minute": 34.0,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": -19.73,
+   "kick_depth_m": 3.15,
+   "ball_entry_lx": -19.01,
+   "ball_entry_depth_m": 2.74,
+   "has_receiver": true,
+   "xg": 0
+  },
+  {
+   "date": "2029-09-01",
+   "minute": 58.2,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": 18.34,
+   "kick_depth_m": 14.96,
+   "ball_entry_lx": 18.4,
+   "ball_entry_depth_m": 15.67,
+   "has_receiver": true,
+   "xg": 0
+  },
+  {
+   "date": "2029-09-16",
+   "minute": 28.6,
+   "what_choice": "クロス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": 18.45,
+   "kick_depth_m": 10.16,
+   "ball_entry_lx": 19.75,
+   "ball_entry_depth_m": 10.1,
+   "has_receiver": false,
+   "xg": 0
+  },
+  {
+   "date": "2029-09-16",
+   "minute": 75.0,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": -19.24,
+   "kick_depth_m": 16.26,
+   "ball_entry_lx": -19.27,
+   "ball_entry_depth_m": 16.0,
+   "has_receiver": false,
+   "xg": 0
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 13.5,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": -20.05,
+   "kick_depth_m": 6.24,
+   "ball_entry_lx": -17.32,
+   "ball_entry_depth_m": 6.24,
+   "has_receiver": true,
+   "xg": 0.1379
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 37.8,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": -19.16,
+   "kick_depth_m": 14.3,
+   "ball_entry_lx": -19.33,
+   "ball_entry_depth_m": 14.12,
+   "has_receiver": true,
+   "xg": 0
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 39.9,
+   "what_choice": "パス",
+   "kick_lane": "中央",
+   "kick_lx": -3.13,
+   "kick_depth_m": 13.07,
+   "ball_entry_lx": -2.16,
+   "ball_entry_depth_m": 14.94,
+   "has_receiver": true,
+   "xg": 0.1925
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 40.0,
+   "what_choice": "パス",
+   "kick_lane": "中央",
+   "kick_lx": -3.73,
+   "kick_depth_m": 15.07,
+   "ball_entry_lx": -3.73,
+   "ball_entry_depth_m": 15.07,
+   "has_receiver": false,
+   "xg": 0
+  },
+  {
+   "date": "2029-09-26",
+   "minute": 9.7,
+   "what_choice": "パス",
+   "kick_lane": "中央",
+   "kick_lx": 7.78,
+   "kick_depth_m": 15.81,
+   "ball_entry_lx": 7.81,
+   "ball_entry_depth_m": 16.06,
+   "has_receiver": true,
+   "xg": 0
+  },
+  {
+   "date": "2029-09-26",
+   "minute": 70.2,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": 13.86,
+   "kick_depth_m": 13.12,
+   "ball_entry_lx": 15.08,
+   "ball_entry_depth_m": 15.74,
+   "has_receiver": true,
+   "xg": 0.0104
+  },
+  {
+   "date": "2029-09-26",
+   "minute": 75.9,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": 19.93,
+   "kick_depth_m": 0.26,
+   "ball_entry_lx": 19.14,
+   "ball_entry_depth_m": -0.06,
+   "has_receiver": true,
+   "xg": 0.0511
+  },
+  {
+   "date": "2029-10-07",
+   "minute": 19.6,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": -18.14,
+   "kick_depth_m": 14.73,
+   "ball_entry_lx": -18.48,
+   "ball_entry_depth_m": 15.77,
+   "has_receiver": false,
+   "xg": 0
+  },
+  {
+   "date": "2029-10-07",
+   "minute": 35.9,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": -15.87,
+   "kick_depth_m": 12.53,
+   "ball_entry_lx": -18.14,
+   "ball_entry_depth_m": 11.32,
+   "has_receiver": true,
+   "xg": 0
+  },
+  {
+   "date": "2029-10-13",
+   "minute": 23.0,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": -19.47,
+   "kick_depth_m": 12.89,
+   "ball_entry_lx": -20.01,
+   "ball_entry_depth_m": 11.42,
+   "has_receiver": true,
+   "xg": 0.1787
+  },
+  {
+   "date": "2029-10-13",
+   "minute": 52.7,
+   "what_choice": "パス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": 20.15,
+   "kick_depth_m": 7.25,
+   "ball_entry_lx": 19.6,
+   "ball_entry_depth_m": 7.58,
+   "has_receiver": true,
+   "xg": 0.0253
+  },
+  {
+   "date": "2029-10-13",
+   "minute": 63.4,
+   "what_choice": "クロス",
+   "kick_lane": "ハーフスペース",
+   "kick_lx": 19.9,
+   "kick_depth_m": 0.32,
+   "ball_entry_lx": 17.98,
+   "ball_entry_depth_m": -0.86,
+   "has_receiver": false,
+   "xg": 0
+  },
+  {
+   "date": "2029-10-20",
+   "minute": 17.1,
+   "what_choice": "パス",
+   "kick_lane": "中央",
+   "kick_lx": 5.83,
+   "kick_depth_m": 15.2,
+   "ball_entry_lx": 5.78,
+   "ball_entry_depth_m": 16.08,
+   "has_receiver": true,
+   "xg": 0.3097
+  }
+ ],
+ "beyond_goalline": {
+  "n": 23,
+  "by_choice": {
+   "こぼれ・その他": 4,
+   "パス": 7,
+   "クロス": 11,
+   "運び": 1
+  },
+  "xg": 0.616,
+  "shots": 4
+ },
+ "carry_who": {
+  "Yua Sasai": {
+   "n": 13,
+   "shot_pct": 46.2,
+   "xg_total": 0.877,
+   "xg_per": 0.0675,
+   "controlled_n": 13,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0675,
+   "xg_per_uncontrolled": null,
+   "goals": 1
+  },
+  "Moe Tomoe": {
+   "n": 11,
+   "shot_pct": 45.5,
+   "xg_total": 0.533,
+   "xg_per": 0.0485,
+   "controlled_n": 11,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0485,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Yurara Hamada": {
+   "n": 9,
+   "shot_pct": 33.3,
+   "xg_total": 0.516,
+   "xg_per": 0.0573,
+   "controlled_n": 9,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0573,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Emma Viklund": {
+   "n": 8,
+   "shot_pct": 0.0,
+   "xg_total": 0,
+   "xg_per": 0.0,
+   "controlled_n": 8,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Shuka Kitahara": {
+   "n": 5,
+   "shot_pct": 20.0,
+   "xg_total": 0.106,
+   "xg_per": 0.0212,
+   "controlled_n": 5,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0212,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Mayu Otake": {
+   "n": 2,
+   "shot_pct": 100.0,
+   "xg_total": 0.291,
+   "xg_per": 0.1453,
+   "controlled_n": 2,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.1453,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Miho Kamogawa": {
+   "n": 2,
+   "shot_pct": 0.0,
+   "xg_total": 0,
+   "xg_per": 0.0,
+   "controlled_n": 2,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Yuna Hazekawa": {
+   "n": 2,
+   "shot_pct": 0.0,
+   "xg_total": 0,
+   "xg_per": 0.0,
+   "controlled_n": 2,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Namie Shimabukuro": {
+   "n": 2,
+   "shot_pct": 0.0,
+   "xg_total": 0,
+   "xg_per": 0.0,
+   "controlled_n": 2,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Nonoka Nagao": {
+   "n": 1,
+   "shot_pct": 100.0,
+   "xg_total": 0.122,
+   "xg_per": 0.1224,
+   "controlled_n": 1,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.1224,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Aki Kiryu": {
+   "n": 1,
+   "shot_pct": 0.0,
+   "xg_total": 0,
+   "xg_per": 0.0,
+   "controlled_n": 1,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Patrícia Barreiros": {
+   "n": 1,
+   "shot_pct": 0.0,
+   "xg_total": 0,
+   "xg_per": 0.0,
+   "controlled_n": 1,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  }
+ },
+ "cross_received_who": {
+  "Emma Viklund": {
+   "n": 6,
+   "shot_pct": 83.3,
+   "xg_total": 1.017,
+   "xg_per": 0.1695,
+   "controlled_n": 6,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.1695,
+   "xg_per_uncontrolled": null,
+   "goals": 2
+  },
+  "Moe Tomoe": {
+   "n": 5,
+   "shot_pct": 60.0,
+   "xg_total": 0.535,
+   "xg_per": 0.1071,
+   "controlled_n": 5,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.1071,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Mayu Otake": {
+   "n": 4,
+   "shot_pct": 75.0,
+   "xg_total": 0.336,
+   "xg_per": 0.084,
+   "controlled_n": 4,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.084,
+   "xg_per_uncontrolled": null,
+   "goals": 1
+  },
+  "Yua Sasai": {
+   "n": 2,
+   "shot_pct": 100.0,
+   "xg_total": 0.297,
+   "xg_per": 0.1485,
+   "controlled_n": 2,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.1485,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  },
+  "Yuna Hazekawa": {
+   "n": 1,
+   "shot_pct": 100.0,
+   "xg_total": 0.007,
+   "xg_per": 0.0071,
+   "controlled_n": 1,
+   "controlled_pct": 100.0,
+   "xg_per_controlled": 0.0071,
+   "xg_per_uncontrolled": null,
+   "goals": 0
+  }
+ }
+}

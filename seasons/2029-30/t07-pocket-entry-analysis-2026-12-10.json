@@ -1,0 +1,133 @@
+{
+ "definition": "ポケット = ハーフスペース（9.16<|blx|<=20.16）かつペナルティエリア内（bay>=halfL-16.5, |blx|<=20.16）。ボール位置で判定",
+ "denominator": "ノジマ保持局面のうちファイナルサード到達局面（9試合）",
+ "ft_phases": {
+  "n": 646,
+  "shot_pct": 12.8,
+  "xg_per": 0.0194,
+  "xg_total": 12.532
+ },
+ "box_phases": {
+  "n": 387,
+  "shot_pct": 21.4,
+  "xg_per": 0.0324,
+  "xg_total": 12.532
+ },
+ "pocket_phases": {
+  "n": 358,
+  "shot_pct": 20.4,
+  "xg_per": 0.0288,
+  "xg_total": 10.306
+ },
+ "box_without_pocket": {
+  "n": 29,
+  "shot_pct": 34.5,
+  "xg_per": 0.0768,
+  "xg_total": 2.226
+ },
+ "central_box_only": {
+  "n": 29,
+  "shot_pct": 34.5,
+  "xg_per": 0.0768,
+  "xg_total": 2.226
+ },
+ "no_box": {
+  "n": 259,
+  "shot_pct": 0.0,
+  "xg_per": 0.0,
+  "xg_total": 0.0
+ },
+ "pocket_share_of_ft_pct": 55.4,
+ "pocket_share_of_box_pct": 92.5,
+ "pocket_entries_total": 656,
+ "pocket_entries_per_ft_phase": 1.015,
+ "pocket_left_phases": 204,
+ "pocket_right_phases": 235,
+ "pocket_both_sides_phases": 81,
+ "first_box_via_pocket": 336,
+ "first_box_via_central": 51,
+ "pocket_dwell_s_total": 1040.0,
+ "pocket_dwell_s_per_pocket_phase": 2.91,
+ "pocket_no_beleza": {
+  "n": 276,
+  "shot_pct": 22.5,
+  "xg_per": 0.0343,
+  "xg_total": 9.476
+ },
+ "box_no_beleza_n": 296,
+ "pocket_share_of_box_no_beleza_pct": 93.2,
+ "per_match": [
+  {
+   "match": "2029-08-26 AC長野パルセイロ・レディース",
+   "ft_phases": 75,
+   "box": 44,
+   "pocket_phases": 41,
+   "pocket_entries": 70,
+   "central_box_phases": 33
+  },
+  {
+   "match": "2029-09-01 アルビレックス新潟レディース",
+   "ft_phases": 52,
+   "box": 33,
+   "pocket_phases": 30,
+   "pocket_entries": 59,
+   "central_box_phases": 24
+  },
+  {
+   "match": "2029-09-16 日テレ・東京ヴェルディベレーザ（カップ）",
+   "ft_phases": 76,
+   "box": 50,
+   "pocket_phases": 47,
+   "pocket_entries": 79,
+   "central_box_phases": 36
+  },
+  {
+   "match": "2029-09-22 RB大宮アルディージャWOMEN",
+   "ft_phases": 78,
+   "box": 45,
+   "pocket_phases": 41,
+   "pocket_entries": 72,
+   "central_box_phases": 35
+  },
+  {
+   "match": "2029-09-26 セレッソ大阪ヤンマーレディース",
+   "ft_phases": 67,
+   "box": 34,
+   "pocket_phases": 32,
+   "pocket_entries": 63,
+   "central_box_phases": 27
+  },
+  {
+   "match": "2029-10-07 ちふれASエルフェン埼玉",
+   "ft_phases": 81,
+   "box": 54,
+   "pocket_phases": 51,
+   "pocket_entries": 107,
+   "central_box_phases": 47
+  },
+  {
+   "match": "2029-10-13 ジェフユナイテッド市原・千葉レディース",
+   "ft_phases": 67,
+   "box": 40,
+   "pocket_phases": 37,
+   "pocket_entries": 71,
+   "central_box_phases": 28
+  },
+  {
+   "match": "2029-10-20 日テレ・東京ヴェルディベレーザ",
+   "ft_phases": 59,
+   "box": 41,
+   "pocket_phases": 35,
+   "pocket_entries": 57,
+   "central_box_phases": 26
+  },
+  {
+   "match": "2029-10-24 三菱重工浦和レッズレディース",
+   "ft_phases": 91,
+   "box": 46,
+   "pocket_phases": 44,
+   "pocket_entries": 78,
+   "central_box_phases": 29
+  }
+ ]
+}

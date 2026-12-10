@@ -1,0 +1,3638 @@
+{
+ "definition": "エリア到達＝局面中にボールが bay>=halfL-16.5 かつ |blx|<=20.16（ポケット集計と同一）。進入の仕方・選手は局面の最初の進入で数える",
+ "denominator": "ノジマ保持局面のうちファイナルサード到達局面（9試合）",
+ "ft_phases": 646,
+ "box_phases": 387,
+ "box_rate_pct": 59.9,
+ "reproduction": {
+  "ft_expected": 646,
+  "box_expected": 387,
+  "lanes": {
+   "ワイド": 400,
+   "中央": 96,
+   "ハーフスペース": 150
+  }
+ },
+ "by_lane": {
+  "中央": {
+   "ft_phases": 96,
+   "box_phases": 54,
+   "share_of_box_pct": 14.0,
+   "box_rate_pct": 56.2,
+   "box_rate_no_beleza_pct": 57.9,
+   "depth_only_rate_pct": 66.7,
+   "methods": {
+    "パス": {
+     "n": 34,
+     "pct": 63.0
+    },
+    "クロス": {
+     "n": 5,
+     "pct": 9.3
+    },
+    "コーナーキック": {
+     "n": 1,
+     "pct": 1.9
+    },
+    "運び・その他": {
+     "n": 11,
+     "pct": 20.4
+    },
+    "シュートの弾道": {
+     "n": 3,
+     "pct": 5.6
+    }
+   },
+   "box_regions": {
+    "左ポケット": {
+     "n": 14,
+     "pct": 25.9
+    },
+    "中央エリア": {
+     "n": 15,
+     "pct": 27.8
+    },
+    "右ポケット": {
+     "n": 25,
+     "pct": 46.3
+    }
+   },
+   "median_seconds_to_box": 3.2,
+   "within_5s_pct": 64.8,
+   "xg_per_ft": 0.034,
+   "xg_total": 3.26,
+   "shot_pct_of_ft": 13.5,
+   "shot_pct_of_box": 24.1,
+   "xg_per_box": 0.0604,
+   "entry_sides": {
+    "左": {
+     "ft": 54,
+     "box": 34
+    },
+    "右": {
+     "ft": 42,
+     "box": 20
+    }
+   },
+   "players": [
+    [
+     "受け手なし（未完了等）",
+     18
+    ],
+    [
+     "Moe Tomoe",
+     8
+    ],
+    [
+     "Emma Viklund",
+     7
+    ],
+    [
+     "Yurara Hamada",
+     5
+    ],
+    [
+     "Yua Sasai",
+     3
+    ],
+    [
+     "Namie Shimabukuro",
+     3
+    ],
+    [
+     "シュート（選手進入なし）",
+     3
+    ],
+    [
+     "Aki Kiryu",
+     3
+    ],
+    [
+     "Mayu Otake",
+     2
+    ],
+    [
+     "Yuna Hazekawa",
+     1
+    ],
+    [
+     "Shuka Kitahara",
+     1
+    ]
+   ]
+  },
+  "ハーフスペース": {
+   "ft_phases": 150,
+   "box_phases": 88,
+   "share_of_box_pct": 22.7,
+   "box_rate_pct": 58.7,
+   "box_rate_no_beleza_pct": 56.8,
+   "depth_only_rate_pct": 70.7,
+   "methods": {
+    "パス": {
+     "n": 44,
+     "pct": 50.0
+    },
+    "クロス": {
+     "n": 23,
+     "pct": 26.1
+    },
+    "コーナーキック": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "運び・その他": {
+     "n": 16,
+     "pct": 18.2
+    },
+    "シュートの弾道": {
+     "n": 5,
+     "pct": 5.7
+    }
+   },
+   "box_regions": {
+    "左ポケット": {
+     "n": 31,
+     "pct": 35.2
+    },
+    "中央エリア": {
+     "n": 16,
+     "pct": 18.2
+    },
+    "右ポケット": {
+     "n": 41,
+     "pct": 46.6
+    }
+   },
+   "median_seconds_to_box": 4.2,
+   "within_5s_pct": 55.7,
+   "xg_per_ft": 0.0219,
+   "xg_total": 3.286,
+   "shot_pct_of_ft": 12.0,
+   "shot_pct_of_box": 20.5,
+   "xg_per_box": 0.0373,
+   "entry_sides": {
+    "左": {
+     "ft": 75,
+     "box": 41
+    },
+    "右": {
+     "ft": 75,
+     "box": 47
+    }
+   },
+   "players": [
+    [
+     "受け手なし（未完了等）",
+     42
+    ],
+    [
+     "Yua Sasai",
+     9
+    ],
+    [
+     "Moe Tomoe",
+     7
+    ],
+    [
+     "Yurara Hamada",
+     6
+    ],
+    [
+     "Emma Viklund",
+     5
+    ],
+    [
+     "シュート（選手進入なし）",
+     5
+    ],
+    [
+     "Mayu Otake",
+     4
+    ],
+    [
+     "Namie Shimabukuro",
+     3
+    ],
+    [
+     "Shuka Kitahara",
+     2
+    ],
+    [
+     "Yuna Hazekawa",
+     2
+    ],
+    [
+     "Aki Kiryu",
+     2
+    ],
+    [
+     "Patrícia Barreiros",
+     1
+    ]
+   ]
+  },
+  "ワイド": {
+   "ft_phases": 400,
+   "box_phases": 245,
+   "share_of_box_pct": 63.3,
+   "box_rate_pct": 61.2,
+   "box_rate_no_beleza_pct": 58.4,
+   "depth_only_rate_pct": 78.0,
+   "methods": {
+    "パス": {
+     "n": 99,
+     "pct": 40.4
+    },
+    "クロス": {
+     "n": 90,
+     "pct": 36.7
+    },
+    "コーナーキック": {
+     "n": 5,
+     "pct": 2.0
+    },
+    "運び・その他": {
+     "n": 49,
+     "pct": 20.0
+    },
+    "シュートの弾道": {
+     "n": 2,
+     "pct": 0.8
+    }
+   },
+   "box_regions": {
+    "左ポケット": {
+     "n": 95,
+     "pct": 38.8
+    },
+    "中央エリア": {
+     "n": 20,
+     "pct": 8.2
+    },
+    "右ポケット": {
+     "n": 130,
+     "pct": 53.1
+    }
+   },
+   "median_seconds_to_box": 7.2,
+   "within_5s_pct": 31.4,
+   "xg_per_ft": 0.015,
+   "xg_total": 5.986,
+   "shot_pct_of_ft": 13.0,
+   "shot_pct_of_box": 21.2,
+   "xg_per_box": 0.0244,
+   "entry_sides": {
+    "左": {
+     "ft": 180,
+     "box": 106
+    },
+    "右": {
+     "ft": 220,
+     "box": 139
+    }
+   },
+   "players": [
+    [
+     "受け手なし（未完了等）",
+     121
+    ],
+    [
+     "Yua Sasai",
+     25
+    ],
+    [
+     "Emma Viklund",
+     21
+    ],
+    [
+     "Moe Tomoe",
+     18
+    ],
+    [
+     "Mayu Otake",
+     12
+    ],
+    [
+     "Yuna Hazekawa",
+     10
+    ],
+    [
+     "Shuka Kitahara",
+     9
+    ],
+    [
+     "Yurara Hamada",
+     7
+    ],
+    [
+     "Patrícia Barreiros",
+     5
+    ],
+    [
+     "Aki Kiryu",
+     5
+    ],
+    [
+     "Namie Shimabukuro",
+     4
+    ],
+    [
+     "未同定",
+     2
+    ],
+    [
+     "Miho Kamogawa",
+     2
+    ],
+    [
+     "シュート（選手進入なし）",
+     2
+    ],
+    [
+     "Nonoka Nagao",
+     1
+    ],
+    [
+     "Momo Nakao",
+     1
+    ]
+   ]
+  }
+ },
+ "by_lane5": {
+  "左ワイド": {
+   "ft_phases": 180,
+   "box_phases": 106,
+   "share_of_box_pct": 27.4,
+   "box_rate_pct": 58.9,
+   "box_rate_no_beleza_pct": 56.8,
+   "depth_only_rate_pct": 75.6,
+   "methods": {
+    "パス": {
+     "n": 48,
+     "pct": 45.3
+    },
+    "クロス": {
+     "n": 35,
+     "pct": 33.0
+    },
+    "コーナーキック": {
+     "n": 2,
+     "pct": 1.9
+    },
+    "運び・その他": {
+     "n": 21,
+     "pct": 19.8
+    },
+    "シュートの弾道": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "box_regions": {
+    "左ポケット": {
+     "n": 87,
+     "pct": 82.1
+    },
+    "中央エリア": {
+     "n": 6,
+     "pct": 5.7
+    },
+    "右ポケット": {
+     "n": 13,
+     "pct": 12.3
+    }
+   },
+   "median_seconds_to_box": 8.0,
+   "within_5s_pct": 25.5,
+   "xg_per_ft": 0.0157,
+   "xg_total": 2.824,
+   "shot_pct_of_ft": 13.3,
+   "shot_pct_of_box": 22.6,
+   "xg_per_box": 0.0266,
+   "entry_sides": {
+    "左": {
+     "ft": 180,
+     "box": 106
+    },
+    "右": {
+     "ft": 0,
+     "box": 0
+    }
+   },
+   "players": [
+    [
+     "受け手なし（未完了等）",
+     50
+    ],
+    [
+     "Emma Viklund",
+     11
+    ],
+    [
+     "Moe Tomoe",
+     10
+    ],
+    [
+     "Shuka Kitahara",
+     7
+    ],
+    [
+     "Yuna Hazekawa",
+     7
+    ],
+    [
+     "Mayu Otake",
+     5
+    ],
+    [
+     "Yua Sasai",
+     4
+    ],
+    [
+     "Aki Kiryu",
+     4
+    ],
+    [
+     "Namie Shimabukuro",
+     2
+    ],
+    [
+     "Miho Kamogawa",
+     2
+    ],
+    [
+     "Patrícia Barreiros",
+     1
+    ],
+    [
+     "未同定",
+     1
+    ],
+    [
+     "Nonoka Nagao",
+     1
+    ],
+    [
+     "Yurara Hamada",
+     1
+    ]
+   ]
+  },
+  "左ハーフスペース": {
+   "ft_phases": 75,
+   "box_phases": 41,
+   "share_of_box_pct": 10.6,
+   "box_rate_pct": 54.7,
+   "box_rate_no_beleza_pct": 52.5,
+   "depth_only_rate_pct": 62.7,
+   "methods": {
+    "パス": {
+     "n": 19,
+     "pct": 46.3
+    },
+    "クロス": {
+     "n": 13,
+     "pct": 31.7
+    },
+    "コーナーキック": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "運び・その他": {
+     "n": 7,
+     "pct": 17.1
+    },
+    "シュートの弾道": {
+     "n": 2,
+     "pct": 4.9
+    }
+   },
+   "box_regions": {
+    "左ポケット": {
+     "n": 29,
+     "pct": 70.7
+    },
+    "中央エリア": {
+     "n": 6,
+     "pct": 14.6
+    },
+    "右ポケット": {
+     "n": 6,
+     "pct": 14.6
+    }
+   },
+   "median_seconds_to_box": 4.8,
+   "within_5s_pct": 53.7,
+   "xg_per_ft": 0.0142,
+   "xg_total": 1.067,
+   "shot_pct_of_ft": 9.3,
+   "shot_pct_of_box": 17.1,
+   "xg_per_box": 0.026,
+   "entry_sides": {
+    "左": {
+     "ft": 75,
+     "box": 41
+    },
+    "右": {
+     "ft": 0,
+     "box": 0
+    }
+   },
+   "players": [
+    [
+     "受け手なし（未完了等）",
+     22
+    ],
+    [
+     "Yurara Hamada",
+     6
+    ],
+    [
+     "Yua Sasai",
+     3
+    ],
+    [
+     "Shuka Kitahara",
+     2
+    ],
+    [
+     "シュート（選手進入なし）",
+     2
+    ],
+    [
+     "Emma Viklund",
+     2
+    ],
+    [
+     "Patrícia Barreiros",
+     1
+    ],
+    [
+     "Moe Tomoe",
+     1
+    ],
+    [
+     "Mayu Otake",
+     1
+    ],
+    [
+     "Yuna Hazekawa",
+     1
+    ]
+   ]
+  },
+  "中央": {
+   "ft_phases": 96,
+   "box_phases": 54,
+   "share_of_box_pct": 14.0,
+   "box_rate_pct": 56.2,
+   "box_rate_no_beleza_pct": 57.9,
+   "depth_only_rate_pct": 66.7,
+   "methods": {
+    "パス": {
+     "n": 34,
+     "pct": 63.0
+    },
+    "クロス": {
+     "n": 5,
+     "pct": 9.3
+    },
+    "コーナーキック": {
+     "n": 1,
+     "pct": 1.9
+    },
+    "運び・その他": {
+     "n": 11,
+     "pct": 20.4
+    },
+    "シュートの弾道": {
+     "n": 3,
+     "pct": 5.6
+    }
+   },
+   "box_regions": {
+    "左ポケット": {
+     "n": 14,
+     "pct": 25.9
+    },
+    "中央エリア": {
+     "n": 15,
+     "pct": 27.8
+    },
+    "右ポケット": {
+     "n": 25,
+     "pct": 46.3
+    }
+   },
+   "median_seconds_to_box": 3.2,
+   "within_5s_pct": 64.8,
+   "xg_per_ft": 0.034,
+   "xg_total": 3.26,
+   "shot_pct_of_ft": 13.5,
+   "shot_pct_of_box": 24.1,
+   "xg_per_box": 0.0604,
+   "entry_sides": {
+    "左": {
+     "ft": 54,
+     "box": 34
+    },
+    "右": {
+     "ft": 42,
+     "box": 20
+    }
+   },
+   "players": [
+    [
+     "受け手なし（未完了等）",
+     18
+    ],
+    [
+     "Moe Tomoe",
+     8
+    ],
+    [
+     "Emma Viklund",
+     7
+    ],
+    [
+     "Yurara Hamada",
+     5
+    ],
+    [
+     "Yua Sasai",
+     3
+    ],
+    [
+     "Namie Shimabukuro",
+     3
+    ],
+    [
+     "シュート（選手進入なし）",
+     3
+    ],
+    [
+     "Aki Kiryu",
+     3
+    ],
+    [
+     "Mayu Otake",
+     2
+    ],
+    [
+     "Yuna Hazekawa",
+     1
+    ],
+    [
+     "Shuka Kitahara",
+     1
+    ]
+   ]
+  },
+  "右ハーフスペース": {
+   "ft_phases": 75,
+   "box_phases": 47,
+   "share_of_box_pct": 12.1,
+   "box_rate_pct": 62.7,
+   "box_rate_no_beleza_pct": 61.4,
+   "depth_only_rate_pct": 78.7,
+   "methods": {
+    "パス": {
+     "n": 25,
+     "pct": 53.2
+    },
+    "クロス": {
+     "n": 10,
+     "pct": 21.3
+    },
+    "コーナーキック": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "運び・その他": {
+     "n": 9,
+     "pct": 19.1
+    },
+    "シュートの弾道": {
+     "n": 3,
+     "pct": 6.4
+    }
+   },
+   "box_regions": {
+    "左ポケット": {
+     "n": 2,
+     "pct": 4.3
+    },
+    "中央エリア": {
+     "n": 10,
+     "pct": 21.3
+    },
+    "右ポケット": {
+     "n": 35,
+     "pct": 74.5
+    }
+   },
+   "median_seconds_to_box": 3.5,
+   "within_5s_pct": 57.4,
+   "xg_per_ft": 0.0296,
+   "xg_total": 2.219,
+   "shot_pct_of_ft": 14.7,
+   "shot_pct_of_box": 23.4,
+   "xg_per_box": 0.0472,
+   "entry_sides": {
+    "左": {
+     "ft": 0,
+     "box": 0
+    },
+    "右": {
+     "ft": 75,
+     "box": 47
+    }
+   },
+   "players": [
+    [
+     "受け手なし（未完了等）",
+     20
+    ],
+    [
+     "Moe Tomoe",
+     6
+    ],
+    [
+     "Yua Sasai",
+     6
+    ],
+    [
+     "Mayu Otake",
+     3
+    ],
+    [
+     "Emma Viklund",
+     3
+    ],
+    [
+     "シュート（選手進入なし）",
+     3
+    ],
+    [
+     "Namie Shimabukuro",
+     3
+    ],
+    [
+     "Aki Kiryu",
+     2
+    ],
+    [
+     "Yuna Hazekawa",
+     1
+    ]
+   ]
+  },
+  "右ワイド": {
+   "ft_phases": 220,
+   "box_phases": 139,
+   "share_of_box_pct": 35.9,
+   "box_rate_pct": 63.2,
+   "box_rate_no_beleza_pct": 59.8,
+   "depth_only_rate_pct": 80.0,
+   "methods": {
+    "パス": {
+     "n": 51,
+     "pct": 36.7
+    },
+    "クロス": {
+     "n": 55,
+     "pct": 39.6
+    },
+    "コーナーキック": {
+     "n": 3,
+     "pct": 2.2
+    },
+    "運び・その他": {
+     "n": 28,
+     "pct": 20.1
+    },
+    "シュートの弾道": {
+     "n": 2,
+     "pct": 1.4
+    }
+   },
+   "box_regions": {
+    "左ポケット": {
+     "n": 8,
+     "pct": 5.8
+    },
+    "中央エリア": {
+     "n": 14,
+     "pct": 10.1
+    },
+    "右ポケット": {
+     "n": 117,
+     "pct": 84.2
+    }
+   },
+   "median_seconds_to_box": 6.2,
+   "within_5s_pct": 36.0,
+   "xg_per_ft": 0.0144,
+   "xg_total": 3.162,
+   "shot_pct_of_ft": 12.7,
+   "shot_pct_of_box": 20.1,
+   "xg_per_box": 0.0227,
+   "entry_sides": {
+    "左": {
+     "ft": 0,
+     "box": 0
+    },
+    "右": {
+     "ft": 220,
+     "box": 139
+    }
+   },
+   "players": [
+    [
+     "受け手なし（未完了等）",
+     71
+    ],
+    [
+     "Yua Sasai",
+     21
+    ],
+    [
+     "Emma Viklund",
+     10
+    ],
+    [
+     "Moe Tomoe",
+     8
+    ],
+    [
+     "Mayu Otake",
+     7
+    ],
+    [
+     "Yurara Hamada",
+     6
+    ],
+    [
+     "Patrícia Barreiros",
+     4
+    ],
+    [
+     "Yuna Hazekawa",
+     3
+    ],
+    [
+     "Shuka Kitahara",
+     2
+    ],
+    [
+     "Namie Shimabukuro",
+     2
+    ],
+    [
+     "シュート（選手進入なし）",
+     2
+    ],
+    [
+     "未同定",
+     1
+    ],
+    [
+     "Aki Kiryu",
+     1
+    ],
+    [
+     "Momo Nakao",
+     1
+    ]
+   ]
+  }
+ },
+ "xg_per_ft_by_lane": {
+  "中央": 0.034,
+  "ハーフスペース": 0.0219,
+  "ワイド": 0.015
+ },
+ "xg_total_by_lane": {
+  "中央": 3.26,
+  "ハーフスペース": 3.286,
+  "ワイド": 5.986
+ },
+ "methods_all": {
+  "パス": {
+   "n": 177,
+   "pct": 45.7
+  },
+  "クロス": {
+   "n": 118,
+   "pct": 30.5
+  },
+  "コーナーキック": {
+   "n": 6,
+   "pct": 1.6
+  },
+  "運び・その他": {
+   "n": 76,
+   "pct": 19.6
+  },
+  "シュートの弾道": {
+   "n": 10,
+   "pct": 2.6
+  }
+ },
+ "players": [
+  {
+   "player": "受け手なし（未完了等）",
+   "n": 181,
+   "share_pct": 46.8,
+   "by_lane": {
+    "中央": 18,
+    "ハーフスペース": 42,
+    "ワイド": 121
+   },
+   "by_method": {
+    "パス": 76,
+    "クロス": 99,
+    "コーナーキック": 6
+   },
+   "by_region": {
+    "左ポケット": 64,
+    "中央エリア": 21,
+    "右ポケット": 96
+   }
+  },
+  {
+   "player": "Yua Sasai",
+   "n": 37,
+   "share_pct": 9.6,
+   "by_lane": {
+    "中央": 3,
+    "ハーフスペース": 9,
+    "ワイド": 25
+   },
+   "by_method": {
+    "パス": 18,
+    "クロス": 3,
+    "運び・その他": 16
+   },
+   "by_region": {
+    "左ポケット": 5,
+    "中央エリア": 2,
+    "右ポケット": 30
+   }
+  },
+  {
+   "player": "Moe Tomoe",
+   "n": 33,
+   "share_pct": 8.5,
+   "by_lane": {
+    "中央": 8,
+    "ハーフスペース": 7,
+    "ワイド": 18
+   },
+   "by_method": {
+    "パス": 15,
+    "クロス": 5,
+    "運び・その他": 13
+   },
+   "by_region": {
+    "左ポケット": 5,
+    "中央エリア": 2,
+    "右ポケット": 26
+   }
+  },
+  {
+   "player": "Emma Viklund",
+   "n": 33,
+   "share_pct": 8.5,
+   "by_lane": {
+    "中央": 7,
+    "ハーフスペース": 5,
+    "ワイド": 21
+   },
+   "by_method": {
+    "パス": 18,
+    "クロス": 6,
+    "運び・その他": 9
+   },
+   "by_region": {
+    "左ポケット": 20,
+    "中央エリア": 7,
+    "右ポケット": 6
+   }
+  },
+  {
+   "player": "Mayu Otake",
+   "n": 18,
+   "share_pct": 4.7,
+   "by_lane": {
+    "中央": 2,
+    "ハーフスペース": 4,
+    "ワイド": 12
+   },
+   "by_method": {
+    "パス": 5,
+    "クロス": 4,
+    "運び・その他": 9
+   },
+   "by_region": {
+    "左ポケット": 6,
+    "中央エリア": 4,
+    "右ポケット": 8
+   }
+  },
+  {
+   "player": "Yurara Hamada",
+   "n": 18,
+   "share_pct": 4.7,
+   "by_lane": {
+    "中央": 5,
+    "ハーフスペース": 6,
+    "ワイド": 7
+   },
+   "by_method": {
+    "パス": 8,
+    "運び・その他": 10
+   },
+   "by_region": {
+    "左ポケット": 12,
+    "中央エリア": 0,
+    "右ポケット": 6
+   }
+  },
+  {
+   "player": "Yuna Hazekawa",
+   "n": 13,
+   "share_pct": 3.4,
+   "by_lane": {
+    "中央": 1,
+    "ハーフスペース": 2,
+    "ワイド": 10
+   },
+   "by_method": {
+    "パス": 10,
+    "クロス": 1,
+    "運び・その他": 2
+   },
+   "by_region": {
+    "左ポケット": 7,
+    "中央エリア": 5,
+    "右ポケット": 1
+   }
+  },
+  {
+   "player": "Shuka Kitahara",
+   "n": 12,
+   "share_pct": 3.1,
+   "by_lane": {
+    "中央": 1,
+    "ハーフスペース": 2,
+    "ワイド": 9
+   },
+   "by_method": {
+    "パス": 5,
+    "運び・その他": 7
+   },
+   "by_region": {
+    "左ポケット": 11,
+    "中央エリア": 0,
+    "右ポケット": 1
+   }
+  },
+  {
+   "player": "Namie Shimabukuro",
+   "n": 10,
+   "share_pct": 2.6,
+   "by_lane": {
+    "中央": 3,
+    "ハーフスペース": 3,
+    "ワイド": 4
+   },
+   "by_method": {
+    "パス": 7,
+    "運び・その他": 3
+   },
+   "by_region": {
+    "左ポケット": 2,
+    "中央エリア": 1,
+    "右ポケット": 7
+   }
+  },
+  {
+   "player": "シュート（選手進入なし）",
+   "n": 10,
+   "share_pct": 2.6,
+   "by_lane": {
+    "中央": 3,
+    "ハーフスペース": 5,
+    "ワイド": 2
+   },
+   "by_method": {
+    "シュートの弾道": 10
+   },
+   "by_region": {
+    "左ポケット": 1,
+    "中央エリア": 8,
+    "右ポケット": 1
+   }
+  },
+  {
+   "player": "Aki Kiryu",
+   "n": 10,
+   "share_pct": 2.6,
+   "by_lane": {
+    "中央": 3,
+    "ハーフスペース": 2,
+    "ワイド": 5
+   },
+   "by_method": {
+    "パス": 8,
+    "運び・その他": 2
+   },
+   "by_region": {
+    "左ポケット": 0,
+    "中央エリア": 0,
+    "右ポケット": 10
+   }
+  },
+  {
+   "player": "Patrícia Barreiros",
+   "n": 6,
+   "share_pct": 1.6,
+   "by_lane": {
+    "中央": 0,
+    "ハーフスペース": 1,
+    "ワイド": 5
+   },
+   "by_method": {
+    "パス": 4,
+    "運び・その他": 2
+   },
+   "by_region": {
+    "左ポケット": 2,
+    "中央エリア": 0,
+    "右ポケット": 4
+   }
+  },
+  {
+   "player": "未同定",
+   "n": 2,
+   "share_pct": 0.5,
+   "by_lane": {
+    "中央": 0,
+    "ハーフスペース": 0,
+    "ワイド": 2
+   },
+   "by_method": {
+    "パス": 2
+   },
+   "by_region": {
+    "左ポケット": 1,
+    "中央エリア": 1,
+    "右ポケット": 0
+   }
+  },
+  {
+   "player": "Miho Kamogawa",
+   "n": 2,
+   "share_pct": 0.5,
+   "by_lane": {
+    "中央": 0,
+    "ハーフスペース": 0,
+    "ワイド": 2
+   },
+   "by_method": {
+    "運び・その他": 2
+   },
+   "by_region": {
+    "左ポケット": 2,
+    "中央エリア": 0,
+    "右ポケット": 0
+   }
+  },
+  {
+   "player": "Nonoka Nagao",
+   "n": 1,
+   "share_pct": 0.3,
+   "by_lane": {
+    "中央": 0,
+    "ハーフスペース": 0,
+    "ワイド": 1
+   },
+   "by_method": {
+    "運び・その他": 1
+   },
+   "by_region": {
+    "左ポケット": 1,
+    "中央エリア": 0,
+    "右ポケット": 0
+   }
+  },
+  {
+   "player": "Momo Nakao",
+   "n": 1,
+   "share_pct": 0.3,
+   "by_lane": {
+    "中央": 0,
+    "ハーフスペース": 0,
+    "ワイド": 1
+   },
+   "by_method": {
+    "パス": 1
+   },
+   "by_region": {
+    "左ポケット": 1,
+    "中央エリア": 0,
+    "右ポケット": 0
+   }
+  }
+ ],
+ "suppliers": [
+  [
+   "Moe Tomoe",
+   72
+  ],
+  [
+   "Yua Sasai",
+   38
+  ],
+  [
+   "Emma Viklund",
+   37
+  ],
+  [
+   "Shuka Kitahara",
+   37
+  ],
+  [
+   "Yurara Hamada",
+   32
+  ],
+  [
+   "Yuna Hazekawa",
+   29
+  ],
+  [
+   "Namie Shimabukuro",
+   17
+  ],
+  [
+   "Mayu Otake",
+   14
+  ],
+  [
+   "Patrícia Barreiros",
+   10
+  ],
+  [
+   "Miho Kamogawa",
+   9
+  ],
+  [
+   "Aki Kiryu",
+   7
+  ],
+  [
+   "Nonoka Nagao",
+   5
+  ],
+  [
+   "Momo Nakao",
+   3
+  ],
+  [
+   "未同定",
+   1
+  ]
+ ],
+ "carry_carrier_dist_m": {
+  "n": 76,
+  "median": 0.9,
+  "over_3m": 16
+ },
+ "entry_points": [
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 16.42,
+   "depth_from_goalline": 15.64
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.63,
+   "depth_from_goalline": 15.2
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -19.75,
+   "depth_from_goalline": 1.77
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -15.89,
+   "depth_from_goalline": 15.38
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 5.74,
+   "depth_from_goalline": 13.34
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 9.99,
+   "depth_from_goalline": 15.28
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -15.99,
+   "depth_from_goalline": 15.75
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.08,
+   "depth_from_goalline": 14.3
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": 19.77,
+   "depth_from_goalline": 4.87
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -1.7,
+   "depth_from_goalline": 16.48
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 12.77,
+   "depth_from_goalline": 15.99
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.32,
+   "depth_from_goalline": 7.39
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.29,
+   "depth_from_goalline": 2.26
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.97,
+   "depth_from_goalline": 15.5
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.44,
+   "depth_from_goalline": 3.21
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -15.0,
+   "depth_from_goalline": 16.17
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": -16.84,
+   "depth_from_goalline": 15.88
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 17.2,
+   "depth_from_goalline": 9.21
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.38,
+   "depth_from_goalline": 5.86
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -15.51,
+   "depth_from_goalline": 0.21
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -18.62,
+   "depth_from_goalline": -2.78
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.56,
+   "depth_from_goalline": 12.87
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -17.83,
+   "depth_from_goalline": 15.0
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 19.17,
+   "depth_from_goalline": 16.28
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -17.13,
+   "depth_from_goalline": 14.56
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -18.65,
+   "depth_from_goalline": 16.42
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.77,
+   "depth_from_goalline": 14.66
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": 12.39,
+   "depth_from_goalline": 16.05
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 18.59,
+   "depth_from_goalline": 15.55
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.52,
+   "depth_from_goalline": 4.62
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 12.28,
+   "depth_from_goalline": 16.08
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 14.47,
+   "depth_from_goalline": 16.11
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -18.68,
+   "depth_from_goalline": 5.78
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -1.62,
+   "depth_from_goalline": 13.56
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -18.45,
+   "depth_from_goalline": 11.9
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 0.28,
+   "depth_from_goalline": 15.32
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 20.14,
+   "depth_from_goalline": 5.88
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 12.26,
+   "depth_from_goalline": 14.55
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 18.74,
+   "depth_from_goalline": 10.39
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -0.91,
+   "depth_from_goalline": 15.89
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 8.72,
+   "depth_from_goalline": 15.93
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.93,
+   "depth_from_goalline": 4.6
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.39,
+   "depth_from_goalline": 14.9
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -15.9,
+   "depth_from_goalline": 2.74
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 18.09,
+   "depth_from_goalline": 15.61
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -19.53,
+   "depth_from_goalline": 16.04
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -18.5,
+   "depth_from_goalline": 5.97
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 20.03,
+   "depth_from_goalline": 2.87
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.84,
+   "depth_from_goalline": 3.61
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 19.74,
+   "depth_from_goalline": 14.83
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -15.58,
+   "depth_from_goalline": 4.08
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.97,
+   "depth_from_goalline": 4.08
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 17.81,
+   "depth_from_goalline": 2.68
+  },
+  {
+   "lane": "中央",
+   "method": "シュートの弾道",
+   "blx": 3.41,
+   "depth_from_goalline": 15.07
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 9.82,
+   "depth_from_goalline": 14.8
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.01,
+   "depth_from_goalline": 2.74
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 15.22,
+   "depth_from_goalline": 13.75
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": -0.43,
+   "depth_from_goalline": 9.23
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.01,
+   "depth_from_goalline": -1.18
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": 16.63,
+   "depth_from_goalline": -0.21
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -20.03,
+   "depth_from_goalline": 11.27
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 17.8,
+   "depth_from_goalline": 14.2
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "シュートの弾道",
+   "blx": -7.94,
+   "depth_from_goalline": 15.29
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -17.35,
+   "depth_from_goalline": 16.42
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -17.96,
+   "depth_from_goalline": 4.39
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 18.4,
+   "depth_from_goalline": 15.67
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -14.8,
+   "depth_from_goalline": 16.03
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.4,
+   "depth_from_goalline": 2.14
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 14.0,
+   "depth_from_goalline": 2.74
+  },
+  {
+   "lane": "ワイド",
+   "method": "コーナーキック",
+   "blx": -17.95,
+   "depth_from_goalline": 2.32
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 16.78,
+   "depth_from_goalline": 6.26
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.9,
+   "depth_from_goalline": 1.55
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -18.07,
+   "depth_from_goalline": 3.44
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -18.42,
+   "depth_from_goalline": 4.47
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 14.56,
+   "depth_from_goalline": 14.71
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 16.79,
+   "depth_from_goalline": 16.35
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -17.06,
+   "depth_from_goalline": 10.91
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -2.8,
+   "depth_from_goalline": 16.49
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.72,
+   "depth_from_goalline": 9.04
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -17.13,
+   "depth_from_goalline": 15.66
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 18.83,
+   "depth_from_goalline": 16.33
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -17.3,
+   "depth_from_goalline": 4.95
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 8.81,
+   "depth_from_goalline": 14.27
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.27,
+   "depth_from_goalline": -0.44
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -20.01,
+   "depth_from_goalline": 15.98
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -11.27,
+   "depth_from_goalline": 14.56
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": 18.88,
+   "depth_from_goalline": 0.81
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": 18.76,
+   "depth_from_goalline": 4.74
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 19.15,
+   "depth_from_goalline": 7.72
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 16.62,
+   "depth_from_goalline": 0.1
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 18.33,
+   "depth_from_goalline": 8.13
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -13.3,
+   "depth_from_goalline": 15.94
+  },
+  {
+   "lane": "中央",
+   "method": "クロス",
+   "blx": 19.75,
+   "depth_from_goalline": 10.1
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.85,
+   "depth_from_goalline": 4.14
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 1.76,
+   "depth_from_goalline": 14.27
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -17.8,
+   "depth_from_goalline": 14.37
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -11.46,
+   "depth_from_goalline": 13.7
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.18,
+   "depth_from_goalline": 7.73
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 14.55,
+   "depth_from_goalline": 15.63
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 17.19,
+   "depth_from_goalline": 11.89
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -18.59,
+   "depth_from_goalline": 1.81
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -15.81,
+   "depth_from_goalline": 15.31
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.0,
+   "depth_from_goalline": 12.28
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.71,
+   "depth_from_goalline": 3.79
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 16.6,
+   "depth_from_goalline": 16.12
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -17.84,
+   "depth_from_goalline": 16.47
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.87,
+   "depth_from_goalline": 6.1
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 6.25,
+   "depth_from_goalline": 10.92
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 13.27,
+   "depth_from_goalline": 15.72
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -20.08,
+   "depth_from_goalline": 14.19
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -12.94,
+   "depth_from_goalline": 15.9
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -6.53,
+   "depth_from_goalline": 16.34
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -15.75,
+   "depth_from_goalline": 11.02
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -19.4,
+   "depth_from_goalline": 15.65
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.74,
+   "depth_from_goalline": 6.79
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -15.99,
+   "depth_from_goalline": -0.2
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.07,
+   "depth_from_goalline": 2.61
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -19.27,
+   "depth_from_goalline": 16.0
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 17.19,
+   "depth_from_goalline": 0.52
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 20.13,
+   "depth_from_goalline": 8.89
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": -20.04,
+   "depth_from_goalline": 14.17
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.94,
+   "depth_from_goalline": 6.22
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.27,
+   "depth_from_goalline": 13.79
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -17.63,
+   "depth_from_goalline": 14.51
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -18.1,
+   "depth_from_goalline": 15.93
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -12.68,
+   "depth_from_goalline": 16.46
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 17.98,
+   "depth_from_goalline": 13.61
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.83,
+   "depth_from_goalline": 2.43
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 19.47,
+   "depth_from_goalline": 4.0
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.8,
+   "depth_from_goalline": 13.02
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 20.13,
+   "depth_from_goalline": 1.96
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -17.32,
+   "depth_from_goalline": 6.24
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 15.96,
+   "depth_from_goalline": -1.04
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -1.81,
+   "depth_from_goalline": 14.1
+  },
+  {
+   "lane": "ワイド",
+   "method": "コーナーキック",
+   "blx": 18.29,
+   "depth_from_goalline": 1.52
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 1.56,
+   "depth_from_goalline": 14.45
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -18.99,
+   "depth_from_goalline": 5.69
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.37,
+   "depth_from_goalline": 0.52
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -14.41,
+   "depth_from_goalline": 14.51
+  },
+  {
+   "lane": "ワイド",
+   "method": "コーナーキック",
+   "blx": -20.15,
+   "depth_from_goalline": 1.65
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -18.67,
+   "depth_from_goalline": 16.0
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 20.04,
+   "depth_from_goalline": 8.14
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -19.33,
+   "depth_from_goalline": 14.12
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -2.16,
+   "depth_from_goalline": 14.94
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -3.73,
+   "depth_from_goalline": 15.07
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": 19.21,
+   "depth_from_goalline": 1.31
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 17.48,
+   "depth_from_goalline": 4.36
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -17.02,
+   "depth_from_goalline": 8.17
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 20.07,
+   "depth_from_goalline": 1.0
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": 18.68,
+   "depth_from_goalline": 0.98
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -18.09,
+   "depth_from_goalline": 16.33
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.24,
+   "depth_from_goalline": 5.23
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -15.97,
+   "depth_from_goalline": 14.34
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -16.2,
+   "depth_from_goalline": 16.28
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 17.19,
+   "depth_from_goalline": 9.93
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -15.54,
+   "depth_from_goalline": 12.34
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -14.74,
+   "depth_from_goalline": 1.67
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -18.45,
+   "depth_from_goalline": -2.22
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.0,
+   "depth_from_goalline": 11.46
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.58,
+   "depth_from_goalline": 6.59
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 15.5,
+   "depth_from_goalline": 14.93
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 12.69,
+   "depth_from_goalline": 15.34
+  },
+  {
+   "lane": "中央",
+   "method": "シュートの弾道",
+   "blx": 3.73,
+   "depth_from_goalline": 13.71
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "シュートの弾道",
+   "blx": 2.72,
+   "depth_from_goalline": 15.41
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -15.83,
+   "depth_from_goalline": 16.07
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.39,
+   "depth_from_goalline": 6.98
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -12.22,
+   "depth_from_goalline": 13.15
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": 15.66,
+   "depth_from_goalline": -0.09
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.15,
+   "depth_from_goalline": 8.04
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 2.76,
+   "depth_from_goalline": 16.14
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.08,
+   "depth_from_goalline": 9.55
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 20.15,
+   "depth_from_goalline": -2.66
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": 20.07,
+   "depth_from_goalline": 13.0
+  },
+  {
+   "lane": "中央",
+   "method": "クロス",
+   "blx": -16.41,
+   "depth_from_goalline": 10.42
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 9.86,
+   "depth_from_goalline": 14.82
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.82,
+   "depth_from_goalline": 9.24
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 7.81,
+   "depth_from_goalline": 16.06
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 12.92,
+   "depth_from_goalline": 15.46
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 8.59,
+   "depth_from_goalline": 15.12
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 18.96,
+   "depth_from_goalline": 15.33
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -18.03,
+   "depth_from_goalline": 13.86
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 6.1,
+   "depth_from_goalline": 15.1
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.68,
+   "depth_from_goalline": 2.02
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -9.83,
+   "depth_from_goalline": 16.48
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 12.94,
+   "depth_from_goalline": 14.99
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.06,
+   "depth_from_goalline": 4.79
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 20.01,
+   "depth_from_goalline": 4.7
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -18.82,
+   "depth_from_goalline": 4.73
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -9.06,
+   "depth_from_goalline": 16.13
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 11.26,
+   "depth_from_goalline": 13.54
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -20.04,
+   "depth_from_goalline": 2.61
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 9.06,
+   "depth_from_goalline": 16.06
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 18.74,
+   "depth_from_goalline": 13.19
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -18.82,
+   "depth_from_goalline": 2.12
+  },
+  {
+   "lane": "中央",
+   "method": "クロス",
+   "blx": -16.97,
+   "depth_from_goalline": 8.32
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 15.08,
+   "depth_from_goalline": 15.74
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.06,
+   "depth_from_goalline": 5.97
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 19.14,
+   "depth_from_goalline": -0.06
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.24,
+   "depth_from_goalline": 13.08
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -13.68,
+   "depth_from_goalline": 15.4
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -19.65,
+   "depth_from_goalline": 16.17
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -19.73,
+   "depth_from_goalline": 8.66
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.06,
+   "depth_from_goalline": 16.32
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 12.62,
+   "depth_from_goalline": 16.39
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -17.31,
+   "depth_from_goalline": -0.17
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.62,
+   "depth_from_goalline": 9.11
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": 17.09,
+   "depth_from_goalline": -0.24
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 20.16,
+   "depth_from_goalline": 4.81
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -17.99,
+   "depth_from_goalline": 9.84
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": 8.84,
+   "depth_from_goalline": 12.94
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.17,
+   "depth_from_goalline": 13.48
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": 19.64,
+   "depth_from_goalline": 1.41
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -16.44,
+   "depth_from_goalline": 12.81
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": 2.99,
+   "depth_from_goalline": 15.45
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -18.48,
+   "depth_from_goalline": 15.77
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 20.13,
+   "depth_from_goalline": 15.96
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.09,
+   "depth_from_goalline": 15.63
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -19.41,
+   "depth_from_goalline": -1.02
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.94,
+   "depth_from_goalline": 8.19
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.26,
+   "depth_from_goalline": 1.94
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 10.15,
+   "depth_from_goalline": 15.36
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.89,
+   "depth_from_goalline": 2.61
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -18.14,
+   "depth_from_goalline": 11.32
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 6.05,
+   "depth_from_goalline": 15.7
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 5.56,
+   "depth_from_goalline": 16.19
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "シュートの弾道",
+   "blx": 11.04,
+   "depth_from_goalline": 15.87
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.71,
+   "depth_from_goalline": 3.59
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -4.32,
+   "depth_from_goalline": 16.5
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.72,
+   "depth_from_goalline": 16.05
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.05,
+   "depth_from_goalline": -0.86
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 18.39,
+   "depth_from_goalline": 3.42
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 8.18,
+   "depth_from_goalline": 15.58
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 19.07,
+   "depth_from_goalline": 10.9
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 16.34,
+   "depth_from_goalline": 2.83
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -13.7,
+   "depth_from_goalline": 16.09
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 1.21,
+   "depth_from_goalline": 14.91
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": -19.63,
+   "depth_from_goalline": 2.38
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -14.86,
+   "depth_from_goalline": 5.12
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -17.42,
+   "depth_from_goalline": 6.2
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.89,
+   "depth_from_goalline": 4.67
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 15.27,
+   "depth_from_goalline": 2.49
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": -16.63,
+   "depth_from_goalline": 15.65
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 16.79,
+   "depth_from_goalline": 4.95
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.88,
+   "depth_from_goalline": 2.8
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 18.84,
+   "depth_from_goalline": 2.07
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": 15.66,
+   "depth_from_goalline": -2.78
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.89,
+   "depth_from_goalline": 0.21
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.63,
+   "depth_from_goalline": 9.58
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 15.26,
+   "depth_from_goalline": 1.18
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -19.99,
+   "depth_from_goalline": 15.8
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -17.98,
+   "depth_from_goalline": 3.52
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -11.18,
+   "depth_from_goalline": 15.05
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.43,
+   "depth_from_goalline": 8.53
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 19.04,
+   "depth_from_goalline": 5.64
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": -17.82,
+   "depth_from_goalline": 15.64
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -15.26,
+   "depth_from_goalline": 13.55
+  },
+  {
+   "lane": "ワイド",
+   "method": "コーナーキック",
+   "blx": 17.87,
+   "depth_from_goalline": 1.41
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -20.16,
+   "depth_from_goalline": 14.16
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -10.95,
+   "depth_from_goalline": 16.07
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.99,
+   "depth_from_goalline": 2.33
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.62,
+   "depth_from_goalline": 15.16
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.1,
+   "depth_from_goalline": 6.66
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -15.5,
+   "depth_from_goalline": 16.18
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -9.19,
+   "depth_from_goalline": 15.13
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -18.19,
+   "depth_from_goalline": 1.22
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -15.96,
+   "depth_from_goalline": 11.44
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.22,
+   "depth_from_goalline": 2.89
+  },
+  {
+   "lane": "ワイド",
+   "method": "シュートの弾道",
+   "blx": -6.79,
+   "depth_from_goalline": 16.49
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 18.86,
+   "depth_from_goalline": 14.42
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": 11.46,
+   "depth_from_goalline": -2.78
+  },
+  {
+   "lane": "ワイド",
+   "method": "シュートの弾道",
+   "blx": 3.57,
+   "depth_from_goalline": 15.77
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.93,
+   "depth_from_goalline": 11.47
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -20.01,
+   "depth_from_goalline": 11.42
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -15.53,
+   "depth_from_goalline": 0.32
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -16.84,
+   "depth_from_goalline": 13.48
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.77,
+   "depth_from_goalline": 16.33
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -18.15,
+   "depth_from_goalline": 0.23
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -16.21,
+   "depth_from_goalline": 14.42
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -12.06,
+   "depth_from_goalline": 15.53
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -19.89,
+   "depth_from_goalline": 6.27
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.6,
+   "depth_from_goalline": 7.58
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -0.73,
+   "depth_from_goalline": 16.01
+  },
+  {
+   "lane": "中央",
+   "method": "シュートの弾道",
+   "blx": 8.67,
+   "depth_from_goalline": 14.87
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 20.01,
+   "depth_from_goalline": 3.42
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -14.19,
+   "depth_from_goalline": 16.46
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -18.38,
+   "depth_from_goalline": 16.37
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 17.98,
+   "depth_from_goalline": -0.86
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -12.42,
+   "depth_from_goalline": 16.12
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -0.43,
+   "depth_from_goalline": 14.73
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 17.29,
+   "depth_from_goalline": 15.19
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -16.21,
+   "depth_from_goalline": 16.17
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -12.12,
+   "depth_from_goalline": 16.48
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.05,
+   "depth_from_goalline": 12.75
+  },
+  {
+   "lane": "中央",
+   "method": "コーナーキック",
+   "blx": 17.55,
+   "depth_from_goalline": 2.37
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -10.75,
+   "depth_from_goalline": 14.52
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.4,
+   "depth_from_goalline": 7.45
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.1,
+   "depth_from_goalline": -0.62
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -2.97,
+   "depth_from_goalline": 14.65
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 11.76,
+   "depth_from_goalline": 15.9
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.66,
+   "depth_from_goalline": 14.78
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.12,
+   "depth_from_goalline": 10.21
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.99,
+   "depth_from_goalline": 3.54
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.23,
+   "depth_from_goalline": 12.4
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -5.3,
+   "depth_from_goalline": 15.78
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.63,
+   "depth_from_goalline": 7.99
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.89,
+   "depth_from_goalline": 1.39
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -13.5,
+   "depth_from_goalline": 16.47
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 20.12,
+   "depth_from_goalline": 15.86
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 19.07,
+   "depth_from_goalline": 3.37
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 5.78,
+   "depth_from_goalline": 16.08
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 8.04,
+   "depth_from_goalline": 15.0
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -20.05,
+   "depth_from_goalline": 12.69
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 11.29,
+   "depth_from_goalline": 15.78
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.94,
+   "depth_from_goalline": 6.26
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -14.43,
+   "depth_from_goalline": 15.1
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 1.51,
+   "depth_from_goalline": 16.08
+  },
+  {
+   "lane": "中央",
+   "method": "運び・その他",
+   "blx": -3.05,
+   "depth_from_goalline": 13.37
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 13.5,
+   "depth_from_goalline": 15.37
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 20.13,
+   "depth_from_goalline": 15.81
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 18.3,
+   "depth_from_goalline": 1.55
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.47,
+   "depth_from_goalline": 9.18
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 12.41,
+   "depth_from_goalline": 15.95
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.79,
+   "depth_from_goalline": 3.52
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -4.01,
+   "depth_from_goalline": 14.59
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -4.02,
+   "depth_from_goalline": 16.04
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 17.09,
+   "depth_from_goalline": 5.73
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 10.96,
+   "depth_from_goalline": 16.4
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 17.73,
+   "depth_from_goalline": 16.34
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -17.52,
+   "depth_from_goalline": 14.43
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 18.19,
+   "depth_from_goalline": 15.99
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -7.82,
+   "depth_from_goalline": 15.32
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 0.63,
+   "depth_from_goalline": 16.26
+  },
+  {
+   "lane": "中央",
+   "method": "クロス",
+   "blx": 18.81,
+   "depth_from_goalline": 4.74
+  },
+  {
+   "lane": "ワイド",
+   "method": "コーナーキック",
+   "blx": -16.39,
+   "depth_from_goalline": 0.8
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "シュートの弾道",
+   "blx": -18.49,
+   "depth_from_goalline": 15.3
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 18.92,
+   "depth_from_goalline": 12.59
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -16.12,
+   "depth_from_goalline": 6.81
+  },
+  {
+   "lane": "中央",
+   "method": "クロス",
+   "blx": -17.58,
+   "depth_from_goalline": 11.31
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": 20.11,
+   "depth_from_goalline": 10.9
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 15.59,
+   "depth_from_goalline": 15.23
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 9.48,
+   "depth_from_goalline": 15.77
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -15.48,
+   "depth_from_goalline": 0.2
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -20.02,
+   "depth_from_goalline": 0.24
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.37,
+   "depth_from_goalline": 12.0
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.45,
+   "depth_from_goalline": 4.48
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.82,
+   "depth_from_goalline": 7.14
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -9.59,
+   "depth_from_goalline": 16.06
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": 19.47,
+   "depth_from_goalline": 1.91
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -18.52,
+   "depth_from_goalline": -1.0
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -17.31,
+   "depth_from_goalline": 9.05
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -15.73,
+   "depth_from_goalline": 15.9
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -17.37,
+   "depth_from_goalline": 16.23
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 5.3,
+   "depth_from_goalline": 16.41
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -19.76,
+   "depth_from_goalline": -0.64
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -17.21,
+   "depth_from_goalline": 13.99
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": -19.18,
+   "depth_from_goalline": 2.25
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": 16.41,
+   "depth_from_goalline": 15.44
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -17.6,
+   "depth_from_goalline": 15.8
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 18.83,
+   "depth_from_goalline": 7.76
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 13.31,
+   "depth_from_goalline": 16.14
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 14.16,
+   "depth_from_goalline": -1.67
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.43,
+   "depth_from_goalline": -1.99
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 17.54,
+   "depth_from_goalline": 16.11
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": -8.58,
+   "depth_from_goalline": 16.03
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 18.74,
+   "depth_from_goalline": 3.94
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 18.29,
+   "depth_from_goalline": 7.08
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 18.37,
+   "depth_from_goalline": 7.79
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "シュートの弾道",
+   "blx": -8.02,
+   "depth_from_goalline": 12.61
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 18.36,
+   "depth_from_goalline": 7.37
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 14.52,
+   "depth_from_goalline": 14.97
+  },
+  {
+   "lane": "中央",
+   "method": "パス",
+   "blx": 18.13,
+   "depth_from_goalline": 15.25
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "パス",
+   "blx": -12.99,
+   "depth_from_goalline": 16.26
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -20.01,
+   "depth_from_goalline": 10.16
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.82,
+   "depth_from_goalline": 12.82
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -17.56,
+   "depth_from_goalline": 13.37
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 19.96,
+   "depth_from_goalline": 14.64
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 16.08,
+   "depth_from_goalline": 6.6
+  },
+  {
+   "lane": "ワイド",
+   "method": "パス",
+   "blx": 18.09,
+   "depth_from_goalline": 16.44
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": 17.48,
+   "depth_from_goalline": 15.04
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 10.91,
+   "depth_from_goalline": 13.99
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": 19.8,
+   "depth_from_goalline": 1.61
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -19.07,
+   "depth_from_goalline": 0.02
+  },
+  {
+   "lane": "ワイド",
+   "method": "クロス",
+   "blx": -18.44,
+   "depth_from_goalline": 0.2
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "クロス",
+   "blx": -16.75,
+   "depth_from_goalline": -0.74
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": -19.65,
+   "depth_from_goalline": 5.79
+  },
+  {
+   "lane": "ワイド",
+   "method": "運び・その他",
+   "blx": 19.86,
+   "depth_from_goalline": 8.03
+  },
+  {
+   "lane": "ハーフスペース",
+   "method": "運び・その他",
+   "blx": -20.06,
+   "depth_from_goalline": 14.0
+  }
+ ]
+}
