@@ -1,0 +1,180 @@
+{
+  "ok": true,
+  "pdf": "/home/hatch/workspace/goals/fm27-tactics-and-recruitment/files/fm27-2d-analysis-presentation/.src/fm27-2d-analysis-presentation.pdf",
+  "pages": 0,
+  "pngs": [],
+  "fonts": {
+    "missing": [],
+    "unused": [],
+    "used": [
+      "Noto Sans CJK JP",
+      "Inter",
+      "Source Serif 4",
+      "Liberation Sans"
+    ],
+    "expected": [
+      "Source Serif 4:400",
+      "Inter:400"
+    ]
+  },
+  "overflow": [],
+  "cover_no_image": false,
+  "restraint": [],
+  "broken_images": [],
+  "fill": [
+    {
+      "index": 0,
+      "top_gap_pct": 71,
+      "v_fill_pct": 93,
+      "h_fill_pct": 60
+    },
+    {
+      "index": 1,
+      "top_gap_pct": 21,
+      "v_fill_pct": 76,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 2,
+      "top_gap_pct": 6,
+      "v_fill_pct": 87,
+      "h_fill_pct": 81
+    },
+    {
+      "index": 3,
+      "top_gap_pct": 6,
+      "v_fill_pct": 93,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 4,
+      "top_gap_pct": 6,
+      "v_fill_pct": 90,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 5,
+      "top_gap_pct": 6,
+      "v_fill_pct": 91,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 6,
+      "top_gap_pct": 6,
+      "v_fill_pct": 79,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 7,
+      "top_gap_pct": 6,
+      "v_fill_pct": 84,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 8,
+      "top_gap_pct": 6,
+      "v_fill_pct": 83,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 9,
+      "top_gap_pct": 6,
+      "v_fill_pct": 91,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 10,
+      "top_gap_pct": 27,
+      "v_fill_pct": 73,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 11,
+      "top_gap_pct": 6,
+      "v_fill_pct": 83,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 12,
+      "top_gap_pct": 6,
+      "v_fill_pct": 84,
+      "h_fill_pct": 88
+    },
+    {
+      "index": 13,
+      "top_gap_pct": 6,
+      "v_fill_pct": 84,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 14,
+      "top_gap_pct": 6,
+      "v_fill_pct": 84,
+      "h_fill_pct": 86
+    },
+    {
+      "index": 15,
+      "top_gap_pct": 28,
+      "v_fill_pct": 69,
+      "h_fill_pct": 78
+    },
+    {
+      "index": 16,
+      "top_gap_pct": 6,
+      "v_fill_pct": 78,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 17,
+      "top_gap_pct": 6,
+      "v_fill_pct": 83,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 18,
+      "top_gap_pct": 6,
+      "v_fill_pct": 84,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 19,
+      "top_gap_pct": 6,
+      "v_fill_pct": 79,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 20,
+      "top_gap_pct": 27,
+      "v_fill_pct": 70,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 21,
+      "top_gap_pct": 26,
+      "v_fill_pct": 73,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 22,
+      "top_gap_pct": 23,
+      "v_fill_pct": 76,
+      "h_fill_pct": 96
+    },
+    {
+      "index": 23,
+      "top_gap_pct": 19,
+      "v_fill_pct": 78,
+      "h_fill_pct": 86
+    }
+  ],
+  "generated_imagery": {
+    "generated": 8,
+    "drawn": 31
+  },
+  "plan": {
+    "missing_slides": [],
+    "extra_slides": []
+  },
+  "gate_failures": [],
+  "advisories": []
+}

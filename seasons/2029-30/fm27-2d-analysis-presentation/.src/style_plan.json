@@ -1,0 +1,154 @@
+{
+  "catalog_version": "clippy-slides-port",
+  "archetype": "general_presentation",
+  "theme": "general_ink_navy",
+  "palette": {
+    "paper": "#0B2535",
+    "ink": "#E6E9EF",
+    "primary": "#8597B2",
+    "accent": "#C49363"
+  },
+  "fonts": {
+    "display": "Source Serif 4",
+    "body": "Inter"
+  },
+  "voice": [
+    "clear",
+    "considered",
+    "direct"
+  ],
+  "preferred_layouts": [
+    "cover",
+    "headline-bullets",
+    "two-column",
+    "statement",
+    "closing"
+  ],
+  "preferred_charts": [
+    "bar",
+    "line"
+  ],
+  "required_content_blocks": [
+    "overview",
+    "key_points",
+    "conclusion"
+  ],
+  "image_style": "plain, balanced, generic aesthetic, with deep low-key tones that match the dark slide background, only subtle rim/highlight accents, and an uncluttered low-contrast area reserved for text overlay (no light-flooded regions)",
+  "tone": "cool",
+  "weight": "light",
+  "density": "dense",
+  "display_weight": 300,
+  "body_weight": 300,
+  "display_scale": 0.9,
+  "layout_plan": [
+    {
+      "id": "cover",
+      "layout": "cover"
+    },
+    {
+      "id": "verdict-map",
+      "layout": "bento"
+    },
+    {
+      "id": "season-overview",
+      "layout": "hero-stats"
+    },
+    {
+      "id": "possession",
+      "layout": "headline-bullets"
+    },
+    {
+      "id": "buildup-routes",
+      "layout": "bento"
+    },
+    {
+      "id": "zone-map",
+      "layout": "steps"
+    },
+    {
+      "id": "sasai-connection",
+      "layout": "headline-bullets"
+    },
+    {
+      "id": "winger-value",
+      "layout": "headline-bullets"
+    },
+    {
+      "id": "crossing",
+      "layout": "comparison"
+    },
+    {
+      "id": "cross-bands",
+      "layout": "steps"
+    },
+    {
+      "id": "cross-abc",
+      "layout": "hero-stats"
+    },
+    {
+      "id": "defense",
+      "layout": "gallery"
+    },
+    {
+      "id": "press-distance",
+      "layout": "hero-stats"
+    },
+    {
+      "id": "line-gaps",
+      "layout": "comparison"
+    },
+    {
+      "id": "left-leak",
+      "layout": "hero-stats"
+    },
+    {
+      "id": "setpiece-defense",
+      "layout": "statement"
+    },
+    {
+      "id": "transition",
+      "layout": "two-column"
+    },
+    {
+      "id": "attack-transition",
+      "layout": "comparison"
+    },
+    {
+      "id": "defense-transition",
+      "layout": "gallery"
+    },
+    {
+      "id": "midfield-load",
+      "layout": "two-column"
+    },
+    {
+      "id": "hypotheses",
+      "layout": "bento"
+    },
+    {
+      "id": "rejected-lessons",
+      "layout": "gallery"
+    },
+    {
+      "id": "pending-tests",
+      "layout": "hero-stats"
+    },
+    {
+      "id": "next-match",
+      "layout": "closing"
+    }
+  ],
+  "lockups": [
+    "L1 left-heavy",
+    "L4 asymmetric-bleed"
+  ],
+  "css_variables": {
+    "--slide-accent": "#C49363",
+    "--slide-bg": "#0B2535",
+    "--slide-fg": "#E6E9EF",
+    "--slide-font-body": "\"Inter\"",
+    "--slide-font-display": "\"Source Serif 4\"",
+    "--slide-muted": "color-mix(in srgb, var(--slide-fg) 80%, var(--slide-bg))",
+    "--slide-primary": "#8597B2"
+  }
+}
