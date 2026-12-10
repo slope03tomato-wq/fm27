@@ -1,0 +1,98 @@
+{
+ "denominator": "ノジマ保持局面のうちファイナルサード到達局面（9試合）",
+ "all": {
+  "n": 646,
+  "immediate_cross_pct": 6.8,
+  "first_kind": {
+   "パス": 403,
+   "供給イベントなし": 148,
+   "クロス": 87,
+   "シュート": 8
+  },
+  "cross_any_pct": 34.1,
+  "shot_pct": 12.8,
+  "xg_per": 0.0194
+ },
+ "by_lane": {
+  "中央": {
+   "n": 97,
+   "immediate_cross_pct": 5.2,
+   "first_kind": {
+    "供給イベントなし": 26,
+    "パス": 59,
+    "クロス": 10,
+    "シュート": 2
+   },
+   "cross_any_pct": 27.8,
+   "shot_pct": 13.4,
+   "xg_per": 0.0336
+  },
+  "ハーフスペース": {
+   "n": 149,
+   "immediate_cross_pct": 2.0,
+   "first_kind": {
+    "パス": 89,
+    "供給イベントなし": 44,
+    "クロス": 13,
+    "シュート": 3
+   },
+   "cross_any_pct": 30.2,
+   "shot_pct": 12.1,
+   "xg_per": 0.0221
+  },
+  "ワイド": {
+   "n": 400,
+   "immediate_cross_pct": 9.0,
+   "first_kind": {
+    "パス": 255,
+    "供給イベントなし": 78,
+    "クロス": 64,
+    "シュート": 3
+   },
+   "cross_any_pct": 37.0,
+   "shot_pct": 13.0,
+   "xg_per": 0.015
+  }
+ },
+ "by_lane_no_beleza": {
+  "中央": {
+   "n": 77,
+   "immediate_cross_pct": 5.2,
+   "first_kind": {
+    "供給イベントなし": 20,
+    "パス": 47,
+    "クロス": 8,
+    "シュート": 2
+   },
+   "cross_any_pct": 26.0,
+   "shot_pct": 16.9,
+   "xg_per": 0.0423
+  },
+  "ハーフスペース": {
+   "n": 117,
+   "immediate_cross_pct": 1.7,
+   "first_kind": {
+    "パス": 72,
+    "供給イベントなし": 32,
+    "クロス": 10,
+    "シュート": 3
+   },
+   "cross_any_pct": 35.9,
+   "shot_pct": 12.8,
+   "xg_per": 0.0278
+  },
+  "ワイド": {
+   "n": 317,
+   "immediate_cross_pct": 8.8,
+   "first_kind": {
+    "パス": 203,
+    "供給イベントなし": 64,
+    "クロス": 47,
+    "シュート": 3
+   },
+   "cross_any_pct": 36.9,
+   "shot_pct": 13.2,
+   "xg_per": 0.0161
+  }
+ }
+}

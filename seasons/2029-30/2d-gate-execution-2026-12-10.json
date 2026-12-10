@@ -1,0 +1,1533 @@
+{
+ "U-04": {
+  "denominator": "相手保持が自陣エリア内へ入った254局面（既存2D明細の再集計）",
+  "candidate_present": {
+   "n": 49,
+   "regain_n": 49,
+   "regain_with_first_event_n": 37,
+   "first_to_front_pct": 0.0,
+   "first_gain_median_m": 12.9,
+   "first_end_final_pct": 13.5,
+   "reach_middle_15_pct": 61.2,
+   "reach_final_15_pct": 22.4,
+   "shot_15_pct": 0.0,
+   "opp_shot_15_pct": 0.0,
+   "seq_shot_pct": 12.2,
+   "seq_xg_per": 0.0047
+  },
+  "candidate_absent": {
+   "n": 205,
+   "regain_n": 203,
+   "regain_with_first_event_n": 140,
+   "first_to_front_pct": 8.6,
+   "first_gain_median_m": 10.6,
+   "first_end_final_pct": 12.9,
+   "reach_middle_15_pct": 59.1,
+   "reach_final_15_pct": 21.7,
+   "shot_15_pct": 0.0,
+   "opp_shot_15_pct": 1.0,
+   "seq_shot_pct": 23.9,
+   "seq_xg_per": 0.0303
+  },
+  "candidate_present_no_beleza": {
+   "n": 32,
+   "regain_n": 32,
+   "regain_with_first_event_n": 26,
+   "first_to_front_pct": 0.0,
+   "first_gain_median_m": 15.3,
+   "first_end_final_pct": 11.5,
+   "reach_middle_15_pct": 62.5,
+   "reach_final_15_pct": 21.9,
+   "shot_15_pct": 0.0,
+   "opp_shot_15_pct": 0.0,
+   "seq_shot_pct": 15.6,
+   "seq_xg_per": 0.005
+  },
+  "candidate_absent_no_beleza": {
+   "n": 153,
+   "regain_n": 152,
+   "regain_with_first_event_n": 106,
+   "first_to_front_pct": 7.5,
+   "first_gain_median_m": 9.5,
+   "first_end_final_pct": 9.4,
+   "reach_middle_15_pct": 57.9,
+   "reach_final_15_pct": 21.1,
+   "shot_15_pct": 0.0,
+   "opp_shot_15_pct": 0.0,
+   "seq_shot_pct": 22.9,
+   "seq_xg_per": 0.0184
+  },
+  "clears_candidate_present": {
+   "n": 46,
+   "kept_pct": 58.7,
+   "opp_shot_15_n": 0,
+   "end_third": {
+    "ミドルサード": 26,
+    "ファイナルサード": 15,
+    "自陣サード": 5
+   }
+  },
+  "clears_candidate_absent": {
+   "n": 108,
+   "kept_pct": 30.6,
+   "opp_shot_15_n": 5,
+   "end_third": {
+    "自陣サード": 61,
+    "ミドルサード": 47
+   }
+  }
+ },
+ "U-09": {
+  "denominator": "相手GKロングパス・ワイド着地48本（既存2D明細の再集計）",
+  "all": {
+   "n": 48,
+   "recovery": {
+    "不明": 9,
+    "相手": 35,
+    "ノジマ": 4
+   },
+   "recovery_nojima_pct": 8.3,
+   "completed_pct": 52.1,
+   "opp_shot15_after_opp_recovery_pct": 0.0,
+   "opp_xg15_sum": 0.0,
+   "nojima_xg15_sum": 1.303
+  },
+  "by_land_third": {
+   "ファイナルサード": {
+    "n": 12,
+    "recovery": {
+     "不明": 1,
+     "相手": 10,
+     "ノジマ": 1
+    },
+    "recovery_nojima_pct": 8.3,
+    "completed_pct": 83.3,
+    "opp_shot15_after_opp_recovery_pct": 0.0,
+    "opp_xg15_sum": 0.0,
+    "nojima_xg15_sum": 0.6
+   },
+   "ミドルサード": {
+    "n": 34,
+    "recovery": {
+     "相手": 24,
+     "不明": 7,
+     "ノジマ": 3
+    },
+    "recovery_nojima_pct": 8.8,
+    "completed_pct": 44.1,
+    "opp_shot15_after_opp_recovery_pct": 0.0,
+    "opp_xg15_sum": 0.0,
+    "nojima_xg15_sum": 0.703
+   },
+   "自陣サード": {
+    "n": 2,
+    "recovery": {
+     "相手": 1,
+     "不明": 1
+    },
+    "recovery_nojima_pct": 0.0,
+    "completed_pct": 0.0,
+    "opp_shot15_after_opp_recovery_pct": 0.0,
+    "opp_xg15_sum": 0.0,
+    "nojima_xg15_sum": 0.0
+   }
+  },
+  "by_press_band": {
+   "10m未満": {
+    "n": 12,
+    "recovery": {
+     "不明": 2,
+     "相手": 7,
+     "ノジマ": 3
+    },
+    "recovery_nojima_pct": 25.0,
+    "completed_pct": 41.7,
+    "opp_shot15_after_opp_recovery_pct": 0.0,
+    "opp_xg15_sum": 0.0,
+    "nojima_xg15_sum": 0.704
+   },
+   "10-15m": {
+    "n": 30,
+    "recovery": {
+     "相手": 22,
+     "不明": 7,
+     "ノジマ": 1
+    },
+    "recovery_nojima_pct": 3.3,
+    "completed_pct": 50.0,
+    "opp_shot15_after_opp_recovery_pct": 0.0,
+    "opp_xg15_sum": 0.0,
+    "nojima_xg15_sum": 0.583
+   },
+   "15m以上": {
+    "n": 6,
+    "recovery": {
+     "相手": 6
+    },
+    "recovery_nojima_pct": 0.0,
+    "completed_pct": 83.3,
+    "opp_shot15_after_opp_recovery_pct": 0.0,
+    "opp_xg15_sum": 0.0,
+    "nojima_xg15_sum": 0.016
+   }
+  },
+  "no_beleza": {
+   "n": 38,
+   "recovery": {
+    "不明": 8,
+    "相手": 26,
+    "ノジマ": 4
+   },
+   "recovery_nojima_pct": 10.5,
+   "completed_pct": 44.7,
+   "opp_shot15_after_opp_recovery_pct": 0.0,
+   "opp_xg15_sum": 0.0,
+   "nojima_xg15_sum": 0.99
+  },
+  "beleza_only": {
+   "n": 10,
+   "recovery": {
+    "相手": 9,
+    "不明": 1
+   },
+   "recovery_nojima_pct": 0.0,
+   "completed_pct": 80.0,
+   "opp_shot15_after_opp_recovery_pct": 0.0,
+   "opp_xg15_sum": 0.0,
+   "nojima_xg15_sum": 0.313
+  }
+ },
+ "U-06": {
+  "denominator": "第1段の座標条件を満たした場面（既存2D集計の明細区分）",
+  "pairs": {
+   "左: Kitahara→Hazekawa": {
+    "stage1_not_chosen_buildup": {
+     "n": 15,
+     "actual_receivers_top": {
+      "Emma Viklund": 6,
+      "Riko Tsutsui": 3,
+      "Uruha Iwasaki": 2,
+      "Yurara Hamada": 2
+     },
+     "actual_stage_like": {
+      "長い前進（第3〜5段のいずれか、判定保留）": 8,
+      "第2段の形（横・戻し・小さい前進）": 6,
+      "第1段の形（前進5m以上・ショートパス）": 1
+     },
+     "actual_gain_median_m": 14.47,
+     "shot15_pct": 0.0,
+     "loss15_pct": 66.7,
+     "xg15_per": 0.0
+    },
+    "stage1_not_chosen_final": {
+     "n": 0,
+     "actual_receivers_top": {},
+     "actual_stage_like": {},
+     "actual_gain_median_m": null,
+     "shot15_pct": null,
+     "loss15_pct": null,
+     "xg15_per": null
+    },
+    "stage1_chosen": {
+     "n": 7,
+     "actual_receivers_top": {
+      "Yuna Hazekawa": 7
+     },
+     "actual_stage_like": {
+      "第1段の形（前進5m以上・ショートパス）": 5,
+      "崩し（H-1の段分類は使わない）": 1,
+      "第2段の形（横・戻し・小さい前進）": 1
+     },
+     "actual_gain_median_m": 8.6,
+     "shot15_pct": 0.0,
+     "loss15_pct": 42.9,
+     "xg15_per": 0.0
+    },
+    "not_chosen_lower_long": {
+     "n": 8,
+     "actual_receivers_top": {
+      "Emma Viklund": 6,
+      "Moe Tomoe": 1,
+      "Yurara Hamada": 1
+     },
+     "actual_stage_like": {
+      "長い前進（第3〜5段のいずれか、判定保留）": 8
+     },
+     "actual_gain_median_m": 23.08,
+     "shot15_pct": 0.0,
+     "loss15_pct": 87.5,
+     "xg15_per": 0.0
+    },
+    "not_chosen_lower_recycle": {
+     "n": 6,
+     "actual_receivers_top": {
+      "Riko Tsutsui": 3,
+      "Uruha Iwasaki": 2,
+      "Patrícia Barreiros": 1
+     },
+     "actual_stage_like": {
+      "第2段の形（横・戻し・小さい前進）": 6
+     },
+     "actual_gain_median_m": -8.31,
+     "shot15_pct": 0.0,
+     "loss15_pct": 50.0,
+     "xg15_per": 0.0
+    },
+    "examples": {
+     "stage1_not_chosen_lower": [
+      {
+       "date": "2029-08-26",
+       "opponent": "AC長野パルセイロ・レディース",
+       "minute": 61.5,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "自陣サード左ハーフスペース",
+       "candidate": "Hazekawa",
+       "candidate_zone": "自陣サード左ハーフスペース",
+       "candidate_fwd_m": 13.25,
+       "candidate_dist_m": 13.32,
+       "candidate_nearest_opp_m": 7.12,
+       "candidate_support_m": 6.54,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 16.72,
+       "actual_receiver": "Uruha Iwasaki",
+       "actual_end_zone": "自陣サード中央",
+       "actual_gain_m": -14.51,
+       "actual_dist_m": 21.85,
+       "actual_stage_like": "第2段の形（横・戻し・小さい前進）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 2,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-09-26",
+       "opponent": "セレッソ大阪ヤンマーレディース",
+       "minute": 16.3,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "自陣サード中央",
+       "candidate": "Hazekawa",
+       "candidate_zone": "自陣サード左ハーフスペース",
+       "candidate_fwd_m": 14.21,
+       "candidate_dist_m": 14.66,
+       "candidate_nearest_opp_m": 5.81,
+       "candidate_support_m": 6.77,
+       "candidate_next_options": 3,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 26.57,
+       "actual_receiver": "Emma Viklund",
+       "actual_end_zone": "自陣サード左ワイド",
+       "actual_gain_m": 31.19,
+       "actual_dist_m": 34.12,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 3,
+       "opps_behind": 1
+      },
+      {
+       "date": "2029-10-24",
+       "opponent": "三菱重工浦和レッズレディース",
+       "minute": 45.6,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "ミドルサード中央",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ファイナルサード中央",
+       "candidate_fwd_m": 11.51,
+       "candidate_dist_m": 13.62,
+       "candidate_nearest_opp_m": 5.8,
+       "candidate_support_m": 9.63,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 23.09,
+       "actual_receiver": "Patrícia Barreiros",
+       "actual_end_zone": "ミドルサード中央",
+       "actual_gain_m": 1.82,
+       "actual_dist_m": 13.31,
+       "actual_stage_like": "第2段の形（横・戻し・小さい前進）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 4,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-09-16",
+       "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+       "minute": 25.4,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "自陣サード左ワイド",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ミドルサード左ワイド",
+       "candidate_fwd_m": 9.49,
+       "candidate_dist_m": 14.77,
+       "candidate_nearest_opp_m": 7.96,
+       "candidate_support_m": 10.65,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 25.53,
+       "actual_receiver": "Emma Viklund",
+       "actual_end_zone": "ミドルサード左ワイド",
+       "actual_gain_m": 23.01,
+       "actual_dist_m": 23.01,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 6,
+       "opps_behind": 1
+      }
+     ],
+     "stage1_not_chosen_same": [
+      {
+       "date": "2029-10-13",
+       "opponent": "ジェフユナイテッド市原・千葉レディース",
+       "minute": 52.4,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "ミドルサード左ワイド",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ファイナルサード左ハーフスペース",
+       "candidate_fwd_m": 10.31,
+       "candidate_dist_m": 14.7,
+       "candidate_nearest_opp_m": 4.88,
+       "candidate_support_m": 7.34,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": null,
+       "other_fwd_m": null,
+       "actual_receiver": "Yurara Hamada",
+       "actual_end_zone": "ファイナルサード左ハーフスペース",
+       "actual_gain_m": 7.29,
+       "actual_dist_m": 7.36,
+       "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 6,
+       "opps_behind": 4
+      }
+     ],
+     "geometric_not_stage1_actual_forward": [
+      {
+       "date": "2029-09-22",
+       "opponent": "RB大宮アルディージャWOMEN",
+       "minute": 35.6,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "ミドルサード左ワイド",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ミドルサード左ハーフスペース",
+       "candidate_fwd_m": 8.27,
+       "candidate_dist_m": 19.53,
+       "candidate_nearest_opp_m": 5.97,
+       "candidate_support_m": 8.48,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [
+        "距離15m以上（ショートパスでない）"
+       ],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 25.81,
+       "actual_receiver": "未同定／未完了",
+       "actual_end_zone": "ファイナルサード左ハーフスペース",
+       "actual_gain_m": 53.94,
+       "actual_dist_m": 57.74,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": false,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 4,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-10-07",
+       "opponent": "ちふれASエルフェン埼玉",
+       "minute": 2.0,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "ミドルサード左ワイド",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ファイナルサード左ハーフスペース",
+       "candidate_fwd_m": 4.5,
+       "candidate_dist_m": 16.7,
+       "candidate_nearest_opp_m": 3.47,
+       "candidate_support_m": 12.11,
+       "candidate_next_options": 0,
+       "candidate_fail_reasons": [
+        "距離15m以上（ショートパスでない）",
+        "前方距離5m未満（前へ出す高さでない）",
+        "受けた後の選択肢の代理が見えない"
+       ],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 13.57,
+       "actual_receiver": "未同定／未完了",
+       "actual_end_zone": "ファイナルサード左ハーフスペース",
+       "actual_gain_m": 40.55,
+       "actual_dist_m": 42.25,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": false,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 6,
+       "opps_behind": 2
+      },
+      {
+       "date": "2029-09-26",
+       "opponent": "セレッソ大阪ヤンマーレディース",
+       "minute": 58.0,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "自陣サード左ワイド",
+       "candidate": "Hazekawa",
+       "candidate_zone": "自陣サード左ハーフスペース",
+       "candidate_fwd_m": 0.12,
+       "candidate_dist_m": 13.48,
+       "candidate_nearest_opp_m": 4.48,
+       "candidate_support_m": 5.27,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [
+        "前方距離5m未満（前へ出す高さでない）"
+       ],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 25.43,
+       "actual_receiver": "Emma Viklund",
+       "actual_end_zone": "ミドルサード左ワイド",
+       "actual_gain_m": 30.98,
+       "actual_dist_m": 31.01,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 7,
+       "opps_behind": 2
+      },
+      {
+       "date": "2029-10-07",
+       "opponent": "ちふれASエルフェン埼玉",
+       "minute": 38.7,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "ミドルサード左ワイド",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ミドルサード左ハーフスペース",
+       "candidate_fwd_m": -1.42,
+       "candidate_dist_m": 9.97,
+       "candidate_nearest_opp_m": 3.08,
+       "candidate_support_m": 11.62,
+       "candidate_next_options": 0,
+       "candidate_fail_reasons": [
+        "前方距離5m未満（前へ出す高さでない）",
+        "受けた後の選択肢の代理が見えない"
+       ],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 16.49,
+       "actual_receiver": "未同定／未完了",
+       "actual_end_zone": "ファイナルサード左ハーフスペース",
+       "actual_gain_m": 30.51,
+       "actual_dist_m": 33.07,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": false,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 7,
+       "opps_behind": 2
+      }
+     ],
+     "stage1_chosen": [
+      {
+       "date": "2029-08-26",
+       "opponent": "AC長野パルセイロ・レディース",
+       "minute": 75.1,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "自陣サード左ハーフスペース",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ミドルサード左ハーフスペース",
+       "candidate_fwd_m": 11.92,
+       "candidate_dist_m": 12.3,
+       "candidate_nearest_opp_m": 5.59,
+       "candidate_support_m": 13.67,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 19.51,
+       "actual_receiver": "Yuna Hazekawa",
+       "actual_end_zone": "ミドルサード左ハーフスペース",
+       "actual_gain_m": 14.55,
+       "actual_dist_m": 14.57,
+       "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 3,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-09-01",
+       "opponent": "アルビレックス新潟レディース",
+       "minute": 57.5,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "ミドルサード左ワイド",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ミドルサード左ハーフスペース",
+       "candidate_fwd_m": 11.6,
+       "candidate_dist_m": 13.82,
+       "candidate_nearest_opp_m": 5.13,
+       "candidate_support_m": 10.9,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 21.25,
+       "actual_receiver": "Yuna Hazekawa",
+       "actual_end_zone": "ミドルサード左ハーフスペース",
+       "actual_gain_m": 8.6,
+       "actual_dist_m": 11.56,
+       "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 6,
+       "opps_behind": 1
+      },
+      {
+       "date": "2029-10-24",
+       "opponent": "三菱重工浦和レッズレディース",
+       "minute": 47.8,
+       "sender": "Shuka Kitahara",
+       "sender_zone": "ミドルサード中央",
+       "candidate": "Hazekawa",
+       "candidate_zone": "ミドルサード中央",
+       "candidate_fwd_m": 10.72,
+       "candidate_dist_m": 10.87,
+       "candidate_nearest_opp_m": 4.97,
+       "candidate_support_m": 11.8,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Viklund",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 16.95,
+       "actual_receiver": "Yuna Hazekawa",
+       "actual_end_zone": "ミドルサード中央",
+       "actual_gain_m": 10.58,
+       "actual_dist_m": 10.65,
+       "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 4,
+       "opps_behind": 0
+      }
+     ],
+     "stage1_not_chosen_final": []
+    }
+   },
+   "右: Shimabukuro→Sasai": {
+    "stage1_not_chosen_buildup": {
+     "n": 11,
+     "actual_receivers_top": {
+      "未同定／未完了": 3,
+      "Moe Tomoe": 3,
+      "Mayu Otake": 2,
+      "Momo Nakao": 1
+     },
+     "actual_stage_like": {
+      "長い前進（第3〜5段のいずれか、判定保留）": 8,
+      "第1段の形（前進5m以上・ショートパス）": 2,
+      "第2段の形（横・戻し・小さい前進）": 1
+     },
+     "actual_gain_median_m": 14.56,
+     "shot15_pct": 0.0,
+     "loss15_pct": 45.5,
+     "xg15_per": 0.0
+    },
+    "stage1_not_chosen_final": {
+     "n": 3,
+     "actual_receivers_top": {
+      "Yurara Hamada": 1,
+      "Patrícia Barreiros": 1,
+      "Moe Tomoe": 1
+     },
+     "actual_stage_like": {
+      "崩し（H-1の段分類は使わない）": 3
+     },
+     "actual_gain_median_m": 9.97,
+     "shot15_pct": 0.0,
+     "loss15_pct": 66.7,
+     "xg15_per": 0.0
+    },
+    "stage1_chosen": {
+     "n": 6,
+     "actual_receivers_top": {
+      "Yua Sasai": 6
+     },
+     "actual_stage_like": {
+      "第1段の形（前進5m以上・ショートパス）": 4,
+      "崩し（H-1の段分類は使わない）": 1,
+      "長い前進（第3〜5段のいずれか、判定保留）": 1
+     },
+     "actual_gain_median_m": 10.9,
+     "shot15_pct": 0.0,
+     "loss15_pct": 50.0,
+     "xg15_per": 0.0
+    },
+    "not_chosen_lower_long": {
+     "n": 8,
+     "actual_receivers_top": {
+      "未同定／未完了": 3,
+      "Moe Tomoe": 2,
+      "Mayu Otake": 1,
+      "Momo Nakao": 1
+     },
+     "actual_stage_like": {
+      "長い前進（第3〜5段のいずれか、判定保留）": 8
+     },
+     "actual_gain_median_m": 16.03,
+     "shot15_pct": 0.0,
+     "loss15_pct": 50.0,
+     "xg15_per": 0.0
+    },
+    "not_chosen_lower_recycle": {
+     "n": 1,
+     "actual_receivers_top": {
+      "Yuna Hazekawa": 1
+     },
+     "actual_stage_like": {
+      "第2段の形（横・戻し・小さい前進）": 1
+     },
+     "actual_gain_median_m": 0.59,
+     "shot15_pct": 0.0,
+     "loss15_pct": 100.0,
+     "xg15_per": 0.0
+    },
+    "examples": {
+     "stage1_not_chosen_lower": [
+      {
+       "date": "2029-08-26",
+       "opponent": "AC長野パルセイロ・レディース",
+       "minute": 91.8,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "自陣サード中央",
+       "candidate": "Sasai",
+       "candidate_zone": "自陣サード中央",
+       "candidate_fwd_m": 9.88,
+       "candidate_dist_m": 12.24,
+       "candidate_nearest_opp_m": 8.9,
+       "candidate_support_m": 9.4,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": null,
+       "other_fwd_m": null,
+       "actual_receiver": "Momo Nakao",
+       "actual_end_zone": "自陣サード左ハーフスペース",
+       "actual_gain_m": 8.82,
+       "actual_dist_m": 20.17,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 1,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-10-20",
+       "opponent": "日テレ・東京ヴェルディベレーザ",
+       "minute": 55.3,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "自陣サード右ハーフスペース",
+       "candidate": "Sasai",
+       "candidate_zone": "自陣サード右ハーフスペース",
+       "candidate_fwd_m": 14.3,
+       "candidate_dist_m": 14.55,
+       "candidate_nearest_opp_m": 4.75,
+       "candidate_support_m": 6.79,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 24.81,
+       "actual_receiver": "Emma Viklund",
+       "actual_end_zone": "自陣サード中央",
+       "actual_gain_m": 28.51,
+       "actual_dist_m": 35.85,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 1,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-09-26",
+       "opponent": "セレッソ大阪ヤンマーレディース",
+       "minute": 10.1,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ミドルサード右ハーフスペース",
+       "candidate": "Sasai",
+       "candidate_zone": "ミドルサード中央",
+       "candidate_fwd_m": 11.95,
+       "candidate_dist_m": 14.05,
+       "candidate_nearest_opp_m": 3.86,
+       "candidate_support_m": 1.55,
+       "candidate_next_options": 4,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 15.7,
+       "actual_receiver": "未同定／未完了",
+       "actual_end_zone": "ミドルサード右ハーフスペース",
+       "actual_gain_m": 20.07,
+       "actual_dist_m": 20.15,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": false,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 3,
+       "opps_behind": 1
+      },
+      {
+       "date": "2029-10-20",
+       "opponent": "日テレ・東京ヴェルディベレーザ",
+       "minute": 49.4,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ミドルサード右ワイド",
+       "candidate": "Sasai",
+       "candidate_zone": "ミドルサード右ハーフスペース",
+       "candidate_fwd_m": 10.16,
+       "candidate_dist_m": 13.4,
+       "candidate_nearest_opp_m": 5.37,
+       "candidate_support_m": 8.42,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 0.59,
+       "actual_receiver": "Yuna Hazekawa",
+       "actual_end_zone": "ミドルサード右ハーフスペース",
+       "actual_gain_m": 0.59,
+       "actual_dist_m": 12.27,
+       "actual_stage_like": "第2段の形（横・戻し・小さい前進）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 4,
+       "opps_behind": 3
+      }
+     ],
+     "stage1_not_chosen_same": [
+      {
+       "date": "2029-10-07",
+       "opponent": "ちふれASエルフェン埼玉",
+       "minute": 35.8,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ミドルサード右ワイド",
+       "candidate": "Sasai",
+       "candidate_zone": "ファイナルサード右ハーフスペース",
+       "candidate_fwd_m": 10.25,
+       "candidate_dist_m": 12.89,
+       "candidate_nearest_opp_m": 3.76,
+       "candidate_support_m": 9.49,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": true,
+       "other_fwd_m": 10.73,
+       "actual_receiver": "Moe Tomoe",
+       "actual_end_zone": "ファイナルサード右ワイド",
+       "actual_gain_m": 11.2,
+       "actual_dist_m": 12.65,
+       "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 6,
+       "opps_behind": 2
+      },
+      {
+       "date": "2029-09-16",
+       "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+       "minute": 15.5,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ミドルサード右ハーフスペース",
+       "candidate": "Sasai",
+       "candidate_zone": "ミドルサード右ハーフスペース",
+       "candidate_fwd_m": 8.08,
+       "candidate_dist_m": 8.92,
+       "candidate_nearest_opp_m": 4.55,
+       "candidate_support_m": 6.51,
+       "candidate_next_options": 3,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": null,
+       "other_fwd_m": null,
+       "actual_receiver": "Mayu Otake",
+       "actual_end_zone": "ミドルサード中央",
+       "actual_gain_m": 8.54,
+       "actual_dist_m": 12.42,
+       "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 4,
+       "opps_behind": 1
+      }
+     ],
+     "geometric_not_stage1_actual_forward": [
+      {
+       "date": "2029-10-13",
+       "opponent": "ジェフユナイテッド市原・千葉レディース",
+       "minute": 84.5,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ミドルサード右ワイド",
+       "candidate": "Sasai",
+       "candidate_zone": "ファイナルサード右ワイド",
+       "candidate_fwd_m": 24.78,
+       "candidate_dist_m": 26.65,
+       "candidate_nearest_opp_m": 3.01,
+       "candidate_support_m": 5.1,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [
+        "距離15m以上（ショートパスでない）"
+       ],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 30.2,
+       "actual_receiver": "未同定／未完了",
+       "actual_end_zone": "ファイナルサード右ハーフスペース",
+       "actual_gain_m": 45.55,
+       "actual_dist_m": 47.15,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": false,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 4,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-10-13",
+       "opponent": "ジェフユナイテッド市原・千葉レディース",
+       "minute": 52.6,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ミドルサード中央",
+       "candidate": "Sasai",
+       "candidate_zone": "ファイナルサード中央",
+       "candidate_fwd_m": 18.07,
+       "candidate_dist_m": 19.49,
+       "candidate_nearest_opp_m": 6.4,
+       "candidate_support_m": 11.92,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [
+        "距離15m以上（ショートパスでない）"
+       ],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 18.77,
+       "actual_receiver": "Yurara Hamada",
+       "actual_end_zone": "ファイナルサード左ワイド",
+       "actual_gain_m": 32.13,
+       "actual_dist_m": 41.85,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": true,
+       "shot15": true,
+       "xg15": 0.0253,
+       "loss15": true,
+       "mates_behind": 4,
+       "opps_behind": 1
+      },
+      {
+       "date": "2029-10-13",
+       "opponent": "ジェフユナイテッド市原・千葉レディース",
+       "minute": 18.8,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "自陣サード右ワイド",
+       "candidate": "Sasai",
+       "candidate_zone": "自陣サード右ワイド",
+       "candidate_fwd_m": 15.39,
+       "candidate_dist_m": 18.82,
+       "candidate_nearest_opp_m": 8.53,
+       "candidate_support_m": 15.65,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [
+        "距離15m以上（ショートパスでない）",
+        "周囲の味方が遠い（孤立）"
+       ],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 30.83,
+       "actual_receiver": "Moe Tomoe",
+       "actual_end_zone": "ミドルサード右ワイド",
+       "actual_gain_m": 26.54,
+       "actual_dist_m": 26.63,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 3,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-10-24",
+       "opponent": "三菱重工浦和レッズレディース",
+       "minute": 12.0,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ファイナルサード右ワイド",
+       "candidate": "Sasai",
+       "candidate_zone": "ファイナルサード中央",
+       "candidate_fwd_m": 18.75,
+       "candidate_dist_m": 25.98,
+       "candidate_nearest_opp_m": 5.41,
+       "candidate_support_m": 6.23,
+       "candidate_next_options": 3,
+       "candidate_fail_reasons": [
+        "距離15m以上（ショートパスでない）"
+       ],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 21.53,
+       "actual_receiver": "Moe Tomoe",
+       "actual_end_zone": "ファイナルサード右ワイド",
+       "actual_gain_m": 25.65,
+       "actual_dist_m": 25.66,
+       "actual_stage_like": "崩し（H-1の段分類は使わない）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 3,
+       "opps_behind": 1
+      }
+     ],
+     "stage1_chosen": [
+      {
+       "date": "2029-08-26",
+       "opponent": "AC長野パルセイロ・レディース",
+       "minute": 11.9,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "自陣サード右ハーフスペース",
+       "candidate": "Sasai",
+       "candidate_zone": "自陣サード右ハーフスペース",
+       "candidate_fwd_m": 11.99,
+       "candidate_dist_m": 13.29,
+       "candidate_nearest_opp_m": 7.44,
+       "candidate_support_m": 8.25,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 17.63,
+       "actual_receiver": "Yua Sasai",
+       "actual_end_zone": "自陣サード右ハーフスペース",
+       "actual_gain_m": 12.12,
+       "actual_dist_m": 13.29,
+       "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 4,
+       "opps_behind": 0
+      },
+      {
+       "date": "2029-10-24",
+       "opponent": "三菱重工浦和レッズレディース",
+       "minute": 88.7,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ミドルサード右ハーフスペース",
+       "candidate": "Sasai",
+       "candidate_zone": "ファイナルサード右ハーフスペース",
+       "candidate_fwd_m": 13.93,
+       "candidate_dist_m": 14.21,
+       "candidate_nearest_opp_m": 4.53,
+       "candidate_support_m": 4.19,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 15.74,
+       "actual_receiver": "Yua Sasai",
+       "actual_end_zone": "ファイナルサード右ハーフスペース",
+       "actual_gain_m": 13.08,
+       "actual_dist_m": 13.44,
+       "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 5,
+       "opps_behind": 1
+      },
+      {
+       "date": "2029-08-26",
+       "opponent": "AC長野パルセイロ・レディース",
+       "minute": 45.1,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ミドルサード右ワイド",
+       "candidate": "Sasai",
+       "candidate_zone": "ミドルサード右ハーフスペース",
+       "candidate_fwd_m": 10.98,
+       "candidate_dist_m": 14.91,
+       "candidate_nearest_opp_m": 5.77,
+       "candidate_support_m": 14.5,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": true,
+       "other_fwd_m": 11.88,
+       "actual_receiver": "Yua Sasai",
+       "actual_end_zone": "ミドルサード右ハーフスペース",
+       "actual_gain_m": 14.93,
+       "actual_dist_m": 16.48,
+       "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 5,
+       "opps_behind": 1
+      }
+     ],
+     "stage1_not_chosen_final": [
+      {
+       "date": "2029-09-26",
+       "opponent": "セレッソ大阪ヤンマーレディース",
+       "minute": 15.4,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ファイナルサード右ハーフスペース",
+       "candidate": "Sasai",
+       "candidate_zone": "ファイナルサード右ハーフスペース",
+       "candidate_fwd_m": 6.33,
+       "candidate_dist_m": 7.66,
+       "candidate_nearest_opp_m": 4.19,
+       "candidate_support_m": 5.63,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 10.71,
+       "actual_receiver": "Patrícia Barreiros",
+       "actual_end_zone": "ファイナルサード中央",
+       "actual_gain_m": -4.61,
+       "actual_dist_m": 9.12,
+       "actual_stage_like": "崩し（H-1の段分類は使わない）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 5,
+       "opps_behind": 2
+      },
+      {
+       "date": "2029-10-20",
+       "opponent": "日テレ・東京ヴェルディベレーザ",
+       "minute": 11.5,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ファイナルサード右ワイド",
+       "candidate": "Sasai",
+       "candidate_zone": "ファイナルサード右ハーフスペース",
+       "candidate_fwd_m": 8.13,
+       "candidate_dist_m": 13.26,
+       "candidate_nearest_opp_m": 3.2,
+       "candidate_support_m": 9.31,
+       "candidate_next_options": 1,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": false,
+       "other_fwd_m": 10.75,
+       "actual_receiver": "Moe Tomoe",
+       "actual_end_zone": "ファイナルサード右ワイド",
+       "actual_gain_m": 9.97,
+       "actual_dist_m": 10.0,
+       "actual_stage_like": "崩し（H-1の段分類は使わない）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": false,
+       "mates_behind": 6,
+       "opps_behind": 3
+      },
+      {
+       "date": "2029-09-16",
+       "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+       "minute": 47.1,
+       "sender": "Namie Shimabukuro",
+       "sender_zone": "ファイナルサード右ワイド",
+       "candidate": "Sasai",
+       "candidate_zone": "ファイナルサード右ハーフスペース",
+       "candidate_fwd_m": 5.15,
+       "candidate_dist_m": 11.09,
+       "candidate_nearest_opp_m": 3.24,
+       "candidate_support_m": 9.15,
+       "candidate_next_options": 2,
+       "candidate_fail_reasons": [],
+       "other_candidate": "Tomoe",
+       "other_stage1_coord_ok": null,
+       "other_fwd_m": null,
+       "actual_receiver": "Yurara Hamada",
+       "actual_end_zone": "ファイナルサード右ワイド",
+       "actual_gain_m": 10.18,
+       "actual_dist_m": 10.19,
+       "actual_stage_like": "崩し（H-1の段分類は使わない）",
+       "actual_completed": true,
+       "shot15": false,
+       "xg15": 0.0,
+       "loss15": true,
+       "mates_behind": 7,
+       "opps_behind": 3
+      }
+     ]
+    }
+   }
+  },
+  "note": "体の向きは座標データに含まれないため本集計では判定しない。向きの目視確認対象は examples の場面一覧。"
+ },
+ "U-13": {
+  "all": {
+   "0-15分": {
+    "n": 152,
+    "shot_pct": 5.3,
+    "xg_per": 0.0077,
+    "dur_med": 19.6
+   },
+   "15-30分": {
+    "n": 160,
+    "shot_pct": 4.4,
+    "xg_per": 0.0079,
+    "dur_med": 16.6
+   },
+   "30-45分": {
+    "n": 152,
+    "shot_pct": 5.9,
+    "xg_per": 0.0111,
+    "dur_med": 20.8
+   },
+   "45-60分": {
+    "n": 171,
+    "shot_pct": 5.3,
+    "xg_per": 0.0187,
+    "dur_med": 18.5
+   },
+   "60-75分": {
+    "n": 145,
+    "shot_pct": 3.4,
+    "xg_per": 0.0017,
+    "dur_med": 17.2
+   },
+   "75-90+分": {
+    "n": 180,
+    "shot_pct": 9.4,
+    "xg_per": 0.0057,
+    "dur_med": 24.8
+   }
+  },
+  "no_beleza": {
+   "0-15分": {
+    "n": 122,
+    "shot_pct": 5.7,
+    "xg_per": 0.004,
+    "dur_med": 18.1
+   },
+   "15-30分": {
+    "n": 132,
+    "shot_pct": 3.8,
+    "xg_per": 0.0008,
+    "dur_med": 15.8
+   },
+   "30-45分": {
+    "n": 113,
+    "shot_pct": 2.7,
+    "xg_per": 0.0062,
+    "dur_med": 20.5
+   },
+   "45-60分": {
+    "n": 132,
+    "shot_pct": 5.3,
+    "xg_per": 0.0214,
+    "dur_med": 18.9
+   },
+   "60-75分": {
+    "n": 110,
+    "shot_pct": 3.6,
+    "xg_per": 0.0017,
+    "dur_med": 19.5
+   },
+   "75-90+分": {
+    "n": 142,
+    "shot_pct": 9.9,
+    "xg_per": 0.0042,
+    "dur_med": 23.9
+   }
+  }
+ },
+ "U-16": {
+  "all": {
+   "0-15分": {
+    "n": 158,
+    "shot_pct": 7.0,
+    "xg_per": 0.0109,
+    "dur_med": 20.2
+   },
+   "15-30分": {
+    "n": 154,
+    "shot_pct": 4.5,
+    "xg_per": 0.0089,
+    "dur_med": 18.5
+   },
+   "30-45分": {
+    "n": 150,
+    "shot_pct": 8.7,
+    "xg_per": 0.0135,
+    "dur_med": 18.0
+   },
+   "45-60分": {
+    "n": 175,
+    "shot_pct": 11.4,
+    "xg_per": 0.0123,
+    "dur_med": 14.2
+   },
+   "60-75分": {
+    "n": 146,
+    "shot_pct": 7.5,
+    "xg_per": 0.0122,
+    "dur_med": 21.0
+   },
+   "75-90+分": {
+    "n": 175,
+    "shot_pct": 12.0,
+    "xg_per": 0.0204,
+    "dur_med": 17.0
+   }
+  },
+  "no_beleza": {
+   "0-15分": {
+    "n": 128,
+    "shot_pct": 6.2,
+    "xg_per": 0.01,
+    "dur_med": 20.2
+   },
+   "15-30分": {
+    "n": 128,
+    "shot_pct": 4.7,
+    "xg_per": 0.0107,
+    "dur_med": 17.6
+   },
+   "30-45分": {
+    "n": 118,
+    "shot_pct": 9.3,
+    "xg_per": 0.014,
+    "dur_med": 18.0
+   },
+   "45-60分": {
+    "n": 132,
+    "shot_pct": 13.6,
+    "xg_per": 0.0163,
+    "dur_med": 16.4
+   },
+   "60-75分": {
+    "n": 109,
+    "shot_pct": 8.3,
+    "xg_per": 0.0161,
+    "dur_med": 20.5
+   },
+   "75-90+分": {
+    "n": 140,
+    "shot_pct": 12.9,
+    "xg_per": 0.0251,
+    "dur_med": 17.9
+   }
+  }
+ },
+ "U-14": {
+  "all": {
+   "リード": {
+    "n": 333,
+    "shot_pct": 6.6,
+    "xg_per": 0.011,
+    "dur_med": 22.5
+   },
+   "同点": {
+    "n": 535,
+    "shot_pct": 4.3,
+    "xg_per": 0.0046,
+    "dur_med": 17.2
+   },
+   "ビハインド": {
+    "n": 92,
+    "shot_pct": 10.9,
+    "xg_per": 0.0269,
+    "dur_med": 25.0
+   }
+  },
+  "no_beleza": {
+   "リード": {
+    "n": 333,
+    "shot_pct": 6.6,
+    "xg_per": 0.011,
+    "dur_med": 22.5
+   },
+   "同点": {
+    "n": 418,
+    "shot_pct": 4.3,
+    "xg_per": 0.003,
+    "dur_med": 16.6
+   },
+   "ビハインド": {
+    "n": 0,
+    "shot_pct": null,
+    "xg_per": null,
+    "dur_med": null
+   }
+  }
+ },
+ "U-15": {
+  "all": {
+   "n": 87,
+   "shot_pct": 12.6,
+   "xg_per": 0.0217,
+   "dur_med": 29.5
+  },
+  "by_lane": {
+   "中央": {
+    "n": 11,
+    "shot_pct": 27.3,
+    "xg_per": 0.0612,
+    "dur_med": 9.5
+   },
+   "ハーフスペース": {
+    "n": 25,
+    "shot_pct": 16.0,
+    "xg_per": 0.0307,
+    "dur_med": 6.5
+   },
+   "ワイド": {
+    "n": 51,
+    "shot_pct": 7.8,
+    "xg_per": 0.0087,
+    "dur_med": 33.8
+   }
+  },
+  "by_score_noj": {
+   "リード": {
+    "n": 27,
+    "shot_pct": 7.4,
+    "xg_per": 0.021,
+    "dur_med": 27.8
+   },
+   "同点": {
+    "n": 45,
+    "shot_pct": 11.1,
+    "xg_per": 0.012,
+    "dur_med": 31.8
+   },
+   "ビハインド": {
+    "n": 15,
+    "shot_pct": 26.7,
+    "xg_per": 0.0519,
+    "dur_med": 26.0
+   }
+  },
+  "compare_def_third": {
+   "n": 558,
+   "shot_pct": 4.3,
+   "xg_per": 0.0068,
+   "dur_med": 22.9
+  }
+ },
+ "U-12": {
+  "long30m": {
+   "n": 43,
+   "shot_pct": 0.0,
+   "arrive_ft_pct": 37.2,
+   "dur_med": 31.2,
+   "xg_per": 0.0,
+   "end_final_pct": 37.2,
+   "end_own_pct": 2.3
+  },
+  "short30m": {
+   "n": 37,
+   "shot_pct": 13.5,
+   "arrive_ft_pct": 67.6,
+   "dur_med": 40.2,
+   "xg_per": 0.0321,
+   "end_final_pct": 67.6,
+   "end_own_pct": 2.7
+  },
+  "long_by_start_lane": {
+   "中央": {
+    "n": 19,
+    "shot_pct": 0.0,
+    "arrive_ft_pct": 42.1,
+    "dur_med": 23.2,
+    "xg_per": 0.0,
+    "end_final_pct": 42.1,
+    "end_own_pct": 5.3
+   },
+   "ハーフスペース": {
+    "n": 19,
+    "shot_pct": 0.0,
+    "arrive_ft_pct": 36.8,
+    "dur_med": 31.0,
+    "xg_per": 0.0,
+    "end_final_pct": 36.8,
+    "end_own_pct": 0.0
+   },
+   "ワイド": {
+    "n": 5,
+    "shot_pct": 0.0,
+    "arrive_ft_pct": 20.0,
+    "dur_med": 39.2,
+    "xg_per": 0.0,
+    "end_final_pct": 20.0,
+    "end_own_pct": 0.0
+   }
+  },
+  "long_no_beleza": {
+   "n": 33,
+   "shot_pct": 0.0,
+   "arrive_ft_pct": 48.5,
+   "dur_med": 33.5,
+   "xg_per": 0.0,
+   "end_final_pct": 48.5,
+   "end_own_pct": 0.0
+  },
+  "short_no_beleza": {
+   "n": 27,
+   "shot_pct": 14.8,
+   "arrive_ft_pct": 63.0,
+   "dur_med": 39.2,
+   "xg_per": 0.0437,
+   "end_final_pct": 63.0,
+   "end_own_pct": 3.7
+  }
+ }
+}
