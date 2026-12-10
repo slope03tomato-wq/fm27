@@ -1,0 +1,1178 @@
+{
+ "denominators": {
+  "noj_seqs": 958,
+  "opp_seqs": 960,
+  "expected": {
+   "noj_seqs": 958,
+   "opp_seqs": 960
+  },
+  "shots_match_noj": true,
+  "shots_match_opp": true,
+  "gk_rows": 80
+ },
+ "xg_diag_per_match": [
+  {
+   "date": "2029-08-26",
+   "opponent": "AC長野パルセイロ・レディース",
+   "nojima": {
+    "shots": 8,
+    "xg_steps": 8,
+    "matched": 8,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "opp_team": {
+    "shots": 5,
+    "xg_steps": 5,
+    "matched": 5,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  },
+  {
+   "date": "2029-09-01",
+   "opponent": "アルビレックス新潟レディース",
+   "opp_team": {
+    "shots": 7,
+    "xg_steps": 7,
+    "matched": 7,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "nojima": {
+    "shots": 11,
+    "xg_steps": 11,
+    "matched": 11,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  },
+  {
+   "date": "2029-09-16",
+   "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+   "nojima": {
+    "shots": 6,
+    "xg_steps": 6,
+    "matched": 6,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "opp_team": {
+    "shots": 5,
+    "xg_steps": 5,
+    "matched": 5,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  },
+  {
+   "date": "2029-09-22",
+   "opponent": "RB大宮アルディージャWOMEN",
+   "nojima": {
+    "shots": 10,
+    "xg_steps": 10,
+    "matched": 10,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "opp_team": {
+    "shots": 7,
+    "xg_steps": 7,
+    "matched": 7,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "opp_team": {
+    "shots": 8,
+    "xg_steps": 8,
+    "matched": 8,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "nojima": {
+    "shots": 14,
+    "xg_steps": 14,
+    "matched": 14,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  },
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "nojima": {
+    "shots": 13,
+    "xg_steps": 13,
+    "matched": 13,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "opp_team": {
+    "shots": 4,
+    "xg_steps": 4,
+    "matched": 4,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  },
+  {
+   "date": "2029-10-13",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "nojima": {
+    "shots": 10,
+    "xg_steps": 10,
+    "matched": 10,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "opp_team": {
+    "shots": 8,
+    "xg_steps": 8,
+    "matched": 8,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  },
+  {
+   "date": "2029-10-20",
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "opp_team": {
+    "shots": 16,
+    "xg_steps": 16,
+    "matched": 16,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "nojima": {
+    "shots": 9,
+    "xg_steps": 9,
+    "matched": 9,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  },
+  {
+   "date": "2029-10-24",
+   "opponent": "三菱重工浦和レッズレディース",
+   "nojima": {
+    "shots": 5,
+    "xg_steps": 5,
+    "matched": 5,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "opp_team": {
+    "shots": 3,
+    "xg_steps": 3,
+    "matched": 3,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
+  }
+ ],
+ "registration_delay": {
+  "nojima": {
+   "shots": 86,
+   "xg_total": 14.039,
+   "delay_s_median": 1.75,
+   "delay_s_max": 16.0,
+   "over_16_frames": {
+    "n": 23,
+    "xg": 2.026
+   },
+   "over_20_frames": {
+    "n": 20,
+    "xg": 1.611
+   },
+   "over_4s": {
+    "n": 23,
+    "xg": 2.026
+   },
+   "over_15s": {
+    "n": 1,
+    "xg": 0.035
+   },
+   "negative": {
+    "n": 0,
+    "xg": 0
+   }
+  },
+  "opponent": {
+   "shots": 63,
+   "xg_total": 7.427,
+   "delay_s_median": 1.75,
+   "delay_s_max": 16.25,
+   "over_16_frames": {
+    "n": 15,
+    "xg": 1.764
+   },
+   "over_20_frames": {
+    "n": 13,
+    "xg": 1.4
+   },
+   "over_4s": {
+    "n": 15,
+    "xg": 1.764
+   },
+   "over_15s": {
+    "n": 2,
+    "xg": 0.361
+   },
+   "negative": {
+    "n": 0,
+    "xg": 0
+   }
+  }
+ },
+ "leak": {
+  "nojima": {
+   "n": 958,
+   "shot_seqs": 83,
+   "xg_total_old": 12.638,
+   "xg_total_new": 14.039,
+   "undercounted_seqs": 18,
+   "undercounted_xg": 1.585,
+   "shot_seqs_with_zero_old_xg": 18,
+   "overcounted_seqs": 3,
+   "overcounted_xg": 0.183,
+   "no_shot_seqs_with_old_xg": 3,
+   "opp_xg_15after_total_old": 3.958,
+   "opp_xg_15after_total_new": 4.12,
+   "opp_xg_15after_diff_seqs": 10
+  },
+  "opponent": {
+   "n": 960,
+   "shot_seqs": 55,
+   "xg_total_old": 8.57,
+   "xg_total_new": 7.252,
+   "undercounted_seqs": 11,
+   "undercounted_xg": 0.957,
+   "shot_seqs_with_zero_old_xg": 8,
+   "overcounted_seqs": 10,
+   "overcounted_xg": 2.276,
+   "no_shot_seqs_with_old_xg": 10,
+   "opp_xg_15after_total_old": 3.907,
+   "opp_xg_15after_total_new": 4.408,
+   "opp_xg_15after_diff_seqs": 7
+  }
+ },
+ "F-13_opp_by_band": {
+  "all": {
+   "0-15分": {
+    "n": 152,
+    "shot_seqs": 8,
+    "shots": 8,
+    "rate_pct": 5.3,
+    "xg_per_old": 0.0077,
+    "xg_per_new": 0.0056,
+    "xg_total_old": 1.168,
+    "xg_total_new": 0.855,
+    "dur_med": 19.6
+   },
+   "15-30分": {
+    "n": 160,
+    "shot_seqs": 7,
+    "shots": 11,
+    "rate_pct": 4.4,
+    "xg_per_old": 0.0079,
+    "xg_per_new": 0.0098,
+    "xg_total_old": 1.261,
+    "xg_total_new": 1.56,
+    "dur_med": 16.6
+   },
+   "30-45分": {
+    "n": 152,
+    "shot_seqs": 9,
+    "shots": 9,
+    "rate_pct": 5.9,
+    "xg_per_old": 0.0111,
+    "xg_per_new": 0.0113,
+    "xg_total_old": 1.682,
+    "xg_total_new": 1.713,
+    "dur_med": 20.8
+   },
+   "45-60分": {
+    "n": 171,
+    "shot_seqs": 9,
+    "shots": 10,
+    "rate_pct": 5.3,
+    "xg_per_old": 0.0187,
+    "xg_per_new": 0.0083,
+    "xg_total_old": 3.194,
+    "xg_total_new": 1.418,
+    "dur_med": 18.5
+   },
+   "60-75分": {
+    "n": 145,
+    "shot_seqs": 5,
+    "shots": 5,
+    "rate_pct": 3.4,
+    "xg_per_old": 0.0017,
+    "xg_per_new": 0.0019,
+    "xg_total_old": 0.241,
+    "xg_total_new": 0.273,
+    "dur_med": 17.2
+   },
+   "75-90+分": {
+    "n": 180,
+    "shot_seqs": 17,
+    "shots": 19,
+    "rate_pct": 9.4,
+    "xg_per_old": 0.0057,
+    "xg_per_new": 0.008,
+    "xg_total_old": 1.025,
+    "xg_total_new": 1.432,
+    "dur_med": 24.8
+   }
+  },
+  "no_beleza": {
+   "0-15分": {
+    "n": 122,
+    "shot_seqs": 7,
+    "shots": 7,
+    "rate_pct": 5.7,
+    "xg_per_old": 0.004,
+    "xg_per_new": 0.0043,
+    "xg_total_old": 0.487,
+    "xg_total_new": 0.524,
+    "dur_med": 18.1
+   },
+   "15-30分": {
+    "n": 132,
+    "shot_seqs": 5,
+    "shots": 6,
+    "rate_pct": 3.8,
+    "xg_per_old": 0.0008,
+    "xg_per_new": 0.0031,
+    "xg_total_old": 0.107,
+    "xg_total_new": 0.406,
+    "dur_med": 15.8
+   },
+   "30-45分": {
+    "n": 113,
+    "shot_seqs": 3,
+    "shots": 3,
+    "rate_pct": 2.7,
+    "xg_per_old": 0.0062,
+    "xg_per_new": 0.0062,
+    "xg_total_old": 0.697,
+    "xg_total_new": 0.697,
+    "dur_med": 20.5
+   },
+   "45-60分": {
+    "n": 132,
+    "shot_seqs": 7,
+    "shots": 7,
+    "rate_pct": 5.3,
+    "xg_per_old": 0.0214,
+    "xg_per_new": 0.0079,
+    "xg_total_old": 2.822,
+    "xg_total_new": 1.045,
+    "dur_med": 18.9
+   },
+   "60-75分": {
+    "n": 110,
+    "shot_seqs": 4,
+    "shots": 4,
+    "rate_pct": 3.6,
+    "xg_per_old": 0.0017,
+    "xg_per_new": 0.002,
+    "xg_total_old": 0.189,
+    "xg_total_new": 0.221,
+    "dur_med": 19.5
+   },
+   "75-90+分": {
+    "n": 142,
+    "shot_seqs": 14,
+    "shots": 15,
+    "rate_pct": 9.9,
+    "xg_per_old": 0.0042,
+    "xg_per_new": 0.0068,
+    "xg_total_old": 0.603,
+    "xg_total_new": 0.97,
+    "dur_med": 23.9
+   }
+  }
+ },
+ "T-16_noj_by_band": {
+  "all": {
+   "0-15分": {
+    "n": 158,
+    "shot_seqs": 11,
+    "shots": 13,
+    "rate_pct": 7.0,
+    "xg_per_old": 0.0109,
+    "xg_per_new": 0.0128,
+    "xg_total_old": 1.719,
+    "xg_total_new": 2.016,
+    "dur_med": 20.2
+   },
+   "15-30分": {
+    "n": 154,
+    "shot_seqs": 7,
+    "shots": 7,
+    "rate_pct": 4.5,
+    "xg_per_old": 0.0089,
+    "xg_per_new": 0.011,
+    "xg_total_old": 1.375,
+    "xg_total_new": 1.688,
+    "dur_med": 18.5
+   },
+   "30-45分": {
+    "n": 150,
+    "shot_seqs": 13,
+    "shots": 14,
+    "rate_pct": 8.7,
+    "xg_per_old": 0.0135,
+    "xg_per_new": 0.0146,
+    "xg_total_old": 2.027,
+    "xg_total_new": 2.189,
+    "dur_med": 18.0
+   },
+   "45-60分": {
+    "n": 175,
+    "shot_seqs": 20,
+    "shots": 20,
+    "rate_pct": 11.4,
+    "xg_per_old": 0.0123,
+    "xg_per_new": 0.0126,
+    "xg_total_old": 2.156,
+    "xg_total_new": 2.213,
+    "dur_med": 14.2
+   },
+   "60-75分": {
+    "n": 146,
+    "shot_seqs": 11,
+    "shots": 11,
+    "rate_pct": 7.5,
+    "xg_per_old": 0.0122,
+    "xg_per_new": 0.0127,
+    "xg_total_old": 1.783,
+    "xg_total_new": 1.849,
+    "dur_med": 21.0
+   },
+   "75-90+分": {
+    "n": 175,
+    "shot_seqs": 21,
+    "shots": 21,
+    "rate_pct": 12.0,
+    "xg_per_old": 0.0204,
+    "xg_per_new": 0.0233,
+    "xg_total_old": 3.578,
+    "xg_total_new": 4.084,
+    "dur_med": 17.0
+   }
+  },
+  "no_beleza": {
+   "0-15分": {
+    "n": 128,
+    "shot_seqs": 8,
+    "shots": 8,
+    "rate_pct": 6.2,
+    "xg_per_old": 0.01,
+    "xg_per_new": 0.0123,
+    "xg_total_old": 1.279,
+    "xg_total_new": 1.576,
+    "dur_med": 20.2
+   },
+   "15-30分": {
+    "n": 128,
+    "shot_seqs": 6,
+    "shots": 6,
+    "rate_pct": 4.7,
+    "xg_per_old": 0.0107,
+    "xg_per_new": 0.0108,
+    "xg_total_old": 1.375,
+    "xg_total_new": 1.379,
+    "dur_med": 17.6
+   },
+   "30-45分": {
+    "n": 118,
+    "shot_seqs": 11,
+    "shots": 12,
+    "rate_pct": 9.3,
+    "xg_per_old": 0.014,
+    "xg_per_new": 0.0154,
+    "xg_total_old": 1.651,
+    "xg_total_new": 1.813,
+    "dur_med": 18.0
+   },
+   "45-60分": {
+    "n": 132,
+    "shot_seqs": 18,
+    "shots": 18,
+    "rate_pct": 13.6,
+    "xg_per_old": 0.0163,
+    "xg_per_new": 0.0165,
+    "xg_total_old": 2.148,
+    "xg_total_new": 2.172,
+    "dur_med": 16.4
+   },
+   "60-75分": {
+    "n": 109,
+    "shot_seqs": 9,
+    "shots": 9,
+    "rate_pct": 8.3,
+    "xg_per_old": 0.0161,
+    "xg_per_new": 0.0161,
+    "xg_total_old": 1.75,
+    "xg_total_new": 1.75,
+    "dur_med": 20.5
+   },
+   "75-90+分": {
+    "n": 140,
+    "shot_seqs": 18,
+    "shots": 18,
+    "rate_pct": 12.9,
+    "xg_per_old": 0.0251,
+    "xg_per_new": 0.028,
+    "xg_total_old": 3.52,
+    "xg_total_new": 3.919,
+    "dur_med": 17.9
+   }
+  }
+ },
+ "F-14_opp_by_score": {
+  "all": {
+   "リード": {
+    "n": 333,
+    "shot_seqs": 22,
+    "shots": 24,
+    "rate_pct": 6.6,
+    "xg_per_old": 0.011,
+    "xg_per_new": 0.0075,
+    "xg_total_old": 3.659,
+    "xg_total_new": 2.491,
+    "dur_med": 22.5
+   },
+   "同点": {
+    "n": 535,
+    "shot_seqs": 23,
+    "shots": 23,
+    "rate_pct": 4.3,
+    "xg_per_old": 0.0046,
+    "xg_per_new": 0.0041,
+    "xg_total_old": 2.44,
+    "xg_total_new": 2.217,
+    "dur_med": 17.2
+   },
+   "ビハインド": {
+    "n": 92,
+    "shot_seqs": 10,
+    "shots": 15,
+    "rate_pct": 10.9,
+    "xg_per_old": 0.0269,
+    "xg_per_new": 0.0277,
+    "xg_total_old": 2.472,
+    "xg_total_new": 2.544,
+    "dur_med": 25.0
+   }
+  },
+  "no_beleza": {
+   "リード": {
+    "n": 333,
+    "shot_seqs": 22,
+    "shots": 24,
+    "rate_pct": 6.6,
+    "xg_per_old": 0.011,
+    "xg_per_new": 0.0075,
+    "xg_total_old": 3.659,
+    "xg_total_new": 2.491,
+    "dur_med": 22.5
+   },
+   "同点": {
+    "n": 418,
+    "shot_seqs": 18,
+    "shots": 18,
+    "rate_pct": 4.3,
+    "xg_per_old": 0.003,
+    "xg_per_new": 0.0033,
+    "xg_total_old": 1.245,
+    "xg_total_new": 1.372,
+    "dur_med": 16.6
+   },
+   "ビハインド": {
+    "n": 0,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": null,
+    "xg_per_old": null,
+    "xg_per_new": null,
+    "xg_total_old": 0,
+    "xg_total_new": 0,
+    "dur_med": null
+   }
+  },
+  "beleza_only": {
+   "リード": {
+    "n": 0,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": null,
+    "xg_per_old": null,
+    "xg_per_new": null,
+    "xg_total_old": 0,
+    "xg_total_new": 0,
+    "dur_med": null
+   },
+   "同点": {
+    "n": 117,
+    "shot_seqs": 5,
+    "shots": 5,
+    "rate_pct": 4.3,
+    "xg_per_old": 0.0102,
+    "xg_per_new": 0.0072,
+    "xg_total_old": 1.195,
+    "xg_total_new": 0.845,
+    "dur_med": 21.8
+   },
+   "ビハインド": {
+    "n": 92,
+    "shot_seqs": 10,
+    "shots": 15,
+    "rate_pct": 10.9,
+    "xg_per_old": 0.0269,
+    "xg_per_new": 0.0277,
+    "xg_total_old": 2.472,
+    "xg_total_new": 2.544,
+    "dur_med": 25.0
+   }
+  }
+ },
+ "F-15_opp_final_start": {
+  "all": {
+   "n": 87,
+   "shot_seqs": 11,
+   "shots": 12,
+   "rate_pct": 12.6,
+   "xg_per_old": 0.0217,
+   "xg_per_new": 0.0171,
+   "xg_total_old": 1.885,
+   "xg_total_new": 1.488,
+   "dur_med": 29.5
+  },
+  "by_lane": {
+   "中央": {
+    "n": 11,
+    "shot_seqs": 3,
+    "shots": 3,
+    "rate_pct": 27.3,
+    "xg_per_old": 0.0612,
+    "xg_per_new": 0.0382,
+    "xg_total_old": 0.673,
+    "xg_total_new": 0.42,
+    "dur_med": 9.5
+   },
+   "ハーフスペース": {
+    "n": 25,
+    "shot_seqs": 4,
+    "shots": 5,
+    "rate_pct": 16.0,
+    "xg_per_old": 0.0307,
+    "xg_per_new": 0.0249,
+    "xg_total_old": 0.767,
+    "xg_total_new": 0.624,
+    "dur_med": 6.5
+   },
+   "ワイド": {
+    "n": 51,
+    "shot_seqs": 4,
+    "shots": 4,
+    "rate_pct": 7.8,
+    "xg_per_old": 0.0087,
+    "xg_per_new": 0.0087,
+    "xg_total_old": 0.444,
+    "xg_total_new": 0.444,
+    "dur_med": 33.8
+   }
+  },
+  "by_start_third": {
+   "自陣サード": {
+    "n": 558,
+    "shot_seqs": 24,
+    "shots": 27,
+    "rate_pct": 4.3,
+    "xg_per_old": 0.0068,
+    "xg_per_new": 0.0049,
+    "xg_total_old": 3.809,
+    "xg_total_new": 2.755,
+    "dur_med": 22.9
+   },
+   "ミドルサード": {
+    "n": 315,
+    "shot_seqs": 20,
+    "shots": 23,
+    "rate_pct": 6.3,
+    "xg_per_old": 0.0091,
+    "xg_per_new": 0.0096,
+    "xg_total_old": 2.877,
+    "xg_total_new": 3.008,
+    "dur_med": 13.8
+   },
+   "ファイナルサード": {
+    "n": 87,
+    "shot_seqs": 11,
+    "shots": 12,
+    "rate_pct": 12.6,
+    "xg_per_old": 0.0217,
+    "xg_per_new": 0.0171,
+    "xg_total_old": 1.885,
+    "xg_total_new": 1.488,
+    "dur_med": 29.5
+   }
+  },
+  "nojima_mirror": {
+   "自陣サード": {
+    "n": 464,
+    "shot_seqs": 31,
+    "shots": 31,
+    "rate_pct": 6.7,
+    "xg_per_old": 0.0089,
+    "xg_per_new": 0.0107,
+    "xg_total_old": 4.11,
+    "xg_total_new": 4.944,
+    "dur_med": 24.8
+   },
+   "ミドルサード": {
+    "n": 385,
+    "shot_seqs": 34,
+    "shots": 35,
+    "rate_pct": 8.8,
+    "xg_per_old": 0.0134,
+    "xg_per_new": 0.0147,
+    "xg_total_old": 5.164,
+    "xg_total_new": 5.663,
+    "dur_med": 13.5
+   },
+   "ファイナルサード": {
+    "n": 109,
+    "shot_seqs": 18,
+    "shots": 20,
+    "rate_pct": 16.5,
+    "xg_per_old": 0.0309,
+    "xg_per_new": 0.0315,
+    "xg_total_old": 3.363,
+    "xg_total_new": 3.432,
+    "dur_med": 14.0
+   }
+  }
+ },
+ "T-12_gk_start": {
+  "long30m": {
+   "n": 43,
+   "shot_seqs": 0,
+   "shots": 0,
+   "rate_pct": 0.0,
+   "xg_per_old": 0.0,
+   "xg_per_new": 0,
+   "xg_total_old": 0.0,
+   "xg_total_new": 0,
+   "dur_med": 31.2,
+   "arrive_ft_n": 16,
+   "arrive_ft_pct": 37.2,
+   "arrived": {
+    "n": 16,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": 0.0,
+    "xg_per_old": 0.0,
+    "xg_per_new": 0,
+    "xg_total_old": 0.0,
+    "xg_total_new": 0,
+    "dur_med": 30.5
+   }
+  },
+  "short30m": {
+   "n": 37,
+   "shot_seqs": 5,
+   "shots": 5,
+   "rate_pct": 13.5,
+   "xg_per_old": 0.0321,
+   "xg_per_new": 0.0321,
+   "xg_total_old": 1.189,
+   "xg_total_new": 1.189,
+   "dur_med": 40.2,
+   "arrive_ft_n": 25,
+   "arrive_ft_pct": 67.6,
+   "arrived": {
+    "n": 25,
+    "shot_seqs": 5,
+    "shots": 5,
+    "rate_pct": 20.0,
+    "xg_per_old": 0.0475,
+    "xg_per_new": 0.0475,
+    "xg_total_old": 1.189,
+    "xg_total_new": 1.189,
+    "dur_med": 44.2
+   }
+  },
+  "long_no_beleza": {
+   "n": 33,
+   "shot_seqs": 0,
+   "shots": 0,
+   "rate_pct": 0.0,
+   "xg_per_old": 0.0,
+   "xg_per_new": 0,
+   "xg_total_old": 0.0,
+   "xg_total_new": 0,
+   "dur_med": 33.5,
+   "arrive_ft_n": 16,
+   "arrive_ft_pct": 48.5,
+   "arrived": {
+    "n": 16,
+    "shot_seqs": 0,
+    "shots": 0,
+    "rate_pct": 0.0,
+    "xg_per_old": 0.0,
+    "xg_per_new": 0,
+    "xg_total_old": 0.0,
+    "xg_total_new": 0,
+    "dur_med": 30.5
+   }
+  },
+  "short_no_beleza": {
+   "n": 27,
+   "shot_seqs": 4,
+   "shots": 4,
+   "rate_pct": 14.8,
+   "xg_per_old": 0.0437,
+   "xg_per_new": 0.0437,
+   "xg_total_old": 1.181,
+   "xg_total_new": 1.181,
+   "dur_med": 39.2,
+   "arrive_ft_n": 17,
+   "arrive_ft_pct": 63.0,
+   "arrived": {
+    "n": 17,
+    "shot_seqs": 4,
+    "shots": 4,
+    "rate_pct": 23.5,
+    "xg_per_old": 0.0695,
+    "xg_per_new": 0.0695,
+    "xg_total_old": 1.181,
+    "xg_total_new": 1.181,
+    "dur_med": 44.2
+   }
+  }
+ },
+ "scan_multi_shot_seqs": {
+  "nojima": {
+   "label": "ノジマ",
+   "seqs": 958,
+   "shot_seqs": 83,
+   "shots_total": 86,
+   "multi_shot_seqs": 2,
+   "multi_pct_of_shot_seqs": 2.4,
+   "shots_beyond_first": 3,
+   "xg_first": 13.706,
+   "xg_beyond_first": 0.333,
+   "xg_beyond_share_pct": 2.4,
+   "xg_per_first_shot": 0.1651,
+   "xg_per_beyond_shot": 0.1109,
+   "by_match_multi": {
+    "2029-09-01": 1,
+    "2029-10-20": 1
+   },
+   "by_match_shot_seqs": {
+    "2029-08-26": 8,
+    "2029-09-01": 10,
+    "2029-09-16": 6,
+    "2029-09-22": 10,
+    "2029-09-26": 14,
+    "2029-10-07": 13,
+    "2029-10-13": 10,
+    "2029-10-20": 7,
+    "2029-10-24": 5
+   }
+  },
+  "opponent": {
+   "label": "相手",
+   "seqs": 960,
+   "shot_seqs": 55,
+   "shots_total": 62,
+   "multi_shot_seqs": 6,
+   "multi_pct_of_shot_seqs": 10.9,
+   "shots_beyond_first": 7,
+   "xg_first": 5.966,
+   "xg_beyond_first": 1.286,
+   "xg_beyond_share_pct": 17.7,
+   "xg_per_first_shot": 0.1085,
+   "xg_per_beyond_shot": 0.1837,
+   "by_match_multi": {
+    "2029-09-26": 1,
+    "2029-10-20": 4,
+    "2029-10-24": 1
+   },
+   "by_match_shot_seqs": {
+    "2029-08-26": 5,
+    "2029-09-01": 7,
+    "2029-09-16": 5,
+    "2029-09-22": 7,
+    "2029-09-26": 7,
+    "2029-10-07": 4,
+    "2029-10-13": 8,
+    "2029-10-20": 10,
+    "2029-10-24": 2
+   }
+  },
+  "nojima_no_beleza": {
+   "label": "ノジマ・ベレーザ除外",
+   "seqs": 755,
+   "shot_seqs": 70,
+   "shots_total": 71,
+   "multi_shot_seqs": 1,
+   "multi_pct_of_shot_seqs": 1.4,
+   "shots_beyond_first": 1,
+   "xg_first": 12.544,
+   "xg_beyond_first": 0.064,
+   "xg_beyond_share_pct": 0.5,
+   "xg_per_first_shot": 0.1792,
+   "xg_per_beyond_shot": 0.0642,
+   "by_match_multi": {
+    "2029-09-01": 1
+   },
+   "by_match_shot_seqs": {
+    "2029-08-26": 8,
+    "2029-09-01": 10,
+    "2029-09-22": 10,
+    "2029-09-26": 14,
+    "2029-10-07": 13,
+    "2029-10-13": 10,
+    "2029-10-24": 5
+   }
+  },
+  "opponent_no_beleza": {
+   "label": "相手・ベレーザ除外",
+   "seqs": 751,
+   "shot_seqs": 40,
+   "shots_total": 42,
+   "multi_shot_seqs": 2,
+   "multi_pct_of_shot_seqs": 5.0,
+   "shots_beyond_first": 2,
+   "xg_first": 3.554,
+   "xg_beyond_first": 0.309,
+   "xg_beyond_share_pct": 8.0,
+   "xg_per_first_shot": 0.0889,
+   "xg_per_beyond_shot": 0.1544,
+   "by_match_multi": {
+    "2029-09-26": 1,
+    "2029-10-24": 1
+   },
+   "by_match_shot_seqs": {
+    "2029-08-26": 5,
+    "2029-09-01": 7,
+    "2029-09-22": 7,
+    "2029-09-26": 7,
+    "2029-10-07": 4,
+    "2029-10-13": 8,
+    "2029-10-24": 2
+   }
+  }
+ },
+ "long_possession_duration_bins": {
+  "nojima": {
+   "0-10秒": {
+    "n": 303,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 3.3,
+    "xg_per_old": 0.007,
+    "xg_per_new": 0.007,
+    "xg_total_old": 2.107,
+    "xg_total_new": 2.122,
+    "dur_med": 4.0,
+    "opp_xg15after_per_old": 0.0061,
+    "opp_xg15after_per_new": 0.006,
+    "arrive_ft_pct": 39.3
+   },
+   "10-20秒": {
+    "n": 195,
+    "shot_seqs": 14,
+    "shots": 14,
+    "rate_pct": 7.2,
+    "xg_per_old": 0.0081,
+    "xg_per_new": 0.0097,
+    "xg_total_old": 1.578,
+    "xg_total_new": 1.893,
+    "dur_med": 14.8,
+    "opp_xg15after_per_old": 0.0049,
+    "opp_xg15after_per_new": 0.0056,
+    "arrive_ft_pct": 75.4
+   },
+   "20-30秒": {
+    "n": 139,
+    "shot_seqs": 9,
+    "shots": 9,
+    "rate_pct": 6.5,
+    "xg_per_old": 0.0065,
+    "xg_per_new": 0.0076,
+    "xg_total_old": 0.906,
+    "xg_total_new": 1.053,
+    "dur_med": 25.0,
+    "opp_xg15after_per_old": 0.0045,
+    "opp_xg15after_per_new": 0.0051,
+    "arrive_ft_pct": 79.9
+   },
+   "30-45秒": {
+    "n": 156,
+    "shot_seqs": 13,
+    "shots": 13,
+    "rate_pct": 8.3,
+    "xg_per_old": 0.0081,
+    "xg_per_new": 0.0092,
+    "xg_total_old": 1.265,
+    "xg_total_new": 1.429,
+    "dur_med": 36.4,
+    "opp_xg15after_per_old": 0.0016,
+    "opp_xg15after_per_new": 0.0016,
+    "arrive_ft_pct": 74.4
+   },
+   "45-60秒": {
+    "n": 84,
+    "shot_seqs": 15,
+    "shots": 15,
+    "rate_pct": 17.9,
+    "xg_per_old": 0.0323,
+    "xg_per_new": 0.0382,
+    "xg_total_old": 2.71,
+    "xg_total_new": 3.21,
+    "dur_med": 49.8,
+    "opp_xg15after_per_old": 0.0031,
+    "opp_xg15after_per_new": 0.0031,
+    "arrive_ft_pct": 89.3
+   },
+   "60-90秒": {
+    "n": 60,
+    "shot_seqs": 16,
+    "shots": 17,
+    "rate_pct": 26.7,
+    "xg_per_old": 0.0448,
+    "xg_per_new": 0.0504,
+    "xg_total_old": 2.689,
+    "xg_total_new": 3.026,
+    "dur_med": 71.2,
+    "opp_xg15after_per_old": 0.0,
+    "opp_xg15after_per_new": 0,
+    "arrive_ft_pct": 96.7
+   },
+   "90-超秒": {
+    "n": 18,
+    "shot_seqs": 6,
+    "shots": 8,
+    "rate_pct": 33.3,
+    "xg_per_old": 0.0769,
+    "xg_per_new": 0.0726,
+    "xg_total_old": 1.383,
+    "xg_total_new": 1.306,
+    "dur_med": 103.4,
+    "opp_xg15after_per_old": 0.0,
+    "opp_xg15after_per_new": 0,
+    "arrive_ft_pct": 100.0
+   }
+  },
+  "opponent": {
+   "0-10秒": {
+    "n": 290,
+    "shot_seqs": 6,
+    "shots": 6,
+    "rate_pct": 2.1,
+    "xg_per_old": 0.0058,
+    "xg_per_new": 0.0029,
+    "xg_total_old": 1.681,
+    "xg_total_new": 0.854,
+    "dur_med": 3.8,
+    "opp_xg15after_per_old": 0.0041,
+    "opp_xg15after_per_new": 0.0038,
+    "arrive_ft_pct": 29.7
+   },
+   "10-20秒": {
+    "n": 190,
+    "shot_seqs": 7,
+    "shots": 8,
+    "rate_pct": 3.7,
+    "xg_per_old": 0.0056,
+    "xg_per_new": 0.0027,
+    "xg_total_old": 1.062,
+    "xg_total_new": 0.51,
+    "dur_med": 15.0,
+    "opp_xg15after_per_old": 0.0017,
+    "opp_xg15after_per_new": 0.0042,
+    "arrive_ft_pct": 57.9
+   },
+   "20-30秒": {
+    "n": 110,
+    "shot_seqs": 4,
+    "shots": 4,
+    "rate_pct": 3.6,
+    "xg_per_old": 0.0063,
+    "xg_per_new": 0.0024,
+    "xg_total_old": 0.697,
+    "xg_total_new": 0.269,
+    "dur_med": 25.1,
+    "opp_xg15after_per_old": 0.0043,
+    "opp_xg15after_per_new": 0.0043,
+    "arrive_ft_pct": 66.4
+   },
+   "30-45秒": {
+    "n": 159,
+    "shot_seqs": 10,
+    "shots": 10,
+    "rate_pct": 6.3,
+    "xg_per_old": 0.0087,
+    "xg_per_new": 0.0093,
+    "xg_total_old": 1.38,
+    "xg_total_new": 1.472,
+    "dur_med": 37.0,
+    "opp_xg15after_per_old": 0.0085,
+    "opp_xg15after_per_new": 0.0092,
+    "arrive_ft_pct": 60.4
+   },
+   "45-60秒": {
+    "n": 101,
+    "shot_seqs": 9,
+    "shots": 11,
+    "rate_pct": 8.9,
+    "xg_per_old": 0.0042,
+    "xg_per_new": 0.0081,
+    "xg_total_old": 0.423,
+    "xg_total_new": 0.819,
+    "dur_med": 51.5,
+    "opp_xg15after_per_old": 0.0,
+    "opp_xg15after_per_new": 0.0001,
+    "arrive_ft_pct": 77.2
+   },
+   "60-90秒": {
+    "n": 71,
+    "shot_seqs": 9,
+    "shots": 9,
+    "rate_pct": 12.7,
+    "xg_per_old": 0.0219,
+    "xg_per_new": 0.0219,
+    "xg_total_old": 1.554,
+    "xg_total_new": 1.554,
+    "dur_med": 70.8,
+    "opp_xg15after_per_old": 0.0079,
+    "opp_xg15after_per_new": 0.0079,
+    "arrive_ft_pct": 87.3
+   },
+   "90-超秒": {
+    "n": 34,
+    "shot_seqs": 10,
+    "shots": 14,
+    "rate_pct": 29.4,
+    "xg_per_old": 0.0522,
+    "xg_per_new": 0.0522,
+    "xg_total_old": 1.774,
+    "xg_total_new": 1.774,
+    "dur_med": 107.5,
+    "opp_xg15after_per_old": 0.0,
+    "opp_xg15after_per_new": 0,
+    "arrive_ft_pct": 97.1
+   }
+  }
+ }
+}
