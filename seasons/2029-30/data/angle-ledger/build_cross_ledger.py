@@ -1,0 +1,566 @@
+#!/usr/bin/env python3
+"""angle保持版パーサー（2026-12-10、新ゲームモデル再検証用）。
+本家 build_cross_ledger.py との差分は2か所だけ: フルスナップショットで
+speed の次の varuint（angle=身体の向き、度）を捨てずに p[6] へ保持し、
+差分フレームでも pf&8 の角度差分を (prev+diff) mod 362 で追随する。
+それ以外は本家と同一。調査根拠: fmlens-facing-angle-investigation-2026-12-10.md
+"""
+"""クロス判定台帳ビルダー（原本の説明）。
+
+既存の .fmlens（FMMatchLens）全試合からクロスを1本ずつ抽出し、
+言語シート（files/templates/football-language.md）準拠の一般用語＋数値条件で記録する。
+ABC / B-high のような造語は使わない。判定は結果でなく上げる瞬間の状況で記録する。
+
+使い方:
+  python3 build_cross_ledger.py            # 既知の置き場所から全試合を集めて台帳を再生成
+  新試合の追加: .fmlens を files/data/2029-30/fmlens/ に置いて再実行するだけ。
+    ファイル名は YYYY-MM-DD-... 形式。対戦相手・ノジマのホーム/アウェイが
+    ファイル名から読めない場合は cross-ledger-matches.json に1行足す。
+  曖昧場面の修正: cross-ledger-labels.csv に cross_id,label,note を書くと
+    再生成後も保持され、確認待ちから外れる。
+
+出力（このフォルダ）:
+  cross-ledger.csv            全クロス明細（1行=1本）
+  cross-ledger-summary.md     条件別集計と読み方
+  cross-ledger-ambiguous.csv  確認待ち（曖昧場面のみ）
+  cross-ledger.json           集計の機械可読版
+"""
+import collections, csv, hashlib, json, math, pathlib, struct, sys, zlib
+
+BASE = pathlib.Path(__file__).resolve().parent
+GOAL = BASE.parents[2]                      # files/
+HOME = pathlib.Path.home()
+SEARCH_DIRS = [
+    GOAL / "data/2029-30/fmlens",
+    HOME / "workspace/your_files/deleted-goal-files/fm27-tactics-and-recruitment/data/2029-30/fmlens",
+    HOME / "workspace/user/files",
+]
+# ファイル名から読めない試合の上書き（日付キー）
+MATCH_OVERRIDES = {
+    "2029-10-20": dict(opponent="日テレ・東京ヴェルディベレーザ", nojima="away", score="1-3"),
+    "2029-10-24": dict(opponent="三菱重工浦和レッズレディース", nojima="home", score="1-0"),
+    "2029-08-26": dict(opponent="AC長野パルセイロ・レディース", nojima="home", score="3-0"),
+    "2029-09-01": dict(opponent="アルビレックス新潟レディース", nojima="away", score="2-0"),
+    "2029-09-16": dict(opponent="日テレ・東京ヴェルディベレーザ（カップ）", nojima="home", score="0-0"),
+    "2029-09-22": dict(opponent="RB大宮アルディージャWOMEN", nojima="home", score="0-0"),
+    "2029-09-26": dict(opponent="セレッソ大阪ヤンマーレディース", nojima="away", score="4-1"),
+    "2029-10-07": dict(opponent="ちふれASエルフェン埼玉", nojima="home", score="1-0"),
+    "2029-10-13": dict(opponent="ジェフユナイテッド市原・千葉レディース", nojima="home", score="1-1"),
+}
+MISSING_MATCHES = ["サンフレッチェ広島レジーナ戦 3-1（.fmlens未取得）",
+                   "マイナビ仙台レディース戦 カップ 2-0（.fmlens未取得）"]
+
+# ---------- fmlens 高速パーサ（FMLENS2 format 2.12、台帳に必要な項目のみ） ----------
+class R:
+    __slots__ = ("b", "o")
+    def __init__(self, b): self.b = b; self.o = 0
+    def byte(self): v = self.b[self.o]; self.o += 1; return v
+    def sbyte(self): v = struct.unpack_from("<b", self.b, self.o)[0]; self.o += 1; return v
+    def u16(self): v = struct.unpack_from("<H", self.b, self.o)[0]; self.o += 2; return v
+    def i16(self): v = struct.unpack_from("<h", self.b, self.o)[0]; self.o += 2; return v
+    def u32(self): v = struct.unpack_from("<I", self.b, self.o)[0]; self.o += 4; return v
+    def i32(self): v = struct.unpack_from("<i", self.b, self.o)[0]; self.o += 4; return v
+    def f32(self): v = struct.unpack_from("<f", self.b, self.o)[0]; self.o += 4; return v
+    def bytes(self, n): v = self.b[self.o:self.o + n]; self.o += n; return v
+    def varuint(self):
+        r = s = 0
+        while True:
+            x = self.b[self.o]; self.o += 1; r |= (x & 0x7f) << s; s += 7
+            if not (x & 0x80): return r
+    def varint(self):
+        raw = self.varuint(); return (raw >> 1) ^ -(raw & 1)
+    def floatxor(self, prev):
+        bits = struct.unpack("<I", struct.pack("<f", prev))[0] ^ self.varuint()
+        return struct.unpack("<f", struct.pack("<I", bits & 0xffffffff))[0]
+    def string(self):
+        n = self.varuint(); return self.bytes(n).decode()
+    @property
+    def atEnd(self): return self.o >= len(self.b)
+
+TEAM_FIELDS = ['goals','xg','possessionTime','shots','shotsOnTarget','shotsOffTarget','blockedShots',
+ 'clearCutChances','passes','passesCompleted','crosses','crossesCompleted','aerials','aerialsWon',
+ 'progressivePasses','finalThirdPasses','tacklesAttempted','tacklesWon','fouls','corners','offsides',
+ 'yellowCards','redCards','firstHalfShots','secondHalfShots']
+
+def read_team(r, prev):
+    mask = r.varuint(); out = dict(prev) if prev else {k: 0 for k in TEAM_FIELDS}
+    for bit, k in enumerate(TEAM_FIELDS):
+        if mask >> bit & 1:
+            out[k] = r.floatxor(out[k] if prev else 0) if k == 'xg' else (out[k] if prev else 0) + r.varint()
+    return out
+
+def skip_player_fields(r, p, mask):
+    """isOnPitch だけ拾い、他は読み飛ばす。"""
+    has = lambda b: (mask >> b) & 1
+    if has(0): r.varuint()                      # rating floatxor
+    if has(1): r.byte()                         # isSubstitute
+    if has(2): p[4] = r.byte() != 0             # isOnPitch
+    for bit in range(3, 9):
+        if has(bit): r.varint()
+    if has(9): r.varuint()                      # xg
+    if has(10): r.varuint()                     # xa
+    for bit in range(11, 43):
+        if bit == 36: continue                  # distanceM の有無フラグ自体は値を持たない
+        if bit == 37 and has(36): r.varuint()   # distanceM floatxor
+        if has(bit): r.varint()
+    if has(43): r.varint()
+    return p
+
+COMPACT = ((1 << 44) - 1) & ~(1 << 36)
+def read_full_player(r):
+    slot = r.varuint(); pid = r.varint(); team = 'away' if r.byte() == 1 else 'home'
+    x = r.i16() / 100; y = r.i16() / 100; r.varuint(); ang = r.varuint()
+    p = [slot, pid, team, x, False, y, ang]          # slot,pid,team,x,onpitch,y,angle(deg,361=不明)
+    skip_player_fields(r, p, COMPACT); r.varint()
+    return p
+
+def read_event(r):
+    e = {}
+    e['eventIndex'] = r.varint(); e['tick'] = r.varint(); e['lat'] = r.f32(); e['lon'] = r.f32()
+    e['team'] = 'away' if r.byte() == 1 else 'home'
+    e['playerSlot'] = r.varint(); e['playerId'] = r.varint()
+    e['receiverSlot'] = r.varint(); e['receiverId'] = r.varint()
+    e['eventType'] = r.varint(); e['flags'] = r.varint()
+    e['sequenceIndex'] = r.varint(); e['completionTick'] = r.varint()
+    n = r.varuint(); e['traj'] = [(r.f32(), r.f32()) for _ in range(n)]
+    return e
+
+def skip_tail(r, fn):
+    r.varuint(); tail = r.varuint()
+    return [fn(r) for _ in range(tail)]
+
+def skip_momentum(r):
+    r.f32(); r.varint(); r.varint(); r.varint()
+
+def skip_rating(r, nplayers):
+    if not r.byte(): return
+    mm = r.varuint()
+    if mm & 1: r.varuint()
+    if mm & 2: r.byte()
+    if mm & 4: r.byte()
+    for _ in range(nplayers):
+        mask = r.varuint(); has = lambda b: (mask >> b) & 1
+        if has(0):
+            changed = r.varuint()
+            for i in range(36):
+                if changed >> i & 1: r.byte()
+        for bit in (1, 2):
+            if has(bit): r.varint()
+        for bit in (3, 4, 5):
+            if has(bit): r.sbyte()
+        for bit in (6, 7, 8):
+            if has(bit): r.byte()
+        if has(9): r.varint()
+        if has(11): r.varuint()
+        if has(13): r.varuint()
+        for bit in (14, 15):
+            if has(bit): r.sbyte()
+        if has(16): r.varint()
+        if has(18):
+            r.varuint(); tail = r.varuint(); r.bytes(tail * 16)
+        for bit in (19, 20, 21, 22):
+            if has(bit): r.byte()
+
+def skip_tactics(r):
+    marker = r.byte()
+    if marker in (0, 1): return
+    if marker == 2: r.string(); return
+    if marker == 3:
+        n = r.varuint(); r.bytes(n); return
+    raise ValueError(f'tactics marker {marker}')
+
+def parse(path):
+    b = pathlib.Path(path).read_bytes(); r = R(b)
+    assert r.bytes(8) == b'FMLENS2\x00'
+    r.u16(); r.u16(); r.o = r.u32()
+    frames = []; events = {}
+    while not r.atEnd:
+        rt = r.byte()
+        if rt in (1, 5, 7, 3):
+            ln = r.u32(); r.u32(); r.bytes(ln)
+        elif rt == 4:
+            ln = r.u32(); r.u32(); r.bytes(ln); break
+        elif rt == 2:
+            tail = r.bytes(28); r.u32()
+            hr = R(tail); hr.u32(); comp = hr.u16(); hr.i32(); hr.i32()
+            fc = hr.u16(); ulen = hr.u32(); clen = hr.u32(); hr.u32()
+            payload = r.bytes(clen)
+            if comp == 1: payload = zlib.decompress(payload)
+            assert len(payload) == ulen
+            read_frames(payload, fc, frames, events)
+        else:
+            raise ValueError(f'unknown record {rt}')
+    return frames, sorted(events.values(), key=lambda e: (e['tick'], e['eventIndex']))
+
+def read_frames(payload, fc, frames, events):
+    r = R(payload); prev = None   # ブロック先頭はフルスナップショット（前ブロックから差分を継がない）
+    for _ in range(fc):
+        flags = r.byte(); roster = flags & 1; pitch = flags & 2
+        seq = (prev['sequence'] if prev else 0) + r.varint()
+        tick = (prev['tick'] if prev else 0) + r.varint()
+        dtick = (prev['displayTick'] if prev else 0) + r.varint()
+        cap = (prev['captured'] if prev else 0) + r.varint()
+        period = (prev['period'] if prev else 0) + r.varint()
+        poss = {0: None, 1: 'home', 2: 'away'}[r.byte()]
+        holder = r.varuint()
+        bx = (prev['ballX'] if prev else 0) + (r.varint() if flags & 4 else 0)
+        by = (prev['ballY'] if prev else 0) + (r.varint() if flags & 8 else 0)
+        bz = (prev['ballZ'] if prev else 0) + (r.varint() if flags & 16 else 0)
+        hw = prev['halfW'] if prev else 0; hl = prev['halfL'] if prev else 0
+        if pitch: hw = r.f32(); hl = r.f32()
+        home = read_team(r, prev['home'] if prev else None)
+        away = read_team(r, prev['away'] if prev else None)
+        if roster:
+            n = r.varuint(); players = [read_full_player(r) for _ in range(n)]
+        else:
+            players = []
+            for prior in prev['players']:
+                qx = round(prior[3] * 100) + r.varint(); qy = round(prior[5] * 100) + r.varint()
+                pf = r.byte()
+                if pf & 4: r.varint()
+                ang = prior[6] if len(prior) > 6 else 361
+                if pf & 8:
+                    d_ang = r.varint(); ang = (ang + d_ang) % 362
+                mask = r.varuint() if pf & 1 else 0
+                p = list(prior); p[3] = qx / 100; p[5] = qy / 100
+                if len(p) > 6: p[6] = ang
+                else: p.append(ang)
+                skip_player_fields(r, p, mask)
+                if pf & 2: r.varint()
+                players.append(p)
+        for e in skip_tail(r, read_event):
+            events[e['eventIndex']] = e
+        skip_tail(r, skip_momentum); skip_tail(r, skip_momentum)
+        skip_rating(r, len(players)); skip_tactics(r)
+        fr = dict(sequence=seq, tick=tick, displayTick=dtick, captured=cap, period=period,
+                  possession=poss, holderSlot=(holder - 1 if holder > 0 else None),
+                  ballX=bx, ballY=by, ballZ=bz, halfW=hw, halfL=hl,
+                  home=home, away=away, players=players)
+        frames.append(fr); prev = fr
+
+# ---------- 測定定義（言語シート準拠） ----------
+def lane_of(d):   # d=中央線からの横距離(m)。境界は内側に含める
+    return '中央' if d <= 9.16 else 'ハーフスペース' if d <= 20.16 else 'ワイド'
+def zone_of(lx, ay, halfL):
+    """lx: 攻撃側から見た横位置(+が左), ay: 中央から攻撃方向への縦位置(m)。"""
+    third = 'ファイナルサード' if ay > halfL / 3 else '自陣サード' if ay < -halfL / 3 else 'ミドルサード'
+    ln = lane_of(abs(lx))
+    side = '左' if lx > 9.16 else '右' if lx < -9.16 else ''
+    return third + (side + ln if ln != '中央' else ln)
+def height_class(h):
+    return 'ローボール' if h < 0.6 else 'ミドルボール' if h <= 1.8 else 'ハイボール'
+def dist_class(d):
+    return 'ショートパス' if d < 15 else 'ミドルパス' if d <= 30 else 'ロングパス'
+
+ORIENT = {}
+def norm(period, x, y):
+    """生座標 -> ホーム攻撃方向基準 (lx+ = ホーム左, ay+ = アウェイゴール方向)。
+    方向は試合・ピリオドごとにホームGKの位置から判定する（ORIENT）。"""
+    s = ORIENT.get(period, -1 if period == 1 else 1)
+    return (-s * x, s * y)
+
+def collect_matches():
+    seen = {}
+    for d in SEARCH_DIRS:
+        if not d.exists(): continue
+        for p in sorted(d.glob('*.fmlens')):
+            sha = hashlib.sha256(p.read_bytes()).hexdigest()
+            if sha not in seen: seen[sha] = p
+    matches = []
+    extra = {}
+    reg = BASE / 'cross-ledger-matches.json'
+    if reg.exists(): extra = json.loads(reg.read_text())
+    for sha, p in seen.items():
+        date = p.name[:10]
+        meta = dict(MATCH_OVERRIDES.get(date, {})); meta.update(extra.get(date, {}))
+        if 'opponent' not in meta:
+            meta = dict(opponent=p.stem, nojima='home' if 'Nojima' in p.name.split('-vs-')[0] else 'away', score='')
+        matches.append(dict(date=date, path=str(p), sha256=sha, **meta))
+    return sorted(matches, key=lambda m: m['date'])
+
+def player_names():
+    """浦和戦台本JSONのスロット→名前と、選手ID→名前（他試合のノジマ選手同定用）。"""
+    names = {}
+    p = GOAL / 'matches/2029-10-24-urawa/fmlens-analysis.json'
+    if p.exists():
+        for pl in json.loads(p.read_text()).get('lineup', []):
+            names[pl['slot']] = pl['name']
+    return names
+
+def extract(match, id2name):
+    frames, events = parse(match['path'])
+    frames = [f for f in frames if f['period'] < 3]
+    # 攻撃方向の判定: ホームGK(slot0)の平均yがある側がホームの守るゴール
+    ORIENT.clear()
+    for period in (1, 2):
+        ys = [p[5] for f in frames[::200] if f['period'] == period
+              for p in f['players'] if p[0] == 0 and p[4]]
+        if ys: ORIENT[period] = -1 if sum(ys) / len(ys) > 0 else 1
+    by_tick = {f['tick']: i for i, f in enumerate(frames)}
+    halfL = frames[-1]['halfL'] or 50.325
+    nojima = match['nojima']
+    # 保持局面（possession が同一チームで続く区間。None は直前継続）
+    seq_start = {}   # frame index -> (team, start displayTick, prev team, none-gap frames)
+    cur_team, cur_start, prev_team, gap = None, None, None, 0
+    for i, f in enumerate(frames):
+        if f['possession'] is None:
+            gap += 1
+        elif f['possession'] != cur_team:
+            prev_team, cur_team, cur_start = cur_team, f['possession'], f['displayTick']
+            seq_start[i] = (cur_team, cur_start, prev_team, gap); gap = 0
+        else:
+            gap = 0
+        f['_seq'] = (cur_team, cur_start, prev_team)
+    # 浦和戦で選手ID→名前を学習
+    slot_names = player_names() if match['date'] == '2029-10-24' else {}
+    rows = []
+    crosses = [e for e in events if e['eventType'] in (12, 13, 15, 16) and e['tick'] in by_tick]
+    for n, e in enumerate(crosses, 1):
+        i = by_tick[e['tick']]; f = frames[i]; period = f['period']
+        atk = e['team']; dfn = 'away' if atk == 'home' else 'home'
+        sign = 1 if atk == 'home' else -1     # 攻撃側基準へ鏡像
+        lx, ay = norm(period, e['lat'], e['lon']); lx, ay = sign * lx, sign * ay
+        if e['traj']:
+            elx, eay = norm(period, e['traj'][-1][0], e['traj'][-1][1]); elx, eay = sign * elx, sign * eay
+        else:
+            elx, eay = lx, ay
+        comp_i = by_tick.get(e['completionTick'], i)
+        max_h = max(frames[j]['ballZ'] / 100 for j in range(i, max(i, comp_i) + 1))
+        dist = math.hypot(elx - lx, eay - ay)
+        corner = bool(e['flags'] & 64)
+        # 局面: 保持局面開始からの経過（試合時計 displayTick 4tick=1秒）
+        team_seq, start_dt, prev_team = f['_seq']
+        elapsed = (f['displayTick'] - start_dt) / 4 if start_dt is not None else None
+        if corner:
+            phase = 'コーナーキック'
+        elif elapsed is not None and elapsed <= 15 and prev_team == dfn:
+            phase = '攻撃トランジション15秒以内'
+        elif elapsed is not None and elapsed > 15:
+            phase = '保持15秒以上'
+        else:
+            phase = '保持15秒以内（奪回直後でない）'
+        # エリア内人数・相手密度（蹴った時点）
+        box_atk = box_dfn = box_dfn_excl_gk = 0
+        opp_near_end = {5: 0, 10: 0}; nearest_opp_end = nearest_opp_kicker = None
+        for p in f['players']:
+            if not p[4]: continue
+            plx, pay = norm(period, p[3], p[5]); plx, pay = sign * plx, sign * pay
+            in_box = abs(plx) <= 20.16 and pay >= halfL - 16.5
+            is_gk = p[0] in (0, 18)
+            if p[2] == atk and in_box: box_atk += 1
+            if p[2] == dfn:
+                if in_box:
+                    box_dfn += 1
+                    if not is_gk: box_dfn_excl_gk += 1
+                d_end = math.hypot(plx - elx, pay - eay)
+                d_kick = math.hypot(plx - lx, pay - ay)
+                for rad in opp_near_end:
+                    if d_end <= rad: opp_near_end[rad] += 1
+                nearest_opp_end = d_end if nearest_opp_end is None else min(nearest_opp_end, d_end)
+                nearest_opp_kicker = d_kick if nearest_opp_kicker is None else min(nearest_opp_kicker, d_kick)
+        box_area = 40.32 * 16.5
+        # 直後xG: クロス後20フレーム以内の攻撃側xG増分（言語シート定義、帰属は近似）
+        j20 = min(i + 20, len(frames) - 1)
+        xg20 = frames[j20][atk]['xg'] - f[atk]['xg'] if frames[j20]['period'] == period else 0.0
+        # 15秒以内xG（補助）
+        j15 = i
+        while j15 + 1 < len(frames) and frames[j15 + 1]['period'] == period and \
+                frames[j15 + 1]['displayTick'] - f['displayTick'] <= 60:
+            j15 += 1
+        xg15 = frames[j15][atk]['xg'] - f[atk]['xg']
+        gslot = e['playerSlot'] + (18 if atk == 'away' else 0)
+        rslot = None if e['receiverSlot'] == 255 else e['receiverSlot'] + (18 if atk == 'away' else 0)
+        name = slot_names.get(gslot) or id2name.get(e['playerId']) or ''
+        if match['date'] == '2029-10-24' and name:
+            id2name[e['playerId']] = name
+        rname = slot_names.get(rslot) or id2name.get(e['receiverId']) or '' if rslot is not None else ''
+        # 曖昧判定（自動で断定せず確認待ちへ）
+        amb = []
+        if abs(max_h - 0.6) <= 0.05 or abs(max_h - 1.8) <= 0.05: amb.append('弾道境界付近')
+        if min(abs(abs(lx) - 9.16), abs(abs(lx) - 20.16)) <= 0.3: amb.append('レーン境界付近')
+        if abs(abs(ay) - halfL / 3) <= 0.5: amb.append('サード境界付近')
+        if not e['traj']: amb.append('軌道なし')
+        if e['completionTick'] <= e['tick']: amb.append('完了時刻なし')
+        if elapsed is not None and 14 <= elapsed <= 16 and not corner: amb.append('局面15秒境界付近')
+        if lane_of(abs(lx)) == '中央' and not corner: amb.append('中央レーンから（クロスか要確認）')
+        if eay > halfL + 5 or abs(elx) > 39: amb.append('到達点がピッチ外')
+        s = f['displayTick'] / 4
+        rows.append(dict(
+            cross_id=f"{match['date']}-{n:03d}", date=match['date'], opponent=match['opponent'],
+            team='ノジマ' if atk == nojima else '相手',
+            time=f"{int(s // 60)}:{int(s % 60):02d}", tick=e['tick'],
+            player=name, player_id=e['playerId'], slot=gslot,
+            receiver=rname, completed='完了' if rslot is not None else '未完了',
+            corner='コーナー' if corner else 'オープンプレー',
+            phase=phase, elapsed_sec='' if elapsed is None else round(elapsed, 1),
+            zone=zone_of(lx, ay, halfL), depth_from_goalline_m=round(halfL - ay, 2),
+            width_from_center_m=round(abs(lx), 2), lx=round(lx, 2), ay=round(ay, 2),
+            end_zone=zone_of(elx, eay, halfL), end_lx=round(elx, 2), end_ay=round(eay, 2),
+            end_in_box='エリア内' if abs(elx) <= 20.16 and eay >= halfL - 16.5 else 'エリア外',
+            trajectory=height_class(max_h), max_height_m=round(max_h, 2),
+            distance_class=dist_class(dist), distance_m=round(dist, 2),
+            box_teammates=box_atk, box_opponents=box_dfn, box_opponents_excl_gk=box_dfn_excl_gk,
+            box_diff=box_atk - box_dfn,
+            opp_density_per100m2=round(box_dfn / box_area * 100, 2),
+            opp_within5m_end=opp_near_end[5], opp_within10m_end=opp_near_end[10],
+            nearest_opp_end_m='' if nearest_opp_end is None else round(nearest_opp_end, 2),
+            nearest_opp_kicker_m='' if nearest_opp_kicker is None else round(nearest_opp_kicker, 2),
+            xg_after20frames=round(xg20, 3), xg_after15sec=round(xg15, 3),
+            situation=(f"{phase}、エリア内味方{box_atk}人・相手{box_dfn}人、"
+                       f"{height_class(max_h)}、{dist_class(dist)}"),
+            ambiguous=';'.join(amb), label='', note='',
+            event_type=e['eventType'], flags=e['flags'],
+        ))
+    last = frames[-1]
+    stat = dict(home_crosses=last['home']['crosses'], away_crosses=last['away']['crosses'],
+                frames=len(frames), halfL=halfL)
+    return rows, stat
+
+def aggregate(rows, keyfn):
+    g = collections.defaultdict(list)
+    for r in rows: g[keyfn(r)].append(r)
+    out = []
+    for k in sorted(g, key=lambda k: -len(g[k])):
+        v = g[k]
+        out.append(dict(condition=k, crosses=len(v),
+                        completed=sum(r['completed'] == '完了' for r in v),
+                        completed_rate=round(sum(r['completed'] == '完了' for r in v) / len(v), 3),
+                        xg20_sum=round(sum(r['xg_after20frames'] for r in v), 3),
+                        xg20_per_cross=round(sum(r['xg_after20frames'] for r in v) / len(v), 4),
+                        xg15_sum=round(sum(r['xg_after15sec'] for r in v), 3)))
+    return out
+
+def table_md(rows):
+    if not rows: return '（なし）\n'
+    head = '| 条件 | 本数 | 完了 | 完了率 | 直後xG合計(20フレーム) | 1本あたり | 15秒以内xG合計 |\n|---|---:|---:|---:|---:|---:|---:|\n'
+    return head + ''.join(
+        f"| {r['condition']} | {r['crosses']} | {r['completed']} | {r['completed_rate']:.1%} | "
+        f"{r['xg20_sum']:.3f} | {r['xg20_per_cross']:.4f} | {r['xg15_sum']:.3f} |\n" for r in rows)
+
+def main():
+    labels = {}
+    lf = BASE / 'cross-ledger-labels.csv'
+    if lf.exists():
+        for r in csv.DictReader(lf.open(encoding='utf-8')):
+            if r.get('cross_id'): labels[r['cross_id']] = (r.get('label', ''), r.get('note', ''))
+    matches = collect_matches()
+    id2name = {}
+    # 浦和戦を先に読んで選手ID→名前を学習してから全試合（日付順に並べ直す）
+    ordered = sorted(matches, key=lambda m: m['date'] != '2029-10-24')
+    all_rows, match_stats = [], []
+    for m in ordered:
+        rows, stat = extract(m, id2name)
+        all_rows += rows
+        match_stats.append(dict(date=m['date'], opponent=m['opponent'], score=m.get('score', ''),
+                                nojima=m['nojima'], crosses_ledger=len(rows),
+                                nojima_crosses=sum(r['team'] == 'ノジマ' for r in rows),
+                                opp_crosses=sum(r['team'] == '相手' for r in rows),
+                                teamstat_home=stat['home_crosses'], teamstat_away=stat['away_crosses'],
+                                frames=stat['frames'], sha256=m['sha256'][:12]))
+        print(m['date'], m['opponent'], 'crosses', len(rows), 'stat', stat['home_crosses'], stat['away_crosses'])
+    # 名前が後から分かった行を補完
+    for r in all_rows:
+        if not r['player'] and r['player_id'] in id2name: r['player'] = id2name[r['player_id']]
+        if r['cross_id'] in labels:
+            r['label'], r['note'] = labels[r['cross_id']]
+    all_rows.sort(key=lambda r: (r['date'], r['tick']))
+    match_stats.sort(key=lambda m: m['date'])
+
+    fields = list(all_rows[0].keys())
+    with (BASE / 'cross-ledger.csv').open('w', newline='', encoding='utf-8') as fh:
+        w = csv.DictWriter(fh, fieldnames=fields); w.writeheader(); w.writerows(all_rows)
+    amb = [r for r in all_rows if r['ambiguous'] and not r['label']]
+    with (BASE / 'cross-ledger-ambiguous.csv').open('w', newline='', encoding='utf-8') as fh:
+        w = csv.DictWriter(fh, fieldnames=fields); w.writeheader(); w.writerows(amb)
+    if not lf.exists():
+        lf.write_text('cross_id,label,note\n', encoding='utf-8')
+
+    nojima_open = [r for r in all_rows if r['team'] == 'ノジマ' and r['corner'] == 'オープンプレー']
+    opp_open = [r for r in all_rows if r['team'] == '相手' and r['corner'] == 'オープンプレー']
+    corners = [r for r in all_rows if r['corner'] == 'コーナー']
+    aggs = {
+        'nojima_open_by_situation': aggregate(nojima_open, lambda r:
+            f"{'攻撃トランジション15秒以内' if r['phase'].startswith('攻撃トランジション') else '保持'}・"
+            f"エリア内味方{'3人以上' if r['box_teammates'] >= 3 else '2人以下'}・{r['trajectory']}"),
+        'nojima_open_by_trajectory': aggregate(nojima_open, lambda r: r['trajectory']),
+        'nojima_open_by_phase': aggregate(nojima_open, lambda r: r['phase']),
+        'nojima_open_by_box_teammates': aggregate(nojima_open, lambda r:
+            'エリア内味方3人以上' if r['box_teammates'] >= 3 else 'エリア内味方2人以下'),
+        'nojima_open_by_box_diff': aggregate(nojima_open, lambda r:
+            'エリア内人数 味方優位' if r['box_diff'] > 0 else 'エリア内人数 同数' if r['box_diff'] == 0 else 'エリア内人数 相手優位'),
+        'nojima_open_by_zone_lane': aggregate(nojima_open, lambda r: lane_of(abs(r['lx']))),
+        'nojima_open_by_player': aggregate([r for r in nojima_open if r['player']], lambda r: r['player']),
+        'opp_open_by_trajectory': aggregate(opp_open, lambda r: r['trajectory']),
+        'corners_by_team': aggregate(corners, lambda r: r['team']),
+    }
+    (BASE / 'cross-ledger.json').write_text(json.dumps(
+        dict(matches=match_stats, missing=MISSING_MATCHES, aggregates=aggs,
+             totals=dict(crosses=len(all_rows), nojima_open=len(nojima_open),
+                         opp_open=len(opp_open), corners=len(corners), ambiguous=len(amb))),
+        ensure_ascii=False, indent=1), encoding='utf-8')
+
+    md = []
+    md.append('# クロス判定台帳（2029-30シーズン）\n')
+    md.append('言語シート準拠：造語は使わず、一般用語＋数値条件で記録する。'
+              '判定は結果でなく上げる瞬間の状況。コーナーは別集計。'
+              '直後xGはクロス後20フレーム以内の攻撃側xG増分（帰属は近似）。\n')
+    md.append(f"対象 {len(match_stats)}試合、全クロス {len(all_rows)}本"
+              f"（ノジマ・オープンプレー {len(nojima_open)}本、相手・オープンプレー {len(opp_open)}本、"
+              f"コーナー {len(corners)}本）。確認待ち {len(amb)}本。\n")
+    fm_nojima = sum(m['teamstat_home'] if m['nojima'] == 'home' else m['teamstat_away'] for m in match_stats)
+    fm_opp = sum(m['teamstat_away'] if m['nojima'] == 'home' else m['teamstat_home'] for m in match_stats)
+    fm_total = fm_nojima + fm_opp
+    n_matches = len(match_stats)
+    md.append('\n## FMシリーズ定義との照合（2026-12-09）\n'
+              'FMの公式マニュアルはクロス能力を「主に、ただし排他的でなく、ワイドな位置から得点位置へボールを入れる熟練度」と説明する。'
+              '試合スタッツのクロス数については、コーナーやセットプレーの供給も含む広い数え方がコミュニティで確認されており、'
+              'Opta式のオープンプレー中心の数え方とは一致しない。公式の統計定義そのものは確認できていないため、'
+              'ここではゲーム内チームスタッツをFM定義の実数として照合する。\n\n'
+              f"- FMゲーム内スタッツ合計：{fm_total}本（{n_matches}試合、両チーム合計{fm_total/n_matches:.1f}本/試合。"
+              f"ノジマ{fm_nojima}本＝{fm_nojima/n_matches:.1f}本/試合、相手{fm_opp}本＝{fm_opp/n_matches:.1f}本/試合）。\n"
+              f"- 台帳明細：{len(all_rows)}本（{len(all_rows)/n_matches:.1f}本/試合）。"
+              f"FM実数の{len(all_rows)/fm_total:.1%}を明細化できており、台帳が数え過ぎているのではなく、"
+              f"{fm_total-len(all_rows)}本（{(fm_total-len(all_rows))/fm_total:.1%}）を取りこぼしている。\n"
+              f"- 内訳：オープンプレー{len(nojima_open)+len(opp_open)}本"
+              f"（{(len(nojima_open)+len(opp_open))/n_matches:.1f}本/試合。ノジマ{len(nojima_open)}本＝{len(nojima_open)/n_matches:.1f}本/試合、"
+              f"相手{len(opp_open)}本＝{len(opp_open)/n_matches:.1f}本/試合）、コーナー{len(corners)}本（{len(corners)/n_matches:.1f}本/試合）。"
+              '「多い」と感じる主因は、FM定義がコーナー等のセットプレー供給を含むことと、ノジマのオープンプレー自体が多いことの両方。\n'
+              f"- 差{fm_total-len(all_rows)}本はイベント種別12/13/15/16以外でFMがクロスに数えた分とみられる。"
+              '明細化できない分は推測で補わず、FM実数と台帳明細を併記する。\n')
+    md.append('\n## 対象試合と照合\n')
+    md.append('| 日付 | 相手 | スコア(ノジマ) | 台帳本数 | ノジマ | 相手 | チームスタッツのクロス数(ホーム/アウェイ) |\n'
+              '|---|---|---|---:|---:|---:|---|\n')
+    for m in match_stats:
+        md.append(f"| {m['date']} | {m['opponent']} | {m['score']} | {m['crosses_ledger']} | "
+                  f"{m['nojima_crosses']} | {m['opp_crosses']} | {m['teamstat_home']}/{m['teamstat_away']} |\n")
+    md.append('\nチームスタッツのクロス数との差（0〜4本）は、イベント種別12/13/15/16以外で数えられた分とみられ、台帳では推測で補わない。選手名は浦和戦の名簿と選手IDで同定できた分だけ記し、相手選手など同定できない分は空欄。\n')
+    md.append('\n未取得の試合（推測で埋めない）：' + '、'.join(MISSING_MATCHES) + '\n')
+    md.append('\n## ノジマ・オープンプレー：局面×エリア内人数×弾道\n')
+    md.append(table_md(aggs['nojima_open_by_situation']))
+    md.append('\n## ノジマ・オープンプレー：弾道別\n'); md.append(table_md(aggs['nojima_open_by_trajectory']))
+    md.append('\n## ノジマ・オープンプレー：局面別\n'); md.append(table_md(aggs['nojima_open_by_phase']))
+    md.append('\n## ノジマ・オープンプレー：エリア内味方人数別\n'); md.append(table_md(aggs['nojima_open_by_box_teammates']))
+    md.append('\n## ノジマ・オープンプレー：エリア内人数差別（相手はGK含む）\n'); md.append(table_md(aggs['nojima_open_by_box_diff']))
+    md.append('\n## ノジマ・オープンプレー：供給レーン別\n'); md.append(table_md(aggs['nojima_open_by_zone_lane']))
+    md.append('\n## ノジマ・オープンプレー：選手別（名前が同定できた分）\n'); md.append(table_md(aggs['nojima_open_by_player']))
+    md.append('\n## 相手・オープンプレー：弾道別（被クロス）\n'); md.append(table_md(aggs['opp_open_by_trajectory']))
+    md.append('\n## コーナーキック（別集計）\n'); md.append(table_md(aggs['corners_by_team']))
+    md.append('\n## 測定定義\n')
+    md.append('- ゾーン：5レーン×3サード。中央 d≤9.16m、ハーフスペース 9.16<d≤20.16m、ワイド d>20.16m'
+              '（d=中央線からの横距離、ペナルティエリア幅基準）。攻撃側基準で表記し、深さ（ゴールラインから）と幅（中央から）を数値併記。\n'
+              '- 弾道：最高点 ローボール0.6m未満／ミドルボール0.6〜1.8m／ハイボール1.8m超。'
+              '距離：ショートパス15m未満／ミドルパス15〜30m／ロングパス30m超（供給点から到達点の直線距離）。\n'
+              '- 局面：保持局面開始からの経過。奪回後15秒以内は攻撃トランジション15秒以内、それ以外は保持。\n'
+              '- エリア内人数：蹴った時点のペナルティエリア内人数（相手はGK含む／除くを両方記録）。'
+              '相手密度：エリア内相手人数÷エリア面積×100（人/100m²）と、到達点5m/10m以内の相手人数、最寄り相手までの距離。\n'
+              '- 直後xG：クロス後20フレーム以内の攻撃側xG増分（言語シート定義、帰属は近似）。補助で15秒以内xGも記録。\n'
+              '- 完了：受け手が記録されたクロス。結果であり、状況判定には使わない。\n'
+              '- 確認待ち：弾道・レーン・サード境界付近、軌道なし、局面15秒境界付近、中央レーンから、到達点がピッチ外。'
+              'cross-ledger-labels.csv に短いラベルを書くと保持され確認待ちから外れる。\n'
+              '- 新試合の追加：.fmlens を files/data/2029-30/fmlens/ に置いて build_cross_ledger.py を再実行。'
+              '相手名がファイル名から読めない場合は cross-ledger-matches.json に日付キーで足す。\n')
+    (BASE / 'cross-ledger-summary.md').write_text(''.join(md), encoding='utf-8')
+    print('total', len(all_rows), 'ambiguous', len(amb))
+
+if __name__ == '__main__':
+    main()

@@ -1,0 +1,236 @@
+{
+ "scope": {
+  "matches": 9,
+  "regains": 854,
+  "with_first": 713,
+  "winner_angle_coverage": 100.0
+ },
+ "by_first_dir": {
+  "後ろ": {
+   "n": 181,
+   "shot_n": 27,
+   "shot_pct": 14.9,
+   "reached_ft_pct": 86.2
+  },
+  "横": {
+   "n": 102,
+   "shot_n": 12,
+   "shot_pct": 11.8,
+   "reached_ft_pct": 74.5
+  },
+  "前": {
+   "n": 430,
+   "shot_n": 36,
+   "shot_pct": 8.4,
+   "reached_ft_pct": 70.7
+  }
+ },
+ "by_winner_facing": {
+  "前向き": {
+   "n": 322,
+   "shot_n": 28,
+   "shot_pct": 8.7,
+   "reached_ft_pct": 65.5
+  },
+  "横向き": {
+   "n": 356,
+   "shot_n": 27,
+   "shot_pct": 7.6,
+   "reached_ft_pct": 66.0
+  },
+  "後ろ向き": {
+   "n": 176,
+   "shot_n": 22,
+   "shot_pct": 12.5,
+   "reached_ft_pct": 65.3
+  },
+  "不明": {
+   "n": 0,
+   "shot_n": 0,
+   "shot_pct": null,
+   "reached_ft_pct": null
+  }
+ },
+ "winner_facing_x_first_dir": {
+  "前向き": {
+   "後ろ": {
+    "n": 54,
+    "shot_n": 7,
+    "shot_pct": 13.0,
+    "reached_ft_pct": 90.7
+   },
+   "横": {
+    "n": 37,
+    "shot_n": 5,
+    "shot_pct": 13.5,
+    "reached_ft_pct": 83.8
+   },
+   "前": {
+    "n": 160,
+    "shot_n": 14,
+    "shot_pct": 8.8,
+    "reached_ft_pct": 73.8
+   }
+  },
+  "横向き": {
+   "後ろ": {
+    "n": 77,
+    "shot_n": 10,
+    "shot_pct": 13.0,
+    "reached_ft_pct": 88.3
+   },
+   "横": {
+    "n": 35,
+    "shot_n": 3,
+    "shot_pct": 8.6,
+    "reached_ft_pct": 71.4
+   },
+   "前": {
+    "n": 189,
+    "shot_n": 14,
+    "shot_pct": 7.4,
+    "reached_ft_pct": 69.8
+   }
+  },
+  "後ろ向き": {
+   "後ろ": {
+    "n": 50,
+    "shot_n": 10,
+    "shot_pct": 20.0,
+    "reached_ft_pct": 78.0
+   },
+   "横": {
+    "n": 30,
+    "shot_n": 4,
+    "shot_pct": 13.3,
+    "reached_ft_pct": 66.7
+   },
+   "前": {
+    "n": 81,
+    "shot_n": 8,
+    "shot_pct": 9.9,
+    "reached_ft_pct": 66.7
+   }
+  }
+ },
+ "back_first_by_winner_facing": {
+  "前向き": {
+   "n": 54,
+   "shot_n": 7,
+   "shot_pct": 13.0,
+   "reached_ft_pct": 90.7
+  },
+  "横向き": {
+   "n": 77,
+   "shot_n": 10,
+   "shot_pct": 13.0,
+   "reached_ft_pct": 88.3
+  },
+  "後ろ向き": {
+   "n": 50,
+   "shot_n": 10,
+   "shot_pct": 20.0,
+   "reached_ft_pct": 78.0
+  }
+ },
+ "a1_safety_pattern": {
+  "winner_back_first_back": {
+   "n": 50,
+   "shot_n": 10,
+   "shot_pct": 20.0,
+   "reached_ft_pct": 78.0
+  },
+  "winner_back_first_back_safety_receiver": {
+   "n": 47,
+   "shot_n": 10,
+   "shot_pct": 21.3,
+   "reached_ft_pct": 78.7
+  },
+  "winner_back_first_back_no_safety": {
+   "n": 3,
+   "shot_n": 0,
+   "shot_pct": 0.0,
+   "reached_ft_pct": 66.7
+  },
+  "winner_back_first_forward": {
+   "n": 81,
+   "shot_n": 8,
+   "shot_pct": 9.9,
+   "reached_ft_pct": 66.7
+  },
+  "winner_forward_first_back": {
+   "n": 54,
+   "shot_n": 7,
+   "shot_pct": 13.0,
+   "reached_ft_pct": 90.7
+  },
+  "winner_forward_first_forward": {
+   "n": 160,
+   "shot_n": 14,
+   "shot_pct": 8.8,
+   "reached_ft_pct": 73.8
+  }
+ },
+ "by_regain_third_x_winner_facing": {
+  "自陣サード": {
+   "前向き": {
+    "n": 138,
+    "shot_n": 8,
+    "shot_pct": 5.8,
+    "reached_ft_pct": 55.1
+   },
+   "横向き": {
+    "n": 207,
+    "shot_n": 14,
+    "shot_pct": 6.8,
+    "reached_ft_pct": 58.9
+   },
+   "後ろ向き": {
+    "n": 116,
+    "shot_n": 12,
+    "shot_pct": 10.3,
+    "reached_ft_pct": 55.2
+   }
+  },
+  "ミドルサード": {
+   "前向き": {
+    "n": 167,
+    "shot_n": 16,
+    "shot_pct": 9.6,
+    "reached_ft_pct": 70.7
+   },
+   "横向き": {
+    "n": 126,
+    "shot_n": 13,
+    "shot_pct": 10.3,
+    "reached_ft_pct": 71.4
+   },
+   "後ろ向き": {
+    "n": 49,
+    "shot_n": 8,
+    "shot_pct": 16.3,
+    "reached_ft_pct": 81.6
+   }
+  },
+  "ファイナルサード": {
+   "前向き": {
+    "n": 17,
+    "shot_n": 4,
+    "shot_pct": 23.5,
+    "reached_ft_pct": 100.0
+   },
+   "横向き": {
+    "n": 23,
+    "shot_n": 0,
+    "shot_pct": 0.0,
+    "reached_ft_pct": 100.0
+   },
+   "後ろ向き": {
+    "n": 11,
+    "shot_n": 2,
+    "shot_pct": 18.2,
+    "reached_ft_pct": 100.0
+   }
+  }
+ }
+}
