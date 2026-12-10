@@ -12,7 +12,7 @@
 
 ## 1. 元データ保管と整合確認
 - fmlens: `files/data/2029-30/fmlens/2029-10-24-nojima-vs-urawa-1-0.fmlens`（2,232,602 bytes、SHA256 bbd19d8714bb7e4c87e4494a9799118dd6e8499b5b4e77899154583513f77635）。バイナリのためGitHubミラー対象外、ローカルが正。
-- Otter原文: 試合フォルダ `otter-transcript.json` と `files/data/2029-30/otter/2029-10-24-urawa-otter-transcript.json`（SHA256 cfcb7c5ca65fad9f3a4d8d100fe32de11db1a728ff0937eef325cbe3cb2b6343）。
+- Otter原文: `files/data/2029-30/otter/2029-10-24-urawa-otter-transcript.json`（SHA256 cfcb7c5ca65fad9f3a4d8d100fe32de11db1a728ff0937eef325cbe3cb2b6343）。試合フォルダにあった同一内容のコピーは2026-12-10の構成見直しで削除し、正本はこの1件のみ。
 - 整合の不一致（重要）: Otter自動要約は「71分先制」とするが、fmlens実測の得点は79:42 Viklund（アシストTomoe）。文字起こし本文は67分ごろで途切れており、得点場面の発話は含まれない。**時刻・得点者はfmlensを正とし、71分は要約の誤りとして扱う。** 全文再取得が未検証事項。
 - 交代は概ね整合: 音声の計画（Hamada・Kamogawa投入、Kitahara・Tsutsui交代を温存）に対し実測は60分Barreiros→Nakao、63分Hazekawa・Otake→Hamada・Kamogawa、79分Tsutsui・Kitahara→Ohashi・Nagao。
 
