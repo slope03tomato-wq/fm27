@@ -490,6 +490,34 @@ ITEMS.append(dict(
 ))
 
 
+# 付番（2026-12-10 ユーザー承認）: サッカー一般に係る検証は「F」、ノジマ固有は「T」。
+# 旧U番号は数字部分に残し、表示は「T-04（旧U-04）」の形で追跡可能にする。
+# Fは一般性が高いものだけ: U-05（奪取直後の1本目の方向とシュート率＝トランジション一般の問い）、
+# U-13（時間帯別の危なさの形＝試合の時間経過一般）、U-14（スコア状態の影響一般）、
+# U-15（保持開始位置と局面の継続・シュート率＝開始位置一般）。残りは選手・自チームの設計・
+# 補強方針に紐づくノジマ固有のためT。
+CLS = {"U-05": "F", "U-13": "F", "U-14": "F", "U-15": "F"}
+CLS_LABEL = {"F": "F（サッカー一般）", "T": "T（ノジマ固有）"}
+
+def short_id(item):
+    return f"{CLS.get(item['id'], 'T')}-{item['id'][2:]}"
+
+def display_id(item):
+    return f"{short_id(item)}（旧{item['id']}）"
+
+import re as _re
+
+def renumber_refs(text):
+    """本文中の他項目への U-XX 参照を新番号（短形）へ置換する。ファイル名・図名は対象外。"""
+    def _sub(m):
+        old = m.group(0)
+        num = old[2:]
+        if old == "U-03":  # 削除済み項目は歴史的記録として旧番号のまま
+            return old
+        return f"{CLS.get(old, 'T')}-{num}"
+    return _re.sub(r"(?<!旧)U-\d{2}(?!\.md|-fig)", _sub, text)
+
+
 def render_chart(item):
     spec = item["chart"]
     path = os.path.join(VIS, f"{item['id']}-fig1.png")
@@ -507,8 +535,9 @@ def render_chart(item):
 def item_md(item):
     hyps = "\n".join(f"- **{h}**：{b}" for h, b in item["hyps"])
     subtitle_line = f"- **副題（現象）**: {item['subtitle']}" if item.get("subtitle") else ""
-    return f"""# {item['id']} {item['title']}
+    return renumber_refs(f"""# {display_id(item)} {item['title']}
 {f"**副題（現象）**: {item['subtitle']}" + chr(10) if item.get("subtitle") else ""}
+- **分類**: {CLS_LABEL[CLS.get(item['id'], 'T')]}
 - **区分**: {item['kind']}
 - **状態**: {item['status']}
 - **出所**: {item['source']}
@@ -540,7 +569,7 @@ def item_md(item):
 ## 6. シーズン中の扱い
 
 {item['handling']}
-"""
+""")
 
 def main():
     check_rows = []
@@ -555,31 +584,31 @@ def main():
         n_table_rows = sum(1 for line in md.splitlines() if line.strip().startswith("|") and "---" not in line)
         has_table = n_table_rows >= 2
         fig_ok = n_fig >= 1 and os.path.getsize(png) > 3000
-        check_rows.append((item["id"], n_fig, "あり" if has_table else "なし", fig_ok and has_table))
+        check_rows.append((display_id(item), n_fig, "あり" if has_table else "なし", fig_ok and has_table))
         with open(png, "rb") as f:
             b64 = base64.b64encode(f.read()).decode()
-        hyps_html = "".join(f"<li><strong>{h}</strong>：{b}</li>" for h, b in item["hyps"])
-        obs_html = item["obs"].replace("\n", "<br>")
+        hyps_html = renumber_refs("".join(f"<li><strong>{h}</strong>：{b}</li>" for h, b in item["hyps"]))
+        obs_html = renumber_refs(item["obs"]).replace("\n", "<br>")
         html_sections.append(f"""
 <section>
-<h2>{item['id']} {item['title']}</h2>
-{f"<p class=\"meta\">副題（現象）：{item['subtitle']}</p>" if item.get("subtitle") else ""}<p class="meta">区分：{item['kind']}／状態：{item['status']}<br>出所：{item['source']}</p>
-<h3>定義・分母</h3><p>{item['denominator']}</p>
+<h2>{display_id(item)} {item['title']}</h2>
+{f"<p class=\"meta\">副題（現象）：{item['subtitle']}</p>" if item.get("subtitle") else ""}<p class="meta">分類：{CLS_LABEL[CLS.get(item['id'], 'T')]}／区分：{item['kind']}／状態：{item['status']}<br>出所：{item['source']}</p>
+<h3>定義・分母</h3><p>{renumber_refs(item['denominator'])}</p>
 <h3>現在の観察</h3><p class="obs">{obs_html}</p>
 <img src="data:image/png;base64,{b64}" alt="{item['id']} 図1">
 <h3>仮説</h3><ul>{hyps_html}</ul>
-<h3>検証状況</h3><p>{item['verification']}</p>
-<h3>卒業条件</h3><p>{item['graduation']}</p>
-<h3>シーズン中の扱い</h3><p>{item['handling']}</p>
+<h3>検証状況</h3><p>{renumber_refs(item['verification'])}</p>
+<h3>卒業条件</h3><p>{renumber_refs(item['graduation'])}</p>
+<h3>シーズン中の扱い</h3><p>{renumber_refs(item['handling'])}</p>
 </section>""")
 
     # 索引
     idx_lines = ["# 未解決項目レポート索引（2026-12-10）", "",
                  "未解決項目シート（U-01〜U-19）の各項目を、現象タイトル・分母・仮説・検証状況・卒業条件を含む個別レポート資料にしたもの。",
                  "いずれも未解決の推論であり、シーズン中の戦術判断の根拠には使わない（未解決項目シート運用ルール4）。", "",
-                 "| ID | 区分 | 現象 | レポート |", "|---|---|---|---|"]
+                 "| ID | 分類 | 区分 | 現象 | レポート |", "|---|---|---|---|---|"]
     for item in ITEMS:
-        idx_lines.append(f"| {item['id']} | {item['kind']} | {item['title']} | [{item['id']}.md]({item['id']}.md) |")
+        idx_lines.append(f"| {display_id(item)} | {CLS_LABEL[CLS.get(item['id'], 'T')]} | {item['kind']} | {item['title']} | [{item['id']}.md]({item['id']}.md) |")
     idx_lines += ["", "統合HTML（画像埋め込み、単一ファイル）: `unresolved-reports-2026-12-10.html`",
                   "ビジュアライズ充足チェック: `visualization-check-MUSE.md`",
                   "生成スクリプト: `make_unresolved_reports.py`（数値は未解決項目シートと新鮮な目スキャン第2弾からの転記のみ、新規集計なし）"]
@@ -594,7 +623,7 @@ def main():
     for rid, n_fig, tbl, ok in check_rows:
         chk.append(f"| {rid} | {n_fig}点 | {tbl} | {'充足' if ok else '不足'} |")
     chk += ["", f"**統括判定: {'全19件充足。ノエルへのチェックバックは不要と判断した' if ok_all else '不足あり。ノエルへチェックバックする'}。**",
-            "なお図の種類は項目の性質で分けた：数値の裏付けがある項目は棒グラフ／進捗バー、数値が仮説の分離に使えない項目（U-07・U-08）は仮説分岐図とし、数値の捏造はしていない。"]
+            "なお図の種類は項目の性質で分けた：数値の裏付けがある項目は棒グラフ／進捗バー、数値が仮説の分離に使えない項目（T-07・T-08）は仮説分岐図とし、数値の捏造はしていない。"]
     with open(os.path.join(BASE, "visualization-check-MUSE.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(chk) + "\n")
 
