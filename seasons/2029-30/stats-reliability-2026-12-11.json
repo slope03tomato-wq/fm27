@@ -1,0 +1,7466 @@
+{
+ "meta": {
+  "source": "fmsh_base_*.csv (昨季・WEリーグ・ポジション別、MANIFEST.csv記載)",
+  "players_total": 161,
+  "unique_ids": 161,
+  "minutes_all": {
+   "n": 161,
+   "min": 1002,
+   "q25": 1767.0,
+   "median": 2250.0,
+   "q75": 2528.0,
+   "max": 3330.0,
+   "iqr": 761.0
+  },
+  "limits": [
+   "Season列空欄・大会範囲不明(出場13-43試合)",
+   "全員1000分以上=下限フィルタ済みで控え選手を含まない",
+   "AMCは4人のみで四分位は参考値",
+   "ポジションは書き出し時の分類で実際の起用位置ではない",
+   "今季(2029-30)のシーズン通算選手スタッツCSVはcsv/配下にない(cross-ledgerはクロス局面単位で別物)"
+  ],
+  "excluded": {
+   "player_attributes_fp/gk": "能力値のみ 今季ノジマ16+2人",
+   "fmsh_meutime": "昨季自チーム26人(0-2880分、baseと重複・列定義別)",
+   "match-stats-ledger": "チーム単位11試合、詳細あり2試合",
+   "fmlens JSON": "data/2029-30/fmlens/の6本は7-8試合の局面集計で選手別スタッツ表は見当たらず(全JSONの網羅確認はしていない・新規パースなし)"
+  }
+ },
+ "groups": {
+  "amc": {
+   "label": "AM(C)",
+   "file": "fmsh_base_amc_2026-11-28_2_uda3.csv",
+   "players": 4,
+   "clubs": {
+    "RB Omiya Ardija": 1,
+    "JEF United Ichihara Chiba": 1,
+    "Chifure AS Elfen Saitama": 1,
+    "INAC Kobe Leonessa": 1
+   },
+   "positions": {
+    "AM (C)": 1,
+    "AM (C), ST": 2,
+    "M/AM (C)": 1
+   },
+   "minutes": {
+    "n": 4,
+    "min": 1837,
+    "q25": 2055.25,
+    "median": 2240.0,
+    "q75": 2396.0,
+    "max": 2528,
+    "iqr": 340.75
+   },
+   "appearances": {
+    "n": 4,
+    "min": 28.0,
+    "q25": 28.0,
+    "median": 28.5,
+    "q75": 29.0,
+    "max": 29.0,
+    "iqr": 1.0
+   },
+   "columns": {
+    "Rating": {
+     "n": 4,
+     "min": 6.71,
+     "q25": 6.928,
+     "median": 7.08,
+     "q75": 7.173,
+     "max": 7.21,
+     "iqr": 0.245
+    },
+    "Full Matches": {
+     "n": 4,
+     "min": 20.0,
+     "q25": 23.0,
+     "median": 25.0,
+     "q75": 26.5,
+     "max": 28.0,
+     "iqr": 3.5
+    },
+    "Total Appearances": {
+     "n": 4,
+     "min": 28.0,
+     "q25": 28.0,
+     "median": 28.5,
+     "q75": 29.0,
+     "max": 29.0,
+     "iqr": 1.0
+    },
+    "Minutes per Game": {
+     "n": 4,
+     "min": 65.61,
+     "q25": 73.403,
+     "median": 78.55,
+     "q75": 82.617,
+     "max": 87.17,
+     "iqr": 9.215
+    },
+    "Goals + Assists": {
+     "n": 4,
+     "min": 6.0,
+     "q25": 9.75,
+     "median": 14.0,
+     "q75": 17.5,
+     "max": 19.0,
+     "iqr": 7.75
+    },
+    "Assists": {
+     "n": 4,
+     "min": 2.0,
+     "q25": 4.25,
+     "median": 6.0,
+     "q75": 7.75,
+     "max": 10.0,
+     "iqr": 3.5
+    },
+    "Expected Assists (xA)": {
+     "n": 4,
+     "min": 2.27,
+     "q25": 3.522,
+     "median": 4.2,
+     "q75": 5.29,
+     "max": 7.78,
+     "iqr": 1.768
+    },
+    "Team Wasted Assists": {
+     "n": 4,
+     "min": -6.0,
+     "q25": -2.25,
+     "median": -0.5,
+     "q75": 0.25,
+     "max": 1.0,
+     "iqr": 2.5
+    },
+    "xA /90": {
+     "n": 4,
+     "min": 0.1,
+     "q25": 0.138,
+     "median": 0.155,
+     "q75": 0.215,
+     "max": 0.38,
+     "iqr": 0.077
+    },
+    "xG + xA": {
+     "n": 4,
+     "min": 7.55,
+     "q25": 9.575,
+     "median": 11.185,
+     "q75": 12.56,
+     "max": 13.88,
+     "iqr": 2.985
+    },
+    "xG + xA /90": {
+     "n": 4,
+     "min": 0.32,
+     "q25": 0.372,
+     "median": 0.44,
+     "q75": 0.515,
+     "max": 0.59,
+     "iqr": 0.143
+    },
+    "xA Conclusion": {
+     "n": 4,
+     "min": 0.31,
+     "q25": 0.407,
+     "median": 0.485,
+     "q75": 0.53,
+     "max": 0.53,
+     "iqr": 0.123
+    },
+    "xA per Key Pass": {
+     "n": 4,
+     "min": 0.1,
+     "q25": 0.1,
+     "median": 0.11,
+     "q75": 0.138,
+     "max": 0.19,
+     "iqr": 0.038
+    },
+    "Key Passes (Total)": {
+     "n": 4,
+     "min": 24.0,
+     "q25": 30.75,
+     "median": 37.0,
+     "q75": 41.75,
+     "max": 44.0,
+     "iqr": 11.0
+    },
+    "Key Passes /90": {
+     "n": 4,
+     "min": 1.01,
+     "q25": 1.198,
+     "median": 1.415,
+     "q75": 1.68,
+     "max": 2.01,
+     "iqr": 0.482
+    },
+    "Key Passes per Assist": {
+     "n": 4,
+     "min": 4.4,
+     "q25": 5.495,
+     "median": 6.23,
+     "q75": 7.95,
+     "max": 12.0,
+     "iqr": 2.455
+    },
+    "Key Passes to Assists %": {
+     "n": 4,
+     "min": 8.3,
+     "q25": 13.475,
+     "median": 16.15,
+     "q75": 18.5,
+     "max": 22.7,
+     "iqr": 5.025
+    },
+    "Chances Created /90": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.03,
+     "median": 0.045,
+     "q75": 0.073,
+     "max": 0.14,
+     "iqr": 0.043
+    },
+    "Clear Cut Chances Created": {
+     "n": 4,
+     "min": 67.0,
+     "q25": 89.5,
+     "median": 102.0,
+     "q75": 110.0,
+     "max": 119.0,
+     "iqr": 20.5
+    },
+    "Clear Cut Chances Created /90": {
+     "n": 4,
+     "min": 2.82,
+     "q25": 3.495,
+     "median": 3.98,
+     "q75": 4.49,
+     "max": 5.24,
+     "iqr": 0.995
+    },
+    "Final Third Actions (dribbles, chances, shots)": {
+     "n": 4,
+     "min": 175.0,
+     "q25": 199.75,
+     "median": 227.0,
+     "q75": 255.5,
+     "max": 284.0,
+     "iqr": 55.75
+    },
+    "Goals": {
+     "n": 4,
+     "min": 4.0,
+     "q25": 4.0,
+     "median": 5.5,
+     "q75": 8.75,
+     "max": 14.0,
+     "iqr": 4.75
+    },
+    "Penalties Scored": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Non-Penalty Goals": {
+     "n": 4,
+     "min": 4.0,
+     "q25": 4.0,
+     "median": 5.5,
+     "q75": 8.75,
+     "max": 14.0,
+     "iqr": 4.75
+    },
+    "Goals Outside Box": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 1.5,
+     "median": 2.0,
+     "q75": 2.75,
+     "max": 5.0,
+     "iqr": 1.25
+    },
+    "Goals /90": {
+     "n": 4,
+     "min": 0.17,
+     "q25": 0.193,
+     "median": 0.225,
+     "q75": 0.323,
+     "max": 0.54,
+     "iqr": 0.13
+    },
+    "Goals + Assists /90": {
+     "n": 4,
+     "min": 0.25,
+     "q25": 0.468,
+     "median": 0.57,
+     "q75": 0.632,
+     "max": 0.73,
+     "iqr": 0.165
+    },
+    "Expected Goals (xG)": {
+     "n": 4,
+     "min": 4.34,
+     "q25": 5.045,
+     "median": 5.795,
+     "q75": 7.087,
+     "max": 9.42,
+     "iqr": 2.042
+    },
+    "Unexpected Goals": {
+     "n": 4,
+     "min": -2.0,
+     "q25": -1.25,
+     "median": -0.5,
+     "q75": 2.0,
+     "max": 8.0,
+     "iqr": 3.25
+    },
+    "Unexpected Goals (non-penalty)": {
+     "n": 4,
+     "min": -2.42,
+     "q25": -1.565,
+     "median": -0.81,
+     "q75": 1.668,
+     "max": 7.69,
+     "iqr": 3.232
+    },
+    "Goals Inside Box": {
+     "n": 4,
+     "min": 2.0,
+     "q25": 2.0,
+     "median": 4.5,
+     "q75": 7.5,
+     "max": 9.0,
+     "iqr": 5.5
+    },
+    "Dribbles Made": {
+     "n": 4,
+     "min": 14.0,
+     "q25": 14.75,
+     "median": 18.5,
+     "q75": 22.75,
+     "max": 25.0,
+     "iqr": 8.0
+    },
+    "Dribbles Made /90": {
+     "n": 4,
+     "min": 0.59,
+     "q25": 0.695,
+     "median": 0.785,
+     "q75": 0.853,
+     "max": 0.89,
+     "iqr": 0.158
+    },
+    "Pass Completion %": {
+     "n": 4,
+     "min": 88.1,
+     "q25": 88.85,
+     "median": 89.45,
+     "q75": 90.15,
+     "max": 91.2,
+     "iqr": 1.3
+    },
+    "Final Third Actions /90": {
+     "n": 4,
+     "min": 7.4,
+     "q25": 7.82,
+     "median": 9.035,
+     "q75": 10.595,
+     "max": 12.05,
+     "iqr": 2.775
+    },
+    "Non-Penalty xG": {
+     "n": 4,
+     "min": 4.34,
+     "q25": 5.045,
+     "median": 5.795,
+     "q75": 7.087,
+     "max": 9.42,
+     "iqr": 2.042
+    },
+    "Non-Penalty xG /90": {
+     "n": 4,
+     "min": 0.21,
+     "q25": 0.217,
+     "median": 0.23,
+     "q75": 0.265,
+     "max": 0.34,
+     "iqr": 0.048
+    },
+    "xG Conclusion": {
+     "n": 4,
+     "min": 0.43,
+     "q25": 0.43,
+     "median": 0.455,
+     "q75": 0.532,
+     "max": 0.69,
+     "iqr": 0.102
+    },
+    "Set Piece Crosses Attempted": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 6.0,
+     "median": 19.0,
+     "q75": 33.25,
+     "max": 43.0,
+     "iqr": 27.25
+    },
+    "Attempts /90": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.292,
+     "median": 0.83,
+     "q75": 1.335,
+     "max": 1.53,
+     "iqr": 1.042
+    },
+    "Set Piece Crosses Completed": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.75,
+     "median": 1.0,
+     "q75": 1.75,
+     "max": 4.0,
+     "iqr": 1.0
+    },
+    "Set Piece Success %": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 2.475,
+     "median": 6.3,
+     "q75": 10.1,
+     "max": 12.5,
+     "iqr": 7.625
+    },
+    "Free Kick Shots": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.75,
+     "max": 3.0,
+     "iqr": 0.75
+    },
+    "Assists /90": {
+     "n": 4,
+     "min": 0.09,
+     "q25": 0.165,
+     "median": 0.265,
+     "q75": 0.345,
+     "max": 0.36,
+     "iqr": 0.18
+    },
+    "Crosses Attempted": {
+     "n": 4,
+     "min": 44.0,
+     "q25": 50.75,
+     "median": 59.5,
+     "q75": 69.75,
+     "max": 81.0,
+     "iqr": 19.0
+    },
+    "Crosses Completed": {
+     "n": 4,
+     "min": 5.0,
+     "q25": 8.75,
+     "median": 10.0,
+     "q75": 12.0,
+     "max": 18.0,
+     "iqr": 3.25
+    },
+    "Crosses Completed %": {
+     "n": 4,
+     "min": 9.4,
+     "q25": 11.575,
+     "median": 17.5,
+     "q75": 23.85,
+     "max": 27.3,
+     "iqr": 12.275
+    },
+    "Passes Attempted": {
+     "n": 4,
+     "min": 1085.0,
+     "q25": 1270.25,
+     "median": 1384.5,
+     "q75": 1537.25,
+     "max": 1838.0,
+     "iqr": 267.0
+    },
+    "Passes Attempted /90": {
+     "n": 4,
+     "min": 51.16,
+     "q25": 52.66,
+     "median": 54.75,
+     "q75": 59.838,
+     "max": 70.33,
+     "iqr": 7.178
+    },
+    "Passes Completed": {
+     "n": 4,
+     "min": 967.0,
+     "q25": 1121.5,
+     "median": 1231.5,
+     "q75": 1386.5,
+     "max": 1676.0,
+     "iqr": 265.0
+    },
+    "Passes Completed /90": {
+     "n": 4,
+     "min": 45.93,
+     "q25": 47.017,
+     "median": 48.495,
+     "q75": 53.24,
+     "max": 64.13,
+     "iqr": 6.222
+    },
+    "Passes Misplaced": {
+     "n": 4,
+     "min": 118.0,
+     "q25": 139.75,
+     "median": 153.0,
+     "q75": 159.75,
+     "max": 162.0,
+     "iqr": 20.0
+    },
+    "Passes Misplaced /90": {
+     "n": 4,
+     "min": 5.23,
+     "q25": 5.643,
+     "median": 5.99,
+     "q75": 6.33,
+     "max": 6.72,
+     "iqr": 0.688
+    },
+    "Progressive Passes": {
+     "n": 4,
+     "min": 28.0,
+     "q25": 43.75,
+     "median": 52.5,
+     "q75": 57.5,
+     "max": 62.0,
+     "iqr": 13.75
+    },
+    "Progressive Passes /90": {
+     "n": 4,
+     "min": 1.18,
+     "q25": 1.6,
+     "median": 1.94,
+     "q75": 2.365,
+     "max": 3.04,
+     "iqr": 0.765
+    },
+    "Progressive Passes %": {
+     "n": 4,
+     "min": 2.1,
+     "q25": 2.775,
+     "median": 3.2,
+     "q75": 3.975,
+     "max": 5.7,
+     "iqr": 1.2
+    },
+    "Minutes per Key Pass": {
+     "n": 4,
+     "min": 44.8,
+     "q25": 54.288,
+     "median": 64.36,
+     "q75": 75.62,
+     "max": 88.67,
+     "iqr": 21.333
+    },
+    "Passing Involvement /90": {
+     "n": 4,
+     "min": 49.56,
+     "q25": 51.465,
+     "median": 52.655,
+     "q75": 56.888,
+     "max": 67.92,
+     "iqr": 5.422
+    },
+    "Build-Up Passes": {
+     "n": 4,
+     "min": 52.0,
+     "q25": 79.75,
+     "median": 91.0,
+     "q75": 95.5,
+     "max": 103.0,
+     "iqr": 15.75
+    },
+    "Build-Up Passes /90": {
+     "n": 4,
+     "min": 2.2,
+     "q25": 3.033,
+     "median": 3.36,
+     "q75": 3.82,
+     "max": 5.05,
+     "iqr": 0.788
+    },
+    "Possession Lost /90": {
+     "n": 4,
+     "min": 6.91,
+     "q25": 7.555,
+     "median": 7.88,
+     "q75": 8.065,
+     "max": 8.29,
+     "iqr": 0.51
+    },
+    "Flair Index (Overall)": {
+     "n": 4,
+     "min": 11.0,
+     "q25": 15.5,
+     "median": 17.5,
+     "q75": 18.5,
+     "max": 20.0,
+     "iqr": 3.0
+    },
+    "Flair Index": {
+     "n": 4,
+     "min": 0.48,
+     "q25": 0.6,
+     "median": 0.645,
+     "q75": 0.735,
+     "max": 0.99,
+     "iqr": 0.135
+    },
+    "Penalties Taken": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalties Missed": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalty Conversion %": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Minutes per Clear Cut Chance": {
+     "n": 4,
+     "min": 25.16,
+     "q25": 26.9,
+     "median": 30.785,
+     "q75": 35.24,
+     "max": 38.69,
+     "iqr": 8.34
+    },
+    "Shots Attempted": {
+     "n": 4,
+     "min": 43.0,
+     "q25": 45.25,
+     "median": 47.5,
+     "q75": 55.75,
+     "max": 76.0,
+     "iqr": 10.5
+    },
+    "Shots /90": {
+     "n": 4,
+     "min": 1.65,
+     "q25": 1.965,
+     "median": 2.16,
+     "q75": 2.365,
+     "max": 2.71,
+     "iqr": 0.4
+    },
+    "Shots off Target": {
+     "n": 4,
+     "min": 17.0,
+     "q25": 23.0,
+     "median": 27.5,
+     "q75": 31.75,
+     "max": 37.0,
+     "iqr": 8.75
+    },
+    "Shots off Target /90": {
+     "n": 4,
+     "min": 0.65,
+     "q25": 0.958,
+     "median": 1.19,
+     "q75": 1.357,
+     "max": 1.47,
+     "iqr": 0.4
+    },
+    "Shots on Target": {
+     "n": 4,
+     "min": 16.0,
+     "q25": 22.0,
+     "median": 25.0,
+     "q75": 29.25,
+     "max": 39.0,
+     "iqr": 7.25
+    },
+    "Shots on Target /90": {
+     "n": 4,
+     "min": 0.78,
+     "q25": 0.938,
+     "median": 1.0,
+     "q75": 1.105,
+     "max": 1.39,
+     "iqr": 0.167
+    },
+    "Shots on Target (non-penalty) /90": {
+     "n": 4,
+     "min": 0.78,
+     "q25": 0.938,
+     "median": 1.0,
+     "q75": 1.105,
+     "max": 1.39,
+     "iqr": 0.167
+    },
+    "Shots on Target %": {
+     "n": 4,
+     "min": 34.8,
+     "q25": 45.45,
+     "median": 50.15,
+     "q75": 53.6,
+     "max": 60.5,
+     "iqr": 8.15
+    },
+    "Shots per Goal": {
+     "n": 4,
+     "min": 3.0,
+     "q25": 9.0,
+     "median": 11.5,
+     "q75": 12.0,
+     "max": 12.0,
+     "iqr": 3.0
+    },
+    "Shots on Target per Goal": {
+     "n": 4,
+     "min": 1.86,
+     "q25": 3.465,
+     "median": 4.785,
+     "q75": 5.678,
+     "max": 6.0,
+     "iqr": 2.213
+    },
+    "Conversion Rate %": {
+     "n": 4,
+     "min": 8.2,
+     "q25": 8.575,
+     "median": 8.95,
+     "q75": 15.05,
+     "max": 32.6,
+     "iqr": 6.475
+    },
+    "Outside Box Conversion": {
+     "n": 4,
+     "min": 0.0,
+     "q25": 0.15,
+     "median": 0.25,
+     "q75": 0.5,
+     "max": 1.1,
+     "iqr": 0.35
+    },
+    "On-Ball Actions Attempted": {
+     "n": 4,
+     "min": 140.0,
+     "q25": 141.5,
+     "median": 155.0,
+     "q75": 182.5,
+     "max": 226.0,
+     "iqr": 41.0
+    },
+    "On-Ball Actions Attempted /90": {
+     "n": 4,
+     "min": 5.43,
+     "q25": 5.797,
+     "median": 6.985,
+     "q75": 8.095,
+     "max": 8.23,
+     "iqr": 2.298
+    },
+    "On-Ball Actions Completed": {
+     "n": 4,
+     "min": 67.0,
+     "q25": 84.25,
+     "median": 90.5,
+     "q75": 97.75,
+     "max": 118.0,
+     "iqr": 13.5
+    },
+    "On-Ball Actions Completed /90": {
+     "n": 4,
+     "min": 2.83,
+     "q25": 3.317,
+     "median": 3.84,
+     "q75": 4.253,
+     "max": 4.41,
+     "iqr": 0.935
+    },
+    "On-Ball Actions Success %": {
+     "n": 4,
+     "min": 47.9,
+     "q25": 51.125,
+     "median": 52.9,
+     "q75": 56.225,
+     "max": 64.1,
+     "iqr": 5.1
+    },
+    "Actions Leading to Shots on Target": {
+     "n": 4,
+     "min": 67.0,
+     "q25": 89.5,
+     "median": 101.5,
+     "q75": 108.25,
+     "max": 115.0,
+     "iqr": 18.75
+    },
+    "Actions Leading to Shots on Target /90": {
+     "n": 4,
+     "min": 2.85,
+     "q25": 3.51,
+     "median": 3.91,
+     "q75": 4.37,
+     "max": 5.21,
+     "iqr": 0.86
+    },
+    "Attacking Creation Index": {
+     "n": 4,
+     "min": 8.83,
+     "q25": 12.235,
+     "median": 13.495,
+     "q75": 15.46,
+     "max": 20.98,
+     "iqr": 3.225
+    },
+    "Goal Attempts": {
+     "n": 4,
+     "min": 80.0,
+     "q25": 84.5,
+     "median": 94.5,
+     "q75": 109.5,
+     "max": 129.0,
+     "iqr": 25.0
+    },
+    "Goal Attempts /90": {
+     "n": 4,
+     "min": 3.29,
+     "q25": 3.357,
+     "median": 3.985,
+     "q75": 4.705,
+     "max": 5.05,
+     "iqr": 1.348
+    },
+    "Possession Wasted": {
+     "n": 4,
+     "min": 196.0,
+     "q25": 208.75,
+     "median": 222.5,
+     "q75": 237.75,
+     "max": 255.0,
+     "iqr": 29.0
+    },
+    "Possession Wasted /90": {
+     "n": 4,
+     "min": 8.15,
+     "q25": 8.848,
+     "median": 9.34,
+     "q75": 9.652,
+     "max": 9.81,
+     "iqr": 0.805
+    },
+    "Player Involvement /90 (dribbles, headers, passes, shots)": {
+     "n": 4,
+     "min": 60.0,
+     "q25": 63.0,
+     "median": 64.5,
+     "q75": 68.5,
+     "max": 79.0,
+     "iqr": 5.5
+    },
+    "Distance Covered": {
+     "n": 4,
+     "min": 237.4,
+     "q25": 261.625,
+     "median": 293.6,
+     "q75": 320.6,
+     "max": 329.9,
+     "iqr": 58.975
+    },
+    "Distance /90": {
+     "n": 4,
+     "min": 11.41,
+     "q25": 11.575,
+     "median": 11.685,
+     "q75": 11.843,
+     "max": 12.15,
+     "iqr": 0.268
+    },
+    "High Intensity Sprints": {
+     "n": 4,
+     "min": 1702.4,
+     "q25": 1941.125,
+     "median": 2105.815,
+     "q75": 2231.197,
+     "max": 2352.0,
+     "iqr": 290.072
+    },
+    "Sprints /90": {
+     "n": 4,
+     "min": 2.78,
+     "q25": 2.975,
+     "median": 3.24,
+     "q75": 3.792,
+     "max": 4.85,
+     "iqr": 0.817
+    },
+    "Fouls Against": {
+     "n": 4,
+     "min": 7.0,
+     "q25": 10.75,
+     "median": 12.5,
+     "q75": 13.5,
+     "max": 15.0,
+     "iqr": 2.75
+    },
+    "Fouls Against /90": {
+     "n": 4,
+     "min": 0.34,
+     "q25": 0.43,
+     "median": 0.46,
+     "q75": 0.503,
+     "max": 0.63,
+     "iqr": 0.073
+    },
+    "Player of the Match": {
+     "n": 4,
+     "min": 1.0,
+     "q25": 1.75,
+     "median": 3.0,
+     "q75": 4.25,
+     "max": 5.0,
+     "iqr": 2.5
+    },
+    "Minutes per Player of the Match": {
+     "n": 4,
+     "min": 470.4,
+     "q25": 591.6,
+     "median": 775.25,
+     "q75": 1220.875,
+     "max": 2128.0,
+     "iqr": 629.275
+    },
+    "Player of the Match %": {
+     "n": 4,
+     "min": 4.2,
+     "q25": 8.4,
+     "median": 12.0,
+     "q75": 15.425,
+     "max": 19.1,
+     "iqr": 7.025
+    }
+   }
+  },
+  "att": {
+   "label": "ST+ワイドAM",
+   "file": "fmsh_base_att_2026-11-28_1_c52a.csv",
+   "players": 41,
+   "clubs": {
+    "Nippon TV Tokyo Verdy Beleza": 5,
+    "Mitsubishi Heavy Industries Urawa Reds": 3,
+    "Sanfrecce Hiroshima Regina": 6,
+    "INAC Kobe Leonessa": 2,
+    "Albirex Niigata": 3,
+    "Mynavi Sendai": 4,
+    "Cerezo Osaka Yanmar": 4,
+    "RB Omiya Ardija": 2,
+    "JEF United Ichihara Chiba": 2,
+    "AC Nagano Parceiro": 4,
+    "Nojima Stella Kanagawa Sagamihara": 4,
+    "Chifure AS Elfen Saitama": 2
+   },
+   "positions": {
+    "ST, AM (R)": 2,
+    "ST": 12,
+    "M/AM (R)": 3,
+    "AM (RL)": 5,
+    "AM (RL), M (R)": 1,
+    "ST, AM (L)": 2,
+    "ST, M/AM (C)": 1,
+    "AM (L), ST": 3,
+    "AM (RC)": 1,
+    "AM (L)": 3,
+    "AM (RL), ST": 2,
+    "AM (R)": 1,
+    "M/AM (L)": 1,
+    "AM (RLC)": 1,
+    "AM (LC), ST": 1,
+    "ST, AM (C)": 2
+   },
+   "minutes": {
+    "n": 41,
+    "min": 1086,
+    "q25": 1688.0,
+    "median": 2182.0,
+    "q75": 2364.0,
+    "max": 3216,
+    "iqr": 676.0
+   },
+   "appearances": {
+    "n": 41,
+    "min": 18.0,
+    "q25": 25.0,
+    "median": 28.0,
+    "q75": 31.0,
+    "max": 42.0,
+    "iqr": 6.0
+   },
+   "columns": {
+    "Rating": {
+     "n": 41,
+     "min": 6.62,
+     "q25": 6.76,
+     "median": 6.88,
+     "q75": 7.04,
+     "max": 7.45,
+     "iqr": 0.28
+    },
+    "Full Matches": {
+     "n": 41,
+     "min": 12.0,
+     "q25": 19.0,
+     "median": 24.0,
+     "q75": 26.0,
+     "max": 36.0,
+     "iqr": 7.0
+    },
+    "Total Appearances": {
+     "n": 41,
+     "min": 18.0,
+     "q25": 25.0,
+     "median": 28.0,
+     "q75": 31.0,
+     "max": 42.0,
+     "iqr": 6.0
+    },
+    "Minutes per Game": {
+     "n": 41,
+     "min": 41.41,
+     "q25": 69.53,
+     "median": 74.68,
+     "q75": 83.63,
+     "max": 90.5,
+     "iqr": 14.1
+    },
+    "Non-Penalty Goals /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.17,
+     "median": 0.26,
+     "q75": 0.39,
+     "max": 0.75,
+     "iqr": 0.22
+    },
+    "Goals + Assists /90": {
+     "n": 41,
+     "min": 0.18,
+     "q25": 0.36,
+     "median": 0.45,
+     "q75": 0.65,
+     "max": 0.95,
+     "iqr": 0.29
+    },
+    "xG /90": {
+     "n": 41,
+     "min": 0.03,
+     "q25": 0.11,
+     "median": 0.25,
+     "q75": 0.39,
+     "max": 0.56,
+     "iqr": 0.28
+    },
+    "xA + xG /90": {
+     "n": 41,
+     "min": 0.24,
+     "q25": 0.32,
+     "median": 0.42,
+     "q75": 0.5,
+     "max": 0.76,
+     "iqr": 0.18
+    },
+    "Shots on Target %": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 40.0,
+     "median": 45.8,
+     "q75": 50.0,
+     "max": 75.0,
+     "iqr": 10.0
+    },
+    "Shots /90": {
+     "n": 41,
+     "min": 0.39,
+     "q25": 1.12,
+     "median": 1.72,
+     "q75": 2.18,
+     "max": 3.16,
+     "iqr": 1.06
+    },
+    "Shots Converted to Goals": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Assists /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.09,
+     "median": 0.19,
+     "q75": 0.26,
+     "max": 0.66,
+     "iqr": 0.17
+    },
+    "xA /90": {
+     "n": 41,
+     "min": 0.04,
+     "q25": 0.12,
+     "median": 0.19,
+     "q75": 0.23,
+     "max": 0.38,
+     "iqr": 0.11
+    },
+    "Non-Penalty Goals %": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 100.0,
+     "median": 100.0,
+     "q75": 100.0,
+     "max": 100.0,
+     "iqr": 0.0
+    },
+    "Headers Won %": {
+     "n": 41,
+     "min": 15.8,
+     "q25": 23.1,
+     "median": 37.3,
+     "q75": 44.7,
+     "max": 68.9,
+     "iqr": 21.6
+    },
+    "Goals": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 4.0,
+     "median": 5.0,
+     "q75": 9.0,
+     "max": 23.0,
+     "iqr": 5.0
+    },
+    "Goals + Assists": {
+     "n": 41,
+     "min": 4.0,
+     "q25": 7.0,
+     "median": 10.0,
+     "q75": 16.0,
+     "max": 30.0,
+     "iqr": 9.0
+    },
+    "Goals Inside Box": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 2.0,
+     "median": 4.0,
+     "q75": 7.0,
+     "max": 20.0,
+     "iqr": 5.0
+    },
+    "Goals Outside Box": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 1.0,
+     "q75": 3.0,
+     "max": 7.0,
+     "iqr": 2.0
+    },
+    "Penalties Scored": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Non-Penalty Goals": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 4.0,
+     "median": 5.0,
+     "q75": 9.0,
+     "max": 23.0,
+     "iqr": 5.0
+    },
+    "Assists Share of Contributions %": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 22.2,
+     "median": 41.2,
+     "q75": 63.6,
+     "max": 100.0,
+     "iqr": 41.4
+    },
+    "Penalties %": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 25.0,
+     "iqr": 0.0
+    },
+    "Goals /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.17,
+     "median": 0.26,
+     "q75": 0.39,
+     "max": 0.75,
+     "iqr": 0.22
+    },
+    "Goals Inside Box /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.08,
+     "median": 0.18,
+     "q75": 0.32,
+     "max": 0.58,
+     "iqr": 0.24
+    },
+    "Goals Outside Box /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.04,
+     "median": 0.06,
+     "q75": 0.1,
+     "max": 0.27,
+     "iqr": 0.06
+    },
+    "Shots Outside Box /90": {
+     "n": 41,
+     "min": 0.13,
+     "q25": 0.54,
+     "median": 0.8,
+     "q75": 1.22,
+     "max": 1.56,
+     "iqr": 0.68
+    },
+    "Outside Box Conversion": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 3.7,
+     "median": 6.7,
+     "q75": 11.1,
+     "max": 50.0,
+     "iqr": 7.4
+    },
+    "Penalties Taken": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Penalties Missed": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Penalties Scored /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.04,
+     "iqr": 0.0
+    },
+    "Penalty Conversion %": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 100.0,
+     "iqr": 0.0
+    },
+    "Offsides": {
+     "n": 41,
+     "min": 1.0,
+     "q25": 3.0,
+     "median": 7.0,
+     "q75": 12.0,
+     "max": 45.0,
+     "iqr": 9.0
+    },
+    "Offsides /90": {
+     "n": 41,
+     "min": 0.04,
+     "q25": 0.16,
+     "median": 0.26,
+     "q75": 0.48,
+     "max": 1.31,
+     "iqr": 0.32
+    },
+    "Shots Attempted": {
+     "n": 41,
+     "min": 6.0,
+     "q25": 25.0,
+     "median": 31.0,
+     "q75": 51.0,
+     "max": 106.0,
+     "iqr": 26.0
+    },
+    "Shots off Target": {
+     "n": 41,
+     "min": 5.0,
+     "q25": 12.0,
+     "median": 18.0,
+     "q75": 27.0,
+     "max": 55.0,
+     "iqr": 15.0
+    },
+    "Shots off Target /90": {
+     "n": 41,
+     "min": 0.3,
+     "q25": 0.59,
+     "median": 0.86,
+     "q75": 1.3,
+     "max": 1.8,
+     "iqr": 0.71
+    },
+    "Shots on Target": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 11.0,
+     "median": 15.0,
+     "q75": 24.0,
+     "max": 54.0,
+     "iqr": 13.0
+    },
+    "Shots on Target /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.59,
+     "median": 0.74,
+     "q75": 1.02,
+     "max": 1.58,
+     "iqr": 0.43
+    },
+    "Shots Saved": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 7.0,
+     "median": 10.0,
+     "q75": 16.0,
+     "max": 31.0,
+     "iqr": 9.0
+    },
+    "Shots Saved /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.39,
+     "median": 0.48,
+     "q75": 0.59,
+     "max": 0.91,
+     "iqr": 0.2
+    },
+    "Shots per Goal": {
+     "n": 41,
+     "min": 2.0,
+     "q25": 5.0,
+     "median": 6.0,
+     "q75": 8.0,
+     "max": 100.0,
+     "iqr": 3.0
+    },
+    "Shots on Target per Goal": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 3.0,
+     "median": 3.0,
+     "q75": 3.0,
+     "max": 11.0,
+     "iqr": 0.0
+    },
+    "Minutes per Shot": {
+     "n": 41,
+     "min": 28.46,
+     "q25": 41.34,
+     "median": 52.39,
+     "q75": 80.35,
+     "max": 233.83,
+     "iqr": 39.01
+    },
+    "Minutes per Shot on Target": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 81.06,
+     "median": 118.2,
+     "q75": 149.21,
+     "max": 295.75,
+     "iqr": 68.15
+    },
+    "Minutes per Goal": {
+     "n": 41,
+     "min": 120.67,
+     "q25": 229.67,
+     "median": 341.63,
+     "q75": 545.5,
+     "max": 2300.0,
+     "iqr": 315.83
+    },
+    "Minutes per Goal Contribution": {
+     "n": 41,
+     "min": 95.0,
+     "q25": 139.41,
+     "median": 201.0,
+     "q75": 247.0,
+     "max": 499.75,
+     "iqr": 107.59
+    },
+    "Expected Goals (xG)": {
+     "n": 41,
+     "min": 0.41,
+     "q25": 2.31,
+     "median": 4.56,
+     "q75": 7.71,
+     "max": 18.0,
+     "iqr": 5.4
+    },
+    "Non-Penalty xG": {
+     "n": 41,
+     "min": 0.41,
+     "q25": 2.31,
+     "median": 4.56,
+     "q75": 7.71,
+     "max": 18.0,
+     "iqr": 5.4
+    },
+    "Non-Penalty xG /90": {
+     "n": 41,
+     "min": 0.03,
+     "q25": 0.11,
+     "median": 0.25,
+     "q75": 0.39,
+     "max": 0.53,
+     "iqr": 0.28
+    },
+    "xA + xG (non-penalty)": {
+     "n": 41,
+     "min": 4.29,
+     "q25": 6.97,
+     "median": 8.54,
+     "q75": 11.99,
+     "max": 26.0,
+     "iqr": 5.02
+    },
+    "xG Conclusion": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.47,
+     "median": 0.56,
+     "q75": 0.62,
+     "max": 0.76,
+     "iqr": 0.15
+    },
+    "Over xG / Under xG per 90": {
+     "n": 41,
+     "min": -0.18,
+     "q25": -0.02,
+     "median": 0.04,
+     "q75": 0.11,
+     "max": 0.25,
+     "iqr": 0.13
+    },
+    "xG per Shot or Header": {
+     "n": 41,
+     "min": 0.05,
+     "q25": 0.08,
+     "median": 0.14,
+     "q75": 0.16,
+     "max": 0.3,
+     "iqr": 0.08
+    },
+    "Unexpected Goals": {
+     "n": 41,
+     "min": -4.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 3.0,
+     "max": 6.0,
+     "iqr": 3.0
+    },
+    "Unexpected Goals (non-penalty)": {
+     "n": 41,
+     "min": -4.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 3.0,
+     "max": 6.0,
+     "iqr": 3.0
+    },
+    "GPI (Goal Probability Index)": {
+     "n": 41,
+     "min": -0.01,
+     "q25": 0.3,
+     "median": 0.5,
+     "q75": 0.85,
+     "max": 1.66,
+     "iqr": 0.55
+    },
+    "Assists": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 2.0,
+     "median": 4.0,
+     "q75": 7.0,
+     "max": 20.0,
+     "iqr": 5.0
+    },
+    "Set Piece Crosses Attempted": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 2.0,
+     "q75": 18.0,
+     "max": 71.0,
+     "iqr": 18.0
+    },
+    "Attempts /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.09,
+     "q75": 0.62,
+     "max": 3.06,
+     "iqr": 0.62
+    },
+    "Set Piece Crosses Completed": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 2.0,
+     "max": 11.0,
+     "iqr": 2.0
+    },
+    "Chances Created /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.1,
+     "max": 0.45,
+     "iqr": 0.1
+    },
+    "Set Piece Success %": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 11.1,
+     "max": 50.0,
+     "iqr": 11.1
+    },
+    "Free Kick Shots": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 8.0,
+     "iqr": 1.0
+    },
+    "Expected Assists (xA)": {
+     "n": 41,
+     "min": 0.45,
+     "q25": 2.41,
+     "median": 3.88,
+     "q75": 5.76,
+     "max": 10.8,
+     "iqr": 3.35
+    },
+    "Key Passes": {
+     "n": 41,
+     "min": 8.0,
+     "q25": 22.0,
+     "median": 35.0,
+     "q75": 49.0,
+     "max": 77.0,
+     "iqr": 27.0
+    },
+    "Key Passes /90": {
+     "n": 41,
+     "min": 0.59,
+     "q25": 1.19,
+     "median": 1.49,
+     "q75": 1.9,
+     "max": 2.8,
+     "iqr": 0.71
+    },
+    "Team Wasted Assists": {
+     "n": 41,
+     "min": -9.59,
+     "q25": -1.64,
+     "median": -0.12,
+     "q75": 1.0,
+     "max": 2.33,
+     "iqr": 2.64
+    },
+    "Crosses Attempted": {
+     "n": 41,
+     "min": 3.0,
+     "q25": 32.0,
+     "median": 67.0,
+     "q75": 146.0,
+     "max": 264.0,
+     "iqr": 114.0
+    },
+    "Crosses Attempted /90": {
+     "n": 41,
+     "min": 0.14,
+     "q25": 1.72,
+     "median": 2.77,
+     "q75": 6.04,
+     "max": 10.33,
+     "iqr": 4.32
+    },
+    "Crosses Completed": {
+     "n": 41,
+     "min": 1.0,
+     "q25": 5.0,
+     "median": 13.0,
+     "q75": 23.0,
+     "max": 50.0,
+     "iqr": 18.0
+    },
+    "Crosses Completed /90": {
+     "n": 41,
+     "min": 0.05,
+     "q25": 0.24,
+     "median": 0.49,
+     "q75": 0.87,
+     "max": 1.98,
+     "iqr": 0.63
+    },
+    "Crosses Completed %": {
+     "n": 41,
+     "min": 6.4,
+     "q25": 13.9,
+     "median": 15.8,
+     "q75": 20.0,
+     "max": 33.3,
+     "iqr": 6.1
+    },
+    "Dribbles Made": {
+     "n": 41,
+     "min": 7.0,
+     "q25": 17.0,
+     "median": 27.0,
+     "q75": 78.0,
+     "max": 151.0,
+     "iqr": 61.0
+    },
+    "Dribbles Made /90": {
+     "n": 41,
+     "min": 0.32,
+     "q25": 0.81,
+     "median": 1.31,
+     "q75": 3.03,
+     "max": 6.71,
+     "iqr": 2.22
+    },
+    "Headers Attempted": {
+     "n": 41,
+     "min": 26.0,
+     "q25": 43.0,
+     "median": 57.0,
+     "q75": 82.0,
+     "max": 167.0,
+     "iqr": 39.0
+    },
+    "Headers Attempted /90": {
+     "n": 41,
+     "min": 1.24,
+     "q25": 2.08,
+     "median": 2.76,
+     "q75": 3.81,
+     "max": 6.6,
+     "iqr": 1.73
+    },
+    "Headers Won": {
+     "n": 41,
+     "min": 5.0,
+     "q25": 15.0,
+     "median": 21.0,
+     "q75": 30.0,
+     "max": 74.0,
+     "iqr": 15.0
+    },
+    "Headers Won /90": {
+     "n": 41,
+     "min": 0.27,
+     "q25": 0.72,
+     "median": 0.93,
+     "q75": 1.34,
+     "max": 2.89,
+     "iqr": 0.62
+    },
+    "Headers Lost %": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Aerial Dominance Index": {
+     "n": 41,
+     "min": 0.37,
+     "q25": 0.97,
+     "median": 1.69,
+     "q75": 2.48,
+     "max": 4.66,
+     "iqr": 1.51
+    },
+    "Shots or Headers per Goal": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 15.0,
+     "median": 17.0,
+     "q75": 25.0,
+     "max": 87.0,
+     "iqr": 10.0
+    },
+    "Tackles + Pressures Attempted": {
+     "n": 41,
+     "min": 79.0,
+     "q25": 146.0,
+     "median": 207.0,
+     "q75": 259.0,
+     "max": 345.0,
+     "iqr": 113.0
+    },
+    "Tackles + Pressures Attempted /90": {
+     "n": 41,
+     "min": 3.64,
+     "q25": 7.48,
+     "median": 9.01,
+     "q75": 10.61,
+     "max": 13.17,
+     "iqr": 3.13
+    },
+    "Tackles + Pressures Completed": {
+     "n": 41,
+     "min": 17.0,
+     "q25": 38.0,
+     "median": 52.0,
+     "q75": 80.0,
+     "max": 107.0,
+     "iqr": 42.0
+    },
+    "Tackles + Pressures Completed /90": {
+     "n": 41,
+     "min": 0.83,
+     "q25": 1.87,
+     "median": 2.33,
+     "q75": 3.29,
+     "max": 4.15,
+     "iqr": 1.42
+    },
+    "Tackles + Pressures Completed %": {
+     "n": 41,
+     "min": 15.1,
+     "q25": 24.7,
+     "median": 27.5,
+     "q75": 29.6,
+     "max": 36.4,
+     "iqr": 4.9
+    },
+    "Interceptions": {
+     "n": 41,
+     "min": 16.0,
+     "q25": 25.0,
+     "median": 38.0,
+     "q75": 44.0,
+     "max": 67.0,
+     "iqr": 19.0
+    },
+    "Interceptions /90": {
+     "n": 41,
+     "min": 0.66,
+     "q25": 1.29,
+     "median": 1.53,
+     "q75": 1.94,
+     "max": 2.8,
+     "iqr": 0.65
+    },
+    "Average Speed (km/h)": {
+     "n": 41,
+     "min": 7.07,
+     "q25": 7.52,
+     "median": 7.64,
+     "q75": 7.91,
+     "max": 8.35,
+     "iqr": 0.39
+    },
+    "Fouls Against": {
+     "n": 41,
+     "min": 6.0,
+     "q25": 11.0,
+     "median": 17.0,
+     "q75": 26.0,
+     "max": 44.0,
+     "iqr": 15.0
+    },
+    "Fouls Against /90": {
+     "n": 41,
+     "min": 0.34,
+     "q25": 0.59,
+     "median": 0.81,
+     "q75": 1.05,
+     "max": 1.67,
+     "iqr": 0.46
+    },
+    "Career Goals": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 16.0,
+     "median": 30.0,
+     "q75": 45.0,
+     "max": 109.0,
+     "iqr": 29.0
+    },
+    "Career Goals per Game": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.14,
+     "median": 0.21,
+     "q75": 0.3,
+     "max": 0.48,
+     "iqr": 0.16
+    },
+    "Player of the Match": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 2.0,
+     "q75": 2.0,
+     "max": 6.0,
+     "iqr": 1.0
+    },
+    "Minutes per Player of the Match": {
+     "n": 41,
+     "min": 417.8,
+     "q25": 804.0,
+     "median": 1179.0,
+     "q75": 1653.0,
+     "max": 5000.0,
+     "iqr": 849.0
+    },
+    "Player of the Match %": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 5.4,
+     "median": 7.6,
+     "q75": 11.2,
+     "max": 21.5,
+     "iqr": 5.8
+    },
+    "Headers Lost": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Headers Lost /90": {
+     "n": 41,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    }
+   }
+  },
+  "b2b": {
+   "label": "M(C)中心",
+   "file": "fmsh_base_b2b_2026-11-28_5_kjel.csv",
+   "players": 14,
+   "clubs": {
+    "Albirex Niigata": 1,
+    "INAC Kobe Leonessa": 3,
+    "RB Omiya Ardija": 1,
+    "AC Nagano Parceiro": 1,
+    "Mynavi Sendai": 1,
+    "JEF United Ichihara Chiba": 1,
+    "Mitsubishi Heavy Industries Urawa Reds": 3,
+    "Chifure AS Elfen Saitama": 1,
+    "Nojima Stella Kanagawa Sagamihara": 2
+   },
+   "positions": {
+    "M (C)": 1,
+    "M/AM (C)": 2,
+    "M/AM (L)": 2,
+    "M (C), DM": 6,
+    "M (R), AM (RC)": 1,
+    "M (R)": 1,
+    "M (C), AM (L)": 1
+   },
+   "minutes": {
+    "n": 14,
+    "min": 1056,
+    "q25": 1224.25,
+    "median": 1857.0,
+    "q75": 2399.0,
+    "max": 2646,
+    "iqr": 1174.75
+   },
+   "appearances": {
+    "n": 14,
+    "min": 13.0,
+    "q25": 27.0,
+    "median": 29.0,
+    "q75": 30.0,
+    "max": 34.0,
+    "iqr": 3.0
+   },
+   "columns": {
+    "Rating": {
+     "n": 14,
+     "min": 6.66,
+     "q25": 6.747,
+     "median": 6.885,
+     "q75": 6.96,
+     "max": 7.08,
+     "iqr": 0.213
+    },
+    "Full Matches": {
+     "n": 14,
+     "min": 12.0,
+     "q25": 13.25,
+     "median": 21.0,
+     "q75": 26.75,
+     "max": 29.0,
+     "iqr": 13.5
+    },
+    "Total Appearances": {
+     "n": 14,
+     "min": 13.0,
+     "q25": 27.0,
+     "median": 29.0,
+     "q75": 30.0,
+     "max": 34.0,
+     "iqr": 3.0
+    },
+    "Minutes per Game": {
+     "n": 14,
+     "min": 40.07,
+     "q25": 47.95,
+     "median": 66.52,
+     "q75": 82.713,
+     "max": 86.61,
+     "iqr": 34.763
+    },
+    "Pass Completion %": {
+     "n": 14,
+     "min": 85.7,
+     "q25": 86.55,
+     "median": 90.2,
+     "q75": 91.0,
+     "max": 92.5,
+     "iqr": 4.45
+    },
+    "Key Passes": {
+     "n": 14,
+     "min": 8.0,
+     "q25": 12.0,
+     "median": 24.0,
+     "q75": 36.5,
+     "max": 56.0,
+     "iqr": 24.5
+    },
+    "Key Passes /90": {
+     "n": 14,
+     "min": 0.34,
+     "q25": 0.855,
+     "median": 1.185,
+     "q75": 1.72,
+     "max": 2.53,
+     "iqr": 0.865
+    },
+    "Key Passes per Assist": {
+     "n": 14,
+     "min": 4.0,
+     "q25": 6.188,
+     "median": 8.0,
+     "q75": 16.0,
+     "max": 32.0,
+     "iqr": 9.812
+    },
+    "Key Passes to Assists %": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 6.35,
+     "median": 12.5,
+     "q75": 16.375,
+     "max": 25.0,
+     "iqr": 10.025
+    },
+    "xA per Key Pass": {
+     "n": 14,
+     "min": 0.06,
+     "q25": 0.07,
+     "median": 0.1,
+     "q75": 0.125,
+     "max": 0.17,
+     "iqr": 0.055
+    },
+    "Final Third Actions (dribbles, key passes, big chances)": {
+     "n": 14,
+     "min": 26.0,
+     "q25": 46.25,
+     "median": 72.0,
+     "q75": 149.75,
+     "max": 260.0,
+     "iqr": 103.5
+    },
+    "Assists": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 2.5,
+     "q75": 3.75,
+     "max": 8.0,
+     "iqr": 2.75
+    },
+    "Goals + Assists": {
+     "n": 14,
+     "min": 1.0,
+     "q25": 2.25,
+     "median": 4.5,
+     "q75": 8.75,
+     "max": 10.0,
+     "iqr": 6.5
+    },
+    "Expected Assists (xA)": {
+     "n": 14,
+     "min": 0.57,
+     "q25": 1.127,
+     "median": 2.365,
+     "q75": 4.143,
+     "max": 5.96,
+     "iqr": 3.015
+    },
+    "Conversion Rate %": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 3.775,
+     "median": 8.6,
+     "q75": 12.15,
+     "max": 18.2,
+     "iqr": 8.375
+    },
+    "xA /90": {
+     "n": 14,
+     "min": 0.02,
+     "q25": 0.062,
+     "median": 0.135,
+     "q75": 0.215,
+     "max": 0.3,
+     "iqr": 0.152
+    },
+    "xA + xG (non-penalty)": {
+     "n": 14,
+     "min": 1.68,
+     "q25": 2.81,
+     "median": 4.675,
+     "q75": 6.94,
+     "max": 13.11,
+     "iqr": 4.13
+    },
+    "xA + xG /90": {
+     "n": 14,
+     "min": 0.07,
+     "q25": 0.143,
+     "median": 0.265,
+     "q75": 0.365,
+     "max": 0.46,
+     "iqr": 0.222
+    },
+    "Tackles Won": {
+     "n": 14,
+     "min": 8.0,
+     "q25": 10.5,
+     "median": 25.0,
+     "q75": 35.25,
+     "max": 46.0,
+     "iqr": 24.75
+    },
+    "Tackles Won /90": {
+     "n": 14,
+     "min": 0.64,
+     "q25": 0.818,
+     "median": 1.195,
+     "q75": 1.312,
+     "max": 1.9,
+     "iqr": 0.495
+    },
+    "Tackles Won %": {
+     "n": 14,
+     "min": 30.3,
+     "q25": 47.35,
+     "median": 54.35,
+     "q75": 60.1,
+     "max": 73.9,
+     "iqr": 12.75
+    },
+    "Balls Intercepted": {
+     "n": 14,
+     "min": 20.0,
+     "q25": 34.75,
+     "median": 55.5,
+     "q75": 80.5,
+     "max": 154.0,
+     "iqr": 45.75
+    },
+    "Balls Intercepted /90": {
+     "n": 14,
+     "min": 1.6,
+     "q25": 2.402,
+     "median": 2.8,
+     "q75": 4.067,
+     "max": 5.81,
+     "iqr": 1.665
+    },
+    "Goals": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 2.0,
+     "q75": 3.0,
+     "max": 7.0,
+     "iqr": 2.0
+    },
+    "Shots Converted to Goals": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Goals Outside Box": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 1.75,
+     "max": 3.0,
+     "iqr": 1.75
+    },
+    "Penalties Scored": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Goals Outside Box /90": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.045,
+     "q75": 0.085,
+     "max": 0.21,
+     "iqr": 0.085
+    },
+    "Expected Goals (xG)": {
+     "n": 14,
+     "min": 1.08,
+     "q25": 1.57,
+     "median": 1.9,
+     "q75": 3.047,
+     "max": 7.29,
+     "iqr": 1.477
+    },
+    "Goals Inside Box": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 2.0,
+     "max": 5.0,
+     "iqr": 2.0
+    },
+    "Final Third /90": {
+     "n": 14,
+     "min": 1.3,
+     "q25": 2.562,
+     "median": 3.8,
+     "q75": 6.155,
+     "max": 11.75,
+     "iqr": 3.593
+    },
+    "Headers Won %": {
+     "n": 14,
+     "min": 12.5,
+     "q25": 27.575,
+     "median": 39.65,
+     "q75": 45.875,
+     "max": 60.0,
+     "iqr": 18.3
+    },
+    "Crosses Attempted": {
+     "n": 14,
+     "min": 5.0,
+     "q25": 8.75,
+     "median": 29.0,
+     "q75": 98.75,
+     "max": 251.0,
+     "iqr": 90.0
+    },
+    "Crosses Completed": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 2.0,
+     "median": 5.0,
+     "q75": 15.25,
+     "max": 40.0,
+     "iqr": 13.25
+    },
+    "Crosses Completed %": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 12.95,
+     "median": 16.5,
+     "q75": 20.85,
+     "max": 40.0,
+     "iqr": 7.9
+    },
+    "Passes Attempted": {
+     "n": 14,
+     "min": 665.0,
+     "q25": 907.75,
+     "median": 1214.5,
+     "q75": 1525.75,
+     "max": 1838.0,
+     "iqr": 618.0
+    },
+    "Passes Completed": {
+     "n": 14,
+     "min": 606.0,
+     "q25": 808.5,
+     "median": 1066.0,
+     "q75": 1313.25,
+     "max": 1661.0,
+     "iqr": 504.75
+    },
+    "Passes Misplaced": {
+     "n": 14,
+     "min": 59.0,
+     "q25": 98.75,
+     "median": 136.0,
+     "q75": 173.25,
+     "max": 222.0,
+     "iqr": 74.5
+    },
+    "Chances Created": {
+     "n": 14,
+     "min": 11.0,
+     "q25": 16.0,
+     "median": 36.5,
+     "q75": 63.5,
+     "max": 116.0,
+     "iqr": 47.5
+    },
+    "Chances Created /90": {
+     "n": 14,
+     "min": 0.39,
+     "q25": 1.042,
+     "median": 2.02,
+     "q75": 3.15,
+     "max": 5.24,
+     "iqr": 2.108
+    },
+    "Passes Completed − Misplaced per Game": {
+     "n": 14,
+     "min": 36.0,
+     "q25": 43.25,
+     "median": 49.5,
+     "q75": 52.0,
+     "max": 64.0,
+     "iqr": 8.75
+    },
+    "Balls Recovered": {
+     "n": 14,
+     "min": 606.0,
+     "q25": 773.75,
+     "median": 1772.0,
+     "q75": 3809.0,
+     "max": 6737.0,
+     "iqr": 3035.25,
+     "suspect": "派生列バグ疑い(/90が非現実的)"
+    },
+    "Balls Recovered /90": {
+     "n": 14,
+     "min": 49.12,
+     "q25": 60.875,
+     "median": 86.31,
+     "q75": 139.613,
+     "max": 229.14,
+     "iqr": 78.738,
+     "suspect": "派生列バグ疑い(/90が非現実的)"
+    },
+    "Balls Won": {
+     "n": 14,
+     "min": 20.0,
+     "q25": 30.25,
+     "median": 63.0,
+     "q75": 74.25,
+     "max": 94.0,
+     "iqr": 44.0
+    },
+    "Balls Won /90": {
+     "n": 14,
+     "min": 1.6,
+     "q25": 2.188,
+     "median": 2.575,
+     "q75": 3.032,
+     "max": 3.53,
+     "iqr": 0.845
+    },
+    "Tackles Attempted": {
+     "n": 14,
+     "min": 13.0,
+     "q25": 30.5,
+     "median": 48.5,
+     "q75": 62.75,
+     "max": 74.0,
+     "iqr": 32.25
+    },
+    "Tackles Attempted /90": {
+     "n": 14,
+     "min": 1.04,
+     "q25": 2.107,
+     "median": 2.25,
+     "q75": 2.487,
+     "max": 2.89,
+     "iqr": 0.38
+    },
+    "Dribbled Past": {
+     "n": 14,
+     "min": 5.0,
+     "q25": 19.0,
+     "median": 21.0,
+     "q75": 26.75,
+     "max": 38.0,
+     "iqr": 7.75
+    },
+    "Dribbled Past /90": {
+     "n": 14,
+     "min": 0.4,
+     "q25": 0.77,
+     "median": 1.015,
+     "q75": 1.387,
+     "max": 1.71,
+     "iqr": 0.617
+    },
+    "Pressures Attempted": {
+     "n": 14,
+     "min": 66.0,
+     "q25": 75.75,
+     "median": 161.5,
+     "q75": 193.25,
+     "max": 211.0,
+     "iqr": 117.5
+    },
+    "Pressures Attempted /90": {
+     "n": 14,
+     "min": 5.17,
+     "q25": 5.902,
+     "median": 7.13,
+     "q75": 7.763,
+     "max": 8.86,
+     "iqr": 1.86
+    },
+    "Pressures Completed": {
+     "n": 14,
+     "min": 12.0,
+     "q25": 17.5,
+     "median": 34.5,
+     "q75": 37.75,
+     "max": 47.0,
+     "iqr": 20.25
+    },
+    "Pressures Completed /90": {
+     "n": 14,
+     "min": 0.96,
+     "q25": 1.3,
+     "median": 1.42,
+     "q75": 1.705,
+     "max": 1.9,
+     "iqr": 0.405
+    },
+    "Pressures Won % /90": {
+     "n": 14,
+     "min": 16.6,
+     "q25": 18.45,
+     "median": 21.8,
+     "q75": 23.25,
+     "max": 24.1,
+     "iqr": 4.8
+    },
+    "Contests": {
+     "n": 14,
+     "min": 9.0,
+     "q25": 24.0,
+     "median": 40.0,
+     "q75": 53.0,
+     "max": 60.0,
+     "iqr": 29.0
+    },
+    "Clean Contests Won": {
+     "n": 14,
+     "min": 8.0,
+     "q25": 12.0,
+     "median": 25.5,
+     "q75": 36.25,
+     "max": 50.0,
+     "iqr": 24.25
+    },
+    "Clean Contests Won %": {
+     "n": 14,
+     "min": 37.9,
+     "q25": 58.775,
+     "median": 67.8,
+     "q75": 75.325,
+     "max": 92.6,
+     "iqr": 16.55
+    },
+    "Key Tackles": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 1.0,
+     "max": 4.0,
+     "iqr": 1.0
+    },
+    "Key Tackles /90": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.04,
+     "q75": 0.065,
+     "max": 0.15,
+     "iqr": 0.065
+    },
+    "Work Rate Score": {
+     "n": 14,
+     "min": 114.0,
+     "q25": 222.5,
+     "median": 368.0,
+     "q75": 496.5,
+     "max": 937.0,
+     "iqr": 274.0
+    },
+    "Penalties Taken": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Penalties Missed": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalty Conversion %": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 100.0,
+     "iqr": 0.0
+    },
+    "Shots Attempted": {
+     "n": 14,
+     "min": 11.0,
+     "q25": 19.5,
+     "median": 22.0,
+     "q75": 33.25,
+     "max": 55.0,
+     "iqr": 13.75
+    },
+    "Shots /90": {
+     "n": 14,
+     "min": 0.52,
+     "q25": 0.992,
+     "median": 1.315,
+     "q75": 1.758,
+     "max": 2.45,
+     "iqr": 0.765
+    },
+    "Shots off Target": {
+     "n": 14,
+     "min": 5.0,
+     "q25": 9.25,
+     "median": 13.0,
+     "q75": 20.0,
+     "max": 31.0,
+     "iqr": 10.75
+    },
+    "Shots off Target /90": {
+     "n": 14,
+     "min": 0.19,
+     "q25": 0.503,
+     "median": 0.795,
+     "q75": 0.913,
+     "max": 1.61,
+     "iqr": 0.41
+    },
+    "Shots on Target": {
+     "n": 14,
+     "min": 2.0,
+     "q25": 8.25,
+     "median": 9.0,
+     "q75": 12.0,
+     "max": 24.0,
+     "iqr": 3.75
+    },
+    "Shots on Target /90": {
+     "n": 14,
+     "min": 0.16,
+     "q25": 0.393,
+     "median": 0.55,
+     "q75": 0.657,
+     "max": 1.02,
+     "iqr": 0.265
+    },
+    "Shots Saved": {
+     "n": 14,
+     "min": 11.0,
+     "q25": 17.25,
+     "median": 21.0,
+     "q75": 29.25,
+     "max": 48.0,
+     "iqr": 12.0
+    },
+    "Shots Saved /90": {
+     "n": 14,
+     "min": 0.48,
+     "q25": 0.915,
+     "median": 1.175,
+     "q75": 1.525,
+     "max": 2.24,
+     "iqr": 0.61
+    },
+    "Shots on Target %": {
+     "n": 14,
+     "min": 18.2,
+     "q25": 34.3,
+     "median": 41.5,
+     "q75": 51.975,
+     "max": 64.3,
+     "iqr": 17.675
+    },
+    "Shots per Goal": {
+     "n": 14,
+     "min": 6.0,
+     "q25": 10.0,
+     "median": 12.0,
+     "q75": 26.75,
+     "max": 100.0,
+     "iqr": 16.75
+    },
+    "Shots on Target per Goal": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 3.0,
+     "median": 4.0,
+     "q75": 5.75,
+     "max": 9.0,
+     "iqr": 2.75
+    },
+    "Shots Outside Box": {
+     "n": 14,
+     "min": 88.0,
+     "q25": 154.0,
+     "median": 227.0,
+     "q75": 402.5,
+     "max": 767.0,
+     "iqr": 248.5
+    },
+    "Shots Outside Box /90": {
+     "n": 14,
+     "min": 0.27,
+     "q25": 0.522,
+     "median": 0.82,
+     "q75": 0.925,
+     "max": 2.1,
+     "iqr": 0.402
+    },
+    "Outside Box Conversion": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 5.7,
+     "q75": 9.775,
+     "max": 33.3,
+     "iqr": 9.775
+    },
+    "xG /90": {
+     "n": 14,
+     "min": 0.05,
+     "q25": 0.098,
+     "median": 0.12,
+     "q75": 0.14,
+     "max": 0.26,
+     "iqr": 0.043
+    },
+    "Non-Penalty xG": {
+     "n": 14,
+     "min": 1.08,
+     "q25": 1.57,
+     "median": 1.73,
+     "q75": 3.047,
+     "max": 7.29,
+     "iqr": 1.477
+    },
+    "Non-Penalty xG /90": {
+     "n": 14,
+     "min": 0.05,
+     "q25": 0.083,
+     "median": 0.12,
+     "q75": 0.14,
+     "max": 0.26,
+     "iqr": 0.058
+    },
+    "Possession Wasted": {
+     "n": 14,
+     "min": 69.0,
+     "q25": 106.5,
+     "median": 150.5,
+     "q75": 187.25,
+     "max": 233.0,
+     "iqr": 80.75
+    },
+    "Headers Attempted": {
+     "n": 14,
+     "min": 5.0,
+     "q25": 17.0,
+     "median": 30.0,
+     "q75": 36.75,
+     "max": 62.0,
+     "iqr": 19.75
+    },
+    "Headers Attempted /90": {
+     "n": 14,
+     "min": 0.35,
+     "q25": 1.098,
+     "median": 1.33,
+     "q75": 1.583,
+     "max": 3.15,
+     "iqr": 0.485
+    },
+    "Headers Won": {
+     "n": 14,
+     "min": 2.0,
+     "q25": 3.5,
+     "median": 12.0,
+     "q75": 15.0,
+     "max": 26.0,
+     "iqr": 11.5
+    },
+    "Involvement per Game (passes, dribbles, shots, chances, ball wins)": {
+     "n": 14,
+     "min": 61.0,
+     "q25": 65.25,
+     "median": 71.5,
+     "q75": 74.75,
+     "max": 81.0,
+     "iqr": 9.5
+    },
+    "Actions Attempted (shots, passes, dribbles, etc)": {
+     "n": 14,
+     "min": 925.0,
+     "q25": 1039.75,
+     "median": 1670.0,
+     "q75": 1967.75,
+     "max": 2312.0,
+     "iqr": 928.0
+    },
+    "Actions Attempted /90": {
+     "n": 14,
+     "min": 67.96,
+     "q25": 72.92,
+     "median": 80.935,
+     "q75": 81.775,
+     "max": 92.78,
+     "iqr": 8.855
+    },
+    "Actions Completed": {
+     "n": 14,
+     "min": 685.0,
+     "q25": 870.5,
+     "median": 1220.5,
+     "q75": 1482.25,
+     "max": 1813.0,
+     "iqr": 611.75
+    },
+    "Actions Completed /90": {
+     "n": 14,
+     "min": 49.56,
+     "q25": 57.645,
+     "median": 59.895,
+     "q75": 64.968,
+     "max": 73.03,
+     "iqr": 7.323
+    },
+    "Success % (completed ÷ attempted)": {
+     "n": 14,
+     "min": 68.8,
+     "q25": 75.25,
+     "median": 78.4,
+     "q75": 81.4,
+     "max": 84.6,
+     "iqr": 6.15
+    },
+    "Distance Covered": {
+     "n": 14,
+     "min": 140.2,
+     "q25": 162.1,
+     "median": 246.3,
+     "q75": 309.7,
+     "max": 364.3,
+     "iqr": 147.6
+    },
+    "Distance /90": {
+     "n": 14,
+     "min": 11.47,
+     "q25": 11.848,
+     "median": 11.92,
+     "q75": 12.03,
+     "max": 12.39,
+     "iqr": 0.182
+    },
+    "Fouls": {
+     "n": 14,
+     "min": 1.0,
+     "q25": 5.5,
+     "median": 13.5,
+     "q75": 17.75,
+     "max": 23.0,
+     "iqr": 12.25
+    },
+    "Fouls /90": {
+     "n": 14,
+     "min": 0.08,
+     "q25": 0.335,
+     "median": 0.69,
+     "q75": 0.85,
+     "max": 1.28,
+     "iqr": 0.515
+    },
+    "Fouls without Card": {
+     "n": 14,
+     "min": 1.0,
+     "q25": 5.25,
+     "median": 13.0,
+     "q75": 15.0,
+     "max": 20.0,
+     "iqr": 9.75
+    },
+    "Cards per Foul": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Clean Fouls % (no card)": {
+     "n": 14,
+     "min": 78.9,
+     "q25": 87.3,
+     "median": 94.1,
+     "q75": 100.0,
+     "max": 100.0,
+     "iqr": 12.7
+    },
+    "Player of the Match": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 2.0,
+     "max": 4.0,
+     "iqr": 2.0
+    },
+    "Minutes per Player of the Match": {
+     "n": 14,
+     "min": 486.75,
+     "q25": 1010.625,
+     "median": 1301.5,
+     "q75": 5000.0,
+     "max": 5000.0,
+     "iqr": 3989.375
+    },
+    "Player of the Match %": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 6.9,
+     "q75": 8.875,
+     "max": 18.5,
+     "iqr": 8.875
+    },
+    "Yellow Cards": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 2.0,
+     "max": 4.0,
+     "iqr": 2.0
+    },
+    "Red Cards": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Total Cards": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 2.0,
+     "max": 4.0,
+     "iqr": 2.0
+    },
+    "Headers Lost": {
+     "n": 14,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    }
+   }
+  },
+  "def": {
+   "label": "CB中心 (D(C)等)",
+   "file": "fmsh_base_def_2026-11-28_4_3ns3.csv",
+   "players": 33,
+   "clubs": {
+    "JEF United Ichihara Chiba": 3,
+    "Nojima Stella Kanagawa Sagamihara": 2,
+    "INAC Kobe Leonessa": 2,
+    "Cerezo Osaka Yanmar": 2,
+    "Mynavi Sendai": 4,
+    "Sanfrecce Hiroshima Regina": 2,
+    "Nippon TV Tokyo Verdy Beleza": 3,
+    "Mitsubishi Heavy Industries Urawa Reds": 4,
+    "AC Nagano Parceiro": 4,
+    "RB Omiya Ardija": 2,
+    "Chifure AS Elfen Saitama": 3,
+    "Albirex Niigata": 2
+   },
+   "positions": {
+    "D (C)": 22,
+    "D (RC)": 3,
+    "D (C), DM": 3,
+    "D/AM (C)": 1,
+    "D (LC)": 3,
+    "D (RC), M (R)": 1
+   },
+   "minutes": {
+    "n": 33,
+    "min": 1051,
+    "q25": 1890.0,
+    "median": 2520.0,
+    "q75": 2700.0,
+    "max": 2910,
+    "iqr": 810.0
+   },
+   "appearances": {
+    "n": 33,
+    "min": 15.0,
+    "q25": 25.0,
+    "median": 29.0,
+    "q75": 30.0,
+    "max": 34.0,
+    "iqr": 5.0
+   },
+   "columns": {
+    "Rating": {
+     "n": 33,
+     "min": 6.68,
+     "q25": 6.81,
+     "median": 6.9,
+     "q75": 6.99,
+     "max": 7.11,
+     "iqr": 0.18
+    },
+    "Full Matches": {
+     "n": 33,
+     "min": 12.0,
+     "q25": 21.0,
+     "median": 28.0,
+     "q75": 30.0,
+     "max": 32.0,
+     "iqr": 9.0
+    },
+    "Total Appearances": {
+     "n": 33,
+     "min": 15.0,
+     "q25": 25.0,
+     "median": 29.0,
+     "q75": 30.0,
+     "max": 34.0,
+     "iqr": 5.0
+    },
+    "Minutes per Game": {
+     "n": 33,
+     "min": 39.87,
+     "q25": 84.48,
+     "median": 88.27,
+     "q75": 90.0,
+     "max": 92.0,
+     "iqr": 5.52
+    },
+    "Tackles Won": {
+     "n": 33,
+     "min": 1.0,
+     "q25": 11.0,
+     "median": 14.0,
+     "q75": 20.0,
+     "max": 30.0,
+     "iqr": 9.0
+    },
+    "Tackles Won /90": {
+     "n": 33,
+     "min": 0.06,
+     "q25": 0.39,
+     "median": 0.58,
+     "q75": 0.72,
+     "max": 1.46,
+     "iqr": 0.33
+    },
+    "Tackles Won %": {
+     "n": 33,
+     "min": 10.0,
+     "q25": 44.4,
+     "median": 48.1,
+     "q75": 60.9,
+     "max": 87.5,
+     "iqr": 16.5
+    },
+    "Interceptions Made": {
+     "n": 33,
+     "min": 40.0,
+     "q25": 80.0,
+     "median": 116.0,
+     "q75": 137.0,
+     "max": 168.0,
+     "iqr": 57.0
+    },
+    "Clearances": {
+     "n": 33,
+     "min": 9.0,
+     "q25": 29.0,
+     "median": 42.0,
+     "q75": 53.0,
+     "max": 78.0,
+     "iqr": 24.0
+    },
+    "Clearances /90": {
+     "n": 33,
+     "min": 0.7,
+     "q25": 1.38,
+     "median": 1.67,
+     "q75": 1.88,
+     "max": 2.63,
+     "iqr": 0.5
+    },
+    "Headers Won %": {
+     "n": 33,
+     "min": 45.5,
+     "q25": 65.6,
+     "median": 68.3,
+     "q75": 73.0,
+     "max": 81.2,
+     "iqr": 7.4
+    },
+    "Aerial Dominance Index": {
+     "n": 33,
+     "min": 1.69,
+     "q25": 3.55,
+     "median": 4.38,
+     "q75": 5.36,
+     "max": 7.42,
+     "iqr": 1.81
+    },
+    "Duels Won %": {
+     "n": 33,
+     "min": 54.4,
+     "q25": 68.6,
+     "median": 70.8,
+     "q75": 75.8,
+     "max": 85.3,
+     "iqr": 7.2
+    },
+    "Pressures Completed": {
+     "n": 33,
+     "min": 3.0,
+     "q25": 11.0,
+     "median": 14.0,
+     "q75": 18.0,
+     "max": 25.0,
+     "iqr": 7.0
+    },
+    "Pressures Completed /90": {
+     "n": 33,
+     "min": 0.19,
+     "q25": 0.43,
+     "median": 0.59,
+     "q75": 0.68,
+     "max": 1.11,
+     "iqr": 0.25
+    },
+    "Pass Completion %": {
+     "n": 33,
+     "min": 81.5,
+     "q25": 93.1,
+     "median": 94.3,
+     "q75": 95.1,
+     "max": 96.2,
+     "iqr": 2.0
+    },
+    "Balls Won from Opponent": {
+     "n": 33,
+     "min": 4.0,
+     "q25": 24.0,
+     "median": 31.0,
+     "q75": 38.0,
+     "max": 53.0,
+     "iqr": 14.0
+    },
+    "Balls Won /90": {
+     "n": 33,
+     "min": 0.25,
+     "q25": 0.91,
+     "median": 1.21,
+     "q75": 1.42,
+     "max": 2.65,
+     "iqr": 0.51
+    },
+    "Mistakes Leading to Goals": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 2.0,
+     "iqr": 1.0
+    },
+    "Mistakes Leading to Goals /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.03,
+     "max": 0.09,
+     "iqr": 0.03
+    },
+    "Interceptions /90": {
+     "n": 33,
+     "min": 3.24,
+     "q25": 3.98,
+     "median": 4.23,
+     "q75": 4.71,
+     "max": 5.25,
+     "iqr": 0.73
+    },
+    "Shots Blocked Defending": {
+     "n": 33,
+     "min": 3.0,
+     "q25": 11.0,
+     "median": 14.0,
+     "q75": 23.0,
+     "max": 28.0,
+     "iqr": 12.0
+    },
+    "Shots Blocked Defending /90": {
+     "n": 33,
+     "min": 0.26,
+     "q25": 0.47,
+     "median": 0.58,
+     "q75": 0.76,
+     "max": 0.94,
+     "iqr": 0.29
+    },
+    "Shots Blocked, Interceptions & Blocks /90": {
+     "n": 33,
+     "min": 3.24,
+     "q25": 4.01,
+     "median": 4.39,
+     "q75": 4.81,
+     "max": 5.49,
+     "iqr": 0.8
+    },
+    "Tackles Attempted": {
+     "n": 33,
+     "min": 3.0,
+     "q25": 21.0,
+     "median": 28.0,
+     "q75": 37.0,
+     "max": 57.0,
+     "iqr": 16.0
+    },
+    "Tackles Attempted /90": {
+     "n": 33,
+     "min": 0.19,
+     "q25": 0.82,
+     "median": 1.09,
+     "q75": 1.28,
+     "max": 3.25,
+     "iqr": 0.46
+    },
+    "Dribbled Past": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 2.0,
+     "median": 4.0,
+     "q75": 6.0,
+     "max": 12.0,
+     "iqr": 4.0
+    },
+    "Dribbled Past /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.07,
+     "median": 0.16,
+     "q75": 0.24,
+     "max": 0.6,
+     "iqr": 0.17
+    },
+    "Key Tackles": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 2.0,
+     "q75": 4.0,
+     "max": 8.0,
+     "iqr": 3.0
+    },
+    "Key Tackles /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.04,
+     "median": 0.09,
+     "q75": 0.17,
+     "max": 0.34,
+     "iqr": 0.13
+    },
+    "Pressures Attempted": {
+     "n": 33,
+     "min": 20.0,
+     "q25": 39.0,
+     "median": 55.0,
+     "q75": 64.0,
+     "max": 78.0,
+     "iqr": 25.0
+    },
+    "Pressures Attempted /90": {
+     "n": 33,
+     "min": 1.34,
+     "q25": 1.76,
+     "median": 1.94,
+     "q75": 2.25,
+     "max": 4.11,
+     "iqr": 0.49
+    },
+    "Pressures Won % /90": {
+     "n": 33,
+     "min": 13.0,
+     "q25": 22.4,
+     "median": 28.1,
+     "q75": 30.6,
+     "max": 50.0,
+     "iqr": 8.2
+    },
+    "Balls Intercepted": {
+     "n": 33,
+     "min": 53.0,
+     "q25": 119.0,
+     "median": 157.0,
+     "q75": 187.0,
+     "max": 224.0,
+     "iqr": 68.0
+    },
+    "Balls Intercepted /90": {
+     "n": 33,
+     "min": 4.33,
+     "q25": 5.43,
+     "median": 6.03,
+     "q75": 6.55,
+     "max": 7.54,
+     "iqr": 1.12
+    },
+    "Headers Attempted": {
+     "n": 33,
+     "min": 16.0,
+     "q25": 50.0,
+     "median": 66.0,
+     "q75": 74.0,
+     "max": 162.0,
+     "iqr": 24.0
+    },
+    "Headers Attempted /90": {
+     "n": 33,
+     "min": 1.03,
+     "q25": 2.2,
+     "median": 2.5,
+     "q75": 2.88,
+     "max": 5.06,
+     "iqr": 0.68
+    },
+    "Headers Won": {
+     "n": 33,
+     "min": 9.0,
+     "q25": 34.0,
+     "median": 41.0,
+     "q75": 54.0,
+     "max": 113.0,
+     "iqr": 20.0
+    },
+    "Headers Won /90": {
+     "n": 33,
+     "min": 0.47,
+     "q25": 1.38,
+     "median": 1.68,
+     "q75": 2.11,
+     "max": 3.53,
+     "iqr": 0.73
+    },
+    "Headers Lost %": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Key Headers /90": {
+     "n": 33,
+     "min": 0.07,
+     "q25": 0.25,
+     "median": 0.55,
+     "q75": 0.88,
+     "max": 1.28,
+     "iqr": 0.63
+    },
+    "Actions Attempted (headers, tackles, pressures)": {
+     "n": 33,
+     "min": 57.0,
+     "q25": 94.0,
+     "median": 142.0,
+     "q75": 159.0,
+     "max": 269.0,
+     "iqr": 65.0
+    },
+    "Actions Attempted (headers, tackles, pressures) /90": {
+     "n": 33,
+     "min": 3.58,
+     "q25": 4.81,
+     "median": 5.19,
+     "q75": 5.64,
+     "max": 8.41,
+     "iqr": 0.83
+    },
+    "Actions Won (headers, tackles, pressures)": {
+     "n": 33,
+     "min": 30.0,
+     "q25": 51.0,
+     "median": 73.0,
+     "q75": 83.0,
+     "max": 158.0,
+     "iqr": 32.0
+    },
+    "Actions Won /90": {
+     "n": 33,
+     "min": 1.66,
+     "q25": 2.53,
+     "median": 2.84,
+     "q75": 3.34,
+     "max": 4.94,
+     "iqr": 0.81
+    },
+    "Errors": {
+     "n": 33,
+     "min": 27.0,
+     "q25": 45.0,
+     "median": 65.0,
+     "q75": 75.0,
+     "max": 111.0,
+     "iqr": 30.0
+    },
+    "Errors /90": {
+     "n": 33,
+     "min": 1.8,
+     "q25": 2.15,
+     "median": 2.36,
+     "q75": 2.6,
+     "max": 4.2,
+     "iqr": 0.45
+    },
+    "Success Rate": {
+     "n": 33,
+     "min": 38.9,
+     "q25": 50.8,
+     "median": 53.2,
+     "q75": 57.4,
+     "max": 65.0,
+     "iqr": 6.6
+    },
+    "Duels with Opponent": {
+     "n": 33,
+     "min": 54.0,
+     "q25": 79.0,
+     "median": 113.0,
+     "q75": 124.0,
+     "max": 219.0,
+     "iqr": 45.0
+    },
+    "Duels /90": {
+     "n": 33,
+     "min": 2.73,
+     "q25": 3.9,
+     "median": 4.3,
+     "q75": 4.61,
+     "max": 6.84,
+     "iqr": 0.71
+    },
+    "Duels Won vs Opponent": {
+     "n": 33,
+     "min": 31.0,
+     "q25": 58.0,
+     "median": 74.0,
+     "q75": 94.0,
+     "max": 152.0,
+     "iqr": 36.0
+    },
+    "Duels Won /90": {
+     "n": 33,
+     "min": 1.79,
+     "q25": 2.65,
+     "median": 2.94,
+     "q75": 3.27,
+     "max": 4.75,
+     "iqr": 0.62
+    },
+    "Duels Lost vs Opponent": {
+     "n": 33,
+     "min": 12.0,
+     "q25": 33.0,
+     "median": 40.0,
+     "q75": 49.0,
+     "max": 71.0,
+     "iqr": 16.0
+    },
+    "Duels Lost /90": {
+     "n": 33,
+     "min": 0.9,
+     "q25": 1.36,
+     "median": 1.5,
+     "q75": 1.88,
+     "max": 2.38,
+     "iqr": 0.52
+    },
+    "Key Headers": {
+     "n": 33,
+     "min": 1.0,
+     "q25": 8.0,
+     "median": 12.0,
+     "q75": 19.0,
+     "max": 38.0,
+     "iqr": 11.0
+    },
+    "Fouls": {
+     "n": 33,
+     "min": 1.0,
+     "q25": 4.0,
+     "median": 8.0,
+     "q75": 14.0,
+     "max": 27.0,
+     "iqr": 10.0
+    },
+    "Fouls /90": {
+     "n": 33,
+     "min": 0.05,
+     "q25": 0.19,
+     "median": 0.31,
+     "q75": 0.48,
+     "max": 1.2,
+     "iqr": 0.29
+    },
+    "Assists": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 2.0,
+     "iqr": 0.0
+    },
+    "Expected Assists (xA)": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.14,
+     "median": 0.23,
+     "q75": 0.44,
+     "max": 1.01,
+     "iqr": 0.3
+    },
+    "xA /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.01,
+     "q75": 0.02,
+     "max": 0.06,
+     "iqr": 0.02
+    },
+    "Passes Attempted": {
+     "n": 33,
+     "min": 710.0,
+     "q25": 1208.0,
+     "median": 1725.0,
+     "q75": 1918.0,
+     "max": 2417.0,
+     "iqr": 710.0
+    },
+    "Passes Attempted /90": {
+     "n": 33,
+     "min": 34.7,
+     "q25": 58.75,
+     "median": 66.28,
+     "q75": 73.7,
+     "max": 78.69,
+     "iqr": 14.95
+    },
+    "Passes Completed": {
+     "n": 33,
+     "min": 666.0,
+     "q25": 1105.0,
+     "median": 1613.0,
+     "q75": 1797.0,
+     "max": 2305.0,
+     "iqr": 692.0
+    },
+    "Passes Completed /90": {
+     "n": 33,
+     "min": 28.29,
+     "q25": 55.45,
+     "median": 61.98,
+     "q75": 69.67,
+     "max": 74.1,
+     "iqr": 14.22
+    },
+    "Short Passes": {
+     "n": 33,
+     "min": 672.0,
+     "q25": 1138.0,
+     "median": 1591.0,
+     "q75": 1747.0,
+     "max": 2279.0,
+     "iqr": 609.0
+    },
+    "Progressive Passes": {
+     "n": 33,
+     "min": 38.0,
+     "q25": 72.0,
+     "median": 114.0,
+     "q75": 134.0,
+     "max": 218.0,
+     "iqr": 62.0
+    },
+    "Progressive Passes /90": {
+     "n": 33,
+     "min": 2.12,
+     "q25": 3.25,
+     "median": 4.29,
+     "q75": 4.86,
+     "max": 7.7,
+     "iqr": 1.61
+    },
+    "Progressive vs Short Passes %": {
+     "n": 33,
+     "min": 3.9,
+     "q25": 6.1,
+     "median": 6.9,
+     "q75": 8.7,
+     "max": 11.2,
+     "iqr": 2.6
+    },
+    "Passes Misplaced": {
+     "n": 33,
+     "min": 34.0,
+     "q25": 76.0,
+     "median": 94.0,
+     "q75": 112.0,
+     "max": 220.0,
+     "iqr": 36.0
+    },
+    "Passes Misplaced /90": {
+     "n": 33,
+     "min": 2.31,
+     "q25": 3.04,
+     "median": 3.81,
+     "q75": 4.59,
+     "max": 7.42,
+     "iqr": 1.55
+    },
+    "Passes Misplaced %": {
+     "n": 33,
+     "min": 3.8,
+     "q25": 4.9,
+     "median": 5.7,
+     "q75": 6.9,
+     "max": 18.5,
+     "iqr": 2.0
+    },
+    "Key Passes": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 2.0,
+     "median": 4.0,
+     "q75": 6.0,
+     "max": 15.0,
+     "iqr": 4.0
+    },
+    "Key Passes /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.1,
+     "median": 0.14,
+     "q75": 0.22,
+     "max": 0.58,
+     "iqr": 0.12
+    },
+    "xA per Key Pass": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.04,
+     "median": 0.06,
+     "q75": 0.09,
+     "max": 0.24,
+     "iqr": 0.05
+    },
+    "Attempts to Create a Goal or Attack": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 3.0,
+     "median": 4.0,
+     "q75": 7.0,
+     "max": 17.0,
+     "iqr": 4.0
+    },
+    "Attempts to Create a Goal or Attack /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.1,
+     "median": 0.16,
+     "q75": 0.23,
+     "max": 0.62,
+     "iqr": 0.13
+    },
+    "Goals": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 2.0,
+     "iqr": 1.0
+    },
+    "Goals + Assists": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 2.0,
+     "iqr": 1.0
+    },
+    "Goals /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.03,
+     "max": 0.09,
+     "iqr": 0.03
+    },
+    "Goals + Assists /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.06,
+     "max": 0.09,
+     "iqr": 0.06
+    },
+    "Expected Goals (xG)": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.1,
+     "median": 0.37,
+     "q75": 0.5,
+     "max": 1.4,
+     "iqr": 0.4
+    },
+    "xG /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.01,
+     "median": 0.01,
+     "q75": 0.02,
+     "max": 0.1,
+     "iqr": 0.01
+    },
+    "Non-Penalty xG": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.1,
+     "median": 0.37,
+     "q75": 0.48,
+     "max": 0.85,
+     "iqr": 0.38
+    },
+    "Non-Penalty xG /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.01,
+     "median": 0.01,
+     "q75": 0.02,
+     "max": 0.04,
+     "iqr": 0.01
+    },
+    "xA + xG (non-penalty)": {
+     "n": 33,
+     "min": 0.02,
+     "q25": 0.38,
+     "median": 0.61,
+     "q75": 0.99,
+     "max": 1.96,
+     "iqr": 0.61
+    },
+    "xA + xG /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.02,
+     "median": 0.02,
+     "q75": 0.04,
+     "max": 0.1,
+     "iqr": 0.02
+    },
+    "Penalties Taken": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Penalties Scored": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Penalties Missed": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalty Conversion %": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 100.0,
+     "iqr": 0.0
+    },
+    "Shots (non-penalty)": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 3.0,
+     "median": 4.0,
+     "q75": 6.0,
+     "max": 9.0,
+     "iqr": 3.0
+    },
+    "Shots (non-penalty) /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.1,
+     "median": 0.16,
+     "q75": 0.22,
+     "max": 0.55,
+     "iqr": 0.12
+    },
+    "Shots on Target (non-penalty)": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 2.0,
+     "q75": 3.0,
+     "max": 5.0,
+     "iqr": 2.0
+    },
+    "Shots on Target /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.03,
+     "median": 0.07,
+     "q75": 0.11,
+     "max": 0.23,
+     "iqr": 0.08
+    },
+    "Shots on Target %": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 28.6,
+     "median": 50.0,
+     "q75": 66.7,
+     "max": 100.0,
+     "iqr": 38.1
+    },
+    "xG per Shot or Header": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.04,
+     "median": 0.07,
+     "q75": 0.1,
+     "max": 0.28,
+     "iqr": 0.06
+    },
+    "Unexpected Goals": {
+     "n": 33,
+     "min": -1.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 2.0,
+     "iqr": 0.0
+    },
+    "Unexpected Goals (non-penalty)": {
+     "n": 33,
+     "min": -1.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 2.0,
+     "iqr": 0.0
+    },
+    "Player of the Match": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 3.0,
+     "iqr": 1.0
+    },
+    "Minutes per Player of the Match": {
+     "n": 33,
+     "min": 748.67,
+     "q25": 2379.0,
+     "median": 5400.0,
+     "q75": 5400.0,
+     "max": 5400.0,
+     "iqr": 3021.0
+    },
+    "Player of the Match %": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 3.8,
+     "max": 12.0,
+     "iqr": 3.8
+    },
+    "Headers Lost": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Headers Lost /90": {
+     "n": 33,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    }
+   }
+  },
+  "dm": {
+   "label": "DM",
+   "file": "fmsh_base_dm_2026-11-28_3_uus0.csv",
+   "players": 24,
+   "clubs": {
+    "Nippon TV Tokyo Verdy Beleza": 3,
+    "Cerezo Osaka Yanmar": 2,
+    "Mynavi Sendai": 1,
+    "Sanfrecce Hiroshima Regina": 2,
+    "JEF United Ichihara Chiba": 2,
+    "Nojima Stella Kanagawa Sagamihara": 3,
+    "Albirex Niigata": 1,
+    "Chifure AS Elfen Saitama": 3,
+    "Mitsubishi Heavy Industries Urawa Reds": 2,
+    "INAC Kobe Leonessa": 2,
+    "RB Omiya Ardija": 1,
+    "AC Nagano Parceiro": 2
+   },
+   "positions": {
+    "DM, M (C)": 11,
+    "DM, M/AM (C)": 1,
+    "DM": 7,
+    "DM, D (C)": 2,
+    "DM, M (LC)": 1,
+    "DM, M (C), ST": 1,
+    "DM, D (R), M (C)": 1
+   },
+   "minutes": {
+    "n": 24,
+    "min": 1002,
+    "q25": 1764.75,
+    "median": 2200.5,
+    "q75": 2418.75,
+    "max": 2833,
+    "iqr": 654.0
+   },
+   "appearances": {
+    "n": 24,
+    "min": 22.0,
+    "q25": 28.0,
+    "median": 29.0,
+    "q75": 30.25,
+    "max": 43.0,
+    "iqr": 2.25
+   },
+   "columns": {
+    "Rating": {
+     "n": 24,
+     "min": 6.7,
+     "q25": 6.807,
+     "median": 6.865,
+     "q75": 6.982,
+     "max": 7.08,
+     "iqr": 0.175
+    },
+    "Full Matches": {
+     "n": 24,
+     "min": 11.0,
+     "q25": 19.75,
+     "median": 24.5,
+     "q75": 27.0,
+     "max": 31.0,
+     "iqr": 7.25
+    },
+    "Total Appearances": {
+     "n": 24,
+     "min": 22.0,
+     "q25": 28.0,
+     "median": 29.0,
+     "q75": 30.25,
+     "max": 43.0,
+     "iqr": 2.25
+    },
+    "Minutes per Game": {
+     "n": 24,
+     "min": 33.4,
+     "q25": 63.157,
+     "median": 76.68,
+     "q75": 83.802,
+     "max": 90.88,
+     "iqr": 20.645
+    },
+    "Tackles Won": {
+     "n": 24,
+     "min": 10.0,
+     "q25": 17.75,
+     "median": 24.0,
+     "q75": 30.25,
+     "max": 37.0,
+     "iqr": 12.5
+    },
+    "Tackles Won /90": {
+     "n": 24,
+     "min": 0.61,
+     "q25": 0.835,
+     "median": 0.975,
+     "q75": 1.172,
+     "max": 1.46,
+     "iqr": 0.337
+    },
+    "Tackles Won %": {
+     "n": 24,
+     "min": 46.0,
+     "q25": 51.5,
+     "median": 56.15,
+     "q75": 60.1,
+     "max": 73.9,
+     "iqr": 8.6
+    },
+    "Interceptions + Recoveries": {
+     "n": 24,
+     "min": 1059.0,
+     "q25": 2098.5,
+     "median": 3134.0,
+     "q75": 4756.75,
+     "max": 6528.0,
+     "iqr": 2658.25,
+     "suspect": "派生列バグ疑い(/90が非現実的)"
+    },
+    "Interceptions + Recoveries /90": {
+     "n": 24,
+     "min": 79.21,
+     "q25": 102.343,
+     "median": 138.55,
+     "q75": 172.963,
+     "max": 222.43,
+     "iqr": 70.62,
+     "suspect": "派生列バグ疑い(/90が非現実的)"
+    },
+    "Balls Intercepted": {
+     "n": 24,
+     "min": 46.0,
+     "q25": 72.25,
+     "median": 95.0,
+     "q75": 117.5,
+     "max": 154.0,
+     "iqr": 45.25
+    },
+    "Balls Intercepted /90": {
+     "n": 24,
+     "min": 2.06,
+     "q25": 3.655,
+     "median": 4.175,
+     "q75": 4.81,
+     "max": 5.62,
+     "iqr": 1.155
+    },
+    "Pressures Attempted": {
+     "n": 24,
+     "min": 69.0,
+     "q25": 103.0,
+     "median": 140.5,
+     "q75": 165.25,
+     "max": 212.0,
+     "iqr": 62.25
+    },
+    "Pressures Attempted /90": {
+     "n": 24,
+     "min": 4.18,
+     "q25": 5.05,
+     "median": 5.68,
+     "q75": 6.588,
+     "max": 7.44,
+     "iqr": 1.537
+    },
+    "Pressures Completed": {
+     "n": 24,
+     "min": 17.0,
+     "q25": 22.5,
+     "median": 32.5,
+     "q75": 37.0,
+     "max": 55.0,
+     "iqr": 14.5
+    },
+    "Pressures Completed /90": {
+     "n": 24,
+     "min": 0.95,
+     "q25": 1.15,
+     "median": 1.325,
+     "q75": 1.45,
+     "max": 2.04,
+     "iqr": 0.3
+    },
+    "Pass Completion %": {
+     "n": 24,
+     "min": 84.8,
+     "q25": 89.975,
+     "median": 91.05,
+     "q75": 91.675,
+     "max": 93.6,
+     "iqr": 1.7
+    },
+    "Progressive Passes /90": {
+     "n": 24,
+     "min": 3.03,
+     "q25": 4.71,
+     "median": 5.615,
+     "q75": 6.953,
+     "max": 9.65,
+     "iqr": 2.243
+    },
+    "Progressive vs Short Passes %": {
+     "n": 24,
+     "min": 5.1,
+     "q25": 8.025,
+     "median": 9.55,
+     "q75": 10.7,
+     "max": 11.7,
+     "iqr": 2.675
+    },
+    "Headers Won %": {
+     "n": 24,
+     "min": 29.4,
+     "q25": 40.925,
+     "median": 48.35,
+     "q75": 55.2,
+     "max": 78.4,
+     "iqr": 14.275
+    },
+    "Pressures Won % /90": {
+     "n": 24,
+     "min": 17.9,
+     "q25": 20.45,
+     "median": 22.8,
+     "q75": 26.125,
+     "max": 30.3,
+     "iqr": 5.675
+    },
+    "Tackles Attempted": {
+     "n": 24,
+     "min": 18.0,
+     "q25": 31.5,
+     "median": 41.5,
+     "q75": 50.5,
+     "max": 74.0,
+     "iqr": 19.0
+    },
+    "Tackles Attempted /90": {
+     "n": 24,
+     "min": 1.09,
+     "q25": 1.468,
+     "median": 1.72,
+     "q75": 2.032,
+     "max": 2.75,
+     "iqr": 0.565
+    },
+    "Dribbled Past": {
+     "n": 24,
+     "min": 3.0,
+     "q25": 7.0,
+     "median": 9.5,
+     "q75": 11.0,
+     "max": 14.0,
+     "iqr": 4.0
+    },
+    "Dribbled Past /90": {
+     "n": 24,
+     "min": 0.16,
+     "q25": 0.297,
+     "median": 0.37,
+     "q75": 0.475,
+     "max": 0.72,
+     "iqr": 0.177
+    },
+    "Key Tackles": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 1.25,
+     "max": 5.0,
+     "iqr": 1.25
+    },
+    "Key Tackles /90": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.04,
+     "q75": 0.062,
+     "max": 0.19,
+     "iqr": 0.062
+    },
+    "Balls Won": {
+     "n": 24,
+     "min": 30.0,
+     "q25": 45.25,
+     "median": 58.0,
+     "q75": 63.5,
+     "max": 89.0,
+     "iqr": 18.25
+    },
+    "Balls Won /90": {
+     "n": 24,
+     "min": 1.7,
+     "q25": 2.092,
+     "median": 2.36,
+     "q75": 2.667,
+     "max": 3.29,
+     "iqr": 0.575
+    },
+    "Possession Won /90": {
+     "n": 24,
+     "min": 3.98,
+     "q25": 4.883,
+     "median": 5.925,
+     "q75": 6.732,
+     "max": 8.54,
+     "iqr": 1.85
+    },
+    "Defensive Errors": {
+     "n": 24,
+     "min": 72.0,
+     "q25": 127.75,
+     "median": 161.5,
+     "q75": 209.25,
+     "max": 247.0,
+     "iqr": 81.5
+    },
+    "Defensive Errors /90": {
+     "n": 24,
+     "min": 4.54,
+     "q25": 6.035,
+     "median": 7.33,
+     "q75": 7.763,
+     "max": 9.02,
+     "iqr": 1.728
+    },
+    "Coverage Index": {
+     "n": 24,
+     "min": 1.78,
+     "q25": 2.04,
+     "median": 2.17,
+     "q75": 2.377,
+     "max": 3.24,
+     "iqr": 0.337
+    },
+    "Assists": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 2.0,
+     "q75": 3.0,
+     "max": 10.0,
+     "iqr": 3.0
+    },
+    "Passes Attempted": {
+     "n": 24,
+     "min": 952.0,
+     "q25": 1398.0,
+     "median": 1516.0,
+     "q75": 1920.25,
+     "max": 2467.0,
+     "iqr": 522.25
+    },
+    "Passes Completed": {
+     "n": 24,
+     "min": 871.0,
+     "q25": 1278.75,
+     "median": 1342.5,
+     "q75": 1694.0,
+     "max": 2241.0,
+     "iqr": 415.25
+    },
+    "Passes Completed /90": {
+     "n": 24,
+     "min": 42.24,
+     "q25": 54.697,
+     "median": 62.27,
+     "q75": 70.132,
+     "max": 88.56,
+     "iqr": 15.435
+    },
+    "Passes Misplaced": {
+     "n": 24,
+     "min": 67.0,
+     "q25": 116.75,
+     "median": 153.0,
+     "q75": 191.25,
+     "max": 238.0,
+     "iqr": 74.5
+    },
+    "Passes Misplaced /90": {
+     "n": 24,
+     "min": 3.35,
+     "q25": 5.763,
+     "median": 6.61,
+     "q75": 7.342,
+     "max": 8.7,
+     "iqr": 1.58
+    },
+    "Short Passes": {
+     "n": 24,
+     "min": 853.0,
+     "q25": 1259.25,
+     "median": 1409.5,
+     "q75": 1747.0,
+     "max": 2248.0,
+     "iqr": 487.75
+    },
+    "Short Passes Completed /90": {
+     "n": 24,
+     "min": 44.2,
+     "q25": 56.785,
+     "median": 64.1,
+     "q75": 71.278,
+     "max": 86.14,
+     "iqr": 14.493
+    },
+    "Progressive Passes": {
+     "n": 24,
+     "min": 75.0,
+     "q25": 109.25,
+     "median": 123.0,
+     "q75": 153.25,
+     "max": 238.0,
+     "iqr": 44.0
+    },
+    "Key Passes": {
+     "n": 24,
+     "min": 5.0,
+     "q25": 14.5,
+     "median": 21.0,
+     "q75": 30.0,
+     "max": 64.0,
+     "iqr": 15.5
+    },
+    "Key Passes /90": {
+     "n": 24,
+     "min": 0.26,
+     "q25": 0.682,
+     "median": 1.015,
+     "q75": 1.142,
+     "max": 2.04,
+     "iqr": 0.46
+    },
+    "Creation /90": {
+     "n": 24,
+     "min": 0.3,
+     "q25": 0.893,
+     "median": 1.185,
+     "q75": 1.573,
+     "max": 2.97,
+     "iqr": 0.68
+    },
+    "Expected Assists (xA)": {
+     "n": 24,
+     "min": 0.38,
+     "q25": 0.973,
+     "median": 1.635,
+     "q75": 2.683,
+     "max": 6.81,
+     "iqr": 1.71
+    },
+    "xA per Key Pass": {
+     "n": 24,
+     "min": 0.04,
+     "q25": 0.05,
+     "median": 0.075,
+     "q75": 0.1,
+     "max": 0.16,
+     "iqr": 0.05
+    },
+    "Attempts to Create a Goal or Attack": {
+     "n": 24,
+     "min": 5.0,
+     "q25": 17.0,
+     "median": 24.0,
+     "q75": 36.0,
+     "max": 74.0,
+     "iqr": 19.0
+    },
+    "Attempts to Create a Goal or Attack /90": {
+     "n": 24,
+     "min": 0.3,
+     "q25": 0.81,
+     "median": 1.1,
+     "q75": 1.445,
+     "max": 2.6,
+     "iqr": 0.635
+    },
+    "Possession Lost /90": {
+     "n": 24,
+     "min": 3.94,
+     "q25": 5.675,
+     "median": 7.485,
+     "q75": 8.63,
+     "max": 10.3,
+     "iqr": 2.955
+    },
+    "Passes Completed − Misplaced per Game": {
+     "n": 24,
+     "min": 35.0,
+     "q25": 49.5,
+     "median": 56.5,
+     "q75": 63.25,
+     "max": 83.0,
+     "iqr": 13.75
+    },
+    "Duels with Opponent": {
+     "n": 24,
+     "min": 37.0,
+     "q25": 56.25,
+     "median": 66.5,
+     "q75": 96.25,
+     "max": 130.0,
+     "iqr": 40.0
+    },
+    "Duels with Opponent /90": {
+     "n": 24,
+     "min": 2.01,
+     "q25": 2.708,
+     "median": 3.07,
+     "q75": 3.567,
+     "max": 4.43,
+     "iqr": 0.86
+    },
+    "Duels Won": {
+     "n": 24,
+     "min": 17.0,
+     "q25": 29.0,
+     "median": 37.0,
+     "q75": 48.5,
+     "max": 74.0,
+     "iqr": 19.5
+    },
+    "Duels Won /90": {
+     "n": 24,
+     "min": 1.03,
+     "q25": 1.385,
+     "median": 1.71,
+     "q75": 1.9,
+     "max": 2.77,
+     "iqr": 0.515
+    },
+    "Duels Won % (no foul)": {
+     "n": 24,
+     "min": 43.2,
+     "q25": 49.25,
+     "median": 54.75,
+     "q75": 57.825,
+     "max": 71.7,
+     "iqr": 8.575
+    },
+    "Headers Attempted": {
+     "n": 24,
+     "min": 11.0,
+     "q25": 23.25,
+     "median": 28.0,
+     "q75": 40.75,
+     "max": 62.0,
+     "iqr": 17.5
+    },
+    "Headers Attempted /90": {
+     "n": 24,
+     "min": 0.52,
+     "q25": 1.065,
+     "median": 1.355,
+     "q75": 1.57,
+     "max": 2.39,
+     "iqr": 0.505
+    },
+    "Headers Won": {
+     "n": 24,
+     "min": 5.0,
+     "q25": 8.75,
+     "median": 14.0,
+     "q75": 22.0,
+     "max": 40.0,
+     "iqr": 13.25
+    },
+    "Headers Won /90": {
+     "n": 24,
+     "min": 0.21,
+     "q25": 0.435,
+     "median": 0.69,
+     "q75": 0.833,
+     "max": 1.56,
+     "iqr": 0.398
+    },
+    "Aerial Dominance Index": {
+     "n": 24,
+     "min": 0.66,
+     "q25": 1.335,
+     "median": 1.67,
+     "q75": 2.46,
+     "max": 4.96,
+     "iqr": 1.125
+    },
+    "Key Headers /90": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.03,
+     "median": 0.075,
+     "q75": 0.14,
+     "max": 0.74,
+     "iqr": 0.11
+    },
+    "Physical Dominance Index": {
+     "n": 24,
+     "min": 0.08,
+     "q25": 0.12,
+     "median": 0.14,
+     "q75": 0.16,
+     "max": 0.23,
+     "iqr": 0.04
+    },
+    "Possession Wasted": {
+     "n": 24,
+     "min": 84.0,
+     "q25": 134.75,
+     "median": 186.5,
+     "q75": 241.25,
+     "max": 283.0,
+     "iqr": 106.5
+    },
+    "Possession Wasted /90": {
+     "n": 24,
+     "min": 4.39,
+     "q25": 6.812,
+     "median": 8.055,
+     "q75": 9.02,
+     "max": 9.81,
+     "iqr": 2.207
+    },
+    "Key Headers": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.75,
+     "median": 2.0,
+     "q75": 3.25,
+     "max": 19.0,
+     "iqr": 2.5
+    },
+    "Defensive Actions Attempted": {
+     "n": 24,
+     "min": 72.0,
+     "q25": 113.75,
+     "median": 139.5,
+     "q75": 178.5,
+     "max": 229.0,
+     "iqr": 64.75
+    },
+    "Defensive Actions Attempted /90": {
+     "n": 24,
+     "min": 3.74,
+     "q25": 5.422,
+     "median": 6.22,
+     "q75": 7.058,
+     "max": 7.78,
+     "iqr": 1.635
+    },
+    "Defensive Actions Completed": {
+     "n": 24,
+     "min": 62.0,
+     "q25": 96.5,
+     "median": 119.5,
+     "q75": 154.75,
+     "max": 192.0,
+     "iqr": 58.25
+    },
+    "Defensive Actions Completed /90": {
+     "n": 24,
+     "min": 2.91,
+     "q25": 4.67,
+     "median": 5.39,
+     "q75": 6.027,
+     "max": 6.92,
+     "iqr": 1.357
+    },
+    "Defensive Efficiency %": {
+     "n": 24,
+     "min": 72.7,
+     "q25": 83.8,
+     "median": 86.55,
+     "q75": 89.325,
+     "max": 93.2,
+     "iqr": 5.525
+    },
+    "Fouls": {
+     "n": 24,
+     "min": 1.0,
+     "q25": 5.0,
+     "median": 7.0,
+     "q75": 13.25,
+     "max": 27.0,
+     "iqr": 8.25
+    },
+    "Fouls /90": {
+     "n": 24,
+     "min": 0.04,
+     "q25": 0.215,
+     "median": 0.335,
+     "q75": 0.51,
+     "max": 1.0,
+     "iqr": 0.295
+    },
+    "Total Cards /90": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.05,
+     "median": 0.065,
+     "q75": 0.11,
+     "max": 0.25,
+     "iqr": 0.06
+    },
+    "Fouls per Yellow Card": {
+     "n": 24,
+     "min": 2.0,
+     "q25": 3.75,
+     "median": 6.0,
+     "q75": 7.0,
+     "max": 50.0,
+     "iqr": 3.25
+    },
+    "Fouls per Card": {
+     "n": 24,
+     "min": 2.0,
+     "q25": 3.75,
+     "median": 5.5,
+     "q75": 7.0,
+     "max": 50.0,
+     "iqr": 3.25
+    },
+    "Fouls without Card": {
+     "n": 24,
+     "min": 1.0,
+     "q25": 4.0,
+     "median": 6.0,
+     "q75": 11.0,
+     "max": 23.0,
+     "iqr": 7.0
+    },
+    "Cards per Foul": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Clean Fouls % (no card)": {
+     "n": 24,
+     "min": 45.5,
+     "q25": 72.925,
+     "median": 81.65,
+     "q75": 85.875,
+     "max": 100.0,
+     "iqr": 12.95
+    },
+    "Goals": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 1.0,
+     "q75": 2.25,
+     "max": 9.0,
+     "iqr": 1.25
+    },
+    "Goals + Assists": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 1.75,
+     "median": 3.5,
+     "q75": 5.0,
+     "max": 11.0,
+     "iqr": 3.25
+    },
+    "Penalties Taken": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalties Scored": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalties Missed": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalty Conversion %": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Distance Covered": {
+     "n": 24,
+     "min": 134.9,
+     "q25": 223.85,
+     "median": 284.7,
+     "q75": 311.95,
+     "max": 382.0,
+     "iqr": 88.1
+    },
+    "Distance /90": {
+     "n": 24,
+     "min": 10.97,
+     "q25": 11.575,
+     "median": 11.81,
+     "q75": 11.998,
+     "max": 12.49,
+     "iqr": 0.423
+    },
+    "Average Speed (km/h)": {
+     "n": 24,
+     "min": 7.31,
+     "q25": 7.717,
+     "median": 7.87,
+     "q75": 8.005,
+     "max": 8.33,
+     "iqr": 0.287
+    },
+    "Player of the Match": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 3.0,
+     "iqr": 1.0
+    },
+    "Player of the Match %": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 4.15,
+     "max": 10.2,
+     "iqr": 4.15
+    },
+    "Yellow Cards": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 1.5,
+     "q75": 3.0,
+     "max": 6.0,
+     "iqr": 2.0
+    },
+    "Red Cards": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Total Cards": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 1.5,
+     "q75": 3.0,
+     "max": 6.0,
+     "iqr": 2.0
+    },
+    "Headers Lost": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Headers Lost /90": {
+     "n": 24,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    }
+   }
+  },
+  "gk": {
+   "label": "GK",
+   "file": "fmsh_base_gk_2026-11-28_6_83yf.csv",
+   "players": 13,
+   "clubs": {
+    "Cerezo Osaka Yanmar": 1,
+    "Mynavi Sendai": 1,
+    "Nippon TV Tokyo Verdy Beleza": 1,
+    "Sanfrecce Hiroshima Regina": 1,
+    "Mitsubishi Heavy Industries Urawa Reds": 2,
+    "Nojima Stella Kanagawa Sagamihara": 1,
+    "JEF United Ichihara Chiba": 1,
+    "INAC Kobe Leonessa": 1,
+    "AC Nagano Parceiro": 1,
+    "Albirex Niigata": 1,
+    "RB Omiya Ardija": 1,
+    "Chifure AS Elfen Saitama": 1
+   },
+   "positions": {
+    "GK": 13
+   },
+   "minutes": {
+    "n": 13,
+    "min": 1080.0,
+    "q25": 2160.0,
+    "median": 2370.0,
+    "q75": 2700.0,
+    "max": 3330.0,
+    "iqr": 540.0
+   },
+   "appearances": null,
+   "columns": {
+    "Rating": {
+     "n": 13,
+     "min": 6.55,
+     "q25": 6.67,
+     "median": 6.8,
+     "q75": 6.93,
+     "max": 6.97,
+     "iqr": 0.26
+    },
+    "Full Matches": {
+     "n": 13,
+     "min": 12.0,
+     "q25": 24.0,
+     "median": 26.0,
+     "q75": 30.0,
+     "max": 37.0,
+     "iqr": 6.0
+    },
+    "Minutes per Game": {
+     "n": 13,
+     "min": 90.0,
+     "q25": 90.0,
+     "median": 90.0,
+     "q75": 90.97,
+     "max": 91.43,
+     "iqr": 0.97
+    },
+    "Minutes": {
+     "n": 13,
+     "min": 1080.0,
+     "q25": 2160.0,
+     "median": 2370.0,
+     "q75": 2700.0,
+     "max": 3330.0,
+     "iqr": 540.0
+    },
+    "Save %": {
+     "n": 13,
+     "min": 59.6,
+     "q25": 67.9,
+     "median": 69.7,
+     "q75": 75.7,
+     "max": 82.0,
+     "iqr": 7.8
+    },
+    "Total Saves": {
+     "n": 13,
+     "min": 34.0,
+     "q25": 65.0,
+     "median": 70.0,
+     "q75": 87.0,
+     "max": 106.0,
+     "iqr": 22.0
+    },
+    "Total Saves per Game": {
+     "n": 13,
+     "min": 1.83,
+     "q25": 2.35,
+     "median": 2.83,
+     "q75": 3.25,
+     "max": 3.79,
+     "iqr": 0.9
+    },
+    "Goals Conceded": {
+     "n": 13,
+     "min": 11.0,
+     "q25": 26.0,
+     "median": 28.0,
+     "q75": 35.0,
+     "max": 47.0,
+     "iqr": 9.0
+    },
+    "Goals Conceded per Game": {
+     "n": 13,
+     "min": 0.76,
+     "q25": 0.89,
+     "median": 1.12,
+     "q75": 1.41,
+     "max": 1.83,
+     "iqr": 0.52
+    },
+    "Clean Sheets %": {
+     "n": 13,
+     "min": 14.3,
+     "q25": 24.0,
+     "median": 31.9,
+     "q75": 40.7,
+     "max": 54.1,
+     "iqr": 16.7
+    },
+    "Clean Sheets": {
+     "n": 13,
+     "min": 2.0,
+     "q25": 6.0,
+     "median": 9.0,
+     "q75": 11.0,
+     "max": 20.0,
+     "iqr": 5.0
+    },
+    "Expected Goals Prevented (xGP)": {
+     "n": 13,
+     "min": -0.53,
+     "q25": -0.2,
+     "median": -0.16,
+     "q75": 0.04,
+     "max": 0.24,
+     "iqr": 0.24
+    },
+    "Penalties Saved %": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 100.0,
+     "iqr": 0.0
+    },
+    "Pass Completion %": {
+     "n": 13,
+     "min": 49.4,
+     "q25": 86.9,
+     "median": 92.4,
+     "q75": 94.0,
+     "max": 97.8,
+     "iqr": 7.1
+    },
+    "Saves Held": {
+     "n": 13,
+     "min": 17.0,
+     "q25": 31.0,
+     "median": 36.0,
+     "q75": 48.0,
+     "max": 58.0,
+     "iqr": 17.0
+    },
+    "Saves Held /90": {
+     "n": 13,
+     "min": 0.99,
+     "q25": 1.2,
+     "median": 1.42,
+     "q75": 1.69,
+     "max": 2.07,
+     "iqr": 0.49
+    },
+    "Saves Tipped": {
+     "n": 13,
+     "min": 2.0,
+     "q25": 6.0,
+     "median": 9.0,
+     "q75": 9.0,
+     "max": 13.0,
+     "iqr": 3.0
+    },
+    "Saves Tipped /90": {
+     "n": 13,
+     "min": 0.11,
+     "q25": 0.2,
+     "median": 0.32,
+     "q75": 0.36,
+     "max": 0.5,
+     "iqr": 0.16
+    },
+    "Saves Parried": {
+     "n": 13,
+     "min": 13.0,
+     "q25": 19.0,
+     "median": 30.0,
+     "q75": 34.0,
+     "max": 41.0,
+     "iqr": 15.0
+    },
+    "Saves Parried /90": {
+     "n": 13,
+     "min": 0.63,
+     "q25": 0.9,
+     "median": 1.16,
+     "q75": 1.53,
+     "max": 3.25,
+     "iqr": 0.63
+    },
+    "Shots Faced": {
+     "n": 13,
+     "min": 45.0,
+     "q25": 93.0,
+     "median": 109.0,
+     "q75": 115.0,
+     "max": 153.0,
+     "iqr": 22.0
+    },
+    "Shots Faced /90": {
+     "n": 13,
+     "min": 2.7,
+     "q25": 3.42,
+     "median": 4.15,
+     "q75": 4.54,
+     "max": 5.46,
+     "iqr": 1.12
+    },
+    "Expected Save %": {
+     "n": 13,
+     "min": 81.5,
+     "q25": 84.7,
+     "median": 85.1,
+     "q75": 87.1,
+     "max": 88.7,
+     "iqr": 2.4
+    },
+    "Difficult Saves %": {
+     "n": 13,
+     "min": 41.3,
+     "q25": 50.5,
+     "median": 56.3,
+     "q75": 60.0,
+     "max": 68.8,
+     "iqr": 9.5
+    },
+    "Expected Saves − Saves Made": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Critical Saves Index": {
+     "n": 13,
+     "min": 0.78,
+     "q25": 0.88,
+     "median": 0.91,
+     "q75": 0.97,
+     "max": 1.08,
+     "iqr": 0.09
+    },
+    "Minutes per Goal Conceded": {
+     "n": 13,
+     "min": 49.09,
+     "q25": 64.0,
+     "median": 80.57,
+     "q75": 100.71,
+     "max": 118.93,
+     "iqr": 36.71
+    },
+    "Shots Faced per Goal Conceded": {
+     "n": 13,
+     "min": 2.0,
+     "q25": 3.0,
+     "median": 3.0,
+     "q75": 4.0,
+     "max": 6.0,
+     "iqr": 1.0
+    },
+    "Difficult Shots Faced per Goal Conceded": {
+     "n": 13,
+     "min": 2.0,
+     "q25": 2.0,
+     "median": 2.0,
+     "q75": 3.0,
+     "max": 3.0,
+     "iqr": 1.0
+    },
+    "xG Saved": {
+     "n": 13,
+     "min": -15.3,
+     "q25": -5.58,
+     "median": -3.9,
+     "q75": 0.94,
+     "max": 8.86,
+     "iqr": 6.52
+    },
+    "xG Saved /90": {
+     "n": 13,
+     "min": -0.64,
+     "q25": -0.22,
+     "median": -0.16,
+     "q75": 0.04,
+     "max": 0.28,
+     "iqr": 0.26
+    },
+    "xG Saved (non-penalty)": {
+     "n": 13,
+     "min": -15.3,
+     "q25": -6.32,
+     "median": -3.9,
+     "q75": 0.94,
+     "max": 8.86,
+     "iqr": 7.26
+    },
+    "xG Saved (non-penalty) /90": {
+     "n": 13,
+     "min": -0.64,
+     "q25": -0.26,
+     "median": -0.16,
+     "q75": 0.04,
+     "max": 0.28,
+     "iqr": 0.3
+    },
+    "xG from Penalties Faced": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.79,
+     "max": 0.79,
+     "iqr": 0.79
+    },
+    "xG from Penalties Faced /90": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.03,
+     "max": 0.04,
+     "iqr": 0.03
+    },
+    "xG from Penalties Saved": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.79,
+     "iqr": 0.0
+    },
+    "xG from Penalties Saved /90": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.03,
+     "iqr": 0.0
+    },
+    "Difference (saved − faced)": {
+     "n": 13,
+     "min": -1.0,
+     "q25": -1.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 1.0
+    },
+    "xPG Ratio": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalties Faced": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 1.0,
+     "iqr": 1.0
+    },
+    "Penalties Faced /90": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.04,
+     "max": 0.05,
+     "iqr": 0.04
+    },
+    "Penalties Saved": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Penalties Saved /90": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.04,
+     "iqr": 0.0
+    },
+    "Actions Attempted": {
+     "n": 13,
+     "min": 433.0,
+     "q25": 784.0,
+     "median": 864.0,
+     "q75": 1037.0,
+     "max": 1342.0,
+     "iqr": 253.0
+    },
+    "Successful Actions": {
+     "n": 13,
+     "min": 322.0,
+     "q25": 568.0,
+     "median": 634.0,
+     "q75": 740.0,
+     "max": 1045.0,
+     "iqr": 172.0
+    },
+    "Goalkeeper Accuracy %": {
+     "n": 13,
+     "min": 32.9,
+     "q25": 69.3,
+     "median": 80.3,
+     "q75": 81.7,
+     "max": 88.1,
+     "iqr": 12.4
+    },
+    "Saves Held %": {
+     "n": 13,
+     "min": 41.5,
+     "q25": 50.0,
+     "median": 52.2,
+     "q75": 54.7,
+     "max": 65.5,
+     "iqr": 4.7
+    },
+    "Saves Tipped %": {
+     "n": 13,
+     "min": 4.6,
+     "q25": 8.2,
+     "median": 10.8,
+     "q75": 12.9,
+     "max": 18.5,
+     "iqr": 4.7
+    },
+    "Saves Parried %": {
+     "n": 13,
+     "min": 23.6,
+     "q25": 34.5,
+     "median": 38.2,
+     "q75": 42.9,
+     "max": 48.2,
+     "iqr": 8.4
+    },
+    "Chances Conceded /90": {
+     "n": 13,
+     "min": 0.18,
+     "q25": 0.24,
+     "median": 0.3,
+     "q75": 0.32,
+     "max": 0.4,
+     "iqr": 0.08
+    },
+    "Goalkeeper Impact Index": {
+     "n": 13,
+     "min": -5.82,
+     "q25": 4.97,
+     "median": 6.67,
+     "q75": 13.04,
+     "max": 22.54,
+     "iqr": 8.07
+    },
+    "Mistakes": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 2.0,
+     "iqr": 1.0
+    },
+    "Mistakes /90": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.04,
+     "max": 0.09,
+     "iqr": 0.04
+    },
+    "Possession Won /90": {
+     "n": 13,
+     "min": 5.6,
+     "q25": 6.84,
+     "median": 7.17,
+     "q75": 7.95,
+     "max": 8.58,
+     "iqr": 1.11
+    },
+    "Possession Won": {
+     "n": 13,
+     "min": 85.0,
+     "q25": 168.0,
+     "median": 204.0,
+     "q75": 210.0,
+     "max": 257.0,
+     "iqr": 42.0
+    },
+    "Passes Attempted": {
+     "n": 13,
+     "min": 323.0,
+     "q25": 594.0,
+     "median": 640.0,
+     "q75": 696.0,
+     "max": 1021.0,
+     "iqr": 102.0
+    },
+    "Passes Completed": {
+     "n": 13,
+     "min": 288.0,
+     "q25": 507.0,
+     "median": 573.0,
+     "q75": 649.0,
+     "max": 958.0,
+     "iqr": 142.0
+    },
+    "Passes Completed /90": {
+     "n": 13,
+     "min": 12.0,
+     "q25": 19.1,
+     "median": 23.77,
+     "q75": 25.04,
+     "max": 27.63,
+     "iqr": 5.94
+    },
+    "Passes Misplaced": {
+     "n": 13,
+     "min": 14.0,
+     "q25": 35.0,
+     "median": 55.0,
+     "q75": 75.0,
+     "max": 344.0,
+     "iqr": 40.0
+    },
+    "Passes Misplaced /90": {
+     "n": 13,
+     "min": 0.56,
+     "q25": 1.21,
+     "median": 2.26,
+     "q75": 3.52,
+     "max": 12.29,
+     "iqr": 2.31
+    },
+    "Passes Misplaced %": {
+     "n": 13,
+     "min": 2.2,
+     "q25": 6.0,
+     "median": 7.6,
+     "q75": 13.1,
+     "max": 50.6,
+     "iqr": 7.1
+    },
+    "Passes Completed − Misplaced": {
+     "n": 13,
+     "min": -8.0,
+     "q25": 418.0,
+     "median": 552.0,
+     "q75": 612.0,
+     "max": 895.0,
+     "iqr": 194.0
+    },
+    "Short Passes": {
+     "n": 13,
+     "min": 312.0,
+     "q25": 581.0,
+     "median": 631.0,
+     "q75": 686.0,
+     "max": 996.0,
+     "iqr": 105.0
+    },
+    "Short Passes /90": {
+     "n": 13,
+     "min": 19.47,
+     "q25": 22.98,
+     "median": 25.83,
+     "q75": 26.25,
+     "max": 29.04,
+     "iqr": 3.27
+    },
+    "Progressive Passes": {
+     "n": 13,
+     "min": 7.0,
+     "q25": 11.0,
+     "median": 11.0,
+     "q75": 23.0,
+     "max": 49.0,
+     "iqr": 12.0
+    },
+    "Progressive Passes /90": {
+     "n": 13,
+     "min": 0.28,
+     "q25": 0.36,
+     "median": 0.66,
+     "q75": 0.85,
+     "max": 1.75,
+     "iqr": 0.49
+    },
+    "Progressive Passes %": {
+     "n": 13,
+     "min": 1.1,
+     "q25": 1.7,
+     "median": 2.5,
+     "q75": 3.3,
+     "max": 7.8,
+     "iqr": 1.6
+    },
+    "Key Passes": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 3.0,
+     "iqr": 1.0
+    },
+    "Key Passes /90": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.06,
+     "max": 0.13,
+     "iqr": 0.06
+    },
+    "Possession Lost /90": {
+     "n": 13,
+     "min": 0.96,
+     "q25": 1.66,
+     "median": 2.63,
+     "q75": 4.46,
+     "max": 13.43,
+     "iqr": 2.8
+    },
+    "Possession Lost": {
+     "n": 13,
+     "min": 24.0,
+     "q25": 46.0,
+     "median": 71.0,
+     "q75": 99.0,
+     "max": 376.0,
+     "iqr": 53.0
+    },
+    "Fouls Against": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Fouls": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Player of the Match": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 2.0,
+     "max": 3.0,
+     "iqr": 2.0
+    },
+    "Minutes per Player of the Match": {
+     "n": 13,
+     "min": 790.0,
+     "q25": 1410.0,
+     "median": 3330.0,
+     "q75": 5400.0,
+     "max": 5400.0,
+     "iqr": 3990.0
+    },
+    "Player of the Match %": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 2.7,
+     "q75": 6.4,
+     "max": 11.4,
+     "iqr": 6.4
+    },
+    "Yellow Cards": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Red Cards": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Total Cards": {
+     "n": 13,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    }
+   }
+  },
+  "wing": {
+   "label": "SB/WB (D/WB(LR)等。ウインガーではない)",
+   "file": "fmsh_base_wing_2026-11-28_7_hhuu.csv",
+   "players": 32,
+   "clubs": {
+    "Albirex Niigata": 3,
+    "Nojima Stella Kanagawa Sagamihara": 2,
+    "Cerezo Osaka Yanmar": 4,
+    "AC Nagano Parceiro": 2,
+    "Mynavi Sendai": 2,
+    "Mitsubishi Heavy Industries Urawa Reds": 2,
+    "JEF United Ichihara Chiba": 2,
+    "Chifure AS Elfen Saitama": 2,
+    "Nippon TV Tokyo Verdy Beleza": 3,
+    "RB Omiya Ardija": 2,
+    "INAC Kobe Leonessa": 5,
+    "Sanfrecce Hiroshima Regina": 3
+   },
+   "positions": {
+    "D (LC), WB (L)": 1,
+    "D/WB (R)": 6,
+    "D (LC)": 1,
+    "D/WB (L)": 8,
+    "D (RL), WB (L)": 1,
+    "WB (L)": 2,
+    "D/WB/M (L)": 1,
+    "D (L)": 3,
+    "WB (RL), D (R)": 1,
+    "D (RL)": 2,
+    "D (RC), WB (R)": 1,
+    "WB/M (L)": 1,
+    "D (R)": 2,
+    "WB/M (R)": 1,
+    "D (RC)": 1
+   },
+   "minutes": {
+    "n": 32,
+    "min": 1050,
+    "q25": 1779.25,
+    "median": 2122.5,
+    "q75": 2567.25,
+    "max": 2816,
+    "iqr": 788.0
+   },
+   "appearances": {
+    "n": 32,
+    "min": 18.0,
+    "q25": 27.75,
+    "median": 30.0,
+    "q75": 32.0,
+    "max": 36.0,
+    "iqr": 4.25
+   },
+   "columns": {
+    "Rating": {
+     "n": 32,
+     "min": 6.57,
+     "q25": 6.717,
+     "median": 6.825,
+     "q75": 6.922,
+     "max": 7.07,
+     "iqr": 0.205
+    },
+    "Full Matches": {
+     "n": 32,
+     "min": 12.0,
+     "q25": 20.0,
+     "median": 24.0,
+     "q75": 28.25,
+     "max": 31.0,
+     "iqr": 8.25
+    },
+    "Total Appearances": {
+     "n": 32,
+     "min": 18.0,
+     "q25": 27.75,
+     "median": 30.0,
+     "q75": 32.0,
+     "max": 36.0,
+     "iqr": 4.25
+    },
+    "Minutes per Game": {
+     "n": 32,
+     "min": 36.13,
+     "q25": 60.547,
+     "median": 70.245,
+     "q75": 86.918,
+     "max": 91.03,
+     "iqr": 26.37
+    },
+    "Tackles Won": {
+     "n": 32,
+     "min": 12.0,
+     "q25": 25.5,
+     "median": 36.0,
+     "q75": 51.5,
+     "max": 70.0,
+     "iqr": 26.0
+    },
+    "Tackles Won /90": {
+     "n": 32,
+     "min": 0.67,
+     "q25": 1.28,
+     "median": 1.605,
+     "q75": 2.053,
+     "max": 2.56,
+     "iqr": 0.773
+    },
+    "Tackles Won %": {
+     "n": 32,
+     "min": 35.7,
+     "q25": 52.15,
+     "median": 60.3,
+     "q75": 65.55,
+     "max": 78.9,
+     "iqr": 13.4
+    },
+    "Crosses Completed": {
+     "n": 32,
+     "min": 1.0,
+     "q25": 4.75,
+     "median": 7.0,
+     "q75": 11.25,
+     "max": 26.0,
+     "iqr": 6.5
+    },
+    "Crosses Completed %": {
+     "n": 32,
+     "min": 9.1,
+     "q25": 12.65,
+     "median": 16.0,
+     "q75": 17.375,
+     "max": 50.0,
+     "iqr": 4.725
+    },
+    "Assists": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 2.0,
+     "q75": 3.0,
+     "max": 5.0,
+     "iqr": 3.0
+    },
+    "Goals + Assists": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 1.0,
+     "median": 2.0,
+     "q75": 4.0,
+     "max": 6.0,
+     "iqr": 3.0
+    },
+    "Goals + Assists /90": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.048,
+     "median": 0.11,
+     "q75": 0.17,
+     "max": 0.23,
+     "iqr": 0.123
+    },
+    "Expected Assists (xA)": {
+     "n": 32,
+     "min": 0.15,
+     "q25": 0.978,
+     "median": 1.495,
+     "q75": 2.0,
+     "max": 4.18,
+     "iqr": 1.022
+    },
+    "Team Wasted Assists": {
+     "n": 32,
+     "min": -2.0,
+     "q25": -1.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 2.0,
+     "iqr": 2.0
+    },
+    "Headers Won %": {
+     "n": 32,
+     "min": 27.3,
+     "q25": 46.175,
+     "median": 53.6,
+     "q75": 59.625,
+     "max": 75.6,
+     "iqr": 13.45
+    },
+    "Pass Completion %": {
+     "n": 32,
+     "min": 79.5,
+     "q25": 88.6,
+     "median": 90.7,
+     "q75": 91.5,
+     "max": 94.5,
+     "iqr": 2.9
+    },
+    "Tackles Attempted": {
+     "n": 32,
+     "min": 23.0,
+     "q25": 45.25,
+     "median": 62.5,
+     "q75": 83.5,
+     "max": 114.0,
+     "iqr": 38.25
+    },
+    "Tackles Attempted /90": {
+     "n": 32,
+     "min": 1.17,
+     "q25": 2.285,
+     "median": 2.9,
+     "q75": 3.282,
+     "max": 4.25,
+     "iqr": 0.997
+    },
+    "Dribbled Past": {
+     "n": 32,
+     "min": 2.0,
+     "q25": 6.0,
+     "median": 11.0,
+     "q75": 15.25,
+     "max": 24.0,
+     "iqr": 9.25
+    },
+    "Dribbled Past /90": {
+     "n": 32,
+     "min": 0.14,
+     "q25": 0.38,
+     "median": 0.505,
+     "q75": 0.573,
+     "max": 0.91,
+     "iqr": 0.193
+    },
+    "Contests": {
+     "n": 32,
+     "min": 56.0,
+     "q25": 138.0,
+     "median": 206.0,
+     "q75": 251.0,
+     "max": 353.0,
+     "iqr": 113.0
+    },
+    "Contests /90": {
+     "n": 32,
+     "min": 3.81,
+     "q25": 7.05,
+     "median": 8.4,
+     "q75": 10.54,
+     "max": 13.88,
+     "iqr": 3.49
+    },
+    "Contests Won without Foul": {
+     "n": 32,
+     "min": 29.0,
+     "q25": 52.5,
+     "median": 74.0,
+     "q75": 100.5,
+     "max": 132.0,
+     "iqr": 48.0
+    },
+    "Contests Won without Foul /90": {
+     "n": 32,
+     "min": 1.71,
+     "q25": 2.612,
+     "median": 3.235,
+     "q75": 3.882,
+     "max": 4.48,
+     "iqr": 1.27
+    },
+    "Contests Won %": {
+     "n": 32,
+     "min": 20.8,
+     "q25": 35.9,
+     "median": 39.85,
+     "q75": 43.7,
+     "max": 51.8,
+     "iqr": 7.8
+    },
+    "Key Tackles": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 2.0,
+     "max": 5.0,
+     "iqr": 2.0
+    },
+    "Key Tackles /90": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.03,
+     "q75": 0.092,
+     "max": 0.17,
+     "iqr": 0.092
+    },
+    "Mistakes Leading to Goals": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.25,
+     "max": 2.0,
+     "iqr": 0.25
+    },
+    "Mistakes Leading to Goals /90": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.007,
+     "max": 0.08,
+     "iqr": 0.007
+    },
+    "Defensive Errors": {
+     "n": 32,
+     "min": 62.0,
+     "q25": 158.0,
+     "median": 213.5,
+     "q75": 247.25,
+     "max": 435.0,
+     "iqr": 89.25
+    },
+    "Defensive Errors /90": {
+     "n": 32,
+     "min": 5.11,
+     "q25": 7.793,
+     "median": 8.71,
+     "q75": 9.988,
+     "max": 17.09,
+     "iqr": 2.195
+    },
+    "xA /90": {
+     "n": 32,
+     "min": 0.01,
+     "q25": 0.048,
+     "median": 0.065,
+     "q75": 0.083,
+     "max": 0.17,
+     "iqr": 0.035
+    },
+    "Passes Attempted": {
+     "n": 32,
+     "min": 632.0,
+     "q25": 1033.75,
+     "median": 1526.0,
+     "q75": 1696.25,
+     "max": 2142.0,
+     "iqr": 662.5
+    },
+    "Passes Attempted /90": {
+     "n": 32,
+     "min": 41.5,
+     "q25": 56.67,
+     "median": 62.795,
+     "q75": 68.42,
+     "max": 75.59,
+     "iqr": 11.75
+    },
+    "Passes Completed": {
+     "n": 32,
+     "min": 563.0,
+     "q25": 912.25,
+     "median": 1374.0,
+     "q75": 1548.0,
+     "max": 1950.0,
+     "iqr": 635.75
+    },
+    "Passes Completed /90": {
+     "n": 32,
+     "min": 34.73,
+     "q25": 51.755,
+     "median": 55.19,
+     "q75": 61.65,
+     "max": 69.2,
+     "iqr": 9.895
+    },
+    "Passes Misplaced": {
+     "n": 32,
+     "min": 47.0,
+     "q25": 139.5,
+     "median": 194.0,
+     "q75": 234.75,
+     "max": 408.0,
+     "iqr": 95.25
+    },
+    "Passes Misplaced /90": {
+     "n": 32,
+     "min": 3.86,
+     "q25": 6.777,
+     "median": 8.025,
+     "q75": 9.45,
+     "max": 16.04,
+     "iqr": 2.672
+    },
+    "Passes per Misplaced Pass": {
+     "n": 32,
+     "min": 5.0,
+     "q25": 9.0,
+     "median": 11.0,
+     "q75": 12.0,
+     "max": 18.0,
+     "iqr": 3.0
+    },
+    "Short Passes": {
+     "n": 32,
+     "min": 582.0,
+     "q25": 932.0,
+     "median": 1340.5,
+     "q75": 1504.5,
+     "max": 1898.0,
+     "iqr": 572.5
+    },
+    "Short Passes Completed /90": {
+     "n": 32,
+     "min": 37.07,
+     "q25": 50.34,
+     "median": 55.765,
+     "q75": 61.102,
+     "max": 66.91,
+     "iqr": 10.762
+    },
+    "Progressive Passes": {
+     "n": 32,
+     "min": 50.0,
+     "q25": 117.75,
+     "median": 167.0,
+     "q75": 197.25,
+     "max": 257.0,
+     "iqr": 79.5
+    },
+    "Progressive Passes /90": {
+     "n": 32,
+     "min": 4.05,
+     "q25": 5.625,
+     "median": 6.595,
+     "q75": 8.3,
+     "max": 11.16,
+     "iqr": 2.675
+    },
+    "Progressive vs Short Passes %": {
+     "n": 32,
+     "min": 8.6,
+     "q25": 10.875,
+     "median": 12.3,
+     "q75": 14.325,
+     "max": 19.1,
+     "iqr": 3.45
+    },
+    "Crosses Attempted": {
+     "n": 32,
+     "min": 6.0,
+     "q25": 32.0,
+     "median": 46.5,
+     "q75": 74.0,
+     "max": 161.0,
+     "iqr": 42.0
+    },
+    "Crosses Attempted /90": {
+     "n": 32,
+     "min": 0.49,
+     "q25": 1.458,
+     "median": 2.215,
+     "q75": 2.982,
+     "max": 6.06,
+     "iqr": 1.525
+    },
+    "Crosses Completed /90": {
+     "n": 32,
+     "min": 0.08,
+     "q25": 0.223,
+     "median": 0.35,
+     "q75": 0.465,
+     "max": 1.11,
+     "iqr": 0.243
+    },
+    "Key Passes": {
+     "n": 32,
+     "min": 3.0,
+     "q25": 9.75,
+     "median": 15.5,
+     "q75": 23.25,
+     "max": 49.0,
+     "iqr": 13.5
+    },
+    "Key Passes /90": {
+     "n": 32,
+     "min": 0.12,
+     "q25": 0.467,
+     "median": 0.72,
+     "q75": 0.82,
+     "max": 1.93,
+     "iqr": 0.352
+    },
+    "Minutes per Key Pass": {
+     "n": 32,
+     "min": 46.71,
+     "q25": 109.785,
+     "median": 124.76,
+     "q75": 192.28,
+     "max": 778.67,
+     "iqr": 82.495
+    },
+    "Chances Created": {
+     "n": 32,
+     "min": 5.0,
+     "q25": 19.25,
+     "median": 29.5,
+     "q75": 35.25,
+     "max": 86.0,
+     "iqr": 16.0
+    },
+    "Chances Created /90": {
+     "n": 32,
+     "min": 0.2,
+     "q25": 0.818,
+     "median": 1.26,
+     "q75": 1.578,
+     "max": 3.45,
+     "iqr": 0.76
+    },
+    "Dribbles Made": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 6.0,
+     "median": 12.0,
+     "q75": 15.5,
+     "max": 62.0,
+     "iqr": 9.5
+    },
+    "Dribbles Made /90": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.302,
+     "median": 0.5,
+     "q75": 0.637,
+     "max": 2.44,
+     "iqr": 0.335
+    },
+    "Possession Lost /90": {
+     "n": 32,
+     "min": 5.0,
+     "q25": 7.502,
+     "median": 8.295,
+     "q75": 9.815,
+     "max": 15.02,
+     "iqr": 2.313
+    },
+    "Player Involvement (dribbles, passes, etc)": {
+     "n": 32,
+     "min": 739.0,
+     "q25": 1282.25,
+     "median": 1798.0,
+     "q75": 2096.0,
+     "max": 2402.0,
+     "iqr": 813.75
+    },
+    "Involvement /90": {
+     "n": 32,
+     "min": 50.5,
+     "q25": 68.237,
+     "median": 73.59,
+     "q75": 79.87,
+     "max": 86.04,
+     "iqr": 11.632
+    },
+    "Headers Attempted": {
+     "n": 32,
+     "min": 11.0,
+     "q25": 36.25,
+     "median": 43.5,
+     "q75": 53.25,
+     "max": 78.0,
+     "iqr": 17.0
+    },
+    "Headers Attempted /90": {
+     "n": 32,
+     "min": 0.74,
+     "q25": 1.583,
+     "median": 1.935,
+     "q75": 2.067,
+     "max": 3.18,
+     "iqr": 0.485
+    },
+    "Headers Won": {
+     "n": 32,
+     "min": 3.0,
+     "q25": 17.5,
+     "median": 24.0,
+     "q75": 32.25,
+     "max": 46.0,
+     "iqr": 14.75
+    },
+    "Headers Won /90": {
+     "n": 32,
+     "min": 0.2,
+     "q25": 0.778,
+     "median": 1.02,
+     "q75": 1.308,
+     "max": 1.75,
+     "iqr": 0.53
+    },
+    "Aerial Dominance Index": {
+     "n": 32,
+     "min": 0.47,
+     "q25": 1.895,
+     "median": 2.695,
+     "q75": 3.215,
+     "max": 4.5,
+     "iqr": 1.32
+    },
+    "Key Headers /90": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.128,
+     "median": 0.2,
+     "q75": 0.365,
+     "max": 0.86,
+     "iqr": 0.237
+    },
+    "Defensive Actions Attempted": {
+     "n": 32,
+     "min": 111.0,
+     "q25": 192.5,
+     "median": 237.0,
+     "q75": 268.0,
+     "max": 388.0,
+     "iqr": 75.5
+    },
+    "Defensive Actions Attempted /90": {
+     "n": 32,
+     "min": 7.68,
+     "q25": 8.975,
+     "median": 9.76,
+     "q75": 10.88,
+     "max": 12.79,
+     "iqr": 1.905
+    },
+    "Defensive Actions Completed": {
+     "n": 32,
+     "min": 73.0,
+     "q25": 138.75,
+     "median": 181.5,
+     "q75": 208.75,
+     "max": 296.0,
+     "iqr": 70.0
+    },
+    "Defensive Actions Completed /90": {
+     "n": 32,
+     "min": 5.09,
+     "q25": 7.05,
+     "median": 7.66,
+     "q75": 8.143,
+     "max": 9.76,
+     "iqr": 1.093
+    },
+    "Defensive Efficiency %": {
+     "n": 32,
+     "min": 66.0,
+     "q25": 73.325,
+     "median": 77.0,
+     "q75": 80.925,
+     "max": 88.2,
+     "iqr": 7.6
+    },
+    "Success (Overall)": {
+     "n": 32,
+     "min": 1.0,
+     "q25": 1.0,
+     "median": 1.0,
+     "q75": 1.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Possession Wasted": {
+     "n": 32,
+     "min": 58.0,
+     "q25": 148.75,
+     "median": 218.0,
+     "q75": 259.25,
+     "max": 431.0,
+     "iqr": 110.5
+    },
+    "Possession Wasted /90": {
+     "n": 32,
+     "min": 4.76,
+     "q25": 7.747,
+     "median": 8.975,
+     "q75": 9.973,
+     "max": 16.95,
+     "iqr": 2.225
+    },
+    "Key Headers": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 2.75,
+     "median": 5.0,
+     "q75": 7.0,
+     "max": 17.0,
+     "iqr": 4.25
+    },
+    "Balls Won": {
+     "n": 32,
+     "min": 43.0,
+     "q25": 90.0,
+     "median": 114.5,
+     "q75": 143.25,
+     "max": 187.0,
+     "iqr": 53.25
+    },
+    "Balls Won /90": {
+     "n": 32,
+     "min": 3.27,
+     "q25": 4.62,
+     "median": 5.045,
+     "q75": 5.533,
+     "max": 6.39,
+     "iqr": 0.913
+    },
+    "Goals": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 1.0,
+     "q75": 1.0,
+     "max": 3.0,
+     "iqr": 1.0
+    },
+    "Expected Goals (xG)": {
+     "n": 32,
+     "min": 0.03,
+     "q25": 0.255,
+     "median": 0.505,
+     "q75": 0.76,
+     "max": 1.25,
+     "iqr": 0.505
+    },
+    "xG /90": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.01,
+     "median": 0.02,
+     "q75": 0.03,
+     "max": 0.08,
+     "iqr": 0.02
+    },
+    "Non-Penalty xG": {
+     "n": 32,
+     "min": 0.03,
+     "q25": 0.255,
+     "median": 0.505,
+     "q75": 0.76,
+     "max": 1.25,
+     "iqr": 0.505
+    },
+    "Non-Penalty xG /90": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.01,
+     "median": 0.02,
+     "q75": 0.03,
+     "max": 0.08,
+     "iqr": 0.02
+    },
+    "xA + xG (non-penalty)": {
+     "n": 32,
+     "min": 0.46,
+     "q25": 1.578,
+     "median": 2.185,
+     "q75": 2.503,
+     "max": 4.76,
+     "iqr": 0.925
+    },
+    "xA + xG /90": {
+     "n": 32,
+     "min": 0.02,
+     "q25": 0.068,
+     "median": 0.085,
+     "q75": 0.113,
+     "max": 0.2,
+     "iqr": 0.045
+    },
+    "Penalties Taken": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalties Scored": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalties Missed": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Penalty Conversion %": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 0.0,
+     "max": 0.0,
+     "iqr": 0.0
+    },
+    "Minutes per Clear Cut Chance": {
+     "n": 32,
+     "min": 35.22,
+     "q25": 73.858,
+     "median": 90.185,
+     "q75": 122.502,
+     "max": 292.0,
+     "iqr": 48.645
+    },
+    "Attacking Actions Attempted": {
+     "n": 32,
+     "min": 67.0,
+     "q25": 226.0,
+     "median": 281.0,
+     "q75": 327.25,
+     "max": 485.0,
+     "iqr": 101.25
+    },
+    "Attacking Actions Attempted /90": {
+     "n": 32,
+     "min": 5.43,
+     "q25": 10.585,
+     "median": 11.82,
+     "q75": 12.918,
+     "max": 19.07,
+     "iqr": 2.332
+    },
+    "Attacking Actions Completed": {
+     "n": 32,
+     "min": 62.0,
+     "q25": 169.0,
+     "median": 234.5,
+     "q75": 265.0,
+     "max": 372.0,
+     "iqr": 96.0
+    },
+    "Attacking Actions Completed /90": {
+     "n": 32,
+     "min": 5.02,
+     "q25": 8.023,
+     "median": 9.015,
+     "q75": 10.738,
+     "max": 14.63,
+     "iqr": 2.715
+    },
+    "Attacking Actions Successful": {
+     "n": 32,
+     "min": 1.0,
+     "q25": 1.0,
+     "median": 1.0,
+     "q75": 1.0,
+     "max": 1.0,
+     "iqr": 0.0
+    },
+    "Fouls": {
+     "n": 32,
+     "min": 5.0,
+     "q25": 9.0,
+     "median": 16.5,
+     "q75": 18.0,
+     "max": 29.0,
+     "iqr": 9.0
+    },
+    "Fouls /90": {
+     "n": 32,
+     "min": 0.16,
+     "q25": 0.4,
+     "median": 0.675,
+     "q75": 0.83,
+     "max": 1.38,
+     "iqr": 0.43
+    },
+    "Distance Covered": {
+     "n": 32,
+     "min": 125.0,
+     "q25": 230.925,
+     "median": 267.85,
+     "q75": 328.35,
+     "max": 356.9,
+     "iqr": 97.425
+    },
+    "Distance /90": {
+     "n": 32,
+     "min": 10.26,
+     "q25": 11.172,
+     "median": 11.575,
+     "q75": 11.835,
+     "max": 12.3,
+     "iqr": 0.663
+    },
+    "Average Speed (km/h)": {
+     "n": 32,
+     "min": 6.84,
+     "q25": 7.447,
+     "median": 7.72,
+     "q75": 7.89,
+     "max": 8.2,
+     "iqr": 0.442
+    },
+    "Sprints /90": {
+     "n": 32,
+     "min": 2.28,
+     "q25": 3.673,
+     "median": 4.425,
+     "q75": 4.78,
+     "max": 5.59,
+     "iqr": 1.107
+    },
+    "High Intensity Sprints": {
+     "n": 32,
+     "min": 34.0,
+     "q25": 72.75,
+     "median": 100.0,
+     "q75": 116.5,
+     "max": 163.0,
+     "iqr": 43.75
+    },
+    "Player of the Match": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 1.0,
+     "max": 3.0,
+     "iqr": 1.0
+    },
+    "Player of the Match %": {
+     "n": 32,
+     "min": 0.0,
+     "q25": 0.0,
+     "median": 0.0,
+     "q75": 4.0,
+     "max": 12.8,
+     "iqr": 4.0
+    }
+   }
+  }
+ },
+ "core": {
+  "gk": {
+   "Rating": {
+    "n": 13,
+    "min": 6.55,
+    "q25": 6.67,
+    "median": 6.8,
+    "q75": 6.93,
+    "max": 6.97,
+    "iqr": 0.26
+   },
+   "Save %": {
+    "n": 13,
+    "min": 59.6,
+    "q25": 67.9,
+    "median": 69.7,
+    "q75": 75.7,
+    "max": 82.0,
+    "iqr": 7.8
+   },
+   "Shots Faced": {
+    "n": 13,
+    "min": 45.0,
+    "q25": 93.0,
+    "median": 109.0,
+    "q75": 115.0,
+    "max": 153.0,
+    "iqr": 22.0
+   },
+   "Shots Faced /90": {
+    "n": 13,
+    "min": 2.7,
+    "q25": 3.42,
+    "median": 4.15,
+    "q75": 4.54,
+    "max": 5.46,
+    "iqr": 1.12
+   },
+   "Goals Conceded per Game": {
+    "n": 13,
+    "min": 0.76,
+    "q25": 0.89,
+    "median": 1.12,
+    "q75": 1.41,
+    "max": 1.83,
+    "iqr": 0.52
+   },
+   "Clean Sheets %": {
+    "n": 13,
+    "min": 14.3,
+    "q25": 24.0,
+    "median": 31.9,
+    "q75": 40.7,
+    "max": 54.1,
+    "iqr": 16.7
+   },
+   "Expected Goals Prevented (xGP)": {
+    "n": 13,
+    "min": -0.53,
+    "q25": -0.2,
+    "median": -0.16,
+    "q75": 0.04,
+    "max": 0.24,
+    "iqr": 0.24
+   },
+   "xG Saved /90": {
+    "n": 13,
+    "min": -0.64,
+    "q25": -0.22,
+    "median": -0.16,
+    "q75": 0.04,
+    "max": 0.28,
+    "iqr": 0.26
+   },
+   "Pass Completion %": {
+    "n": 13,
+    "min": 49.4,
+    "q25": 86.9,
+    "median": 92.4,
+    "q75": 94.0,
+    "max": 97.8,
+    "iqr": 7.1
+   },
+   "Passes Completed /90": {
+    "n": 13,
+    "min": 12.0,
+    "q25": 19.1,
+    "median": 23.77,
+    "q75": 25.04,
+    "max": 27.63,
+    "iqr": 5.94
+   },
+   "Mistakes /90": {
+    "n": 13,
+    "min": 0.0,
+    "q25": 0.0,
+    "median": 0.0,
+    "q75": 0.04,
+    "max": 0.09,
+    "iqr": 0.04
+   }
+  },
+  "def": {
+   "Rating": {
+    "n": 33,
+    "min": 6.68,
+    "q25": 6.81,
+    "median": 6.9,
+    "q75": 6.99,
+    "max": 7.11,
+    "iqr": 0.18
+   },
+   "Pass Completion %": {
+    "n": 33,
+    "min": 81.5,
+    "q25": 93.1,
+    "median": 94.3,
+    "q75": 95.1,
+    "max": 96.2,
+    "iqr": 2.0
+   },
+   "Passes Attempted": {
+    "n": 33,
+    "min": 710.0,
+    "q25": 1208.0,
+    "median": 1725.0,
+    "q75": 1918.0,
+    "max": 2417.0,
+    "iqr": 710.0
+   },
+   "Passes Attempted /90": {
+    "n": 33,
+    "min": 34.7,
+    "q25": 58.75,
+    "median": 66.28,
+    "q75": 73.7,
+    "max": 78.69,
+    "iqr": 14.95
+   },
+   "Progressive Passes /90": {
+    "n": 33,
+    "min": 2.12,
+    "q25": 3.25,
+    "median": 4.29,
+    "q75": 4.86,
+    "max": 7.7,
+    "iqr": 1.61
+   },
+   "Tackles Attempted": {
+    "n": 33,
+    "min": 3.0,
+    "q25": 21.0,
+    "median": 28.0,
+    "q75": 37.0,
+    "max": 57.0,
+    "iqr": 16.0
+   },
+   "Tackles Won /90": {
+    "n": 33,
+    "min": 0.06,
+    "q25": 0.39,
+    "median": 0.58,
+    "q75": 0.72,
+    "max": 1.46,
+    "iqr": 0.33
+   },
+   "Tackles Won %": {
+    "n": 33,
+    "min": 10.0,
+    "q25": 44.4,
+    "median": 48.1,
+    "q75": 60.9,
+    "max": 87.5,
+    "iqr": 16.5
+   },
+   "Interceptions /90": {
+    "n": 33,
+    "min": 3.24,
+    "q25": 3.98,
+    "median": 4.23,
+    "q75": 4.71,
+    "max": 5.25,
+    "iqr": 0.73
+   },
+   "Clearances /90": {
+    "n": 33,
+    "min": 0.7,
+    "q25": 1.38,
+    "median": 1.67,
+    "q75": 1.88,
+    "max": 2.63,
+    "iqr": 0.5
+   },
+   "Headers Attempted": {
+    "n": 33,
+    "min": 16.0,
+    "q25": 50.0,
+    "median": 66.0,
+    "q75": 74.0,
+    "max": 162.0,
+    "iqr": 24.0
+   },
+   "Headers Won %": {
+    "n": 33,
+    "min": 45.5,
+    "q25": 65.6,
+    "median": 68.3,
+    "q75": 73.0,
+    "max": 81.2,
+    "iqr": 7.4
+   },
+   "Duels Won %": {
+    "n": 33,
+    "min": 54.4,
+    "q25": 68.6,
+    "median": 70.8,
+    "q75": 75.8,
+    "max": 85.3,
+    "iqr": 7.2
+   },
+   "Pressures Attempted /90": {
+    "n": 33,
+    "min": 1.34,
+    "q25": 1.76,
+    "median": 1.94,
+    "q75": 2.25,
+    "max": 4.11,
+    "iqr": 0.49
+   },
+   "Errors /90": {
+    "n": 33,
+    "min": 1.8,
+    "q25": 2.15,
+    "median": 2.36,
+    "q75": 2.6,
+    "max": 4.2,
+    "iqr": 0.45
+   },
+   "xA /90": {
+    "n": 33,
+    "min": 0.0,
+    "q25": 0.0,
+    "median": 0.01,
+    "q75": 0.02,
+    "max": 0.06,
+    "iqr": 0.02
+   },
+   "xG /90": {
+    "n": 33,
+    "min": 0.0,
+    "q25": 0.01,
+    "median": 0.01,
+    "q75": 0.02,
+    "max": 0.1,
+    "iqr": 0.01
+   }
+  },
+  "wing": {
+   "Rating": {
+    "n": 32,
+    "min": 6.57,
+    "q25": 6.717,
+    "median": 6.825,
+    "q75": 6.922,
+    "max": 7.07,
+    "iqr": 0.205
+   },
+   "Pass Completion %": {
+    "n": 32,
+    "min": 79.5,
+    "q25": 88.6,
+    "median": 90.7,
+    "q75": 91.5,
+    "max": 94.5,
+    "iqr": 2.9
+   },
+   "Passes Attempted /90": {
+    "n": 32,
+    "min": 41.5,
+    "q25": 56.67,
+    "median": 62.795,
+    "q75": 68.42,
+    "max": 75.59,
+    "iqr": 11.75
+   },
+   "Progressive Passes /90": {
+    "n": 32,
+    "min": 4.05,
+    "q25": 5.625,
+    "median": 6.595,
+    "q75": 8.3,
+    "max": 11.16,
+    "iqr": 2.675
+   },
+   "Crosses Attempted": {
+    "n": 32,
+    "min": 6.0,
+    "q25": 32.0,
+    "median": 46.5,
+    "q75": 74.0,
+    "max": 161.0,
+    "iqr": 42.0
+   },
+   "Crosses Attempted /90": {
+    "n": 32,
+    "min": 0.49,
+    "q25": 1.458,
+    "median": 2.215,
+    "q75": 2.982,
+    "max": 6.06,
+    "iqr": 1.525
+   },
+   "Crosses Completed %": {
+    "n": 32,
+    "min": 9.1,
+    "q25": 12.65,
+    "median": 16.0,
+    "q75": 17.375,
+    "max": 50.0,
+    "iqr": 4.725
+   },
+   "Key Passes /90": {
+    "n": 32,
+    "min": 0.12,
+    "q25": 0.467,
+    "median": 0.72,
+    "q75": 0.82,
+    "max": 1.93,
+    "iqr": 0.352
+   },
+   "xA /90": {
+    "n": 32,
+    "min": 0.01,
+    "q25": 0.048,
+    "median": 0.065,
+    "q75": 0.083,
+    "max": 0.17,
+    "iqr": 0.035
+   },
+   "Dribbles Made /90": {
+    "n": 32,
+    "min": 0.0,
+    "q25": 0.302,
+    "median": 0.5,
+    "q75": 0.637,
+    "max": 2.44,
+    "iqr": 0.335
+   },
+   "Tackles Attempted": {
+    "n": 32,
+    "min": 23.0,
+    "q25": 45.25,
+    "median": 62.5,
+    "q75": 83.5,
+    "max": 114.0,
+    "iqr": 38.25
+   },
+   "Tackles Won /90": {
+    "n": 32,
+    "min": 0.67,
+    "q25": 1.28,
+    "median": 1.605,
+    "q75": 2.053,
+    "max": 2.56,
+    "iqr": 0.773
+   },
+   "Tackles Won %": {
+    "n": 32,
+    "min": 35.7,
+    "q25": 52.15,
+    "median": 60.3,
+    "q75": 65.55,
+    "max": 78.9,
+    "iqr": 13.4
+   },
+   "Headers Won %": {
+    "n": 32,
+    "min": 27.3,
+    "q25": 46.175,
+    "median": 53.6,
+    "q75": 59.625,
+    "max": 75.6,
+    "iqr": 13.45
+   },
+   "Possession Lost /90": {
+    "n": 32,
+    "min": 5.0,
+    "q25": 7.502,
+    "median": 8.295,
+    "q75": 9.815,
+    "max": 15.02,
+    "iqr": 2.313
+   },
+   "Distance /90": {
+    "n": 32,
+    "min": 10.26,
+    "q25": 11.172,
+    "median": 11.575,
+    "q75": 11.835,
+    "max": 12.3,
+    "iqr": 0.663
+   },
+   "Sprints /90": {
+    "n": 32,
+    "min": 2.28,
+    "q25": 3.673,
+    "median": 4.425,
+    "q75": 4.78,
+    "max": 5.59,
+    "iqr": 1.107
+   }
+  },
+  "dm": {
+   "Rating": {
+    "n": 24,
+    "min": 6.7,
+    "q25": 6.807,
+    "median": 6.865,
+    "q75": 6.982,
+    "max": 7.08,
+    "iqr": 0.175
+   },
+   "Pass Completion %": {
+    "n": 24,
+    "min": 84.8,
+    "q25": 89.975,
+    "median": 91.05,
+    "q75": 91.675,
+    "max": 93.6,
+    "iqr": 1.7
+   },
+   "Passes Attempted": {
+    "n": 24,
+    "min": 952.0,
+    "q25": 1398.0,
+    "median": 1516.0,
+    "q75": 1920.25,
+    "max": 2467.0,
+    "iqr": 522.25
+   },
+   "Passes Completed /90": {
+    "n": 24,
+    "min": 42.24,
+    "q25": 54.697,
+    "median": 62.27,
+    "q75": 70.132,
+    "max": 88.56,
+    "iqr": 15.435
+   },
+   "Progressive Passes /90": {
+    "n": 24,
+    "min": 3.03,
+    "q25": 4.71,
+    "median": 5.615,
+    "q75": 6.953,
+    "max": 9.65,
+    "iqr": 2.243
+   },
+   "Key Passes /90": {
+    "n": 24,
+    "min": 0.26,
+    "q25": 0.682,
+    "median": 1.015,
+    "q75": 1.142,
+    "max": 2.04,
+    "iqr": 0.46
+   },
+   "Tackles Attempted": {
+    "n": 24,
+    "min": 18.0,
+    "q25": 31.5,
+    "median": 41.5,
+    "q75": 50.5,
+    "max": 74.0,
+    "iqr": 19.0
+   },
+   "Tackles Won /90": {
+    "n": 24,
+    "min": 0.61,
+    "q25": 0.835,
+    "median": 0.975,
+    "q75": 1.172,
+    "max": 1.46,
+    "iqr": 0.337
+   },
+   "Tackles Won %": {
+    "n": 24,
+    "min": 46.0,
+    "q25": 51.5,
+    "median": 56.15,
+    "q75": 60.1,
+    "max": 73.9,
+    "iqr": 8.6
+   },
+   "Balls Intercepted /90": {
+    "n": 24,
+    "min": 2.06,
+    "q25": 3.655,
+    "median": 4.175,
+    "q75": 4.81,
+    "max": 5.62,
+    "iqr": 1.155
+   },
+   "Pressures Attempted /90": {
+    "n": 24,
+    "min": 4.18,
+    "q25": 5.05,
+    "median": 5.68,
+    "q75": 6.588,
+    "max": 7.44,
+    "iqr": 1.537
+   },
+   "Headers Won %": {
+    "n": 24,
+    "min": 29.4,
+    "q25": 40.925,
+    "median": 48.35,
+    "q75": 55.2,
+    "max": 78.4,
+    "iqr": 14.275
+   },
+   "Possession Lost /90": {
+    "n": 24,
+    "min": 3.94,
+    "q25": 5.675,
+    "median": 7.485,
+    "q75": 8.63,
+    "max": 10.3,
+    "iqr": 2.955
+   },
+   "Distance /90": {
+    "n": 24,
+    "min": 10.97,
+    "q25": 11.575,
+    "median": 11.81,
+    "q75": 11.998,
+    "max": 12.49,
+    "iqr": 0.423
+   },
+   "Fouls /90": {
+    "n": 24,
+    "min": 0.04,
+    "q25": 0.215,
+    "median": 0.335,
+    "q75": 0.51,
+    "max": 1.0,
+    "iqr": 0.295
+   }
+  },
+  "b2b": {
+   "Rating": {
+    "n": 14,
+    "min": 6.66,
+    "q25": 6.747,
+    "median": 6.885,
+    "q75": 6.96,
+    "max": 7.08,
+    "iqr": 0.213
+   },
+   "Pass Completion %": {
+    "n": 14,
+    "min": 85.7,
+    "q25": 86.55,
+    "median": 90.2,
+    "q75": 91.0,
+    "max": 92.5,
+    "iqr": 4.45
+   },
+   "Passes Attempted": {
+    "n": 14,
+    "min": 665.0,
+    "q25": 907.75,
+    "median": 1214.5,
+    "q75": 1525.75,
+    "max": 1838.0,
+    "iqr": 618.0
+   },
+   "Key Passes /90": {
+    "n": 14,
+    "min": 0.34,
+    "q25": 0.855,
+    "median": 1.185,
+    "q75": 1.72,
+    "max": 2.53,
+    "iqr": 0.865
+   },
+   "xA /90": {
+    "n": 14,
+    "min": 0.02,
+    "q25": 0.062,
+    "median": 0.135,
+    "q75": 0.215,
+    "max": 0.3,
+    "iqr": 0.152
+   },
+   "xG /90": {
+    "n": 14,
+    "min": 0.05,
+    "q25": 0.098,
+    "median": 0.12,
+    "q75": 0.14,
+    "max": 0.26,
+    "iqr": 0.043
+   },
+   "Shots Attempted": {
+    "n": 14,
+    "min": 11.0,
+    "q25": 19.5,
+    "median": 22.0,
+    "q75": 33.25,
+    "max": 55.0,
+    "iqr": 13.75
+   },
+   "Shots /90": {
+    "n": 14,
+    "min": 0.52,
+    "q25": 0.992,
+    "median": 1.315,
+    "q75": 1.758,
+    "max": 2.45,
+    "iqr": 0.765
+   },
+   "Tackles Attempted": {
+    "n": 14,
+    "min": 13.0,
+    "q25": 30.5,
+    "median": 48.5,
+    "q75": 62.75,
+    "max": 74.0,
+    "iqr": 32.25
+   },
+   "Tackles Won /90": {
+    "n": 14,
+    "min": 0.64,
+    "q25": 0.818,
+    "median": 1.195,
+    "q75": 1.312,
+    "max": 1.9,
+    "iqr": 0.495
+   },
+   "Tackles Won %": {
+    "n": 14,
+    "min": 30.3,
+    "q25": 47.35,
+    "median": 54.35,
+    "q75": 60.1,
+    "max": 73.9,
+    "iqr": 12.75
+   },
+   "Balls Intercepted /90": {
+    "n": 14,
+    "min": 1.6,
+    "q25": 2.402,
+    "median": 2.8,
+    "q75": 4.067,
+    "max": 5.81,
+    "iqr": 1.665
+   },
+   "Pressures Attempted /90": {
+    "n": 14,
+    "min": 5.17,
+    "q25": 5.902,
+    "median": 7.13,
+    "q75": 7.763,
+    "max": 8.86,
+    "iqr": 1.86
+   },
+   "Headers Won %": {
+    "n": 14,
+    "min": 12.5,
+    "q25": 27.575,
+    "median": 39.65,
+    "q75": 45.875,
+    "max": 60.0,
+    "iqr": 18.3
+   },
+   "Distance /90": {
+    "n": 14,
+    "min": 11.47,
+    "q25": 11.848,
+    "median": 11.92,
+    "q75": 12.03,
+    "max": 12.39,
+    "iqr": 0.182
+   }
+  },
+  "amc": {
+   "Rating": {
+    "n": 4,
+    "min": 6.71,
+    "q25": 6.928,
+    "median": 7.08,
+    "q75": 7.173,
+    "max": 7.21,
+    "iqr": 0.245
+   },
+   "Pass Completion %": {
+    "n": 4,
+    "min": 88.1,
+    "q25": 88.85,
+    "median": 89.45,
+    "q75": 90.15,
+    "max": 91.2,
+    "iqr": 1.3
+   },
+   "Passes Attempted /90": {
+    "n": 4,
+    "min": 51.16,
+    "q25": 52.66,
+    "median": 54.75,
+    "q75": 59.838,
+    "max": 70.33,
+    "iqr": 7.178
+   },
+   "Progressive Passes /90": {
+    "n": 4,
+    "min": 1.18,
+    "q25": 1.6,
+    "median": 1.94,
+    "q75": 2.365,
+    "max": 3.04,
+    "iqr": 0.765
+   },
+   "Key Passes (Total)": {
+    "n": 4,
+    "min": 24.0,
+    "q25": 30.75,
+    "median": 37.0,
+    "q75": 41.75,
+    "max": 44.0,
+    "iqr": 11.0
+   },
+   "Key Passes /90": {
+    "n": 4,
+    "min": 1.01,
+    "q25": 1.198,
+    "median": 1.415,
+    "q75": 1.68,
+    "max": 2.01,
+    "iqr": 0.482
+   },
+   "xA /90": {
+    "n": 4,
+    "min": 0.1,
+    "q25": 0.138,
+    "median": 0.155,
+    "q75": 0.215,
+    "max": 0.38,
+    "iqr": 0.077
+   },
+   "Non-Penalty xG /90": {
+    "n": 4,
+    "min": 0.21,
+    "q25": 0.217,
+    "median": 0.23,
+    "q75": 0.265,
+    "max": 0.34,
+    "iqr": 0.048
+   },
+   "Goals + Assists /90": {
+    "n": 4,
+    "min": 0.25,
+    "q25": 0.468,
+    "median": 0.57,
+    "q75": 0.632,
+    "max": 0.73,
+    "iqr": 0.165
+   },
+   "Shots Attempted": {
+    "n": 4,
+    "min": 43.0,
+    "q25": 45.25,
+    "median": 47.5,
+    "q75": 55.75,
+    "max": 76.0,
+    "iqr": 10.5
+   },
+   "Shots /90": {
+    "n": 4,
+    "min": 1.65,
+    "q25": 1.965,
+    "median": 2.16,
+    "q75": 2.365,
+    "max": 2.71,
+    "iqr": 0.4
+   },
+   "Dribbles Made /90": {
+    "n": 4,
+    "min": 0.59,
+    "q25": 0.695,
+    "median": 0.785,
+    "q75": 0.853,
+    "max": 0.89,
+    "iqr": 0.158
+   },
+   "Possession Lost /90": {
+    "n": 4,
+    "min": 6.91,
+    "q25": 7.555,
+    "median": 7.88,
+    "q75": 8.065,
+    "max": 8.29,
+    "iqr": 0.51
+   }
+  },
+  "att": {
+   "Rating": {
+    "n": 41,
+    "min": 6.62,
+    "q25": 6.76,
+    "median": 6.88,
+    "q75": 7.04,
+    "max": 7.45,
+    "iqr": 0.28
+   },
+   "Goals": {
+    "n": 41,
+    "min": 0.0,
+    "q25": 4.0,
+    "median": 5.0,
+    "q75": 9.0,
+    "max": 23.0,
+    "iqr": 5.0
+   },
+   "Goals /90": {
+    "n": 41,
+    "min": 0.0,
+    "q25": 0.17,
+    "median": 0.26,
+    "q75": 0.39,
+    "max": 0.75,
+    "iqr": 0.22
+   },
+   "Non-Penalty xG /90": {
+    "n": 41,
+    "min": 0.03,
+    "q25": 0.11,
+    "median": 0.25,
+    "q75": 0.39,
+    "max": 0.53,
+    "iqr": 0.28
+   },
+   "xG /90": {
+    "n": 41,
+    "min": 0.03,
+    "q25": 0.11,
+    "median": 0.25,
+    "q75": 0.39,
+    "max": 0.56,
+    "iqr": 0.28
+   },
+   "xA /90": {
+    "n": 41,
+    "min": 0.04,
+    "q25": 0.12,
+    "median": 0.19,
+    "q75": 0.23,
+    "max": 0.38,
+    "iqr": 0.11
+   },
+   "Goals + Assists /90": {
+    "n": 41,
+    "min": 0.18,
+    "q25": 0.36,
+    "median": 0.45,
+    "q75": 0.65,
+    "max": 0.95,
+    "iqr": 0.29
+   },
+   "Shots Attempted": {
+    "n": 41,
+    "min": 6.0,
+    "q25": 25.0,
+    "median": 31.0,
+    "q75": 51.0,
+    "max": 106.0,
+    "iqr": 26.0
+   },
+   "Shots /90": {
+    "n": 41,
+    "min": 0.39,
+    "q25": 1.12,
+    "median": 1.72,
+    "q75": 2.18,
+    "max": 3.16,
+    "iqr": 1.06
+   },
+   "Shots on Target %": {
+    "n": 41,
+    "min": 0.0,
+    "q25": 40.0,
+    "median": 45.8,
+    "q75": 50.0,
+    "max": 75.0,
+    "iqr": 10.0
+   },
+   "xG per Shot or Header": {
+    "n": 41,
+    "min": 0.05,
+    "q25": 0.08,
+    "median": 0.14,
+    "q75": 0.16,
+    "max": 0.3,
+    "iqr": 0.08
+   },
+   "Key Passes /90": {
+    "n": 41,
+    "min": 0.59,
+    "q25": 1.19,
+    "median": 1.49,
+    "q75": 1.9,
+    "max": 2.8,
+    "iqr": 0.71
+   },
+   "Dribbles Made /90": {
+    "n": 41,
+    "min": 0.32,
+    "q25": 0.81,
+    "median": 1.31,
+    "q75": 3.03,
+    "max": 6.71,
+    "iqr": 2.22
+   },
+   "Crosses Attempted": {
+    "n": 41,
+    "min": 3.0,
+    "q25": 32.0,
+    "median": 67.0,
+    "q75": 146.0,
+    "max": 264.0,
+    "iqr": 114.0
+   },
+   "Crosses Completed %": {
+    "n": 41,
+    "min": 6.4,
+    "q25": 13.9,
+    "median": 15.8,
+    "q75": 20.0,
+    "max": 33.3,
+    "iqr": 6.1
+   },
+   "Headers Attempted": {
+    "n": 41,
+    "min": 26.0,
+    "q25": 43.0,
+    "median": 57.0,
+    "q75": 82.0,
+    "max": 167.0,
+    "iqr": 39.0
+   },
+   "Headers Won %": {
+    "n": 41,
+    "min": 15.8,
+    "q25": 23.1,
+    "median": 37.3,
+    "q75": 44.7,
+    "max": 68.9,
+    "iqr": 21.6
+   },
+   "Offsides /90": {
+    "n": 41,
+    "min": 0.04,
+    "q25": 0.16,
+    "median": 0.26,
+    "q75": 0.48,
+    "max": 1.31,
+    "iqr": 0.32
+   },
+   "Interceptions /90": {
+    "n": 41,
+    "min": 0.66,
+    "q25": 1.29,
+    "median": 1.53,
+    "q75": 1.94,
+    "max": 2.8,
+    "iqr": 0.65
+   }
+  }
+ },
+ "core_missing": {
+  "gk": [],
+  "def": [],
+  "wing": [],
+  "dm": [],
+  "b2b": [],
+  "amc": [],
+  "att": []
+ }
+}
