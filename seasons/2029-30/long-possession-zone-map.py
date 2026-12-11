@@ -35,9 +35,9 @@ def zone(blx, bay, halfL):
     if a <= 9.16:
         lane = 2
     elif a <= 20.16:
-        lane = 1 if blx < 0 else 3
+        lane = 1 if blx > 0 else 3   # lx+ = 左（2026-12-11左右監査で訂正。旧は左右逆）
     else:
-        lane = 0 if blx < 0 else 4
+        lane = 0 if blx > 0 else 4
     return third, lane
 
 

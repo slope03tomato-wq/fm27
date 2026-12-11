@@ -75,21 +75,21 @@ style(axes[1],"図3右 完了／未完了")
 foot(fig,"母数: 自軍コーナー49本。人数は蹴った時点。完了6本は小さく、こぼれ回収そのものは未測定。")
 save(fig,"fig3-box-completed.png")
 
-fig,ax=plt.subplots(figsize=(10,5.4)); ax.set_xlim(-34,34); ax.set_ylim(0,22); ax.axis("off")
+fig,ax=plt.subplots(figsize=(10,5.4)); ax.set_xlim(34,-34); ax.set_ylim(22,0); ax.axis("off")  # ゴールを上・lx+(左)を画面左へ（2026-12-11訂正。旧はゴール下で左右ラベルが逆）
 ax.add_patch(Rectangle((-34,0),68,22,fc="#EEF2F5",ec=NAVY,lw=2))
 ax.add_patch(Rectangle((-20.16,0),40.32,16.5,fill=False,ec=NAVY,lw=1.5))
 ax.add_patch(Rectangle((-9.16,0),18.32,5.5,fill=False,ec=STEEL,lw=1))
 for x in [-20.16,-9.16,9.16,20.16]: ax.plot([x,x],[0,22],color=STEEL,lw=.8,ls=":")
 ax.text(0,1.2,"ゴール",ha="center",fontsize=10,color=NAVY,weight="bold")
 ax.text(0,20.6,"ファイナルサード中央（着地45本）",ha="center",fontsize=10,color=NAVY)
-ax.text(-25,20.6,"左ワイド",ha="center",fontsize=9,color=NAVY); ax.text(25,20.6,"右ワイド",ha="center",fontsize=9,color=NAVY)
+ax.text(25,20.6,"左ワイド",ha="center",fontsize=9,color=NAVY); ax.text(-25,20.6,"右ワイド",ha="center",fontsize=9,color=NAVY)
 for idx,r in enumerate(own):
     depth=max(1.0,min(21.0,(52.5-r["land_ay"])*2.2))+((idx*37)%7-3)*0.35
     col=GOLD if r["shot15"]>0 else STEEL
     ax.scatter([r["land_lx"]+((idx*53)%7-3)*0.45], [depth], s=55, color=col, edgecolor=NAVY, alpha=.85, zorder=3)
 ax.scatter([],[],color=GOLD,edgecolor=NAVY,label="15秒以内シュートあり 9本")
 ax.scatter([],[],color=STEEL,edgecolor=NAVY,label="シュートなし 40本")
-ax.legend(frameon=True,fontsize=9,loc="lower right")
+ax.legend(frameon=True,fontsize=9,loc="upper right")
 ax.set_title("図4 自軍コーナー着地点（模式図・縦位置は模式変換）",fontsize=13,color=NAVY,weight="bold",loc="left")
 foot(fig,"模式図: 横位置は着地座標、縦位置は模式変換し、重なり回避のため微小なずらしを加えた。全49本がエリア内着地、中央レーン45本。")
 save(fig,"fig4-pitch-landing-schematic.png")

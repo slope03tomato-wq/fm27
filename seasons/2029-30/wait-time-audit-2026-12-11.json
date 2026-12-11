@@ -1,0 +1,342 @@
+{
+ "all_sequences": {
+  "ノジマ": {
+   "n": 958,
+   "wait_none": 150,
+   "wait_med": 2.25,
+   "wait_p90": 26.75,
+   "wait_gt10": "233/958 (24.3%)",
+   "wait_gt20": "177/958 (18.5%)"
+  },
+  "相手": {
+   "n": 960,
+   "wait_none": 157,
+   "wait_med": 2.75,
+   "wait_p90": 29.5,
+   "wait_gt10": "284/960 (29.6%)",
+   "wait_gt20": "235/960 (24.5%)"
+  }
+ },
+ "no_shot": {
+  "その他未分類|ノジマ": {
+   "n": 45,
+   "wait_med": 1.25,
+   "wait_p90": 3.25,
+   "wait_gt10": "1/45 (2.2%)",
+   "shot": "6/45 (13.3%)",
+   "shot_wait_le10": "6/44 (13.6%)"
+  },
+  "その他未分類|相手": {
+   "n": 55,
+   "wait_med": 1.25,
+   "wait_p90": 5.5,
+   "wait_gt10": "3/55 (5.5%)",
+   "shot": "4/55 (7.3%)",
+   "shot_wait_le10": "4/52 (7.7%)"
+  },
+  "トランジション開始|ノジマ": {
+   "n": 524,
+   "wait_med": 1.5,
+   "wait_p90": 5.25,
+   "wait_gt10": "23/524 (4.4%)",
+   "shot": "48/524 (9.2%)",
+   "shot_wait_le10": "45/501 (9.0%)"
+  },
+  "トランジション開始|相手": {
+   "n": 461,
+   "wait_med": 1.25,
+   "wait_p90": 5.5,
+   "wait_gt10": "25/461 (5.4%)",
+   "shot": "28/461 (6.1%)",
+   "shot_wait_le10": "26/436 (6.0%)"
+  },
+  "ボールイベントなし|ノジマ": {
+   "n": 123,
+   "wait_med": null,
+   "wait_p90": null,
+   "wait_gt10": "0/123 (0.0%)",
+   "shot": "0/123 (0.0%)",
+   "shot_wait_le10": "0/123 (0.0%)"
+  },
+  "ボールイベントなし|相手": {
+   "n": 139,
+   "wait_med": null,
+   "wait_p90": null,
+   "wait_gt10": "0/139 (0.0%)",
+   "shot": "0/139 (0.0%)",
+   "shot_wait_le10": "0/139 (0.0%)"
+  },
+  "再開開始|ノジマ": {
+   "n": 239,
+   "wait_med": 24.0,
+   "wait_p90": 33.5,
+   "wait_gt10": "209/239 (87.4%)",
+   "shot": "17/239 (7.1%)",
+   "shot_wait_le10": "4/30 (13.3%)"
+  },
+  "再開開始|相手": {
+   "n": 287,
+   "wait_med": 25.75,
+   "wait_p90": 33.25,
+   "wait_gt10": "256/287 (89.2%)",
+   "shot": "15/287 (5.2%)",
+   "shot_wait_le10": "0/31 (0.0%)"
+  }
+ },
+ "loss10": {
+  "ノジマ": {
+   "n": 1171,
+   "loss": 229,
+   "no_own_event_in_window": "44/229 (19.2%)",
+   "own_events_med": 1,
+   "tail_gap_med": 2.5,
+   "tail_gap_p90": 5.5,
+   "tail_gap_gt5": "24/185 (13.0%)",
+   "loss_sec_med": 6.25,
+   "note": "非喪失行には窓内イベント列が無い(明細の欠け)。喪失行のみ"
+  },
+  "相手": {
+   "n": 1699,
+   "loss": 509,
+   "no_own_event_in_window": "87/509 (17.1%)",
+   "own_events_med": 2,
+   "tail_gap_med": 2.75,
+   "tail_gap_p90": 4.5,
+   "tail_gap_gt5": "19/422 (4.5%)",
+   "loss_sec_med": 5.75,
+   "note": "非喪失行には窓内イベント列が無い(明細の欠け)。喪失行のみ"
+  }
+ },
+ "right_sb": {
+  "Shimabukuro181": {
+   "n": 181,
+   "seq_relation": {
+    "局面内": 181
+   },
+   "passes_fixed10_med": 2,
+   "passes_fixed10_zero": "8/181 (4.4%)",
+   "end10_med": 10.0,
+   "reached": "143/181 (79.0%)",
+   "reached_passes_zero": "7/8 (87.5%)"
+  },
+  "ミドル全員": {
+   "n": 1977,
+   "seq_relation": {
+    "局面内": 1961,
+    "局面なし": 15,
+    "次の局面へ接続": 1
+   },
+   "passes_fixed10_med": 3,
+   "passes_fixed10_zero": "188/1977 (9.5%)",
+   "end10_med": 10.0,
+   "reached": "1293/1977 (65.4%)",
+   "reached_passes_zero": "104/188 (55.3%)"
+  }
+ },
+ "clearance": {
+  "ノジマ": {
+   "n": 91,
+   "next_none": "9/91 (9.9%)",
+   "gap_after_landing_med": 2.0,
+   "gap_p90": 24.75,
+   "gap_gt5": "26/91 (28.6%)",
+   "gap_gt10_or_none": "27/91 (29.7%)",
+   "truncated": "1/91 (1.1%)",
+   "shots10_in_dead": 0,
+   "shots10_in_alive": 2
+  },
+  "相手": {
+   "n": 176,
+   "next_none": "21/176 (11.9%)",
+   "gap_after_landing_med": -0.25,
+   "gap_p90": 24.0,
+   "gap_gt5": "33/176 (18.8%)",
+   "gap_gt10_or_none": "47/176 (26.7%)",
+   "truncated": "0/176 (0.0%)",
+   "shots10_in_dead": 0,
+   "shots10_in_alive": 5
+  },
+  "by_recovery": {
+   "30秒内イベントなし": {
+    "n": 30,
+    "gap_med": null
+   },
+   "再開経由・相手": {
+    "n": 38,
+    "gap_med": 24.5
+   },
+   "再開経由・自軍": {
+    "n": 3,
+    "gap_med": 23.5
+   },
+   "相手回収": {
+    "n": 152,
+    "gap_med": -0.25
+   },
+   "自軍回収": {
+    "n": 44,
+    "gap_med": 1.0
+   }
+  }
+ },
+ "incomplete": {
+  "ノジマ": {
+   "n": 501,
+   "next_none": "62/501 (12.4%)",
+   "gap_after_landing_med": 0.0,
+   "gap_p90": 23.75,
+   "gap_gt5": "82/501 (16.4%)",
+   "gap_gt10_or_none": "136/501 (27.1%)",
+   "truncated": "0/501 (0.0%)",
+   "shots10_in_dead": 0,
+   "shots10_in_alive": 12
+  },
+  "相手": {
+   "n": 510,
+   "next_none": "45/510 (8.8%)",
+   "gap_after_landing_med": -0.25,
+   "gap_p90": 23.0,
+   "gap_gt5": "85/510 (16.7%)",
+   "gap_gt10_or_none": "121/510 (23.7%)",
+   "truncated": "0/510 (0.0%)",
+   "shots10_in_dead": 0,
+   "shots10_in_alive": 9
+  },
+  "by_recovery": {
+   "30秒内イベントなし": {
+    "n": 107,
+    "gap_med": null
+   },
+   "再開経由・相手": {
+    "n": 105,
+    "gap_med": 24.5
+   },
+   "再開経由・自軍": {
+    "n": 3,
+    "gap_med": 24.25
+   },
+   "相手回収": {
+    "n": 752,
+    "gap_med": -0.25
+   },
+   "自軍回収": {
+    "n": 44,
+    "gap_med": 0.38
+   }
+  }
+ },
+ "cross": {
+  "ノジマ": {
+   "n": 174,
+   "next_med": 1.75,
+   "next_gt10_or_none": "38/174 (21.8%)"
+  },
+  "相手": {
+   "n": 100,
+   "next_med": 1.5,
+   "next_gt10_or_none": "26/100 (26.0%)"
+  },
+  "by_destination": {
+   "30秒内イベントなし": {
+    "n": 2,
+    "next_med": null,
+    "next_gt10_or_none": "2/2 (100.0%)",
+    "shots10_own": 0
+   },
+   "GK": {
+    "n": 42,
+    "next_med": 12.75,
+    "next_gt10_or_none": "33/42 (78.6%)",
+    "shots10_own": 0
+   },
+   "他・自軍継続": {
+    "n": 2,
+    "next_med": 2.0,
+    "next_gt10_or_none": "0/2 (0.0%)",
+    "shots10_own": 0
+   },
+   "他処理・相手保持": {
+    "n": 96,
+    "next_med": 1.5,
+    "next_gt10_or_none": "0/96 (0.0%)",
+    "shots10_own": 5
+   },
+   "外": {
+    "n": 28,
+    "next_med": 29.0,
+    "next_gt10_or_none": "28/28 (100.0%)",
+    "shots10_own": 0
+   },
+   "完了": {
+    "n": 43,
+    "next_med": 1.75,
+    "next_gt10_or_none": "1/43 (2.3%)",
+    "shots10_own": 33
+   },
+   "種別24処理": {
+    "n": 61,
+    "next_med": 1.25,
+    "next_gt10_or_none": "0/61 (0.0%)",
+    "shots10_own": 1
+   }
+  }
+ },
+ "shot": {
+  "phases": {
+   "オープンプレー": 120,
+   "セットプレー系": 29
+  },
+  "30秒内イベントなし": {
+   "n": 52,
+   "next_med": null,
+   "next_gt10_or_none": "52/52 (100.0%)"
+  },
+  "再開経由・攻撃側": {
+   "n": 8,
+   "next_med": 29.5,
+   "next_gt10_or_none": "8/8 (100.0%)"
+  },
+  "守備側FP他イベント": {
+   "n": 6,
+   "next_med": 2.75,
+   "next_gt10_or_none": "0/6 (0.0%)"
+  },
+  "守備側FP種別24処理": {
+   "n": 6,
+   "next_med": 2.0,
+   "next_gt10_or_none": "0/6 (0.0%)"
+  },
+  "守備側GKが次": {
+   "n": 32,
+   "next_med": 13.12,
+   "next_gt10_or_none": "25/32 (78.1%)"
+  },
+  "得点": {
+   "n": 12,
+   "next_med": 27.5,
+   "next_gt10_or_none": "12/12 (100.0%)"
+  },
+  "攻撃側が次": {
+   "n": 4,
+   "next_med": 4.62,
+   "next_gt10_or_none": "0/4 (0.0%)"
+  }
+ },
+ "cb_recovery": {
+  "n": 152,
+  "seq_none": "6/152 (3.9%)",
+  "offset_med": 0.25,
+  "seq_started_before_recovery": "62/146 (42.5%)",
+  "seq_started_after_gt5": "0/146 (0.0%)",
+  "duration_from_recovery_med": 10.25,
+  "note": "duration_secは回収イベントから局面末まで(コード確認)。表示開始前の待ちは窓に入らない"
+ },
+ "gk": {
+  "n": 288,
+  "note": "起点はGK初球イベント、結果は局面全体。固定窓は終了後15秒被シュートのみ",
+  "opp_shots_15s_after": {
+   "ノジマ": 3,
+   "相手": 3
+  }
+ }
+}

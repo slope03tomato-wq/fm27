@@ -144,3 +144,33 @@ img.save("figure.png")                 # 1920×1080
 静止スキップは明示時のみ・倍率表示／時間表示は90分制で前半・後半を
 表現しない／パス後の加速など動きの現実感／デザイン統一／
 プレゼンの補足資料としての位置づけ。提出前チェックリストも同文書にある。
+
+## fmlens座標と左右の共通変換（2026-12-11、FORMAT.md第9節18項）
+
+鏡像図の再発防止として、座標変換は `pitch.py`／`pitch.js` の共通関数だけを
+使い、使う側で手で反転しない。約束の正本は FORMAT.md 第9節18項
+（生座標は中央原点・x＝幅・y＝長さ、halfW 34.3125m・halfL 50.325m、
+ホーム基準 `lx=-s*x、ay=s*y`、相手基準へは180度回転、**lx+＝そのチームの
+左、ay+＝攻撃方向**）。検算は `pitch_coords_check.py`（監査JSONの試合×
+ハーフ18単位の s と名指し選手189単位の変換・逆変換・回転、Kitahara lx>0
+18/18・Shimabukuro lx<0 18/18、描画5変換の向き、pitch.js との完全一致まで
+不一致0件。関数を触ったら必ず再実行する）。
+
+| 用途 | pitch.py | pitch.js |
+|---|---|---|
+| 攻撃方向 s（試合・ハーフごとにホームGK生y平均から。ピリオド番号で決め打ちしない） | `attack_sign_home(mean_y)` | `attackSignHome` |
+| 生座標（m。フレームcmは /100）→ チーム基準 (lx, ay) | `raw_to_team(x, y, s, team)` | `rawToTeam` |
+| 逆変換／相手基準へ（180度回転。片軸反転は鏡像） | `team_to_raw` / `flip_team_basis` | `teamToRaw` / `flipTeamBasis` |
+| 左右ラベル（必ず lx の符号から） | `left_right(lx)` | `leftRight` |
+| 攻撃↑縦・攻撃→横・深さ図（y上向き。深さ図はゴールが上） | `to_matplotlib_vertical/horizontal/depth` | `toPlotVertical/Horizontal/Depth` |
+| 攻撃↑縦・攻撃→横（PIL/HTML/canvas、y下向きピクセル） | `to_screen_vertical/horizontal(lx, ay, 中央x, 中央y, px/m)` | `toScreenVertical/Horizontal` |
+| ストックのメートル座標（攻撃→、左が画面上。既定はfmlens実寸、105×68へは length/width 明示で伸縮） | `to_pitch_m(lx, ay)` | `toPitchM` |
+| 実座標図の機械検算（既定 Kitahara lx>0／Shimabukuro lx<0。不一致一覧、空なら合格） | `check_known_sides(lx_by_name)` | `checkKnownSides` |
+
+- **描画は lx をそのまま画面の横軸に置かない**。攻撃↑なら左を画面左へ、
+  攻撃→なら左を画面上へ（右サイドの形は攻撃↑で画面右・攻撃→で画面下）。
+  上の変換を通せば自動でそうなる。模式図も同じ向きに統一する。
+- ピッチ図には攻撃方向と左右表示を入れ、実座標図は生成時に
+  `check_known_sides()` か対象点の符号で検算してから出す。
+- 既存スクリプトの手変換は履歴として残し一括では直さない（引用時点で
+  図を作り直す、という左右監査の結論どおり）。新規・作り直しは共通関数で。

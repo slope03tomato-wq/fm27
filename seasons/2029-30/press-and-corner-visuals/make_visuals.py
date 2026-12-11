@@ -50,7 +50,7 @@ axes[1].legend(ncol=3, fontsize=9, frameon=False, loc="lower center", bbox_to_an
 save(fig, "gk-distribution.png")
 
 fig, ax = plt.subplots(figsize=(6.2, 7.5))
-ax.set_xlim(-36, 36); ax.set_ylim(-52, 52)
+ax.set_xlim(36, -36); ax.set_ylim(-52, 52)  # lx+=左、攻撃↑では左を画面左へ（2026-12-11訂正）
 ax.add_patch(plt.Rectangle((-34, -50.3), 68, 100.6, fill=False, lw=1.5))
 ax.axhline(0, color=GREY, lw=1)
 for y in (50.3 / 3, -50.3 / 3):
@@ -120,7 +120,7 @@ save(fig, "corner-funnel.png")
 
 fig, axes = plt.subplots(1, 2, figsize=(10, 5.2), sharex=True, sharey=True)
 for ax, team in zip(axes, ["ノジマ", "相手"]):
-    ax.set_xlim(-36, 36); ax.set_ylim(8, 54)
+    ax.set_xlim(36, -36); ax.set_ylim(8, 54)  # 同上
     ax.add_patch(plt.Rectangle((-34, 50.3 - 33), 68, 33, fill=False, lw=1.2))
     ax.add_patch(plt.Rectangle((-20.16, 50.3 - 16.5), 40.32, 16.5, fill=False, lw=1.2))
     for x in (-20.16, -9.16, 9.16, 20.16):

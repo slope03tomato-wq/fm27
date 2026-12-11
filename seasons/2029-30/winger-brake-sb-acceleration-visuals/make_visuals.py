@@ -156,13 +156,13 @@ ax.add_patch(Rectangle((-34, -20), 68, 55, facecolor="#dce8dd", edgecolor=NAVY))
 for lx, lab in [(-20.16, "右ワイド境界"), (-9.16, ""), (9.16, ""), (20.16, "左ワイド境界")]:
     ax.axvline(lx, color=GREY, ls="--", lw=1)
 ax.axhline(16.77, color=GREY, ls="--", lw=1)
-ax.text(-33, 18, "ファイナルサード", fontsize=9, color=GREY)
-ax.text(-33, -18, "ミドルサード", fontsize=9, color=GREY)
+ax.text(-33, 18, "ファイナルサード", fontsize=9, color=GREY, ha="right")
+ax.text(-33, -18, "ミドルサード", fontsize=9, color=GREY, ha="right")
 # 模式配置: Tomoe右ワイド、Sasaiは約1m後方・内側、Shimabukuroは約13m後方
 pts = [(-26, 10, "Tomoe\n右ワイド受領331回", TEAL),
        (-14, 9, "Sasai\nTomoeより中央値-1.0m\n最寄り相手2.92m", NAVY),
        (-25, -3, "Shimabukuro\nTomoeより中央値-12.9m\n前方にいるのは1.7%", GOLD)]
-offsets = [(-58, 14), (10, 10), (10, -4)]
+offsets = [(-90, 14), (-150, 10), (-170, -4)]
 for (x0, y0, lab, col), off in zip(pts, offsets):
     ax.scatter([x0], [y0], s=260, color=col, zorder=3, edgecolor="white")
     ax.annotate(lab, (x0, y0), xytext=off, textcoords="offset points", fontsize=10)
@@ -170,8 +170,8 @@ ax.annotate("", xy=(-26, 8), xytext=(-25, -1),
             arrowprops=dict(arrowstyle="->", color=TEAL, lw=2))
 ax.annotate("", xy=(-25, 1), xytext=(-26, 8),
             arrowprops=dict(arrowstyle="->", color=RED, lw=2, ls="--"))
-ax.text(-33.5, 4.5, "SB→Tomoe 157本\n戻し→SB 51回", fontsize=9, color=NAVY)
-ax.set_xlim(-34, 34); ax.set_ylim(-20, 35); ax.set_aspect("equal")
+ax.text(-33.5, 4.5, "SB→Tomoe 157本\n戻し→SB 51回", fontsize=9, color=NAVY, ha="right")
+ax.set_xlim(34, -34); ax.set_ylim(-20, 35); ax.set_aspect("equal")  # lx+=左、攻撃↑では右サイドを画面右へ（2026-12-11訂正）
 ax.set_xlabel("横位置 lx（m、左が正）"); ax.set_ylabel("縦位置 ay（m、相手ゴール方向が正）")
 ax.set_title("図6 右サイドの形（模式図、実座標の1場面ではない）")
 save(fig, "pitch-right.png")

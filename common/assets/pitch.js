@@ -132,3 +132,73 @@ function drawArrow(ctx, T, fromM, toM, kind="run", curveM=6) {
   ctx.closePath(); ctx.fill(); ctx.restore();
 }
 if (typeof module !== "undefined") Object.assign(module.exports,{drawZone,drawSector,drawArrow});
+// --- fmlens座標と左右の共通変換（2026-12-11、FORMAT.md第9節18項） ---
+// pitch.py と同仕様。生座標はピッチ中央が原点、x＝幅・y＝長さ（フレームは
+// cm、イベントの lat/lon は x/y と同符号のm）、9試合とも halfW 34.3125m・
+// halfL 50.325m。攻撃方向は試合・ハーフごとにホームGKの平均yから判定し
+// （ピリオド番号で決め打ちしない）、ホーム基準は lx=-s*x、ay=s*y、相手基準
+// へは両方反転する180度回転（片軸だけ反転すると左右が鏡像になる）。
+// lx+＝そのチームの左、ay+＝攻撃方向（155単位中150単位一致で確定済み、
+// 再議論しない。実測は coordinate-left-right-audit-2026-12-11.md）。
+// 描画は lx をそのまま画面の横軸に置かず、下の描画変換だけを使う。実座標図は
+// 生成時に checkKnownSides() か対象点の符号で機械検算する。
+// 検算スクリプト: assets/pitch_coords_check.py（本ファイルも node で照合）。
+const FMLENS_HALF_W = 34.3125, FMLENS_HALF_L = 50.325;
+const KNOWN_SIDES = {"Shuka Kitahara": +1, "Namie Shimabukuro": -1};
+// 攻撃方向 s。ホームGKの生y平均が正なら s=-1（ホームは生の -y へ攻撃）。
+function attackSignHome(homeGkMeanRawY) { return homeGkMeanRawY > 0 ? -1 : 1; }
+// 生座標（m。フレームのcmは /100 してから）→ チーム基準 {lx, ay}。
+function rawToTeam(x, y, s, team = "home") {
+  if (team !== "home" && team !== "away") throw new Error(`team must be 'home' or 'away': ${team}`);
+  if (s !== -1 && s !== 1) throw new Error(`s must be -1 or 1: ${s}`);
+  const lx = -s * x, ay = s * y;
+  return team === "home" ? {lx, ay} : {lx: -lx, ay: -ay};
+}
+function teamToRaw(lx, ay, s, team = "home") {
+  if (team === "away") { lx = -lx; ay = -ay; }
+  else if (team !== "home") throw new Error(`team must be 'home' or 'away': ${team}`);
+  return {x: -s * lx, y: s * ay};
+}
+// 一方のチーム基準 → 他方のチーム基準（180度回転。片軸反転は鏡像）。
+function flipTeamBasis(lx, ay) { return {lx: -lx, ay: -ay}; }
+// 左右ラベルは必ず lx の符号から作る（添字・列順で左を決めない）。
+function leftRight(lx) { return lx > 0 ? "左" : lx < 0 ? "右" : "中央線"; }
+// 攻撃↑の縦ピッチ（y上向き座標）: 画面x=-lx で左を画面左へ。
+function toPlotVertical(lx, ay) { return {x: -lx, y: ay}; }
+// 攻撃→の横ピッチ（y上向き座標）: 画面y=+lx で左を画面上へ。
+function toPlotHorizontal(lx, ay) { return {x: ay, y: lx}; }
+// ゴールラインからの深さで描く図。ゴールを上（y=0）に置き同じ反転。
+function toPlotDepth(lx, depth) { return {x: -lx, y: -depth}; }
+// 攻撃↑の縦ピッチ（canvas/HTML、y下向き）のピクセル座標。左が画面左。
+function toScreenVertical(lx, ay, centreX, centreY, pxPerMetre) {
+  return {x: centreX - lx * pxPerMetre, y: centreY - ay * pxPerMetre};
+}
+// 攻撃→の横ピッチ（canvas/HTML、y下向き）のピクセル座標。左が画面上、
+// 右サイドの形は画面下に来る。
+function toScreenHorizontal(lx, ay, centreX, centreY, pxPerMetre) {
+  return {x: centreX + ay * pxPerMetre, y: centreY - lx * pxPerMetre};
+}
+// チーム基準 → 本ファイルのメートル座標（攻撃→、yは上タッチライン0）。
+// 既定は fmlens 実寸のまま。ストックの 105×68m ピッチへ重ねる場合だけ
+// length/width を明示して軸ごとに伸縮する（実寸ではないことに注意）。
+function toPitchM(lx, ay, {halfL = FMLENS_HALF_L, halfW = FMLENS_HALF_W, length = null, width = null} = {}) {
+  let x = ay + halfL, y = halfW - lx;
+  if (length !== null) x = x * length / (2 * halfL);
+  if (width !== null) y = y * width / (2 * halfW);
+  return {x, y};
+}
+// 既知選手の lx の符号の機械検算。不一致の一覧を返す（空なら合格）。
+// 既定は左WB Kitahara lx>0／右SB Shimabukuro lx<0（ノジマ基準前提）。
+function checkKnownSides(lxByName, expected = KNOWN_SIDES) {
+  const bad = [];
+  for (const [name, sign] of Object.entries(expected)) {
+    const lx = lxByName[name];
+    if (lx === undefined || lx === null || lx === 0 || (lx > 0) !== (sign > 0))
+      bad.push({name, expectedSign: sign, lx: lx ?? null});
+  }
+  return bad;
+}
+if (typeof module !== "undefined") Object.assign(module.exports, {
+  FMLENS_HALF_W, FMLENS_HALF_L, KNOWN_SIDES, attackSignHome, rawToTeam,
+  teamToRaw, flipTeamBasis, leftRight, toPlotVertical, toPlotHorizontal,
+  toPlotDepth, toScreenVertical, toScreenHorizontal, toPitchM, checkKnownSides});

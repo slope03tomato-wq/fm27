@@ -8,7 +8,7 @@ FMMatchLensのアーカイブ（.fmlens）を直読みする環境。スクリ�
 - 置き場所: `files/data/2029-30/fmlens/`
 - 要約は同フォルダの `summary-*.md` に残し、自チームシートへ還元する。
 
-## 保管済み（2029-30、8試合）
+## 保管済み（2029-30、9試合）
 
 | 日付 | 大会 | 試合 | 結果 | フレーム |
 |---|---|---|---|---:|
@@ -20,12 +20,13 @@ FMMatchLensのアーカイブ（.fmlens）を直読みする環境。スクリ�
 | 2029-10-07 | クラシエカップ | ノジマ vs ちふれ | 1-0 | 23,144 |
 | 2029-10-13 | クラシエカップ | ノジマ vs ジェフ | 1-1 | 25,073 |
 | 2029-10-20 | WEリーグ | ベレーザ vs ノジマ | 3-1 | 23,351 |
+| 2029-10-24 | WEリーグ | ノジマ vs 浦和 | 1-0 | （浦和戦。フレーム数は台帳参照） |
 
 未保管: 広島3-1（リーグ）、仙台2-0（カップ）。バグで記録できていない試合と一致する可能性が高い。
 
 ## パーサー環境
 
-- 場所: `~/workspace/goals/fm27-tactics-and-recruitment/tools/fmlens/`
+- 抽出の現行経路（2026-12-12 C-04訂正）: メタデータは `files/fmlens_metadata.py`、フレーム指標は `data/2029-30/cross-ledger/build_cross_ledger.py` の parse と `files/fmlens_metrics.py`。旧 `tools/fmlens/` 案内は履歴として残す
   - `extract.mjs`: 抽出スクリプト（試合サマリー、チーム/選手スタッツ、クロス発生イベントとエリア内人数、ポケット候補、中盤の距離・コンディション推移）
   - `vendor/`: FMMatchLens公式リポジトリ（MIT、github.com/osnsyc/FMMatchLens、commit 434b9aa）のfrontend/srcとLICENSEを同梱。ライセンス表記は `vendor/LICENSE` に残す。
 - 実行:
@@ -33,7 +34,7 @@ FMMatchLensのアーカイブ（.fmlens）を直読みする環境。スクリ�
   cd ~/workspace/goals/fm27-tactics-and-recruitment/tools/fmlens/vendor
   npx -y tsx ../extract.mjs <file.fmlens> [more...] > extract.json
   ```
-- 座標系: x=幅（±34.3m）、y=長さ（±50.3m）。攻撃方向は前半の自軍GK位置から判定し、後半は反転。エリア内は |x|≤20.16 かつ相手ゴールから16.5m以内。
+- 座標系: 正本は `files/FORMAT.md` 第9節18項。要点のみ: x=幅（±34.3m）、y=長さ（±50.3m）。攻撃方向は自軍GK位置から判定し、後半は反転。エリア内は |x|≤20.16 かつ相手ゴールから16.5m以内（2026-12-12 C-19）。
 - コーナー除外: コーナーフラッグ近傍（|x|>30.3 かつ相手ゴールから4m以内）のクロス発生を「nearCorner」として分離。実測ではチームのコーナー数+1〜2本程度で、ほぼ一致する。
 - 注意: チーム名は英語表記（Nojima Stella Sagamihara）と日本語表記が混在する。判定は両対応済み。
 
@@ -59,7 +60,7 @@ flowchart LR
 
 ## 2D再生（リリのアニメーションと同じフォーマット）
 
-実測座標の再生は `tools/fmlens/` の再生ツールで行う。詳細は同フォルダの `README-replay.md`。
+実測座標の再生ツールの所在は棚卸し中（2026-12-12時点）。仕様の正本は `files/templates/assets/animation-format.md`。
 
 - `make-replay.mjs`: fmlens → 単体HTML（全22選手・小さいアイコン・実背番号・黄色ボール・補間・静止スキップ、ピッチは実寸比率）
 - `replay-export.mjs`: fmlens → 再生データJSON

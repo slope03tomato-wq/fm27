@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T-12 他チームGK配球30〜40m・8本＋ノジマ対照2本</title>
+<style>body{margin:0;background:#0B2535;color:#E8EEF4;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",sans-serif}
+.wrap{max-width:1320px;margin:0 auto;padding:18px}h1{font-size:24px;margin:4px 0 10px}
+button,select{border:1.5px solid #8597B2;background:rgba(133,151,178,.15);color:#E8EEF4;border-radius:999px;padding:8px 14px;font-weight:800;cursor:pointer}
+select option{color:#111}canvas{width:100%;height:auto;display:block;margin-top:12px}
+p{color:#B9C6D4;line-height:1.7}</style></head><body><div class="wrap">
+<h1>T-12 他チームGK配球30〜40m・8本（全部左）＋ノジマKitahara受け2本</h1>
+<div><button id="play">一時停止</button> <select id="scene"></select>
+<label><input type="checkbox" id="all" checked> 全シーン連続再生</label></div>
+<canvas id="c" width="1280" height="880"></canvas>
+<p>fmlens実測再生。蹴ったチームが画面右へ攻める向きに統一し、画面上＝蹴ったチームの左です
+（集計座標 lx+＝左を画面上へ描画。生成時に Kitahara左・Shimabukuro右と終点 lx&gt;0 を機械検算）。
+リアルタイム×1.0、90分制、蹴る3秒前から受けて4秒後まで。実背番号が未確認の相手選手
+（新潟・ベレーザ・大宮・ジェフ）は布陣順番号で、画面右上にも明記しています。</p>
+</div><script>
+const D=__DATA__, cv=document.getElementById('c'), x=cv.getContext('2d');
+const W=1280,H=880,TOP=142; let si=0,t=null,playing=true,last=null,card=1;
+const sel=document.getElementById('scene');
+D.scenes.forEach((s,i)=>{const o=document.createElement('option');o.value=i;
+ o.textContent=`${s.num}. ${s.group} ${s.date} ${s.short}戦 ${s.clock} ${s.kick_team}GK→${s.recv_label} ${s.dist}m`;sel.appendChild(o)});
+function clock(dt){const s=Math.round(dt/4);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')}
+function geom(s){return [Math.min((W-90)/(2*s.halfL),(H-TOP-46)/(2*s.halfW)),W/2,TOP+(H-TOP-20)/2]}
+function XY(s,lx,ay){const [k,cx,cy]=geom(s);return [cx+ay*k,cy-lx*k]} // lx+(左)=画面上
+function interp(s,dt){const f=s.frames; if(dt<=f[0].dt)return f[0]; if(dt>=f.at(-1).dt)return f.at(-1);
+ let j=f.findIndex(v=>v.dt>=dt); const a=f[j-1],b=f[j],u=(dt-a.dt)/(b.dt-a.dt||1),m={};
+ b.players.forEach(p=>m[p.slot]=p);
+ return {players:a.players.map(p=>({...p,lx:p.lx+(m[p.slot].lx-p.lx)*u,ay:p.ay+(m[p.slot].ay-p.ay)*u})),
+         ball:a.ball.map((v,i)=>v+(b.ball[i]-v)*u)}}
+function rect(s,a,b,c,d){const p=XY(s,a,b),q=XY(s,c,d);x.strokeRect(Math.min(p[0],q[0]),Math.min(p[1],q[1]),Math.abs(q[0]-p[0]),Math.abs(q[1]-p[1]))}
+function draw(s,dt,isCard){
+ x.fillStyle='#0B2535';x.fillRect(0,0,W,H);x.textBaseline='alphabetic';
+ x.fillStyle='#fff';x.font='bold 30px sans-serif';x.textAlign='left';
+ x.fillText(`${s.num}/10  ${s.group}｜${s.date} ${s.short}戦  ${s.clock}`,24,40);
+ x.font='20px sans-serif';x.fillStyle='#DCE4EE';
+ x.fillText(`${s.kick_team}GK ${s.gk_label} → ${s.recv_label}　${s.dist.toFixed(1)}m（前進${s.fwd.toFixed(1)}・横${s.lat.toFixed(1)}）→ ${s.kick_team}の${s.lane}`,24,76);
+ x.textAlign='right';x.fillStyle='#C49363';x.font='bold 30px sans-serif';
+ if(!isCard)x.fillText(clock(dt)+'　×1.0',W-24,40);
+ x.font='bold 17px sans-serif';x.fillStyle='#8597B2';
+ x.fillText(s.unknown.length?'相手＝布陣順番号':'数字は実背番号',W-24,76);
+ x.strokeStyle='#C49363';x.lineWidth=3;x.beginPath();x.moveTo(0,110);x.lineTo(W,110);x.stroke();
+ const hl=s.halfL,hw=s.halfW,[k,cx,cy]=geom(s),a=XY(s,hw,-hl),b=XY(s,-hw,hl);
+ x.fillStyle='#174A2A';x.fillRect(a[0]-14,a[1]-14,b[0]-a[0]+28,b[1]-a[1]+28);
+ x.fillStyle='#1B522F';for(let i=1;i<10;i+=2){const p=XY(s,0,-hl+2*hl*i/10),q=XY(s,0,-hl+2*hl*(i+1)/10);x.fillRect(p[0],a[1],q[0]-p[0],b[1]-a[1])}
+ x.strokeStyle='#EBF0EB';x.lineWidth=2;rect(s,hw,-hl,-hw,hl);
+ x.beginPath();x.moveTo(...XY(s,hw,0));x.lineTo(...XY(s,-hw,0));x.stroke();
+ x.beginPath();x.arc(cx,cy,9.15*k,0,7);x.stroke();
+ [-1,1].forEach(g=>{rect(s,20.16,g*hl,-20.16,g*(hl-16.5));rect(s,9.16,g*hl,-9.16,g*(hl-5.5));
+  x.lineWidth=3;rect(s,3.66,g*hl,-3.66,g*(hl+1.2));x.lineWidth=2;
+  const p=XY(s,0,g*(hl-11)),an=Math.acos(5.5/9.15);
+  x.beginPath();x.arc(p[0],p[1],9.15*k,g>0?Math.PI-an:-an,g>0?Math.PI+an:an);x.stroke()});
+ const other=s.kick_team!=='ノジマ'?'ノジマ':s.short;
+ x.fillStyle='#FFE096';x.font='bold 17px sans-serif';x.textAlign='center';
+ x.fillText(`画面上 ＝ ${s.kick_team}の左（${other}の右）`,W/2,130);
+ x.fillText(`画面下 ＝ ${s.kick_team}の右（${other}の左）　　　${s.kick_team}攻撃 →`,W/2,H-8);
+ const f=interp(s,dt);
+ if(dt>=s.kick_dt){x.strokeStyle='#FFD400';x.setLineDash([7,7]);x.beginPath();
+  x.moveTo(...XY(s,...s.start));x.lineTo(...XY(s,...s.end));x.stroke();x.setLineDash([])}
+ f.players.forEach(p=>{const [px,py]=XY(s,p.lx,p.ay);
+  if(p.slot===s.gk_slot||p.slot===s.recv_slot){x.strokeStyle='#FFD400';x.lineWidth=3;
+   x.beginPath();x.arc(px,py,17,0,7);x.stroke()}
+  x.fillStyle=p.gk?'#F0BE46':p.team===s.nojima_side?'#8597B2':'#102D44';
+  x.strokeStyle=(p.gk||p.team===s.nojima_side)?'#0B2535':'#C49363';x.lineWidth=2;
+  x.beginPath();x.arc(px,py,12,0,7);x.fill();x.stroke();
+  x.fillStyle=(p.gk||p.team===s.nojima_side)?'#0B2535':'#fff';x.font='bold 14px sans-serif';
+  x.textAlign='center';x.textBaseline='middle';x.fillText(p.num,px,py+1);
+  x.fillStyle='#FFE096';x.font='bold 15px sans-serif';
+  if(p.slot===s.recv_slot)x.fillText('受け手',px,py<190?py+26:py-24);
+  if(p.slot===s.gk_slot)x.fillText('GK',px,py-24);x.textBaseline='alphabetic'});
+ const [bx,by]=XY(s,f.ball[0],f.ball[1]),lift=Math.min(f.ball[2],6)*4;
+ x.fillStyle='#0A2816';x.beginPath();x.ellipse(bx,by,7,3,0,0,7);x.fill();
+ x.fillStyle='#FFD400';x.strokeStyle='#1E1E1E';x.beginPath();x.arc(bx,by-lift,9,0,7);x.fill();x.stroke();
+ x.fillStyle='#1E1E1E';x.beginPath();x.arc(bx,by-lift,3,0,7);x.fill();
+ x.fillStyle='#8597B2';x.font='bold 17px sans-serif';x.textAlign='left';
+ x.fillText('水色=ノジマ 紺=相手 金=GK',24,H-8);
+ if(isCard){x.fillStyle='#0B2535';x.strokeStyle='#C49363';x.lineWidth=3;
+  x.fillRect(W/2-470,H/2-78,940,156);x.strokeRect(W/2-470,H/2-78,940,156);
+  x.textAlign='center';x.fillStyle='#fff';x.font='bold 38px sans-serif';
+  x.fillText(`シーン${s.num}　${s.date} ${s.short}戦 ${s.clock}`,W/2,H/2-14);
+  x.font='20px sans-serif';x.fillStyle='#DCE4EE';
+  x.fillText(`${s.kick_team}GK → ${s.recv_label}　${s.dist.toFixed(1)}m`,W/2,H/2+22);
+  x.fillStyle='#FFE096';
+  x.fillText(`行き先は${s.kick_team}から見て左（${s.lane}）＝画面上　攻撃 →`,W/2,H/2+56)}}
+function start(i){si=i;sel.value=i;t=D.scenes[i].frames[0].dt;card=1}
+sel.onchange=()=>start(+sel.value);
+document.getElementById('play').onclick=e=>{playing=!playing;e.target.textContent=playing?'一時停止':'再生'};
+function loop(ts){requestAnimationFrame(loop);const s=D.scenes[si];
+ if(last===null)last=ts; const el=(ts-last)/1000; last=ts;
+ if(playing){if(card>0)card-=el; else {t+=el*4;
+   if(t>=s.frames.at(-1).dt){if(document.getElementById('all').checked&&si<9)start(si+1);
+     else {t=s.frames.at(-1).dt;playing=false;document.getElementById('play').textContent='再生'}}}}
+ draw(D.scenes[si],t,card>0)}
+start(0);requestAnimationFrame(loop);
+</script></body></html>

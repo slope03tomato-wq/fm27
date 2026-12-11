@@ -137,7 +137,7 @@ def fig2():
 
 # 3. ピッチ図: 入口位置と中央シュート位置
 def pitch(ax, title):
-    ax.set_xlim(-36, 36); ax.set_ylim(12, 54); ax.set_aspect("equal"); ax.axis("off")
+    ax.set_xlim(36, -36); ax.set_ylim(12, 54);  # lx+=左、攻撃↑では左を画面左へ（2026-12-11訂正） ax.set_aspect("equal"); ax.axis("off")
     ax.add_patch(Rectangle((-34.3, 16.8), 68.6, 33.5, facecolor="#e8efe9", edgecolor=STEEL))
     for x in (-20.16, -9.16, 9.16, 20.16):
         ax.axvline(x, color=STEEL, lw=1, ls="--", alpha=0.7)

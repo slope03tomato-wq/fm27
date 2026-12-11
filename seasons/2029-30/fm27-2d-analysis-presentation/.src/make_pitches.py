@@ -58,6 +58,7 @@ def zone(ax, x, y, w, h, color, alpha=0.35):
 
 # 1 possession: dwell heat (attack -> right)
 fig, ax = pitch("x")
+ax.set_ylim(68, 0)  # 攻撃→では画面上=ノジマ左（2026-12-11左右監査で訂正。旧図は右が上）
 zone(ax, 70, 52, 33, 12, BLUE, 0.55); label(ax, 86, 58, "右ワイド 12.8%", size=10)
 zone(ax, 37, 52, 33, 12, BLUE, 0.40); label(ax, 53, 58, "右ワイド 10.4%", size=10)
 zone(ax, 70, 4, 33, 12, BLUE, 0.38); label(ax, 86, 10, "左ワイド 10.0%", size=10)
@@ -66,6 +67,7 @@ save(fig, "pitch-possession.png")
 
 # 2 buildup routes
 fig, ax = pitch("x")
+ax.set_ylim(68, 0)  # 攻撃→では画面上=ノジマ左（2026-12-11左右監査で訂正。旧図は右が上）
 dot(ax, 8, 34, STEEL); label(ax, 8, 27, "GK", size=9)
 dot(ax, 22, 12, BLUE); dot(ax, 22, 56, BLUE)
 arrow(ax, 10, 32, 20, 14, STEEL, 2); arrow(ax, 10, 36, 20, 54, STEEL, 2)
@@ -82,6 +84,7 @@ save(fig, "pitch-buildup.png")
 
 # 3 zone map entries
 fig, ax = pitch("x")
+ax.set_ylim(68, 0)  # 攻撃→では画面上=ノジマ左（2026-12-11左右監査で訂正。旧図は右が上）
 for y, n, c in [(58, "右ワイド 206", BLUE), (46, "右ハーフ 85", STEEL), (34, "中央 63", GOLD), (22, "左ハーフ 83", STEEL), (10, "左ワイド 155", BLUE)]:
     arrow(ax, 62, y, 88, y, c, 4 if "ワイド" in n else 3)
     label(ax, 48, y, n, color=c, size=10, ha="right")
@@ -91,6 +94,7 @@ save(fig, "pitch-zonemap.png")
 
 # 4 Sasai
 fig, ax = pitch("x")
+ax.set_ylim(68, 0)  # 攻撃→では画面上=ノジマ左（2026-12-11左右監査で訂正。旧図は右が上）
 zone(ax, 72, 26, 22, 16, GOLD, 0.45); label(ax, 83, 34, "中央受領 47回\n0.046 / 回", color=GOLD, size=10)
 dot(ax, 83, 34, GOLD, 130)
 zone(ax, 78, 52, 25, 12, RED, 0.45); label(ax, 90, 58, "右浅帯 38回\nxG 0 ・ 死にゾーン", color=RED, size=9)
@@ -101,6 +105,7 @@ save(fig, "pitch-sasai.png")
 
 # 5 winger diagonal
 fig, ax = pitch("x")
+ax.set_ylim(68, 0)  # 攻撃→では画面上=ノジマ左（2026-12-11左右監査で訂正。旧図は右が上）
 dot(ax, 68, 60, BLUE, 110); label(ax, 58, 60, "右で持つ", size=9)
 dot(ax, 92, 8, GOLD, 140); label(ax, 92, 14, "Viklund", color=GOLD, size=10)
 arrow(ax, 70, 58, 90, 11, GOLD, 5)
@@ -112,6 +117,7 @@ save(fig, "pitch-winger.png")
 
 # 6 crossing origins
 fig, ax = pitch("x")
+ax.set_ylim(68, 0)  # 攻撃→では画面上=ノジマ左（2026-12-11左右監査で訂正。旧図は右が上）
 for i, y in enumerate([58, 54, 50]):
     arrow(ax, 84, y, 97, 34 + i * 2, RED, 3)
 label(ax, 78, 62, "右から 123本", color=RED, size=11)
