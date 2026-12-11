@@ -1,0 +1,9669 @@
+{
+ "matches": [
+  {
+   "date": "2029-08-26",
+   "opponent": "AC長野パルセイロ・レディース",
+   "nojima": "home",
+   "score": "3-0",
+   "frames": 23129,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.25,
+    36.57
+   ],
+   "raw_player_y": [
+    -54.85,
+    54.45
+   ],
+   "raw_ball_x": [
+    -56.2,
+    56.02
+   ],
+   "raw_ball_y": [
+    -74.57,
+    74.4
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 45.31,
+       "mean_raw_x": 0.48,
+       "n": 11282
+      },
+      "away": {
+       "mean_raw_y": -46.07,
+       "mean_raw_x": 0.14,
+       "n": 11282
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 57,
+     "frames": 11282
+    },
+    "2": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -44.35,
+       "mean_raw_x": 0.54,
+       "n": 11847
+      },
+      "away": {
+       "mean_raw_y": 45.11,
+       "mean_raw_x": 0.17,
+       "n": 11847
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 59,
+     "frames": 11847
+    }
+   },
+   "shots": {
+    "n": 13,
+    "ay_positive_attacking_half": 13,
+    "ay_median": 40.0,
+    "abs_lx_median": 8.6
+   },
+   "corners": {
+    "n": 3,
+    "ay_positive_attacking_half": 3,
+    "ay_median": 53.3,
+    "abs_lx_median": 35.0
+   },
+   "goals": [
+    {
+     "team": "home",
+     "period": 2,
+     "minute": 51.2,
+     "ball_lx": 4.0,
+     "ball_ay": 54.9,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "home",
+     "period": 2,
+     "minute": 66.8,
+     "ball_lx": -0.2,
+     "ball_ay": 53.7,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "home",
+     "period": 2,
+     "minute": 83.3,
+     "ball_lx": 3.7,
+     "ball_ay": 55.3,
+     "halfL": 50.32500076293945
+    }
+   ],
+   "event_vs_frame_median_m": {
+    "as_is": 0.25,
+    "x_flipped": 27.58,
+    "y_flipped": 40.01,
+    "axes_swapped": 32.94,
+    "kicker_as_is": 0.48,
+    "kicker_x_flipped": 27.57
+   },
+   "event_n": 1292,
+   "named": {
+    "1": {
+     "Uruha Iwasaki": {
+      "lx": 0.48,
+      "ay": -45.31,
+      "raw_x": 0.48,
+      "raw_y": 45.31,
+      "frames": 11282,
+      "lx_positive_share": 0.545
+     },
+     "Namie Shimabukuro": {
+      "lx": -16.77,
+      "ay": -8.71,
+      "raw_x": -16.77,
+      "raw_y": 8.71,
+      "frames": 11282,
+      "lx_positive_share": 0.046
+     },
+     "Daria Sokołowska": {
+      "lx": -6.43,
+      "ay": -15.63,
+      "raw_x": -6.43,
+      "raw_y": 15.63,
+      "frames": 11282,
+      "lx_positive_share": 0.155
+     },
+     "Riko Tsutsui": {
+      "lx": 6.7,
+      "ay": -15.47,
+      "raw_x": 6.7,
+      "raw_y": 15.47,
+      "frames": 11282,
+      "lx_positive_share": 0.825
+     },
+     "Shuka Kitahara": {
+      "lx": 18.0,
+      "ay": -5.62,
+      "raw_x": 18.0,
+      "raw_y": 5.62,
+      "frames": 11282,
+      "lx_positive_share": 0.923
+     },
+     "Yuna Hazekawa": {
+      "lx": 6.18,
+      "ay": 2.33,
+      "raw_x": 6.18,
+      "raw_y": -2.33,
+      "frames": 11282,
+      "lx_positive_share": 0.749
+     },
+     "Yua Sasai": {
+      "lx": -6.02,
+      "ay": 4.6,
+      "raw_x": -6.02,
+      "raw_y": -4.6,
+      "frames": 11282,
+      "lx_positive_share": 0.211
+     },
+     "Moe Tomoe": {
+      "lx": -16.98,
+      "ay": 7.33,
+      "raw_x": -16.98,
+      "raw_y": -7.33,
+      "frames": 11282,
+      "lx_positive_share": 0.027
+     },
+     "Emma Viklund": {
+      "lx": 13.52,
+      "ay": 9.25,
+      "raw_x": 13.52,
+      "raw_y": -9.25,
+      "frames": 11282,
+      "lx_positive_share": 0.938
+     },
+     "Mayu Otake": {
+      "lx": 0.14,
+      "ay": 11.6,
+      "raw_x": 0.14,
+      "raw_y": -11.6,
+      "frames": 11282,
+      "lx_positive_share": 0.541
+     }
+    },
+    "2": {
+     "Uruha Iwasaki": {
+      "lx": -0.54,
+      "ay": -44.35,
+      "raw_x": 0.54,
+      "raw_y": -44.35,
+      "frames": 11847,
+      "lx_positive_share": 0.444
+     },
+     "Namie Shimabukuro": {
+      "lx": -18.77,
+      "ay": -6.04,
+      "raw_x": 18.77,
+      "raw_y": -6.04,
+      "frames": 11847,
+      "lx_positive_share": 0.046
+     },
+     "Daria Sokołowska": {
+      "lx": -7.91,
+      "ay": -13.61,
+      "raw_x": 7.91,
+      "raw_y": -13.61,
+      "frames": 11847,
+      "lx_positive_share": 0.157
+     },
+     "Riko Tsutsui": {
+      "lx": 5.41,
+      "ay": -13.1,
+      "raw_x": -5.41,
+      "raw_y": -13.1,
+      "frames": 9830,
+      "lx_positive_share": 0.78
+     },
+     "Shuka Kitahara": {
+      "lx": 15.6,
+      "ay": -5.26,
+      "raw_x": -15.6,
+      "raw_y": -5.26,
+      "frames": 7649,
+      "lx_positive_share": 0.917
+     },
+     "Yuna Hazekawa": {
+      "lx": 3.79,
+      "ay": 2.02,
+      "raw_x": -3.79,
+      "raw_y": 2.02,
+      "frames": 11847,
+      "lx_positive_share": 0.654
+     },
+     "Yua Sasai": {
+      "lx": -8.1,
+      "ay": 5.86,
+      "raw_x": 8.1,
+      "raw_y": 5.86,
+      "frames": 11847,
+      "lx_positive_share": 0.196
+     },
+     "Moe Tomoe": {
+      "lx": -17.96,
+      "ay": 6.81,
+      "raw_x": 17.96,
+      "raw_y": 6.81,
+      "frames": 5374,
+      "lx_positive_share": 0.064
+     },
+     "Emma Viklund": {
+      "lx": 1.66,
+      "ay": 9.63,
+      "raw_x": -1.66,
+      "raw_y": 9.63,
+      "frames": 11847,
+      "lx_positive_share": 0.614
+     },
+     "Mayu Otake": {
+      "lx": -2.93,
+      "ay": 11.76,
+      "raw_x": 2.93,
+      "raw_y": 11.76,
+      "frames": 7649,
+      "lx_positive_share": 0.394
+     },
+     "Aki Kiryu": {
+      "lx": -11.44,
+      "ay": 6.38,
+      "raw_x": 11.44,
+      "raw_y": 6.38,
+      "frames": 4198,
+      "lx_positive_share": 0.196
+     },
+     "Nonoka Nagao": {
+      "lx": 20.58,
+      "ay": -6.78,
+      "raw_x": -20.58,
+      "raw_y": -6.78,
+      "frames": 4198,
+      "lx_positive_share": 0.968
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": -0.5,
+       "ay": -41.0,
+       "raw_x": 0.5,
+       "raw_y": -40.97
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -12.1,
+       "ay": -19.4,
+       "raw_x": 12.06,
+       "raw_y": -19.36
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": 0.8,
+       "ay": -19.2,
+       "raw_x": -0.8,
+       "raw_y": -19.16
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 12.1,
+       "ay": -20.6,
+       "raw_x": -12.06,
+       "raw_y": -20.56
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": -21.2,
+       "ay": -7.3,
+       "raw_x": 21.25,
+       "raw_y": -7.34
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": -0.4,
+       "ay": -12.9,
+       "raw_x": 0.4,
+       "raw_y": -12.94
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 20.4,
+       "ay": -6.6,
+       "raw_x": -20.35,
+       "raw_y": -6.64
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -8.4,
+       "ay": -8.2,
+       "raw_x": 8.42,
+       "raw_y": -8.19
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": 8.4,
+       "ay": -5.3,
+       "raw_x": -8.45,
+       "raw_y": -5.34
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": 8.0,
+       "ay": -7.0,
+       "raw_x": -7.96,
+       "raw_y": -7.05
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": -0.5,
+       "ay": -44.7,
+       "raw_x": -0.5,
+       "raw_y": 44.67
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -19.5,
+       "ay": -17.2,
+       "raw_x": -19.54,
+       "raw_y": 17.21
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -5.2,
+       "ay": -18.4,
+       "raw_x": -5.16,
+       "raw_y": 18.45
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 5.8,
+       "ay": -20.1,
+       "raw_x": 5.76,
+       "raw_y": 20.05
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 18.1,
+       "ay": -18.4,
+       "raw_x": 18.14,
+       "raw_y": 18.41
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 6.1,
+       "ay": -7.9,
+       "raw_x": 6.1,
+       "raw_y": 7.92
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -6.1,
+       "ay": -7.9,
+       "raw_x": -6.1,
+       "raw_y": 7.92
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": -0.4,
+       "ay": -12.1,
+       "raw_x": -0.4,
+       "raw_y": 12.13
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -13.4,
+       "ay": -4.1,
+       "raw_x": -13.45,
+       "raw_y": 4.12
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 13.9,
+       "ay": -5.0,
+       "raw_x": 13.9,
+       "raw_y": 5.02
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": 1.0
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": 0.7,
+       "ay": -43.5,
+       "raw_x": 0.7,
+       "raw_y": 43.47
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -16.7,
+       "ay": -16.7,
+       "raw_x": -16.72,
+       "raw_y": 16.68
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": -6.5,
+       "ay": -19.1,
+       "raw_x": -6.46,
+       "raw_y": 19.15
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 5.9,
+       "ay": -19.4,
+       "raw_x": 5.86,
+       "raw_y": 19.35
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": -18.8,
+       "ay": -5.9,
+       "raw_x": -18.76,
+       "raw_y": 5.88
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": 4.5,
+       "ay": -12.1,
+       "raw_x": 4.51,
+       "raw_y": 12.07
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 21.3,
+       "ay": -16.6,
+       "raw_x": 21.34,
+       "raw_y": 16.58
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -6.5,
+       "ay": -12.7,
+       "raw_x": -6.51,
+       "raw_y": 12.67
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": 15.1,
+       "ay": -3.5,
+       "raw_x": 15.07,
+       "raw_y": 3.48
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": -9.3,
+       "ay": -3.6,
+       "raw_x": -9.34,
+       "raw_y": 3.58
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": 9.3,
+       "ay": -3.6,
+       "raw_x": 9.34,
+       "raw_y": 3.58
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": 0.1,
+       "ay": -40.4,
+       "raw_x": -0.1,
+       "raw_y": -40.37
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -21.9,
+       "ay": -14.6,
+       "raw_x": 21.9,
+       "raw_y": -14.56
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -6.8,
+       "ay": -19.7,
+       "raw_x": 6.8,
+       "raw_y": -19.66
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 6.5,
+       "ay": -20.6,
+       "raw_x": -6.5,
+       "raw_y": -20.56
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 20.1,
+       "ay": -15.2,
+       "raw_x": -20.1,
+       "raw_y": -15.16
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 8.4,
+       "ay": -5.5,
+       "raw_x": -8.38,
+       "raw_y": -5.46
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -13.5,
+       "ay": -4.3,
+       "raw_x": 13.48,
+       "raw_y": -4.31
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": -0.2,
+       "ay": -12.7,
+       "raw_x": 0.2,
+       "raw_y": -12.74
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -23.9,
+       "ay": -1.0,
+       "raw_x": 23.85,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 21.9,
+       "ay": -1.0,
+       "raw_x": -21.9,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": -0.04,
+      "ay": -44.82,
+      "frames": 23129
+     },
+     "1": {
+      "lx": -17.79,
+      "ay": -7.34,
+      "frames": 23129
+     },
+     "2": {
+      "lx": -7.19,
+      "ay": -14.6,
+      "frames": 23129
+     },
+     "3": {
+      "lx": 6.1,
+      "ay": -14.37,
+      "frames": 21112
+     },
+     "4": {
+      "lx": 17.03,
+      "ay": -5.47,
+      "frames": 18931
+     },
+     "5": {
+      "lx": 4.95,
+      "ay": 2.17,
+      "frames": 23129
+     },
+     "6": {
+      "lx": -7.09,
+      "ay": 5.24,
+      "frames": 23129
+     },
+     "7": {
+      "lx": -0.94,
+      "ay": -4.3,
+      "frames": 16656
+     },
+     "8": {
+      "lx": -17.29,
+      "ay": 7.17,
+      "frames": 16656
+     },
+     "9": {
+      "lx": 7.45,
+      "ay": 9.44,
+      "frames": 23129
+     },
+     "10": {
+      "lx": -1.1,
+      "ay": 11.66,
+      "frames": 18931
+     },
+     "12": {
+      "lx": -11.44,
+      "ay": 6.38,
+      "frames": 4198
+     },
+     "13": {
+      "lx": 6.49,
+      "ay": -16.25,
+      "frames": 2017
+     },
+     "14": {
+      "lx": 20.58,
+      "ay": -6.78,
+      "frames": 4198
+     },
+     "15": {
+      "lx": -0.15,
+      "ay": -3.87,
+      "frames": 6473
+     },
+     "17": {
+      "lx": 14.46,
+      "ay": 10.09,
+      "frames": 6473
+     }
+    },
+    "away": {
+     "0": {
+      "lx": 0.02,
+      "ay": -45.58,
+      "frames": 23129
+     },
+     "1": {
+      "lx": -8.93,
+      "ay": -18.83,
+      "frames": 23129
+     },
+     "2": {
+      "lx": -1.66,
+      "ay": -18.98,
+      "frames": 12873
+     },
+     "3": {
+      "lx": 7.78,
+      "ay": -18.42,
+      "frames": 23129
+     },
+     "4": {
+      "lx": -19.22,
+      "ay": -0.64,
+      "frames": 15369
+     },
+     "5": {
+      "lx": -0.4,
+      "ay": -9.19,
+      "frames": 22022
+     },
+     "6": {
+      "lx": 17.82,
+      "ay": -8.59,
+      "frames": 23129
+     },
+     "7": {
+      "lx": 0.85,
+      "ay": -6.4,
+      "frames": 23129
+     },
+     "8": {
+      "lx": 0.55,
+      "ay": -8.06,
+      "frames": 22022
+     },
+     "9": {
+      "lx": -5.14,
+      "ay": 7.23,
+      "frames": 23129
+     },
+     "10": {
+      "lx": 11.63,
+      "ay": 4.94,
+      "frames": 23129
+     },
+     "11": {
+      "lx": -3.44,
+      "ay": -16.37,
+      "frames": 1107
+     },
+     "13": {
+      "lx": -20.82,
+      "ay": -16.97,
+      "frames": 1107
+     },
+     "14": {
+      "lx": 6.65,
+      "ay": 8.31,
+      "frames": 10256
+     },
+     "17": {
+      "lx": -20.37,
+      "ay": 2.28,
+      "frames": 7760
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-09-01",
+   "opponent": "アルビレックス新潟レディース",
+   "nojima": "away",
+   "score": "2-0",
+   "frames": 23103,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.25,
+    34.96
+   ],
+   "raw_player_y": [
+    -54.32,
+    54.0
+   ],
+   "raw_ball_x": [
+    -54.74,
+    55.22
+   ],
+   "raw_ball_y": [
+    -57.38,
+    72.99
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 45.19,
+       "mean_raw_x": 0.31,
+       "n": 11261
+      },
+      "away": {
+       "mean_raw_y": -45.39,
+       "mean_raw_x": -0.6,
+       "n": 11261
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 57,
+     "frames": 11261
+    },
+    "2": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -43.61,
+       "mean_raw_x": -0.72,
+       "n": 11842
+      },
+      "away": {
+       "mean_raw_y": 45.16,
+       "mean_raw_x": -0.82,
+       "n": 11842
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 59,
+     "frames": 11842
+    }
+   },
+   "shots": {
+    "n": 18,
+    "ay_positive_attacking_half": 18,
+    "ay_median": 40.2,
+    "abs_lx_median": 6.9
+   },
+   "corners": {
+    "n": 11,
+    "ay_positive_attacking_half": 11,
+    "ay_median": 52.8,
+    "abs_lx_median": 33.5
+   },
+   "goals": [
+    {
+     "team": "away",
+     "period": 1,
+     "minute": 26.4,
+     "ball_lx": -3.6,
+     "ball_ay": 54.8,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "away",
+     "period": 1,
+     "minute": 44.6,
+     "ball_lx": -2.2,
+     "ball_ay": 54.7,
+     "halfL": 50.32500076293945
+    }
+   ],
+   "event_vs_frame_median_m": {
+    "as_is": 0.24,
+    "x_flipped": 31.02,
+    "y_flipped": 32.89,
+    "axes_swapped": 29.11,
+    "kicker_as_is": 0.43,
+    "kicker_x_flipped": 30.65
+   },
+   "event_n": 1257,
+   "named": {
+    "1": {
+     "Uruha Iwasaki": {
+      "lx": 0.6,
+      "ay": -45.39,
+      "raw_x": -0.6,
+      "raw_y": -45.39,
+      "frames": 11261,
+      "lx_positive_share": 0.522
+     },
+     "Namie Shimabukuro": {
+      "lx": -15.51,
+      "ay": -8.67,
+      "raw_x": 15.51,
+      "raw_y": -8.67,
+      "frames": 11261,
+      "lx_positive_share": 0.099
+     },
+     "Daria Sokołowska": {
+      "lx": -5.91,
+      "ay": -14.9,
+      "raw_x": 5.91,
+      "raw_y": -14.9,
+      "frames": 11261,
+      "lx_positive_share": 0.237
+     },
+     "Riko Tsutsui": {
+      "lx": 6.62,
+      "ay": -14.82,
+      "raw_x": -6.62,
+      "raw_y": -14.82,
+      "frames": 11261,
+      "lx_positive_share": 0.773
+     },
+     "Shuka Kitahara": {
+      "lx": 16.25,
+      "ay": -6.67,
+      "raw_x": -16.25,
+      "raw_y": -6.67,
+      "frames": 11261,
+      "lx_positive_share": 0.887
+     },
+     "Yuna Hazekawa": {
+      "lx": 5.12,
+      "ay": -0.5,
+      "raw_x": -5.12,
+      "raw_y": -0.5,
+      "frames": 11261,
+      "lx_positive_share": 0.653
+     },
+     "Yua Sasai": {
+      "lx": -3.78,
+      "ay": 4.31,
+      "raw_x": 3.78,
+      "raw_y": 4.31,
+      "frames": 11261,
+      "lx_positive_share": 0.31
+     },
+     "Moe Tomoe": {
+      "lx": -17.28,
+      "ay": 4.18,
+      "raw_x": 17.28,
+      "raw_y": 4.18,
+      "frames": 11261,
+      "lx_positive_share": 0.059
+     },
+     "Emma Viklund": {
+      "lx": 14.08,
+      "ay": 7.8,
+      "raw_x": -14.08,
+      "raw_y": 7.8,
+      "frames": 11261,
+      "lx_positive_share": 0.912
+     },
+     "Mayu Otake": {
+      "lx": -0.01,
+      "ay": 9.31,
+      "raw_x": 0.01,
+      "raw_y": 9.31,
+      "frames": 11261,
+      "lx_positive_share": 0.528
+     }
+    },
+    "2": {
+     "Uruha Iwasaki": {
+      "lx": -0.82,
+      "ay": -45.16,
+      "raw_x": -0.82,
+      "raw_y": 45.16,
+      "frames": 11842,
+      "lx_positive_share": 0.413
+     },
+     "Namie Shimabukuro": {
+      "lx": -16.18,
+      "ay": -11.37,
+      "raw_x": -16.18,
+      "raw_y": 11.37,
+      "frames": 9560,
+      "lx_positive_share": 0.092
+     },
+     "Daria Sokołowska": {
+      "lx": -6.79,
+      "ay": -19.14,
+      "raw_x": -6.79,
+      "raw_y": 19.14,
+      "frames": 11842,
+      "lx_positive_share": 0.167
+     },
+     "Riko Tsutsui": {
+      "lx": 3.95,
+      "ay": -19.37,
+      "raw_x": 3.95,
+      "raw_y": 19.37,
+      "frames": 11842,
+      "lx_positive_share": 0.698
+     },
+     "Shuka Kitahara": {
+      "lx": 12.92,
+      "ay": -10.1,
+      "raw_x": 12.92,
+      "raw_y": 10.1,
+      "frames": 9560,
+      "lx_positive_share": 0.843
+     },
+     "Yuna Hazekawa": {
+      "lx": 4.17,
+      "ay": -0.62,
+      "raw_x": 4.17,
+      "raw_y": 0.62,
+      "frames": 4084,
+      "lx_positive_share": 0.728
+     },
+     "Yua Sasai": {
+      "lx": -6.9,
+      "ay": -2.63,
+      "raw_x": -6.9,
+      "raw_y": 2.63,
+      "frames": 11842,
+      "lx_positive_share": 0.209
+     },
+     "Moe Tomoe": {
+      "lx": -17.88,
+      "ay": 0.77,
+      "raw_x": -17.88,
+      "raw_y": -0.77,
+      "frames": 8875,
+      "lx_positive_share": 0.062
+     },
+     "Emma Viklund": {
+      "lx": 13.2,
+      "ay": 6.98,
+      "raw_x": 13.2,
+      "raw_y": -6.98,
+      "frames": 4084,
+      "lx_positive_share": 0.909
+     },
+     "Mayu Otake": {
+      "lx": -1.72,
+      "ay": 3.45,
+      "raw_x": -1.72,
+      "raw_y": -3.45,
+      "frames": 11842,
+      "lx_positive_share": 0.445
+     },
+     "Aki Kiryu": {
+      "lx": -18.6,
+      "ay": -20.95,
+      "raw_x": -18.6,
+      "raw_y": 20.95,
+      "frames": 2282,
+      "lx_positive_share": 0.003
+     },
+     "Nonoka Nagao": {
+      "lx": 9.99,
+      "ay": -20.39,
+      "raw_x": 9.99,
+      "raw_y": 20.39,
+      "frames": 2282,
+      "lx_positive_share": 0.897
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "Uruha Iwasaki",
+       "lx": -1.1,
+       "ay": -41.1,
+       "raw_x": 1.1,
+       "raw_y": -41.08
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "Namie Shimabukuro",
+       "lx": -20.0,
+       "ay": -13.4,
+       "raw_x": 20.0,
+       "raw_y": -13.4
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "Daria Sokołowska",
+       "lx": -5.9,
+       "ay": -18.9,
+       "raw_x": 5.9,
+       "raw_y": -18.9
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "Riko Tsutsui",
+       "lx": 5.9,
+       "ay": -20.7,
+       "raw_x": -5.9,
+       "raw_y": -20.7
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "Shuka Kitahara",
+       "lx": 19.9,
+       "ay": -14.3,
+       "raw_x": -19.9,
+       "raw_y": -14.3
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "Yuna Hazekawa",
+       "lx": 8.4,
+       "ay": -5.5,
+       "raw_x": -8.37,
+       "raw_y": -5.48
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "Yua Sasai",
+       "lx": -8.2,
+       "ay": -8.0,
+       "raw_x": 8.2,
+       "raw_y": -8.0
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "Patrícia Barreiros",
+       "lx": -1.0,
+       "ay": -13.4,
+       "raw_x": 1.0,
+       "raw_y": -13.45
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "Moe Tomoe",
+       "lx": -23.5,
+       "ay": -1.0,
+       "raw_x": 23.5,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "Emma Viklund",
+       "lx": 19.3,
+       "ay": -1.1,
+       "raw_x": -19.3,
+       "raw_y": -1.1
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "",
+       "lx": -0.2,
+       "ay": -44.0,
+       "raw_x": -0.2,
+       "raw_y": 43.95
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "",
+       "lx": -11.1,
+       "ay": -18.9,
+       "raw_x": -11.1,
+       "raw_y": 18.93
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "",
+       "lx": -0.5,
+       "ay": -19.3,
+       "raw_x": -0.5,
+       "raw_y": 19.33
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "",
+       "lx": 11.2,
+       "ay": -18.6,
+       "raw_x": 11.2,
+       "raw_y": 18.63
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "",
+       "lx": -18.1,
+       "ay": -13.2,
+       "raw_x": -18.09,
+       "raw_y": 13.15
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "",
+       "lx": -5.6,
+       "ay": -11.8,
+       "raw_x": -5.57,
+       "raw_y": 11.8
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "",
+       "lx": 4.5,
+       "ay": -11.9,
+       "raw_x": 4.47,
+       "raw_y": 11.9
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "",
+       "lx": 19.3,
+       "ay": -13.6,
+       "raw_x": 19.32,
+       "raw_y": 13.55
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "",
+       "lx": -7.2,
+       "ay": -7.0,
+       "raw_x": -7.19,
+       "raw_y": 6.95
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "",
+       "lx": 7.2,
+       "ay": -7.0,
+       "raw_x": 7.19,
+       "raw_y": 6.95
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "",
+       "lx": -10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": 1.0
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "Uruha Iwasaki",
+       "lx": 1.0,
+       "ay": -42.8,
+       "raw_x": 1.0,
+       "raw_y": 42.75
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "Namie Shimabukuro",
+       "lx": -18.3,
+       "ay": -17.4,
+       "raw_x": -18.29,
+       "raw_y": 17.4
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "Daria Sokołowska",
+       "lx": -5.7,
+       "ay": -19.1,
+       "raw_x": -5.7,
+       "raw_y": 19.13
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "Riko Tsutsui",
+       "lx": 5.7,
+       "ay": -19.7,
+       "raw_x": 5.7,
+       "raw_y": 19.72
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "Shuka Kitahara",
+       "lx": 18.2,
+       "ay": -16.7,
+       "raw_x": 18.19,
+       "raw_y": 16.7
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "Yuna Hazekawa",
+       "lx": 5.0,
+       "ay": -8.6,
+       "raw_x": 5.03,
+       "raw_y": 8.64
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "Yua Sasai",
+       "lx": -5.0,
+       "ay": -8.6,
+       "raw_x": -5.03,
+       "raw_y": 8.64
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "Patrícia Barreiros",
+       "lx": 0.0,
+       "ay": -11.7,
+       "raw_x": 0.0,
+       "raw_y": 11.65
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "Moe Tomoe",
+       "lx": -17.1,
+       "ay": -5.1,
+       "raw_x": -17.12,
+       "raw_y": 5.07
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "Emma Viklund",
+       "lx": 16.8,
+       "ay": -4.9,
+       "raw_x": 16.76,
+       "raw_y": 4.87
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "Mayu Otake",
+       "lx": 0.0,
+       "ay": -10.0,
+       "raw_x": 0.0,
+       "raw_y": 10.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "",
+       "lx": -0.1,
+       "ay": -40.1,
+       "raw_x": 0.1,
+       "raw_y": -40.08
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "",
+       "lx": -12.8,
+       "ay": -19.9,
+       "raw_x": 12.75,
+       "raw_y": -19.9
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "",
+       "lx": 0.6,
+       "ay": -19.2,
+       "raw_x": -0.6,
+       "raw_y": -19.2
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "",
+       "lx": 12.2,
+       "ay": -20.2,
+       "raw_x": -12.25,
+       "raw_y": -20.2
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "",
+       "lx": -24.3,
+       "ay": -7.0,
+       "raw_x": 24.3,
+       "raw_y": -6.95
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "",
+       "lx": -5.5,
+       "ay": -8.4,
+       "raw_x": 5.49,
+       "raw_y": -8.36
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "",
+       "lx": 23.8,
+       "ay": -6.5,
+       "raw_x": -23.8,
+       "raw_y": -6.45
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "",
+       "lx": -8.2,
+       "ay": -5.7,
+       "raw_x": 8.19,
+       "raw_y": -5.73
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "",
+       "lx": 10.3,
+       "ay": -4.4,
+       "raw_x": -10.32,
+       "raw_y": -4.44
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 16,
+       "name": "",
+       "lx": 6.8,
+       "ay": -7.3,
+       "raw_x": -6.8,
+       "raw_y": -7.33
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": 0.52,
+      "ay": -44.38,
+      "frames": 23103
+     },
+     "1": {
+      "lx": -9.03,
+      "ay": -14.29,
+      "frames": 23103
+     },
+     "2": {
+      "lx": 0.05,
+      "ay": -14.53,
+      "frames": 23103
+     },
+     "3": {
+      "lx": 11.66,
+      "ay": -13.2,
+      "frames": 23103
+     },
+     "4": {
+      "lx": -17.74,
+      "ay": -5.41,
+      "frames": 17495
+     },
+     "5": {
+      "lx": -3.38,
+      "ay": -3.83,
+      "frames": 23103
+     },
+     "6": {
+      "lx": 5.93,
+      "ay": -6.81,
+      "frames": 11261
+     },
+     "7": {
+      "lx": 19.79,
+      "ay": -2.85,
+      "frames": 21957
+     },
+     "8": {
+      "lx": -8.24,
+      "ay": 3.92,
+      "frames": 14754
+     },
+     "9": {
+      "lx": 3.44,
+      "ay": 7.67,
+      "frames": 23103
+     },
+     "10": {
+      "lx": -0.14,
+      "ay": 9.67,
+      "frames": 14754
+     },
+     "12": {
+      "lx": 18.64,
+      "ay": -6.67,
+      "frames": 1146
+     },
+     "13": {
+      "lx": 9.65,
+      "ay": 10.47,
+      "frames": 8349
+     },
+     "15": {
+      "lx": -18.1,
+      "ay": 12.18,
+      "frames": 5608
+     },
+     "16": {
+      "lx": 7.48,
+      "ay": -0.4,
+      "frames": 11842
+     },
+     "17": {
+      "lx": 2.51,
+      "ay": 16.25,
+      "frames": 8349
+     }
+    },
+    "away": {
+     "0": {
+      "lx": -0.12,
+      "ay": -45.27,
+      "frames": 23103
+     },
+     "1": {
+      "lx": -15.82,
+      "ay": -9.91,
+      "frames": 20821
+     },
+     "2": {
+      "lx": -6.36,
+      "ay": -17.07,
+      "frames": 23103
+     },
+     "3": {
+      "lx": 5.25,
+      "ay": -17.15,
+      "frames": 23103
+     },
+     "4": {
+      "lx": 14.72,
+      "ay": -8.25,
+      "frames": 20821
+     },
+     "5": {
+      "lx": 4.87,
+      "ay": -0.53,
+      "frames": 15345
+     },
+     "6": {
+      "lx": -5.38,
+      "ay": 0.76,
+      "frames": 23103
+     },
+     "7": {
+      "lx": -0.84,
+      "ay": -9.53,
+      "frames": 23103
+     },
+     "8": {
+      "lx": -17.55,
+      "ay": 2.68,
+      "frames": 20136
+     },
+     "9": {
+      "lx": 13.85,
+      "ay": 7.58,
+      "frames": 15345
+     },
+     "10": {
+      "lx": -0.89,
+      "ay": 6.31,
+      "frames": 23103
+     },
+     "12": {
+      "lx": -18.6,
+      "ay": -20.95,
+      "frames": 2282
+     },
+     "14": {
+      "lx": 9.99,
+      "ay": -20.39,
+      "frames": 2282
+     },
+     "15": {
+      "lx": 1.26,
+      "ay": -7.47,
+      "frames": 7758
+     },
+     "16": {
+      "lx": -19.49,
+      "ay": -1.67,
+      "frames": 2967
+     },
+     "17": {
+      "lx": 11.53,
+      "ay": -1.55,
+      "frames": 7758
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-09-16",
+   "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+   "nojima": "home",
+   "score": "0-0",
+   "frames": 23373,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.82,
+    36.97
+   ],
+   "raw_player_y": [
+    -55.0,
+    57.25
+   ],
+   "raw_ball_x": [
+    -55.94,
+    56.01
+   ],
+   "raw_ball_y": [
+    -74.01,
+    73.25
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -45.77,
+       "mean_raw_x": 0.07,
+       "n": 11522
+      },
+      "away": {
+       "mean_raw_y": 40.97,
+       "mean_raw_x": 0.62,
+       "n": 11522
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 58,
+     "frames": 11522
+    },
+    "2": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 44.61,
+       "mean_raw_x": -0.16,
+       "n": 11851
+      },
+      "away": {
+       "mean_raw_y": -39.87,
+       "mean_raw_x": 0.06,
+       "n": 11851
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 59,
+     "frames": 11851
+    }
+   },
+   "shots": {
+    "n": 11,
+    "ay_positive_attacking_half": 11,
+    "ay_median": 36.2,
+    "abs_lx_median": 6.8
+   },
+   "corners": {
+    "n": 4,
+    "ay_positive_attacking_half": 4,
+    "ay_median": 53.3,
+    "abs_lx_median": 35.0
+   },
+   "goals": [],
+   "event_vs_frame_median_m": {
+    "as_is": 0.25,
+    "x_flipped": 33.14,
+    "y_flipped": 42.53,
+    "axes_swapped": 30.68,
+    "kicker_as_is": 0.48,
+    "kicker_x_flipped": 33.0
+   },
+   "event_n": 1230,
+   "named": {
+    "1": {
+     "Namie Shimabukuro": {
+      "lx": -16.94,
+      "ay": -8.56,
+      "raw_x": 16.94,
+      "raw_y": -8.56,
+      "frames": 11522,
+      "lx_positive_share": 0.073
+     },
+     "Daria Sokołowska": {
+      "lx": -6.66,
+      "ay": -15.17,
+      "raw_x": 6.66,
+      "raw_y": -15.17,
+      "frames": 11522,
+      "lx_positive_share": 0.15
+     },
+     "Riko Tsutsui": {
+      "lx": 6.83,
+      "ay": -15.36,
+      "raw_x": -6.83,
+      "raw_y": -15.36,
+      "frames": 11522,
+      "lx_positive_share": 0.875
+     },
+     "Shuka Kitahara": {
+      "lx": 18.43,
+      "ay": -8.5,
+      "raw_x": -18.43,
+      "raw_y": -8.5,
+      "frames": 11522,
+      "lx_positive_share": 0.983
+     },
+     "Yuna Hazekawa": {
+      "lx": 5.23,
+      "ay": -0.08,
+      "raw_x": -5.23,
+      "raw_y": -0.08,
+      "frames": 11522,
+      "lx_positive_share": 0.69
+     },
+     "Yua Sasai": {
+      "lx": -5.07,
+      "ay": 4.18,
+      "raw_x": 5.07,
+      "raw_y": 4.18,
+      "frames": 11522,
+      "lx_positive_share": 0.245
+     },
+     "Emma Viklund": {
+      "lx": 13.23,
+      "ay": 7.81,
+      "raw_x": -13.23,
+      "raw_y": 7.81,
+      "frames": 11522,
+      "lx_positive_share": 0.95
+     },
+     "Mayu Otake": {
+      "lx": 1.22,
+      "ay": 10.13,
+      "raw_x": -1.22,
+      "raw_y": 10.13,
+      "frames": 11522,
+      "lx_positive_share": 0.567
+     }
+    },
+    "2": {
+     "Namie Shimabukuro": {
+      "lx": -18.33,
+      "ay": -7.45,
+      "raw_x": -18.33,
+      "raw_y": 7.45,
+      "frames": 11851,
+      "lx_positive_share": 0.067
+     },
+     "Daria Sokołowska": {
+      "lx": -6.86,
+      "ay": -14.93,
+      "raw_x": -6.86,
+      "raw_y": 14.93,
+      "frames": 11851,
+      "lx_positive_share": 0.256
+     },
+     "Shuka Kitahara": {
+      "lx": 20.06,
+      "ay": -9.2,
+      "raw_x": 20.06,
+      "raw_y": 9.2,
+      "frames": 3541,
+      "lx_positive_share": 0.961
+     },
+     "Yuna Hazekawa": {
+      "lx": 8.25,
+      "ay": -0.63,
+      "raw_x": 8.25,
+      "raw_y": 0.63,
+      "frames": 3541,
+      "lx_positive_share": 0.747
+     },
+     "Yua Sasai": {
+      "lx": -5.96,
+      "ay": 5.02,
+      "raw_x": -5.96,
+      "raw_y": -5.02,
+      "frames": 11851,
+      "lx_positive_share": 0.31
+     },
+     "Emma Viklund": {
+      "lx": 13.65,
+      "ay": 9.26,
+      "raw_x": 13.65,
+      "raw_y": -9.26,
+      "frames": 11851,
+      "lx_positive_share": 0.932
+     },
+     "Mayu Otake": {
+      "lx": -1.27,
+      "ay": 12.12,
+      "raw_x": -1.27,
+      "raw_y": -12.12,
+      "frames": 8276,
+      "lx_positive_share": 0.466
+     },
+     "Nonoka Nagao": {
+      "lx": 14.45,
+      "ay": -6.27,
+      "raw_x": 14.45,
+      "raw_y": 6.27,
+      "frames": 8310,
+      "lx_positive_share": 0.91
+     },
+     "Moe Tomoe": {
+      "lx": -11.9,
+      "ay": 9.78,
+      "raw_x": -11.9,
+      "raw_y": -9.78,
+      "frames": 7904,
+      "lx_positive_share": 0.253
+     },
+     "Aki Kiryu": {
+      "lx": -16.2,
+      "ay": 6.87,
+      "raw_x": -16.2,
+      "raw_y": -6.87,
+      "frames": 3575,
+      "lx_positive_share": 0.084
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": 0.0,
+       "ay": -44.2,
+       "raw_x": 0.0,
+       "raw_y": 44.17
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -20.3,
+       "ay": -17.9,
+       "raw_x": -20.32,
+       "raw_y": 17.88
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": -6.7,
+       "ay": -19.6,
+       "raw_x": -6.71,
+       "raw_y": 19.55
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 6.7,
+       "ay": -18.4,
+       "raw_x": 6.71,
+       "raw_y": 18.35
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": 17.9,
+       "ay": -16.7,
+       "raw_x": 17.87,
+       "raw_y": 16.68
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": -5.2,
+       "ay": -11.5,
+       "raw_x": -5.16,
+       "raw_y": 11.47
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 4.8,
+       "ay": -11.7,
+       "raw_x": 4.76,
+       "raw_y": 11.67
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -16.7,
+       "ay": -3.8,
+       "raw_x": -16.73,
+       "raw_y": 3.78
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": 13.9,
+       "ay": -4.3,
+       "raw_x": 13.92,
+       "raw_y": 4.28
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": -9.7,
+       "ay": -2.5,
+       "raw_x": -9.67,
+       "raw_y": 2.55
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": 9.7,
+       "ay": -2.5,
+       "raw_x": 9.67,
+       "raw_y": 2.55
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Momoka Ikeda",
+       "lx": -1.7,
+       "ay": -42.2,
+       "raw_x": 1.7,
+       "raw_y": -42.17
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -21.3,
+       "ay": -14.0,
+       "raw_x": 21.3,
+       "raw_y": -13.96
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -7.4,
+       "ay": -20.3,
+       "raw_x": 7.4,
+       "raw_y": -20.26
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 8.6,
+       "ay": -18.5,
+       "raw_x": -8.6,
+       "raw_y": -18.46
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 20.6,
+       "ay": -14.7,
+       "raw_x": -20.6,
+       "raw_y": -14.66
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 6.0,
+       "ay": -8.0,
+       "raw_x": -5.99,
+       "raw_y": -8.01
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -7.4,
+       "ay": -6.7,
+       "raw_x": 7.41,
+       "raw_y": -6.72
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": 0.1,
+       "ay": -12.4,
+       "raw_x": -0.1,
+       "raw_y": -12.44
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Yurara Hamada",
+       "lx": -24.8,
+       "ay": -1.0,
+       "raw_x": 24.75,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 20.8,
+       "ay": -1.0,
+       "raw_x": -20.8,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": -0.0,
+       "ay": -40.5,
+       "raw_x": 0.0,
+       "raw_y": -40.47
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -21.1,
+       "ay": -13.0,
+       "raw_x": 21.15,
+       "raw_y": -12.96
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": -6.9,
+       "ay": -19.5,
+       "raw_x": 6.88,
+       "raw_y": -19.46
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 6.9,
+       "ay": -20.5,
+       "raw_x": -6.88,
+       "raw_y": -20.46
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": 22.4,
+       "ay": -13.8,
+       "raw_x": -22.35,
+       "raw_y": -13.76
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": -8.7,
+       "ay": -5.8,
+       "raw_x": 8.73,
+       "raw_y": -5.78
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 10.1,
+       "ay": -4.9,
+       "raw_x": -10.08,
+       "raw_y": -4.86
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -25.5,
+       "ay": -1.0,
+       "raw_x": 25.48,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": 26.3,
+       "ay": -1.0,
+       "raw_x": -26.28,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": 7.7,
+       "ay": -6.4,
+       "raw_x": -7.7,
+       "raw_y": -6.38
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Momoka Ikeda",
+       "lx": -0.2,
+       "ay": -44.4,
+       "raw_x": -0.2,
+       "raw_y": 44.37
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -20.2,
+       "ay": -16.8,
+       "raw_x": -20.19,
+       "raw_y": 16.81
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -6.4,
+       "ay": -19.6,
+       "raw_x": -6.36,
+       "raw_y": 19.65
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 21.2,
+       "ay": -16.4,
+       "raw_x": 21.19,
+       "raw_y": 16.41
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 5.2,
+       "ay": -8.6,
+       "raw_x": 5.15,
+       "raw_y": 8.57
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -5.2,
+       "ay": -8.6,
+       "raw_x": -5.15,
+       "raw_y": 8.57
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": -0.3,
+       "ay": -12.0,
+       "raw_x": -0.3,
+       "raw_y": 12.03
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Yurara Hamada",
+       "lx": -13.4,
+       "ay": -4.0,
+       "raw_x": -13.36,
+       "raw_y": 4.02
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 15.0,
+       "ay": -3.8,
+       "raw_x": 14.98,
+       "raw_y": 3.82
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": 0.0,
+       "ay": -10.0,
+       "raw_x": 0.0,
+       "raw_y": 10.0
+      },
+      {
+       "team": "home",
+       "slot": 13,
+       "name": "Sakurako Ohashi",
+       "lx": 6.9,
+       "ay": -18.9,
+       "raw_x": 6.86,
+       "raw_y": 18.95
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": -0.12,
+      "ay": -45.18,
+      "frames": 23373
+     },
+     "1": {
+      "lx": -17.65,
+      "ay": -8.0,
+      "frames": 23373
+     },
+     "2": {
+      "lx": -6.76,
+      "ay": -15.05,
+      "frames": 23373
+     },
+     "3": {
+      "lx": 6.78,
+      "ay": -15.27,
+      "frames": 11544
+     },
+     "4": {
+      "lx": 18.81,
+      "ay": -8.67,
+      "frames": 15063
+     },
+     "5": {
+      "lx": 5.94,
+      "ay": -0.21,
+      "frames": 15063
+     },
+     "6": {
+      "lx": -5.52,
+      "ay": 4.61,
+      "frames": 23373
+     },
+     "7": {
+      "lx": 1.05,
+      "ay": -2.29,
+      "frames": 23373
+     },
+     "8": {
+      "lx": -17.47,
+      "ay": 5.8,
+      "frames": 15469
+     },
+     "9": {
+      "lx": 13.45,
+      "ay": 8.54,
+      "frames": 23373
+     },
+     "10": {
+      "lx": 0.18,
+      "ay": 10.96,
+      "frames": 19798
+     },
+     "12": {
+      "lx": -16.2,
+      "ay": 6.87,
+      "frames": 3575
+     },
+     "13": {
+      "lx": 6.1,
+      "ay": -14.7,
+      "frames": 11829
+     },
+     "14": {
+      "lx": 14.45,
+      "ay": -6.27,
+      "frames": 8310
+     },
+     "15": {
+      "lx": -4.46,
+      "ay": -4.15,
+      "frames": 8310
+     },
+     "16": {
+      "lx": -11.9,
+      "ay": 9.78,
+      "frames": 7904
+     }
+    },
+    "away": {
+     "0": {
+      "lx": 0.27,
+      "ay": -40.41,
+      "frames": 23373
+     },
+     "1": {
+      "lx": -16.34,
+      "ay": -12.84,
+      "frames": 23373
+     },
+     "2": {
+      "lx": -5.72,
+      "ay": -17.43,
+      "frames": 23373
+     },
+     "3": {
+      "lx": 7.86,
+      "ay": -15.8,
+      "frames": 23373
+     },
+     "4": {
+      "lx": 16.97,
+      "ay": -11.35,
+      "frames": 15040
+     },
+     "5": {
+      "lx": -5.11,
+      "ay": -6.57,
+      "frames": 23373
+     },
+     "6": {
+      "lx": 4.6,
+      "ay": -7.94,
+      "frames": 21046
+     },
+     "7": {
+      "lx": -18.63,
+      "ay": 2.33,
+      "frames": 21046
+     },
+     "8": {
+      "lx": 18.99,
+      "ay": 1.03,
+      "frames": 21046
+     },
+     "9": {
+      "lx": -2.81,
+      "ay": 7.92,
+      "frames": 23373
+     },
+     "10": {
+      "lx": 3.49,
+      "ay": 10.94,
+      "frames": 13364
+     },
+     "12": {
+      "lx": -17.41,
+      "ay": -2.88,
+      "frames": 2327
+     },
+     "13": {
+      "lx": -5.15,
+      "ay": -2.94,
+      "frames": 2327
+     },
+     "14": {
+      "lx": 6.07,
+      "ay": 4.52,
+      "frames": 10009
+     },
+     "15": {
+      "lx": 5.3,
+      "ay": -3.53,
+      "frames": 2327
+     },
+     "16": {
+      "lx": 17.98,
+      "ay": -15.24,
+      "frames": 8333
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-09-22",
+   "opponent": "RB大宮アルディージャWOMEN",
+   "nojima": "home",
+   "score": "0-0",
+   "frames": 23197,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.25,
+    36.75
+   ],
+   "raw_player_y": [
+    -54.5,
+    54.5
+   ],
+   "raw_ball_x": [
+    -56.15,
+    56.05
+   ],
+   "raw_ball_y": [
+    -74.06,
+    73.17
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 45.8,
+       "mean_raw_x": 0.21,
+       "n": 11115
+      },
+      "away": {
+       "mean_raw_y": -38.9,
+       "mean_raw_x": 0.76,
+       "n": 11115
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 56,
+     "frames": 11115
+    },
+    "2": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -43.69,
+       "mean_raw_x": 0.26,
+       "n": 12082
+      },
+      "away": {
+       "mean_raw_y": 39.56,
+       "mean_raw_x": 0.63,
+       "n": 12082
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 60,
+     "frames": 12082
+    }
+   },
+   "shots": {
+    "n": 17,
+    "ay_positive_attacking_half": 17,
+    "ay_median": 35.6,
+    "abs_lx_median": 7.1
+   },
+   "corners": {
+    "n": 14,
+    "ay_positive_attacking_half": 14,
+    "ay_median": 53.3,
+    "abs_lx_median": 35.0
+   },
+   "goals": [],
+   "event_vs_frame_median_m": {
+    "as_is": 0.25,
+    "x_flipped": 36.09,
+    "y_flipped": 38.75,
+    "axes_swapped": 33.18,
+    "kicker_as_is": 0.48,
+    "kicker_x_flipped": 36.19
+   },
+   "event_n": 1146,
+   "named": {
+    "1": {
+     "Uruha Iwasaki": {
+      "lx": 0.21,
+      "ay": -45.8,
+      "raw_x": 0.21,
+      "raw_y": 45.8,
+      "frames": 11115,
+      "lx_positive_share": 0.566
+     },
+     "Namie Shimabukuro": {
+      "lx": -14.36,
+      "ay": -6.65,
+      "raw_x": -14.36,
+      "raw_y": 6.65,
+      "frames": 11115,
+      "lx_positive_share": 0.103
+     },
+     "Daria Sokołowska": {
+      "lx": -5.09,
+      "ay": -13.87,
+      "raw_x": -5.09,
+      "raw_y": 13.87,
+      "frames": 11115,
+      "lx_positive_share": 0.261
+     },
+     "Riko Tsutsui": {
+      "lx": 6.83,
+      "ay": -14.27,
+      "raw_x": 6.83,
+      "raw_y": 14.27,
+      "frames": 11115,
+      "lx_positive_share": 0.793
+     },
+     "Shuka Kitahara": {
+      "lx": 16.39,
+      "ay": -4.69,
+      "raw_x": 16.39,
+      "raw_y": 4.69,
+      "frames": 11115,
+      "lx_positive_share": 0.875
+     },
+     "Yuna Hazekawa": {
+      "lx": 6.83,
+      "ay": 1.44,
+      "raw_x": 6.83,
+      "raw_y": -1.44,
+      "frames": 11115,
+      "lx_positive_share": 0.68
+     },
+     "Yua Sasai": {
+      "lx": -3.95,
+      "ay": 5.28,
+      "raw_x": -3.95,
+      "raw_y": -5.28,
+      "frames": 11115,
+      "lx_positive_share": 0.337
+     },
+     "Moe Tomoe": {
+      "lx": -14.72,
+      "ay": 5.82,
+      "raw_x": -14.72,
+      "raw_y": -5.82,
+      "frames": 11115,
+      "lx_positive_share": 0.083
+     },
+     "Emma Viklund": {
+      "lx": 13.73,
+      "ay": 7.57,
+      "raw_x": 13.73,
+      "raw_y": -7.57,
+      "frames": 11115,
+      "lx_positive_share": 0.891
+     },
+     "Mayu Otake": {
+      "lx": 1.61,
+      "ay": 9.28,
+      "raw_x": 1.61,
+      "raw_y": -9.28,
+      "frames": 11115,
+      "lx_positive_share": 0.621
+     }
+    },
+    "2": {
+     "Uruha Iwasaki": {
+      "lx": -0.26,
+      "ay": -43.69,
+      "raw_x": 0.26,
+      "raw_y": -43.69,
+      "frames": 12082,
+      "lx_positive_share": 0.439
+     },
+     "Namie Shimabukuro": {
+      "lx": -15.03,
+      "ay": -6.31,
+      "raw_x": 15.03,
+      "raw_y": -6.31,
+      "frames": 4558,
+      "lx_positive_share": 0.124
+     },
+     "Daria Sokołowska": {
+      "lx": -7.02,
+      "ay": -11.98,
+      "raw_x": 7.02,
+      "raw_y": -11.98,
+      "frames": 12082,
+      "lx_positive_share": 0.164
+     },
+     "Riko Tsutsui": {
+      "lx": 4.98,
+      "ay": -12.31,
+      "raw_x": -4.98,
+      "raw_y": -12.31,
+      "frames": 12082,
+      "lx_positive_share": 0.707
+     },
+     "Shuka Kitahara": {
+      "lx": 17.33,
+      "ay": -2.72,
+      "raw_x": -17.33,
+      "raw_y": -2.72,
+      "frames": 6351,
+      "lx_positive_share": 0.915
+     },
+     "Yuna Hazekawa": {
+      "lx": 6.05,
+      "ay": 3.84,
+      "raw_x": -6.05,
+      "raw_y": 3.84,
+      "frames": 6351,
+      "lx_positive_share": 0.757
+     },
+     "Yua Sasai": {
+      "lx": -8.22,
+      "ay": 7.37,
+      "raw_x": 8.22,
+      "raw_y": 7.37,
+      "frames": 12082,
+      "lx_positive_share": 0.184
+     },
+     "Moe Tomoe": {
+      "lx": -15.74,
+      "ay": 9.39,
+      "raw_x": 15.74,
+      "raw_y": 9.39,
+      "frames": 12082,
+      "lx_positive_share": 0.088
+     },
+     "Emma Viklund": {
+      "lx": 15.48,
+      "ay": 12.31,
+      "raw_x": -15.48,
+      "raw_y": 12.31,
+      "frames": 4086,
+      "lx_positive_share": 0.967
+     },
+     "Mayu Otake": {
+      "lx": -0.18,
+      "ay": 13.6,
+      "raw_x": 0.18,
+      "raw_y": 13.6,
+      "frames": 12082,
+      "lx_positive_share": 0.532
+     },
+     "Aki Kiryu": {
+      "lx": -16.33,
+      "ay": -3.79,
+      "raw_x": 16.33,
+      "raw_y": -3.79,
+      "frames": 7524,
+      "lx_positive_share": 0.079
+     },
+     "Nonoka Nagao": {
+      "lx": 16.24,
+      "ay": -1.22,
+      "raw_x": -16.24,
+      "raw_y": -1.22,
+      "frames": 5731,
+      "lx_positive_share": 0.917
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": 0.1,
+       "ay": -40.4,
+       "raw_x": -0.1,
+       "raw_y": -40.37
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -21.8,
+       "ay": -14.5,
+       "raw_x": 21.8,
+       "raw_y": -14.46
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": -6.4,
+       "ay": -19.3,
+       "raw_x": 6.4,
+       "raw_y": -19.26
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 6.7,
+       "ay": -20.4,
+       "raw_x": -6.7,
+       "raw_y": -20.36
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": 20.0,
+       "ay": -15.3,
+       "raw_x": -20.0,
+       "raw_y": -15.26
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": -4.3,
+       "ay": -11.8,
+       "raw_x": 4.27,
+       "raw_y": -11.84
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 4.4,
+       "ay": -13.1,
+       "raw_x": -4.37,
+       "raw_y": -13.14
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -24.6,
+       "ay": -1.0,
+       "raw_x": 24.55,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": -6.0,
+       "ay": -8.0,
+       "raw_x": 5.98,
+       "raw_y": -8.01
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": 19.9,
+       "ay": -1.4,
+       "raw_x": -19.9,
+       "raw_y": -1.4
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": 0.4,
+       "ay": -43.8,
+       "raw_x": 0.4,
+       "raw_y": 43.77
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -19.2,
+       "ay": -16.9,
+       "raw_x": -19.24,
+       "raw_y": 16.91
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -6.4,
+       "ay": -19.6,
+       "raw_x": -6.36,
+       "raw_y": 19.65
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 5.9,
+       "ay": -19.9,
+       "raw_x": 5.86,
+       "raw_y": 19.95
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 21.2,
+       "ay": -17.2,
+       "raw_x": 21.24,
+       "raw_y": 17.21
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 6.1,
+       "ay": -7.9,
+       "raw_x": 6.1,
+       "raw_y": 7.92
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -6.1,
+       "ay": -7.9,
+       "raw_x": -6.1,
+       "raw_y": 7.92
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": -0.3,
+       "ay": -12.0,
+       "raw_x": -0.3,
+       "raw_y": 12.03
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -14.7,
+       "ay": -5.5,
+       "raw_x": -14.71,
+       "raw_y": 5.52
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 17.9,
+       "ay": -4.5,
+       "raw_x": 17.86,
+       "raw_y": 4.52
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": 1.0
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": 0.3,
+       "ay": -43.9,
+       "raw_x": 0.3,
+       "raw_y": 43.87
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -17.5,
+       "ay": -18.0,
+       "raw_x": -17.52,
+       "raw_y": 18.01
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": -7.4,
+       "ay": -20.6,
+       "raw_x": -7.36,
+       "raw_y": 20.65
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 6.1,
+       "ay": -19.8,
+       "raw_x": 6.06,
+       "raw_y": 19.75
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": 15.1,
+       "ay": -18.6,
+       "raw_x": 15.12,
+       "raw_y": 18.61
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": -6.2,
+       "ay": -12.7,
+       "raw_x": -6.21,
+       "raw_y": 12.73
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 5.7,
+       "ay": -11.2,
+       "raw_x": 5.71,
+       "raw_y": 11.23
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -18.5,
+       "ay": -5.8,
+       "raw_x": -18.49,
+       "raw_y": 5.82
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": 0.0,
+       "ay": -10.0,
+       "raw_x": 0.0,
+       "raw_y": 10.0
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": 7.7,
+       "ay": -5.2,
+       "raw_x": 7.66,
+       "raw_y": 5.25
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": -10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": 1.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": 0.1,
+       "ay": -40.4,
+       "raw_x": -0.1,
+       "raw_y": -40.37
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -21.9,
+       "ay": -14.6,
+       "raw_x": 21.9,
+       "raw_y": -14.56
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -6.8,
+       "ay": -19.7,
+       "raw_x": 6.8,
+       "raw_y": -19.66
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 7.0,
+       "ay": -20.1,
+       "raw_x": -7.0,
+       "raw_y": -20.06
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 20.7,
+       "ay": -14.6,
+       "raw_x": -20.7,
+       "raw_y": -14.56
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 8.1,
+       "ay": -5.9,
+       "raw_x": -8.05,
+       "raw_y": -5.93
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -7.4,
+       "ay": -6.7,
+       "raw_x": 7.44,
+       "raw_y": -6.68
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": 1.1,
+       "ay": -11.4,
+       "raw_x": -1.1,
+       "raw_y": -11.44
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -24.1,
+       "ay": -1.0,
+       "raw_x": 24.05,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 21.4,
+       "ay": -1.0,
+       "raw_x": -21.4,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": -0.03,
+      "ay": -44.7,
+      "frames": 23197
+     },
+     "1": {
+      "lx": -14.56,
+      "ay": -6.55,
+      "frames": 15673
+     },
+     "2": {
+      "lx": -6.1,
+      "ay": -12.89,
+      "frames": 23197
+     },
+     "3": {
+      "lx": 5.87,
+      "ay": -13.25,
+      "frames": 23197
+     },
+     "4": {
+      "lx": 16.73,
+      "ay": -3.98,
+      "frames": 17466
+     },
+     "5": {
+      "lx": 6.54,
+      "ay": 2.32,
+      "frames": 17466
+     },
+     "6": {
+      "lx": -6.18,
+      "ay": 6.37,
+      "frames": 23197
+     },
+     "7": {
+      "lx": 0.99,
+      "ay": -6.18,
+      "frames": 15673
+     },
+     "8": {
+      "lx": -15.25,
+      "ay": 7.68,
+      "frames": 23197
+     },
+     "9": {
+      "lx": 14.2,
+      "ay": 8.84,
+      "frames": 15201
+     },
+     "10": {
+      "lx": 0.68,
+      "ay": 11.53,
+      "frames": 23197
+     },
+     "12": {
+      "lx": -16.33,
+      "ay": -3.79,
+      "frames": 7524
+     },
+     "14": {
+      "lx": 16.24,
+      "ay": -1.22,
+      "frames": 5731
+     },
+     "15": {
+      "lx": -1.45,
+      "ay": -1.96,
+      "frames": 7524
+     },
+     "16": {
+      "lx": 12.9,
+      "ay": 11.15,
+      "frames": 7996
+     },
+     "17": {
+      "lx": 2.17,
+      "ay": 6.57,
+      "frames": 5731
+     }
+    },
+    "away": {
+     "0": {
+      "lx": -0.04,
+      "ay": -39.24,
+      "frames": 23197
+     },
+     "1": {
+      "lx": -15.49,
+      "ay": -13.94,
+      "frames": 23197
+     },
+     "2": {
+      "lx": -5.0,
+      "ay": -18.04,
+      "frames": 23197
+     },
+     "3": {
+      "lx": 6.36,
+      "ay": -18.34,
+      "frames": 23197
+     },
+     "4": {
+      "lx": 16.68,
+      "ay": -12.96,
+      "frames": 23197
+     },
+     "5": {
+      "lx": -6.14,
+      "ay": -9.98,
+      "frames": 15176
+     },
+     "6": {
+      "lx": 5.45,
+      "ay": -11.54,
+      "frames": 23197
+     },
+     "7": {
+      "lx": -18.42,
+      "ay": -1.45,
+      "frames": 23197
+     },
+     "8": {
+      "lx": -5.23,
+      "ay": 1.16,
+      "frames": 15176
+     },
+     "9": {
+      "lx": 13.61,
+      "ay": -0.52,
+      "frames": 21372
+     },
+     "10": {
+      "lx": 2.65,
+      "ay": 7.24,
+      "frames": 16684
+     },
+     "13": {
+      "lx": -0.37,
+      "ay": 1.58,
+      "frames": 8021
+     },
+     "14": {
+      "lx": 4.87,
+      "ay": 6.16,
+      "frames": 6513
+     },
+     "15": {
+      "lx": 19.94,
+      "ay": 4.64,
+      "frames": 1825
+     },
+     "16": {
+      "lx": -5.34,
+      "ay": -9.37,
+      "frames": 8021
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "nojima": "away",
+   "score": "4-1",
+   "frames": 23251,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.25,
+    34.93
+   ],
+   "raw_player_y": [
+    -54.0,
+    54.0
+   ],
+   "raw_ball_x": [
+    -54.49,
+    55.43
+   ],
+   "raw_ball_y": [
+    -73.51,
+    73.4
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 45.03,
+       "mean_raw_x": 0.23,
+       "n": 11391
+      },
+      "away": {
+       "mean_raw_y": -45.61,
+       "mean_raw_x": 0.73,
+       "n": 11391
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 57,
+     "frames": 11391
+    },
+    "2": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -44.67,
+       "mean_raw_x": 0.72,
+       "n": 11860
+      },
+      "away": {
+       "mean_raw_y": 45.29,
+       "mean_raw_x": 0.16,
+       "n": 11860
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 60,
+     "frames": 11860
+    }
+   },
+   "shots": {
+    "n": 22,
+    "ay_positive_attacking_half": 22,
+    "ay_median": 40.1,
+    "abs_lx_median": 5.7
+   },
+   "corners": {
+    "n": 12,
+    "ay_positive_attacking_half": 12,
+    "ay_median": 52.8,
+    "abs_lx_median": 33.5
+   },
+   "goals": [
+    {
+     "team": "away",
+     "period": 1,
+     "minute": 3.3,
+     "ball_lx": -3.3,
+     "ball_ay": 53.8,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "away",
+     "period": 1,
+     "minute": 12.7,
+     "ball_lx": -3.6,
+     "ball_ay": 52.7,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "home",
+     "period": 1,
+     "minute": 45.0,
+     "ball_lx": 4.0,
+     "ball_ay": 54.6,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "away",
+     "period": 2,
+     "minute": 60.7,
+     "ball_lx": 3.8,
+     "ball_ay": 54.7,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "away",
+     "period": 2,
+     "minute": 65.1,
+     "ball_lx": 2.0,
+     "ball_ay": 53.5,
+     "halfL": 50.32500076293945
+    }
+   ],
+   "event_vs_frame_median_m": {
+    "as_is": 0.26,
+    "x_flipped": 31.5,
+    "y_flipped": 34.08,
+    "axes_swapped": 29.55,
+    "kicker_as_is": 0.52,
+    "kicker_x_flipped": 31.32
+   },
+   "event_n": 1231,
+   "named": {
+    "1": {
+     "Uruha Iwasaki": {
+      "lx": -0.73,
+      "ay": -45.61,
+      "raw_x": 0.73,
+      "raw_y": -45.61,
+      "frames": 11391,
+      "lx_positive_share": 0.479
+     },
+     "Namie Shimabukuro": {
+      "lx": -17.9,
+      "ay": -10.51,
+      "raw_x": 17.9,
+      "raw_y": -10.51,
+      "frames": 11391,
+      "lx_positive_share": 0.043
+     },
+     "Riko Tsutsui": {
+      "lx": -7.03,
+      "ay": -18.19,
+      "raw_x": 7.03,
+      "raw_y": -18.19,
+      "frames": 11391,
+      "lx_positive_share": 0.191
+     },
+     "Daria Sokołowska": {
+      "lx": 5.69,
+      "ay": -17.81,
+      "raw_x": -5.69,
+      "raw_y": -17.81,
+      "frames": 11391,
+      "lx_positive_share": 0.757
+     },
+     "Shuka Kitahara": {
+      "lx": 15.59,
+      "ay": -8.61,
+      "raw_x": -15.59,
+      "raw_y": -8.61,
+      "frames": 11391,
+      "lx_positive_share": 0.908
+     },
+     "Yuna Hazekawa": {
+      "lx": 4.6,
+      "ay": -2.65,
+      "raw_x": -4.6,
+      "raw_y": -2.65,
+      "frames": 11391,
+      "lx_positive_share": 0.633
+     },
+     "Yua Sasai": {
+      "lx": -6.44,
+      "ay": 1.63,
+      "raw_x": 6.44,
+      "raw_y": 1.63,
+      "frames": 11391,
+      "lx_positive_share": 0.254
+     },
+     "Moe Tomoe": {
+      "lx": -18.63,
+      "ay": 3.23,
+      "raw_x": 18.63,
+      "raw_y": 3.23,
+      "frames": 11391,
+      "lx_positive_share": 0.057
+     },
+     "Emma Viklund": {
+      "lx": 12.94,
+      "ay": 4.4,
+      "raw_x": -12.94,
+      "raw_y": 4.4,
+      "frames": 11391,
+      "lx_positive_share": 0.952
+     },
+     "Mayu Otake": {
+      "lx": -0.31,
+      "ay": 6.81,
+      "raw_x": 0.31,
+      "raw_y": 6.81,
+      "frames": 11391,
+      "lx_positive_share": 0.509
+     }
+    },
+    "2": {
+     "Uruha Iwasaki": {
+      "lx": 0.16,
+      "ay": -45.29,
+      "raw_x": 0.16,
+      "raw_y": 45.29,
+      "frames": 11860,
+      "lx_positive_share": 0.517
+     },
+     "Namie Shimabukuro": {
+      "lx": -15.16,
+      "ay": -10.25,
+      "raw_x": -15.16,
+      "raw_y": 10.25,
+      "frames": 11860,
+      "lx_positive_share": 0.09
+     },
+     "Riko Tsutsui": {
+      "lx": -0.99,
+      "ay": -19.43,
+      "raw_x": -0.99,
+      "raw_y": 19.43,
+      "frames": 2615,
+      "lx_positive_share": 0.42
+     },
+     "Daria Sokołowska": {
+      "lx": 7.29,
+      "ay": -17.08,
+      "raw_x": 7.29,
+      "raw_y": 17.08,
+      "frames": 11860,
+      "lx_positive_share": 0.84
+     },
+     "Shuka Kitahara": {
+      "lx": 19.73,
+      "ay": -10.41,
+      "raw_x": 19.73,
+      "raw_y": 10.41,
+      "frames": 4736,
+      "lx_positive_share": 0.962
+     },
+     "Yuna Hazekawa": {
+      "lx": 5.85,
+      "ay": -1.97,
+      "raw_x": 5.85,
+      "raw_y": 1.97,
+      "frames": 11860,
+      "lx_positive_share": 0.733
+     },
+     "Yua Sasai": {
+      "lx": -4.25,
+      "ay": 1.33,
+      "raw_x": -4.25,
+      "raw_y": -1.33,
+      "frames": 11860,
+      "lx_positive_share": 0.31
+     },
+     "Emma Viklund": {
+      "lx": 12.07,
+      "ay": 2.9,
+      "raw_x": 12.07,
+      "raw_y": -2.9,
+      "frames": 7039,
+      "lx_positive_share": 0.877
+     },
+     "Mayu Otake": {
+      "lx": 0.48,
+      "ay": 6.73,
+      "raw_x": 0.48,
+      "raw_y": -6.73,
+      "frames": 11860,
+      "lx_positive_share": 0.537
+     },
+     "Nonoka Nagao": {
+      "lx": 14.88,
+      "ay": -9.17,
+      "raw_x": 14.88,
+      "raw_y": 9.17,
+      "frames": 7124,
+      "lx_positive_share": 0.887
+     },
+     "Aki Kiryu": {
+      "lx": -16.45,
+      "ay": 3.75,
+      "raw_x": -16.45,
+      "raw_y": -3.75,
+      "frames": 4821,
+      "lx_positive_share": 0.128
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "Uruha Iwasaki",
+       "lx": -0.5,
+       "ay": -40.5,
+       "raw_x": 0.5,
+       "raw_y": -40.48
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "Namie Shimabukuro",
+       "lx": -19.3,
+       "ay": -12.7,
+       "raw_x": 19.3,
+       "raw_y": -12.7
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "Riko Tsutsui",
+       "lx": -6.2,
+       "ay": -19.2,
+       "raw_x": 6.2,
+       "raw_y": -19.2
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "Daria Sokołowska",
+       "lx": 7.1,
+       "ay": -19.5,
+       "raw_x": -7.1,
+       "raw_y": -19.5
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "Shuka Kitahara",
+       "lx": 21.1,
+       "ay": -13.1,
+       "raw_x": -21.1,
+       "raw_y": -13.1
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "Yuna Hazekawa",
+       "lx": 6.8,
+       "ay": -7.4,
+       "raw_x": -6.75,
+       "raw_y": -7.38
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "Yua Sasai",
+       "lx": -7.2,
+       "ay": -7.0,
+       "raw_x": 7.18,
+       "raw_y": -6.96
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "Patrícia Barreiros",
+       "lx": 0.4,
+       "ay": -12.1,
+       "raw_x": -0.4,
+       "raw_y": -12.05
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "Moe Tomoe",
+       "lx": -23.1,
+       "ay": -1.0,
+       "raw_x": 23.1,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "Emma Viklund",
+       "lx": 20.6,
+       "ay": -1.0,
+       "raw_x": -20.6,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "",
+       "lx": -1.2,
+       "ay": -45.0,
+       "raw_x": -1.2,
+       "raw_y": 44.95
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "",
+       "lx": -18.7,
+       "ay": -17.2,
+       "raw_x": -18.72,
+       "raw_y": 17.23
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "",
+       "lx": -4.7,
+       "ay": -17.9,
+       "raw_x": -4.65,
+       "raw_y": 17.92
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "",
+       "lx": 6.3,
+       "ay": -18.6,
+       "raw_x": 6.35,
+       "raw_y": 18.63
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "",
+       "lx": 17.1,
+       "ay": -16.8,
+       "raw_x": 17.11,
+       "raw_y": 16.83
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "",
+       "lx": -5.5,
+       "ay": -12.2,
+       "raw_x": -5.54,
+       "raw_y": 12.18
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "",
+       "lx": 4.6,
+       "ay": -11.7,
+       "raw_x": 4.64,
+       "raw_y": 11.68
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "",
+       "lx": -17.2,
+       "ay": -5.2,
+       "raw_x": -17.16,
+       "raw_y": 5.15
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "",
+       "lx": 13.2,
+       "ay": -4.5,
+       "raw_x": 13.16,
+       "raw_y": 4.55
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "",
+       "lx": -16.1,
+       "ay": -2.0,
+       "raw_x": -16.06,
+       "raw_y": 2.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "",
+       "lx": 9.2,
+       "ay": -3.8,
+       "raw_x": 9.24,
+       "raw_y": 3.82
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "Uruha Iwasaki",
+       "lx": 0.0,
+       "ay": -43.8,
+       "raw_x": 0.0,
+       "raw_y": 43.75
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "Namie Shimabukuro",
+       "lx": -19.2,
+       "ay": -16.6,
+       "raw_x": -19.22,
+       "raw_y": 16.6
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "Riko Tsutsui",
+       "lx": -6.9,
+       "ay": -20.3,
+       "raw_x": -6.9,
+       "raw_y": 20.32
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "Daria Sokołowska",
+       "lx": 6.8,
+       "ay": -18.6,
+       "raw_x": 6.8,
+       "raw_y": 18.63
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "Shuka Kitahara",
+       "lx": 21.1,
+       "ay": -15.5,
+       "raw_x": 21.12,
+       "raw_y": 15.5
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "Yuna Hazekawa",
+       "lx": 6.6,
+       "ay": -7.5,
+       "raw_x": 6.57,
+       "raw_y": 7.54
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "Yua Sasai",
+       "lx": -6.6,
+       "ay": -7.5,
+       "raw_x": -6.57,
+       "raw_y": 7.54
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "Emma Viklund",
+       "lx": 7.6,
+       "ay": -5.4,
+       "raw_x": 7.59,
+       "raw_y": 5.37
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "Mayu Otake",
+       "lx": -10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": 1.0
+      },
+      {
+       "team": "away",
+       "slot": 33,
+       "name": "Momo Nakao",
+       "lx": -1.2,
+       "ay": -12.8,
+       "raw_x": -1.2,
+       "raw_y": 12.85
+      },
+      {
+       "team": "away",
+       "slot": 34,
+       "name": "Yurara Hamada",
+       "lx": -18.0,
+       "ay": -6.1,
+       "raw_x": -18.02,
+       "raw_y": 6.07
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "",
+       "lx": 0.4,
+       "ay": -39.6,
+       "raw_x": -0.4,
+       "raw_y": -39.58
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "",
+       "lx": -22.7,
+       "ay": -15.3,
+       "raw_x": 22.72,
+       "raw_y": -15.3
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "",
+       "lx": -7.8,
+       "ay": -20.5,
+       "raw_x": 7.77,
+       "raw_y": -20.5
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "",
+       "lx": 7.1,
+       "ay": -19.8,
+       "raw_x": -7.07,
+       "raw_y": -19.8
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "",
+       "lx": 20.5,
+       "ay": -14.5,
+       "raw_x": -20.52,
+       "raw_y": -14.5
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "",
+       "lx": -3.7,
+       "ay": -10.8,
+       "raw_x": 3.68,
+       "raw_y": -10.85
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "",
+       "lx": 3.7,
+       "ay": -14.1,
+       "raw_x": -3.68,
+       "raw_y": -14.05
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "",
+       "lx": -23.6,
+       "ay": -1.0,
+       "raw_x": 23.61,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "",
+       "lx": 24.9,
+       "ay": -1.0,
+       "raw_x": -24.91,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "",
+       "lx": 7.4,
+       "ay": -6.8,
+       "raw_x": -7.38,
+       "raw_y": -6.75
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": -0.26,
+      "ay": -44.85,
+      "frames": 23251
+     },
+     "1": {
+      "lx": -13.28,
+      "ay": -9.84,
+      "frames": 23251
+     },
+     "2": {
+      "lx": -5.7,
+      "ay": -13.76,
+      "frames": 23251
+     },
+     "3": {
+      "lx": 4.93,
+      "ay": -14.52,
+      "frames": 23251
+     },
+     "4": {
+      "lx": 15.76,
+      "ay": -7.93,
+      "frames": 15311
+     },
+     "5": {
+      "lx": -4.0,
+      "ay": -3.79,
+      "frames": 23251
+     },
+     "6": {
+      "lx": 6.48,
+      "ay": -3.78,
+      "frames": 21122
+     },
+     "7": {
+      "lx": -18.17,
+      "ay": 3.47,
+      "frames": 15311
+     },
+     "8": {
+      "lx": 15.03,
+      "ay": 3.44,
+      "frames": 23251
+     },
+     "9": {
+      "lx": -8.05,
+      "ay": 10.52,
+      "frames": 16340
+     },
+     "10": {
+      "lx": 4.62,
+      "ay": 11.31,
+      "frames": 15311
+     },
+     "12": {
+      "lx": 5.86,
+      "ay": 8.62,
+      "frames": 7940
+     },
+     "13": {
+      "lx": 15.97,
+      "ay": -13.82,
+      "frames": 7940
+     },
+     "14": {
+      "lx": 7.72,
+      "ay": -6.15,
+      "frames": 2129
+     },
+     "15": {
+      "lx": -16.5,
+      "ay": 0.63,
+      "frames": 7940
+     },
+     "17": {
+      "lx": -3.77,
+      "ay": 13.04,
+      "frames": 6911
+     }
+    },
+    "away": {
+     "0": {
+      "lx": -0.28,
+      "ay": -45.45,
+      "frames": 23251
+     },
+     "1": {
+      "lx": -16.5,
+      "ay": -10.38,
+      "frames": 23251
+     },
+     "2": {
+      "lx": -5.9,
+      "ay": -18.42,
+      "frames": 14006
+     },
+     "3": {
+      "lx": 6.51,
+      "ay": -17.44,
+      "frames": 23251
+     },
+     "4": {
+      "lx": 16.8,
+      "ay": -9.14,
+      "frames": 16127
+     },
+     "5": {
+      "lx": 5.24,
+      "ay": -2.3,
+      "frames": 23251
+     },
+     "6": {
+      "lx": -5.32,
+      "ay": 1.48,
+      "frames": 23251
+     },
+     "7": {
+      "lx": -1.34,
+      "ay": -8.63,
+      "frames": 11413
+     },
+     "8": {
+      "lx": -18.54,
+      "ay": 3.2,
+      "frames": 11413
+     },
+     "9": {
+      "lx": 12.6,
+      "ay": 3.82,
+      "frames": 18430
+     },
+     "10": {
+      "lx": 0.09,
+      "ay": 6.77,
+      "frames": 23251
+     },
+     "12": {
+      "lx": -16.45,
+      "ay": 3.75,
+      "frames": 4821
+     },
+     "13": {
+      "lx": -6.6,
+      "ay": -17.4,
+      "frames": 9245
+     },
+     "14": {
+      "lx": 14.88,
+      "ay": -9.17,
+      "frames": 7124
+     },
+     "15": {
+      "lx": 0.88,
+      "ay": -9.02,
+      "frames": 11838
+     },
+     "16": {
+      "lx": -4.7,
+      "ay": 3.97,
+      "frames": 11838
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "nojima": "home",
+   "score": "1-0",
+   "frames": 22963,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.25,
+    37.0
+   ],
+   "raw_player_y": [
+    -56.33,
+    54.5
+   ],
+   "raw_ball_x": [
+    -56.09,
+    55.6
+   ],
+   "raw_ball_y": [
+    -74.44,
+    73.92
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 45.72,
+       "mean_raw_x": -0.38,
+       "n": 11042
+      },
+      "away": {
+       "mean_raw_y": -38.89,
+       "mean_raw_x": 0.12,
+       "n": 11042
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 56,
+     "frames": 11042
+    },
+    "2": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -43.92,
+       "mean_raw_x": -0.66,
+       "n": 11921
+      },
+      "away": {
+       "mean_raw_y": 41.21,
+       "mean_raw_x": -0.72,
+       "n": 11921
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 59,
+     "frames": 11921
+    }
+   },
+   "shots": {
+    "n": 17,
+    "ay_positive_attacking_half": 17,
+    "ay_median": 42.1,
+    "abs_lx_median": 8.0
+   },
+   "corners": {
+    "n": 13,
+    "ay_positive_attacking_half": 13,
+    "ay_median": 53.3,
+    "abs_lx_median": 35.0
+   },
+   "goals": [
+    {
+     "team": "home",
+     "period": 2,
+     "minute": 51.9,
+     "ball_lx": -0.8,
+     "ball_ay": 55.2,
+     "halfL": 50.32500076293945
+    }
+   ],
+   "event_vs_frame_median_m": {
+    "as_is": 0.31,
+    "x_flipped": 31.41,
+    "y_flipped": 37.09,
+    "axes_swapped": 30.75,
+    "kicker_as_is": 0.54,
+    "kicker_x_flipped": 31.43
+   },
+   "event_n": 1128,
+   "named": {
+    "1": {
+     "Uruha Iwasaki": {
+      "lx": -0.38,
+      "ay": -45.72,
+      "raw_x": -0.38,
+      "raw_y": 45.72,
+      "frames": 11042,
+      "lx_positive_share": 0.489
+     },
+     "Namie Shimabukuro": {
+      "lx": -14.96,
+      "ay": -7.88,
+      "raw_x": -14.96,
+      "raw_y": 7.88,
+      "frames": 11042,
+      "lx_positive_share": 0.096
+     },
+     "Riko Tsutsui": {
+      "lx": 5.84,
+      "ay": -14.59,
+      "raw_x": 5.84,
+      "raw_y": 14.59,
+      "frames": 11042,
+      "lx_positive_share": 0.772
+     },
+     "Shuka Kitahara": {
+      "lx": 14.77,
+      "ay": -7.41,
+      "raw_x": 14.77,
+      "raw_y": 7.41,
+      "frames": 11042,
+      "lx_positive_share": 0.877
+     },
+     "Yuna Hazekawa": {
+      "lx": 7.32,
+      "ay": -1.47,
+      "raw_x": 7.32,
+      "raw_y": 1.47,
+      "frames": 11042,
+      "lx_positive_share": 0.779
+     },
+     "Yua Sasai": {
+      "lx": -5.08,
+      "ay": 3.3,
+      "raw_x": -5.08,
+      "raw_y": -3.3,
+      "frames": 11042,
+      "lx_positive_share": 0.275
+     },
+     "Moe Tomoe": {
+      "lx": -17.09,
+      "ay": 5.59,
+      "raw_x": -17.09,
+      "raw_y": -5.59,
+      "frames": 11042,
+      "lx_positive_share": 0.072
+     },
+     "Emma Viklund": {
+      "lx": 12.75,
+      "ay": 7.22,
+      "raw_x": 12.75,
+      "raw_y": -7.22,
+      "frames": 11042,
+      "lx_positive_share": 0.899
+     },
+     "Mayu Otake": {
+      "lx": 0.26,
+      "ay": 8.61,
+      "raw_x": 0.26,
+      "raw_y": -8.61,
+      "frames": 11042,
+      "lx_positive_share": 0.532
+     }
+    },
+    "2": {
+     "Uruha Iwasaki": {
+      "lx": 0.66,
+      "ay": -43.92,
+      "raw_x": -0.66,
+      "raw_y": -43.92,
+      "frames": 11921,
+      "lx_positive_share": 0.59
+     },
+     "Namie Shimabukuro": {
+      "lx": -15.1,
+      "ay": 0.13,
+      "raw_x": 15.1,
+      "raw_y": 0.13,
+      "frames": 8755,
+      "lx_positive_share": 0.103
+     },
+     "Riko Tsutsui": {
+      "lx": 6.4,
+      "ay": -7.2,
+      "raw_x": -6.4,
+      "raw_y": -7.2,
+      "frames": 11921,
+      "lx_positive_share": 0.782
+     },
+     "Shuka Kitahara": {
+      "lx": 14.81,
+      "ay": -1.84,
+      "raw_x": -14.81,
+      "raw_y": -1.84,
+      "frames": 8755,
+      "lx_positive_share": 0.862
+     },
+     "Yuna Hazekawa": {
+      "lx": 9.83,
+      "ay": 8.93,
+      "raw_x": -9.83,
+      "raw_y": 8.93,
+      "frames": 3904,
+      "lx_positive_share": 0.874
+     },
+     "Yua Sasai": {
+      "lx": -1.7,
+      "ay": 11.89,
+      "raw_x": 1.7,
+      "raw_y": 11.89,
+      "frames": 5228,
+      "lx_positive_share": 0.401
+     },
+     "Moe Tomoe": {
+      "lx": -15.62,
+      "ay": 12.58,
+      "raw_x": 15.62,
+      "raw_y": 12.58,
+      "frames": 5228,
+      "lx_positive_share": 0.053
+     },
+     "Emma Viklund": {
+      "lx": 16.9,
+      "ay": 14.78,
+      "raw_x": -16.9,
+      "raw_y": 14.78,
+      "frames": 11921,
+      "lx_positive_share": 0.958
+     },
+     "Mayu Otake": {
+      "lx": 1.56,
+      "ay": 16.89,
+      "raw_x": -1.56,
+      "raw_y": 16.89,
+      "frames": 11921,
+      "lx_positive_share": 0.627
+     },
+     "Aki Kiryu": {
+      "lx": -12.58,
+      "ay": -2.88,
+      "raw_x": 12.58,
+      "raw_y": -2.88,
+      "frames": 3166,
+      "lx_positive_share": 0.136
+     },
+     "Nonoka Nagao": {
+      "lx": 16.67,
+      "ay": -3.07,
+      "raw_x": -16.67,
+      "raw_y": -3.07,
+      "frames": 3166,
+      "lx_positive_share": 0.909
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": 0.4,
+       "ay": -43.8,
+       "raw_x": -0.4,
+       "raw_y": -43.77
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -11.2,
+       "ay": -18.4,
+       "raw_x": 11.24,
+       "raw_y": -18.45
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": 0.6,
+       "ay": -18.4,
+       "raw_x": -0.6,
+       "raw_y": -18.35
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 12.2,
+       "ay": -18.4,
+       "raw_x": -12.24,
+       "raw_y": -18.45
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": -17.2,
+       "ay": -11.2,
+       "raw_x": 17.25,
+       "raw_y": -11.23
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": 2.0,
+       "ay": -9.8,
+       "raw_x": -1.97,
+       "raw_y": -9.8
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 22.1,
+       "ay": -11.9,
+       "raw_x": -22.09,
+       "raw_y": -11.93
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -6.2,
+       "ay": -7.9,
+       "raw_x": 6.15,
+       "raw_y": -7.88
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": 6.2,
+       "ay": -7.9,
+       "raw_x": -6.15,
+       "raw_y": -7.88
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": -9.4,
+       "ay": -3.4,
+       "raw_x": 9.4,
+       "raw_y": -3.41
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": 9.3,
+       "ay": -3.7,
+       "raw_x": -9.3,
+       "raw_y": -3.68
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": 1.4,
+       "ay": -39.1,
+       "raw_x": 1.4,
+       "raw_y": 39.07
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -20.9,
+       "ay": -13.6,
+       "raw_x": -20.9,
+       "raw_y": 13.56
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Sakurako Ohashi",
+       "lx": -8.1,
+       "ay": -21.0,
+       "raw_x": -8.1,
+       "raw_y": 20.96
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 6.8,
+       "ay": -20.3,
+       "raw_x": 6.8,
+       "raw_y": 20.26
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 21.1,
+       "ay": -14.2,
+       "raw_x": 21.1,
+       "raw_y": 14.16
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 8.2,
+       "ay": -5.7,
+       "raw_x": 8.22,
+       "raw_y": 5.7
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -7.4,
+       "ay": -6.7,
+       "raw_x": -7.43,
+       "raw_y": 6.69
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": 1.3,
+       "ay": -11.2,
+       "raw_x": 1.3,
+       "raw_y": 11.24
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -25.6,
+       "ay": -1.0,
+       "raw_x": -25.55,
+       "raw_y": 1.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 20.6,
+       "ay": -1.0,
+       "raw_x": 20.6,
+       "raw_y": 1.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": -0.0,
+       "raw_x": -0.5,
+       "raw_y": 0.0
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": -0.2,
+       "ay": -40.7,
+       "raw_x": -0.2,
+       "raw_y": 40.67
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -12.8,
+       "ay": -19.1,
+       "raw_x": -12.79,
+       "raw_y": 19.06
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": 0.3,
+       "ay": -19.7,
+       "raw_x": 0.3,
+       "raw_y": 19.66
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 13.1,
+       "ay": -20.6,
+       "raw_x": 13.09,
+       "raw_y": 20.56
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": -25.2,
+       "ay": -6.4,
+       "raw_x": -25.18,
+       "raw_y": 6.44
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": -0.4,
+       "ay": -12.9,
+       "raw_x": -0.4,
+       "raw_y": 12.94
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 25.1,
+       "ay": -6.7,
+       "raw_x": 25.08,
+       "raw_y": 6.74
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -16.7,
+       "ay": -3.0,
+       "raw_x": -16.66,
+       "raw_y": 3.02
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": 7.2,
+       "ay": -6.9,
+       "raw_x": 7.21,
+       "raw_y": 6.93
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": -0.5,
+       "ay": -0.0,
+       "raw_x": -0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": 7.4,
+       "ay": -8.7,
+       "raw_x": 7.41,
+       "raw_y": 8.71
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": 0.1,
+       "ay": -44.1,
+       "raw_x": -0.1,
+       "raw_y": -44.07
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -19.2,
+       "ay": -16.6,
+       "raw_x": 19.24,
+       "raw_y": -16.64
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Sakurako Ohashi",
+       "lx": -6.8,
+       "ay": -19.8,
+       "raw_x": 6.76,
+       "raw_y": -19.75
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 4.9,
+       "ay": -20.6,
+       "raw_x": -4.86,
+       "raw_y": -20.65
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 19.0,
+       "ay": -17.2,
+       "raw_x": -19.04,
+       "raw_y": -17.24
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 6.2,
+       "ay": -7.9,
+       "raw_x": -6.18,
+       "raw_y": -7.86
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -6.2,
+       "ay": -7.9,
+       "raw_x": 6.18,
+       "raw_y": -7.86
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": 0.2,
+       "ay": -11.3,
+       "raw_x": -0.2,
+       "raw_y": -11.35
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -17.9,
+       "ay": -5.0,
+       "raw_x": 17.86,
+       "raw_y": -5.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 17.1,
+       "ay": -5.2,
+       "raw_x": -17.14,
+       "raw_y": -5.2
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -0.0,
+       "ay": -10.0,
+       "raw_x": 0.0,
+       "raw_y": -10.0
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": 0.16,
+      "ay": -44.78,
+      "frames": 22963
+     },
+     "1": {
+      "lx": -15.02,
+      "ay": -4.34,
+      "frames": 19797
+     },
+     "2": {
+      "lx": -5.83,
+      "ay": -12.17,
+      "frames": 22963
+     },
+     "3": {
+      "lx": 6.13,
+      "ay": -10.75,
+      "frames": 22963
+     },
+     "4": {
+      "lx": 14.79,
+      "ay": -4.95,
+      "frames": 19797
+     },
+     "5": {
+      "lx": 7.97,
+      "ay": 1.25,
+      "frames": 14946
+     },
+     "6": {
+      "lx": -3.99,
+      "ay": 6.06,
+      "frames": 16270
+     },
+     "7": {
+      "lx": -0.18,
+      "ay": -0.77,
+      "frames": 22963
+     },
+     "8": {
+      "lx": -16.62,
+      "ay": 7.83,
+      "frames": 16270
+     },
+     "9": {
+      "lx": 14.91,
+      "ay": 11.15,
+      "frames": 22963
+     },
+     "10": {
+      "lx": 0.93,
+      "ay": 12.91,
+      "frames": 22963
+     },
+     "12": {
+      "lx": -12.58,
+      "ay": -2.88,
+      "frames": 3166
+     },
+     "14": {
+      "lx": 16.67,
+      "ay": -3.07,
+      "frames": 3166
+     },
+     "15": {
+      "lx": -1.51,
+      "ay": 5.59,
+      "frames": 6693
+     },
+     "16": {
+      "lx": -15.5,
+      "ay": 14.15,
+      "frames": 6693
+     },
+     "17": {
+      "lx": 9.1,
+      "ay": 11.5,
+      "frames": 8017
+     }
+    },
+    "away": {
+     "0": {
+      "lx": -0.43,
+      "ay": -40.09,
+      "frames": 22963
+     },
+     "1": {
+      "lx": -9.97,
+      "ay": -18.83,
+      "frames": 22963
+     },
+     "2": {
+      "lx": -0.75,
+      "ay": -19.89,
+      "frames": 22963
+     },
+     "3": {
+      "lx": 9.47,
+      "ay": -19.3,
+      "frames": 22963
+     },
+     "4": {
+      "lx": -17.99,
+      "ay": -8.54,
+      "frames": 22963
+     },
+     "5": {
+      "lx": -2.6,
+      "ay": -10.35,
+      "frames": 22963
+     },
+     "6": {
+      "lx": 17.75,
+      "ay": -7.41,
+      "frames": 22963
+     },
+     "7": {
+      "lx": -8.24,
+      "ay": -1.26,
+      "frames": 14921
+     },
+     "8": {
+      "lx": 5.97,
+      "ay": -3.37,
+      "frames": 12836
+     },
+     "9": {
+      "lx": -6.44,
+      "ay": 6.6,
+      "frames": 14921
+     },
+     "10": {
+      "lx": 5.14,
+      "ay": 2.23,
+      "frames": 20851
+     },
+     "13": {
+      "lx": 3.62,
+      "ay": -11.0,
+      "frames": 10127
+     },
+     "14": {
+      "lx": -8.55,
+      "ay": 3.33,
+      "frames": 8042
+     },
+     "15": {
+      "lx": -1.11,
+      "ay": -15.12,
+      "frames": 8042
+     },
+     "17": {
+      "lx": 6.38,
+      "ay": 8.83,
+      "frames": 2112
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-10-13",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "nojima": "home",
+   "score": "1-1",
+   "frames": 23373,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.61,
+    36.57
+   ],
+   "raw_player_y": [
+    -54.5,
+    53.28
+   ],
+   "raw_ball_x": [
+    -55.77,
+    57.52
+   ],
+   "raw_ball_y": [
+    -74.77,
+    73.98
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 45.79,
+       "mean_raw_x": -1.03,
+       "n": 11522
+      },
+      "away": {
+       "mean_raw_y": -46.24,
+       "mean_raw_x": -0.37,
+       "n": 11522
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 58,
+     "frames": 11522
+    },
+    "2": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -44.42,
+       "mean_raw_x": -0.29,
+       "n": 11851
+      },
+      "away": {
+       "mean_raw_y": 45.49,
+       "mean_raw_x": -0.15,
+       "n": 11851
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 59,
+     "frames": 11851
+    }
+   },
+   "shots": {
+    "n": 18,
+    "ay_positive_attacking_half": 18,
+    "ay_median": 39.2,
+    "abs_lx_median": 7.2
+   },
+   "corners": {
+    "n": 8,
+    "ay_positive_attacking_half": 8,
+    "ay_median": 53.3,
+    "abs_lx_median": 35.0
+   },
+   "goals": [
+    {
+     "team": "home",
+     "period": 1,
+     "minute": 38.6,
+     "ball_lx": -1.4,
+     "ball_ay": 55.2,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "away",
+     "period": 2,
+     "minute": 83.7,
+     "ball_lx": -3.1,
+     "ball_ay": 53.3,
+     "halfL": 50.32500076293945
+    }
+   ],
+   "event_vs_frame_median_m": {
+    "as_is": 0.24,
+    "x_flipped": 33.69,
+    "y_flipped": 39.51,
+    "axes_swapped": 35.65,
+    "kicker_as_is": 0.47,
+    "kicker_x_flipped": 33.36
+   },
+   "event_n": 1276,
+   "named": {
+    "1": {
+     "Uruha Iwasaki": {
+      "lx": -1.03,
+      "ay": -45.79,
+      "raw_x": -1.03,
+      "raw_y": 45.79,
+      "frames": 11522,
+      "lx_positive_share": 0.361
+     },
+     "Namie Shimabukuro": {
+      "lx": -19.58,
+      "ay": -4.85,
+      "raw_x": -19.58,
+      "raw_y": 4.85,
+      "frames": 11522,
+      "lx_positive_share": 0.08
+     },
+     "Daria Sokołowska": {
+      "lx": -7.09,
+      "ay": -11.43,
+      "raw_x": -7.09,
+      "raw_y": 11.43,
+      "frames": 11522,
+      "lx_positive_share": 0.198
+     },
+     "Riko Tsutsui": {
+      "lx": 6.03,
+      "ay": -11.87,
+      "raw_x": 6.03,
+      "raw_y": 11.87,
+      "frames": 11522,
+      "lx_positive_share": 0.783
+     },
+     "Shuka Kitahara": {
+      "lx": 17.32,
+      "ay": -3.7,
+      "raw_x": 17.32,
+      "raw_y": 3.7,
+      "frames": 11522,
+      "lx_positive_share": 0.931
+     },
+     "Yuna Hazekawa": {
+      "lx": 4.75,
+      "ay": 4.4,
+      "raw_x": 4.75,
+      "raw_y": -4.4,
+      "frames": 11522,
+      "lx_positive_share": 0.625
+     },
+     "Yua Sasai": {
+      "lx": -7.23,
+      "ay": 6.34,
+      "raw_x": -7.23,
+      "raw_y": -6.34,
+      "frames": 11522,
+      "lx_positive_share": 0.225
+     },
+     "Moe Tomoe": {
+      "lx": -18.12,
+      "ay": 8.62,
+      "raw_x": -18.12,
+      "raw_y": -8.62,
+      "frames": 11522,
+      "lx_positive_share": 0.041
+     },
+     "Emma Viklund": {
+      "lx": 20.52,
+      "ay": 25.38,
+      "raw_x": 20.52,
+      "raw_y": -25.38,
+      "frames": 609,
+      "lx_positive_share": 1.0
+     },
+     "Mayu Otake": {
+      "lx": -0.62,
+      "ay": 13.95,
+      "raw_x": -0.62,
+      "raw_y": -13.95,
+      "frames": 11522,
+      "lx_positive_share": 0.412
+     }
+    },
+    "2": {
+     "Uruha Iwasaki": {
+      "lx": 0.29,
+      "ay": -44.42,
+      "raw_x": -0.29,
+      "raw_y": -44.42,
+      "frames": 11851,
+      "lx_positive_share": 0.505
+     },
+     "Namie Shimabukuro": {
+      "lx": -13.41,
+      "ay": -5.21,
+      "raw_x": 13.41,
+      "raw_y": -5.21,
+      "frames": 11851,
+      "lx_positive_share": 0.132
+     },
+     "Daria Sokołowska": {
+      "lx": -7.06,
+      "ay": -9.9,
+      "raw_x": 7.06,
+      "raw_y": -9.9,
+      "frames": 11851,
+      "lx_positive_share": 0.213
+     },
+     "Riko Tsutsui": {
+      "lx": 5.06,
+      "ay": -11.09,
+      "raw_x": -5.06,
+      "raw_y": -11.09,
+      "frames": 11851,
+      "lx_positive_share": 0.739
+     },
+     "Shuka Kitahara": {
+      "lx": 14.77,
+      "ay": -5.75,
+      "raw_x": -14.77,
+      "raw_y": -5.75,
+      "frames": 8215,
+      "lx_positive_share": 0.904
+     },
+     "Yuna Hazekawa": {
+      "lx": 9.02,
+      "ay": 11.25,
+      "raw_x": -9.02,
+      "raw_y": 11.25,
+      "frames": 4526,
+      "lx_positive_share": 0.889
+     },
+     "Yua Sasai": {
+      "lx": -3.78,
+      "ay": 7.01,
+      "raw_x": 3.78,
+      "raw_y": 7.01,
+      "frames": 11851,
+      "lx_positive_share": 0.352
+     },
+     "Moe Tomoe": {
+      "lx": -6.07,
+      "ay": 11.15,
+      "raw_x": 6.07,
+      "raw_y": 11.15,
+      "frames": 11851,
+      "lx_positive_share": 0.295
+     },
+     "Mayu Otake": {
+      "lx": 5.18,
+      "ay": 15.24,
+      "raw_x": -5.18,
+      "raw_y": 15.24,
+      "frames": 4526,
+      "lx_positive_share": 0.702
+     },
+     "Aki Kiryu": {
+      "lx": -17.12,
+      "ay": 5.81,
+      "raw_x": 17.12,
+      "raw_y": 5.81,
+      "frames": 7325,
+      "lx_positive_share": 0.081
+     },
+     "Nonoka Nagao": {
+      "lx": 15.18,
+      "ay": -11.63,
+      "raw_x": -15.18,
+      "raw_y": -11.63,
+      "frames": 3636,
+      "lx_positive_share": 0.897
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": 0.2,
+       "ay": -44.0,
+       "raw_x": -0.2,
+       "raw_y": -43.97
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -19.4,
+       "ay": -17.0,
+       "raw_x": 19.42,
+       "raw_y": -16.98
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": -5.7,
+       "ay": -18.6,
+       "raw_x": 5.71,
+       "raw_y": -18.55
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 6.9,
+       "ay": -18.1,
+       "raw_x": -6.91,
+       "raw_y": -18.15
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": 19.7,
+       "ay": -18.0,
+       "raw_x": -19.73,
+       "raw_y": -17.98
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": -4.7,
+       "ay": -11.0,
+       "raw_x": 4.66,
+       "raw_y": -10.97
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 5.4,
+       "ay": -11.1,
+       "raw_x": -5.36,
+       "raw_y": -11.07
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -19.4,
+       "ay": -5.2,
+       "raw_x": 19.4,
+       "raw_y": -5.18
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": -0.0,
+       "ay": -10.0,
+       "raw_x": 0.0,
+       "raw_y": -10.0
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": 13.9,
+       "ay": -4.3,
+       "raw_x": -13.92,
+       "raw_y": -4.28
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": 10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": -1.0,
+       "ay": -41.5,
+       "raw_x": -1.0,
+       "raw_y": 41.47
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -21.2,
+       "ay": -13.9,
+       "raw_x": -21.2,
+       "raw_y": 13.86
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -7.4,
+       "ay": -20.3,
+       "raw_x": -7.4,
+       "raw_y": 20.26
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 6.6,
+       "ay": -20.5,
+       "raw_x": 6.6,
+       "raw_y": 20.46
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 22.9,
+       "ay": -12.4,
+       "raw_x": 22.9,
+       "raw_y": 12.36
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 6.9,
+       "ay": -7.2,
+       "raw_x": 6.89,
+       "raw_y": 7.25
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -7.4,
+       "ay": -6.8,
+       "raw_x": -7.4,
+       "raw_y": 6.75
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": -0.3,
+       "ay": -12.8,
+       "raw_x": -0.3,
+       "raw_y": 12.84
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -25.1,
+       "ay": -1.0,
+       "raw_x": -25.05,
+       "raw_y": 1.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 21.0,
+       "ay": -1.0,
+       "raw_x": 21.0,
+       "raw_y": 1.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": -0.0,
+       "raw_x": -0.5,
+       "raw_y": 0.0
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "",
+       "lx": 0.3,
+       "ay": -40.2,
+       "raw_x": 0.3,
+       "raw_y": 40.17
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "",
+       "lx": -22.4,
+       "ay": -14.3,
+       "raw_x": -22.45,
+       "raw_y": 14.26
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "",
+       "lx": -8.1,
+       "ay": -20.7,
+       "raw_x": -8.08,
+       "raw_y": 20.66
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "",
+       "lx": 9.2,
+       "ay": -18.2,
+       "raw_x": 9.18,
+       "raw_y": 18.16
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "",
+       "lx": 24.1,
+       "ay": -14.6,
+       "raw_x": 24.05,
+       "raw_y": 14.56
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "",
+       "lx": -0.3,
+       "ay": -12.8,
+       "raw_x": -0.3,
+       "raw_y": 12.84
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "",
+       "lx": 9.8,
+       "ay": -5.2,
+       "raw_x": 9.78,
+       "raw_y": 5.16
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "",
+       "lx": -25.7,
+       "ay": -1.0,
+       "raw_x": -25.68,
+       "raw_y": 1.0
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "",
+       "lx": -9.1,
+       "ay": -6.2,
+       "raw_x": -9.13,
+       "raw_y": 6.18
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "",
+       "lx": 24.8,
+       "ay": -1.0,
+       "raw_x": 24.78,
+       "raw_y": 1.0
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "",
+       "lx": -0.5,
+       "ay": -0.0,
+       "raw_x": -0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": 0.9,
+       "ay": -43.3,
+       "raw_x": -0.9,
+       "raw_y": -43.27
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -19.7,
+       "ay": -16.3,
+       "raw_x": 19.69,
+       "raw_y": -16.31
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -5.7,
+       "ay": -18.9,
+       "raw_x": 5.66,
+       "raw_y": -18.95
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 7.4,
+       "ay": -18.4,
+       "raw_x": -7.36,
+       "raw_y": -18.45
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 20.4,
+       "ay": -17.2,
+       "raw_x": -20.39,
+       "raw_y": -17.21
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 5.2,
+       "ay": -8.6,
+       "raw_x": -5.15,
+       "raw_y": -8.57
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -5.2,
+       "ay": -8.6,
+       "raw_x": 5.15,
+       "raw_y": -8.57
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": -0.1,
+       "ay": -11.8,
+       "raw_x": 0.1,
+       "raw_y": -11.83
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -14.1,
+       "ay": -4.8,
+       "raw_x": 14.08,
+       "raw_y": -4.82
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -0.0,
+       "ay": -10.0,
+       "raw_x": 0.0,
+       "raw_y": -10.0
+      },
+      {
+       "team": "home",
+       "slot": 16,
+       "name": "Yurara Hamada",
+       "lx": 14.7,
+       "ay": -4.1,
+       "raw_x": -14.71,
+       "raw_y": -4.12
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": -0.37,
+      "ay": -45.09,
+      "frames": 23373
+     },
+     "1": {
+      "lx": -16.45,
+      "ay": -5.03,
+      "frames": 23373
+     },
+     "2": {
+      "lx": -7.08,
+      "ay": -10.66,
+      "frames": 23373
+     },
+     "3": {
+      "lx": 5.54,
+      "ay": -11.47,
+      "frames": 23373
+     },
+     "4": {
+      "lx": 16.26,
+      "ay": -4.55,
+      "frames": 19737
+     },
+     "5": {
+      "lx": 5.96,
+      "ay": 6.33,
+      "frames": 16048
+     },
+     "6": {
+      "lx": -5.48,
+      "ay": 6.68,
+      "frames": 23373
+     },
+     "7": {
+      "lx": 0.25,
+      "ay": -4.72,
+      "frames": 19737
+     },
+     "8": {
+      "lx": -12.01,
+      "ay": 9.9,
+      "frames": 23373
+     },
+     "9": {
+      "lx": 20.52,
+      "ay": 25.38,
+      "frames": 609
+     },
+     "10": {
+      "lx": 1.01,
+      "ay": 14.32,
+      "frames": 16048
+     },
+     "12": {
+      "lx": -17.12,
+      "ay": 5.81,
+      "frames": 7325
+     },
+     "14": {
+      "lx": 15.18,
+      "ay": -11.63,
+      "frames": 3636
+     },
+     "15": {
+      "lx": 0.18,
+      "ay": -10.83,
+      "frames": 3636
+     },
+     "16": {
+      "lx": 14.34,
+      "ay": 10.09,
+      "frames": 22764
+     },
+     "17": {
+      "lx": 6.27,
+      "ay": 4.16,
+      "frames": 7325
+     }
+    },
+    "away": {
+     "0": {
+      "lx": 0.1,
+      "ay": -45.86,
+      "frames": 23373
+     },
+     "1": {
+      "lx": -17.18,
+      "ay": -16.17,
+      "frames": 16023
+     },
+     "2": {
+      "lx": -4.71,
+      "ay": -19.78,
+      "frames": 23373
+     },
+     "3": {
+      "lx": 5.89,
+      "ay": -20.46,
+      "frames": 23373
+     },
+     "4": {
+      "lx": 14.16,
+      "ay": -12.29,
+      "frames": 23373
+     },
+     "5": {
+      "lx": -4.82,
+      "ay": -10.36,
+      "frames": 23373
+     },
+     "6": {
+      "lx": 3.05,
+      "ay": -10.24,
+      "frames": 23373
+     },
+     "7": {
+      "lx": -18.27,
+      "ay": -1.64,
+      "frames": 22155
+     },
+     "8": {
+      "lx": 1.44,
+      "ay": -0.27,
+      "frames": 23373
+     },
+     "9": {
+      "lx": 18.85,
+      "ay": -2.07,
+      "frames": 14385
+     },
+     "10": {
+      "lx": 0.46,
+      "ay": 4.96,
+      "frames": 22155
+     },
+     "12": {
+      "lx": -15.94,
+      "ay": -12.76,
+      "frames": 7350
+     },
+     "13": {
+      "lx": 16.09,
+      "ay": 1.07,
+      "frames": 8988
+     },
+     "16": {
+      "lx": 5.47,
+      "ay": -11.93,
+      "frames": 1218
+     },
+     "17": {
+      "lx": -15.61,
+      "ay": 15.42,
+      "frames": 1218
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-10-20",
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "nojima": "away",
+   "score": "1-3",
+   "frames": 23145,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.25,
+    35.5
+   ],
+   "raw_player_y": [
+    -54.5,
+    53.81
+   ],
+   "raw_ball_x": [
+    -55.15,
+    38.39
+   ],
+   "raw_ball_y": [
+    -69.03,
+    57.38
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -36.07,
+       "mean_raw_x": -0.16,
+       "n": 11282
+      },
+      "away": {
+       "mean_raw_y": 46.33,
+       "mean_raw_x": -0.76,
+       "n": 11282
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 57,
+     "frames": 11282
+    },
+    "2": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 39.85,
+       "mean_raw_x": 0.4,
+       "n": 11863
+      },
+      "away": {
+       "mean_raw_y": -44.37,
+       "mean_raw_x": 0.77,
+       "n": 11863
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 59,
+     "frames": 11863
+    }
+   },
+   "shots": {
+    "n": 25,
+    "ay_positive_attacking_half": 25,
+    "ay_median": 42.3,
+    "abs_lx_median": 7.7
+   },
+   "corners": {
+    "n": 8,
+    "ay_positive_attacking_half": 8,
+    "ay_median": 52.0,
+    "abs_lx_median": 33.9
+   },
+   "goals": [
+    {
+     "team": "home",
+     "period": 1,
+     "minute": 10.0,
+     "ball_lx": 4.0,
+     "ball_ay": 53.3,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "home",
+     "period": 1,
+     "minute": 31.9,
+     "ball_lx": 2.8,
+     "ball_ay": 54.2,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "away",
+     "period": 1,
+     "minute": 39.8,
+     "ball_lx": 2.5,
+     "ball_ay": 54.8,
+     "halfL": 50.32500076293945
+    },
+    {
+     "team": "home",
+     "period": 2,
+     "minute": 60.5,
+     "ball_lx": 2.4,
+     "ball_ay": 54.0,
+     "halfL": 50.32500076293945
+    }
+   ],
+   "event_vs_frame_median_m": {
+    "as_is": 0.25,
+    "x_flipped": 32.78,
+    "y_flipped": 36.76,
+    "axes_swapped": 33.88,
+    "kicker_as_is": 0.46,
+    "kicker_x_flipped": 32.75
+   },
+   "event_n": 1278,
+   "named": {
+    "1": {
+     "Uruha Iwasaki": {
+      "lx": -0.76,
+      "ay": -46.33,
+      "raw_x": -0.76,
+      "raw_y": 46.33,
+      "frames": 11282,
+      "lx_positive_share": 0.432
+     },
+     "Namie Shimabukuro": {
+      "lx": -16.09,
+      "ay": -16.61,
+      "raw_x": -16.09,
+      "raw_y": 16.61,
+      "frames": 11282,
+      "lx_positive_share": 0.108
+     },
+     "Daria Sokołowska": {
+      "lx": -6.66,
+      "ay": -23.43,
+      "raw_x": -6.66,
+      "raw_y": 23.43,
+      "frames": 11282,
+      "lx_positive_share": 0.195
+     },
+     "Riko Tsutsui": {
+      "lx": 4.88,
+      "ay": -23.1,
+      "raw_x": 4.88,
+      "raw_y": 23.1,
+      "frames": 11282,
+      "lx_positive_share": 0.74
+     },
+     "Shuka Kitahara": {
+      "lx": 14.6,
+      "ay": -15.12,
+      "raw_x": 14.6,
+      "raw_y": 15.12,
+      "frames": 11282,
+      "lx_positive_share": 0.888
+     },
+     "Yua Sasai": {
+      "lx": -5.63,
+      "ay": -6.17,
+      "raw_x": -5.63,
+      "raw_y": 6.17,
+      "frames": 11282,
+      "lx_positive_share": 0.266
+     },
+     "Yuna Hazekawa": {
+      "lx": -0.8,
+      "ay": -12.32,
+      "raw_x": -0.8,
+      "raw_y": 12.32,
+      "frames": 11282,
+      "lx_positive_share": 0.443
+     },
+     "Moe Tomoe": {
+      "lx": -16.18,
+      "ay": -3.41,
+      "raw_x": -16.18,
+      "raw_y": 3.41,
+      "frames": 11282,
+      "lx_positive_share": 0.061
+     },
+     "Emma Viklund": {
+      "lx": 12.02,
+      "ay": -2.07,
+      "raw_x": 12.02,
+      "raw_y": 2.07,
+      "frames": 11282,
+      "lx_positive_share": 0.922
+     },
+     "Mayu Otake": {
+      "lx": -0.18,
+      "ay": -0.06,
+      "raw_x": -0.18,
+      "raw_y": 0.06,
+      "frames": 11282,
+      "lx_positive_share": 0.454
+     }
+    },
+    "2": {
+     "Uruha Iwasaki": {
+      "lx": -0.77,
+      "ay": -44.37,
+      "raw_x": 0.77,
+      "raw_y": -44.37,
+      "frames": 11863,
+      "lx_positive_share": 0.454
+     },
+     "Namie Shimabukuro": {
+      "lx": -14.32,
+      "ay": -4.17,
+      "raw_x": 14.32,
+      "raw_y": -4.17,
+      "frames": 3813,
+      "lx_positive_share": 0.103
+     },
+     "Daria Sokołowska": {
+      "lx": -6.79,
+      "ay": -14.13,
+      "raw_x": 6.79,
+      "raw_y": -14.13,
+      "frames": 11863,
+      "lx_positive_share": 0.195
+     },
+     "Riko Tsutsui": {
+      "lx": 5.62,
+      "ay": -13.81,
+      "raw_x": -5.62,
+      "raw_y": -13.81,
+      "frames": 11863,
+      "lx_positive_share": 0.764
+     },
+     "Shuka Kitahara": {
+      "lx": 13.19,
+      "ay": -1.97,
+      "raw_x": -13.19,
+      "raw_y": -1.97,
+      "frames": 5657,
+      "lx_positive_share": 0.844
+     },
+     "Yua Sasai": {
+      "lx": -6.07,
+      "ay": 5.46,
+      "raw_x": 6.07,
+      "raw_y": 5.46,
+      "frames": 11863,
+      "lx_positive_share": 0.273
+     },
+     "Yuna Hazekawa": {
+      "lx": 0.11,
+      "ay": -1.92,
+      "raw_x": -0.11,
+      "raw_y": -1.92,
+      "frames": 5657,
+      "lx_positive_share": 0.484
+     },
+     "Moe Tomoe": {
+      "lx": -16.62,
+      "ay": 5.97,
+      "raw_x": 16.62,
+      "raw_y": 5.97,
+      "frames": 11863,
+      "lx_positive_share": 0.08
+     },
+     "Emma Viklund": {
+      "lx": 11.38,
+      "ay": 8.99,
+      "raw_x": -11.38,
+      "raw_y": 8.99,
+      "frames": 3813,
+      "lx_positive_share": 0.893
+     },
+     "Mayu Otake": {
+      "lx": -0.48,
+      "ay": 11.33,
+      "raw_x": 0.48,
+      "raw_y": 11.33,
+      "frames": 11863,
+      "lx_positive_share": 0.464
+     },
+     "Aki Kiryu": {
+      "lx": -18.89,
+      "ay": -7.3,
+      "raw_x": 18.89,
+      "raw_y": -7.3,
+      "frames": 8050,
+      "lx_positive_share": 0.026
+     },
+     "Nonoka Nagao": {
+      "lx": 17.79,
+      "ay": -6.6,
+      "raw_x": -17.79,
+      "raw_y": -6.6,
+      "frames": 6206,
+      "lx_positive_share": 0.973
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "Uruha Iwasaki",
+       "lx": -0.7,
+       "ay": -44.5,
+       "raw_x": -0.7,
+       "raw_y": 44.45
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "Namie Shimabukuro",
+       "lx": -19.7,
+       "ay": -16.3,
+       "raw_x": -19.74,
+       "raw_y": 16.3
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "Daria Sokołowska",
+       "lx": -5.2,
+       "ay": -18.6,
+       "raw_x": -5.2,
+       "raw_y": 18.63
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "Riko Tsutsui",
+       "lx": 5.7,
+       "ay": -19.7,
+       "raw_x": 5.7,
+       "raw_y": 19.72
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "Shuka Kitahara",
+       "lx": 20.0,
+       "ay": -17.4,
+       "raw_x": 20.04,
+       "raw_y": 17.4
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "Patrícia Barreiros",
+       "lx": 6.0,
+       "ay": -8.0,
+       "raw_x": 5.97,
+       "raw_y": 8.02
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "Yua Sasai",
+       "lx": -6.0,
+       "ay": -8.0,
+       "raw_x": -5.97,
+       "raw_y": 8.02
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "Yuna Hazekawa",
+       "lx": 0.6,
+       "ay": -11.1,
+       "raw_x": 0.6,
+       "raw_y": 11.05
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "Moe Tomoe",
+       "lx": -14.1,
+       "ay": -5.5,
+       "raw_x": -14.11,
+       "raw_y": 5.47
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "Emma Viklund",
+       "lx": 13.3,
+       "ay": -5.0,
+       "raw_x": 13.3,
+       "raw_y": 4.97
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "Mayu Otake",
+       "lx": -10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": 1.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "",
+       "lx": 0.9,
+       "ay": -39.1,
+       "raw_x": -0.9,
+       "raw_y": -39.08
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "",
+       "lx": -21.3,
+       "ay": -13.9,
+       "raw_x": 21.32,
+       "raw_y": -13.9
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "",
+       "lx": -7.1,
+       "ay": -19.8,
+       "raw_x": 7.07,
+       "raw_y": -19.8
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "",
+       "lx": 6.2,
+       "ay": -20.7,
+       "raw_x": -6.17,
+       "raw_y": -20.7
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "",
+       "lx": 20.8,
+       "ay": -14.2,
+       "raw_x": -20.82,
+       "raw_y": -14.2
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "",
+       "lx": -4.9,
+       "ay": -12.1,
+       "raw_x": 4.88,
+       "raw_y": -12.05
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "",
+       "lx": 5.0,
+       "ay": -12.8,
+       "raw_x": -4.98,
+       "raw_y": -12.75
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "",
+       "lx": -23.4,
+       "ay": -1.0,
+       "raw_x": 23.41,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "",
+       "lx": 24.9,
+       "ay": -1.0,
+       "raw_x": -24.91,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "",
+       "lx": 8.4,
+       "ay": -5.4,
+       "raw_x": -8.44,
+       "raw_y": -5.37
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "Uruha Iwasaki",
+       "lx": 0.4,
+       "ay": -39.6,
+       "raw_x": -0.4,
+       "raw_y": -39.58
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "Namie Shimabukuro",
+       "lx": -20.2,
+       "ay": -13.6,
+       "raw_x": 20.2,
+       "raw_y": -13.6
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "Daria Sokołowska",
+       "lx": -6.1,
+       "ay": -19.1,
+       "raw_x": 6.1,
+       "raw_y": -19.1
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "Riko Tsutsui",
+       "lx": 6.7,
+       "ay": -19.9,
+       "raw_x": -6.7,
+       "raw_y": -19.9
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "Shuka Kitahara",
+       "lx": 20.7,
+       "ay": -13.5,
+       "raw_x": -20.7,
+       "raw_y": -13.5
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "Patrícia Barreiros",
+       "lx": 7.2,
+       "ay": -7.0,
+       "raw_x": -7.18,
+       "raw_y": -6.96
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "Yua Sasai",
+       "lx": -13.2,
+       "ay": -4.9,
+       "raw_x": 13.24,
+       "raw_y": -4.88
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "Yuna Hazekawa",
+       "lx": -0.1,
+       "ay": -12.6,
+       "raw_x": 0.1,
+       "raw_y": -12.55
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "Moe Tomoe",
+       "lx": -23.1,
+       "ay": -1.0,
+       "raw_x": 23.1,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "Emma Viklund",
+       "lx": 21.2,
+       "ay": -1.0,
+       "raw_x": -21.2,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "",
+       "lx": -1.4,
+       "ay": -45.1,
+       "raw_x": -1.4,
+       "raw_y": 45.15
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "",
+       "lx": -19.5,
+       "ay": -17.4,
+       "raw_x": -19.52,
+       "raw_y": 17.37
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "",
+       "lx": -5.9,
+       "ay": -18.7,
+       "raw_x": -5.9,
+       "raw_y": 18.73
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "",
+       "lx": 5.8,
+       "ay": -19.0,
+       "raw_x": 5.8,
+       "raw_y": 19.03
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "",
+       "lx": 17.6,
+       "ay": -16.3,
+       "raw_x": 17.57,
+       "raw_y": 16.27
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "",
+       "lx": -5.0,
+       "ay": -11.3,
+       "raw_x": -4.99,
+       "raw_y": 11.3
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "",
+       "lx": 5.0,
+       "ay": -11.3,
+       "raw_x": 4.99,
+       "raw_y": 11.3
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "",
+       "lx": -17.4,
+       "ay": -5.1,
+       "raw_x": -17.39,
+       "raw_y": 5.13
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "",
+       "lx": 12.2,
+       "ay": -5.9,
+       "raw_x": 12.22,
+       "raw_y": 5.93
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "",
+       "lx": 0.0,
+       "ay": -10.0,
+       "raw_x": 0.0,
+       "raw_y": 10.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "",
+       "lx": -10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": 1.0
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": 0.28,
+      "ay": -38.01,
+      "frames": 23145
+     },
+     "1": {
+      "lx": -14.83,
+      "ay": -7.59,
+      "frames": 23145
+     },
+     "2": {
+      "lx": -4.03,
+      "ay": -13.29,
+      "frames": 23145
+     },
+     "3": {
+      "lx": 6.07,
+      "ay": -11.2,
+      "frames": 16917
+     },
+     "4": {
+      "lx": 17.98,
+      "ay": -5.74,
+      "frames": 23145
+     },
+     "5": {
+      "lx": -6.26,
+      "ay": -0.43,
+      "frames": 23145
+     },
+     "6": {
+      "lx": 5.51,
+      "ay": -1.81,
+      "frames": 15095
+     },
+     "7": {
+      "lx": -17.53,
+      "ay": 7.3,
+      "frames": 16917
+     },
+     "8": {
+      "lx": 17.26,
+      "ay": 5.23,
+      "frames": 21107
+     },
+     "9": {
+      "lx": -2.6,
+      "ay": 11.89,
+      "frames": 23145
+     },
+     "10": {
+      "lx": 2.82,
+      "ay": 14.4,
+      "frames": 15095
+     },
+     "12": {
+      "lx": -14.78,
+      "ay": -7.61,
+      "frames": 6228
+     },
+     "13": {
+      "lx": -5.69,
+      "ay": 6.06,
+      "frames": 2038
+     },
+     "14": {
+      "lx": 6.18,
+      "ay": 7.06,
+      "frames": 8050
+     },
+     "15": {
+      "lx": 7.34,
+      "ay": -6.18,
+      "frames": 8050
+     },
+     "16": {
+      "lx": 8.38,
+      "ay": -15.91,
+      "frames": 6228
+     }
+    },
+    "away": {
+     "0": {
+      "lx": -0.77,
+      "ay": -45.33,
+      "frames": 23145
+     },
+     "1": {
+      "lx": -15.64,
+      "ay": -13.47,
+      "frames": 15095
+     },
+     "2": {
+      "lx": -6.73,
+      "ay": -18.67,
+      "frames": 23145
+     },
+     "3": {
+      "lx": 5.26,
+      "ay": -18.34,
+      "frames": 23145
+     },
+     "4": {
+      "lx": 14.13,
+      "ay": -10.73,
+      "frames": 16939
+     },
+     "5": {
+      "lx": 4.76,
+      "ay": -4.88,
+      "frames": 17645
+     },
+     "6": {
+      "lx": -5.86,
+      "ay": -0.21,
+      "frames": 23145
+     },
+     "7": {
+      "lx": -0.5,
+      "ay": -8.84,
+      "frames": 16939
+     },
+     "8": {
+      "lx": -16.41,
+      "ay": 1.4,
+      "frames": 23145
+     },
+     "9": {
+      "lx": 11.86,
+      "ay": 0.72,
+      "frames": 15095
+     },
+     "10": {
+      "lx": -0.33,
+      "ay": 5.78,
+      "frames": 23145
+     },
+     "12": {
+      "lx": -18.89,
+      "ay": -7.3,
+      "frames": 8050
+     },
+     "14": {
+      "lx": 17.79,
+      "ay": -6.6,
+      "frames": 6206
+     },
+     "15": {
+      "lx": -0.7,
+      "ay": -6.43,
+      "frames": 6206
+     },
+     "16": {
+      "lx": 12.12,
+      "ay": 9.48,
+      "frames": 8050
+     },
+     "17": {
+      "lx": 2.49,
+      "ay": 1.48,
+      "frames": 5500
+     }
+    }
+   }
+  },
+  {
+   "date": "2029-10-24",
+   "opponent": "三菱重工浦和レッズレディース",
+   "nojima": "home",
+   "score": "1-0",
+   "frames": 23124,
+   "halfW": 34.3125,
+   "halfL": 50.32500076293945,
+   "raw_player_x": [
+    -39.25,
+    36.96
+   ],
+   "raw_player_y": [
+    -52.82,
+    54.48
+   ],
+   "raw_ball_x": [
+    -56.45,
+    56.15
+   ],
+   "raw_ball_y": [
+    -73.47,
+    73.87
+   ],
+   "periods": {
+    "1": {
+     "s_home_attack": -1,
+     "gk": {
+      "home": {
+       "mean_raw_y": 45.02,
+       "mean_raw_x": -0.62,
+       "n": 11282
+      },
+      "away": {
+       "mean_raw_y": -46.59,
+       "mean_raw_x": -0.68,
+       "n": 11282
+      }
+     },
+     "s_existing_sampled_method": -1,
+     "sampled_n": 57,
+     "frames": 11282
+    },
+    "2": {
+     "s_home_attack": 1,
+     "gk": {
+      "home": {
+       "mean_raw_y": -44.87,
+       "mean_raw_x": -0.29,
+       "n": 11842
+      },
+      "away": {
+       "mean_raw_y": 43.71,
+       "mean_raw_x": -0.87,
+       "n": 11842
+      }
+     },
+     "s_existing_sampled_method": 1,
+     "sampled_n": 59,
+     "frames": 11842
+    }
+   },
+   "shots": {
+    "n": 8,
+    "ay_positive_attacking_half": 8,
+    "ay_median": 38.3,
+    "abs_lx_median": 9.1
+   },
+   "corners": {
+    "n": 6,
+    "ay_positive_attacking_half": 6,
+    "ay_median": 53.3,
+    "abs_lx_median": 35.0
+   },
+   "goals": [
+    {
+     "team": "home",
+     "period": 2,
+     "minute": 79.7,
+     "ball_lx": 1.8,
+     "ball_ay": 55.3,
+     "halfL": 50.32500076293945
+    }
+   ],
+   "event_vs_frame_median_m": {
+    "as_is": 0.26,
+    "x_flipped": 37.95,
+    "y_flipped": 38.83,
+    "axes_swapped": 30.97,
+    "kicker_as_is": 0.51,
+    "kicker_x_flipped": 37.61
+   },
+   "event_n": 1304,
+   "named": {
+    "1": {
+     "Uruha Iwasaki": {
+      "lx": -0.62,
+      "ay": -45.02,
+      "raw_x": -0.62,
+      "raw_y": 45.02,
+      "frames": 11282,
+      "lx_positive_share": 0.44
+     },
+     "Namie Shimabukuro": {
+      "lx": -20.18,
+      "ay": -3.64,
+      "raw_x": -20.18,
+      "raw_y": 3.64,
+      "frames": 11282,
+      "lx_positive_share": 0.056
+     },
+     "Daria Sokołowska": {
+      "lx": -8.66,
+      "ay": -12.9,
+      "raw_x": -8.66,
+      "raw_y": 12.9,
+      "frames": 11282,
+      "lx_positive_share": 0.158
+     },
+     "Riko Tsutsui": {
+      "lx": 4.95,
+      "ay": -12.67,
+      "raw_x": 4.95,
+      "raw_y": 12.67,
+      "frames": 11282,
+      "lx_positive_share": 0.722
+     },
+     "Shuka Kitahara": {
+      "lx": 17.18,
+      "ay": -1.88,
+      "raw_x": 17.18,
+      "raw_y": 1.88,
+      "frames": 11282,
+      "lx_positive_share": 0.922
+     },
+     "Yuna Hazekawa": {
+      "lx": 3.35,
+      "ay": 5.09,
+      "raw_x": 3.35,
+      "raw_y": -5.09,
+      "frames": 11282,
+      "lx_positive_share": 0.58
+     },
+     "Yua Sasai": {
+      "lx": -10.55,
+      "ay": 9.18,
+      "raw_x": -10.55,
+      "raw_y": -9.18,
+      "frames": 11282,
+      "lx_positive_share": 0.185
+     },
+     "Moe Tomoe": {
+      "lx": -19.62,
+      "ay": 11.91,
+      "raw_x": -19.62,
+      "raw_y": -11.91,
+      "frames": 11282,
+      "lx_positive_share": 0.02
+     },
+     "Emma Viklund": {
+      "lx": 12.52,
+      "ay": 13.26,
+      "raw_x": 12.52,
+      "raw_y": -13.26,
+      "frames": 11282,
+      "lx_positive_share": 0.943
+     },
+     "Mayu Otake": {
+      "lx": -3.29,
+      "ay": 14.68,
+      "raw_x": -3.29,
+      "raw_y": -14.68,
+      "frames": 11282,
+      "lx_positive_share": 0.415
+     }
+    },
+    "2": {
+     "Uruha Iwasaki": {
+      "lx": 0.29,
+      "ay": -44.87,
+      "raw_x": -0.29,
+      "raw_y": -44.87,
+      "frames": 11842,
+      "lx_positive_share": 0.586
+     },
+     "Namie Shimabukuro": {
+      "lx": -16.87,
+      "ay": -3.87,
+      "raw_x": 16.87,
+      "raw_y": -3.87,
+      "frames": 11842,
+      "lx_positive_share": 0.065
+     },
+     "Daria Sokołowska": {
+      "lx": -5.58,
+      "ay": -11.54,
+      "raw_x": 5.58,
+      "raw_y": -11.54,
+      "frames": 11842,
+      "lx_positive_share": 0.227
+     },
+     "Riko Tsutsui": {
+      "lx": 6.78,
+      "ay": -8.73,
+      "raw_x": -6.78,
+      "raw_y": -8.73,
+      "frames": 8101,
+      "lx_positive_share": 0.748
+     },
+     "Shuka Kitahara": {
+      "lx": 11.75,
+      "ay": -0.71,
+      "raw_x": -11.75,
+      "raw_y": -0.71,
+      "frames": 8101,
+      "lx_positive_share": 0.839
+     },
+     "Yuna Hazekawa": {
+      "lx": 7.85,
+      "ay": 6.89,
+      "raw_x": -7.85,
+      "raw_y": 6.89,
+      "frames": 4354,
+      "lx_positive_share": 0.72
+     },
+     "Yua Sasai": {
+      "lx": -5.59,
+      "ay": 9.18,
+      "raw_x": 5.59,
+      "raw_y": 9.18,
+      "frames": 11842,
+      "lx_positive_share": 0.26
+     },
+     "Moe Tomoe": {
+      "lx": -16.23,
+      "ay": 10.02,
+      "raw_x": 16.23,
+      "raw_y": 10.02,
+      "frames": 11842,
+      "lx_positive_share": 0.076
+     },
+     "Emma Viklund": {
+      "lx": 8.05,
+      "ay": 12.33,
+      "raw_x": -8.05,
+      "raw_y": 12.33,
+      "frames": 11842,
+      "lx_positive_share": 0.723
+     },
+     "Mayu Otake": {
+      "lx": 2.37,
+      "ay": 14.9,
+      "raw_x": -2.37,
+      "raw_y": 14.9,
+      "frames": 4354,
+      "lx_positive_share": 0.595
+     },
+     "Nonoka Nagao": {
+      "lx": 18.5,
+      "ay": -8.38,
+      "raw_x": -18.5,
+      "raw_y": -8.38,
+      "frames": 3741,
+      "lx_positive_share": 0.967
+     }
+    }
+   },
+   "kickoff": {
+    "1": {
+     "display_min": 0.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "Amaia Peña",
+       "lx": -0.2,
+       "ay": -40.7,
+       "raw_x": 0.2,
+       "raw_y": -40.67
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "Laís Araújo",
+       "lx": -13.3,
+       "ay": -20.1,
+       "raw_x": 13.28,
+       "raw_y": -20.06
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "Natalie Hammond",
+       "lx": 0.4,
+       "ay": -19.6,
+       "raw_x": -0.4,
+       "raw_y": -19.56
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "Reina Nagashima",
+       "lx": 13.2,
+       "ay": -20.4,
+       "raw_x": -13.23,
+       "raw_y": -20.36
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "Madoka Sakurai",
+       "lx": -21.4,
+       "ay": -6.6,
+       "raw_x": 21.4,
+       "raw_y": -6.64
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "Saori Takarada",
+       "lx": -4.9,
+       "ay": -12.4,
+       "raw_x": 4.87,
+       "raw_y": -12.44
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "Ena Takatsuka",
+       "lx": 4.9,
+       "ay": -12.6,
+       "raw_x": -4.87,
+       "raw_y": -12.64
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "Miu Tochitani",
+       "lx": 21.0,
+       "ay": -6.8,
+       "raw_x": -21.0,
+       "raw_y": -6.84
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "Miki Ito",
+       "lx": -24.9,
+       "ay": -1.0,
+       "raw_x": 24.85,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "Kotono Sakakibara",
+       "lx": 25.4,
+       "ay": -1.0,
+       "raw_x": -25.35,
+       "raw_y": -1.0
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "Abby Smothers",
+       "lx": 0.5,
+       "ay": 0.0,
+       "raw_x": -0.5,
+       "raw_y": 0.0
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": -1.0,
+       "ay": -45.2,
+       "raw_x": -1.0,
+       "raw_y": 45.17
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -21.0,
+       "ay": -16.8,
+       "raw_x": -21.04,
+       "raw_y": 16.81
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -6.7,
+       "ay": -19.9,
+       "raw_x": -6.66,
+       "raw_y": 19.95
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 5.5,
+       "ay": -20.4,
+       "raw_x": 5.46,
+       "raw_y": 20.35
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 21.1,
+       "ay": -17.3,
+       "raw_x": 21.14,
+       "raw_y": 17.31
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 6.1,
+       "ay": -7.9,
+       "raw_x": 6.1,
+       "raw_y": 7.92
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -6.1,
+       "ay": -7.9,
+       "raw_x": -6.1,
+       "raw_y": 7.92
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": -0.6,
+       "ay": -12.3,
+       "raw_x": -0.6,
+       "raw_y": 12.33
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -13.8,
+       "ay": -4.5,
+       "raw_x": -13.81,
+       "raw_y": 4.52
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 13.4,
+       "ay": -5.6,
+       "raw_x": 13.36,
+       "raw_y": 5.62
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -10.0,
+       "ay": -1.0,
+       "raw_x": -10.0,
+       "raw_y": 1.0
+      }
+     ]
+    },
+    "2": {
+     "display_min": 45.0,
+     "ball_raw": [
+      0.0,
+      0.0
+     ],
+     "players": [
+      {
+       "team": "away",
+       "slot": 18,
+       "name": "Amaia Peña",
+       "lx": -1.0,
+       "ay": -45.2,
+       "raw_x": -1.0,
+       "raw_y": 45.17
+      },
+      {
+       "team": "away",
+       "slot": 19,
+       "name": "Laís Araújo",
+       "lx": 0.3,
+       "ay": -18.9,
+       "raw_x": 0.3,
+       "raw_y": 18.95
+      },
+      {
+       "team": "away",
+       "slot": 20,
+       "name": "Natalie Hammond",
+       "lx": -11.1,
+       "ay": -18.6,
+       "raw_x": -11.14,
+       "raw_y": 18.65
+      },
+      {
+       "team": "away",
+       "slot": 21,
+       "name": "Reina Nagashima",
+       "lx": 12.4,
+       "ay": -18.6,
+       "raw_x": 12.44,
+       "raw_y": 18.55
+      },
+      {
+       "team": "away",
+       "slot": 22,
+       "name": "Madoka Sakurai",
+       "lx": -23.2,
+       "ay": -13.0,
+       "raw_x": -23.2,
+       "raw_y": 13.03
+      },
+      {
+       "team": "away",
+       "slot": 23,
+       "name": "Saori Takarada",
+       "lx": -6.1,
+       "ay": -8.0,
+       "raw_x": -6.07,
+       "raw_y": 7.95
+      },
+      {
+       "team": "away",
+       "slot": 24,
+       "name": "Ena Takatsuka",
+       "lx": 0.2,
+       "ay": -11.3,
+       "raw_x": 0.2,
+       "raw_y": 11.35
+      },
+      {
+       "team": "away",
+       "slot": 25,
+       "name": "Miu Tochitani",
+       "lx": 20.0,
+       "ay": -14.2,
+       "raw_x": 19.99,
+       "raw_y": 14.23
+      },
+      {
+       "team": "away",
+       "slot": 26,
+       "name": "Miki Ito",
+       "lx": -9.3,
+       "ay": -3.7,
+       "raw_x": -9.3,
+       "raw_y": 3.68
+      },
+      {
+       "team": "away",
+       "slot": 27,
+       "name": "Kotono Sakakibara",
+       "lx": 6.1,
+       "ay": -8.0,
+       "raw_x": 6.07,
+       "raw_y": 7.95
+      },
+      {
+       "team": "away",
+       "slot": 28,
+       "name": "Abby Smothers",
+       "lx": 9.3,
+       "ay": -3.7,
+       "raw_x": 9.3,
+       "raw_y": 3.68
+      },
+      {
+       "team": "home",
+       "slot": 0,
+       "name": "Uruha Iwasaki",
+       "lx": -0.2,
+       "ay": -40.7,
+       "raw_x": 0.2,
+       "raw_y": -40.67
+      },
+      {
+       "team": "home",
+       "slot": 1,
+       "name": "Namie Shimabukuro",
+       "lx": -21.4,
+       "ay": -14.1,
+       "raw_x": 21.4,
+       "raw_y": -14.06
+      },
+      {
+       "team": "home",
+       "slot": 2,
+       "name": "Daria Sokołowska",
+       "lx": -7.8,
+       "ay": -20.7,
+       "raw_x": 7.8,
+       "raw_y": -20.66
+      },
+      {
+       "team": "home",
+       "slot": 3,
+       "name": "Riko Tsutsui",
+       "lx": 7.1,
+       "ay": -20.0,
+       "raw_x": -7.1,
+       "raw_y": -19.96
+      },
+      {
+       "team": "home",
+       "slot": 4,
+       "name": "Shuka Kitahara",
+       "lx": 23.5,
+       "ay": -14.6,
+       "raw_x": -23.54,
+       "raw_y": -14.56
+      },
+      {
+       "team": "home",
+       "slot": 5,
+       "name": "Yuna Hazekawa",
+       "lx": 7.6,
+       "ay": -6.5,
+       "raw_x": -7.6,
+       "raw_y": -6.5
+      },
+      {
+       "team": "home",
+       "slot": 6,
+       "name": "Yua Sasai",
+       "lx": -14.4,
+       "ay": -5.2,
+       "raw_x": 14.38,
+       "raw_y": -5.21
+      },
+      {
+       "team": "home",
+       "slot": 7,
+       "name": "Patrícia Barreiros",
+       "lx": 0.7,
+       "ay": -11.8,
+       "raw_x": -0.7,
+       "raw_y": -11.84
+      },
+      {
+       "team": "home",
+       "slot": 8,
+       "name": "Moe Tomoe",
+       "lx": -25.1,
+       "ay": -1.0,
+       "raw_x": 25.05,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 9,
+       "name": "Emma Viklund",
+       "lx": 24.8,
+       "ay": -1.0,
+       "raw_x": -24.75,
+       "raw_y": -1.0
+      },
+      {
+       "team": "home",
+       "slot": 10,
+       "name": "Mayu Otake",
+       "lx": -0.5,
+       "ay": 0.0,
+       "raw_x": 0.5,
+       "raw_y": 0.0
+      }
+     ]
+    }
+   },
+   "slots_own_basis": {
+    "home": {
+     "0": {
+      "lx": -0.16,
+      "ay": -44.94,
+      "frames": 23124
+     },
+     "1": {
+      "lx": -18.49,
+      "ay": -3.75,
+      "frames": 23124
+     },
+     "2": {
+      "lx": -7.09,
+      "ay": -12.2,
+      "frames": 23124
+     },
+     "3": {
+      "lx": 5.72,
+      "ay": -11.02,
+      "frames": 19383
+     },
+     "4": {
+      "lx": 14.91,
+      "ay": -1.39,
+      "frames": 19383
+     },
+     "5": {
+      "lx": 4.6,
+      "ay": 5.59,
+      "frames": 15636
+     },
+     "6": {
+      "lx": -8.01,
+      "ay": 9.18,
+      "frames": 23124
+     },
+     "7": {
+      "lx": -2.38,
+      "ay": -0.71,
+      "frames": 14749
+     },
+     "8": {
+      "lx": -17.89,
+      "ay": 10.94,
+      "frames": 23124
+     },
+     "9": {
+      "lx": 10.24,
+      "ay": 12.78,
+      "frames": 23124
+     },
+     "10": {
+      "lx": -1.72,
+      "ay": 14.74,
+      "frames": 15636
+     },
+     "13": {
+      "lx": 11.38,
+      "ay": -16.05,
+      "frames": 3741
+     },
+     "14": {
+      "lx": 18.5,
+      "ay": -8.38,
+      "frames": 3741
+     },
+     "15": {
+      "lx": -0.44,
+      "ay": -2.19,
+      "frames": 8375
+     },
+     "16": {
+      "lx": 19.93,
+      "ay": 7.94,
+      "frames": 7488
+     },
+     "17": {
+      "lx": 9.16,
+      "ay": 4.7,
+      "frames": 7488
+     }
+    },
+    "away": {
+     "0": {
+      "lx": -0.11,
+      "ay": -45.11,
+      "frames": 23124
+     },
+     "1": {
+      "lx": -4.56,
+      "ay": -21.71,
+      "frames": 21166
+     },
+     "2": {
+      "lx": -4.56,
+      "ay": -20.64,
+      "frames": 23124
+     },
+     "3": {
+      "lx": 11.85,
+      "ay": -18.89,
+      "frames": 23124
+     },
+     "4": {
+      "lx": -17.92,
+      "ay": -11.96,
+      "frames": 23124
+     },
+     "5": {
+      "lx": -6.67,
+      "ay": -7.19,
+      "frames": 23124
+     },
+     "6": {
+      "lx": 4.41,
+      "ay": -10.87,
+      "frames": 23124
+     },
+     "7": {
+      "lx": 19.91,
+      "ay": -14.3,
+      "frames": 23124
+     },
+     "8": {
+      "lx": -12.74,
+      "ay": 2.09,
+      "frames": 23124
+     },
+     "9": {
+      "lx": 14.55,
+      "ay": -3.37,
+      "frames": 15899
+     },
+     "10": {
+      "lx": 5.55,
+      "ay": 4.36,
+      "frames": 13211
+     },
+     "12": {
+      "lx": -6.22,
+      "ay": -12.83,
+      "frames": 1958
+     },
+     "13": {
+      "lx": 9.69,
+      "ay": 0.25,
+      "frames": 7225
+     },
+     "14": {
+      "lx": 0.95,
+      "ay": 2.76,
+      "frames": 9913
+     }
+    }
+   }
+  }
+ ],
+ "screen_vs_lineup": [
+  {
+   "name": "Shuka Kitahara",
+   "screen_shirt": 3,
+   "screen_pos": "DF(L)",
+   "lineup_shirt": 3,
+   "lineup_slot": 4,
+   "metadata_position": "WBL",
+   "shirt_match": true
+  },
+  {
+   "name": "Namie Shimabukuro",
+   "screen_shirt": 17,
+   "screen_pos": "DF(R)",
+   "lineup_shirt": 17,
+   "lineup_slot": 1,
+   "metadata_position": "WBR",
+   "shirt_match": true
+  },
+  {
+   "name": "Emma Viklund",
+   "screen_shirt": 14,
+   "screen_pos": "AM(L)",
+   "lineup_shirt": 14,
+   "lineup_slot": 9,
+   "metadata_position": "AML",
+   "shirt_match": true
+  },
+  {
+   "name": "Moe Tomoe",
+   "screen_shirt": 32,
+   "screen_pos": "AM(R)",
+   "lineup_shirt": 32,
+   "lineup_slot": 8,
+   "metadata_position": "ST",
+   "shirt_match": true
+  },
+  {
+   "name": "Nonoka Nagao",
+   "screen_shirt": 19,
+   "screen_pos": "DF(L)控え",
+   "lineup_shirt": 19,
+   "lineup_slot": 14,
+   "metadata_position": "DL",
+   "shirt_match": true
+  },
+  {
+   "name": "Aki Kiryu",
+   "screen_shirt": 25,
+   "screen_pos": "WB(R)控え",
+   "lineup_shirt": 25,
+   "lineup_slot": 12,
+   "metadata_position": "WBR",
+   "shirt_match": true
+  },
+  {
+   "name": "Riko Tsutsui",
+   "screen_shirt": 2,
+   "screen_pos": "DF(C)・画面ではCBの左",
+   "lineup_shirt": 2,
+   "lineup_slot": 3,
+   "metadata_position": "DC",
+   "shirt_match": true
+  },
+  {
+   "name": "Daria Sokołowska",
+   "screen_shirt": 4,
+   "screen_pos": "DF(C)・画面ではCBの右",
+   "lineup_shirt": 4,
+   "lineup_slot": 2,
+   "metadata_position": "DC",
+   "shirt_match": true
+  },
+  {
+   "name": "Yuna Hazekawa",
+   "screen_shirt": 15,
+   "screen_pos": "MF(C)・画面ではCMの左",
+   "lineup_shirt": 15,
+   "lineup_slot": 5,
+   "metadata_position": "MC",
+   "shirt_match": true
+  },
+  {
+   "name": "Yua Sasai",
+   "screen_shirt": 12,
+   "screen_pos": "MF(C)・画面ではCMの右",
+   "lineup_shirt": 12,
+   "lineup_slot": 6,
+   "metadata_position": "MC",
+   "shirt_match": true
+  },
+  {
+   "name": "Mayu Otake",
+   "screen_shirt": 10,
+   "screen_pos": "ST(C)",
+   "lineup_shirt": 10,
+   "lineup_slot": 10,
+   "metadata_position": "GK",
+   "shirt_match": true
+  },
+  {
+   "name": "Uruha Iwasaki",
+   "screen_shirt": 1,
+   "screen_pos": "GK",
+   "lineup_shirt": 1,
+   "lineup_slot": 0,
+   "metadata_position": "GK",
+   "shirt_match": true
+  }
+ ],
+ "notes": [],
+ "pid_count": 36,
+ "angle_handedness": {
+  "sin_cos": {
+   "n": 79506,
+   "median_err_deg": 15.9,
+   "within30": 0.646
+  },
+  "mirrored": {
+   "n": 79506,
+   "median_err_deg": 50.2,
+   "within30": 0.344
+  }
+ },
+ "verdict_units": [
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -16.77,
+   "raw_x": -16.77,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 1,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -6.43,
+   "raw_x": -6.43,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 6.7,
+   "raw_x": 6.7,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 18.0,
+   "raw_x": 18.0,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 6.18,
+   "raw_x": 6.18,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -6.02,
+   "raw_x": -6.02,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 1,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -16.98,
+   "raw_x": -16.98,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 13.52,
+   "raw_x": 13.52,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -18.77,
+   "raw_x": 18.77,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -7.91,
+   "raw_x": 7.91,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 5.41,
+   "raw_x": -5.41,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 15.6,
+   "raw_x": -15.6,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 3.79,
+   "raw_x": -3.79,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -8.1,
+   "raw_x": 8.1,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -17.96,
+   "raw_x": 17.96,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 1.66,
+   "raw_x": -1.66,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Aki Kiryu",
+   "expected": -1,
+   "lx": -11.44,
+   "raw_x": 11.44,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-08-26",
+   "nojima": "home",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 20.58,
+   "raw_x": -20.58,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -15.51,
+   "raw_x": 15.51,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 1,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -5.91,
+   "raw_x": 5.91,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 6.62,
+   "raw_x": -6.62,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 16.25,
+   "raw_x": -16.25,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 5.12,
+   "raw_x": -5.12,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -3.78,
+   "raw_x": 3.78,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 1,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -17.28,
+   "raw_x": 17.28,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 14.08,
+   "raw_x": -14.08,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -16.18,
+   "raw_x": -16.18,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -6.79,
+   "raw_x": -6.79,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 3.95,
+   "raw_x": 3.95,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 12.92,
+   "raw_x": 12.92,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 4.17,
+   "raw_x": 4.17,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -6.9,
+   "raw_x": -6.9,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -17.88,
+   "raw_x": -17.88,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 13.2,
+   "raw_x": 13.2,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Aki Kiryu",
+   "expected": -1,
+   "lx": -18.6,
+   "raw_x": -18.6,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-01",
+   "nojima": "away",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 9.99,
+   "raw_x": 9.99,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -16.94,
+   "raw_x": 16.94,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 1,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -6.66,
+   "raw_x": 6.66,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 6.83,
+   "raw_x": -6.83,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 18.43,
+   "raw_x": -18.43,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 5.23,
+   "raw_x": -5.23,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -5.07,
+   "raw_x": 5.07,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 13.23,
+   "raw_x": -13.23,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -18.33,
+   "raw_x": -18.33,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -6.86,
+   "raw_x": -6.86,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 20.06,
+   "raw_x": 20.06,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 8.25,
+   "raw_x": 8.25,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -5.96,
+   "raw_x": -5.96,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 13.65,
+   "raw_x": 13.65,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 14.45,
+   "raw_x": 14.45,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -11.9,
+   "raw_x": -11.9,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-16",
+   "nojima": "home",
+   "period": 2,
+   "name": "Aki Kiryu",
+   "expected": -1,
+   "lx": -16.2,
+   "raw_x": -16.2,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -14.36,
+   "raw_x": -14.36,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 1,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -5.09,
+   "raw_x": -5.09,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 6.83,
+   "raw_x": 6.83,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 16.39,
+   "raw_x": 16.39,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 6.83,
+   "raw_x": 6.83,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -3.95,
+   "raw_x": -3.95,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 1,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -14.72,
+   "raw_x": -14.72,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 13.73,
+   "raw_x": 13.73,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -15.03,
+   "raw_x": 15.03,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -7.02,
+   "raw_x": 7.02,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 4.98,
+   "raw_x": -4.98,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 17.33,
+   "raw_x": -17.33,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 6.05,
+   "raw_x": -6.05,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -8.22,
+   "raw_x": 8.22,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -15.74,
+   "raw_x": 15.74,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 15.48,
+   "raw_x": -15.48,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Aki Kiryu",
+   "expected": -1,
+   "lx": -16.33,
+   "raw_x": 16.33,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-22",
+   "nojima": "home",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 16.24,
+   "raw_x": -16.24,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -17.9,
+   "raw_x": 17.9,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": -7.03,
+   "raw_x": 7.03,
+   "ok": false,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 1,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": 5.69,
+   "raw_x": -5.69,
+   "ok": false,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 15.59,
+   "raw_x": -15.59,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 4.6,
+   "raw_x": -4.6,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -6.44,
+   "raw_x": 6.44,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 1,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -18.63,
+   "raw_x": 18.63,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 12.94,
+   "raw_x": -12.94,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -15.16,
+   "raw_x": -15.16,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": -0.99,
+   "raw_x": -0.99,
+   "ok": false,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": 7.29,
+   "raw_x": 7.29,
+   "ok": false,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 19.73,
+   "raw_x": 19.73,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 5.85,
+   "raw_x": 5.85,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -4.25,
+   "raw_x": -4.25,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 12.07,
+   "raw_x": 12.07,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 14.88,
+   "raw_x": 14.88,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-09-26",
+   "nojima": "away",
+   "period": 2,
+   "name": "Aki Kiryu",
+   "expected": -1,
+   "lx": -16.45,
+   "raw_x": -16.45,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -14.96,
+   "raw_x": -14.96,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 5.84,
+   "raw_x": 5.84,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 14.77,
+   "raw_x": 14.77,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 7.32,
+   "raw_x": 7.32,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -5.08,
+   "raw_x": -5.08,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 1,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -17.09,
+   "raw_x": -17.09,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 12.75,
+   "raw_x": 12.75,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -15.1,
+   "raw_x": 15.1,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 6.4,
+   "raw_x": -6.4,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 14.81,
+   "raw_x": -14.81,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 9.83,
+   "raw_x": -9.83,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -1.7,
+   "raw_x": 1.7,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -15.62,
+   "raw_x": 15.62,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 16.9,
+   "raw_x": -16.9,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Aki Kiryu",
+   "expected": -1,
+   "lx": -12.58,
+   "raw_x": 12.58,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-07",
+   "nojima": "home",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 16.67,
+   "raw_x": -16.67,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -19.58,
+   "raw_x": -19.58,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 1,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -7.09,
+   "raw_x": -7.09,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 6.03,
+   "raw_x": 6.03,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 17.32,
+   "raw_x": 17.32,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 4.75,
+   "raw_x": 4.75,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -7.23,
+   "raw_x": -7.23,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 1,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -18.12,
+   "raw_x": -18.12,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 20.52,
+   "raw_x": 20.52,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -13.41,
+   "raw_x": 13.41,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -7.06,
+   "raw_x": 7.06,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 5.06,
+   "raw_x": -5.06,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 14.77,
+   "raw_x": -14.77,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 9.02,
+   "raw_x": -9.02,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -3.78,
+   "raw_x": 3.78,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -6.07,
+   "raw_x": 6.07,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Aki Kiryu",
+   "expected": -1,
+   "lx": -17.12,
+   "raw_x": 17.12,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-13",
+   "nojima": "home",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 15.18,
+   "raw_x": -15.18,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -16.09,
+   "raw_x": -16.09,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 1,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -6.66,
+   "raw_x": -6.66,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 4.88,
+   "raw_x": 4.88,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 14.6,
+   "raw_x": 14.6,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -5.63,
+   "raw_x": -5.63,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": -0.8,
+   "raw_x": -0.8,
+   "ok": false,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 1,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -16.18,
+   "raw_x": -16.18,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 12.02,
+   "raw_x": 12.02,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -14.32,
+   "raw_x": 14.32,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -6.79,
+   "raw_x": 6.79,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 5.62,
+   "raw_x": -5.62,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 13.19,
+   "raw_x": -13.19,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -6.07,
+   "raw_x": 6.07,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 0.11,
+   "raw_x": -0.11,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -16.62,
+   "raw_x": 16.62,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 11.38,
+   "raw_x": -11.38,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Aki Kiryu",
+   "expected": -1,
+   "lx": -18.89,
+   "raw_x": 18.89,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-20",
+   "nojima": "away",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 17.79,
+   "raw_x": -17.79,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 1,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -20.18,
+   "raw_x": -20.18,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 1,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -8.66,
+   "raw_x": -8.66,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 1,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 4.95,
+   "raw_x": 4.95,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 1,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 17.18,
+   "raw_x": 17.18,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 3.35,
+   "raw_x": 3.35,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 1,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -10.55,
+   "raw_x": -10.55,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 1,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -19.62,
+   "raw_x": -19.62,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 1,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 12.52,
+   "raw_x": 12.52,
+   "ok": true,
+   "raw_ok": true
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Namie Shimabukuro",
+   "expected": -1,
+   "lx": -16.87,
+   "raw_x": 16.87,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Daria Sokołowska",
+   "expected": -1,
+   "lx": -5.58,
+   "raw_x": 5.58,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Riko Tsutsui",
+   "expected": 1,
+   "lx": 6.78,
+   "raw_x": -6.78,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Shuka Kitahara",
+   "expected": 1,
+   "lx": 11.75,
+   "raw_x": -11.75,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yuna Hazekawa",
+   "expected": 1,
+   "lx": 7.85,
+   "raw_x": -7.85,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Yua Sasai",
+   "expected": -1,
+   "lx": -5.59,
+   "raw_x": 5.59,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Moe Tomoe",
+   "expected": -1,
+   "lx": -16.23,
+   "raw_x": 16.23,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Emma Viklund",
+   "expected": 1,
+   "lx": 8.05,
+   "raw_x": -8.05,
+   "ok": true,
+   "raw_ok": false
+  },
+  {
+   "date": "2029-10-24",
+   "nojima": "home",
+   "period": 2,
+   "name": "Nonoka Nagao",
+   "expected": 1,
+   "lx": 18.5,
+   "raw_x": -18.5,
+   "ok": true,
+   "raw_ok": false
+  }
+ ],
+ "verdict": {
+  "units": 155,
+  "ok": 150,
+  "raw_x_alone_ok": 74,
+  "by_name": {
+   "Shuka Kitahara": {
+    "units": 18,
+    "ok": 18,
+    "lx_range": [
+     11.75,
+     20.06
+    ]
+   },
+   "Namie Shimabukuro": {
+    "units": 18,
+    "ok": 18,
+    "lx_range": [
+     -20.18,
+     -13.41
+    ]
+   },
+   "Emma Viklund": {
+    "units": 17,
+    "ok": 17,
+    "lx_range": [
+     1.66,
+     20.52
+    ]
+   },
+   "Moe Tomoe": {
+    "units": 16,
+    "ok": 16,
+    "lx_range": [
+     -19.62,
+     -6.07
+    ]
+   },
+   "Nonoka Nagao": {
+    "units": 9,
+    "ok": 9,
+    "lx_range": [
+     9.99,
+     20.58
+    ]
+   },
+   "Aki Kiryu": {
+    "units": 8,
+    "ok": 8,
+    "lx_range": [
+     -18.89,
+     -11.44
+    ]
+   },
+   "Riko Tsutsui": {
+    "units": 17,
+    "ok": 15,
+    "lx_range": [
+     -7.03,
+     6.83
+    ]
+   },
+   "Daria Sokołowska": {
+    "units": 16,
+    "ok": 14,
+    "lx_range": [
+     -8.66,
+     7.29
+    ]
+   },
+   "Yuna Hazekawa": {
+    "units": 18,
+    "ok": 17,
+    "lx_range": [
+     -0.8,
+     9.83
+    ]
+   },
+   "Yua Sasai": {
+    "units": 18,
+    "ok": 18,
+    "lx_range": [
+     -10.55,
+     -1.7
+    ]
+   }
+  },
+  "failures": [
+   {
+    "date": "2029-09-26",
+    "nojima": "away",
+    "period": 1,
+    "name": "Riko Tsutsui",
+    "expected": 1,
+    "lx": -7.03,
+    "raw_x": 7.03,
+    "ok": false,
+    "raw_ok": true
+   },
+   {
+    "date": "2029-09-26",
+    "nojima": "away",
+    "period": 1,
+    "name": "Daria Sokołowska",
+    "expected": -1,
+    "lx": 5.69,
+    "raw_x": -5.69,
+    "ok": false,
+    "raw_ok": true
+   },
+   {
+    "date": "2029-09-26",
+    "nojima": "away",
+    "period": 2,
+    "name": "Riko Tsutsui",
+    "expected": 1,
+    "lx": -0.99,
+    "raw_x": -0.99,
+    "ok": false,
+    "raw_ok": false
+   },
+   {
+    "date": "2029-09-26",
+    "nojima": "away",
+    "period": 2,
+    "name": "Daria Sokołowska",
+    "expected": -1,
+    "lx": 7.29,
+    "raw_x": 7.29,
+    "ok": false,
+    "raw_ok": false
+   },
+   {
+    "date": "2029-10-20",
+    "nojima": "away",
+    "period": 1,
+    "name": "Yuna Hazekawa",
+    "expected": 1,
+    "lx": -0.8,
+    "raw_x": -0.8,
+    "ok": false,
+    "raw_ok": false
+   }
+  ]
+ }
+}

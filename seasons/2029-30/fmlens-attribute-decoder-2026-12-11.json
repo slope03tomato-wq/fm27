@@ -1,0 +1,7593 @@
+{
+ "definition": "メタデータレコード1/5の最新リビジョン。表示値=round(生値/5)を1〜20に丸め。検算相手は浦和戦既存lineup・フレーム側ID・ノジマ能力値CSV。",
+ "matches": {
+  "2029-08-26": {
+   "file": "2029-08-26-Nojima_Stella_Sagamihara-vs-AC_Nagano_Parceiro-3-0_14_mhiq.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "Nojima Stella Sagamihara",
+   "away": "AC Nagano Parceiro",
+   "matchDate": "2029-08-26",
+   "competition": "WEリーグ",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  },
+  "2029-09-01": {
+   "file": "2029-09-01-Albirex_Niigata-vs-Nojima_Stella_Sagamihara-0-2_13_doir.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "Albirex Niigata",
+   "away": "Nojima Stella Sagamihara",
+   "matchDate": "2029-09-01",
+   "competition": "WEリーグ",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  },
+  "2029-09-16": {
+   "file": "2029-09-16-Nojima_Stella_Sagamihara-vs-Nippon_TV_Tokyo_Beleza-0-0_12_82da.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "Nojima Stella Sagamihara",
+   "away": "Nippon TV Tokyo Beleza",
+   "matchDate": "2029-09-16",
+   "competition": "WE League Kracie Cup",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  },
+  "2029-09-22": {
+   "file": "2029-09-22-Nojima_Stella_Sagamihara-vs-RB_Omiya_Ardija-0-0.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "Nojima Stella Sagamihara",
+   "away": "RB Omiya Ardija",
+   "matchDate": "2029-09-22",
+   "competition": "WE League Kracie Cup",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  },
+  "2029-09-26": {
+   "file": "2029-09-26-Cerezo_Osaka_Yanmar-vs-Nojima_Stella_Sagamihara-1-4_11_wjyw.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "Cerezo Osaka Yanmar",
+   "away": "Nojima Stella Sagamihara",
+   "matchDate": "2029-09-26",
+   "competition": "WE League Kracie Cup",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  },
+  "2029-10-07": {
+   "file": "2029-10-07-Nojima_Stella_Sagamihara-vs-Chifure_AS_Elfen_Saitama-1-0_10_naf3.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "Nojima Stella Sagamihara",
+   "away": "Chifure AS Elfen Saitama",
+   "matchDate": "2029-10-07",
+   "competition": "WE League Kracie Cup",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  },
+  "2029-10-13": {
+   "file": "2029-10-13-Nojima_Stella_Sagamihara-vs-JEF_United_Chiba-1-1_9_7fz8.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "Nojima Stella Sagamihara",
+   "away": "JEF United Chiba",
+   "matchDate": "2029-10-13",
+   "competition": "WE League Kracie Cup",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  },
+  "2029-10-20": {
+   "file": "2029-10-20-_______________-vs-____________-3-1_8_pzu9.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "日テレ・東京ヴェルディベレーザ",
+   "away": "ノジマステラ神奈川相模原",
+   "matchDate": "2029-10-20",
+   "competition": "WEリーグ",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  },
+  "2029-10-24": {
+   "file": "2029-10-24-nojima-vs-urawa-1-0.fmlens",
+   "structure": "2.12",
+   "revisions": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     36
+    ],
+    [
+     3,
+     36
+    ],
+    [
+     4,
+     36
+    ]
+   ],
+   "home": "ノジマステラ神奈川相模原",
+   "away": "三菱重工浦和レッズレディース",
+   "matchDate": "2029-10-24",
+   "competition": "WEリーグ",
+   "players": 36,
+   "withAttributes": 36,
+   "withProfile": 36
+  }
+ },
+ "urawaLineupCheck": {
+  "total": 36,
+  "nameOk": 36,
+  "shirtOk": 36,
+  "teamOk": 36,
+  "positionOk": 36,
+  "rows": [
+   {
+    "slot": 0,
+    "expected": "Uruha Iwasaki",
+    "decoded": "Uruha Iwasaki",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "GK",
+    "positionDecoded": "GK"
+   },
+   {
+    "slot": 1,
+    "expected": "Namie Shimabukuro",
+    "decoded": "Namie Shimabukuro",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "WBR",
+    "positionDecoded": "WBR"
+   },
+   {
+    "slot": 2,
+    "expected": "Daria Sokołowska",
+    "decoded": "Daria Sokołowska",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DC",
+    "positionDecoded": "DC"
+   },
+   {
+    "slot": 3,
+    "expected": "Riko Tsutsui",
+    "decoded": "Riko Tsutsui",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DC",
+    "positionDecoded": "DC"
+   },
+   {
+    "slot": 4,
+    "expected": "Shuka Kitahara",
+    "decoded": "Shuka Kitahara",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "WBL",
+    "positionDecoded": "WBL"
+   },
+   {
+    "slot": 5,
+    "expected": "Yuna Hazekawa",
+    "decoded": "Yuna Hazekawa",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "MC",
+    "positionDecoded": "MC"
+   },
+   {
+    "slot": 6,
+    "expected": "Yua Sasai",
+    "decoded": "Yua Sasai",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "MC",
+    "positionDecoded": "MC"
+   },
+   {
+    "slot": 7,
+    "expected": "Patrícia Barreiros",
+    "decoded": "Patrícia Barreiros",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DM",
+    "positionDecoded": "DM"
+   },
+   {
+    "slot": 8,
+    "expected": "Moe Tomoe",
+    "decoded": "Moe Tomoe",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "ST",
+    "positionDecoded": "ST"
+   },
+   {
+    "slot": 9,
+    "expected": "Emma Viklund",
+    "decoded": "Emma Viklund",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "AML",
+    "positionDecoded": "AML"
+   },
+   {
+    "slot": 10,
+    "expected": "Mayu Otake",
+    "decoded": "Mayu Otake",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "GK",
+    "positionDecoded": "GK"
+   },
+   {
+    "slot": 11,
+    "expected": "Momoka Ikeda",
+    "decoded": "Momoka Ikeda",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "GK",
+    "positionDecoded": "GK"
+   },
+   {
+    "slot": 12,
+    "expected": "Aki Kiryu",
+    "decoded": "Aki Kiryu",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "WBR",
+    "positionDecoded": "WBR"
+   },
+   {
+    "slot": 13,
+    "expected": "Sakurako Ohashi",
+    "decoded": "Sakurako Ohashi",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DC",
+    "positionDecoded": "DC"
+   },
+   {
+    "slot": 14,
+    "expected": "Nonoka Nagao",
+    "decoded": "Nonoka Nagao",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DL",
+    "positionDecoded": "DL"
+   },
+   {
+    "slot": 15,
+    "expected": "Momo Nakao",
+    "decoded": "Momo Nakao",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "MC",
+    "positionDecoded": "MC"
+   },
+   {
+    "slot": 16,
+    "expected": "Yurara Hamada",
+    "decoded": "Yurara Hamada",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "AMR",
+    "positionDecoded": "AMR"
+   },
+   {
+    "slot": 17,
+    "expected": "Miho Kamogawa",
+    "decoded": "Miho Kamogawa",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "AMC",
+    "positionDecoded": "AMC"
+   },
+   {
+    "slot": 18,
+    "expected": "Amaia Peña",
+    "decoded": "Amaia Peña",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "GK",
+    "positionDecoded": "GK"
+   },
+   {
+    "slot": 19,
+    "expected": "Laís Araújo",
+    "decoded": "Laís Araújo",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "AMC",
+    "positionDecoded": "AMC"
+   },
+   {
+    "slot": 20,
+    "expected": "Natalie Hammond",
+    "decoded": "Natalie Hammond",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DC",
+    "positionDecoded": "DC"
+   },
+   {
+    "slot": 21,
+    "expected": "Reina Nagashima",
+    "decoded": "Reina Nagashima",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DC",
+    "positionDecoded": "DC"
+   },
+   {
+    "slot": 22,
+    "expected": "Madoka Sakurai",
+    "decoded": "Madoka Sakurai",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DR",
+    "positionDecoded": "DR"
+   },
+   {
+    "slot": 23,
+    "expected": "Saori Takarada",
+    "decoded": "Saori Takarada",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DM",
+    "positionDecoded": "DM"
+   },
+   {
+    "slot": 24,
+    "expected": "Ena Takatsuka",
+    "decoded": "Ena Takatsuka",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "MC",
+    "positionDecoded": "MC"
+   },
+   {
+    "slot": 25,
+    "expected": "Miu Tochitani",
+    "decoded": "Miu Tochitani",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DL",
+    "positionDecoded": "DL"
+   },
+   {
+    "slot": 26,
+    "expected": "Miki Ito",
+    "decoded": "Miki Ito",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "AMC",
+    "positionDecoded": "AMC"
+   },
+   {
+    "slot": 27,
+    "expected": "Kotono Sakakibara",
+    "decoded": "Kotono Sakakibara",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "ML",
+    "positionDecoded": "ML"
+   },
+   {
+    "slot": 28,
+    "expected": "Abby Smothers",
+    "decoded": "Abby Smothers",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "AML",
+    "positionDecoded": "AML"
+   },
+   {
+    "slot": 29,
+    "expected": "Shiori Fukuda",
+    "decoded": "Shiori Fukuda",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "GK",
+    "positionDecoded": "GK"
+   },
+   {
+    "slot": 30,
+    "expected": "Wakaba Goto",
+    "decoded": "Wakaba Goto",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DC",
+    "positionDecoded": "DC"
+   },
+   {
+    "slot": 31,
+    "expected": "Yuna Takahashi",
+    "decoded": "Yuna Takahashi",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "ML",
+    "positionDecoded": "ML"
+   },
+   {
+    "slot": 32,
+    "expected": "Akimi Kawafune",
+    "decoded": "Akimi Kawafune",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "ST",
+    "positionDecoded": "ST"
+   },
+   {
+    "slot": 33,
+    "expected": "Taylor Ray",
+    "decoded": "Taylor Ray",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DM",
+    "positionDecoded": "DM"
+   },
+   {
+    "slot": 34,
+    "expected": "Sakura Iiyama",
+    "decoded": "Sakura Iiyama",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "DR",
+    "positionDecoded": "DR"
+   },
+   {
+    "slot": 35,
+    "expected": "Asuka Jimbo",
+    "decoded": "Asuka Jimbo",
+    "nameOk": true,
+    "shirtOk": true,
+    "teamOk": true,
+    "positionExpected": "ST",
+    "positionDecoded": "ST"
+   }
+  ]
+ },
+ "frameIdChecks": {
+  "2029-10-24": {
+   "frames": 23331,
+   "rows": [
+    {
+     "slot": 0,
+     "name": "Uruha Iwasaki",
+     "metadataPlayerId": 2000230459,
+     "framePlayerIds": [
+      2000230459
+     ],
+     "ok": true
+    },
+    {
+     "slot": 1,
+     "name": "Namie Shimabukuro",
+     "metadataPlayerId": 2000231621,
+     "framePlayerIds": [
+      2000231621
+     ],
+     "ok": true
+    },
+    {
+     "slot": 2,
+     "name": "Daria Sokołowska",
+     "metadataPlayerId": 2000341681,
+     "framePlayerIds": [
+      2000341681
+     ],
+     "ok": true
+    },
+    {
+     "slot": 3,
+     "name": "Riko Tsutsui",
+     "metadataPlayerId": 2000333853,
+     "framePlayerIds": [
+      2000333853
+     ],
+     "ok": true
+    },
+    {
+     "slot": 4,
+     "name": "Shuka Kitahara",
+     "metadataPlayerId": 2000333995,
+     "framePlayerIds": [
+      2000333995
+     ],
+     "ok": true
+    },
+    {
+     "slot": 5,
+     "name": "Yuna Hazekawa",
+     "metadataPlayerId": 2000458856,
+     "framePlayerIds": [
+      2000458856
+     ],
+     "ok": true
+    },
+    {
+     "slot": 6,
+     "name": "Yua Sasai",
+     "metadataPlayerId": 2000499814,
+     "framePlayerIds": [
+      2000499814
+     ],
+     "ok": true
+    },
+    {
+     "slot": 7,
+     "name": "Patrícia Barreiros",
+     "metadataPlayerId": 2000501451,
+     "framePlayerIds": [
+      2000501451
+     ],
+     "ok": true
+    },
+    {
+     "slot": 8,
+     "name": "Moe Tomoe",
+     "metadataPlayerId": 2000436715,
+     "framePlayerIds": [
+      2000436715
+     ],
+     "ok": true
+    },
+    {
+     "slot": 9,
+     "name": "Emma Viklund",
+     "metadataPlayerId": 2000257160,
+     "framePlayerIds": [
+      2000257160
+     ],
+     "ok": true
+    },
+    {
+     "slot": 10,
+     "name": "Mayu Otake",
+     "metadataPlayerId": 2000335276,
+     "framePlayerIds": [
+      2000335276
+     ],
+     "ok": true
+    },
+    {
+     "slot": 11,
+     "name": "Momoka Ikeda",
+     "metadataPlayerId": 2000496502,
+     "framePlayerIds": [
+      2000496502
+     ],
+     "ok": true
+    },
+    {
+     "slot": 12,
+     "name": "Aki Kiryu",
+     "metadataPlayerId": 2000335272,
+     "framePlayerIds": [
+      2000335272
+     ],
+     "ok": true
+    },
+    {
+     "slot": 13,
+     "name": "Sakurako Ohashi",
+     "metadataPlayerId": 2000571332,
+     "framePlayerIds": [
+      2000571332
+     ],
+     "ok": true
+    },
+    {
+     "slot": 14,
+     "name": "Nonoka Nagao",
+     "metadataPlayerId": 2000580551,
+     "framePlayerIds": [
+      2000580551
+     ],
+     "ok": true
+    },
+    {
+     "slot": 15,
+     "name": "Momo Nakao",
+     "metadataPlayerId": 2000444084,
+     "framePlayerIds": [
+      2000444084
+     ],
+     "ok": true
+    },
+    {
+     "slot": 16,
+     "name": "Yurara Hamada",
+     "metadataPlayerId": 2000489162,
+     "framePlayerIds": [
+      2000489162
+     ],
+     "ok": true
+    },
+    {
+     "slot": 17,
+     "name": "Miho Kamogawa",
+     "metadataPlayerId": 2000232058,
+     "framePlayerIds": [
+      2000232058
+     ],
+     "ok": true
+    },
+    {
+     "slot": 18,
+     "name": "Amaia Peña",
+     "metadataPlayerId": 2000171004,
+     "framePlayerIds": [
+      2000171004
+     ],
+     "ok": true
+    },
+    {
+     "slot": 19,
+     "name": "Laís Araújo",
+     "metadataPlayerId": 2000317601,
+     "framePlayerIds": [
+      2000317601
+     ],
+     "ok": true
+    },
+    {
+     "slot": 20,
+     "name": "Natalie Hammond",
+     "metadataPlayerId": 2000539997,
+     "framePlayerIds": [
+      2000539997
+     ],
+     "ok": true
+    },
+    {
+     "slot": 21,
+     "name": "Reina Nagashima",
+     "metadataPlayerId": 2000232536,
+     "framePlayerIds": [
+      2000232536
+     ],
+     "ok": true
+    },
+    {
+     "slot": 22,
+     "name": "Madoka Sakurai",
+     "metadataPlayerId": 2000436714,
+     "framePlayerIds": [
+      2000436714
+     ],
+     "ok": true
+    },
+    {
+     "slot": 23,
+     "name": "Saori Takarada",
+     "metadataPlayerId": 2000256912,
+     "framePlayerIds": [
+      2000256912
+     ],
+     "ok": true
+    },
+    {
+     "slot": 24,
+     "name": "Ena Takatsuka",
+     "metadataPlayerId": 2000334560,
+     "framePlayerIds": [
+      2000334560
+     ],
+     "ok": true
+    },
+    {
+     "slot": 25,
+     "name": "Miu Tochitani",
+     "metadataPlayerId": 2000341999,
+     "framePlayerIds": [
+      2000341999
+     ],
+     "ok": true
+    },
+    {
+     "slot": 26,
+     "name": "Miki Ito",
+     "metadataPlayerId": 2000234260,
+     "framePlayerIds": [
+      2000234260
+     ],
+     "ok": true
+    },
+    {
+     "slot": 27,
+     "name": "Kotono Sakakibara",
+     "metadataPlayerId": 2000357473,
+     "framePlayerIds": [
+      2000357473
+     ],
+     "ok": true
+    },
+    {
+     "slot": 28,
+     "name": "Abby Smothers",
+     "metadataPlayerId": 2000568094,
+     "framePlayerIds": [
+      2000568094
+     ],
+     "ok": true
+    },
+    {
+     "slot": 29,
+     "name": "Shiori Fukuda",
+     "metadataPlayerId": 2000232484,
+     "framePlayerIds": [
+      2000232484
+     ],
+     "ok": true
+    },
+    {
+     "slot": 30,
+     "name": "Wakaba Goto",
+     "metadataPlayerId": 2000334570,
+     "framePlayerIds": [
+      2000334570
+     ],
+     "ok": true
+    },
+    {
+     "slot": 31,
+     "name": "Yuna Takahashi",
+     "metadataPlayerId": 2000467517,
+     "framePlayerIds": [
+      2000467517
+     ],
+     "ok": true
+    },
+    {
+     "slot": 32,
+     "name": "Akimi Kawafune",
+     "metadataPlayerId": 2000231168,
+     "framePlayerIds": [
+      2000231168
+     ],
+     "ok": true
+    },
+    {
+     "slot": 33,
+     "name": "Taylor Ray",
+     "metadataPlayerId": 2000147908,
+     "framePlayerIds": [
+      2000147908
+     ],
+     "ok": true
+    },
+    {
+     "slot": 34,
+     "name": "Sakura Iiyama",
+     "metadataPlayerId": 2002088093,
+     "framePlayerIds": [
+      2002088093
+     ],
+     "ok": true
+    },
+    {
+     "slot": 35,
+     "name": "Asuka Jimbo",
+     "metadataPlayerId": 2002088096,
+     "framePlayerIds": [
+      2002088096
+     ],
+     "ok": true
+    }
+   ],
+   "ok": 36,
+   "total": 36
+  },
+  "2029-10-13": {
+   "frames": 25073,
+   "rows": [
+    {
+     "slot": 0,
+     "name": "Uruha Iwasaki",
+     "metadataPlayerId": 2000230459,
+     "framePlayerIds": [
+      2000230459
+     ],
+     "ok": true
+    },
+    {
+     "slot": 1,
+     "name": "Namie Shimabukuro",
+     "metadataPlayerId": 2000231621,
+     "framePlayerIds": [
+      2000231621
+     ],
+     "ok": true
+    },
+    {
+     "slot": 2,
+     "name": "Daria Sokołowska",
+     "metadataPlayerId": 2000341681,
+     "framePlayerIds": [
+      2000341681
+     ],
+     "ok": true
+    },
+    {
+     "slot": 3,
+     "name": "Riko Tsutsui",
+     "metadataPlayerId": 2000333853,
+     "framePlayerIds": [
+      2000333853
+     ],
+     "ok": true
+    },
+    {
+     "slot": 4,
+     "name": "Shuka Kitahara",
+     "metadataPlayerId": 2000333995,
+     "framePlayerIds": [
+      2000333995
+     ],
+     "ok": true
+    },
+    {
+     "slot": 5,
+     "name": "Yuna Hazekawa",
+     "metadataPlayerId": 2000458856,
+     "framePlayerIds": [
+      2000458856
+     ],
+     "ok": true
+    },
+    {
+     "slot": 6,
+     "name": "Yua Sasai",
+     "metadataPlayerId": 2000499814,
+     "framePlayerIds": [
+      2000499814
+     ],
+     "ok": true
+    },
+    {
+     "slot": 7,
+     "name": "Patrícia Barreiros",
+     "metadataPlayerId": 2000501451,
+     "framePlayerIds": [
+      2000501451
+     ],
+     "ok": true
+    },
+    {
+     "slot": 8,
+     "name": "Moe Tomoe",
+     "metadataPlayerId": 2000436715,
+     "framePlayerIds": [
+      2000436715
+     ],
+     "ok": true
+    },
+    {
+     "slot": 9,
+     "name": "Emma Viklund",
+     "metadataPlayerId": 2000257160,
+     "framePlayerIds": [
+      2000257160
+     ],
+     "ok": true
+    },
+    {
+     "slot": 10,
+     "name": "Mayu Otake",
+     "metadataPlayerId": 2000335276,
+     "framePlayerIds": [
+      2000335276
+     ],
+     "ok": true
+    },
+    {
+     "slot": 11,
+     "name": "Momoka Ikeda",
+     "metadataPlayerId": 2000496502,
+     "framePlayerIds": [
+      2000496502
+     ],
+     "ok": true
+    },
+    {
+     "slot": 12,
+     "name": "Aki Kiryu",
+     "metadataPlayerId": 2000335272,
+     "framePlayerIds": [
+      2000335272
+     ],
+     "ok": true
+    },
+    {
+     "slot": 13,
+     "name": "Sakurako Ohashi",
+     "metadataPlayerId": 2000571332,
+     "framePlayerIds": [
+      2000571332
+     ],
+     "ok": true
+    },
+    {
+     "slot": 14,
+     "name": "Nonoka Nagao",
+     "metadataPlayerId": 2000580551,
+     "framePlayerIds": [
+      2000580551
+     ],
+     "ok": true
+    },
+    {
+     "slot": 15,
+     "name": "Momo Nakao",
+     "metadataPlayerId": 2000444084,
+     "framePlayerIds": [
+      2000444084
+     ],
+     "ok": true
+    },
+    {
+     "slot": 16,
+     "name": "Yurara Hamada",
+     "metadataPlayerId": 2000489162,
+     "framePlayerIds": [
+      2000489162
+     ],
+     "ok": true
+    },
+    {
+     "slot": 17,
+     "name": "Miho Kamogawa",
+     "metadataPlayerId": 2000232058,
+     "framePlayerIds": [
+      2000232058
+     ],
+     "ok": true
+    },
+    {
+     "slot": 18,
+     "name": "Kaede Adachi",
+     "metadataPlayerId": 2000406853,
+     "framePlayerIds": [
+      2000406853
+     ],
+     "ok": true
+    },
+    {
+     "slot": 19,
+     "name": "Wakana Onishi",
+     "metadataPlayerId": 2000436713,
+     "framePlayerIds": [
+      2000436713
+     ],
+     "ok": true
+    },
+    {
+     "slot": 20,
+     "name": "Makoto Hasuwa",
+     "metadataPlayerId": 2000232053,
+     "framePlayerIds": [
+      2000232053
+     ],
+     "ok": true
+    },
+    {
+     "slot": 21,
+     "name": "Uno Shiragaki",
+     "metadataPlayerId": 2000333926,
+     "framePlayerIds": [
+      2000333926
+     ],
+     "ok": true
+    },
+    {
+     "slot": 22,
+     "name": "Ena Ochiai",
+     "metadataPlayerId": 2000406293,
+     "framePlayerIds": [
+      2000406293
+     ],
+     "ok": true
+    },
+    {
+     "slot": 23,
+     "name": "Ami Kitai",
+     "metadataPlayerId": 2002088497,
+     "framePlayerIds": [
+      2002088497
+     ],
+     "ok": true
+    },
+    {
+     "slot": 24,
+     "name": "Ririka Nedu",
+     "metadataPlayerId": 2000406863,
+     "framePlayerIds": [
+      2000406863
+     ],
+     "ok": true
+    },
+    {
+     "slot": 25,
+     "name": "Mai Kokubo",
+     "metadataPlayerId": 2000568294,
+     "framePlayerIds": [
+      2000568294
+     ],
+     "ok": true
+    },
+    {
+     "slot": 26,
+     "name": "Mikuka Mitamura",
+     "metadataPlayerId": 2002108206,
+     "framePlayerIds": [
+      2002108206
+     ],
+     "ok": true
+    },
+    {
+     "slot": 27,
+     "name": "Sanne Lekven",
+     "metadataPlayerId": 2000224241,
+     "framePlayerIds": [
+      2000224241
+     ],
+     "ok": true
+    },
+    {
+     "slot": 28,
+     "name": "Nonoka Shinjo",
+     "metadataPlayerId": 2002088498,
+     "framePlayerIds": [
+      2002088498
+     ],
+     "ok": true
+    },
+    {
+     "slot": 29,
+     "name": "Miku Shimizu",
+     "metadataPlayerId": 2000496094,
+     "framePlayerIds": [
+      2000496094
+     ],
+     "ok": true
+    },
+    {
+     "slot": 30,
+     "name": "Sumire Suzuki",
+     "metadataPlayerId": 2000496770,
+     "framePlayerIds": [
+      2000496770
+     ],
+     "ok": true
+    },
+    {
+     "slot": 31,
+     "name": "Momoka Terakado",
+     "metadataPlayerId": 2002108203,
+     "framePlayerIds": [
+      2002108203
+     ],
+     "ok": true
+    },
+    {
+     "slot": 32,
+     "name": "Miku Kojima",
+     "metadataPlayerId": 2000170153,
+     "framePlayerIds": [
+      2000170153
+     ],
+     "ok": true
+    },
+    {
+     "slot": 33,
+     "name": "Chihiro Tachikawa",
+     "metadataPlayerId": 2002088493,
+     "framePlayerIds": [
+      2002088493
+     ],
+     "ok": true
+    },
+    {
+     "slot": 34,
+     "name": "Shiori Ohori",
+     "metadataPlayerId": 2002088494,
+     "framePlayerIds": [
+      2002088494
+     ],
+     "ok": true
+    },
+    {
+     "slot": 35,
+     "name": "Maho Kubota",
+     "metadataPlayerId": 2000496775,
+     "framePlayerIds": [
+      2000496775
+     ],
+     "ok": true
+    }
+   ],
+   "ok": 36,
+   "total": 36
+  }
+ },
+ "csvAttributeCheck": {
+  "players": 18,
+  "found": 18,
+  "attrOk": 484,
+  "attrTotal": 512,
+  "rows": [
+   {
+    "name": "Yuna Hazekawa",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 9,
+      "raw": 45,
+      "display": 9,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 1,
+      "raw": 3,
+      "display": 1,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 13,
+      "raw": 67,
+      "display": 13,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 14,
+      "raw": 69,
+      "display": 14,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 10,
+      "raw": 49,
+      "display": 10,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 14,
+      "raw": 68,
+      "display": 14,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 7,
+      "raw": 34,
+      "display": 7,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 8,
+      "raw": 38,
+      "display": 8,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 15,
+      "raw": 75,
+      "display": 15,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 6,
+      "raw": 29,
+      "display": 6,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": 118,
+    "csvPA": 138,
+    "fmlensCA": 110,
+    "fmlensPA": 120,
+    "csvHeight": 163,
+    "fmlensHeight": 163
+   },
+   {
+    "name": "Yurara Hamada",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 8,
+      "raw": 42,
+      "display": 8,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 14,
+      "raw": 71,
+      "display": 14,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 8,
+      "raw": 38,
+      "display": 8,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 8,
+      "raw": 39,
+      "display": 8,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 16,
+      "raw": 79,
+      "display": 16,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 7,
+      "raw": 33,
+      "display": 7,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 16,
+      "raw": 80,
+      "display": 16,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 7,
+      "raw": 35,
+      "display": 7,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 5,
+      "raw": 27,
+      "display": 5,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 10,
+      "raw": 49,
+      "display": 10,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": 110,
+    "csvPA": 138,
+    "fmlensCA": 110,
+    "fmlensPA": 123,
+    "csvHeight": 161,
+    "fmlensHeight": 161
+   },
+   {
+    "name": "Patricia Barreiros",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 15,
+      "raw": 75,
+      "display": 15,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 7,
+      "raw": 34,
+      "display": 7,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 2,
+      "raw": 10,
+      "display": 2,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 8,
+      "raw": 42,
+      "display": 8,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 10,
+      "raw": 51,
+      "display": 10,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 10,
+      "raw": 48,
+      "display": 10,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 14,
+      "raw": 71,
+      "display": 14,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 14,
+      "raw": 71,
+      "display": 14,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 8,
+      "raw": 39,
+      "display": 8,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 9,
+      "raw": 45,
+      "display": 9,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 10,
+      "raw": 48,
+      "display": 10,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 10,
+      "raw": 49,
+      "display": 10,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 9,
+      "raw": 43,
+      "display": 9,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 10,
+      "raw": 51,
+      "display": 10,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": 110,
+    "csvPA": 120,
+    "fmlensCA": 108,
+    "fmlensPA": 118,
+    "csvHeight": 160,
+    "fmlensHeight": 160
+   },
+   {
+    "name": "Emma Viklund",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 14,
+      "raw": 69,
+      "display": 14,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 8,
+      "raw": 42,
+      "display": 8,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 10,
+      "raw": 48,
+      "display": 10,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 13,
+      "raw": 67,
+      "display": 13,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 9,
+      "raw": 43,
+      "display": 9,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 16,
+      "raw": 80,
+      "display": 16,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 10,
+      "raw": 49,
+      "display": 10,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 7,
+      "raw": 35,
+      "display": 7,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": 125,
+    "csvPA": 135,
+    "fmlensCA": 114,
+    "fmlensPA": 125,
+    "csvHeight": 165,
+    "fmlensHeight": 165
+   },
+   {
+    "name": "Riko Tsutsui",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 14,
+      "raw": 68,
+      "display": 14,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 7,
+      "raw": 35,
+      "display": 7,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 8,
+      "raw": 38,
+      "display": 8,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 8,
+      "raw": 40,
+      "display": 8,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 7,
+      "raw": 37,
+      "display": 7,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 8,
+      "raw": 40,
+      "display": 8,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": 112,
+    "csvPA": 115,
+    "fmlensCA": 109,
+    "fmlensPA": 115,
+    "csvHeight": 169,
+    "fmlensHeight": 169
+   },
+   {
+    "name": "Moe Tomoe",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 13,
+      "raw": 67,
+      "display": 13,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 9,
+      "raw": 45,
+      "display": 9,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 10,
+      "raw": 51,
+      "display": 10,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 5,
+      "raw": 23,
+      "display": 5,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 8,
+      "raw": 42,
+      "display": 8,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 14,
+      "raw": 68,
+      "display": 14,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 10,
+      "raw": 48,
+      "display": 10,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 15,
+      "raw": 75,
+      "display": 15,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 8,
+      "raw": 39,
+      "display": 8,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 10,
+      "raw": 49,
+      "display": 10,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 8,
+      "raw": 41,
+      "display": 8,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 15,
+      "raw": 76,
+      "display": 15,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": 125,
+    "csvPA": 130,
+    "fmlensCA": 104,
+    "fmlensPA": 123,
+    "csvHeight": 163,
+    "fmlensHeight": 163
+   },
+   {
+    "name": "Kanami Shinbori",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-09-16",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 15,
+      "raw": 75,
+      "display": 15,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 10,
+      "raw": 49,
+      "display": 10,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 3,
+      "raw": 16,
+      "display": 3,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 8,
+      "raw": 42,
+      "display": 8,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 7,
+      "raw": 37,
+      "display": 7,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 7,
+      "raw": 37,
+      "display": 7,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 4,
+      "raw": 22,
+      "display": 4,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 6,
+      "raw": 30,
+      "display": 6,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 6,
+      "raw": 30,
+      "display": 6,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 6,
+      "raw": 31,
+      "display": 6,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 8,
+      "raw": 39,
+      "display": 8,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 7,
+      "raw": 37,
+      "display": 7,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": 110,
+    "csvPA": 130,
+    "fmlensCA": 103,
+    "fmlensPA": 106,
+    "csvHeight": 165,
+    "fmlensHeight": 165
+   },
+   {
+    "name": "Daria Sokolowska",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 10,
+      "raw": 49,
+      "display": 10,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 15,
+      "raw": 75,
+      "display": 15,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 15,
+      "raw": 76,
+      "display": 15,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 14,
+      "raw": 69,
+      "display": 14,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 8,
+      "raw": 40,
+      "display": 8,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 9,
+      "raw": 45,
+      "display": 9,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 8,
+      "raw": 41,
+      "display": 8,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 10,
+      "raw": 49,
+      "display": 10,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 8,
+      "raw": 42,
+      "display": 8,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 5,
+      "raw": 25,
+      "display": 5,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": 125,
+    "csvPA": 130,
+    "fmlensCA": 126,
+    "fmlensPA": 130,
+    "csvHeight": 171,
+    "fmlensHeight": 171
+   },
+   {
+    "name": "Miho Kamogawa",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 14,
+      "raw": 68,
+      "display": 14,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 6,
+      "raw": 32,
+      "display": 6,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 9,
+      "raw": 43,
+      "display": 9,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 5,
+      "raw": 24,
+      "display": 5,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 5,
+      "raw": 26,
+      "display": 5,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 5,
+      "raw": 23,
+      "display": 5,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 8,
+      "raw": 38,
+      "display": 8,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": null,
+    "csvPA": null,
+    "fmlensCA": 111,
+    "fmlensPA": 125,
+    "csvHeight": 157,
+    "fmlensHeight": 157
+   },
+   {
+    "name": "Shuka Kitahara",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 4,
+      "raw": 18,
+      "display": 4,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 4,
+      "raw": 20,
+      "display": 4,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 14,
+      "raw": 68,
+      "display": 14,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 9,
+      "raw": 45,
+      "display": 9,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 15,
+      "raw": 73,
+      "display": 15,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 14,
+      "raw": 69,
+      "display": 14,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 8,
+      "raw": 38,
+      "display": 8,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 15,
+      "raw": 76,
+      "display": 15,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 13,
+      "raw": 67,
+      "display": 13,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 5,
+      "raw": 25,
+      "display": 5,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 6,
+      "raw": 29,
+      "display": 6,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 4,
+      "raw": 22,
+      "display": 4,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": null,
+    "csvPA": null,
+    "fmlensCA": 112,
+    "fmlensPA": 119,
+    "csvHeight": 153,
+    "fmlensHeight": 153
+   },
+   {
+    "name": "Momo Nakao",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 4,
+      "raw": 18,
+      "display": 4,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 3,
+      "raw": 13,
+      "display": 3,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 15,
+      "raw": 73,
+      "display": 15,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 13,
+      "raw": 67,
+      "display": 13,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 4,
+      "raw": 20,
+      "display": 4,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 8,
+      "raw": 38,
+      "display": 8,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 10,
+      "raw": 48,
+      "display": 10,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 10,
+      "raw": 51,
+      "display": 10,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 8,
+      "raw": 42,
+      "display": 8,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 7,
+      "raw": 35,
+      "display": 7,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 10,
+      "raw": 51,
+      "display": 10,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": null,
+    "csvPA": null,
+    "fmlensCA": 97,
+    "fmlensPA": 124,
+    "csvHeight": 157,
+    "fmlensHeight": 157
+   },
+   {
+    "name": "Aki Kiryu",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 5,
+      "raw": 26,
+      "display": 5,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 6,
+      "raw": 31,
+      "display": 6,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 13,
+      "raw": 67,
+      "display": 13,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 13,
+      "raw": 67,
+      "display": 13,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 14,
+      "raw": 69,
+      "display": 14,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 7,
+      "raw": 37,
+      "display": 7,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 8,
+      "raw": 42,
+      "display": 8,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 8,
+      "raw": 38,
+      "display": 8,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 7,
+      "raw": 36,
+      "display": 7,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": null,
+    "csvPA": null,
+    "fmlensCA": 101,
+    "fmlensPA": 115,
+    "csvHeight": 160,
+    "fmlensHeight": 160
+   },
+   {
+    "name": "Sakurako Ohashi",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 16,
+      "raw": 80,
+      "display": 16,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 4,
+      "raw": 22,
+      "display": 4,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 10,
+      "raw": 51,
+      "display": 10,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 15,
+      "raw": 76,
+      "display": 15,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 7,
+      "raw": 37,
+      "display": 7,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 6,
+      "raw": 30,
+      "display": 6,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 15,
+      "raw": 75,
+      "display": 15,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 3,
+      "raw": 16,
+      "display": 3,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 5,
+      "raw": 27,
+      "display": 5,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": null,
+    "csvPA": null,
+    "fmlensCA": 102,
+    "fmlensPA": 120,
+    "csvHeight": 165,
+    "fmlensHeight": 165
+   },
+   {
+    "name": "Mayu Otake",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 11,
+      "raw": 10,
+      "display": 2,
+      "ok": false
+     },
+     "Pace": {
+      "csv": 11,
+      "raw": 30,
+      "display": 6,
+      "ok": false
+     },
+     "Jumping Reach": {
+      "csv": 10,
+      "raw": 44,
+      "display": 9,
+      "ok": false
+     },
+     "Strength": {
+      "csv": 14,
+      "raw": 18,
+      "display": 4,
+      "ok": false
+     },
+     "Stamina": {
+      "csv": 11,
+      "raw": 42,
+      "display": 8,
+      "ok": false
+     },
+     "Natural Fitness": {
+      "csv": 13,
+      "raw": 98,
+      "display": 20,
+      "ok": false
+     },
+     "Anticipation": {
+      "csv": 13,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Decisions": {
+      "csv": 12,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Concentration": {
+      "csv": 11,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Positioning": {
+      "csv": 6,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Tackling": {
+      "csv": 6,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Marking": {
+      "csv": 7,
+      "raw": 2,
+      "display": 1,
+      "ok": false
+     },
+     "Passing": {
+      "csv": 12,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Technique": {
+      "csv": 13,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "First Touch": {
+      "csv": 12,
+      "raw": 3,
+      "display": 1,
+      "ok": false
+     },
+     "Crossing": {
+      "csv": 9,
+      "raw": 7,
+      "display": 1,
+      "ok": false
+     },
+     "Finishing": {
+      "csv": 12,
+      "raw": 39,
+      "display": 8,
+      "ok": false
+     },
+     "Off The Ball": {
+      "csv": 14,
+      "raw": 37,
+      "display": 7,
+      "ok": false
+     },
+     "Aggression": {
+      "csv": 11,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Bravery": {
+      "csv": 14,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Composure": {
+      "csv": 13,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Teamwork": {
+      "csv": 10,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Work Rate": {
+      "csv": 15,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Vision": {
+      "csv": 13,
+      "raw": 19,
+      "display": 4,
+      "ok": false
+     },
+     "Dribbling": {
+      "csv": 12,
+      "raw": 16,
+      "display": 3,
+      "ok": false
+     },
+     "Long Shots": {
+      "csv": 10,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Heading": {
+      "csv": 13,
+      "raw": 44,
+      "display": 9,
+      "ok": false
+     },
+     "Leadership": {
+      "csv": 10,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     }
+    },
+    "attrOk": 0,
+    "attrTotal": 28,
+    "mismatches": {
+     "Acceleration": {
+      "csv": 11,
+      "raw": 10,
+      "display": 2,
+      "ok": false
+     },
+     "Pace": {
+      "csv": 11,
+      "raw": 30,
+      "display": 6,
+      "ok": false
+     },
+     "Jumping Reach": {
+      "csv": 10,
+      "raw": 44,
+      "display": 9,
+      "ok": false
+     },
+     "Strength": {
+      "csv": 14,
+      "raw": 18,
+      "display": 4,
+      "ok": false
+     },
+     "Stamina": {
+      "csv": 11,
+      "raw": 42,
+      "display": 8,
+      "ok": false
+     },
+     "Natural Fitness": {
+      "csv": 13,
+      "raw": 98,
+      "display": 20,
+      "ok": false
+     },
+     "Anticipation": {
+      "csv": 13,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Decisions": {
+      "csv": 12,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Concentration": {
+      "csv": 11,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Positioning": {
+      "csv": 6,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Tackling": {
+      "csv": 6,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Marking": {
+      "csv": 7,
+      "raw": 2,
+      "display": 1,
+      "ok": false
+     },
+     "Passing": {
+      "csv": 12,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Technique": {
+      "csv": 13,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "First Touch": {
+      "csv": 12,
+      "raw": 3,
+      "display": 1,
+      "ok": false
+     },
+     "Crossing": {
+      "csv": 9,
+      "raw": 7,
+      "display": 1,
+      "ok": false
+     },
+     "Finishing": {
+      "csv": 12,
+      "raw": 39,
+      "display": 8,
+      "ok": false
+     },
+     "Off The Ball": {
+      "csv": 14,
+      "raw": 37,
+      "display": 7,
+      "ok": false
+     },
+     "Aggression": {
+      "csv": 11,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Bravery": {
+      "csv": 14,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Composure": {
+      "csv": 13,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Teamwork": {
+      "csv": 10,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Work Rate": {
+      "csv": 15,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Vision": {
+      "csv": 13,
+      "raw": 19,
+      "display": 4,
+      "ok": false
+     },
+     "Dribbling": {
+      "csv": 12,
+      "raw": 16,
+      "display": 3,
+      "ok": false
+     },
+     "Long Shots": {
+      "csv": 10,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     },
+     "Heading": {
+      "csv": 13,
+      "raw": 44,
+      "display": 9,
+      "ok": false
+     },
+     "Leadership": {
+      "csv": 10,
+      "raw": 0,
+      "display": 1,
+      "ok": false
+     }
+    },
+    "csvCA": null,
+    "csvPA": null,
+    "fmlensCA": 148,
+    "fmlensPA": 16128,
+    "csvHeight": 164,
+    "fmlensHeight": null
+   },
+   {
+    "name": "Yua Sasai",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 8,
+      "raw": 39,
+      "display": 8,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 14,
+      "raw": 71,
+      "display": 14,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 14,
+      "raw": 68,
+      "display": 14,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 13,
+      "raw": 66,
+      "display": 13,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 16,
+      "raw": 80,
+      "display": 16,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 13,
+      "raw": 67,
+      "display": 13,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 16,
+      "raw": 81,
+      "display": 16,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 10,
+      "raw": 51,
+      "display": 10,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": null,
+    "csvPA": null,
+    "fmlensCA": 128,
+    "fmlensPA": 146,
+    "csvHeight": 168,
+    "fmlensHeight": 168
+   },
+   {
+    "name": "Namie Shimabukuro",
+    "csv": "player_attributes_fp_0_t3wh.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 4,
+      "raw": 22,
+      "display": 4,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 13,
+      "raw": 63,
+      "display": 13,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 9,
+      "raw": 44,
+      "display": 9,
+      "ok": true
+     },
+     "Tackling": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Marking": {
+      "csv": 8,
+      "raw": 41,
+      "display": 8,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 14,
+      "raw": 68,
+      "display": 14,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 14,
+      "raw": 68,
+      "display": 14,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Crossing": {
+      "csv": 11,
+      "raw": 53,
+      "display": 11,
+      "ok": true
+     },
+     "Finishing": {
+      "csv": 6,
+      "raw": 32,
+      "display": 6,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 8,
+      "raw": 40,
+      "display": 8,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 15,
+      "raw": 75,
+      "display": 15,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 14,
+      "raw": 69,
+      "display": 14,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Dribbling": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Long Shots": {
+      "csv": 4,
+      "raw": 22,
+      "display": 4,
+      "ok": true
+     },
+     "Heading": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 6,
+      "raw": 30,
+      "display": 6,
+      "ok": true
+     }
+    },
+    "attrOk": 28,
+    "attrTotal": 28,
+    "mismatches": {},
+    "csvCA": null,
+    "csvPA": null,
+    "fmlensCA": 108,
+    "fmlensPA": 120,
+    "csvHeight": 156,
+    "fmlensHeight": 156
+   },
+   {
+    "name": "Uruha Iwasaki",
+    "csv": "player_attributes_gk_1_e6xi.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 9,
+      "raw": 45,
+      "display": 9,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 8,
+      "raw": 41,
+      "display": 8,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 8,
+      "raw": 38,
+      "display": 8,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 3,
+      "raw": 15,
+      "display": 3,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 13,
+      "raw": 64,
+      "display": 13,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 11,
+      "raw": 57,
+      "display": 11,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 3,
+      "raw": 14,
+      "display": 3,
+      "ok": true
+     },
+     "Punching": {
+      "csv": 5,
+      "raw": 25,
+      "display": 5,
+      "ok": true
+     },
+     "Reflexes": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Rushing Out": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Throwing": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Handling": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Kicking": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "One On Ones": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Aerial Reach": {
+      "csv": 11,
+      "raw": 54,
+      "display": 11,
+      "ok": true
+     },
+     "Command Of Area": {
+      "csv": 13,
+      "raw": 65,
+      "display": 13,
+      "ok": true
+     },
+     "Communication": {
+      "csv": 11,
+      "raw": 55,
+      "display": 11,
+      "ok": true
+     },
+     "Eccentricity": {
+      "csv": 5,
+      "raw": 25,
+      "display": 5,
+      "ok": true
+     }
+    },
+    "attrOk": 32,
+    "attrTotal": 32,
+    "mismatches": {},
+    "csvCA": 100,
+    "csvPA": 112,
+    "fmlensCA": 102,
+    "fmlensPA": 112,
+    "csvHeight": 171,
+    "fmlensHeight": 171
+   },
+   {
+    "name": "Momoka Ikeda",
+    "csv": "player_attributes_gk_1_e6xi.csv",
+    "fmlensDate": "2029-10-24",
+    "found": true,
+    "attributes": {
+     "Acceleration": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Pace": {
+      "csv": 14,
+      "raw": 69,
+      "display": 14,
+      "ok": true
+     },
+     "Jumping Reach": {
+      "csv": 12,
+      "raw": 62,
+      "display": 12,
+      "ok": true
+     },
+     "Strength": {
+      "csv": 4,
+      "raw": 18,
+      "display": 4,
+      "ok": true
+     },
+     "Stamina": {
+      "csv": 2,
+      "raw": 12,
+      "display": 2,
+      "ok": true
+     },
+     "Natural Fitness": {
+      "csv": 12,
+      "raw": 59,
+      "display": 12,
+      "ok": true
+     },
+     "Anticipation": {
+      "csv": 11,
+      "raw": 56,
+      "display": 11,
+      "ok": true
+     },
+     "Decisions": {
+      "csv": 12,
+      "raw": 61,
+      "display": 12,
+      "ok": true
+     },
+     "Concentration": {
+      "csv": 15,
+      "raw": 74,
+      "display": 15,
+      "ok": true
+     },
+     "Positioning": {
+      "csv": 9,
+      "raw": 46,
+      "display": 9,
+      "ok": true
+     },
+     "Passing": {
+      "csv": 9,
+      "raw": 47,
+      "display": 9,
+      "ok": true
+     },
+     "Technique": {
+      "csv": 3,
+      "raw": 17,
+      "display": 3,
+      "ok": true
+     },
+     "First Touch": {
+      "csv": 3,
+      "raw": 17,
+      "display": 3,
+      "ok": true
+     },
+     "Off The Ball": {
+      "csv": 3,
+      "raw": 15,
+      "display": 3,
+      "ok": true
+     },
+     "Aggression": {
+      "csv": 6,
+      "raw": 30,
+      "display": 6,
+      "ok": true
+     },
+     "Bravery": {
+      "csv": 16,
+      "raw": 78,
+      "display": 16,
+      "ok": true
+     },
+     "Composure": {
+      "csv": 8,
+      "raw": 41,
+      "display": 8,
+      "ok": true
+     },
+     "Teamwork": {
+      "csv": 8,
+      "raw": 39,
+      "display": 8,
+      "ok": true
+     },
+     "Work Rate": {
+      "csv": 5,
+      "raw": 26,
+      "display": 5,
+      "ok": true
+     },
+     "Vision": {
+      "csv": 7,
+      "raw": 36,
+      "display": 7,
+      "ok": true
+     },
+     "Leadership": {
+      "csv": 4,
+      "raw": 22,
+      "display": 4,
+      "ok": true
+     },
+     "Punching": {
+      "csv": 10,
+      "raw": 50,
+      "display": 10,
+      "ok": true
+     },
+     "Reflexes": {
+      "csv": 14,
+      "raw": 70,
+      "display": 14,
+      "ok": true
+     },
+     "Rushing Out": {
+      "csv": 5,
+      "raw": 25,
+      "display": 5,
+      "ok": true
+     },
+     "Throwing": {
+      "csv": 10,
+      "raw": 51,
+      "display": 10,
+      "ok": true
+     },
+     "Handling": {
+      "csv": 14,
+      "raw": 72,
+      "display": 14,
+      "ok": true
+     },
+     "Kicking": {
+      "csv": 12,
+      "raw": 58,
+      "display": 12,
+      "ok": true
+     },
+     "One On Ones": {
+      "csv": 12,
+      "raw": 60,
+      "display": 12,
+      "ok": true
+     },
+     "Aerial Reach": {
+      "csv": 6,
+      "raw": 28,
+      "display": 6,
+      "ok": true
+     },
+     "Command Of Area": {
+      "csv": 10,
+      "raw": 52,
+      "display": 10,
+      "ok": true
+     },
+     "Communication": {
+      "csv": 7,
+      "raw": 35,
+      "display": 7,
+      "ok": true
+     },
+     "Eccentricity": {
+      "csv": 9,
+      "raw": 45,
+      "display": 9,
+      "ok": true
+     }
+    },
+    "attrOk": 32,
+    "attrTotal": 32,
+    "mismatches": {},
+    "csvCA": 100,
+    "csvPA": 130,
+    "fmlensCA": 91,
+    "fmlensPA": 130,
+    "csvHeight": 168,
+    "fmlensHeight": 168
+   }
+  ]
+ },
+ "anomalyCensus": {
+  "uniquePlayers": 165,
+  "anomalies": [
+   {
+    "name": "Mayu Otake",
+    "uid": 2000335276,
+    "lastSeen": "2029-10-24",
+    "dateOfBirth": "1997-01-30",
+    "currentAbility": 148,
+    "potentialAbility": 16128,
+    "heightCm": null,
+    "zeroAttributes": 26,
+    "attributes": 49
+   },
+   {
+    "name": "Aina Kakiuchi",
+    "uid": 2000494264,
+    "lastSeen": "2029-08-26",
+    "dateOfBirth": "1996-06-05",
+    "currentAbility": 63,
+    "potentialAbility": 16384,
+    "heightCm": null,
+    "zeroAttributes": 31,
+    "attributes": 49
+   },
+   {
+    "name": "Mizuki Sonoda",
+    "uid": 2000230728,
+    "lastSeen": "2029-09-01",
+    "dateOfBirth": "1996-11-21",
+    "currentAbility": 57,
+    "potentialAbility": 7424,
+    "heightCm": null,
+    "zeroAttributes": 27,
+    "attributes": 49
+   },
+   {
+    "name": "Ayaka Michigami",
+    "uid": 2000230777,
+    "lastSeen": "2029-09-01",
+    "dateOfBirth": "1994-07-27",
+    "currentAbility": 85,
+    "potentialAbility": 1025,
+    "heightCm": null,
+    "zeroAttributes": 26,
+    "attributes": 49
+   },
+   {
+    "name": "Eriko Goya",
+    "uid": 2000231456,
+    "lastSeen": "2029-09-01",
+    "dateOfBirth": "1997-01-27",
+    "currentAbility": 187,
+    "potentialAbility": 1025,
+    "heightCm": null,
+    "zeroAttributes": 23,
+    "attributes": 49
+   },
+   {
+    "name": "Ruka Norimatsu",
+    "uid": 2000230583,
+    "lastSeen": "2029-09-22",
+    "dateOfBirth": "1996-01-30",
+    "currentAbility": 135,
+    "potentialAbility": 5632,
+    "heightCm": null,
+    "zeroAttributes": 24,
+    "attributes": 49
+   },
+   {
+    "name": "Lauren Briggs",
+    "uid": 2000163813,
+    "lastSeen": "2029-10-07",
+    "dateOfBirth": "1996-04-24",
+    "currentAbility": 91,
+    "potentialAbility": 7169,
+    "heightCm": null,
+    "zeroAttributes": 28,
+    "attributes": 49
+   },
+   {
+    "name": "Rin Sumida",
+    "uid": 2000231906,
+    "lastSeen": "2029-10-07",
+    "dateOfBirth": "1996-01-12",
+    "currentAbility": 71,
+    "potentialAbility": 1025,
+    "heightCm": null,
+    "zeroAttributes": 26,
+    "attributes": 49
+   },
+   {
+    "name": "Laís Araújo",
+    "uid": 2000317601,
+    "lastSeen": "2029-10-24",
+    "dateOfBirth": "1996-03-16",
+    "currentAbility": 158,
+    "potentialAbility": 1024,
+    "heightCm": null,
+    "zeroAttributes": 30,
+    "attributes": 49
+   },
+   {
+    "name": "Miki Ito",
+    "uid": 2000234260,
+    "lastSeen": "2029-10-24",
+    "dateOfBirth": "1995-09-10",
+    "currentAbility": 142,
+    "potentialAbility": 7424,
+    "heightCm": null,
+    "zeroAttributes": 29,
+    "attributes": 49
+   }
+  ]
+ },
+ "jefCup20291013": [
+  {
+   "frameSlot": 18,
+   "teamSlot": 0,
+   "name": "Kaede Adachi",
+   "playerId": 2000406853,
+   "uid": 2000406853,
+   "shirtNumber": 13,
+   "position": "GK",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 110,
+    "potentialAbility": 120,
+    "heightCm": 165,
+    "dateOfBirth": "2007-11-01",
+    "weeklyWage": 225,
+    "currentReputation": 4899
+   },
+   "attributesRaw": {
+    "Corners": 13,
+    "Crossing": 10,
+    "Dribbling": 15,
+    "Finishing": 10,
+    "First Touch": 29,
+    "Free Kicks": 20,
+    "Heading": 1,
+    "Left Foot": 60,
+    "Long Shots": 10,
+    "Long Throws": 15,
+    "Marking": 15,
+    "Passing": 62,
+    "Penalty Taking": 15,
+    "Right Foot": 100,
+    "Tackling": 5,
+    "Technique": 40,
+    "Aggression": 70,
+    "Anticipation": 63,
+    "Bravery": 44,
+    "Composure": 60,
+    "Concentration": 61,
+    "Decisions": 61,
+    "Determination": 90,
+    "Flair": 5,
+    "Leadership": 59,
+    "Off The Ball": 5,
+    "Positioning": 62,
+    "Teamwork": 44,
+    "Vision": 57,
+    "Work Rate": 42,
+    "Acceleration": 37,
+    "Agility": 70,
+    "Balance": 56,
+    "Jumping Reach": 51,
+    "Natural Fitness": 45,
+    "Pace": 48,
+    "Stamina": 31,
+    "Strength": 51,
+    "Aerial Reach": 61,
+    "Command Of Area": 58,
+    "Communication": 61,
+    "Eccentricity": 25,
+    "Handling": 64,
+    "Kicking": 66,
+    "One On Ones": 63,
+    "Punching": 55,
+    "Reflexes": 62,
+    "Rushing Out": 60,
+    "Throwing": 81
+   },
+   "attributesDisplay": {
+    "Corners": 3,
+    "Crossing": 2,
+    "Dribbling": 3,
+    "Finishing": 2,
+    "First Touch": 6,
+    "Free Kicks": 4,
+    "Heading": 1,
+    "Long Shots": 2,
+    "Long Throws": 3,
+    "Marking": 3,
+    "Passing": 12,
+    "Penalty Taking": 3,
+    "Tackling": 1,
+    "Technique": 8,
+    "Aggression": 14,
+    "Anticipation": 13,
+    "Bravery": 9,
+    "Composure": 12,
+    "Concentration": 12,
+    "Decisions": 12,
+    "Determination": 18,
+    "Flair": 1,
+    "Leadership": 12,
+    "Off The Ball": 1,
+    "Positioning": 12,
+    "Teamwork": 9,
+    "Vision": 11,
+    "Work Rate": 8,
+    "Acceleration": 7,
+    "Agility": 14,
+    "Balance": 11,
+    "Jumping Reach": 10,
+    "Natural Fitness": 9,
+    "Pace": 10,
+    "Stamina": 6,
+    "Strength": 10,
+    "Aerial Reach": 12,
+    "Command Of Area": 12,
+    "Communication": 12,
+    "Eccentricity": 5,
+    "Handling": 13,
+    "Kicking": 13,
+    "One On Ones": 13,
+    "Punching": 11,
+    "Reflexes": 12,
+    "Rushing Out": 12,
+    "Throwing": 16
+   },
+   "feet": {
+    "Left Foot": 60,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 20,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 1,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 19,
+   "teamSlot": 1,
+   "name": "Wakana Onishi",
+   "playerId": 2000436713,
+   "uid": 2000436713,
+   "shirtNumber": 16,
+   "position": "DR",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": true,
+   "profile": {
+    "currentAbility": 111,
+    "potentialAbility": 117,
+    "heightCm": 164,
+    "dateOfBirth": "2002-09-09",
+    "weeklyWage": 520,
+    "currentReputation": 5634
+   },
+   "attributesRaw": {
+    "Corners": 32,
+    "Crossing": 64,
+    "Dribbling": 59,
+    "Finishing": 38,
+    "First Touch": 59,
+    "Free Kicks": 17,
+    "Heading": 51,
+    "Left Foot": 30,
+    "Long Shots": 37,
+    "Long Throws": 52,
+    "Marking": 65,
+    "Passing": 60,
+    "Penalty Taking": 27,
+    "Right Foot": 100,
+    "Tackling": 58,
+    "Technique": 60,
+    "Aggression": 50,
+    "Anticipation": 72,
+    "Bravery": 55,
+    "Composure": 60,
+    "Concentration": 62,
+    "Decisions": 55,
+    "Determination": 65,
+    "Flair": 56,
+    "Leadership": 57,
+    "Off The Ball": 59,
+    "Positioning": 60,
+    "Teamwork": 60,
+    "Vision": 53,
+    "Work Rate": 73,
+    "Acceleration": 65,
+    "Agility": 59,
+    "Balance": 78,
+    "Jumping Reach": 42,
+    "Natural Fitness": 70,
+    "Pace": 60,
+    "Stamina": 62,
+    "Strength": 47,
+    "Aerial Reach": 15,
+    "Command Of Area": 10,
+    "Communication": 10,
+    "Eccentricity": 5,
+    "Handling": 10,
+    "Kicking": 15,
+    "One On Ones": 5,
+    "Punching": 5,
+    "Reflexes": 5,
+    "Rushing Out": 15,
+    "Throwing": 15
+   },
+   "attributesDisplay": {
+    "Corners": 6,
+    "Crossing": 13,
+    "Dribbling": 12,
+    "Finishing": 8,
+    "First Touch": 12,
+    "Free Kicks": 3,
+    "Heading": 10,
+    "Long Shots": 7,
+    "Long Throws": 10,
+    "Marking": 13,
+    "Passing": 12,
+    "Penalty Taking": 5,
+    "Tackling": 12,
+    "Technique": 12,
+    "Aggression": 10,
+    "Anticipation": 14,
+    "Bravery": 11,
+    "Composure": 12,
+    "Concentration": 12,
+    "Decisions": 11,
+    "Determination": 13,
+    "Flair": 11,
+    "Leadership": 11,
+    "Off The Ball": 12,
+    "Positioning": 12,
+    "Teamwork": 12,
+    "Vision": 11,
+    "Work Rate": 15,
+    "Acceleration": 13,
+    "Agility": 12,
+    "Balance": 16,
+    "Jumping Reach": 8,
+    "Natural Fitness": 14,
+    "Pace": 12,
+    "Stamina": 12,
+    "Strength": 9,
+    "Aerial Reach": 3,
+    "Command Of Area": 2,
+    "Communication": 2,
+    "Eccentricity": 1,
+    "Handling": 2,
+    "Kicking": 3,
+    "One On Ones": 1,
+    "Punching": 1,
+    "Reflexes": 1,
+    "Rushing Out": 3,
+    "Throwing": 3
+   },
+   "feet": {
+    "Left Foot": 30,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 15,
+    "DC": 2,
+    "DR": 20,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 14,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 14,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 18
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": {
+    "club": "JEF United Ichihara Chiba",
+    "CA": 111,
+    "PA": 117,
+    "position": "D/WB (R)"
+   }
+  },
+  {
+   "frameSlot": 20,
+   "teamSlot": 2,
+   "name": "Makoto Hasuwa",
+   "playerId": 2000232053,
+   "uid": 2000232053,
+   "shirtNumber": 4,
+   "position": "DC",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": true,
+   "profile": {
+    "currentAbility": 130,
+    "potentialAbility": 130,
+    "heightCm": 170,
+    "dateOfBirth": "1999-04-06",
+    "weeklyWage": 781,
+    "currentReputation": 6066
+   },
+   "attributesRaw": {
+    "Corners": 43,
+    "Crossing": 55,
+    "Dribbling": 53,
+    "Finishing": 23,
+    "First Touch": 65,
+    "Free Kicks": 38,
+    "Heading": 57,
+    "Left Foot": 60,
+    "Long Shots": 47,
+    "Long Throws": 52,
+    "Marking": 67,
+    "Passing": 58,
+    "Penalty Taking": 18,
+    "Right Foot": 100,
+    "Tackling": 68,
+    "Technique": 72,
+    "Aggression": 55,
+    "Anticipation": 69,
+    "Bravery": 70,
+    "Composure": 58,
+    "Concentration": 59,
+    "Decisions": 68,
+    "Determination": 65,
+    "Flair": 55,
+    "Leadership": 64,
+    "Off The Ball": 82,
+    "Positioning": 64,
+    "Teamwork": 44,
+    "Vision": 67,
+    "Work Rate": 73,
+    "Acceleration": 64,
+    "Agility": 68,
+    "Balance": 72,
+    "Jumping Reach": 57,
+    "Natural Fitness": 61,
+    "Pace": 63,
+    "Stamina": 68,
+    "Strength": 59,
+    "Aerial Reach": 15,
+    "Command Of Area": 5,
+    "Communication": 20,
+    "Eccentricity": 10,
+    "Handling": 10,
+    "Kicking": 15,
+    "One On Ones": 5,
+    "Punching": 15,
+    "Reflexes": 5,
+    "Rushing Out": 15,
+    "Throwing": 10
+   },
+   "attributesDisplay": {
+    "Corners": 9,
+    "Crossing": 11,
+    "Dribbling": 11,
+    "Finishing": 5,
+    "First Touch": 13,
+    "Free Kicks": 8,
+    "Heading": 11,
+    "Long Shots": 9,
+    "Long Throws": 10,
+    "Marking": 13,
+    "Passing": 12,
+    "Penalty Taking": 4,
+    "Tackling": 14,
+    "Technique": 14,
+    "Aggression": 11,
+    "Anticipation": 14,
+    "Bravery": 14,
+    "Composure": 12,
+    "Concentration": 12,
+    "Decisions": 14,
+    "Determination": 13,
+    "Flair": 11,
+    "Leadership": 13,
+    "Off The Ball": 16,
+    "Positioning": 13,
+    "Teamwork": 9,
+    "Vision": 13,
+    "Work Rate": 15,
+    "Acceleration": 13,
+    "Agility": 14,
+    "Balance": 14,
+    "Jumping Reach": 11,
+    "Natural Fitness": 12,
+    "Pace": 13,
+    "Stamina": 14,
+    "Strength": 12,
+    "Aerial Reach": 3,
+    "Command Of Area": 1,
+    "Communication": 4,
+    "Eccentricity": 2,
+    "Handling": 2,
+    "Kicking": 3,
+    "One On Ones": 1,
+    "Punching": 3,
+    "Reflexes": 1,
+    "Rushing Out": 3,
+    "Throwing": 2
+   },
+   "feet": {
+    "Left Foot": 60,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 13,
+    "DC": 20,
+    "DR": 17,
+    "DM": 14,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 1,
+    "ST": 1,
+    "WBL": 12,
+    "WBR": 14
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": {
+    "club": "JEF United Ichihara Chiba",
+    "CA": 130,
+    "PA": 130,
+    "position": "D (RC)"
+   }
+  },
+  {
+   "frameSlot": 21,
+   "teamSlot": 3,
+   "name": "Uno Shiragaki",
+   "playerId": 2000333926,
+   "uid": 2000333926,
+   "shirtNumber": 5,
+   "position": "DC",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": true,
+   "profile": {
+    "currentAbility": 118,
+    "potentialAbility": 132,
+    "heightCm": 169,
+    "dateOfBirth": "2005-10-11",
+    "weeklyWage": 1003,
+    "currentReputation": 5875
+   },
+   "attributesRaw": {
+    "Corners": 40,
+    "Crossing": 62,
+    "Dribbling": 67,
+    "Finishing": 26,
+    "First Touch": 70,
+    "Free Kicks": 31,
+    "Heading": 61,
+    "Left Foot": 55,
+    "Long Shots": 32,
+    "Long Throws": 56,
+    "Marking": 59,
+    "Passing": 66,
+    "Penalty Taking": 25,
+    "Right Foot": 100,
+    "Tackling": 62,
+    "Technique": 72,
+    "Aggression": 40,
+    "Anticipation": 80,
+    "Bravery": 61,
+    "Composure": 57,
+    "Concentration": 62,
+    "Decisions": 61,
+    "Determination": 70,
+    "Flair": 36,
+    "Leadership": 37,
+    "Off The Ball": 70,
+    "Positioning": 51,
+    "Teamwork": 65,
+    "Vision": 62,
+    "Work Rate": 62,
+    "Acceleration": 56,
+    "Agility": 62,
+    "Balance": 65,
+    "Jumping Reach": 59,
+    "Natural Fitness": 65,
+    "Pace": 59,
+    "Stamina": 63,
+    "Strength": 55,
+    "Aerial Reach": 10,
+    "Command Of Area": 5,
+    "Communication": 15,
+    "Eccentricity": 10,
+    "Handling": 5,
+    "Kicking": 70,
+    "One On Ones": 10,
+    "Punching": 15,
+    "Reflexes": 10,
+    "Rushing Out": 15,
+    "Throwing": 10
+   },
+   "attributesDisplay": {
+    "Corners": 8,
+    "Crossing": 12,
+    "Dribbling": 13,
+    "Finishing": 5,
+    "First Touch": 14,
+    "Free Kicks": 6,
+    "Heading": 12,
+    "Long Shots": 6,
+    "Long Throws": 11,
+    "Marking": 12,
+    "Passing": 13,
+    "Penalty Taking": 5,
+    "Tackling": 12,
+    "Technique": 14,
+    "Aggression": 8,
+    "Anticipation": 16,
+    "Bravery": 12,
+    "Composure": 11,
+    "Concentration": 12,
+    "Decisions": 12,
+    "Determination": 14,
+    "Flair": 7,
+    "Leadership": 7,
+    "Off The Ball": 14,
+    "Positioning": 10,
+    "Teamwork": 13,
+    "Vision": 12,
+    "Work Rate": 12,
+    "Acceleration": 11,
+    "Agility": 12,
+    "Balance": 13,
+    "Jumping Reach": 12,
+    "Natural Fitness": 13,
+    "Pace": 12,
+    "Stamina": 13,
+    "Strength": 11,
+    "Aerial Reach": 2,
+    "Command Of Area": 1,
+    "Communication": 3,
+    "Eccentricity": 2,
+    "Handling": 1,
+    "Kicking": 14,
+    "One On Ones": 2,
+    "Punching": 3,
+    "Reflexes": 2,
+    "Rushing Out": 3,
+    "Throwing": 2
+   },
+   "feet": {
+    "Left Foot": 55,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 20,
+    "DR": 19,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 1,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 15
+   },
+   "traits": "0000880000000000",
+   "lastSeasonCsv": {
+    "club": "JEF United Ichihara Chiba",
+    "CA": 116,
+    "PA": 132,
+    "position": "D (RC)"
+   }
+  },
+  {
+   "frameSlot": 22,
+   "teamSlot": 4,
+   "name": "Ena Ochiai",
+   "playerId": 2000406293,
+   "uid": 2000406293,
+   "shirtNumber": 3,
+   "position": "DR",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 118,
+    "potentialAbility": 125,
+    "heightCm": 160,
+    "dateOfBirth": "2003-01-11",
+    "weeklyWage": 635,
+    "currentReputation": 5957
+   },
+   "attributesRaw": {
+    "Corners": 68,
+    "Crossing": 75,
+    "Dribbling": 49,
+    "Finishing": 35,
+    "First Touch": 65,
+    "Free Kicks": 44,
+    "Heading": 44,
+    "Left Foot": 60,
+    "Long Shots": 44,
+    "Long Throws": 56,
+    "Marking": 63,
+    "Passing": 66,
+    "Penalty Taking": 44,
+    "Right Foot": 100,
+    "Tackling": 56,
+    "Technique": 69,
+    "Aggression": 70,
+    "Anticipation": 63,
+    "Bravery": 61,
+    "Composure": 59,
+    "Concentration": 67,
+    "Decisions": 64,
+    "Determination": 55,
+    "Flair": 75,
+    "Leadership": 67,
+    "Off The Ball": 61,
+    "Positioning": 52,
+    "Teamwork": 59,
+    "Vision": 75,
+    "Work Rate": 55,
+    "Acceleration": 62,
+    "Agility": 62,
+    "Balance": 59,
+    "Jumping Reach": 34,
+    "Natural Fitness": 30,
+    "Pace": 55,
+    "Stamina": 65,
+    "Strength": 49,
+    "Aerial Reach": 10,
+    "Command Of Area": 5,
+    "Communication": 5,
+    "Eccentricity": 15,
+    "Handling": 10,
+    "Kicking": 15,
+    "One On Ones": 10,
+    "Punching": 10,
+    "Reflexes": 10,
+    "Rushing Out": 10,
+    "Throwing": 5
+   },
+   "attributesDisplay": {
+    "Corners": 14,
+    "Crossing": 15,
+    "Dribbling": 10,
+    "Finishing": 7,
+    "First Touch": 13,
+    "Free Kicks": 9,
+    "Heading": 9,
+    "Long Shots": 9,
+    "Long Throws": 11,
+    "Marking": 13,
+    "Passing": 13,
+    "Penalty Taking": 9,
+    "Tackling": 11,
+    "Technique": 14,
+    "Aggression": 14,
+    "Anticipation": 13,
+    "Bravery": 12,
+    "Composure": 12,
+    "Concentration": 13,
+    "Decisions": 13,
+    "Determination": 11,
+    "Flair": 15,
+    "Leadership": 13,
+    "Off The Ball": 12,
+    "Positioning": 10,
+    "Teamwork": 12,
+    "Vision": 15,
+    "Work Rate": 11,
+    "Acceleration": 12,
+    "Agility": 12,
+    "Balance": 12,
+    "Jumping Reach": 7,
+    "Natural Fitness": 6,
+    "Pace": 11,
+    "Stamina": 13,
+    "Strength": 10,
+    "Aerial Reach": 2,
+    "Command Of Area": 1,
+    "Communication": 1,
+    "Eccentricity": 3,
+    "Handling": 2,
+    "Kicking": 3,
+    "One On Ones": 2,
+    "Punching": 2,
+    "Reflexes": 2,
+    "Rushing Out": 2,
+    "Throwing": 1
+   },
+   "feet": {
+    "Left Foot": 60,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 18,
+    "DC": 1,
+    "DR": 20,
+    "DM": 15,
+    "ML": 1,
+    "MC": 9,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 1,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000800000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 23,
+   "teamSlot": 5,
+   "name": "Ami Kitai",
+   "playerId": 2002088497,
+   "uid": 2002088497,
+   "shirtNumber": 39,
+   "position": "DM",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 81,
+    "potentialAbility": 102,
+    "heightCm": 169,
+    "dateOfBirth": "2011-11-05",
+    "weeklyWage": 118,
+    "currentReputation": 3489
+   },
+   "attributesRaw": {
+    "Corners": 20,
+    "Crossing": 19,
+    "Dribbling": 42,
+    "Finishing": 38,
+    "First Touch": 31,
+    "Free Kicks": 12,
+    "Heading": 30,
+    "Left Foot": 53,
+    "Long Shots": 45,
+    "Long Throws": 14,
+    "Marking": 39,
+    "Passing": 65,
+    "Penalty Taking": 26,
+    "Right Foot": 100,
+    "Tackling": 63,
+    "Technique": 60,
+    "Aggression": 50,
+    "Anticipation": 58,
+    "Bravery": 71,
+    "Composure": 52,
+    "Concentration": 43,
+    "Decisions": 62,
+    "Determination": 50,
+    "Flair": 19,
+    "Leadership": 24,
+    "Off The Ball": 42,
+    "Positioning": 57,
+    "Teamwork": 45,
+    "Vision": 42,
+    "Work Rate": 63,
+    "Acceleration": 57,
+    "Agility": 28,
+    "Balance": 51,
+    "Jumping Reach": 59,
+    "Natural Fitness": 67,
+    "Pace": 62,
+    "Stamina": 63,
+    "Strength": 45,
+    "Aerial Reach": 5,
+    "Command Of Area": 15,
+    "Communication": 5,
+    "Eccentricity": 5,
+    "Handling": 10,
+    "Kicking": 10,
+    "One On Ones": 5,
+    "Punching": 5,
+    "Reflexes": 10,
+    "Rushing Out": 5,
+    "Throwing": 15
+   },
+   "attributesDisplay": {
+    "Corners": 4,
+    "Crossing": 4,
+    "Dribbling": 8,
+    "Finishing": 8,
+    "First Touch": 6,
+    "Free Kicks": 2,
+    "Heading": 6,
+    "Long Shots": 9,
+    "Long Throws": 3,
+    "Marking": 8,
+    "Passing": 13,
+    "Penalty Taking": 5,
+    "Tackling": 13,
+    "Technique": 12,
+    "Aggression": 10,
+    "Anticipation": 12,
+    "Bravery": 14,
+    "Composure": 10,
+    "Concentration": 9,
+    "Decisions": 12,
+    "Determination": 10,
+    "Flair": 4,
+    "Leadership": 5,
+    "Off The Ball": 8,
+    "Positioning": 11,
+    "Teamwork": 9,
+    "Vision": 8,
+    "Work Rate": 13,
+    "Acceleration": 11,
+    "Agility": 6,
+    "Balance": 10,
+    "Jumping Reach": 12,
+    "Natural Fitness": 13,
+    "Pace": 12,
+    "Stamina": 13,
+    "Strength": 9,
+    "Aerial Reach": 1,
+    "Command Of Area": 3,
+    "Communication": 1,
+    "Eccentricity": 1,
+    "Handling": 2,
+    "Kicking": 2,
+    "One On Ones": 1,
+    "Punching": 1,
+    "Reflexes": 2,
+    "Rushing Out": 1,
+    "Throwing": 3
+   },
+   "feet": {
+    "Left Foot": 53,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 16,
+    "DR": 1,
+    "DM": 20,
+    "ML": 1,
+    "MC": 9,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 1,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 24,
+   "teamSlot": 6,
+   "name": "Ririka Nedu",
+   "playerId": 2000406863,
+   "uid": 2000406863,
+   "shirtNumber": 31,
+   "position": "DM",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 92,
+    "potentialAbility": 110,
+    "heightCm": 168,
+    "dateOfBirth": "2007-07-10",
+    "weeklyWage": 328,
+    "currentReputation": 4534
+   },
+   "attributesRaw": {
+    "Corners": 49,
+    "Crossing": 53,
+    "Dribbling": 59,
+    "Finishing": 47,
+    "First Touch": 56,
+    "Free Kicks": 41,
+    "Heading": 40,
+    "Left Foot": 50,
+    "Long Shots": 38,
+    "Long Throws": 26,
+    "Marking": 57,
+    "Passing": 59,
+    "Penalty Taking": 21,
+    "Right Foot": 100,
+    "Tackling": 71,
+    "Technique": 57,
+    "Aggression": 65,
+    "Anticipation": 39,
+    "Bravery": 52,
+    "Composure": 42,
+    "Concentration": 55,
+    "Decisions": 48,
+    "Determination": 55,
+    "Flair": 66,
+    "Leadership": 19,
+    "Off The Ball": 61,
+    "Positioning": 48,
+    "Teamwork": 62,
+    "Vision": 48,
+    "Work Rate": 72,
+    "Acceleration": 56,
+    "Agility": 51,
+    "Balance": 38,
+    "Jumping Reach": 39,
+    "Natural Fitness": 29,
+    "Pace": 54,
+    "Stamina": 61,
+    "Strength": 48,
+    "Aerial Reach": 15,
+    "Command Of Area": 15,
+    "Communication": 10,
+    "Eccentricity": 10,
+    "Handling": 10,
+    "Kicking": 15,
+    "One On Ones": 20,
+    "Punching": 10,
+    "Reflexes": 10,
+    "Rushing Out": 5,
+    "Throwing": 15
+   },
+   "attributesDisplay": {
+    "Corners": 10,
+    "Crossing": 11,
+    "Dribbling": 12,
+    "Finishing": 9,
+    "First Touch": 11,
+    "Free Kicks": 8,
+    "Heading": 8,
+    "Long Shots": 8,
+    "Long Throws": 5,
+    "Marking": 11,
+    "Passing": 12,
+    "Penalty Taking": 4,
+    "Tackling": 14,
+    "Technique": 11,
+    "Aggression": 13,
+    "Anticipation": 8,
+    "Bravery": 10,
+    "Composure": 8,
+    "Concentration": 11,
+    "Decisions": 10,
+    "Determination": 11,
+    "Flair": 13,
+    "Leadership": 4,
+    "Off The Ball": 12,
+    "Positioning": 10,
+    "Teamwork": 12,
+    "Vision": 10,
+    "Work Rate": 14,
+    "Acceleration": 11,
+    "Agility": 10,
+    "Balance": 8,
+    "Jumping Reach": 8,
+    "Natural Fitness": 6,
+    "Pace": 11,
+    "Stamina": 12,
+    "Strength": 10,
+    "Aerial Reach": 3,
+    "Command Of Area": 3,
+    "Communication": 2,
+    "Eccentricity": 2,
+    "Handling": 2,
+    "Kicking": 3,
+    "One On Ones": 4,
+    "Punching": 2,
+    "Reflexes": 2,
+    "Rushing Out": 1,
+    "Throwing": 3
+   },
+   "feet": {
+    "Left Foot": 50,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 20,
+    "ML": 1,
+    "MC": 15,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 1,
+    "ST": 12,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 25,
+   "teamSlot": 7,
+   "name": "Mai Kokubo",
+   "playerId": 2000568294,
+   "uid": 2000568294,
+   "shirtNumber": 30,
+   "position": "AMR",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 108,
+    "potentialAbility": 126,
+    "heightCm": 161,
+    "dateOfBirth": "2009-05-21",
+    "weeklyWage": 251,
+    "currentReputation": 4948
+   },
+   "attributesRaw": {
+    "Corners": 32,
+    "Crossing": 55,
+    "Dribbling": 64,
+    "Finishing": 65,
+    "First Touch": 73,
+    "Free Kicks": 40,
+    "Heading": 74,
+    "Left Foot": 55,
+    "Long Shots": 48,
+    "Long Throws": 40,
+    "Marking": 39,
+    "Passing": 56,
+    "Penalty Taking": 35,
+    "Right Foot": 100,
+    "Tackling": 36,
+    "Technique": 56,
+    "Aggression": 25,
+    "Anticipation": 50,
+    "Bravery": 43,
+    "Composure": 57,
+    "Concentration": 70,
+    "Decisions": 60,
+    "Determination": 48,
+    "Flair": 52,
+    "Leadership": 57,
+    "Off The Ball": 62,
+    "Positioning": 42,
+    "Teamwork": 38,
+    "Vision": 52,
+    "Work Rate": 54,
+    "Acceleration": 72,
+    "Agility": 57,
+    "Balance": 79,
+    "Jumping Reach": 27,
+    "Natural Fitness": 53,
+    "Pace": 65,
+    "Stamina": 53,
+    "Strength": 17,
+    "Aerial Reach": 10,
+    "Command Of Area": 5,
+    "Communication": 5,
+    "Eccentricity": 15,
+    "Handling": 15,
+    "Kicking": 10,
+    "One On Ones": 10,
+    "Punching": 15,
+    "Reflexes": 10,
+    "Rushing Out": 15,
+    "Throwing": 15
+   },
+   "attributesDisplay": {
+    "Corners": 6,
+    "Crossing": 11,
+    "Dribbling": 13,
+    "Finishing": 13,
+    "First Touch": 15,
+    "Free Kicks": 8,
+    "Heading": 15,
+    "Long Shots": 10,
+    "Long Throws": 8,
+    "Marking": 8,
+    "Passing": 11,
+    "Penalty Taking": 7,
+    "Tackling": 7,
+    "Technique": 11,
+    "Aggression": 5,
+    "Anticipation": 10,
+    "Bravery": 9,
+    "Composure": 11,
+    "Concentration": 14,
+    "Decisions": 12,
+    "Determination": 10,
+    "Flair": 10,
+    "Leadership": 11,
+    "Off The Ball": 12,
+    "Positioning": 8,
+    "Teamwork": 8,
+    "Vision": 10,
+    "Work Rate": 11,
+    "Acceleration": 14,
+    "Agility": 11,
+    "Balance": 16,
+    "Jumping Reach": 5,
+    "Natural Fitness": 11,
+    "Pace": 13,
+    "Stamina": 11,
+    "Strength": 3,
+    "Aerial Reach": 2,
+    "Command Of Area": 1,
+    "Communication": 1,
+    "Eccentricity": 3,
+    "Handling": 3,
+    "Kicking": 2,
+    "One On Ones": 2,
+    "Punching": 3,
+    "Reflexes": 2,
+    "Rushing Out": 3,
+    "Throwing": 3
+   },
+   "feet": {
+    "Left Foot": 55,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 20,
+    "ST": 14,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000002",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 26,
+   "teamSlot": 8,
+   "name": "Mikuka Mitamura",
+   "playerId": 2002108206,
+   "uid": 2002108206,
+   "shirtNumber": 35,
+   "position": "ML",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 86,
+    "potentialAbility": 115,
+    "heightCm": 164,
+    "dateOfBirth": "2012-07-05",
+    "weeklyWage": 201,
+    "currentReputation": 3867
+   },
+   "attributesRaw": {
+    "Corners": 33,
+    "Crossing": 47,
+    "Dribbling": 37,
+    "Finishing": 46,
+    "First Touch": 56,
+    "Free Kicks": 31,
+    "Heading": 31,
+    "Left Foot": 100,
+    "Long Shots": 41,
+    "Long Throws": 21,
+    "Marking": 43,
+    "Passing": 64,
+    "Penalty Taking": 54,
+    "Right Foot": 54,
+    "Tackling": 50,
+    "Technique": 77,
+    "Aggression": 65,
+    "Anticipation": 56,
+    "Bravery": 42,
+    "Composure": 45,
+    "Concentration": 38,
+    "Decisions": 62,
+    "Determination": 60,
+    "Flair": 70,
+    "Leadership": 68,
+    "Off The Ball": 35,
+    "Positioning": 46,
+    "Teamwork": 36,
+    "Vision": 50,
+    "Work Rate": 55,
+    "Acceleration": 45,
+    "Agility": 45,
+    "Balance": 70,
+    "Jumping Reach": 35,
+    "Natural Fitness": 62,
+    "Pace": 53,
+    "Stamina": 49,
+    "Strength": 8,
+    "Aerial Reach": 5,
+    "Command Of Area": 5,
+    "Communication": 15,
+    "Eccentricity": 10,
+    "Handling": 10,
+    "Kicking": 10,
+    "One On Ones": 5,
+    "Punching": 15,
+    "Reflexes": 20,
+    "Rushing Out": 20,
+    "Throwing": 5
+   },
+   "attributesDisplay": {
+    "Corners": 7,
+    "Crossing": 9,
+    "Dribbling": 7,
+    "Finishing": 9,
+    "First Touch": 11,
+    "Free Kicks": 6,
+    "Heading": 6,
+    "Long Shots": 8,
+    "Long Throws": 4,
+    "Marking": 9,
+    "Passing": 13,
+    "Penalty Taking": 11,
+    "Tackling": 10,
+    "Technique": 15,
+    "Aggression": 13,
+    "Anticipation": 11,
+    "Bravery": 8,
+    "Composure": 9,
+    "Concentration": 8,
+    "Decisions": 12,
+    "Determination": 12,
+    "Flair": 14,
+    "Leadership": 14,
+    "Off The Ball": 7,
+    "Positioning": 9,
+    "Teamwork": 7,
+    "Vision": 10,
+    "Work Rate": 11,
+    "Acceleration": 9,
+    "Agility": 9,
+    "Balance": 14,
+    "Jumping Reach": 7,
+    "Natural Fitness": 12,
+    "Pace": 11,
+    "Stamina": 10,
+    "Strength": 2,
+    "Aerial Reach": 1,
+    "Command Of Area": 1,
+    "Communication": 3,
+    "Eccentricity": 2,
+    "Handling": 2,
+    "Kicking": 2,
+    "One On Ones": 1,
+    "Punching": 3,
+    "Reflexes": 4,
+    "Rushing Out": 4,
+    "Throwing": 1
+   },
+   "feet": {
+    "Left Foot": 100,
+    "Right Foot": 54
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 16,
+    "ML": 20,
+    "MC": 16,
+    "MR": 1,
+    "AML": 20,
+    "AMC": 20,
+    "AMR": 1,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000080000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 27,
+   "teamSlot": 9,
+   "name": "Sanne Lekven",
+   "playerId": 2000224241,
+   "uid": 2000224241,
+   "shirtNumber": 7,
+   "position": "AML",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": true,
+   "profile": {
+    "currentAbility": 115,
+    "potentialAbility": 125,
+    "heightCm": 169,
+    "dateOfBirth": "2001-07-09",
+    "weeklyWage": 834,
+    "currentReputation": 5613
+   },
+   "attributesRaw": {
+    "Corners": 31,
+    "Crossing": 37,
+    "Dribbling": 68,
+    "Finishing": 59,
+    "First Touch": 56,
+    "Free Kicks": 36,
+    "Heading": 37,
+    "Left Foot": 70,
+    "Long Shots": 43,
+    "Long Throws": 32,
+    "Marking": 36,
+    "Passing": 56,
+    "Penalty Taking": 50,
+    "Right Foot": 100,
+    "Tackling": 31,
+    "Technique": 55,
+    "Aggression": 75,
+    "Anticipation": 48,
+    "Bravery": 65,
+    "Composure": 51,
+    "Concentration": 45,
+    "Decisions": 53,
+    "Determination": 75,
+    "Flair": 50,
+    "Leadership": 41,
+    "Off The Ball": 64,
+    "Positioning": 37,
+    "Teamwork": 65,
+    "Vision": 60,
+    "Work Rate": 62,
+    "Acceleration": 71,
+    "Agility": 61,
+    "Balance": 58,
+    "Jumping Reach": 55,
+    "Natural Fitness": 70,
+    "Pace": 68,
+    "Stamina": 69,
+    "Strength": 48,
+    "Aerial Reach": 5,
+    "Command Of Area": 5,
+    "Communication": 15,
+    "Eccentricity": 5,
+    "Handling": 15,
+    "Kicking": 15,
+    "One On Ones": 15,
+    "Punching": 15,
+    "Reflexes": 5,
+    "Rushing Out": 5,
+    "Throwing": 15
+   },
+   "attributesDisplay": {
+    "Corners": 6,
+    "Crossing": 7,
+    "Dribbling": 14,
+    "Finishing": 12,
+    "First Touch": 11,
+    "Free Kicks": 7,
+    "Heading": 7,
+    "Long Shots": 9,
+    "Long Throws": 6,
+    "Marking": 7,
+    "Passing": 11,
+    "Penalty Taking": 10,
+    "Tackling": 6,
+    "Technique": 11,
+    "Aggression": 15,
+    "Anticipation": 10,
+    "Bravery": 13,
+    "Composure": 10,
+    "Concentration": 9,
+    "Decisions": 11,
+    "Determination": 15,
+    "Flair": 10,
+    "Leadership": 8,
+    "Off The Ball": 13,
+    "Positioning": 7,
+    "Teamwork": 13,
+    "Vision": 12,
+    "Work Rate": 12,
+    "Acceleration": 14,
+    "Agility": 12,
+    "Balance": 12,
+    "Jumping Reach": 11,
+    "Natural Fitness": 14,
+    "Pace": 14,
+    "Stamina": 14,
+    "Strength": 10,
+    "Aerial Reach": 1,
+    "Command Of Area": 1,
+    "Communication": 3,
+    "Eccentricity": 1,
+    "Handling": 3,
+    "Kicking": 3,
+    "One On Ones": 3,
+    "Punching": 3,
+    "Reflexes": 1,
+    "Rushing Out": 1,
+    "Throwing": 3
+   },
+   "feet": {
+    "Left Foot": 70,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 14,
+    "DC": 1,
+    "DR": 12,
+    "DM": 1,
+    "ML": 15,
+    "MC": 10,
+    "MR": 14,
+    "AML": 20,
+    "AMC": 1,
+    "AMR": 15,
+    "ST": 1,
+    "WBL": 14,
+    "WBR": 12
+   },
+   "traits": "0008000000000010",
+   "lastSeasonCsv": {
+    "club": "JEF United Ichihara Chiba",
+    "CA": 115,
+    "PA": 125,
+    "position": "AM (L)"
+   }
+  },
+  {
+   "frameSlot": 28,
+   "teamSlot": 10,
+   "name": "Nonoka Shinjo",
+   "playerId": 2002088498,
+   "uid": 2002088498,
+   "shirtNumber": 37,
+   "position": "ST",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 84,
+    "potentialAbility": 110,
+    "heightCm": 160,
+    "dateOfBirth": "2011-10-31",
+    "weeklyWage": 200,
+    "currentReputation": 3690
+   },
+   "attributesRaw": {
+    "Corners": 48,
+    "Crossing": 20,
+    "Dribbling": 32,
+    "Finishing": 65,
+    "First Touch": 58,
+    "Free Kicks": 54,
+    "Heading": 66,
+    "Left Foot": 72,
+    "Long Shots": 28,
+    "Long Throws": 9,
+    "Marking": 23,
+    "Passing": 32,
+    "Penalty Taking": 19,
+    "Right Foot": 100,
+    "Tackling": 23,
+    "Technique": 66,
+    "Aggression": 65,
+    "Anticipation": 56,
+    "Bravery": 29,
+    "Composure": 44,
+    "Concentration": 40,
+    "Decisions": 64,
+    "Determination": 80,
+    "Flair": 73,
+    "Leadership": 49,
+    "Off The Ball": 59,
+    "Positioning": 25,
+    "Teamwork": 61,
+    "Vision": 24,
+    "Work Rate": 56,
+    "Acceleration": 61,
+    "Agility": 43,
+    "Balance": 73,
+    "Jumping Reach": 27,
+    "Natural Fitness": 53,
+    "Pace": 54,
+    "Stamina": 63,
+    "Strength": 31,
+    "Aerial Reach": 15,
+    "Command Of Area": 10,
+    "Communication": 15,
+    "Eccentricity": 10,
+    "Handling": 15,
+    "Kicking": 5,
+    "One On Ones": 5,
+    "Punching": 5,
+    "Reflexes": 15,
+    "Rushing Out": 10,
+    "Throwing": 15
+   },
+   "attributesDisplay": {
+    "Corners": 10,
+    "Crossing": 4,
+    "Dribbling": 6,
+    "Finishing": 13,
+    "First Touch": 12,
+    "Free Kicks": 11,
+    "Heading": 13,
+    "Long Shots": 6,
+    "Long Throws": 2,
+    "Marking": 5,
+    "Passing": 6,
+    "Penalty Taking": 4,
+    "Tackling": 5,
+    "Technique": 13,
+    "Aggression": 13,
+    "Anticipation": 11,
+    "Bravery": 6,
+    "Composure": 9,
+    "Concentration": 8,
+    "Decisions": 13,
+    "Determination": 16,
+    "Flair": 15,
+    "Leadership": 10,
+    "Off The Ball": 12,
+    "Positioning": 5,
+    "Teamwork": 12,
+    "Vision": 5,
+    "Work Rate": 11,
+    "Acceleration": 12,
+    "Agility": 9,
+    "Balance": 15,
+    "Jumping Reach": 5,
+    "Natural Fitness": 11,
+    "Pace": 11,
+    "Stamina": 13,
+    "Strength": 6,
+    "Aerial Reach": 3,
+    "Command Of Area": 2,
+    "Communication": 3,
+    "Eccentricity": 2,
+    "Handling": 3,
+    "Kicking": 1,
+    "One On Ones": 1,
+    "Punching": 1,
+    "Reflexes": 3,
+    "Rushing Out": 2,
+    "Throwing": 3
+   },
+   "feet": {
+    "Left Foot": 72,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 9,
+    "AMR": 1,
+    "ST": 20,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 29,
+   "teamSlot": 11,
+   "name": "Miku Shimizu",
+   "playerId": 2000496094,
+   "uid": 2000496094,
+   "shirtNumber": 1,
+   "position": "GK",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": true,
+   "profile": {
+    "currentAbility": 113,
+    "potentialAbility": 119,
+    "heightCm": 168,
+    "dateOfBirth": "2002-08-27",
+    "weeklyWage": 358,
+    "currentReputation": 5361
+   },
+   "attributesRaw": {
+    "Corners": 35,
+    "Crossing": 45,
+    "Dribbling": 60,
+    "Finishing": 50,
+    "First Touch": 50,
+    "Free Kicks": 31,
+    "Heading": 7,
+    "Left Foot": 35,
+    "Long Shots": 15,
+    "Long Throws": 5,
+    "Marking": 15,
+    "Passing": 57,
+    "Penalty Taking": 37,
+    "Right Foot": 100,
+    "Tackling": 10,
+    "Technique": 59,
+    "Aggression": 55,
+    "Anticipation": 73,
+    "Bravery": 60,
+    "Composure": 57,
+    "Concentration": 58,
+    "Decisions": 58,
+    "Determination": 40,
+    "Flair": 55,
+    "Leadership": 37,
+    "Off The Ball": 55,
+    "Positioning": 77,
+    "Teamwork": 53,
+    "Vision": 61,
+    "Work Rate": 58,
+    "Acceleration": 62,
+    "Agility": 73,
+    "Balance": 57,
+    "Jumping Reach": 52,
+    "Natural Fitness": 45,
+    "Pace": 57,
+    "Stamina": 37,
+    "Strength": 33,
+    "Aerial Reach": 57,
+    "Command Of Area": 44,
+    "Communication": 61,
+    "Eccentricity": 35,
+    "Handling": 63,
+    "Kicking": 47,
+    "One On Ones": 57,
+    "Punching": 25,
+    "Reflexes": 66,
+    "Rushing Out": 65,
+    "Throwing": 67
+   },
+   "attributesDisplay": {
+    "Corners": 7,
+    "Crossing": 9,
+    "Dribbling": 12,
+    "Finishing": 10,
+    "First Touch": 10,
+    "Free Kicks": 6,
+    "Heading": 1,
+    "Long Shots": 3,
+    "Long Throws": 1,
+    "Marking": 3,
+    "Passing": 11,
+    "Penalty Taking": 7,
+    "Tackling": 2,
+    "Technique": 12,
+    "Aggression": 11,
+    "Anticipation": 15,
+    "Bravery": 12,
+    "Composure": 11,
+    "Concentration": 12,
+    "Decisions": 12,
+    "Determination": 8,
+    "Flair": 11,
+    "Leadership": 7,
+    "Off The Ball": 11,
+    "Positioning": 15,
+    "Teamwork": 11,
+    "Vision": 12,
+    "Work Rate": 12,
+    "Acceleration": 12,
+    "Agility": 15,
+    "Balance": 11,
+    "Jumping Reach": 10,
+    "Natural Fitness": 9,
+    "Pace": 11,
+    "Stamina": 7,
+    "Strength": 7,
+    "Aerial Reach": 11,
+    "Command Of Area": 9,
+    "Communication": 12,
+    "Eccentricity": 7,
+    "Handling": 13,
+    "Kicking": 9,
+    "One On Ones": 11,
+    "Punching": 5,
+    "Reflexes": 13,
+    "Rushing Out": 13,
+    "Throwing": 13
+   },
+   "feet": {
+    "Left Foot": 35,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 20,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 1,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000400000000",
+   "lastSeasonCsv": {
+    "club": "JEF United Ichihara Chiba",
+    "CA": 113,
+    "PA": 119,
+    "position": "GK"
+   }
+  },
+  {
+   "frameSlot": 30,
+   "teamSlot": 12,
+   "name": "Sumire Suzuki",
+   "playerId": 2000496770,
+   "uid": 2000496770,
+   "shirtNumber": 2,
+   "position": "WBR",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 110,
+    "potentialAbility": 126,
+    "heightCm": 160,
+    "dateOfBirth": "2004-01-24",
+    "weeklyWage": 382,
+    "currentReputation": 5628
+   },
+   "attributesRaw": {
+    "Corners": 39,
+    "Crossing": 67,
+    "Dribbling": 58,
+    "Finishing": 58,
+    "First Touch": 70,
+    "Free Kicks": 43,
+    "Heading": 31,
+    "Left Foot": 50,
+    "Long Shots": 37,
+    "Long Throws": 45,
+    "Marking": 55,
+    "Passing": 57,
+    "Penalty Taking": 24,
+    "Right Foot": 100,
+    "Tackling": 52,
+    "Technique": 63,
+    "Aggression": 70,
+    "Anticipation": 52,
+    "Bravery": 54,
+    "Composure": 26,
+    "Concentration": 71,
+    "Decisions": 65,
+    "Determination": 30,
+    "Flair": 50,
+    "Leadership": 58,
+    "Off The Ball": 52,
+    "Positioning": 57,
+    "Teamwork": 52,
+    "Vision": 62,
+    "Work Rate": 53,
+    "Acceleration": 63,
+    "Agility": 71,
+    "Balance": 53,
+    "Jumping Reach": 21,
+    "Natural Fitness": 50,
+    "Pace": 59,
+    "Stamina": 62,
+    "Strength": 52,
+    "Aerial Reach": 15,
+    "Command Of Area": 10,
+    "Communication": 15,
+    "Eccentricity": 15,
+    "Handling": 5,
+    "Kicking": 5,
+    "One On Ones": 15,
+    "Punching": 10,
+    "Reflexes": 10,
+    "Rushing Out": 5,
+    "Throwing": 10
+   },
+   "attributesDisplay": {
+    "Corners": 8,
+    "Crossing": 13,
+    "Dribbling": 12,
+    "Finishing": 12,
+    "First Touch": 14,
+    "Free Kicks": 9,
+    "Heading": 6,
+    "Long Shots": 7,
+    "Long Throws": 9,
+    "Marking": 11,
+    "Passing": 11,
+    "Penalty Taking": 5,
+    "Tackling": 10,
+    "Technique": 13,
+    "Aggression": 14,
+    "Anticipation": 10,
+    "Bravery": 11,
+    "Composure": 5,
+    "Concentration": 14,
+    "Decisions": 13,
+    "Determination": 6,
+    "Flair": 10,
+    "Leadership": 12,
+    "Off The Ball": 10,
+    "Positioning": 11,
+    "Teamwork": 10,
+    "Vision": 12,
+    "Work Rate": 11,
+    "Acceleration": 13,
+    "Agility": 14,
+    "Balance": 11,
+    "Jumping Reach": 4,
+    "Natural Fitness": 10,
+    "Pace": 12,
+    "Stamina": 12,
+    "Strength": 10,
+    "Aerial Reach": 3,
+    "Command Of Area": 2,
+    "Communication": 3,
+    "Eccentricity": 3,
+    "Handling": 1,
+    "Kicking": 1,
+    "One On Ones": 3,
+    "Punching": 2,
+    "Reflexes": 2,
+    "Rushing Out": 1,
+    "Throwing": 2
+   },
+   "feet": {
+    "Left Foot": 50,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 18,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 16,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 20
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 31,
+   "teamSlot": 13,
+   "name": "Momoka Terakado",
+   "playerId": 2002108203,
+   "uid": 2002108203,
+   "shirtNumber": 33,
+   "position": "AML",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 102,
+    "potentialAbility": 111,
+    "heightCm": 154,
+    "dateOfBirth": "2012-11-26",
+    "weeklyWage": null,
+    "currentReputation": 4511
+   },
+   "attributesRaw": {
+    "Corners": 33,
+    "Crossing": 57,
+    "Dribbling": 52,
+    "Finishing": 37,
+    "First Touch": 58,
+    "Free Kicks": 59,
+    "Heading": 25,
+    "Left Foot": 76,
+    "Long Shots": 16,
+    "Long Throws": 13,
+    "Marking": 21,
+    "Passing": 50,
+    "Penalty Taking": 32,
+    "Right Foot": 100,
+    "Tackling": 8,
+    "Technique": 66,
+    "Aggression": 50,
+    "Anticipation": 39,
+    "Bravery": 32,
+    "Composure": 35,
+    "Concentration": 37,
+    "Decisions": 48,
+    "Determination": 70,
+    "Flair": 73,
+    "Leadership": 38,
+    "Off The Ball": 48,
+    "Positioning": 17,
+    "Teamwork": 50,
+    "Vision": 29,
+    "Work Rate": 34,
+    "Acceleration": 78,
+    "Agility": 75,
+    "Balance": 59,
+    "Jumping Reach": 11,
+    "Natural Fitness": 82,
+    "Pace": 75,
+    "Stamina": 62,
+    "Strength": 21,
+    "Aerial Reach": 5,
+    "Command Of Area": 5,
+    "Communication": 10,
+    "Eccentricity": 15,
+    "Handling": 15,
+    "Kicking": 5,
+    "One On Ones": 15,
+    "Punching": 10,
+    "Reflexes": 10,
+    "Rushing Out": 10,
+    "Throwing": 5
+   },
+   "attributesDisplay": {
+    "Corners": 7,
+    "Crossing": 11,
+    "Dribbling": 10,
+    "Finishing": 7,
+    "First Touch": 12,
+    "Free Kicks": 12,
+    "Heading": 5,
+    "Long Shots": 3,
+    "Long Throws": 3,
+    "Marking": 4,
+    "Passing": 10,
+    "Penalty Taking": 6,
+    "Tackling": 2,
+    "Technique": 13,
+    "Aggression": 10,
+    "Anticipation": 8,
+    "Bravery": 6,
+    "Composure": 7,
+    "Concentration": 7,
+    "Decisions": 10,
+    "Determination": 14,
+    "Flair": 15,
+    "Leadership": 8,
+    "Off The Ball": 10,
+    "Positioning": 3,
+    "Teamwork": 10,
+    "Vision": 6,
+    "Work Rate": 7,
+    "Acceleration": 16,
+    "Agility": 15,
+    "Balance": 12,
+    "Jumping Reach": 2,
+    "Natural Fitness": 16,
+    "Pace": 15,
+    "Stamina": 12,
+    "Strength": 4,
+    "Aerial Reach": 1,
+    "Command Of Area": 1,
+    "Communication": 2,
+    "Eccentricity": 3,
+    "Handling": 3,
+    "Kicking": 1,
+    "One On Ones": 3,
+    "Punching": 2,
+    "Reflexes": 2,
+    "Rushing Out": 2,
+    "Throwing": 1
+   },
+   "feet": {
+    "Left Foot": 76,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 20,
+    "AMC": 9,
+    "AMR": 12,
+    "ST": 16,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 32,
+   "teamSlot": 14,
+   "name": "Miku Kojima",
+   "playerId": 2000170153,
+   "uid": 2000170153,
+   "shirtNumber": 17,
+   "position": "MR",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": true,
+   "profile": {
+    "currentAbility": 110,
+    "potentialAbility": 120,
+    "heightCm": 165,
+    "dateOfBirth": "1999-11-06",
+    "weeklyWage": 375,
+    "currentReputation": 5740
+   },
+   "attributesRaw": {
+    "Corners": 41,
+    "Crossing": 60,
+    "Dribbling": 43,
+    "Finishing": 45,
+    "First Touch": 70,
+    "Free Kicks": 40,
+    "Heading": 45,
+    "Left Foot": 65,
+    "Long Shots": 56,
+    "Long Throws": 35,
+    "Marking": 46,
+    "Passing": 71,
+    "Penalty Taking": 23,
+    "Right Foot": 100,
+    "Tackling": 49,
+    "Technique": 70,
+    "Aggression": 70,
+    "Anticipation": 59,
+    "Bravery": 29,
+    "Composure": 64,
+    "Concentration": 54,
+    "Decisions": 56,
+    "Determination": 15,
+    "Flair": 26,
+    "Leadership": 66,
+    "Off The Ball": 55,
+    "Positioning": 33,
+    "Teamwork": 55,
+    "Vision": 56,
+    "Work Rate": 56,
+    "Acceleration": 70,
+    "Agility": 68,
+    "Balance": 53,
+    "Jumping Reach": 45,
+    "Natural Fitness": 55,
+    "Pace": 67,
+    "Stamina": 66,
+    "Strength": 7,
+    "Aerial Reach": 15,
+    "Command Of Area": 5,
+    "Communication": 15,
+    "Eccentricity": 10,
+    "Handling": 15,
+    "Kicking": 10,
+    "One On Ones": 15,
+    "Punching": 15,
+    "Reflexes": 10,
+    "Rushing Out": 15,
+    "Throwing": 10
+   },
+   "attributesDisplay": {
+    "Corners": 8,
+    "Crossing": 12,
+    "Dribbling": 9,
+    "Finishing": 9,
+    "First Touch": 14,
+    "Free Kicks": 8,
+    "Heading": 9,
+    "Long Shots": 11,
+    "Long Throws": 7,
+    "Marking": 9,
+    "Passing": 14,
+    "Penalty Taking": 5,
+    "Tackling": 10,
+    "Technique": 14,
+    "Aggression": 14,
+    "Anticipation": 12,
+    "Bravery": 6,
+    "Composure": 13,
+    "Concentration": 11,
+    "Decisions": 11,
+    "Determination": 3,
+    "Flair": 5,
+    "Leadership": 13,
+    "Off The Ball": 11,
+    "Positioning": 7,
+    "Teamwork": 11,
+    "Vision": 11,
+    "Work Rate": 11,
+    "Acceleration": 14,
+    "Agility": 14,
+    "Balance": 11,
+    "Jumping Reach": 9,
+    "Natural Fitness": 11,
+    "Pace": 13,
+    "Stamina": 13,
+    "Strength": 1,
+    "Aerial Reach": 3,
+    "Command Of Area": 1,
+    "Communication": 3,
+    "Eccentricity": 2,
+    "Handling": 3,
+    "Kicking": 2,
+    "One On Ones": 3,
+    "Punching": 3,
+    "Reflexes": 2,
+    "Rushing Out": 3,
+    "Throwing": 2
+   },
+   "feet": {
+    "Left Foot": 65,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 1,
+    "ML": 16,
+    "MC": 16,
+    "MR": 20,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 16,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": {
+    "club": "JEF United Ichihara Chiba",
+    "CA": 111,
+    "PA": 120,
+    "position": "M (R)"
+   }
+  },
+  {
+   "frameSlot": 33,
+   "teamSlot": 15,
+   "name": "Chihiro Tachikawa",
+   "playerId": 2002088493,
+   "uid": 2002088493,
+   "shirtNumber": 40,
+   "position": "ST",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 76,
+    "potentialAbility": 118,
+    "heightCm": 161,
+    "dateOfBirth": "2011-09-22",
+    "weeklyWage": 167,
+    "currentReputation": 3304
+   },
+   "attributesRaw": {
+    "Corners": 18,
+    "Crossing": 32,
+    "Dribbling": 44,
+    "Finishing": 73,
+    "First Touch": 60,
+    "Free Kicks": 22,
+    "Heading": 36,
+    "Left Foot": 46,
+    "Long Shots": 22,
+    "Long Throws": 19,
+    "Marking": 30,
+    "Passing": 25,
+    "Penalty Taking": 14,
+    "Right Foot": 100,
+    "Tackling": 15,
+    "Technique": 67,
+    "Aggression": 65,
+    "Anticipation": 59,
+    "Bravery": 33,
+    "Composure": 53,
+    "Concentration": 9,
+    "Decisions": 60,
+    "Determination": 29,
+    "Flair": 70,
+    "Leadership": 38,
+    "Off The Ball": 63,
+    "Positioning": 14,
+    "Teamwork": 24,
+    "Vision": 7,
+    "Work Rate": 46,
+    "Acceleration": 68,
+    "Agility": 62,
+    "Balance": 69,
+    "Jumping Reach": 26,
+    "Natural Fitness": 31,
+    "Pace": 66,
+    "Stamina": 40,
+    "Strength": 16,
+    "Aerial Reach": 20,
+    "Command Of Area": 20,
+    "Communication": 5,
+    "Eccentricity": 15,
+    "Handling": 10,
+    "Kicking": 10,
+    "One On Ones": 15,
+    "Punching": 15,
+    "Reflexes": 15,
+    "Rushing Out": 10,
+    "Throwing": 5
+   },
+   "attributesDisplay": {
+    "Corners": 4,
+    "Crossing": 6,
+    "Dribbling": 9,
+    "Finishing": 15,
+    "First Touch": 12,
+    "Free Kicks": 4,
+    "Heading": 7,
+    "Long Shots": 4,
+    "Long Throws": 4,
+    "Marking": 6,
+    "Passing": 5,
+    "Penalty Taking": 3,
+    "Tackling": 3,
+    "Technique": 13,
+    "Aggression": 13,
+    "Anticipation": 12,
+    "Bravery": 7,
+    "Composure": 11,
+    "Concentration": 2,
+    "Decisions": 12,
+    "Determination": 6,
+    "Flair": 14,
+    "Leadership": 8,
+    "Off The Ball": 13,
+    "Positioning": 3,
+    "Teamwork": 5,
+    "Vision": 1,
+    "Work Rate": 9,
+    "Acceleration": 14,
+    "Agility": 12,
+    "Balance": 14,
+    "Jumping Reach": 5,
+    "Natural Fitness": 6,
+    "Pace": 13,
+    "Stamina": 8,
+    "Strength": 3,
+    "Aerial Reach": 4,
+    "Command Of Area": 4,
+    "Communication": 1,
+    "Eccentricity": 3,
+    "Handling": 2,
+    "Kicking": 2,
+    "One On Ones": 3,
+    "Punching": 3,
+    "Reflexes": 3,
+    "Rushing Out": 2,
+    "Throwing": 1
+   },
+   "feet": {
+    "Left Foot": 46,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 9,
+    "ST": 20,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 34,
+   "teamSlot": 16,
+   "name": "Shiori Ohori",
+   "playerId": 2002088494,
+   "uid": 2002088494,
+   "shirtNumber": 38,
+   "position": "DC",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 60,
+    "potentialAbility": 101,
+    "heightCm": 166,
+    "dateOfBirth": "2011-10-25",
+    "weeklyWage": null,
+    "currentReputation": 2490
+   },
+   "attributesRaw": {
+    "Corners": 18,
+    "Crossing": 9,
+    "Dribbling": 13,
+    "Finishing": 26,
+    "First Touch": 27,
+    "Free Kicks": 4,
+    "Heading": 57,
+    "Left Foot": 100,
+    "Long Shots": 8,
+    "Long Throws": 26,
+    "Marking": 44,
+    "Passing": 18,
+    "Penalty Taking": 10,
+    "Right Foot": 54,
+    "Tackling": 62,
+    "Technique": 35,
+    "Aggression": 40,
+    "Anticipation": 45,
+    "Bravery": 72,
+    "Composure": 22,
+    "Concentration": 52,
+    "Decisions": 44,
+    "Determination": 21,
+    "Flair": 25,
+    "Leadership": 16,
+    "Off The Ball": 29,
+    "Positioning": 52,
+    "Teamwork": 35,
+    "Vision": 11,
+    "Work Rate": 59,
+    "Acceleration": 46,
+    "Agility": 45,
+    "Balance": 61,
+    "Jumping Reach": 44,
+    "Natural Fitness": 58,
+    "Pace": 56,
+    "Stamina": 49,
+    "Strength": 49,
+    "Aerial Reach": 20,
+    "Command Of Area": 10,
+    "Communication": 5,
+    "Eccentricity": 10,
+    "Handling": 10,
+    "Kicking": 10,
+    "One On Ones": 5,
+    "Punching": 10,
+    "Reflexes": 15,
+    "Rushing Out": 15,
+    "Throwing": 10
+   },
+   "attributesDisplay": {
+    "Corners": 4,
+    "Crossing": 2,
+    "Dribbling": 3,
+    "Finishing": 5,
+    "First Touch": 5,
+    "Free Kicks": 1,
+    "Heading": 11,
+    "Long Shots": 2,
+    "Long Throws": 5,
+    "Marking": 9,
+    "Passing": 4,
+    "Penalty Taking": 2,
+    "Tackling": 12,
+    "Technique": 7,
+    "Aggression": 8,
+    "Anticipation": 9,
+    "Bravery": 14,
+    "Composure": 4,
+    "Concentration": 10,
+    "Decisions": 9,
+    "Determination": 4,
+    "Flair": 5,
+    "Leadership": 3,
+    "Off The Ball": 6,
+    "Positioning": 10,
+    "Teamwork": 7,
+    "Vision": 2,
+    "Work Rate": 12,
+    "Acceleration": 9,
+    "Agility": 9,
+    "Balance": 12,
+    "Jumping Reach": 9,
+    "Natural Fitness": 12,
+    "Pace": 11,
+    "Stamina": 10,
+    "Strength": 10,
+    "Aerial Reach": 4,
+    "Command Of Area": 2,
+    "Communication": 1,
+    "Eccentricity": 2,
+    "Handling": 2,
+    "Kicking": 2,
+    "One On Ones": 1,
+    "Punching": 2,
+    "Reflexes": 3,
+    "Rushing Out": 3,
+    "Throwing": 2
+   },
+   "feet": {
+    "Left Foot": 100,
+    "Right Foot": 54
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 9,
+    "DC": 20,
+    "DR": 1,
+    "DM": 1,
+    "ML": 1,
+    "MC": 1,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 1,
+    "AMR": 1,
+    "ST": 1,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000000000",
+   "lastSeasonCsv": null
+  },
+  {
+   "frameSlot": 35,
+   "teamSlot": 17,
+   "name": "Maho Kubota",
+   "playerId": 2000496775,
+   "uid": 2000496775,
+   "shirtNumber": 32,
+   "position": "ST",
+   "inPossession": null,
+   "inPossessionRole": null,
+   "outOfPossession": null,
+   "previouslyIdentified": false,
+   "profile": {
+    "currentAbility": 95,
+    "potentialAbility": 110,
+    "heightCm": 165,
+    "dateOfBirth": "2009-01-02",
+    "weeklyWage": 223,
+    "currentReputation": 4551
+   },
+   "attributesRaw": {
+    "Corners": 45,
+    "Crossing": 41,
+    "Dribbling": 61,
+    "Finishing": 80,
+    "First Touch": 59,
+    "Free Kicks": 44,
+    "Heading": 76,
+    "Left Foot": 5,
+    "Long Shots": 41,
+    "Long Throws": 29,
+    "Marking": 45,
+    "Passing": 35,
+    "Penalty Taking": 30,
+    "Right Foot": 100,
+    "Tackling": 24,
+    "Technique": 58,
+    "Aggression": 25,
+    "Anticipation": 60,
+    "Bravery": 40,
+    "Composure": 56,
+    "Concentration": 66,
+    "Decisions": 68,
+    "Determination": 27,
+    "Flair": 63,
+    "Leadership": 12,
+    "Off The Ball": 80,
+    "Positioning": 42,
+    "Teamwork": 41,
+    "Vision": 55,
+    "Work Rate": 52,
+    "Acceleration": 72,
+    "Agility": 54,
+    "Balance": 78,
+    "Jumping Reach": 42,
+    "Natural Fitness": 67,
+    "Pace": 71,
+    "Stamina": 37,
+    "Strength": 16,
+    "Aerial Reach": 5,
+    "Command Of Area": 20,
+    "Communication": 15,
+    "Eccentricity": 5,
+    "Handling": 5,
+    "Kicking": 10,
+    "One On Ones": 5,
+    "Punching": 15,
+    "Reflexes": 15,
+    "Rushing Out": 5,
+    "Throwing": 10
+   },
+   "attributesDisplay": {
+    "Corners": 9,
+    "Crossing": 8,
+    "Dribbling": 12,
+    "Finishing": 16,
+    "First Touch": 12,
+    "Free Kicks": 9,
+    "Heading": 15,
+    "Long Shots": 8,
+    "Long Throws": 6,
+    "Marking": 9,
+    "Passing": 7,
+    "Penalty Taking": 6,
+    "Tackling": 5,
+    "Technique": 12,
+    "Aggression": 5,
+    "Anticipation": 12,
+    "Bravery": 8,
+    "Composure": 11,
+    "Concentration": 13,
+    "Decisions": 14,
+    "Determination": 5,
+    "Flair": 13,
+    "Leadership": 2,
+    "Off The Ball": 16,
+    "Positioning": 8,
+    "Teamwork": 8,
+    "Vision": 11,
+    "Work Rate": 10,
+    "Acceleration": 14,
+    "Agility": 11,
+    "Balance": 16,
+    "Jumping Reach": 8,
+    "Natural Fitness": 13,
+    "Pace": 14,
+    "Stamina": 7,
+    "Strength": 3,
+    "Aerial Reach": 1,
+    "Command Of Area": 4,
+    "Communication": 3,
+    "Eccentricity": 1,
+    "Handling": 1,
+    "Kicking": 2,
+    "One On Ones": 1,
+    "Punching": 3,
+    "Reflexes": 3,
+    "Rushing Out": 1,
+    "Throwing": 2
+   },
+   "feet": {
+    "Left Foot": 5,
+    "Right Foot": 100
+   },
+   "positionFamiliarities": {
+    "GK": 1,
+    "SW": 1,
+    "DL": 1,
+    "DC": 1,
+    "DR": 1,
+    "DM": 1,
+    "ML": 1,
+    "MC": 14,
+    "MR": 1,
+    "AML": 1,
+    "AMC": 16,
+    "AMR": 1,
+    "ST": 20,
+    "WBL": 1,
+    "WBR": 1
+   },
+   "traits": "0000000000002000",
+   "lastSeasonCsv": null
+  }
+ ]
+}
