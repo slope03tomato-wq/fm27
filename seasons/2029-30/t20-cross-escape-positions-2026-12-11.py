@@ -628,8 +628,8 @@ def pitch(ax):
     for x in (-9.16, 9.16):
         ax.plot([x, x], [0, 22], color=GRAY, lw=.8, ls=":")
     ax.plot([-POST, POST], [0, 0], color=RED, lw=4)
-    ax.set_xlim(-37, 37); ax.set_ylim(24, -3); ax.set_aspect("equal")
-    ax.set_xlabel("横位置 lx（m。点線=中央レーン境界±9.16）"); ax.set_ylabel("ゴールラインからの深さ（m）")
+    ax.set_xlim(37, -37); ax.set_ylim(24, -3); ax.set_aspect("equal")  # lx+=左、ゴール上では左を画面左へ（2026-12-11訂正）
+    ax.set_xlabel("横位置 lx（m、+が攻撃側の左＝画面左。点線=中央レーン境界±9.16）"); ax.set_ylabel("ゴールラインからの深さ（m）")
 
 ax = axes[0][0]; pitch(ax)
 ax.scatter([r["at_shot"]["lx"] for r in self_all], [r["at_shot"]["depth_m"] for r in self_all],

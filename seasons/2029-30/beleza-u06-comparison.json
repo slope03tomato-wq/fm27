@@ -1,0 +1,2485 @@
+{
+ "beleza": {
+  "left_inside": {
+   "denominator": 136,
+   "geometric": {
+    "n": 79,
+    "loss15_n": 38,
+    "shot15_n": 2,
+    "xg15_sum": 0.286,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 32,
+     "長い前進（第3〜5段のいずれか、判定保留）": 25,
+     "第1段の形（前進5m以上・ショートパス）": 19,
+     "崩し（H-1の段分類は使わない）": 3
+    }
+   },
+   "geometric_not_chosen": {
+    "n": 56,
+    "loss15_n": 27,
+    "shot15_n": 1,
+    "xg15_sum": 0.286,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 27,
+     "長い前進（第3〜5段のいずれか、判定保留）": 22,
+     "第1段の形（前進5m以上・ショートパス）": 4,
+     "崩し（H-1の段分類は使わない）": 3
+    }
+   },
+   "geometric_not_chosen_not_stage1": {
+    "n": 33,
+    "loss15_n": 15,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 18,
+     "第2段の形（横・戻し・小さい前進）": 10,
+     "第1段の形（前進5m以上・ショートパス）": 3,
+     "崩し（H-1の段分類は使わない）": 2
+    }
+   },
+   "stage1": {
+    "n": 28,
+    "loss15_n": 15,
+    "shot15_n": 1,
+    "xg15_sum": 0.286,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 19,
+     "第1段の形（前進5m以上・ショートパス）": 4,
+     "長い前進（第3〜5段のいずれか、判定保留）": 4,
+     "崩し（H-1の段分類は使わない）": 1
+    }
+   },
+   "stage1_chosen": {
+    "n": 5,
+    "loss15_n": 3,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 3,
+     "第2段の形（横・戻し・小さい前進）": 2
+    }
+   },
+   "stage1_not_chosen": {
+    "n": 23,
+    "loss15_n": 12,
+    "shot15_n": 1,
+    "xg15_sum": 0.286,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 17,
+     "長い前進（第3〜5段のいずれか、判定保留）": 4,
+     "第1段の形（前進5m以上・ショートパス）": 1,
+     "崩し（H-1の段分類は使わない）": 1
+    }
+   },
+   "stage1_not_chosen_buildup": {
+    "n": 22,
+    "loss15_n": 12,
+    "shot15_n": 1,
+    "xg15_sum": 0.286,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 17,
+     "長い前進（第3〜5段のいずれか、判定保留）": 4,
+     "第1段の形（前進5m以上・ショートパス）": 1
+    }
+   },
+   "stage1_not_chosen_lower": {
+    "n": 21,
+    "loss15_n": 12,
+    "shot15_n": 1,
+    "xg15_sum": 0.286,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 17,
+     "長い前進（第3〜5段のいずれか、判定保留）": 4
+    }
+   },
+   "lower_long": {
+    "n": 4,
+    "loss15_n": 4,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 4
+    }
+   },
+   "lower_recycle": {
+    "n": 17,
+    "loss15_n": 8,
+    "shot15_n": 1,
+    "xg15_sum": 0.286,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 17
+    }
+   },
+   "same_stage": {
+    "n": 1,
+    "loss15_n": 0,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 1
+    }
+   },
+   "components": {
+    "denominator": 136,
+    "dist_lt15": 108,
+    "fwd_ge5": 117,
+    "lane_clear": 114,
+    "nearest_ge3": 99,
+    "support_ok": 87,
+    "next_ok": 101,
+    "all": 28
+   },
+   "examples": [
+    {
+     "date": "2029-09-16",
+     "minute": 4.6,
+     "sender_zone": "自陣サード左ワイド",
+     "cand_zone": "自陣サード左ハーフスペース",
+     "cand_fwd": 8.43,
+     "cand_dist": 9.3,
+     "cand_nearest": 4.03,
+     "actual_rid": 2000109429,
+     "actual_gain": 1.88,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 18.3,
+     "sender_zone": "自陣サード左ハーフスペース",
+     "cand_zone": "ミドルサード左ハーフスペース",
+     "cand_fwd": 10.75,
+     "cand_dist": 10.87,
+     "cand_nearest": 6.82,
+     "actual_rid": 2000232038,
+     "actual_gain": -18.5,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 34.3,
+     "sender_zone": "自陣サード左ワイド",
+     "cand_zone": "自陣サード左ハーフスペース",
+     "cand_fwd": 11.04,
+     "cand_dist": 12.03,
+     "cand_nearest": 3.48,
+     "actual_rid": 2000232038,
+     "actual_gain": -10.32,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 60.4,
+     "sender_zone": "自陣サード左ハーフスペース",
+     "cand_zone": "ミドルサード左ハーフスペース",
+     "cand_fwd": 12.46,
+     "cand_dist": 13.04,
+     "cand_nearest": 5.29,
+     "actual_rid": 2002088005,
+     "actual_gain": -1.71,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 64.4,
+     "sender_zone": "自陣サード左ハーフスペース",
+     "cand_zone": "ミドルサード左ハーフスペース",
+     "cand_fwd": 10.72,
+     "cand_dist": 10.73,
+     "cand_nearest": 4.18,
+     "actual_rid": 2000230458,
+     "actual_gain": 19.63,
+     "actual_stage": "長い前進（第3〜5段のいずれか、判定保留）",
+     "loss15": true
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 64.8,
+     "sender_zone": "自陣サード左ハーフスペース",
+     "cand_zone": "自陣サード左ハーフスペース",
+     "cand_fwd": 9.28,
+     "cand_dist": 9.28,
+     "cand_nearest": 4.44,
+     "actual_rid": 2000232038,
+     "actual_gain": -12.19,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 70.9,
+     "sender_zone": "自陣サード左ワイド",
+     "cand_zone": "自陣サード左ハーフスペース",
+     "cand_fwd": 5.73,
+     "cand_dist": 7.21,
+     "cand_nearest": 3.67,
+     "actual_rid": 2002088004,
+     "actual_gain": 16.54,
+     "actual_stage": "長い前進（第3〜5段のいずれか、判定保留）",
+     "loss15": true
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 71.0,
+     "sender_zone": "自陣サード左ワイド",
+     "cand_zone": "自陣サード左ハーフスペース",
+     "cand_fwd": 5.83,
+     "cand_dist": 11.11,
+     "cand_nearest": 4.03,
+     "actual_rid": 2000232038,
+     "actual_gain": -11.99,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 83.0,
+     "sender_zone": "自陣サード中央",
+     "cand_zone": "自陣サード中央",
+     "cand_fwd": 5.99,
+     "cand_dist": 7.87,
+     "cand_nearest": 5.04,
+     "actual_rid": 2002088004,
+     "actual_gain": -1.76,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 0.3,
+     "sender_zone": "ミドルサード中央",
+     "cand_zone": "ミドルサード左ハーフスペース",
+     "cand_fwd": 6.09,
+     "cand_dist": 8.26,
+     "cand_nearest": 5.24,
+     "actual_rid": 2000343690,
+     "actual_gain": 15.7,
+     "actual_stage": "長い前進（第3〜5段のいずれか、判定保留）",
+     "loss15": true
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 15.7,
+     "sender_zone": "自陣サード左ハーフスペース",
+     "cand_zone": "自陣サード中央",
+     "cand_fwd": 7.73,
+     "cand_dist": 10.66,
+     "cand_nearest": 5.66,
+     "actual_rid": 2000109429,
+     "actual_gain": 11.75,
+     "actual_stage": "長い前進（第3〜5段のいずれか、判定保留）",
+     "loss15": true
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 23.3,
+     "sender_zone": "自陣サード左ハーフスペース",
+     "cand_zone": "自陣サード左ハーフスペース",
+     "cand_fwd": 7.93,
+     "cand_dist": 10.54,
+     "cand_nearest": 5.19,
+     "actual_rid": 2000152085,
+     "actual_gain": -6.18,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 24.9,
+     "sender_zone": "自陣サード中央",
+     "cand_zone": "ミドルサード左ハーフスペース",
+     "cand_fwd": 10.37,
+     "cand_dist": 13.24,
+     "cand_nearest": 8.94,
+     "actual_rid": 2000152085,
+     "actual_gain": -4.76,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 27.2,
+     "sender_zone": "自陣サード左ハーフスペース",
+     "cand_zone": "自陣サード左ハーフスペース",
+     "cand_fwd": 9.03,
+     "cand_dist": 9.05,
+     "cand_nearest": 4.7,
+     "actual_rid": 2000152085,
+     "actual_gain": -0.64,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 28.9,
+     "sender_zone": "ミドルサード中央",
+     "cand_zone": "ファイナルサード中央",
+     "cand_fwd": 8.75,
+     "cand_dist": 9.67,
+     "cand_nearest": 5.78,
+     "actual_rid": 2000109429,
+     "actual_gain": -0.04,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 28.9,
+     "sender_zone": "ミドルサード中央",
+     "cand_zone": "ファイナルサード左ハーフスペース",
+     "cand_fwd": 11.33,
+     "cand_dist": 11.87,
+     "cand_nearest": 4.7,
+     "actual_rid": 2000152085,
+     "actual_gain": -0.95,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 31.5,
+     "sender_zone": "ミドルサード左ハーフスペース",
+     "cand_zone": "ファイナルサード左ハーフスペース",
+     "cand_fwd": 9.84,
+     "cand_dist": 12.49,
+     "cand_nearest": 3.74,
+     "actual_rid": 2000152085,
+     "actual_gain": -5.51,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 40.4,
+     "sender_zone": "ミドルサード左ハーフスペース",
+     "cand_zone": "ミドルサード中央",
+     "cand_fwd": 7.31,
+     "cand_dist": 11.04,
+     "cand_nearest": 5.18,
+     "actual_rid": 2000152085,
+     "actual_gain": -10.4,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 40.6,
+     "sender_zone": "自陣サード中央",
+     "cand_zone": "自陣サード中央",
+     "cand_fwd": 7.17,
+     "cand_dist": 7.2,
+     "cand_nearest": 5.45,
+     "actual_rid": 2000232087,
+     "actual_gain": -14.83,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 41.7,
+     "sender_zone": "自陣サード左ハーフスペース",
+     "cand_zone": "自陣サード中央",
+     "cand_fwd": 12.17,
+     "cand_dist": 12.99,
+     "cand_nearest": 3.52,
+     "actual_rid": 2000232230,
+     "actual_gain": 1.98,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 56.7,
+     "sender_zone": "ミドルサード左ハーフスペース",
+     "cand_zone": "ミドルサード左ハーフスペース",
+     "cand_fwd": 9.99,
+     "cand_dist": 10.27,
+     "cand_nearest": 3.87,
+     "actual_rid": 2000109429,
+     "actual_gain": 1.06,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    }
+   ],
+   "chosen_rate_stage1": 17.9
+  },
+  "right_inside": {
+   "denominator": 108,
+   "geometric": {
+    "n": 41,
+    "loss15_n": 19,
+    "shot15_n": 1,
+    "xg15_sum": 0.052,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 22,
+     "第1段の形（前進5m以上・ショートパス）": 8,
+     "長い前進（第3〜5段のいずれか、判定保留）": 6,
+     "崩し（H-1の段分類は使わない）": 5
+    }
+   },
+   "geometric_not_chosen": {
+    "n": 34,
+    "loss15_n": 14,
+    "shot15_n": 1,
+    "xg15_sum": 0.052,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 20,
+     "長い前進（第3〜5段のいずれか、判定保留）": 5,
+     "崩し（H-1の段分類は使わない）": 5,
+     "第1段の形（前進5m以上・ショートパス）": 4
+    }
+   },
+   "geometric_not_chosen_not_stage1": {
+    "n": 20,
+    "loss15_n": 12,
+    "shot15_n": 1,
+    "xg15_sum": 0.052,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 11,
+     "長い前進（第3〜5段のいずれか、判定保留）": 4,
+     "第1段の形（前進5m以上・ショートパス）": 3,
+     "崩し（H-1の段分類は使わない）": 2
+    }
+   },
+   "stage1": {
+    "n": 17,
+    "loss15_n": 3,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 9,
+     "第1段の形（前進5m以上・ショートパス）": 4,
+     "崩し（H-1の段分類は使わない）": 3,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "stage1_chosen": {
+    "n": 3,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 3
+    }
+   },
+   "stage1_not_chosen": {
+    "n": 14,
+    "loss15_n": 2,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 9,
+     "崩し（H-1の段分類は使わない）": 3,
+     "第1段の形（前進5m以上・ショートパス）": 1,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "stage1_not_chosen_buildup": {
+    "n": 11,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 9,
+     "第1段の形（前進5m以上・ショートパス）": 1,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "stage1_not_chosen_lower": {
+    "n": 10,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 9,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "lower_long": {
+    "n": 1,
+    "loss15_n": 0,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "lower_recycle": {
+    "n": 9,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 9
+    }
+   },
+   "same_stage": {
+    "n": 1,
+    "loss15_n": 0,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 1
+    }
+   },
+   "components": {
+    "denominator": 108,
+    "dist_lt15": 78,
+    "fwd_ge5": 57,
+    "lane_clear": 87,
+    "nearest_ge3": 64,
+    "support_ok": 108,
+    "next_ok": 96,
+    "all": 17
+   },
+   "examples": [
+    {
+     "date": "2029-09-16",
+     "minute": 13.6,
+     "sender_zone": "自陣サード中央",
+     "cand_zone": "自陣サード中央",
+     "cand_fwd": 9.17,
+     "cand_dist": 12.74,
+     "cand_nearest": 4.38,
+     "actual_rid": 2000232038,
+     "actual_gain": -8.08,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 45.0,
+     "sender_zone": "自陣サード右ワイド",
+     "cand_zone": "自陣サード右ハーフスペース",
+     "cand_fwd": 7.53,
+     "cand_dist": 12.97,
+     "cand_nearest": 5.3,
+     "actual_rid": 2002088005,
+     "actual_gain": -8.15,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 49.7,
+     "sender_zone": "ミドルサード右ワイド",
+     "cand_zone": "ファイナルサード右ワイド",
+     "cand_fwd": 7.74,
+     "cand_dist": 13.13,
+     "cand_nearest": 5.22,
+     "actual_rid": 2000232084,
+     "actual_gain": 18.18,
+     "actual_stage": "長い前進（第3〜5段のいずれか、判定保留）",
+     "loss15": false
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 50.6,
+     "sender_zone": "ミドルサード右ワイド",
+     "cand_zone": "ファイナルサード右ワイド",
+     "cand_fwd": 10.07,
+     "cand_dist": 11.22,
+     "cand_nearest": 4.03,
+     "actual_rid": 2002088005,
+     "actual_gain": -12.51,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 9.0,
+     "sender_zone": "ミドルサード右ワイド",
+     "cand_zone": "ミドルサード右ワイド",
+     "cand_fwd": 11.0,
+     "cand_dist": 12.91,
+     "cand_nearest": 3.74,
+     "actual_rid": 2000232628,
+     "actual_gain": -3.81,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 17.9,
+     "sender_zone": "ミドルサード右ハーフスペース",
+     "cand_zone": "ミドルサード右ハーフスペース",
+     "cand_fwd": 14.66,
+     "cand_dist": 14.94,
+     "cand_nearest": 9.48,
+     "actual_rid": 2000152085,
+     "actual_gain": -2.3,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 56.4,
+     "sender_zone": "ミドルサード中央",
+     "cand_zone": "ミドルサード中央",
+     "cand_fwd": 12.78,
+     "cand_dist": 13.73,
+     "cand_nearest": 5.16,
+     "actual_rid": 2000152085,
+     "actual_gain": -6.48,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 91.9,
+     "sender_zone": "ミドルサード中央",
+     "cand_zone": "ミドルサード中央",
+     "cand_fwd": 9.61,
+     "cand_dist": 14.05,
+     "cand_nearest": 3.12,
+     "actual_rid": 2000152085,
+     "actual_gain": -8.7,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 92.8,
+     "sender_zone": "ミドルサード右ハーフスペース",
+     "cand_zone": "ミドルサード中央",
+     "cand_fwd": 9.39,
+     "cand_dist": 12.43,
+     "cand_nearest": 3.17,
+     "actual_rid": 2000232087,
+     "actual_gain": -27.75,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 93.6,
+     "sender_zone": "ミドルサード中央",
+     "cand_zone": "ミドルサード中央",
+     "cand_fwd": 7.48,
+     "cand_dist": 10.74,
+     "cand_nearest": 3.63,
+     "actual_rid": 2000152085,
+     "actual_gain": -6.22,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    }
+   ],
+   "chosen_rate_stage1": 17.6
+  },
+  "left_outer": {
+   "denominator": 119,
+   "geometric": {
+    "n": 87,
+    "loss15_n": 37,
+    "shot15_n": 2,
+    "xg15_sum": 0.152,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 44,
+     "長い前進（第3〜5段のいずれか、判定保留）": 22,
+     "第1段の形（前進5m以上・ショートパス）": 17,
+     "崩し（H-1の段分類は使わない）": 4
+    }
+   },
+   "geometric_not_chosen": {
+    "n": 68,
+    "loss15_n": 32,
+    "shot15_n": 1,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 39,
+     "長い前進（第3〜5段のいずれか、判定保留）": 15,
+     "第1段の形（前進5m以上・ショートパス）": 12,
+     "崩し（H-1の段分類は使わない）": 2
+    }
+   },
+   "geometric_not_chosen_not_stage1": {
+    "n": 62,
+    "loss15_n": 28,
+    "shot15_n": 1,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 36,
+     "長い前進（第3〜5段のいずれか、判定保留）": 13,
+     "第1段の形（前進5m以上・ショートパス）": 11,
+     "崩し（H-1の段分類は使わない）": 2
+    }
+   },
+   "stage1": {
+    "n": 8,
+    "loss15_n": 4,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 3,
+     "第2段の形（横・戻し・小さい前進）": 3,
+     "長い前進（第3〜5段のいずれか、判定保留）": 2
+    }
+   },
+   "stage1_chosen": {
+    "n": 2,
+    "loss15_n": 0,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 2
+    }
+   },
+   "stage1_not_chosen": {
+    "n": 6,
+    "loss15_n": 4,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 3,
+     "長い前進（第3〜5段のいずれか、判定保留）": 2,
+     "第1段の形（前進5m以上・ショートパス）": 1
+    }
+   },
+   "stage1_not_chosen_buildup": {
+    "n": 6,
+    "loss15_n": 4,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 3,
+     "長い前進（第3〜5段のいずれか、判定保留）": 2,
+     "第1段の形（前進5m以上・ショートパス）": 1
+    }
+   },
+   "stage1_not_chosen_lower": {
+    "n": 5,
+    "loss15_n": 3,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 3,
+     "長い前進（第3〜5段のいずれか、判定保留）": 2
+    }
+   },
+   "lower_long": {
+    "n": 2,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 2
+    }
+   },
+   "lower_recycle": {
+    "n": 3,
+    "loss15_n": 2,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 3
+    }
+   },
+   "same_stage": {
+    "n": 1,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 1
+    }
+   },
+   "components": {
+    "denominator": 119,
+    "dist_lt15": 43,
+    "fwd_ge5": 74,
+    "lane_clear": 97,
+    "nearest_ge3": 111,
+    "support_ok": 74,
+    "next_ok": 105,
+    "all": 8
+   },
+   "examples": [
+    {
+     "date": "2029-09-16",
+     "minute": 2.3,
+     "sender_zone": "自陣サード左ワイド",
+     "cand_zone": "自陣サード左ワイド",
+     "cand_fwd": 5.59,
+     "cand_dist": 12.41,
+     "cand_nearest": 8.53,
+     "actual_rid": 2002088005,
+     "actual_gain": 2.48,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 12.9,
+     "sender_zone": "ミドルサード左ワイド",
+     "cand_zone": "ミドルサード左ワイド",
+     "cand_fwd": 5.69,
+     "cand_dist": 12.22,
+     "cand_nearest": 5.87,
+     "actual_rid": 2002088005,
+     "actual_gain": -3.77,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-09-16",
+     "minute": 22.7,
+     "sender_zone": "ミドルサード左ワイド",
+     "cand_zone": "ミドルサード左ワイド",
+     "cand_fwd": 5.93,
+     "cand_dist": 13.81,
+     "cand_nearest": 3.63,
+     "actual_rid": 2000230458,
+     "actual_gain": 20.13,
+     "actual_stage": "長い前進（第3〜5段のいずれか、判定保留）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 40.4,
+     "sender_zone": "ミドルサード左ハーフスペース",
+     "cand_zone": "ミドルサード左ワイド",
+     "cand_fwd": 5.85,
+     "cand_dist": 12.92,
+     "cand_nearest": 8.75,
+     "actual_rid": 2000152085,
+     "actual_gain": -10.4,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": true
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 40.7,
+     "sender_zone": "自陣サード中央",
+     "cand_zone": "自陣サード左ハーフスペース",
+     "cand_fwd": 8.36,
+     "cand_dist": 14.03,
+     "cand_nearest": 5.01,
+     "actual_rid": 0,
+     "actual_gain": 36.92,
+     "actual_stage": "長い前進（第3〜5段のいずれか、判定保留）",
+     "loss15": true
+    }
+   ],
+   "chosen_rate_stage1": 25.0
+  },
+  "right_outer": {
+   "denominator": 83,
+   "geometric": {
+    "n": 46,
+    "loss15_n": 26,
+    "shot15_n": 4,
+    "xg15_sum": 0.743,
+    "stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 13,
+     "第1段の形（前進5m以上・ショートパス）": 13,
+     "崩し（H-1の段分類は使わない）": 10,
+     "第2段の形（横・戻し・小さい前進）": 10
+    }
+   },
+   "geometric_not_chosen": {
+    "n": 26,
+    "loss15_n": 13,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 10,
+     "第1段の形（前進5m以上・ショートパス）": 6,
+     "長い前進（第3〜5段のいずれか、判定保留）": 6,
+     "崩し（H-1の段分類は使わない）": 4
+    }
+   },
+   "geometric_not_chosen_not_stage1": {
+    "n": 20,
+    "loss15_n": 11,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 8,
+     "長い前進（第3〜5段のいずれか、判定保留）": 5,
+     "第1段の形（前進5m以上・ショートパス）": 4,
+     "崩し（H-1の段分類は使わない）": 3
+    }
+   },
+   "stage1": {
+    "n": 10,
+    "loss15_n": 4,
+    "shot15_n": 1,
+    "xg15_sum": 0.369,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 4,
+     "崩し（H-1の段分類は使わない）": 3,
+     "第2段の形（横・戻し・小さい前進）": 2,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "stage1_chosen": {
+    "n": 4,
+    "loss15_n": 2,
+    "shot15_n": 1,
+    "xg15_sum": 0.369,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 2,
+     "崩し（H-1の段分類は使わない）": 2
+    }
+   },
+   "stage1_not_chosen": {
+    "n": 6,
+    "loss15_n": 2,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 2,
+     "第2段の形（横・戻し・小さい前進）": 2,
+     "崩し（H-1の段分類は使わない）": 1,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "stage1_not_chosen_buildup": {
+    "n": 5,
+    "loss15_n": 2,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 2,
+     "第2段の形（横・戻し・小さい前進）": 2,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "stage1_not_chosen_lower": {
+    "n": 3,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 2,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "lower_long": {
+    "n": 1,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    }
+   },
+   "lower_recycle": {
+    "n": 2,
+    "loss15_n": 0,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 2
+    }
+   },
+   "same_stage": {
+    "n": 2,
+    "loss15_n": 1,
+    "shot15_n": 0,
+    "xg15_sum": 0.0,
+    "stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 2
+    }
+   },
+   "components": {
+    "denominator": 83,
+    "dist_lt15": 44,
+    "fwd_ge5": 77,
+    "lane_clear": 67,
+    "nearest_ge3": 59,
+    "support_ok": 59,
+    "next_ok": 55,
+    "all": 10
+   },
+   "examples": [
+    {
+     "date": "2029-09-16",
+     "minute": 49.2,
+     "sender_zone": "ミドルサード右ワイド",
+     "cand_zone": "ファイナルサード右ワイド",
+     "cand_fwd": 11.78,
+     "cand_dist": 12.25,
+     "cand_nearest": 4.17,
+     "actual_rid": 2000232230,
+     "actual_gain": 4.72,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 9.0,
+     "sender_zone": "ミドルサード右ワイド",
+     "cand_zone": "ミドルサード右ワイド",
+     "cand_fwd": 8.99,
+     "cand_dist": 9.18,
+     "cand_nearest": 5.95,
+     "actual_rid": 2000232628,
+     "actual_gain": -3.81,
+     "actual_stage": "第2段の形（横・戻し・小さい前進）",
+     "loss15": false
+    },
+    {
+     "date": "2029-10-20",
+     "minute": 18.2,
+     "sender_zone": "ミドルサード右ワイド",
+     "cand_zone": "ミドルサード右ワイド",
+     "cand_fwd": 13.62,
+     "cand_dist": 13.82,
+     "cand_nearest": 4.09,
+     "actual_rid": 2000519490,
+     "actual_gain": 22.68,
+     "actual_stage": "長い前進（第3〜5段のいずれか、判定保留）",
+     "loss15": true
+    }
+   ],
+   "chosen_rate_stage1": 40.0
+  }
+ },
+ "nojima_same2": {
+  "kitahara_hazekawa": {
+   "sender": "Kitahara",
+   "candidate": "Hazekawa",
+   "other_candidate": "Viklund",
+   "denominator_pass_attempts_candidate_on_pitch": 66,
+   "denominator_completed_candidate_on_pitch": 58,
+   "chosen_n": 21,
+   "geometric": {
+    "label": "幾何的に受けられる位置だった",
+    "n": 14,
+    "actual_receivers": {
+     "Yuna Hazekawa": 6,
+     "Riko Tsutsui": 4,
+     "Emma Viklund": 3,
+     "Sakurako Ohashi": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード左ワイド": 5,
+     "ミドルサード左ハーフスペース": 3,
+     "自陣サード左ハーフスペース": 2,
+     "ファイナルサード左ハーフスペース": 1,
+     "自陣サード中央": 1,
+     "ファイナルサード中央": 1
+    },
+    "actual_stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 8,
+     "崩し（H-1の段分類は使わない）": 3,
+     "長い前進（第3〜5段のいずれか、判定保留）": 2,
+     "第1段の形（前進5m以上・ショートパス）": 1
+    },
+    "actual_gain_median_m": 0.22,
+    "completed_n": 14,
+    "completed_pct": 100.0,
+    "shot15_n": 2,
+    "shot15_pct": 14.3,
+    "xg15_sum": 0.105,
+    "xg15_per": 0.0075,
+    "loss15_n": 7,
+    "loss15_pct": 50.0,
+    "candidate_fwd_median_m": 1.84,
+    "candidate_dist_median_m": 13.9,
+    "candidate_nearest_opp_median_m": 5.71,
+    "candidate_zones": {
+     "ミドルサード左ハーフスペース": 5,
+     "ミドルサード左ワイド": 2,
+     "自陣サード中央": 2,
+     "ファイナルサード中央": 2,
+     "ファイナルサード左ワイド": 1,
+     "自陣サード左ワイド": 1
+    },
+    "sender_thirds": {
+     "ミドルサード": 6,
+     "自陣サード": 5,
+     "ファイナルサード": 3
+    },
+    "rest_defense_below_n": 0
+   },
+   "geometric_not_chosen": {
+    "label": "幾何的に受けられる位置だったのに選ばれなかった",
+    "n": 8,
+    "actual_receivers": {
+     "Riko Tsutsui": 4,
+     "Emma Viklund": 3,
+     "Sakurako Ohashi": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード左ワイド": 4,
+     "ミドルサード左ハーフスペース": 2,
+     "自陣サード左ハーフスペース": 1,
+     "自陣サード左ワイド": 1
+    },
+    "actual_stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 4,
+     "長い前進（第3〜5段のいずれか、判定保留）": 2,
+     "第1段の形（前進5m以上・ショートパス）": 1,
+     "崩し（H-1の段分類は使わない）": 1
+    },
+    "actual_gain_median_m": -3.32,
+    "completed_n": 8,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 5,
+    "loss15_pct": 62.5,
+    "candidate_fwd_median_m": 3.03,
+    "candidate_dist_median_m": 14.17,
+    "candidate_nearest_opp_median_m": 5.2,
+    "candidate_zones": {
+     "ミドルサード左ハーフスペース": 4,
+     "ミドルサード左ワイド": 1,
+     "自陣サード左ワイド": 1,
+     "ファイナルサード中央": 1,
+     "自陣サード中央": 1
+    },
+    "sender_thirds": {
+     "ミドルサード": 4,
+     "自陣サード": 3,
+     "ファイナルサード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "geometric_not_chosen_not_stage1": {
+    "label": "うち第1段の座標条件を満たさなかった（選ばない側）",
+    "n": 7,
+    "actual_receivers": {
+     "Riko Tsutsui": 4,
+     "Emma Viklund": 2,
+     "Sakurako Ohashi": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード左ワイド": 3,
+     "ミドルサード左ハーフスペース": 2,
+     "自陣サード左ハーフスペース": 1,
+     "自陣サード左ワイド": 1
+    },
+    "actual_stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 4,
+     "第1段の形（前進5m以上・ショートパス）": 1,
+     "崩し（H-1の段分類は使わない）": 1,
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    },
+    "actual_gain_median_m": -5.11,
+    "completed_n": 7,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 4,
+    "loss15_pct": 57.1,
+    "candidate_fwd_median_m": 2.02,
+    "candidate_dist_median_m": 13.57,
+    "candidate_nearest_opp_median_m": 5.08,
+    "candidate_zones": {
+     "ミドルサード左ハーフスペース": 4,
+     "自陣サード左ワイド": 1,
+     "ファイナルサード中央": 1,
+     "自陣サード中央": 1
+    },
+    "sender_thirds": {
+     "ミドルサード": 4,
+     "自陣サード": 2,
+     "ファイナルサード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "geometric_not_chosen_fail_reasons": {
+    "前方距離5m未満（前へ出す高さでない）": 6,
+    "距離15m以上（ショートパスでない）": 3,
+    "受けた後の選択肢の代理が見えない": 1
+   },
+   "stage1_coord": {
+    "label": "H-1第1段の座標条件を満たしていた",
+    "n": 2,
+    "actual_receivers": {
+     "Emma Viklund": 1,
+     "Yuna Hazekawa": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード左ワイド": 1,
+     "自陣サード中央": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 1,
+     "第2段の形（横・戻し・小さい前進）": 1
+    },
+    "actual_gain_median_m": 13.52,
+    "completed_n": 2,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 1,
+    "loss15_pct": 50.0,
+    "candidate_fwd_median_m": 7.5,
+    "candidate_dist_median_m": 10.49,
+    "candidate_nearest_opp_median_m": 6.86,
+    "candidate_zones": {
+     "ミドルサード左ワイド": 1,
+     "自陣サード中央": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 2
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_coord_chosen": {
+    "label": "第1段の座標条件を満たし、選ばれた",
+    "n": 1,
+    "actual_receivers": {
+     "Yuna Hazekawa": 1
+    },
+    "actual_end_zones": {
+     "自陣サード中央": 1
+    },
+    "actual_stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 1
+    },
+    "actual_gain_median_m": 4.02,
+    "completed_n": 1,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 0,
+    "loss15_pct": 0.0,
+    "candidate_fwd_median_m": 5.52,
+    "candidate_dist_median_m": 6.22,
+    "candidate_nearest_opp_median_m": 5.76,
+    "candidate_zones": {
+     "自陣サード中央": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_coord_not_chosen": {
+    "label": "第1段の座標条件を満たしたのに選ばれなかった",
+    "n": 1,
+    "actual_receivers": {
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード左ワイド": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    },
+    "actual_gain_median_m": 23.01,
+    "completed_n": 1,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 1,
+    "loss15_pct": 100.0,
+    "candidate_fwd_median_m": 9.49,
+    "candidate_dist_median_m": 14.77,
+    "candidate_nearest_opp_median_m": 7.96,
+    "candidate_zones": {
+     "ミドルサード左ワイド": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_coord_not_chosen_buildup": {
+    "label": "うちビルドアップ（自陣／ミドルサード発）",
+    "n": 1,
+    "actual_receivers": {
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード左ワイド": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    },
+    "actual_gain_median_m": 23.01,
+    "completed_n": 1,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 1,
+    "loss15_pct": 100.0,
+    "candidate_fwd_median_m": 9.49,
+    "candidate_dist_median_m": 14.77,
+    "candidate_nearest_opp_median_m": 7.96,
+    "candidate_zones": {
+     "ミドルサード左ワイド": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_coord_not_chosen_final": {
+    "label": "うち崩し（ファイナルサード発）",
+    "n": 0,
+    "actual_receivers": {},
+    "actual_end_zones": {},
+    "actual_stage_like": {},
+    "actual_gain_median_m": null,
+    "completed_n": 0,
+    "completed_pct": null,
+    "shot15_n": 0,
+    "shot15_pct": null,
+    "xg15_sum": 0,
+    "xg15_per": null,
+    "loss15_n": 0,
+    "loss15_pct": null,
+    "candidate_fwd_median_m": null,
+    "candidate_dist_median_m": null,
+    "candidate_nearest_opp_median_m": null,
+    "candidate_zones": {},
+    "sender_thirds": {},
+    "rest_defense_below_n": 0
+   },
+   "stage1_not_chosen_actual_same_stage": {
+    "label": "ビルドアップで実際の選択も第1段の形だった",
+    "n": 0,
+    "actual_receivers": {},
+    "actual_end_zones": {},
+    "actual_stage_like": {},
+    "actual_gain_median_m": null,
+    "completed_n": 0,
+    "completed_pct": null,
+    "shot15_n": 0,
+    "shot15_pct": null,
+    "xg15_sum": 0,
+    "xg15_per": null,
+    "loss15_n": 0,
+    "loss15_pct": null,
+    "candidate_fwd_median_m": null,
+    "candidate_dist_median_m": null,
+    "candidate_nearest_opp_median_m": null,
+    "candidate_zones": {},
+    "sender_thirds": {},
+    "rest_defense_below_n": 0
+   },
+   "stage1_not_chosen_actual_lower": {
+    "label": "ビルドアップで実際の選択が第2段の形／長い前進だった",
+    "n": 1,
+    "actual_receivers": {
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード左ワイド": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    },
+    "actual_gain_median_m": 23.01,
+    "completed_n": 1,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 1,
+    "loss15_pct": 100.0,
+    "candidate_fwd_median_m": 9.49,
+    "candidate_dist_median_m": 14.77,
+    "candidate_nearest_opp_median_m": 7.96,
+    "candidate_zones": {
+     "ミドルサード左ワイド": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "both_stage1_other_chosen": {
+    "label": "候補ともう一方の両方が第1段の座標条件を満たし、もう一方が選ばれた",
+    "n": 0,
+    "actual_receivers": {},
+    "actual_end_zones": {},
+    "actual_stage_like": {},
+    "actual_gain_median_m": null,
+    "completed_n": 0,
+    "completed_pct": null,
+    "shot15_n": 0,
+    "shot15_pct": null,
+    "xg15_sum": 0,
+    "xg15_per": null,
+    "loss15_n": 0,
+    "loss15_pct": null,
+    "candidate_fwd_median_m": null,
+    "candidate_dist_median_m": null,
+    "candidate_nearest_opp_median_m": null,
+    "candidate_zones": {},
+    "sender_thirds": {},
+    "rest_defense_below_n": 0
+   },
+   "candidate_position_all": {
+    "n": 66,
+    "fwd_median_m": -3.9,
+    "fwd_ge5_pct": 16.7,
+    "fwd_ge10_pct": 6.1,
+    "dist_median_m": 14.24,
+    "nearest_opp_median_m": 4.54
+   },
+   "stage1_component_pass": {
+    "denominator": 66,
+    "dist_lt15_n": 37,
+    "fwd_ge5_n": 11,
+    "lane_clear_n": 56,
+    "nearest_opp_ge3_n": 48,
+    "support_ok_n": 63,
+    "next_option_ok_n": 58,
+    "all_n": 2
+   },
+   "stage1_not_chosen_lower_long": {
+    "label": "ビルドアップで実際の選択が長い前進だった",
+    "n": 1,
+    "actual_receivers": {
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード左ワイド": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 1
+    },
+    "actual_gain_median_m": 23.01,
+    "completed_n": 1,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 1,
+    "loss15_pct": 100.0,
+    "candidate_fwd_median_m": 9.49,
+    "candidate_dist_median_m": 14.77,
+    "candidate_nearest_opp_median_m": 7.96,
+    "candidate_zones": {
+     "ミドルサード左ワイド": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_not_chosen_lower_recycle": {
+    "label": "ビルドアップで実際の選択が第2段の形（横・戻し）だった",
+    "n": 0,
+    "actual_receivers": {},
+    "actual_end_zones": {},
+    "actual_stage_like": {},
+    "actual_gain_median_m": null,
+    "completed_n": 0,
+    "completed_pct": null,
+    "shot15_n": 0,
+    "shot15_pct": null,
+    "xg15_sum": 0,
+    "xg15_per": null,
+    "loss15_n": 0,
+    "loss15_pct": null,
+    "candidate_fwd_median_m": null,
+    "candidate_dist_median_m": null,
+    "candidate_nearest_opp_median_m": null,
+    "candidate_zones": {},
+    "sender_thirds": {},
+    "rest_defense_below_n": 0
+   },
+   "examples": {
+    "stage1_not_chosen_lower": [
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 25.4,
+      "sender": "Shuka Kitahara",
+      "sender_zone": "自陣サード左ワイド",
+      "candidate": "Hazekawa",
+      "candidate_zone": "ミドルサード左ワイド",
+      "candidate_fwd_m": 9.49,
+      "candidate_dist_m": 14.77,
+      "candidate_nearest_opp_m": 7.96,
+      "candidate_support_m": 10.65,
+      "candidate_next_options": 2,
+      "candidate_fail_reasons": [],
+      "other_candidate": "Viklund",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 25.53,
+      "actual_receiver": "Emma Viklund",
+      "actual_end_zone": "ミドルサード左ワイド",
+      "actual_gain_m": 23.01,
+      "actual_dist_m": 23.01,
+      "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": true,
+      "mates_behind": 6,
+      "opps_behind": 1
+     }
+    ],
+    "stage1_not_chosen_same": [],
+    "geometric_not_stage1_actual_forward": [
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 51.5,
+      "sender": "Shuka Kitahara",
+      "sender_zone": "自陣サード左ワイド",
+      "candidate": "Hazekawa",
+      "candidate_zone": "自陣サード左ワイド",
+      "candidate_fwd_m": -1.83,
+      "candidate_dist_m": 3.51,
+      "candidate_nearest_opp_m": 4.61,
+      "candidate_support_m": 10.69,
+      "candidate_next_options": 1,
+      "candidate_fail_reasons": [
+       "前方距離5m未満（前へ出す高さでない）"
+      ],
+      "other_candidate": "Viklund",
+      "other_stage1_coord_ok": true,
+      "other_fwd_m": 11.42,
+      "actual_receiver": "Emma Viklund",
+      "actual_end_zone": "ミドルサード左ワイド",
+      "actual_gain_m": 13.98,
+      "actual_dist_m": 13.99,
+      "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": false,
+      "mates_behind": 6,
+      "opps_behind": 1
+     },
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 58.7,
+      "sender": "Shuka Kitahara",
+      "sender_zone": "ミドルサード左ワイド",
+      "candidate": "Hazekawa",
+      "candidate_zone": "ミドルサード左ハーフスペース",
+      "candidate_fwd_m": 0.74,
+      "candidate_dist_m": 9.5,
+      "candidate_nearest_opp_m": 3.78,
+      "candidate_support_m": 5.74,
+      "candidate_next_options": 0,
+      "candidate_fail_reasons": [
+       "前方距離5m未満（前へ出す高さでない）",
+       "受けた後の選択肢の代理が見えない"
+      ],
+      "other_candidate": "Viklund",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 11.61,
+      "actual_receiver": "Emma Viklund",
+      "actual_end_zone": "ミドルサード左ワイド",
+      "actual_gain_m": 9.92,
+      "actual_dist_m": 15.08,
+      "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": true,
+      "mates_behind": 6,
+      "opps_behind": 1
+     }
+    ],
+    "stage1_chosen": [
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 32.2,
+      "sender": "Shuka Kitahara",
+      "sender_zone": "自陣サード中央",
+      "candidate": "Hazekawa",
+      "candidate_zone": "自陣サード中央",
+      "candidate_fwd_m": 5.52,
+      "candidate_dist_m": 6.22,
+      "candidate_nearest_opp_m": 5.76,
+      "candidate_support_m": 8.03,
+      "candidate_next_options": 4,
+      "candidate_fail_reasons": [],
+      "other_candidate": "Viklund",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 12.8,
+      "actual_receiver": "Yuna Hazekawa",
+      "actual_end_zone": "自陣サード中央",
+      "actual_gain_m": 4.02,
+      "actual_dist_m": 4.13,
+      "actual_stage_like": "第2段の形（横・戻し・小さい前進）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": false,
+      "mates_behind": 4,
+      "opps_behind": 3
+     }
+    ],
+    "stage1_not_chosen_final": []
+   }
+  },
+  "shimabukuro_sasai": {
+   "sender": "Shimabukuro",
+   "candidate": "Sasai",
+   "other_candidate": "Tomoe",
+   "denominator_pass_attempts_candidate_on_pitch": 85,
+   "denominator_completed_candidate_on_pitch": 81,
+   "chosen_n": 6,
+   "geometric": {
+    "label": "幾何的に受けられる位置だった",
+    "n": 24,
+    "actual_receivers": {
+     "Moe Tomoe": 7,
+     "Yurara Hamada": 6,
+     "Daria Sokołowska": 4,
+     "Yua Sasai": 2,
+     "Mayu Otake": 1,
+     "Aki Kiryu": 1,
+     "Momo Nakao": 1,
+     "Yuna Hazekawa": 1,
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード右ワイド": 9,
+     "ファイナルサード右ワイド": 4,
+     "ミドルサード右ハーフスペース": 4,
+     "自陣サード中央": 3,
+     "自陣サード右ハーフスペース": 2,
+     "ミドルサード中央": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 8,
+     "第1段の形（前進5m以上・ショートパス）": 6,
+     "第2段の形（横・戻し・小さい前進）": 6,
+     "崩し（H-1の段分類は使わない）": 4
+    },
+    "actual_gain_median_m": 11.82,
+    "completed_n": 24,
+    "completed_pct": 100.0,
+    "shot15_n": 1,
+    "shot15_pct": 4.2,
+    "xg15_sum": 0.18,
+    "xg15_per": 0.0075,
+    "loss15_n": 14,
+    "loss15_pct": 58.3,
+    "candidate_fwd_median_m": 11.37,
+    "candidate_dist_median_m": 16.36,
+    "candidate_nearest_opp_median_m": 5.39,
+    "candidate_zones": {
+     "ミドルサード右ハーフスペース": 7,
+     "自陣サード右ハーフスペース": 6,
+     "自陣サード中央": 3,
+     "ファイナルサード右ハーフスペース": 3,
+     "ミドルサード右ワイド": 2,
+     "ミドルサード中央": 2
+    },
+    "sender_thirds": {
+     "自陣サード": 14,
+     "ミドルサード": 6,
+     "ファイナルサード": 4
+    },
+    "rest_defense_below_n": 0
+   },
+   "geometric_not_chosen": {
+    "label": "幾何的に受けられる位置だったのに選ばれなかった",
+    "n": 22,
+    "actual_receivers": {
+     "Moe Tomoe": 7,
+     "Yurara Hamada": 6,
+     "Daria Sokołowska": 4,
+     "Mayu Otake": 1,
+     "Aki Kiryu": 1,
+     "Momo Nakao": 1,
+     "Yuna Hazekawa": 1,
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード右ワイド": 8,
+     "ファイナルサード右ワイド": 4,
+     "自陣サード中央": 3,
+     "ミドルサード右ハーフスペース": 3,
+     "自陣サード右ハーフスペース": 2,
+     "ミドルサード中央": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 7,
+     "第1段の形（前進5m以上・ショートパス）": 6,
+     "第2段の形（横・戻し・小さい前進）": 5,
+     "崩し（H-1の段分類は使わない）": 4
+    },
+    "actual_gain_median_m": 11.82,
+    "completed_n": 22,
+    "completed_pct": 100.0,
+    "shot15_n": 1,
+    "shot15_pct": 4.5,
+    "xg15_sum": 0.18,
+    "xg15_per": 0.0082,
+    "loss15_n": 12,
+    "loss15_pct": 54.5,
+    "candidate_fwd_median_m": 11.37,
+    "candidate_dist_median_m": 16.36,
+    "candidate_nearest_opp_median_m": 5.27,
+    "candidate_zones": {
+     "ミドルサード右ハーフスペース": 6,
+     "自陣サード右ハーフスペース": 6,
+     "自陣サード中央": 3,
+     "ファイナルサード右ハーフスペース": 3,
+     "ミドルサード中央": 2,
+     "ファイナルサード右ワイド": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 13,
+     "ミドルサード": 5,
+     "ファイナルサード": 4
+    },
+    "rest_defense_below_n": 0
+   },
+   "geometric_not_chosen_not_stage1": {
+    "label": "うち第1段の座標条件を満たさなかった（選ばない側）",
+    "n": 16,
+    "actual_receivers": {
+     "Yurara Hamada": 5,
+     "Moe Tomoe": 5,
+     "Daria Sokołowska": 4,
+     "Aki Kiryu": 1,
+     "Momo Nakao": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード右ワイド": 7,
+     "自陣サード中央": 2,
+     "ファイナルサード右ワイド": 2,
+     "ミドルサード右ハーフスペース": 2,
+     "自陣サード右ハーフスペース": 2,
+     "自陣サード右ワイド": 1
+    },
+    "actual_stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 5,
+     "長い前進（第3〜5段のいずれか、判定保留）": 5,
+     "第2段の形（横・戻し・小さい前進）": 4,
+     "崩し（H-1の段分類は使わない）": 2
+    },
+    "actual_gain_median_m": 12.99,
+    "completed_n": 16,
+    "completed_pct": 100.0,
+    "shot15_n": 1,
+    "shot15_pct": 6.2,
+    "xg15_sum": 0.18,
+    "xg15_per": 0.0112,
+    "loss15_n": 9,
+    "loss15_pct": 56.2,
+    "candidate_fwd_median_m": 12.75,
+    "candidate_dist_median_m": 18.81,
+    "candidate_nearest_opp_median_m": 5.53,
+    "candidate_zones": {
+     "ミドルサード右ハーフスペース": 4,
+     "自陣サード右ハーフスペース": 4,
+     "自陣サード中央": 3,
+     "ミドルサード中央": 2,
+     "ファイナルサード右ワイド": 1,
+     "ミドルサード右ワイド": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 11,
+     "ミドルサード": 3,
+     "ファイナルサード": 2
+    },
+    "rest_defense_below_n": 0
+   },
+   "geometric_not_chosen_fail_reasons": {
+    "距離15m以上（ショートパスでない）": 13,
+    "受けた後の選択肢の代理が見えない": 6,
+    "前方距離5m未満（前へ出す高さでない）": 3,
+    "周囲の味方が遠い（孤立）": 2
+   },
+   "stage1_coord": {
+    "label": "H-1第1段の座標条件を満たしていた",
+    "n": 6,
+    "actual_receivers": {
+     "Moe Tomoe": 2,
+     "Mayu Otake": 1,
+     "Yurara Hamada": 1,
+     "Yuna Hazekawa": 1,
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ファイナルサード右ワイド": 2,
+     "ミドルサード中央": 1,
+     "ミドルサード右ワイド": 1,
+     "ミドルサード右ハーフスペース": 1,
+     "自陣サード中央": 1
+    },
+    "actual_stage_like": {
+     "崩し（H-1の段分類は使わない）": 2,
+     "長い前進（第3〜5段のいずれか、判定保留）": 2,
+     "第1段の形（前進5m以上・ショートパス）": 1,
+     "第2段の形（横・戻し・小さい前進）": 1
+    },
+    "actual_gain_median_m": 10.07,
+    "completed_n": 6,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 3,
+    "loss15_pct": 50.0,
+    "candidate_fwd_median_m": 8.11,
+    "candidate_dist_median_m": 13.33,
+    "candidate_nearest_opp_median_m": 4.65,
+    "candidate_zones": {
+     "ミドルサード右ハーフスペース": 2,
+     "ファイナルサード右ハーフスペース": 2,
+     "自陣サード右ハーフスペース": 2
+    },
+    "sender_thirds": {
+     "ミドルサード": 2,
+     "ファイナルサード": 2,
+     "自陣サード": 2
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_coord_chosen": {
+    "label": "第1段の座標条件を満たし、選ばれた",
+    "n": 0,
+    "actual_receivers": {},
+    "actual_end_zones": {},
+    "actual_stage_like": {},
+    "actual_gain_median_m": null,
+    "completed_n": 0,
+    "completed_pct": null,
+    "shot15_n": 0,
+    "shot15_pct": null,
+    "xg15_sum": 0,
+    "xg15_per": null,
+    "loss15_n": 0,
+    "loss15_pct": null,
+    "candidate_fwd_median_m": null,
+    "candidate_dist_median_m": null,
+    "candidate_nearest_opp_median_m": null,
+    "candidate_zones": {},
+    "sender_thirds": {},
+    "rest_defense_below_n": 0
+   },
+   "stage1_coord_not_chosen": {
+    "label": "第1段の座標条件を満たしたのに選ばれなかった",
+    "n": 6,
+    "actual_receivers": {
+     "Moe Tomoe": 2,
+     "Mayu Otake": 1,
+     "Yurara Hamada": 1,
+     "Yuna Hazekawa": 1,
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ファイナルサード右ワイド": 2,
+     "ミドルサード中央": 1,
+     "ミドルサード右ワイド": 1,
+     "ミドルサード右ハーフスペース": 1,
+     "自陣サード中央": 1
+    },
+    "actual_stage_like": {
+     "崩し（H-1の段分類は使わない）": 2,
+     "長い前進（第3〜5段のいずれか、判定保留）": 2,
+     "第1段の形（前進5m以上・ショートパス）": 1,
+     "第2段の形（横・戻し・小さい前進）": 1
+    },
+    "actual_gain_median_m": 10.07,
+    "completed_n": 6,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 3,
+    "loss15_pct": 50.0,
+    "candidate_fwd_median_m": 8.11,
+    "candidate_dist_median_m": 13.33,
+    "candidate_nearest_opp_median_m": 4.65,
+    "candidate_zones": {
+     "ミドルサード右ハーフスペース": 2,
+     "ファイナルサード右ハーフスペース": 2,
+     "自陣サード右ハーフスペース": 2
+    },
+    "sender_thirds": {
+     "ミドルサード": 2,
+     "ファイナルサード": 2,
+     "自陣サード": 2
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_coord_not_chosen_buildup": {
+    "label": "うちビルドアップ（自陣／ミドルサード発）",
+    "n": 4,
+    "actual_receivers": {
+     "Mayu Otake": 1,
+     "Moe Tomoe": 1,
+     "Yuna Hazekawa": 1,
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード中央": 1,
+     "ミドルサード右ワイド": 1,
+     "ミドルサード右ハーフスペース": 1,
+     "自陣サード中央": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 2,
+     "第1段の形（前進5m以上・ショートパス）": 1,
+     "第2段の形（横・戻し・小さい前進）": 1
+    },
+    "actual_gain_median_m": 10.79,
+    "completed_n": 4,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 2,
+    "loss15_pct": 50.0,
+    "candidate_fwd_median_m": 9.12,
+    "candidate_dist_median_m": 13.98,
+    "candidate_nearest_opp_median_m": 5.06,
+    "candidate_zones": {
+     "ミドルサード右ハーフスペース": 2,
+     "自陣サード右ハーフスペース": 2
+    },
+    "sender_thirds": {
+     "ミドルサード": 2,
+     "自陣サード": 2
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_coord_not_chosen_final": {
+    "label": "うち崩し（ファイナルサード発）",
+    "n": 2,
+    "actual_receivers": {
+     "Yurara Hamada": 1,
+     "Moe Tomoe": 1
+    },
+    "actual_end_zones": {
+     "ファイナルサード右ワイド": 2
+    },
+    "actual_stage_like": {
+     "崩し（H-1の段分類は使わない）": 2
+    },
+    "actual_gain_median_m": 10.07,
+    "completed_n": 2,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 1,
+    "loss15_pct": 50.0,
+    "candidate_fwd_median_m": 6.64,
+    "candidate_dist_median_m": 12.18,
+    "candidate_nearest_opp_median_m": 3.22,
+    "candidate_zones": {
+     "ファイナルサード右ハーフスペース": 2
+    },
+    "sender_thirds": {
+     "ファイナルサード": 2
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_not_chosen_actual_same_stage": {
+    "label": "ビルドアップで実際の選択も第1段の形だった",
+    "n": 1,
+    "actual_receivers": {
+     "Mayu Otake": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード中央": 1
+    },
+    "actual_stage_like": {
+     "第1段の形（前進5m以上・ショートパス）": 1
+    },
+    "actual_gain_median_m": 8.54,
+    "completed_n": 1,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 0,
+    "loss15_pct": 0.0,
+    "candidate_fwd_median_m": 8.08,
+    "candidate_dist_median_m": 8.92,
+    "candidate_nearest_opp_median_m": 4.55,
+    "candidate_zones": {
+     "ミドルサード右ハーフスペース": 1
+    },
+    "sender_thirds": {
+     "ミドルサード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_not_chosen_actual_lower": {
+    "label": "ビルドアップで実際の選択が第2段の形／長い前進だった",
+    "n": 3,
+    "actual_receivers": {
+     "Moe Tomoe": 1,
+     "Yuna Hazekawa": 1,
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード右ワイド": 1,
+     "ミドルサード右ハーフスペース": 1,
+     "自陣サード中央": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 2,
+     "第2段の形（横・戻し・小さい前進）": 1
+    },
+    "actual_gain_median_m": 13.03,
+    "completed_n": 3,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 2,
+    "loss15_pct": 66.7,
+    "candidate_fwd_median_m": 10.16,
+    "candidate_dist_median_m": 14.55,
+    "candidate_nearest_opp_median_m": 5.37,
+    "candidate_zones": {
+     "自陣サード右ハーフスペース": 2,
+     "ミドルサード右ハーフスペース": 1
+    },
+    "sender_thirds": {
+     "自陣サード": 2,
+     "ミドルサード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "both_stage1_other_chosen": {
+    "label": "候補ともう一方の両方が第1段の座標条件を満たし、もう一方が選ばれた",
+    "n": 0,
+    "actual_receivers": {},
+    "actual_end_zones": {},
+    "actual_stage_like": {},
+    "actual_gain_median_m": null,
+    "completed_n": 0,
+    "completed_pct": null,
+    "shot15_n": 0,
+    "shot15_pct": null,
+    "xg15_sum": 0,
+    "xg15_per": null,
+    "loss15_n": 0,
+    "loss15_pct": null,
+    "candidate_fwd_median_m": null,
+    "candidate_dist_median_m": null,
+    "candidate_nearest_opp_median_m": null,
+    "candidate_zones": {},
+    "sender_thirds": {},
+    "rest_defense_below_n": 0
+   },
+   "candidate_position_all": {
+    "n": 85,
+    "fwd_median_m": 12.82,
+    "fwd_ge5_pct": 84.7,
+    "fwd_ge10_pct": 62.4,
+    "dist_median_m": 18.8,
+    "nearest_opp_median_m": 3.06
+   },
+   "stage1_component_pass": {
+    "denominator": 85,
+    "dist_lt15_n": 24,
+    "fwd_ge5_n": 72,
+    "lane_clear_n": 48,
+    "nearest_opp_ge3_n": 43,
+    "support_ok_n": 81,
+    "next_option_ok_n": 67,
+    "all_n": 6
+   },
+   "stage1_not_chosen_lower_long": {
+    "label": "ビルドアップで実際の選択が長い前進だった",
+    "n": 2,
+    "actual_receivers": {
+     "Moe Tomoe": 1,
+     "Emma Viklund": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード右ワイド": 1,
+     "自陣サード中央": 1
+    },
+    "actual_stage_like": {
+     "長い前進（第3〜5段のいずれか、判定保留）": 2
+    },
+    "actual_gain_median_m": 20.77,
+    "completed_n": 2,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 1,
+    "loss15_pct": 50.0,
+    "candidate_fwd_median_m": 9.98,
+    "candidate_dist_median_m": 14.57,
+    "candidate_nearest_opp_median_m": 5.32,
+    "candidate_zones": {
+     "自陣サード右ハーフスペース": 2
+    },
+    "sender_thirds": {
+     "自陣サード": 2
+    },
+    "rest_defense_below_n": 0
+   },
+   "stage1_not_chosen_lower_recycle": {
+    "label": "ビルドアップで実際の選択が第2段の形（横・戻し）だった",
+    "n": 1,
+    "actual_receivers": {
+     "Yuna Hazekawa": 1
+    },
+    "actual_end_zones": {
+     "ミドルサード右ハーフスペース": 1
+    },
+    "actual_stage_like": {
+     "第2段の形（横・戻し・小さい前進）": 1
+    },
+    "actual_gain_median_m": 0.59,
+    "completed_n": 1,
+    "completed_pct": 100.0,
+    "shot15_n": 0,
+    "shot15_pct": 0.0,
+    "xg15_sum": 0.0,
+    "xg15_per": 0.0,
+    "loss15_n": 1,
+    "loss15_pct": 100.0,
+    "candidate_fwd_median_m": 10.16,
+    "candidate_dist_median_m": 13.4,
+    "candidate_nearest_opp_median_m": 5.37,
+    "candidate_zones": {
+     "ミドルサード右ハーフスペース": 1
+    },
+    "sender_thirds": {
+     "ミドルサード": 1
+    },
+    "rest_defense_below_n": 0
+   },
+   "examples": {
+    "stage1_not_chosen_lower": [
+     {
+      "date": "2029-10-20",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "minute": 55.3,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "自陣サード右ハーフスペース",
+      "candidate": "Sasai",
+      "candidate_zone": "自陣サード右ハーフスペース",
+      "candidate_fwd_m": 14.3,
+      "candidate_dist_m": 14.55,
+      "candidate_nearest_opp_m": 4.75,
+      "candidate_support_m": 6.79,
+      "candidate_next_options": 2,
+      "candidate_fail_reasons": [],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 24.81,
+      "actual_receiver": "Emma Viklund",
+      "actual_end_zone": "自陣サード中央",
+      "actual_gain_m": 28.51,
+      "actual_dist_m": 35.85,
+      "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": true,
+      "mates_behind": 1,
+      "opps_behind": 0
+     },
+     {
+      "date": "2029-10-20",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "minute": 49.4,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "ミドルサード右ワイド",
+      "candidate": "Sasai",
+      "candidate_zone": "ミドルサード右ハーフスペース",
+      "candidate_fwd_m": 10.16,
+      "candidate_dist_m": 13.4,
+      "candidate_nearest_opp_m": 5.37,
+      "candidate_support_m": 8.42,
+      "candidate_next_options": 1,
+      "candidate_fail_reasons": [],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 0.59,
+      "actual_receiver": "Yuna Hazekawa",
+      "actual_end_zone": "ミドルサード右ハーフスペース",
+      "actual_gain_m": 0.59,
+      "actual_dist_m": 12.27,
+      "actual_stage_like": "第2段の形（横・戻し・小さい前進）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": true,
+      "mates_behind": 4,
+      "opps_behind": 3
+     },
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 70.2,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "自陣サード右ワイド",
+      "candidate": "Sasai",
+      "candidate_zone": "自陣サード右ハーフスペース",
+      "candidate_fwd_m": 5.65,
+      "candidate_dist_m": 14.6,
+      "candidate_nearest_opp_m": 5.89,
+      "candidate_support_m": 14.02,
+      "candidate_next_options": 1,
+      "candidate_fail_reasons": [],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 15.65,
+      "actual_receiver": "Moe Tomoe",
+      "actual_end_zone": "ミドルサード右ワイド",
+      "actual_gain_m": 13.03,
+      "actual_dist_m": 15.12,
+      "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": false,
+      "mates_behind": 4,
+      "opps_behind": 1
+     }
+    ],
+    "stage1_not_chosen_same": [
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 15.5,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "ミドルサード右ハーフスペース",
+      "candidate": "Sasai",
+      "candidate_zone": "ミドルサード右ハーフスペース",
+      "candidate_fwd_m": 8.08,
+      "candidate_dist_m": 8.92,
+      "candidate_nearest_opp_m": 4.55,
+      "candidate_support_m": 6.51,
+      "candidate_next_options": 3,
+      "candidate_fail_reasons": [],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": null,
+      "other_fwd_m": null,
+      "actual_receiver": "Mayu Otake",
+      "actual_end_zone": "ミドルサード中央",
+      "actual_gain_m": 8.54,
+      "actual_dist_m": 12.42,
+      "actual_stage_like": "第1段の形（前進5m以上・ショートパス）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": false,
+      "mates_behind": 4,
+      "opps_behind": 1
+     }
+    ],
+    "geometric_not_stage1_actual_forward": [
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 82.8,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "自陣サード右ワイド",
+      "candidate": "Sasai",
+      "candidate_zone": "ミドルサード右ハーフスペース",
+      "candidate_fwd_m": 6.93,
+      "candidate_dist_m": 16.65,
+      "candidate_nearest_opp_m": 6.04,
+      "candidate_support_m": 9.42,
+      "candidate_next_options": 1,
+      "candidate_fail_reasons": [
+       "距離15m以上（ショートパスでない）"
+      ],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 30.34,
+      "actual_receiver": "Aki Kiryu",
+      "actual_end_zone": "ミドルサード右ワイド",
+      "actual_gain_m": 22.12,
+      "actual_dist_m": 22.37,
+      "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": false,
+      "mates_behind": 4,
+      "opps_behind": 0
+     },
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 13.4,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "自陣サード右ワイド",
+      "candidate": "Sasai",
+      "candidate_zone": "自陣サード右ハーフスペース",
+      "candidate_fwd_m": 13.72,
+      "candidate_dist_m": 18.83,
+      "candidate_nearest_opp_m": 6.79,
+      "candidate_support_m": 13.37,
+      "candidate_next_options": 1,
+      "candidate_fail_reasons": [
+       "距離15m以上（ショートパスでない）"
+      ],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": null,
+      "other_fwd_m": null,
+      "actual_receiver": "Yurara Hamada",
+      "actual_end_zone": "ミドルサード右ワイド",
+      "actual_gain_m": 21.29,
+      "actual_dist_m": 22.71,
+      "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": true,
+      "mates_behind": 4,
+      "opps_behind": 1
+     },
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 10.5,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "自陣サード右ワイド",
+      "candidate": "Sasai",
+      "candidate_zone": "自陣サード右ハーフスペース",
+      "candidate_fwd_m": 13.0,
+      "candidate_dist_m": 18.8,
+      "candidate_nearest_opp_m": 7.03,
+      "candidate_support_m": 9.58,
+      "candidate_next_options": 1,
+      "candidate_fail_reasons": [
+       "距離15m以上（ショートパスでない）"
+      ],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": null,
+      "other_fwd_m": null,
+      "actual_receiver": "Yurara Hamada",
+      "actual_end_zone": "ミドルサード右ワイド",
+      "actual_gain_m": 18.56,
+      "actual_dist_m": 19.11,
+      "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": false,
+      "mates_behind": 3,
+      "opps_behind": 0
+     },
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 74.8,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "自陣サード中央",
+      "candidate": "Sasai",
+      "candidate_zone": "ミドルサード中央",
+      "candidate_fwd_m": 20.28,
+      "candidate_dist_m": 20.45,
+      "candidate_nearest_opp_m": 5.74,
+      "candidate_support_m": 16.54,
+      "candidate_next_options": 0,
+      "candidate_fail_reasons": [
+       "距離15m以上（ショートパスでない）",
+       "周囲の味方が遠い（孤立）",
+       "受けた後の選択肢の代理が見えない"
+      ],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 16.9,
+      "actual_receiver": "Moe Tomoe",
+      "actual_end_zone": "ミドルサード右ハーフスペース",
+      "actual_gain_m": 16.42,
+      "actual_dist_m": 22.18,
+      "actual_stage_like": "長い前進（第3〜5段のいずれか、判定保留）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": true,
+      "mates_behind": 4,
+      "opps_behind": 0
+     }
+    ],
+    "stage1_chosen": [],
+    "stage1_not_chosen_final": [
+     {
+      "date": "2029-10-20",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "minute": 11.5,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "ファイナルサード右ワイド",
+      "candidate": "Sasai",
+      "candidate_zone": "ファイナルサード右ハーフスペース",
+      "candidate_fwd_m": 8.13,
+      "candidate_dist_m": 13.26,
+      "candidate_nearest_opp_m": 3.2,
+      "candidate_support_m": 9.31,
+      "candidate_next_options": 1,
+      "candidate_fail_reasons": [],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": false,
+      "other_fwd_m": 10.75,
+      "actual_receiver": "Moe Tomoe",
+      "actual_end_zone": "ファイナルサード右ワイド",
+      "actual_gain_m": 9.97,
+      "actual_dist_m": 10.0,
+      "actual_stage_like": "崩し（H-1の段分類は使わない）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": false,
+      "mates_behind": 6,
+      "opps_behind": 3
+     },
+     {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "minute": 47.1,
+      "sender": "Namie Shimabukuro",
+      "sender_zone": "ファイナルサード右ワイド",
+      "candidate": "Sasai",
+      "candidate_zone": "ファイナルサード右ハーフスペース",
+      "candidate_fwd_m": 5.15,
+      "candidate_dist_m": 11.09,
+      "candidate_nearest_opp_m": 3.24,
+      "candidate_support_m": 9.15,
+      "candidate_next_options": 2,
+      "candidate_fail_reasons": [],
+      "other_candidate": "Tomoe",
+      "other_stage1_coord_ok": null,
+      "other_fwd_m": null,
+      "actual_receiver": "Yurara Hamada",
+      "actual_end_zone": "ファイナルサード右ワイド",
+      "actual_gain_m": 10.18,
+      "actual_dist_m": 10.19,
+      "actual_stage_like": "崩し（H-1の段分類は使わない）",
+      "actual_completed": true,
+      "shot15": false,
+      "xg15": 0.0,
+      "loss15": true,
+      "mates_behind": 7,
+      "opps_behind": 3
+     }
+    ]
+   }
+  }
+ }
+}

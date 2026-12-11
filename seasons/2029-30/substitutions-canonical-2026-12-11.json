@@ -1,0 +1,3731 @@
+{
+ "title": "交代明細の正本（選手IDつき、9試合、2026-12-11）",
+ "note": "検出は t20-cross-conditions-f13-subs-2026-12-11.py の _detect_subs と同一手順（先発=最初に11人揃ったフレームのID、以後初めてピッチへ現れたID=交代で入った選手、ハーフタイム交代は後半開始時刻、±0.6分の投入を1回の交代機会にまとめる）。既存JSONの交代機会（時刻・人数・ピリオド）と交代合計は全試合・両軍で不一致0件で、score_nojima は既存から引き継いだ。left_pitch_at_entry は入ったフレームでピッチから消えた同チーム選手で、交代選手は控えスロットのまま入るため同スロットの前任者はいない。複数人交代では誰と誰が替わったかまでは一意に決まらず、機会単位の候補である（ピリオドをまたぐ場合は previous_frame_period で分かる）。名前はクロス台帳と浦和戦メタデータ名簿で当たった分だけで、当たらない選手は null のまま（推測で埋めない）。F-13・T-16・T-17 の『入った選手本人の関与』はこの明細の pid でイベントへ結合できる。",
+ "checks": {
+  "matches": 9,
+  "entries": 84,
+  "entries_named": 46,
+  "mismatch_vs_existing_windows": 0
+ },
+ "matches": {
+  "2029-08-26": {
+   "opponent": "AC長野パルセイロ・レディース",
+   "nojima": "home",
+   "goals": [
+    {
+     "minute": 51.2,
+     "team": "ノジマ",
+     "score": "1-0"
+    },
+    {
+     "minute": 66.8,
+     "team": "ノジマ",
+     "score": "2-0"
+    },
+    {
+     "minute": 83.3,
+     "team": "ノジマ",
+     "score": "3-0"
+    }
+   ],
+   "teams": {
+    "ノジマ": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000230459,
+       "name": "Uruha Iwasaki"
+      },
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000341681,
+       "name": "Daria Sokołowska"
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 67.1,
+       "period": 2,
+       "tick": 16657,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000436715,
+         "name": "Moe Tomoe"
+        },
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000489017,
+       "name": null,
+       "minute": 67.1,
+       "period": 2,
+       "tick": 16657,
+       "slot": 17,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000436715,
+         "name": "Moe Tomoe"
+        },
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000335272,
+       "name": "Aki Kiryu",
+       "minute": 76.5,
+       "period": 2,
+       "tick": 18932,
+       "slot": 12,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000335276,
+         "name": "Mayu Otake"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 76.5,
+       "period": 2,
+       "tick": 18932,
+       "slot": 14,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000335276,
+         "name": "Mayu Otake"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000571332,
+       "name": "Sakurako Ohashi",
+       "minute": 85.6,
+       "period": 2,
+       "tick": 21113,
+       "slot": 13,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333853,
+         "name": "Riko Tsutsui"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 67.1,
+       "period": 2,
+       "tick": 16657,
+       "pids": [
+        2000489017,
+        2000444084
+       ],
+       "n": 2,
+       "names": [
+        null,
+        "Momo Nakao"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 76.5,
+       "period": 2,
+       "tick": 18932,
+       "pids": [
+        2000335272,
+        2000580551
+       ],
+       "n": 2,
+       "names": [
+        "Aki Kiryu",
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 85.6,
+       "period": 2,
+       "tick": 21113,
+       "pids": [
+        2000571332
+       ],
+       "n": 1,
+       "names": [
+        "Sakurako Ohashi"
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230459": 94.0,
+      "2000231621": 94.0,
+      "2000257160": 94.0,
+      "2000333853": 85.6,
+      "2000333995": 76.5,
+      "2000335272": 94.0,
+      "2000335276": 76.5,
+      "2000341681": 94.0,
+      "2000436715": 67.1,
+      "2000444084": 94.0,
+      "2000458856": 94.0,
+      "2000489017": 94.0,
+      "2000499814": 94.0,
+      "2000501451": 67.1,
+      "2000571332": 94.0,
+      "2000580551": 94.0
+     }
+    },
+    "相手": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000214860,
+       "name": null
+      },
+      {
+       "pid": 2000230801,
+       "name": null
+      },
+      {
+       "pid": 2000231029,
+       "name": null
+      },
+      {
+       "pid": 2000248878,
+       "name": null
+      },
+      {
+       "pid": 2000336180,
+       "name": null
+      },
+      {
+       "pid": 2000358276,
+       "name": null
+      },
+      {
+       "pid": 2000365546,
+       "name": null
+      },
+      {
+       "pid": 2000491073,
+       "name": null
+      },
+      {
+       "pid": 2000494264,
+       "name": null
+      },
+      {
+       "pid": 2000530496,
+       "name": null
+      },
+      {
+       "pid": 2002108282,
+       "name": null
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000231620,
+       "name": null,
+       "minute": 51.3,
+       "period": 2,
+       "tick": 12874,
+       "slot": 32,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000248878,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000357485,
+       "name": null,
+       "minute": 61.7,
+       "period": 2,
+       "tick": 15370,
+       "slot": 35,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2002108282,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000333989,
+       "name": null,
+       "minute": 89.4,
+       "period": 2,
+       "tick": 22023,
+       "slot": 29,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000336180,
+         "name": null
+        },
+        {
+         "pid": 2000365546,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000568545,
+       "name": null,
+       "minute": 89.4,
+       "period": 2,
+       "tick": 22023,
+       "slot": 31,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000336180,
+         "name": null
+        },
+        {
+         "pid": 2000365546,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 51.3,
+       "period": 2,
+       "tick": 12874,
+       "pids": [
+        2000231620
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 61.7,
+       "period": 2,
+       "tick": 15370,
+       "pids": [
+        2000357485
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 89.4,
+       "period": 2,
+       "tick": 22023,
+       "pids": [
+        2000568545,
+        2000333989
+       ],
+       "n": 2,
+       "names": [
+        null,
+        null
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000214860": 94.0,
+      "2000230801": 94.0,
+      "2000231029": 94.0,
+      "2000231620": 94.0,
+      "2000248878": 51.3,
+      "2000333989": 94.0,
+      "2000336180": 89.4,
+      "2000357485": 94.0,
+      "2000358276": 94.0,
+      "2000365546": 89.4,
+      "2000491073": 94.0,
+      "2000494264": 94.0,
+      "2000530496": 94.0,
+      "2000568545": 94.0,
+      "2002108282": 61.7
+     }
+    }
+   }
+  },
+  "2029-09-01": {
+   "opponent": "アルビレックス新潟レディース",
+   "nojima": "away",
+   "goals": [
+    {
+     "minute": 26.4,
+     "team": "ノジマ",
+     "score": "0-1"
+    },
+    {
+     "minute": 44.6,
+     "team": "ノジマ",
+     "score": "0-2"
+    }
+   ],
+   "teams": {
+    "相手": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000225182,
+       "name": null
+      },
+      {
+       "pid": 2000230591,
+       "name": null
+      },
+      {
+       "pid": 2000230669,
+       "name": null
+      },
+      {
+       "pid": 2000230728,
+       "name": null
+      },
+      {
+       "pid": 2000232190,
+       "name": null
+      },
+      {
+       "pid": 2000248883,
+       "name": null
+      },
+      {
+       "pid": 2000334899,
+       "name": null
+      },
+      {
+       "pid": 2000344594,
+       "name": null
+      },
+      {
+       "pid": 2000531126,
+       "name": null
+      },
+      {
+       "pid": 2002088335,
+       "name": null
+      },
+      {
+       "pid": 2002088339,
+       "name": null
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000231456,
+       "name": null,
+       "minute": 46.9,
+       "period": 2,
+       "tick": 11262,
+       "slot": 16,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000334899,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 1
+      },
+      {
+       "pid": 2000357298,
+       "name": null,
+       "minute": 59.2,
+       "period": 2,
+       "tick": 14755,
+       "slot": 17,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2002088335,
+         "name": null
+        },
+        {
+         "pid": 2002088339,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000365732,
+       "name": null,
+       "minute": 59.2,
+       "period": 2,
+       "tick": 14755,
+       "slot": 13,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2002088335,
+         "name": null
+        },
+        {
+         "pid": 2002088339,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000230747,
+       "name": null,
+       "minute": 70.6,
+       "period": 2,
+       "tick": 17496,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230591,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000229203,
+       "name": null,
+       "minute": 89.2,
+       "period": 2,
+       "tick": 21958,
+       "slot": 12,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230728,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 46.9,
+       "period": 2,
+       "tick": 11262,
+       "pids": [
+        2000231456
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 59.2,
+       "period": 2,
+       "tick": 14755,
+       "pids": [
+        2000357298,
+        2000365732
+       ],
+       "n": 2,
+       "names": [
+        null,
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 70.6,
+       "period": 2,
+       "tick": 17496,
+       "pids": [
+        2000230747
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 89.2,
+       "period": 2,
+       "tick": 21958,
+       "pids": [
+        2000229203
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000225182": 94.0,
+      "2000229203": 94.0,
+      "2000230591": 70.6,
+      "2000230669": 94.0,
+      "2000230728": 89.2,
+      "2000230747": 94.0,
+      "2000231456": 94.0,
+      "2000232190": 94.0,
+      "2000248883": 94.0,
+      "2000334899": 46.9,
+      "2000344594": 94.0,
+      "2000357298": 94.0,
+      "2000365732": 94.0,
+      "2000531126": 94.0,
+      "2002088335": 59.2,
+      "2002088339": 59.2
+     }
+    },
+    "ノジマ": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000230459,
+       "name": "Uruha Iwasaki"
+      },
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000341681,
+       "name": "Daria Sokołowska"
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 61.7,
+       "period": 2,
+       "tick": 15346,
+       "slot": 33,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000257160,
+         "name": "Emma Viklund"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000489017,
+       "name": null,
+       "minute": 61.7,
+       "period": 2,
+       "tick": 15346,
+       "slot": 35,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000257160,
+         "name": "Emma Viklund"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000489162,
+       "name": "Yurara Hamada",
+       "minute": 81.6,
+       "period": 2,
+       "tick": 20137,
+       "slot": 34,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000436715,
+         "name": "Moe Tomoe"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000335272,
+       "name": "Aki Kiryu",
+       "minute": 84.5,
+       "period": 2,
+       "tick": 20822,
+       "slot": 30,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000231621,
+         "name": "Namie Shimabukuro"
+        },
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 84.5,
+       "period": 2,
+       "tick": 20822,
+       "slot": 32,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000231621,
+         "name": "Namie Shimabukuro"
+        },
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 61.7,
+       "period": 2,
+       "tick": 15346,
+       "pids": [
+        2000489017,
+        2000444084
+       ],
+       "n": 2,
+       "names": [
+        null,
+        "Momo Nakao"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 81.6,
+       "period": 2,
+       "tick": 20137,
+       "pids": [
+        2000489162
+       ],
+       "n": 1,
+       "names": [
+        "Yurara Hamada"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 84.5,
+       "period": 2,
+       "tick": 20822,
+       "pids": [
+        2000335272,
+        2000580551
+       ],
+       "n": 2,
+       "names": [
+        "Aki Kiryu",
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230459": 94.0,
+      "2000231621": 84.5,
+      "2000257160": 61.7,
+      "2000333853": 94.0,
+      "2000333995": 84.5,
+      "2000335272": 94.0,
+      "2000335276": 94.0,
+      "2000341681": 94.0,
+      "2000436715": 81.6,
+      "2000444084": 94.0,
+      "2000458856": 61.7,
+      "2000489017": 94.0,
+      "2000489162": 94.0,
+      "2000499814": 94.0,
+      "2000501451": 94.0,
+      "2000580551": 94.0
+     }
+    }
+   }
+  },
+  "2029-09-16": {
+   "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+   "nojima": "home",
+   "goals": [],
+   "teams": {
+    "ノジマ": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000341681,
+       "name": "Daria Sokołowska"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000489162,
+       "name": "Yurara Hamada"
+      },
+      {
+       "pid": 2000496502,
+       "name": "Momoka Ikeda"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000571332,
+       "name": "Sakurako Ohashi",
+       "minute": 48.0,
+       "period": 2,
+       "tick": 11545,
+       "slot": 13,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333853,
+         "name": "Riko Tsutsui"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 59.4,
+       "period": 2,
+       "tick": 15064,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 59.4,
+       "period": 2,
+       "tick": 15064,
+       "slot": 14,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe",
+       "minute": 61.1,
+       "period": 2,
+       "tick": 15470,
+       "slot": 16,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000489162,
+         "name": "Yurara Hamada"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000335272,
+       "name": "Aki Kiryu",
+       "minute": 79.2,
+       "period": 2,
+       "tick": 19799,
+       "slot": 12,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000335276,
+         "name": "Mayu Otake"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 48.0,
+       "period": 2,
+       "tick": 11545,
+       "pids": [
+        2000571332
+       ],
+       "n": 1,
+       "names": [
+        "Sakurako Ohashi"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 59.4,
+       "period": 2,
+       "tick": 15064,
+       "pids": [
+        2000444084,
+        2000580551
+       ],
+       "n": 2,
+       "names": [
+        "Momo Nakao",
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 61.1,
+       "period": 2,
+       "tick": 15470,
+       "pids": [
+        2000436715
+       ],
+       "n": 1,
+       "names": [
+        "Moe Tomoe"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 79.2,
+       "period": 2,
+       "tick": 19799,
+       "pids": [
+        2000335272
+       ],
+       "n": 1,
+       "names": [
+        "Aki Kiryu"
+       ],
+       "score_nojima": "同点"
+      }
+     ],
+     "last_seen_minute": {
+      "2000231621": 94.0,
+      "2000257160": 94.0,
+      "2000333853": 48.0,
+      "2000333995": 59.4,
+      "2000335272": 94.0,
+      "2000335276": 79.1,
+      "2000341681": 94.0,
+      "2000436715": 94.0,
+      "2000444084": 94.0,
+      "2000458856": 59.4,
+      "2000489162": 61.1,
+      "2000496502": 94.0,
+      "2000499814": 94.0,
+      "2000501451": 94.0,
+      "2000571332": 94.0,
+      "2000580551": 94.0
+     }
+    },
+    "相手": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000109429,
+       "name": null
+      },
+      {
+       "pid": 2000230458,
+       "name": null
+      },
+      {
+       "pid": 2000230685,
+       "name": null
+      },
+      {
+       "pid": 2000232038,
+       "name": null
+      },
+      {
+       "pid": 2000232084,
+       "name": null
+      },
+      {
+       "pid": 2000232230,
+       "name": null
+      },
+      {
+       "pid": 2000232628,
+       "name": null
+      },
+      {
+       "pid": 2000248549,
+       "name": null
+      },
+      {
+       "pid": 2000343690,
+       "name": null
+      },
+      {
+       "pid": 2000519490,
+       "name": null
+      },
+      {
+       "pid": 2002088005,
+       "name": null
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000231956,
+       "name": null,
+       "minute": 52.3,
+       "period": 2,
+       "tick": 13365,
+       "slot": 32,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000343690,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002088004,
+       "name": null,
+       "minute": 59.3,
+       "period": 2,
+       "tick": 15041,
+       "slot": 34,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000109429,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000168088,
+       "name": null,
+       "minute": 84.3,
+       "period": 2,
+       "tick": 21047,
+       "slot": 31,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230458,
+         "name": null
+        },
+        {
+         "pid": 2000232084,
+         "name": null
+        },
+        {
+         "pid": 2000232628,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002088009,
+       "name": null,
+       "minute": 84.3,
+       "period": 2,
+       "tick": 21047,
+       "slot": 30,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230458,
+         "name": null
+        },
+        {
+         "pid": 2000232084,
+         "name": null
+        },
+        {
+         "pid": 2000232628,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002107842,
+       "name": null,
+       "minute": 84.3,
+       "period": 2,
+       "tick": 21047,
+       "slot": 33,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230458,
+         "name": null
+        },
+        {
+         "pid": 2000232084,
+         "name": null
+        },
+        {
+         "pid": 2000232628,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 52.3,
+       "period": 2,
+       "tick": 13365,
+       "pids": [
+        2000231956
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 59.3,
+       "period": 2,
+       "tick": 15041,
+       "pids": [
+        2002088004
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 84.3,
+       "period": 2,
+       "tick": 21047,
+       "pids": [
+        2000168088,
+        2002088009,
+        2002107842
+       ],
+       "n": 3,
+       "names": [
+        null,
+        null,
+        null
+       ],
+       "score_nojima": "同点"
+      }
+     ],
+     "last_seen_minute": {
+      "2000109429": 59.3,
+      "2000168088": 94.0,
+      "2000230458": 84.3,
+      "2000230685": 94.0,
+      "2000231956": 94.0,
+      "2000232038": 94.0,
+      "2000232084": 84.3,
+      "2000232230": 94.0,
+      "2000232628": 84.3,
+      "2000248549": 94.0,
+      "2000343690": 52.3,
+      "2000519490": 94.0,
+      "2002088004": 94.0,
+      "2002088005": 94.0,
+      "2002088009": 94.0,
+      "2002107842": 94.0
+     }
+    }
+   }
+  },
+  "2029-09-22": {
+   "opponent": "RB大宮アルディージャWOMEN",
+   "nojima": "home",
+   "goals": [],
+   "teams": {
+    "ノジマ": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000230459,
+       "name": "Uruha Iwasaki"
+      },
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000341681,
+       "name": "Daria Sokołowska"
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000489162,
+       "name": "Yurara Hamada",
+       "minute": 61.7,
+       "period": 2,
+       "tick": 15202,
+       "slot": 16,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000257160,
+         "name": "Emma Viklund"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000335272,
+       "name": "Aki Kiryu",
+       "minute": 63.7,
+       "period": 2,
+       "tick": 15674,
+       "slot": 12,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000231621,
+         "name": "Namie Shimabukuro"
+        },
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 63.7,
+       "period": 2,
+       "tick": 15674,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000231621,
+         "name": "Namie Shimabukuro"
+        },
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000232058,
+       "name": "Miho Kamogawa",
+       "minute": 71.1,
+       "period": 2,
+       "tick": 17467,
+       "slot": 17,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 71.1,
+       "period": 2,
+       "tick": 17467,
+       "slot": 14,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 61.7,
+       "period": 2,
+       "tick": 15202,
+       "pids": [
+        2000489162
+       ],
+       "n": 1,
+       "names": [
+        "Yurara Hamada"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 63.7,
+       "period": 2,
+       "tick": 15674,
+       "pids": [
+        2000335272,
+        2000444084
+       ],
+       "n": 2,
+       "names": [
+        "Aki Kiryu",
+        "Momo Nakao"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 71.1,
+       "period": 2,
+       "tick": 17467,
+       "pids": [
+        2000232058,
+        2000580551
+       ],
+       "n": 2,
+       "names": [
+        "Miho Kamogawa",
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "同点"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230459": 95.0,
+      "2000231621": 63.7,
+      "2000232058": 95.0,
+      "2000257160": 61.7,
+      "2000333853": 95.0,
+      "2000333995": 71.1,
+      "2000335272": 95.0,
+      "2000335276": 95.0,
+      "2000341681": 95.0,
+      "2000436715": 95.0,
+      "2000444084": 95.0,
+      "2000458856": 71.1,
+      "2000489162": 95.0,
+      "2000499814": 95.0,
+      "2000501451": 63.7,
+      "2000580551": 95.0
+     }
+    },
+    "相手": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000230583,
+       "name": null
+      },
+      {
+       "pid": 2000301037,
+       "name": null
+      },
+      {
+       "pid": 2000303096,
+       "name": null
+      },
+      {
+       "pid": 2000333855,
+       "name": null
+      },
+      {
+       "pid": 2000334843,
+       "name": null
+      },
+      {
+       "pid": 2000340039,
+       "name": null
+      },
+      {
+       "pid": 2000390457,
+       "name": null
+      },
+      {
+       "pid": 2000482669,
+       "name": null
+      },
+      {
+       "pid": 2000496123,
+       "name": null
+      },
+      {
+       "pid": 2002088445,
+       "name": null
+      },
+      {
+       "pid": 2002108163,
+       "name": null
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000232085,
+       "name": null,
+       "minute": 61.6,
+       "period": 2,
+       "tick": 15177,
+       "slot": 31,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000390457,
+         "name": null
+        },
+        {
+         "pid": 2002108163,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000232537,
+       "name": null,
+       "minute": 61.6,
+       "period": 2,
+       "tick": 15177,
+       "slot": 34,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000390457,
+         "name": null
+        },
+        {
+         "pid": 2002108163,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000232783,
+       "name": null,
+       "minute": 67.9,
+       "period": 2,
+       "tick": 16685,
+       "slot": 32,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000303096,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000364369,
+       "name": null,
+       "minute": 87.4,
+       "period": 2,
+       "tick": 21373,
+       "slot": 33,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000301037,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 61.6,
+       "period": 2,
+       "tick": 15177,
+       "pids": [
+        2000232537,
+        2000232085
+       ],
+       "n": 2,
+       "names": [
+        null,
+        null
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 67.9,
+       "period": 2,
+       "tick": 16685,
+       "pids": [
+        2000232783
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 87.4,
+       "period": 2,
+       "tick": 21373,
+       "pids": [
+        2000364369
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "同点"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230583": 95.0,
+      "2000232085": 95.0,
+      "2000232537": 95.0,
+      "2000232783": 95.0,
+      "2000301037": 87.4,
+      "2000303096": 67.9,
+      "2000333855": 95.0,
+      "2000334843": 95.0,
+      "2000340039": 95.0,
+      "2000364369": 95.0,
+      "2000390457": 61.6,
+      "2000482669": 95.0,
+      "2000496123": 95.0,
+      "2002088445": 95.0,
+      "2002108163": 61.6
+     }
+    }
+   }
+  },
+  "2029-09-26": {
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "nojima": "away",
+   "goals": [
+    {
+     "minute": 3.3,
+     "team": "ノジマ",
+     "score": "0-1"
+    },
+    {
+     "minute": 12.7,
+     "team": "ノジマ",
+     "score": "0-2"
+    },
+    {
+     "minute": 45.0,
+     "team": "相手",
+     "score": "1-2"
+    },
+    {
+     "minute": 60.7,
+     "team": "ノジマ",
+     "score": "1-3"
+    },
+    {
+     "minute": 65.1,
+     "team": "ノジマ",
+     "score": "1-4"
+    }
+   ],
+   "teams": {
+    "相手": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000203528,
+       "name": null
+      },
+      {
+       "pid": 2000215424,
+       "name": null
+      },
+      {
+       "pid": 2000230525,
+       "name": null
+      },
+      {
+       "pid": 2000234261,
+       "name": null
+      },
+      {
+       "pid": 2000333851,
+       "name": null
+      },
+      {
+       "pid": 2000333979,
+       "name": null
+      },
+      {
+       "pid": 2000442979,
+       "name": null
+      },
+      {
+       "pid": 2000496750,
+       "name": null
+      },
+      {
+       "pid": 2000585157,
+       "name": null
+      },
+      {
+       "pid": 2002088287,
+       "name": null
+      },
+      {
+       "pid": 2002088288,
+       "name": null
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000333892,
+       "name": null,
+       "minute": 61.0,
+       "period": 2,
+       "tick": 15312,
+       "slot": 13,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333979,
+         "name": null
+        },
+        {
+         "pid": 2000442979,
+         "name": null
+        },
+        {
+         "pid": 2000585157,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000334248,
+       "name": null,
+       "minute": 61.0,
+       "period": 2,
+       "tick": 15312,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333979,
+         "name": null
+        },
+        {
+         "pid": 2000442979,
+         "name": null
+        },
+        {
+         "pid": 2000585157,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000496765,
+       "name": null,
+       "minute": 61.0,
+       "period": 2,
+       "tick": 15312,
+       "slot": 12,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333979,
+         "name": null
+        },
+        {
+         "pid": 2000442979,
+         "name": null
+        },
+        {
+         "pid": 2000585157,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002088290,
+       "name": null,
+       "minute": 65.3,
+       "period": 2,
+       "tick": 16341,
+       "slot": 17,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000496750,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000343403,
+       "name": null,
+       "minute": 85.2,
+       "period": 2,
+       "tick": 21123,
+       "slot": 14,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2002088287,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 61.0,
+       "period": 2,
+       "tick": 15312,
+       "pids": [
+        2000334248,
+        2000333892,
+        2000496765
+       ],
+       "n": 3,
+       "names": [
+        null,
+        null,
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 65.3,
+       "period": 2,
+       "tick": 16341,
+       "pids": [
+        2002088290
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 85.2,
+       "period": 2,
+       "tick": 21123,
+       "pids": [
+        2000343403
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000203528": 94.1,
+      "2000215424": 94.1,
+      "2000230525": 94.1,
+      "2000234261": 94.1,
+      "2000333851": 94.1,
+      "2000333892": 94.1,
+      "2000333979": 61.0,
+      "2000334248": 94.1,
+      "2000343403": 94.1,
+      "2000442979": 61.0,
+      "2000496750": 65.3,
+      "2000496765": 94.1,
+      "2000585157": 61.0,
+      "2002088287": 85.2,
+      "2002088288": 94.1,
+      "2002088290": 94.1
+     }
+    },
+    "ノジマ": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000230459,
+       "name": "Uruha Iwasaki"
+      },
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000341681,
+       "name": "Daria Sokołowska"
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 47.5,
+       "period": 2,
+       "tick": 11414,
+       "slot": 33,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000436715,
+         "name": "Moe Tomoe"
+        },
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000489162,
+       "name": "Yurara Hamada",
+       "minute": 47.5,
+       "period": 2,
+       "tick": 11414,
+       "slot": 34,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000436715,
+         "name": "Moe Tomoe"
+        },
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000571332,
+       "name": "Sakurako Ohashi",
+       "minute": 55.6,
+       "period": 2,
+       "tick": 14007,
+       "slot": 31,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333853,
+         "name": "Riko Tsutsui"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 64.4,
+       "period": 2,
+       "tick": 16128,
+       "slot": 32,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000335272,
+       "name": "Aki Kiryu",
+       "minute": 74.0,
+       "period": 2,
+       "tick": 18431,
+       "slot": 30,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000257160,
+         "name": "Emma Viklund"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 47.5,
+       "period": 2,
+       "tick": 11414,
+       "pids": [
+        2000489162,
+        2000444084
+       ],
+       "n": 2,
+       "names": [
+        "Yurara Hamada",
+        "Momo Nakao"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 55.6,
+       "period": 2,
+       "tick": 14007,
+       "pids": [
+        2000571332
+       ],
+       "n": 1,
+       "names": [
+        "Sakurako Ohashi"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 64.4,
+       "period": 2,
+       "tick": 16128,
+       "pids": [
+        2000580551
+       ],
+       "n": 1,
+       "names": [
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 74.0,
+       "period": 2,
+       "tick": 18431,
+       "pids": [
+        2000335272
+       ],
+       "n": 1,
+       "names": [
+        "Aki Kiryu"
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230459": 94.1,
+      "2000231621": 94.1,
+      "2000257160": 74.0,
+      "2000333853": 55.6,
+      "2000333995": 64.4,
+      "2000335272": 94.1,
+      "2000335276": 94.1,
+      "2000341681": 94.1,
+      "2000436715": 47.5,
+      "2000444084": 94.1,
+      "2000458856": 94.1,
+      "2000489162": 94.1,
+      "2000499814": 94.1,
+      "2000501451": 47.5,
+      "2000571332": 94.1,
+      "2000580551": 94.1
+     }
+    }
+   }
+  },
+  "2029-10-07": {
+   "opponent": "ちふれASエルフェン埼玉",
+   "nojima": "home",
+   "goals": [
+    {
+     "minute": 51.9,
+     "team": "ノジマ",
+     "score": "1-0"
+    }
+   ],
+   "teams": {
+    "ノジマ": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000230459,
+       "name": "Uruha Iwasaki"
+      },
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      },
+      {
+       "pid": 2000571332,
+       "name": "Sakurako Ohashi"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000232058,
+       "name": "Miho Kamogawa",
+       "minute": 60.9,
+       "period": 2,
+       "tick": 14947,
+       "slot": 17,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 66.5,
+       "period": 2,
+       "tick": 16271,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000436715,
+         "name": "Moe Tomoe"
+        },
+        {
+         "pid": 2000499814,
+         "name": "Yua Sasai"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000489162,
+       "name": "Yurara Hamada",
+       "minute": 66.5,
+       "period": 2,
+       "tick": 16271,
+       "slot": 16,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000436715,
+         "name": "Moe Tomoe"
+        },
+        {
+         "pid": 2000499814,
+         "name": "Yua Sasai"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000335272,
+       "name": "Aki Kiryu",
+       "minute": 81.1,
+       "period": 2,
+       "tick": 19798,
+       "slot": 12,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000231621,
+         "name": "Namie Shimabukuro"
+        },
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 81.1,
+       "period": 2,
+       "tick": 19798,
+       "slot": 14,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000231621,
+         "name": "Namie Shimabukuro"
+        },
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 60.9,
+       "period": 2,
+       "tick": 14947,
+       "pids": [
+        2000232058
+       ],
+       "n": 1,
+       "names": [
+        "Miho Kamogawa"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 66.5,
+       "period": 2,
+       "tick": 16271,
+       "pids": [
+        2000489162,
+        2000444084
+       ],
+       "n": 2,
+       "names": [
+        "Yurara Hamada",
+        "Momo Nakao"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 81.1,
+       "period": 2,
+       "tick": 19798,
+       "pids": [
+        2000335272,
+        2000580551
+       ],
+       "n": 2,
+       "names": [
+        "Aki Kiryu",
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230459": 94.3,
+      "2000231621": 81.1,
+      "2000232058": 94.3,
+      "2000257160": 94.3,
+      "2000333853": 94.3,
+      "2000333995": 81.1,
+      "2000335272": 94.3,
+      "2000335276": 94.3,
+      "2000436715": 66.4,
+      "2000444084": 94.3,
+      "2000458856": 60.9,
+      "2000489162": 94.3,
+      "2000499814": 66.4,
+      "2000501451": 94.3,
+      "2000571332": 94.3,
+      "2000580551": 94.3
+     }
+    },
+    "相手": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000163813,
+       "name": null
+      },
+      {
+       "pid": 2000229194,
+       "name": null
+      },
+      {
+       "pid": 2000230779,
+       "name": null
+      },
+      {
+       "pid": 2000231022,
+       "name": null
+      },
+      {
+       "pid": 2000357881,
+       "name": null
+      },
+      {
+       "pid": 2000358045,
+       "name": null
+      },
+      {
+       "pid": 2000371211,
+       "name": null
+      },
+      {
+       "pid": 2000390890,
+       "name": null
+      },
+      {
+       "pid": 2000485128,
+       "name": null
+      },
+      {
+       "pid": 2000498896,
+       "name": null
+      },
+      {
+       "pid": 2000571326,
+       "name": null
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000231906,
+       "name": null,
+       "minute": 52.1,
+       "period": 2,
+       "tick": 12837,
+       "slot": 31,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000358045,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000454785,
+       "name": null,
+       "minute": 60.8,
+       "period": 2,
+       "tick": 14922,
+       "slot": 32,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230779,
+         "name": null
+        },
+        {
+         "pid": 2000231022,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002088391,
+       "name": null,
+       "minute": 60.8,
+       "period": 2,
+       "tick": 14922,
+       "slot": 33,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230779,
+         "name": null
+        },
+        {
+         "pid": 2000231022,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002088384,
+       "name": null,
+       "minute": 85.5,
+       "period": 2,
+       "tick": 20852,
+       "slot": 35,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000390890,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 52.1,
+       "period": 2,
+       "tick": 12837,
+       "pids": [
+        2000231906
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 60.8,
+       "period": 2,
+       "tick": 14922,
+       "pids": [
+        2000454785,
+        2002088391
+       ],
+       "n": 2,
+       "names": [
+        null,
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 85.5,
+       "period": 2,
+       "tick": 20852,
+       "pids": [
+        2002088384
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000163813": 94.3,
+      "2000229194": 94.3,
+      "2000230779": 60.8,
+      "2000231022": 60.8,
+      "2000231906": 94.3,
+      "2000357881": 94.3,
+      "2000358045": 52.1,
+      "2000371211": 94.3,
+      "2000390890": 85.5,
+      "2000454785": 94.3,
+      "2000485128": 94.3,
+      "2000498896": 94.3,
+      "2000571326": 94.3,
+      "2002088384": 94.3,
+      "2002088391": 94.3
+     }
+    }
+   }
+  },
+  "2029-10-13": {
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "nojima": "home",
+   "goals": [
+    {
+     "minute": 38.6,
+     "team": "ノジマ",
+     "score": "1-0"
+    },
+    {
+     "minute": 83.7,
+     "team": "相手",
+     "score": "1-1"
+    }
+   ],
+   "teams": {
+    "ノジマ": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000230459,
+       "name": "Uruha Iwasaki"
+      },
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000341681,
+       "name": "Daria Sokołowska"
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000489162,
+       "name": "Yurara Hamada",
+       "minute": 2.5,
+       "period": 1,
+       "tick": 610,
+       "slot": 16,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000257160,
+         "name": "Emma Viklund"
+        }
+       ],
+       "previous_frame_period": 1
+      },
+      {
+       "pid": 2000232058,
+       "name": "Miho Kamogawa",
+       "minute": 63.5,
+       "period": 2,
+       "tick": 16049,
+       "slot": 17,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000335276,
+         "name": "Mayu Otake"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000335272,
+       "name": "Aki Kiryu",
+       "minute": 63.5,
+       "period": 2,
+       "tick": 16049,
+       "slot": 12,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000335276,
+         "name": "Mayu Otake"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 78.9,
+       "period": 2,
+       "tick": 19738,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 78.9,
+       "period": 2,
+       "tick": 19738,
+       "slot": 14,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 2.5,
+       "period": 1,
+       "tick": 610,
+       "pids": [
+        2000489162
+       ],
+       "n": 1,
+       "names": [
+        "Yurara Hamada"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 63.5,
+       "period": 2,
+       "tick": 16049,
+       "pids": [
+        2000335272,
+        2000232058
+       ],
+       "n": 2,
+       "names": [
+        "Aki Kiryu",
+        "Miho Kamogawa"
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 78.9,
+       "period": 2,
+       "tick": 19738,
+       "pids": [
+        2000444084,
+        2000580551
+       ],
+       "n": 2,
+       "names": [
+        "Momo Nakao",
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230459": 94.0,
+      "2000231621": 94.0,
+      "2000232058": 94.0,
+      "2000257160": 2.5,
+      "2000333853": 94.0,
+      "2000333995": 78.9,
+      "2000335272": 94.0,
+      "2000335276": 63.5,
+      "2000341681": 94.0,
+      "2000436715": 94.0,
+      "2000444084": 94.0,
+      "2000458856": 63.5,
+      "2000489162": 94.0,
+      "2000499814": 94.0,
+      "2000501451": 78.9,
+      "2000580551": 94.0
+     }
+    },
+    "相手": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000224241,
+       "name": null
+      },
+      {
+       "pid": 2000232053,
+       "name": null
+      },
+      {
+       "pid": 2000333926,
+       "name": null
+      },
+      {
+       "pid": 2000406293,
+       "name": null
+      },
+      {
+       "pid": 2000406853,
+       "name": null
+      },
+      {
+       "pid": 2000406863,
+       "name": null
+      },
+      {
+       "pid": 2000436713,
+       "name": null
+      },
+      {
+       "pid": 2000568294,
+       "name": null
+      },
+      {
+       "pid": 2002088497,
+       "name": null
+      },
+      {
+       "pid": 2002088498,
+       "name": null
+      },
+      {
+       "pid": 2002108206,
+       "name": null
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2002108203,
+       "name": null,
+       "minute": 56.6,
+       "period": 2,
+       "tick": 14386,
+       "slot": 31,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000224241,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000496770,
+       "name": null,
+       "minute": 63.4,
+       "period": 2,
+       "tick": 16024,
+       "slot": 30,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000436713,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000496775,
+       "name": null,
+       "minute": 89.0,
+       "period": 2,
+       "tick": 22156,
+       "slot": 35,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000568294,
+         "name": null
+        },
+        {
+         "pid": 2002088498,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002088494,
+       "name": null,
+       "minute": 89.0,
+       "period": 2,
+       "tick": 22156,
+       "slot": 34,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000568294,
+         "name": null
+        },
+        {
+         "pid": 2002088498,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 56.6,
+       "period": 2,
+       "tick": 14386,
+       "pids": [
+        2002108203
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 63.4,
+       "period": 2,
+       "tick": 16024,
+       "pids": [
+        2000496770
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "リード"
+      },
+      {
+       "minute": 89.0,
+       "period": 2,
+       "tick": 22156,
+       "pids": [
+        2002088494,
+        2000496775
+       ],
+       "n": 2,
+       "names": [
+        null,
+        null
+       ],
+       "score_nojima": "同点"
+      }
+     ],
+     "last_seen_minute": {
+      "2000224241": 56.6,
+      "2000232053": 94.0,
+      "2000333926": 94.0,
+      "2000406293": 94.0,
+      "2000406853": 94.0,
+      "2000406863": 94.0,
+      "2000436713": 63.4,
+      "2000496770": 94.0,
+      "2000496775": 94.0,
+      "2000568294": 89.0,
+      "2002088494": 94.0,
+      "2002088497": 94.0,
+      "2002088498": 89.0,
+      "2002108203": 94.0,
+      "2002108206": 94.0
+     }
+    }
+   }
+  },
+  "2029-10-20": {
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "nojima": "away",
+   "goals": [
+    {
+     "minute": 10.0,
+     "team": "相手",
+     "score": "1-0"
+    },
+    {
+     "minute": 31.9,
+     "team": "相手",
+     "score": "2-0"
+    },
+    {
+     "minute": 39.8,
+     "team": "ノジマ",
+     "score": "2-1"
+    },
+    {
+     "minute": 60.5,
+     "team": "相手",
+     "score": "3-1"
+    }
+   ],
+   "teams": {
+    "相手": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000109429,
+       "name": null
+      },
+      {
+       "pid": 2000152085,
+       "name": null
+      },
+      {
+       "pid": 2000230458,
+       "name": null
+      },
+      {
+       "pid": 2000230685,
+       "name": null
+      },
+      {
+       "pid": 2000232084,
+       "name": null
+      },
+      {
+       "pid": 2000232087,
+       "name": null
+      },
+      {
+       "pid": 2000232230,
+       "name": null
+      },
+      {
+       "pid": 2000232628,
+       "name": null
+      },
+      {
+       "pid": 2000248549,
+       "name": null
+      },
+      {
+       "pid": 2000343690,
+       "name": null
+      },
+      {
+       "pid": 2000519490,
+       "name": null
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000231956,
+       "name": null,
+       "minute": 60.6,
+       "period": 2,
+       "tick": 15096,
+       "slot": 14,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000232628,
+         "name": null
+        },
+        {
+         "pid": 2000343690,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002107842,
+       "name": null,
+       "minute": 60.6,
+       "period": 2,
+       "tick": 15096,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000232628,
+         "name": null
+        },
+        {
+         "pid": 2000343690,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002088005,
+       "name": null,
+       "minute": 68.1,
+       "period": 2,
+       "tick": 16918,
+       "slot": 16,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230685,
+         "name": null
+        },
+        {
+         "pid": 2000232084,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2002088009,
+       "name": null,
+       "minute": 68.1,
+       "period": 2,
+       "tick": 16918,
+       "slot": 12,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230685,
+         "name": null
+        },
+        {
+         "pid": 2000232084,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000168088,
+       "name": null,
+       "minute": 85.6,
+       "period": 2,
+       "tick": 21108,
+       "slot": 13,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000230458,
+         "name": null
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 60.6,
+       "period": 2,
+       "tick": 15096,
+       "pids": [
+        2002107842,
+        2000231956
+       ],
+       "n": 2,
+       "names": [
+        null,
+        null
+       ],
+       "score_nojima": "ビハインド"
+      },
+      {
+       "minute": 68.1,
+       "period": 2,
+       "tick": 16918,
+       "pids": [
+        2002088009,
+        2002088005
+       ],
+       "n": 2,
+       "names": [
+        null,
+        null
+       ],
+       "score_nojima": "ビハインド"
+      },
+      {
+       "minute": 85.6,
+       "period": 2,
+       "tick": 21108,
+       "pids": [
+        2000168088
+       ],
+       "n": 1,
+       "names": [
+        null
+       ],
+       "score_nojima": "ビハインド"
+      }
+     ],
+     "last_seen_minute": {
+      "2000109429": 94.1,
+      "2000152085": 94.1,
+      "2000168088": 94.1,
+      "2000230458": 85.6,
+      "2000230685": 68.1,
+      "2000231956": 94.1,
+      "2000232084": 68.1,
+      "2000232087": 94.1,
+      "2000232230": 94.1,
+      "2000232628": 60.5,
+      "2000248549": 94.1,
+      "2000343690": 60.5,
+      "2000519490": 94.1,
+      "2002088005": 94.1,
+      "2002088009": 94.1,
+      "2002107842": 94.1
+     }
+    },
+    "ノジマ": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000230459,
+       "name": "Uruha Iwasaki"
+      },
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000341681,
+       "name": "Daria Sokołowska"
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000335272,
+       "name": "Aki Kiryu",
+       "minute": 60.6,
+       "period": 2,
+       "tick": 15096,
+       "slot": 30,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000231621,
+         "name": "Namie Shimabukuro"
+        },
+        {
+         "pid": 2000257160,
+         "name": "Emma Viklund"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000489162,
+       "name": "Yurara Hamada",
+       "minute": 60.6,
+       "period": 2,
+       "tick": 15096,
+       "slot": 34,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000231621,
+         "name": "Namie Shimabukuro"
+        },
+        {
+         "pid": 2000257160,
+         "name": "Emma Viklund"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 68.2,
+       "period": 2,
+       "tick": 16940,
+       "slot": 33,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 68.2,
+       "period": 2,
+       "tick": 16940,
+       "slot": 32,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000232058,
+       "name": "Miho Kamogawa",
+       "minute": 71.2,
+       "period": 2,
+       "tick": 17646,
+       "slot": 35,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 60.6,
+       "period": 2,
+       "tick": 15096,
+       "pids": [
+        2000335272,
+        2000489162
+       ],
+       "n": 2,
+       "names": [
+        "Aki Kiryu",
+        "Yurara Hamada"
+       ],
+       "score_nojima": "ビハインド"
+      },
+      {
+       "minute": 68.2,
+       "period": 2,
+       "tick": 16940,
+       "pids": [
+        2000444084,
+        2000580551
+       ],
+       "n": 2,
+       "names": [
+        "Momo Nakao",
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "ビハインド"
+      },
+      {
+       "minute": 71.2,
+       "period": 2,
+       "tick": 17646,
+       "pids": [
+        2000232058
+       ],
+       "n": 1,
+       "names": [
+        "Miho Kamogawa"
+       ],
+       "score_nojima": "ビハインド"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230459": 94.1,
+      "2000231621": 60.5,
+      "2000232058": 94.1,
+      "2000257160": 60.5,
+      "2000333853": 94.1,
+      "2000333995": 68.2,
+      "2000335272": 94.1,
+      "2000335276": 94.1,
+      "2000341681": 94.1,
+      "2000436715": 94.1,
+      "2000444084": 94.1,
+      "2000458856": 68.2,
+      "2000489162": 94.1,
+      "2000499814": 94.1,
+      "2000501451": 71.2,
+      "2000580551": 94.1
+     }
+    }
+   }
+  },
+  "2029-10-24": {
+   "opponent": "三菱重工浦和レッズレディース",
+   "nojima": "home",
+   "goals": [
+    {
+     "minute": 79.7,
+     "team": "ノジマ",
+     "score": "1-0"
+    }
+   ],
+   "teams": {
+    "ノジマ": {
+     "side": "home",
+     "starters": [
+      {
+       "pid": 2000230459,
+       "name": "Uruha Iwasaki"
+      },
+      {
+       "pid": 2000231621,
+       "name": "Namie Shimabukuro"
+      },
+      {
+       "pid": 2000257160,
+       "name": "Emma Viklund"
+      },
+      {
+       "pid": 2000333853,
+       "name": "Riko Tsutsui"
+      },
+      {
+       "pid": 2000333995,
+       "name": "Shuka Kitahara"
+      },
+      {
+       "pid": 2000335276,
+       "name": "Mayu Otake"
+      },
+      {
+       "pid": 2000341681,
+       "name": "Daria Sokołowska"
+      },
+      {
+       "pid": 2000436715,
+       "name": "Moe Tomoe"
+      },
+      {
+       "pid": 2000458856,
+       "name": "Yuna Hazekawa"
+      },
+      {
+       "pid": 2000499814,
+       "name": "Yua Sasai"
+      },
+      {
+       "pid": 2000501451,
+       "name": "Patrícia Barreiros"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000444084,
+       "name": "Momo Nakao",
+       "minute": 59.1,
+       "period": 2,
+       "tick": 14750,
+       "slot": 15,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000501451,
+         "name": "Patrícia Barreiros"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000232058,
+       "name": "Miho Kamogawa",
+       "minute": 62.8,
+       "period": 2,
+       "tick": 15637,
+       "slot": 17,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000335276,
+         "name": "Mayu Otake"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000489162,
+       "name": "Yurara Hamada",
+       "minute": 62.8,
+       "period": 2,
+       "tick": 15637,
+       "slot": 16,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000335276,
+         "name": "Mayu Otake"
+        },
+        {
+         "pid": 2000458856,
+         "name": "Yuna Hazekawa"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000571332,
+       "name": "Sakurako Ohashi",
+       "minute": 78.4,
+       "period": 2,
+       "tick": 19384,
+       "slot": 13,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333853,
+         "name": "Riko Tsutsui"
+        },
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000580551,
+       "name": "Nonoka Nagao",
+       "minute": 78.4,
+       "period": 2,
+       "tick": 19384,
+       "slot": 14,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000333853,
+         "name": "Riko Tsutsui"
+        },
+        {
+         "pid": 2000333995,
+         "name": "Shuka Kitahara"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 59.1,
+       "period": 2,
+       "tick": 14750,
+       "pids": [
+        2000444084
+       ],
+       "n": 1,
+       "names": [
+        "Momo Nakao"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 62.8,
+       "period": 2,
+       "tick": 15637,
+       "pids": [
+        2000489162,
+        2000232058
+       ],
+       "n": 2,
+       "names": [
+        "Yurara Hamada",
+        "Miho Kamogawa"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 78.4,
+       "period": 2,
+       "tick": 19384,
+       "pids": [
+        2000571332,
+        2000580551
+       ],
+       "n": 2,
+       "names": [
+        "Sakurako Ohashi",
+        "Nonoka Nagao"
+       ],
+       "score_nojima": "同点"
+      }
+     ],
+     "last_seen_minute": {
+      "2000230459": 94.0,
+      "2000231621": 94.0,
+      "2000232058": 94.0,
+      "2000257160": 94.0,
+      "2000333853": 78.4,
+      "2000333995": 78.4,
+      "2000335276": 62.8,
+      "2000341681": 94.0,
+      "2000436715": 94.0,
+      "2000444084": 94.0,
+      "2000458856": 62.8,
+      "2000489162": 94.0,
+      "2000499814": 94.0,
+      "2000501451": 59.1,
+      "2000571332": 94.0,
+      "2000580551": 94.0
+     }
+    },
+    "相手": {
+     "side": "away",
+     "starters": [
+      {
+       "pid": 2000171004,
+       "name": "Amaia Peña"
+      },
+      {
+       "pid": 2000232536,
+       "name": "Reina Nagashima"
+      },
+      {
+       "pid": 2000234260,
+       "name": "Miki Ito"
+      },
+      {
+       "pid": 2000256912,
+       "name": "Saori Takarada"
+      },
+      {
+       "pid": 2000317601,
+       "name": "Laís Araújo"
+      },
+      {
+       "pid": 2000334560,
+       "name": "Ena Takatsuka"
+      },
+      {
+       "pid": 2000341999,
+       "name": "Miu Tochitani"
+      },
+      {
+       "pid": 2000357473,
+       "name": "Kotono Sakakibara"
+      },
+      {
+       "pid": 2000436714,
+       "name": "Madoka Sakurai"
+      },
+      {
+       "pid": 2000539997,
+       "name": "Natalie Hammond"
+      },
+      {
+       "pid": 2000568094,
+       "name": "Abby Smothers"
+      }
+     ],
+     "entries": [
+      {
+       "pid": 2000231168,
+       "name": "Akimi Kawafune",
+       "minute": 52.7,
+       "period": 2,
+       "tick": 13212,
+       "slot": 32,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000568094,
+         "name": "Abby Smothers"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000467517,
+       "name": "Yuna Takahashi",
+       "minute": 63.9,
+       "period": 2,
+       "tick": 15900,
+       "slot": 31,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000357473,
+         "name": "Kotono Sakakibara"
+        }
+       ],
+       "previous_frame_period": 2
+      },
+      {
+       "pid": 2000334570,
+       "name": "Wakaba Goto",
+       "minute": 85.8,
+       "period": 2,
+       "tick": 21167,
+       "slot": 30,
+       "left_pitch_at_entry": [
+        {
+         "pid": 2000317601,
+         "name": "Laís Araújo"
+        }
+       ],
+       "previous_frame_period": 2
+      }
+     ],
+     "windows": [
+      {
+       "minute": 52.7,
+       "period": 2,
+       "tick": 13212,
+       "pids": [
+        2000231168
+       ],
+       "n": 1,
+       "names": [
+        "Akimi Kawafune"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 63.9,
+       "period": 2,
+       "tick": 15900,
+       "pids": [
+        2000467517
+       ],
+       "n": 1,
+       "names": [
+        "Yuna Takahashi"
+       ],
+       "score_nojima": "同点"
+      },
+      {
+       "minute": 85.8,
+       "period": 2,
+       "tick": 21167,
+       "pids": [
+        2000334570
+       ],
+       "n": 1,
+       "names": [
+        "Wakaba Goto"
+       ],
+       "score_nojima": "リード"
+      }
+     ],
+     "last_seen_minute": {
+      "2000171004": 94.0,
+      "2000231168": 94.0,
+      "2000232536": 94.0,
+      "2000234260": 94.0,
+      "2000256912": 94.0,
+      "2000317601": 85.8,
+      "2000334560": 94.0,
+      "2000334570": 94.0,
+      "2000341999": 94.0,
+      "2000357473": 63.9,
+      "2000436714": 94.0,
+      "2000467517": 94.0,
+      "2000539997": 94.0,
+      "2000568094": 52.7
+     }
+    }
+   }
+  }
+ }
+}
