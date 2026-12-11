@@ -1,0 +1,293 @@
+#!/usr/bin/env python3
+"""T-12 GK配球30〜40m 100%（ノジマ15/15・相手8/8）の明細監査（2026-12-11）。
+
+ユーザー質問「40mまでは100%って本当？ロングパスだよね？」への検証。
+1) 母数（保持局面の最初のイベントがGKパス種別7・8・10・11）を再現し、
+   30〜40m23本の距離・前進成分・横成分・受け手・相手との距離を出す。
+2) 定義の落とし穴: 9試合の全GKイベント（種別不問）を数え、母数の外に
+   30〜40mの未完了パス／クリア（種別24）が落ちていないか、局面の切り方で
+   除外されたGKパスを理由別（局面の最初でない／どの局面にも入らない）に数える。
+3) 選択効果かエンジンの癖か: 距離帯別に落下レーン・蹴った瞬間の落下点への
+   最寄り相手距離・受け手への最寄り相手距離（蹴った瞬間／完了時刻）を比べる。
+フリー／競り合いの固定境界は既存文書に無いため、距離そのものと2m・3m・5m以内の
+件数を記述的に併記する（事後の境界で結論を作らない）。
+出力: t12-30-40m-audit-2026-12-11.json
+"""
+import bisect, collections, csv, json, math, pathlib, statistics as st, sys
+
+BASE = pathlib.Path(__file__).resolve().parent
+sys.path.insert(0, str(BASE))
+sys.path.insert(0, str(BASE / "data/2029-30/angle-ledger"))
+import build_cross_ledger as B  # noqa: E402
+import fmlens_metrics as FM  # noqa: E402
+import importlib.util as _ilu  # noqa: E402
+_spec = _ilu.spec_from_file_location("LP", BASE / "long-possession-analysis.py")
+LP = _ilu.module_from_spec(_spec); _spec.loader.exec_module(LP)
+
+OLD = json.loads((BASE / "t12-recovery-contrast-2026-12-11.json").read_text(encoding="utf-8"))
+ledger = list(csv.DictReader((BASE / "data/2029-30/cross-ledger/cross-ledger.csv").open(encoding="utf-8")))
+id2name = {int(r["player_id"]): r["player"] for r in ledger if r["player"]}
+id2name.update({int(r["receiver_id"]): r["receiver"] for r in ledger
+                if r.get("receiver") and r.get("receiver_id") not in (None, "", "0")})
+
+BANDS = ["30m未満", "30〜40m", "40〜50m", "50m以上"]
+
+
+def band_of(d):
+    return "30m未満" if d < 30 else "30〜40m" if d < 40 else "40〜50m" if d < 50 else "50m以上"
+
+
+def med(xs):
+    xs = [x for x in xs if x is not None]
+    return round(st.median(xs), 2) if xs else None
+
+
+def rng(xs):
+    xs = [x for x in xs if x is not None]
+    return [round(min(xs), 2), round(max(xs), 2)] if xs else None
+
+
+class Match:
+    def __init__(self, m):
+        self.m = m
+        self.frames, self.events = LP.prepare_frames(m)
+        self.orient = dict(B.ORIENT)
+        self.noj = m["nojima"]
+        self.opp = "away" if self.noj == "home" else "home"
+        self.by_tick = {f["tick"]: i for i, f in enumerate(self.frames)}
+        self.ticks = [f["tick"] for f in self.frames]
+        self.halfL = self.frames[-1]["halfL"]
+        self.sign = 1 if self.noj == "home" else -1
+        for e in self.events:
+            e["_i"] = self.by_tick.get(e["tick"])
+        self.events = [e for e in self.events if e["_i"] is not None]
+        self.seqs = {t: LP.seq_indices(self.frames, t) for t in ("home", "away")}
+        if m["date"] == "2029-10-24":
+            raw, _ = B.parse(m["path"])
+            slot_names = B.player_names()
+            for f in raw:
+                for p in f["players"]:
+                    if p[2] == self.noj and p[0] in slot_names:
+                        id2name[p[1]] = slot_names[p[0]]
+
+    def conv(self, period, x, y, team):
+        B.ORIENT.clear(); B.ORIENT.update(self.orient)
+        lx, ay = B.norm(period, x, y)
+        s = self.sign * (1 if team == self.noj else -1)
+        return s * lx, s * ay
+
+    def pos(self, i, team, ref):
+        """フレームiの team 全選手を ref 攻撃方向基準で {slot:(lx,ay)}。"""
+        s = 1 if ref == self.noj else -1
+        return {slot: (s * lx, s * ay) for slot, lx, ay in self.frames[i][team]}
+
+    def frame_at(self, tick):
+        j = bisect.bisect_right(self.ticks, tick) - 1
+        return max(0, min(j, len(self.frames) - 1))
+
+
+def population_keys(M, team):
+    """元集計と同一: 保持局面の最初のイベントがGKパスだったイベント番号集合と、
+    全局面の最初イベント番号集合・局面内tick範囲。"""
+    pop, firsts, spans = set(), set(), []
+    for a, b in M.seqs[team]:
+        fa, fb = M.frames[a], M.frames[b]
+        spans.append((fa["tick"], fb["tick"]))
+        ev = [e for e in M.events if e["team"] == team and fa["tick"] <= e["tick"] <= fb["tick"]]
+        if not ev:
+            continue
+        e = min(ev, key=lambda e: e["tick"])
+        firsts.add(e["eventIndex"])
+        if (e["eventType"] in FM.PASS_TYPES and e["traj"]
+                and e["playerSlot"] == FM.event_gk_slot):
+            pop.add(e["eventIndex"])
+    return pop, firsts, spans
+
+
+rows = []
+for m in B.collect_matches():
+    M = Match(m)
+    for team, side in ((M.noj, "ノジマ"), (M.opp, "相手")):
+        pop, firsts, spans = population_keys(M, team)
+        dfn = "away" if team == "home" else "home"
+        for e in M.events:
+            if e["team"] != team or e["playerSlot"] != FM.event_gk_slot:
+                continue
+            i, f = e["_i"], M.frames[e["_i"]]
+            r = dict(side=side, team=team, date=m["date"], opponent=m["opponent"],
+                     tick=e["tick"], minute=round(f["dt"] / 240, 1),
+                     type=e["eventType"], flags=e["flags"],
+                     in_population=e["eventIndex"] in pop,
+                     seq_first=e["eventIndex"] in firsts,
+                     in_any_seq=any(a <= e["tick"] <= b for a, b in spans),
+                     receiver_recorded=e["receiverSlot"] != FM.EVENT_NO_RECEIVER,
+                     receiver_slot=None if e["receiverSlot"] == 255 else e["receiverSlot"],
+                     receiver_pid=None if e["receiverSlot"] == 255 else e["receiverId"],
+                     completion_tick=e["completionTick"], has_traj=bool(e["traj"]))
+            r["receiver_name"] = id2name.get(r["receiver_pid"]) if r["receiver_pid"] else None
+            if e["traj"]:
+                (x1, y1), (x2, y2) = e["traj"][0], e["traj"][-1]
+                dist = math.hypot(x2 - x1, y2 - y1)
+                slx, say = M.conv(f["per"], x1, y1, team)
+                elx, eay = M.conv(f["per"], x2, y2, team)
+                own, opps = M.pos(i, team, team), M.pos(i, dfn, team)
+                gk_opp = FM.frame_gk_slot(dfn)
+                outfield = {k: v for k, v in opps.items() if k != gk_opp}
+                r.update(dist=round(dist, 2), band=band_of(dist),
+                         fwd=round(eay - say, 2), lat=round(abs(elx - slx), 2),
+                         start_lx=round(slx, 2), start_ay=round(say, 2),
+                         end_lx=round(elx, 2), end_ay=round(eay, 2),
+                         end_lane=FM.lane_of(elx), end_third=FM.third_of(eay, M.halfL),
+                         nearest_opp_to_landing_at_kick=round(min(
+                             math.hypot(lx - elx, ay - eay) for lx, ay in outfield.values()), 2),
+                         opps_within5_landing_at_kick=sum(
+                             math.hypot(lx - elx, ay - eay) <= 5 for lx, ay in outfield.values()),
+                         nearest_own_to_landing_at_kick=round(min(
+                             (math.hypot(lx - elx, ay - eay) for k, (lx, ay) in own.items()
+                              if k != FM.frame_gk_slot(team)), default=99), 2))
+                if r["receiver_slot"] is not None:
+                    fs = FM.event_to_frame_slot(r["receiver_slot"], team)
+                    if fs in own:
+                        rx, ry = own[fs]
+                        r.update(receiver_at_kick=[round(rx, 2), round(ry, 2)],
+                                 receiver_lane_at_kick=FM.lane_of(rx),
+                                 nearest_opp_to_receiver_at_kick=round(min(
+                                     math.hypot(lx - rx, ay - ry)
+                                     for lx, ay in outfield.values()), 2),
+                                 receiver_to_landing_at_kick=round(
+                                     math.hypot(rx - elx, ry - eay), 2))
+                    # 完了時刻のフレーム（種別24は着地でないことが既知のためパス系のみ使う）
+                    j = M.frame_at(e["completionTick"]) if e["completionTick"] else i
+                    if M.frames[j]["per"] == f["per"]:
+                        own2, opps2 = M.pos(j, team, team), M.pos(j, dfn, team)
+                        out2 = {k: v for k, v in opps2.items() if k != gk_opp}
+                        if fs in own2:
+                            rx, ry = own2[fs]
+                            r.update(completion_frame_dt_sec=round(
+                                         (M.frames[j]["dt"] - f["dt"]) / 4, 2),
+                                     receiver_at_completion=[round(rx, 2), round(ry, 2)],
+                                     nearest_opp_to_receiver_at_completion=round(min(
+                                         math.hypot(lx - rx, ay - ry)
+                                         for lx, ay in out2.values()), 2),
+                                     opps_within3_receiver_at_completion=sum(
+                                         math.hypot(lx - rx, ay - ry) <= 3
+                                         for lx, ay in out2.values()))
+            rows.append(r)
+    print(m["date"], "gk events so far", len(rows), flush=True)
+
+# 再現照合
+pop_rows = [r for r in rows if r["in_population"]]
+old = {(s, r["date"], r["tick"]): r for s, v in OLD["rows"].items() for r in v}
+new = {(r["side"], r["date"], r["tick"]): r for r in pop_rows}
+assert set(old) == set(new), (len(old), len(new))
+mismatch = [k for k in old if abs(old[k]["dist"] - new[k]["dist"]) > 0.011
+            or old[k]["receiver_recorded"] != new[k]["receiver_recorded"]]
+assert not mismatch, mismatch[:5]
+target = [r for r in pop_rows if r["band"] == "30〜40m"]
+assert len(target) == 23 and all(r["receiver_recorded"] for r in target)
+
+
+def summ(xs, label):
+    xs = [r for r in xs if r.get("dist") is not None]
+    if not xs:
+        return dict(label=label, n=0)
+    recv = [r for r in xs if r["receiver_recorded"]]
+    def within(key, t, src):
+        v = [r[key] for r in src if r.get(key) is not None]
+        return f"{sum(x <= t for x in v)}/{len(v)}"
+    return dict(
+        label=label, n=len(xs), completed=len(recv),
+        types=dict(collections.Counter(str(r["type"]) for r in xs)),
+        dist_med=med([r["dist"] for r in xs]), dist_range=rng([r["dist"] for r in xs]),
+        fwd_med=med([r["fwd"] for r in xs]), fwd_range=rng([r["fwd"] for r in xs]),
+        lat_med=med([r["lat"] for r in xs]),
+        end_ay_med=med([r["end_ay"] for r in xs]),
+        abs_end_lx_med=med([abs(r["end_lx"]) for r in xs]),
+        end_lane=dict(collections.Counter(r["end_lane"] for r in xs)),
+        end_third=dict(collections.Counter(r["end_third"] for r in xs)),
+        nearest_opp_landing_kick_med=med([r["nearest_opp_to_landing_at_kick"] for r in xs]),
+        nearest_opp_landing_kick_range=rng([r["nearest_opp_to_landing_at_kick"] for r in xs]),
+        landing_opp_within3=within("nearest_opp_to_landing_at_kick", 3, xs),
+        landing_opp_within5=within("nearest_opp_to_landing_at_kick", 5, xs),
+        nearest_opp_receiver_kick_med=med([r.get("nearest_opp_to_receiver_at_kick") for r in recv]),
+        nearest_opp_receiver_kick_range=rng([r.get("nearest_opp_to_receiver_at_kick") for r in recv]),
+        receiver_kick_within3=within("nearest_opp_to_receiver_at_kick", 3, recv),
+        nearest_opp_receiver_completion_med=med(
+            [r.get("nearest_opp_to_receiver_at_completion") for r in recv]),
+        nearest_opp_receiver_completion_range=rng(
+            [r.get("nearest_opp_to_receiver_at_completion") for r in recv]),
+        receiver_completion_within2=within("nearest_opp_to_receiver_at_completion", 2, recv),
+        receiver_completion_within3=within("nearest_opp_to_receiver_at_completion", 3, recv),
+        receiver_completion_within5=within("nearest_opp_to_receiver_at_completion", 5, recv))
+
+
+passes = [r for r in rows if r["type"] in FM.PASS_TYPES and r.get("dist") is not None]
+clears = [r for r in rows if r["type"] == FM.CLEAR_TYPE]
+out = dict(
+    definitions=dict(
+        population="保持局面の最初のイベントがGKパス（種別7・8・10・11、軌跡あり）。元集計と局面単位で再現",
+        long_pass="共通サッカー言語では30m超がロングパス。帯は30m以上40m未満（実測23本は31.36〜39.21mで全て30m超）",
+        free="固定境界なし。最寄り相手距離の実数と2/3/5m以内件数を記述的に併記",
+        completion_frame="completionTick以前で最後のフレーム。種別24では使わない"),
+    reproduction=dict(population=len(pop_rows), target_30_40=len(target),
+                      mismatch=mismatch),
+    all_gk_event_types={s: dict(collections.Counter(str(r["type"]) for r in rows if r["side"] == s))
+                        for s in ("ノジマ", "相手")},
+    all_gk_no_traj={s: sum(not r["has_traj"] for r in rows if r["side"] == s)
+                    for s in ("ノジマ", "相手")},
+    population_by_band={b: summ([r for r in pop_rows if r["band"] == b], b) for b in BANDS},
+    population_30_40_by_side={s: summ([r for r in target if r["side"] == s], s)
+                               for s in ("ノジマ", "相手")},
+    all_gk_passes_by_band={b: summ([r for r in passes if r["band"] == b], b) for b in BANDS},
+    outside_population_passes={
+        b: dict(n=len([r for r in passes if r["band"] == b and not r["in_population"]]),
+                completed=sum(r["receiver_recorded"] for r in passes
+                              if r["band"] == b and not r["in_population"]),
+                reasons=dict(collections.Counter(
+                    "局面内だが最初でない" if r["in_any_seq"] else "どの保持局面にも入らない"
+                    for r in passes if r["band"] == b and not r["in_population"])),
+                types=dict(collections.Counter(str(r["type"]) for r in passes
+                                               if r["band"] == b and not r["in_population"])))
+        for b in BANDS},
+    gk_clears=dict(n=len(clears),
+                   with_traj=sum(r.get("dist") is not None for r in clears),
+                   by_band={b: len([r for r in clears if r.get("band") == b]) for b in BANDS},
+                   by_side_band={s: {b: len([r for r in clears if r["side"] == s
+                                             and r.get("band") == b]) for b in BANDS}
+                                 for s in ("ノジマ", "相手")},
+                   dist_range=rng([r.get("dist") for r in clears])),
+    target_rows=sorted(target, key=lambda r: (r["side"], r["dist"])),
+    outside_30_40_pass_rows=[r for r in passes if r["band"] == "30〜40m"
+                             and not r["in_population"]],
+    all_rows=rows)
+(BASE / "t12-30-40m-audit-2026-12-11.json").write_text(
+    json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+
+print("\n== 全GKイベント種別", out["all_gk_event_types"], "軌跡なし", out["all_gk_no_traj"])
+print("\n== 母数 帯別")
+for b, v in out["population_by_band"].items():
+    print(json.dumps(v, ensure_ascii=False))
+print("\n== 30-40 側別")
+for s, v in out["population_30_40_by_side"].items():
+    print(json.dumps(v, ensure_ascii=False))
+print("\n== 全GKパス 帯別")
+for b, v in out["all_gk_passes_by_band"].items():
+    print(b, "n", v["n"], "完了", v["completed"], "種別", v["types"],
+          "前進中央値", v["fwd_med"], "横", v["lat_med"], "レーン", v["end_lane"],
+          "落下点最寄り相手中央値", v["nearest_opp_landing_kick_med"])
+print("\n== 母数外GKパス", json.dumps(out["outside_population_passes"], ensure_ascii=False))
+print("\n== GKクリア種別24", json.dumps(out["gk_clears"], ensure_ascii=False))
+print("\n== 23本明細")
+for r in out["target_rows"]:
+    print(r["side"], r["date"], r["minute"], "dist", r["dist"], "fwd", r["fwd"],
+          "lat", r["lat"], "end", r["end_lx"], r["end_ay"], r["end_lane"],
+          "recv slot", r["receiver_slot"], r["receiver_name"],
+          "opp@kick", r.get("nearest_opp_to_receiver_at_kick"),
+          "opp@comp", r.get("nearest_opp_to_receiver_at_completion"),
+          "landing_opp", r["nearest_opp_to_landing_at_kick"],
+          "recv2landing", r.get("receiver_to_landing_at_kick"))
+print("\n== 母数外30-40パス")
+for r in out["outside_30_40_pass_rows"]:
+    print(r["side"], r["date"], r["minute"], "dist", r["dist"], "type", r["type"],
+          "完了", r["receiver_recorded"], "局面内", r["in_any_seq"], "最初", r["seq_first"],
+          "fwd", r["fwd"], "lat", r["lat"], "end", r["end_lx"], r["end_ay"], r["end_lane"])
