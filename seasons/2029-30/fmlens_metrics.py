@@ -52,6 +52,36 @@ BALL_TYPES = SHOT_TYPES + PASS_TYPES + CROSS_TYPES + (CLEAR_TYPE,)
 FK_BIT, CORNER_BIT, THROW_BIT = 16, 64, 8
 BELEZA_DATES = {"2029-09-16", "2029-10-20"}
 
+# ------------------------------------------------------------ スロット番号
+# FORMAT.md 第9節13（2026-12-11承認）。イベントの playerSlot/receiverSlot
+# はチーム内番号（GKは両チームとも0、受け手なし255）、フレームの選手
+# スロットと holderSlot は通し番号（ホーム0〜17・アウェイ18〜35）。
+# `0 if home else 18` の定型をイベント側へ複製しない（T-12のGK起点が
+# ホーム6試合80局面だけになっていた実例あり。訂正後は9試合128局面）。
+event_gk_slot = 0
+EVENT_NO_RECEIVER = 255
+FRAME_AWAY_SLOT_OFFSET = 18
+
+
+def frame_gk_slot(team):
+    """フレーム通し番号でのGKスロット（home=0 / away=18）。"""
+    if team not in ("home", "away"):
+        raise ValueError(f"team must be 'home' or 'away': {team!r}")
+    return 0 if team == "home" else FRAME_AWAY_SLOT_OFFSET
+
+
+def event_to_frame_slot(slot, team):
+    """イベントのチーム内番号をフレーム通し番号へ変換する。
+
+    アウェイだけ+18する。受け手なし（255）は変換せずそのまま返す。
+    逆向き（フレーム番号をイベント条件へ当てること）には使わない。
+    """
+    if team not in ("home", "away"):
+        raise ValueError(f"team must be 'home' or 'away': {team!r}")
+    if slot == EVENT_NO_RECEIVER:
+        return slot
+    return slot + FRAME_AWAY_SLOT_OFFSET if team == "away" else slot
+
 
 def lane_of(lx):
     a = abs(lx)
@@ -246,3 +276,29 @@ def box_arrival_excl_shot_flight(coords, first_shot_rel, first_shot_xy, halfL):
         pocket_excl_flight=any(is_pocket(x, y, halfL)
                                for x, y in coords[:end]) or fs_pocket,
         first_shot_in_box=fs_box if first_shot_xy is not None else None)
+
+
+# ------------------------------------------------------------ ゴール角度
+# FORMAT.md 第9節14項（2026-12-11ユーザー承認A4）。
+POST_M = 3.66  # ポストの中央線からの距離（m）
+
+
+def goal_angle_deg(lx, depth):
+    """ゴール角度（度、0〜180）。FORMAT.md 第9節14項。
+
+    lx: 中央線からの符号つき横位置（m）、depth: ゴールラインからの
+    距離（m、手前が正）。位置から両ポスト（ゴールライン上、中央線から
+    ±3.66m）への2ベクトル (3.66-lx, -depth) と (-3.66-lx, -depth) の
+    なす角度を内積から取る（atan2の差はゴールラインの外・中央付近で
+    破綻するため使わない）。大きいほど打つ角度がある。ポスト上は
+    180.0、ゴールライン上の両ポスト間は180.0、ポストの外側の
+    ゴールライン上は0.0。
+    """
+    ax, ay = POST_M - lx, -depth
+    bx, by = -POST_M - lx, -depth
+    na = math.hypot(ax, ay)
+    nb = math.hypot(bx, by)
+    if na == 0.0 or nb == 0.0:
+        return 180.0  # ポスト上
+    c = (ax * bx + ay * by) / (na * nb)
+    return math.degrees(math.acos(max(-1.0, min(1.0, c))))

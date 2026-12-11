@@ -6,6 +6,7 @@
 印刷向けに白背景。図は visuals/ のPNGをそのまま埋め込む。
 """
 import pathlib
+import sys
 
 import markdown
 from weasyprint import HTML
@@ -32,7 +33,9 @@ img { max-width: 100%; }
 strong { color: #0B2535; }
 """
 
-IDS = [f"U-{i:02d}" for i in range(1, 20) if i != 3] + ["T-20"]  # U-03は2026-12-10にユーザー判断で削除済み。T-20は旧U番号のない新規項目のためT-20.md
+IDS = [f"U-{i:02d}" for i in range(1, 20) if i != 3] + ["T-20", "T-21", "F-22"]  # U-03は削除済み。T-20/T-21/F-22は旧U番号のない新規項目（T-21・F-22は2026-12-11追加）
+if len(sys.argv) > 1:  # 例: python3 make_individual_pdfs.py U-12 T-21 （変更分だけ再生成し、他担当のPDFを触らない）
+    IDS = sys.argv[1:]
 
 for uid in IDS:
     md_text = (BASE / f"{uid}.md").read_text(encoding="utf-8")

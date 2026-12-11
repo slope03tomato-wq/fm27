@@ -3,7 +3,7 @@
 
 数値の正本: ../downstream-t09-t04-f13-2026-12-11.json（T-04の37局面。
 GKの長い未完了8局面＝候補へ失われた5＋候補外GK3、距離中央値55.6m・高さ15.3mは
-同JSONのrowsから集計）と U-12.md §2（GK起点80局面）。
+同JSONのrowsから集計）と U-12.md §2（GK起点128局面、2026-12-11訂正後。旧80局面はスロット番号の誤り）。
 対象は U-04-fig1/fig2/means、U-09-means（下流測定済み・重要度Bへ更新）、U-12-fig2 のみ。
 T-20・F-13の図には触れない。
 """
@@ -88,22 +88,22 @@ labels(ax, bars, ["15/20局面", "16/20局面", "4/37局面"])
 ax.set_yticks([]); clean(ax); ax.tick_params(axis="x", labelsize=9.5)
 fig.tight_layout(); fig.savefig(VIS / "U-04-fig2.png", dpi=180, bbox_inches="tight"); plt.close(fig)
 
-# ---------- T-12 図2: 主母数と、守り切った直後の移行8局面（加算しない） ----------
+# ---------- T-12 図2: 主母数128局面と、守り切った直後の移行8局面（128局面の部分集合） ----------
 fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.4))
-fig.suptitle("図2 T-12 GKの長い配球：全体は「届くが変換しない」、守り切った直後の未完了8局面は競り合いで失われる",
+fig.suptitle("図2 T-12 GKの長い配球（128局面）：50m級は競り合いで失われ、守り切った直後の未完了8局面もその中にある",
              fontsize=12.5, color=NAVY, fontweight="bold", y=1.0)
 ax = axes[0]
-cats = ["ロング30m以上\n43局面", "ショート30m未満\n37局面", "守り切った直後・\n未完了8局面（層）"]
-reach = [37.2, 67.6, 0.0]
-shot = [0.0, 13.5, 0.0]
+cats = ["ロング30m以上\n73局面", "ショート30m未満\n55局面", "守り切った直後・\n未完了8局面（層）"]
+reach = [30.1, 72.7, 0.0]
+shot = [0.0, 14.5, 0.0]
 w = 0.36
 b1 = ax.bar([i - w / 2 for i in range(3)], reach, width=w, color=STEEL, edgecolor=NAVY, linewidth=0.6, label="ファイナルサード到達率")
 b2 = ax.bar([i + w / 2 for i in range(3)], shot, width=w, color=GOLD, edgecolor=NAVY, linewidth=0.6, label="シュート局面率")
 ax.set_xticks(range(3)); ax.set_xticklabels(cats, fontsize=9.5)
 ax.set_ylim(0, 86); ax.set_ylabel("同一局面の割合（%）", color=NAVY)
-ax.set_title("8局面は抽出定義が違い、43局面へ加算しない", fontsize=10.5, color=NAVY)
-labels(ax, b1, ["16/43", "67.6%", "0/8"])
-labels(ax, b2, ["0回", "5回", "0本"])
+ax.set_title("8局面は128局面の部分集合（照合済み・二重計上なし）", fontsize=10.5, color=NAVY)
+labels(ax, b1, ["22/73", "40/55", "0/8"])
+labels(ax, b2, ["0本", "8本", "0本"])
 ax.set_yticks([]); clean(ax); ax.legend(frameon=False, fontsize=9.5, loc="upper right")
 
 ax = axes[1]
