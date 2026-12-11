@@ -1,0 +1,1301 @@
+{
+  "title": "サッカー言語 既存用語の項目化（技術マップとのリンク・書き換え）",
+  "date": "2026-12-11",
+  "source_dictionary": "files/templates/football-language.md（2026-12-11時点の全文）",
+  "source_technique_map": "files/football-technique-map/football-technique-map.json（883ノード）",
+  "note": "既存辞書の用語のみ。15ゾーンの個別名は合成表記のため項目化せず5レーンの注記に規則を書いた。第6節の承認待ち造語は含めない。仮説の判定語（支持・棄却・保留・格下げ）と90分制などの表し方はサッカー用語ではないため項目化していない。並び順は統括があいうえお順に統合する前提で、ここでは分類順。",
+  "terms": [
+    {
+      "term": "5レーン",
+      "reading": "ごれーん",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "ピッチの幅を中央、左右のハーフスペース、左右のワイドに分けた5つの縦の帯である。",
+      "notes": "境界はペナルティエリア幅基準のチーム内暫定測定規約（2026-12-09ユーザー決定B）：中央線からの横距離dで中央d≤9.16m、ハーフスペース9.16<d≤20.16m、ワイドd>20.16m。境界線上は内側のレーン。ピッチ幅が変わっても中央・ハーフスペースの境界は変えずワイドだけ伸縮する。幅5等分の過去集計とは直接つながない。15ゾーンは「サード＋レーン」の合成表記（例：ファイナルサード右ハーフスペース、自陣サード中央。図表略記FT/MT/DT/HS）で個別項目は作らない。ゾーン名に価値・危険度の評価は含めない（評価はゲームモデル第1章の2軸）。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "off_ball_positioning",
+        "width_positioning",
+        "half_space_positioning"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "ピッチの分割規則であり個人の動作ではない。関連する位置取り技術だけをリンクした。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "中央",
+      "reading": "ちゅうおう",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "5レーンのうち、中央線からの横距離が9.16m以内にある、ゴールエリア幅18.32mの内側のレーンである。",
+      "notes": "境界線上は中央に含める。ファイナルサード中央ではペナルティエリア内か手前かを必ず添える。左右の区別はない。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "passing.progression.vertical",
+        "between_lines"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "位置の区分であり技術ではない。中央を通す・中央で受ける技術を関連としてリンクした。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ハーフスペース",
+      "reading": "はーふすぺーす",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "5レーンのうち、中央線からの横距離が9.16m超20.16m以下にある、中央とワイドの間の左右のレーンである。",
+      "notes": "ゴールエリアの外側かつペナルティエリア幅40.32mの内側。左右を必ず添える。ファイナルサードではエリア内か手前かも添える。図表略記HS。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "half_space_positioning",
+        "passing.progression.half_space",
+        "passing.final.cross.half_space",
+        "underlap_half_space"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "位置の区分であり技術ではない。技術マップの『ハーフスペースに立つ』等はこの場所で行う技術で、場所そのものとは別概念。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ワイド",
+      "reading": "わいど",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "5レーンのうち、中央線からの横距離が20.16mを超える、ペナルティエリアの外側からタッチラインまでの左右のレーンである。",
+      "notes": "左右を必ず添える。ピッチ幅が変わると伸縮するのはワイドだけである。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "width_positioning",
+        "hold_width_until_pass"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "位置の区分であり技術ではない。『幅を取る』はこの場所に立つ技術。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ファイナルサード",
+      "reading": "ふぁいなるさーど",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "ピッチを縦に3分割したうち、攻撃方向で見て相手ゴールに最も近い3分の1である。",
+      "notes": "基準は自チームの攻撃方向。相手基準で書く場合は明示する（相手のファイナルサードは自チーム基準の自陣サードで左右も入れ替わる）。保持では崩し、非保持ではプレスの範囲。図表略記FT。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "control.decision.risk_by_zone.final_third",
+        "box_movement"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "位置の区分であり技術ではない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ミドルサード",
+      "reading": "みどるさーど",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "ピッチを縦に3分割したうち、中央の3分の1である。",
+      "notes": "保持ではビルドアップ、非保持ではプレスの範囲。図表略記MT。同じゾーンでも入る価値と守る価値は反転しうるため、評価を書くときはどちらの軸かを添える。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "passing.progression.line_breaking"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "位置の区分であり技術ではない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "自陣サード",
+      "reading": "じじんさーど",
+      "aliases": [
+        "ディフェンシブサード"
+      ],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "ピッチを縦に3分割したうち、攻撃方向で見て自陣ゴールに最も近い3分の1である。",
+      "notes": "保持ではビルドアップ、非保持ではブロックの範囲。図表略記DT。第2節の区分表ではディフェンシブサードと書かれており同義。推奨語は第1節のゾーン表記に合わせて自陣サードとし、区分を言うときのディフェンシブサードも可。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "control.decision.risk_by_zone.own_third",
+        "def_clearance"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "位置の区分であり技術ではない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ライン間",
+      "reading": "らいんかん",
+      "aliases": [],
+      "category": "位置",
+      "grade": "測定条件付き作業定義",
+      "definition": "相手のDFラインとMFラインの間にある、相手選手の配置によって位置が動く帯状のスペースである。",
+      "notes": "固定ゾーンではないため、ゾーン名に加えてライン間隔（m）と最寄り相手までの距離を添える。どのラインとどのラインの間か（DF-MF以外を指す場合はその旨）を明示する。単独で危険度を断定しない。ポケット（ハーフスペースかつペナルティエリア内）とは分ける。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "between_lines",
+        "passing.progression.between_lines",
+        "half_turn_position"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "相手の配置が作る相対空間であり技術ではない。『ライン間に立つ』『ライン間へのパス』はこの空間を使う技術。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ポケット",
+      "reading": "ぽけっと",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "ハーフスペースであり、かつペナルティエリアの内側にある領域である。",
+      "notes": "2026-12-10ユーザー定義。左右を添える。ライン間受領とは分ける。ハーフスペースの境界（9.16<d≤20.16m）とペナルティエリアで一意に決まるため、第0節の旧格付け（測定条件付き）から一意定義へ移る。ゾーン名ではファイナルサード・ハーフスペースのエリア内部分に当たる。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "half_space_positioning",
+        "underlap_half_space",
+        "cutback_positioning",
+        "passing.final.cutback"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "位置の区分であり技術ではない。ポケットへ入る・そこから折り返す技術を関連としてリンクした。",
+      "rewritten": true,
+      "rewrite_note": "辞書本文の旧記述『ペナルティエリア脇のスペース』（エリアの外側とも読める）を、2026-12-10ユーザー定義『ハーフスペースかつペナルティエリア内』に置き換えた。技術による書き換えではなくユーザー定義の反映で、格付けも測定条件付き→一意定義になる。"
+    },
+    {
+      "term": "バイタルエリア",
+      "reading": "ばいたるえりあ",
+      "aliases": [],
+      "category": "位置",
+      "grade": "測定条件付き作業定義",
+      "definition": "ペナルティエリアの手前で、相手DFラインとMFラインの間にあるスペースである。",
+      "notes": "旧記述の『危険地帯』という評価は定義から外した（評価はゲームモデル側）。手前の奥行きと横幅の境界は未固定のため、集計ではゴールラインからの深さと中央線からの横距離で範囲を先に固定し、ライン間隔と最寄り相手までの距離を添える。",
+      "detail_ref": "第1節",
+      "technique_node_ids": [
+        "between_lines",
+        "passing.progression.between_lines",
+        "finishing.technique.instep_drive"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "相対空間であり技術ではない。境界が未固定な点は技術では埋められない。",
+      "rewritten": true,
+      "rewrite_note": "『危険地帯』という評価語を定義から除き位置だけの定義にした（第0節・第1節の測定条件に整合）。技術名の織り込みではない。"
+    },
+    {
+      "term": "ニアサイド",
+      "reading": "にあさいど",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "2つの側のうち、ボールに近い側である。",
+      "notes": "基準（ボールの位置、ゴール、ピッチの左右のどちらか）を添えて書く。ボールが移ればニアとファーは入れ替わる。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "near_post_run",
+        "passing.final.cross.near_post",
+        "def_front_post_run_def"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "ボールとの相対位置であり技術ではない。ニアポストへの動き等はその側で行う技術。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ファーサイド",
+      "reading": "ふぁーさいど",
+      "aliases": [],
+      "category": "位置",
+      "grade": "一意定義",
+      "definition": "2つの側のうち、ボールから遠い側である。",
+      "notes": "基準を添えて書く。オーバーロードの記録では、集めた側で前進できる状況と、ファーサイドのスペースが空いた状況を分ける。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "far_post_run",
+        "passing.final.cross.far_post",
+        "passing.distance.long.switch"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "ボールとの相対位置であり技術ではない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "保持",
+      "reading": "ほじ",
+      "aliases": [],
+      "category": "局面",
+      "grade": "一意定義",
+      "definition": "自チームが安定してボールを保持し、次のプレーを選べる状態である。",
+      "notes": "開始・終了条件を集計ごとに固定する。1タッチの奪回直後は攻撃トランジションと分ける。ボール位置でビルドアップ（自陣・ミドルサード）と崩し（ファイナルサード）に分ける。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "control.shielding",
+        "control.carrying.direction.retention",
+        "support_angle"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "ボールの帰属という状態であり、特定の技術では定義できない。保持を続ける技術は多数あるため代表のみリンク。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "非保持",
+      "reading": "ひほじ",
+      "aliases": [],
+      "category": "局面",
+      "grade": "一意定義",
+      "definition": "相手が安定してボールを保持し、自チームが守備の形で対応する状態である。",
+      "notes": "相手保持のゾーン、自チームの第一プレスライン、最終ラインを分けて書く。ボール位置でプレス（ファイナル・ミドルサード）とブロック（自陣サード）に分ける。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_approach",
+        "def_stance",
+        "def_marking"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "ボールの帰属という状態であり技術そのものではない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "攻撃トランジション",
+      "reading": "こうげきとらんじしょん",
+      "aliases": [
+        "ポジティブトランジション"
+      ],
+      "category": "局面",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボールを奪回した直後から、相手の守備が整う前までの、守備から攻撃への切り替えの状態である。",
+      "notes": "検証窓は奪回から15秒以内（測定条件であり語の定義そのものではない）。奪回時刻・ゾーン、終了条件、母数（奪回総数）を書く。クロス等の集計では『攻撃トランジション15秒以内／保持15秒以上』と条件を添える。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "transition_movement",
+        "counterattack_outlet_run",
+        "gk_quick_distribution",
+        "finishing.situation.open_play.counterattack"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "奪回からの時間で切る状態であり、出口への走り等の技術はその中で実行される。技術で定義すると走らなかった奪回が局面から消えるため書き換えなかった。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "守備トランジション",
+      "reading": "しゅびとらんじしょん",
+      "aliases": [
+        "ネガティブトランジション"
+      ],
+      "category": "局面",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボールを喪失した直後から、自チームの守備が整う前までの、攻撃から守備への切り替えの状態である。",
+      "notes": "検証窓は喪失から15秒以内。喪失時刻・ゾーン、喪失時点のレストディフェンス人数、結果（被シュート・被xG等）を分けて書く。喪失直後にその場で寄せる行動はカウンタープレスとして別に数える。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "transition_movement",
+        "recovery_run",
+        "def_recovery",
+        "def_recovery_line"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "喪失からの時間で切る状態。帰陣の走り・リカバリーランはその中で実行される技術。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ビルドアップ",
+      "reading": "びるどあっぷ",
+      "aliases": [],
+      "category": "局面",
+      "grade": "一意定義",
+      "definition": "ディフェンシブサードとミドルサードから、ファイナルサードにチームとしてボールを運ぶことである。",
+      "notes": "2026-12-09ユーザー定義。目的と手段（短いパスでつなぐ、ロングボールで前線へ入れる等）はチームによって違うため定義に入れず、ゲームモデルに自チームのものだけを書く。開始ゾーンと、ファイナルサードへ運べたかどうかを分けて書き、サードを跨ぐ過程を二重計上しない。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "passing.distribution",
+        "passing.distribution.goalkeeper_short",
+        "passing.distribution.centre_back",
+        "passing.progression.line_breaking",
+        "passing.distance.long.target",
+        "support_angle",
+        "staggering_position"
+      ],
+      "technique_relation": "技術の組み合わせ",
+      "relation_note": "後方からの配球・ラインを割るパス・サポートの角度作り・ターゲットへのロングボール等の組み合わせで実行されるが、どの技術を使うかは手段の選択であり、ユーザー定義が手段を定義から外しているため定義本文へは織り込まなかった。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "崩し",
+      "reading": "くずし",
+      "aliases": [],
+      "category": "局面",
+      "grade": "一意定義",
+      "definition": "攻撃のうち、ファイナルサードでボールを持つ段階である。",
+      "notes": "2026-12-09ユーザー指示。目的と手段は定義に入れずゲームモデルが持つ。判定は判定時点のボールの位置で決める。一般語の『崩す』（相手守備を破ること）とは違い、成功・失敗によらずファイナルサード保持はすべて崩しである。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "passing.final",
+        "control.dribbling",
+        "box_movement",
+        "third_man"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "ボール位置で切る段階であり、好機を作る最終パスやエリア内の動きはその中で行われる。技術で定義すると成果のあった場面だけが残るため書き換えなかった。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "プレス",
+      "reading": "ぷれす",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "非保持のうちボールがファイナルサードまたはミドルサードにあり、寄せ・アプローチで保持者との距離を詰める選手と、カバーシャドウやパスコースに立つ位置取りで受け手へのコースを消す選手が分担して、保持者とその選択肢へ同時に働きかける守備である。",
+      "notes": "2026-12-09ユーザー指示の区分（ファイナル・ミドルサードの守備）。記録は寄せた人数、プレス距離の変化、塞いだパスコース、誘導方向、結果、母数をセットにし、プレス距離単独で良し悪しを言わない。結果が良ければプレス、抜かれれば『ただ高いだけ』と後付けで呼び替えない。カウンタープレスは喪失ゾーンを併記して別に数える。構える高さ（ブロックの位置）とは軸を分ける。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_approach",
+        "def_approach_angle",
+        "def_curved_run",
+        "def_cover_shadow",
+        "press_and_screen",
+        "def_screening",
+        "def_directing",
+        "def_approach_timing",
+        "def_interception"
+      ],
+      "technique_relation": "技術の組み合わせ",
+      "relation_note": "技術マップに『プレス』単独ノードはなく（プレス設計は戦術側と明記）、個人技術の寄せ・カーブを描く寄せ・カバーシャドウ・パスコースに立つ・誘導と、連携の『寄せる役とパスコースを消す役』の組み合わせとして説明できる。",
+      "rewritten": true,
+      "rewrite_note": "旧『相手保持者へ寄せて自由を奪う守備』（自由を奪う＝結果寄りの表現）を、寄せる役とコースを消す役の分担という観察可能な技術の組み合わせに書き換えた。ゾーン条件はユーザー指示のまま維持。"
+    },
+    {
+      "term": "ブロック",
+      "reading": "ぶろっく",
+      "aliases": [],
+      "category": "局面",
+      "grade": "一意定義",
+      "definition": "守備のうち、ディフェンシブサードで守備の形を構えて対応する段階である。",
+      "notes": "2026-12-09ユーザー指示。ボール位置がディフェンシブサードであることと、最終ラインの高さ・重心ゾーンを分けて書く。ローブロック／ミドルブロックは構える位置の高さの語で軸が違う。目的と手段は定義に入れない。注意：技術マップの def_blocking『ブロック』はシュート・クロスの軌道に身体を入れる個人技術で、同名の別概念である。統合時に二重項目ではなく別項目（守備の段階／シュートブロック等）として区別すること。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_stance",
+        "def_screening",
+        "def_jockeying",
+        "cover_teammate",
+        "handing_over_marker"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "ボール位置と形で決まる段階であり、構え・ジョッキーイング・受け渡し等はその中で行われる。技術マップの同名ノード def_blocking とは別概念のためリンクにも入れていない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "カウンタープレス",
+      "reading": "かうんたーぷれす",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボールを喪失した直後に、その場の選手が寄せ・アプローチと2人で挟む分担、パスコースを切る位置取りで新たな保持者とその出し先へ同時に働きかける守備である。",
+      "notes": "喪失からの秒数、喪失ゾーン、寄せた人数、結果を書く。プレス／ブロックのゾーン区分とは混ぜず、喪失直後の行動として別に数える。『直後』の秒数上限は集計ごとに固定する（トランジション検証窓15秒より短く取るのが普通だが辞書では未固定）。奪い返せたかどうかは結果として別集計。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_approach",
+        "def_approach_timing",
+        "double_team_execution",
+        "press_and_screen",
+        "def_cut_out",
+        "def_tackling"
+      ],
+      "technique_relation": "技術の組み合わせ",
+      "relation_note": "技術マップに単独ノードはない。寄せのタイミング・2人で挟む・パスコースを切る等の組み合わせで説明できる。",
+      "rewritten": true,
+      "rewrite_note": "旧『喪失直後にその場で奪い返す守備』は奪い返せた結果で定義していたため、寄せ・挟み込み・コース封鎖という行動の定義に書き換え、奪回は結果として分離した。"
+    },
+    {
+      "term": "ハイプレス",
+      "reading": "はいぷれす",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "プレスのうち、相手陣側の高い位置で、寄せ・アプローチとカバーシャドウによるコース封鎖を実際に開始する守備である。",
+      "notes": "境界の高さは測定条件付き。(1)第一プレスラインの高さ、(2)最終ラインの高さと重心、(3)寄せた人数・プレス距離・開始条件を分離して書く。高い位置で構えるだけの状態と、実際に寄せて奪いにいく状態を分ける。第一プレスが高く最終ラインが低い形をどちらか一方の語で判定しない。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_approach",
+        "def_curved_run",
+        "def_cover_shadow",
+        "press_and_screen",
+        "def_feint_press"
+      ],
+      "technique_relation": "技術の組み合わせ",
+      "relation_note": "プレスと同じ技術の組み合わせで、違いは開始位置の高さだけである。高さの境界は技術では決まらない。",
+      "rewritten": true,
+      "rewrite_note": "プレスの書き換えに合わせ、『寄せて自由を奪う』を寄せとコース封鎖の実行に置き換え、構えるだけの状態との区別を定義側にも入れた。"
+    },
+    {
+      "term": "ローブロック",
+      "reading": "ろーぶろっく",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "守備ブロックを自陣サード寄りの低い位置に置いた非保持の形である。",
+      "notes": "境界の高さは測定条件付き。最終ラインの高さ（自陣ゴールからの距離）、チーム重心のゾーン、第一プレスラインを分けて数値で書く。ボール位置で決まる『ブロック』（自陣サードの守備）とは軸を分ける。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_stance",
+        "def_jockeying",
+        "def_screening",
+        "def_clearance"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "構える位置の高さという配置の選択であり、個人技術では説明できない。その形の中で使う技術を関連としてリンクした。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ミドルブロック",
+      "reading": "みどるぶろっく",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "守備ブロックをミドルサード付近の中間の位置に置いた非保持の形である。",
+      "notes": "ローブロックより前、ハイプレスの開始位置より後ろ。最終ラインの高さ、重心ゾーン、第一プレスラインを数値で書く。旧記述の『相手の前進をミドルサードで止める』は目的・結果なので定義から外し、記録では相手がどこまで前進したかを別に数える。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_stance",
+        "def_screening",
+        "def_approach_timing",
+        "def_interception"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "配置の高さの選択であり技術では説明できない。",
+      "rewritten": true,
+      "rewrite_note": "目的・結果（前進を止める）を定義から除いた。技術名の織り込みではない。"
+    },
+    {
+      "term": "スライド",
+      "reading": "すらいど",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "一意定義",
+      "definition": "ボールの横方向の移動に合わせて、守備ブロックの各選手が守備の構え・間合いと選手間距離を保ったまま横移動し、ブロック全体がボール側へ移る動きである。",
+      "notes": "2026-12-09ユーザー指示：スライドするかどうかと行き先はボールの位置で決まり、ボールが動く前に始めない。ボールが止まれば止めて構えを保つ。ボール移動前に始まった横移動は先読みとして別記録。記録はパス放出との相対時間、ブロック重心の横移動量、ライン間隔が保たれたか。最寄りの選手だけが寄せる動きとは分ける。遠い側の選手も内側へ絞ってコンパクトネスを崩さない。アニメーションの描き方は files/assets/animation-format.md が正本。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_stance",
+        "def_jockeying",
+        "handing_over_marker",
+        "def_communication",
+        "def_ball_and_man"
+      ],
+      "technique_relation": "技術の組み合わせ",
+      "relation_note": "技術マップにスライドのノードはない（ブロックの構造は戦術側）。各選手の構え・横移動（ジョッキーイング）・マークの受け渡し・声かけの同期として説明できるが、開始条件（ボールの移動）は戦術側の規則である。",
+      "rewritten": true,
+      "rewrite_note": "旧『ブロック全体が横方向へ移動すること』に、各選手が構えと間合いを保って横移動するという実行技術を織り込んだ。ボールが動く前に始めないというユーザー指示は注記に維持。"
+    },
+    {
+      "term": "先読み",
+      "reading": "さきよみ",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボールが移動する前に始まった守備選手の横移動を指す、スライドの記録上の区分である。",
+      "notes": "辞書ではスライドと混ぜて数えないための記録区分としてのみ使う。一般語の予測全般や、技術マップの def_anticipation『先読み・前に出る』（パスを予測して受け手より先にボールの前へ出るインターセプト技術）とは別の意味であり、統合時に同名別概念として区別すること。判定はパス放出時刻と移動開始時刻の相対時間で決める。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "anticipation_cognition"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "記録上の時刻区分であり技術そのものではない。予測という認知技術が背景にあるが、辞書の先読みは移動開始時刻だけで判定する。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "チャレンジアンドカバー",
+      "reading": "ちゃれんじあんどかばー",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "一意定義",
+      "definition": "ボール保持者に最も近い選手が寄せ・アプローチと守備の構えで保持者へ働きかけ、次に近い選手が味方のカバーとして保持者へ寄せ切らずにその背後や中央への進路を塞げる位置を取る、守備の2人の分担である。",
+      "notes": "2人が同時に保持者へマークにいくこと（2人で挟む）とは分ける。ボールと相手の位置で役割が決まり、ボールが移れば入れ替わる。記録は選手名、保持者までの距離、角度、カバーの優先対象（内側レーンか背後か）。アニメーションではチャレンジとカバーを区別して描く。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_approach",
+        "def_stance",
+        "cover_teammate",
+        "def_distance",
+        "def_directing"
+      ],
+      "technique_relation": "技術の組み合わせ",
+      "relation_note": "技術マップの『味方のカバー』がカバー側そのもの、寄せ・アプローチと構えがチャレンジ側に当たり、2技術の分担としてそのまま説明できる。単独の複合ノードはない。",
+      "rewritten": true,
+      "rewrite_note": "旧定義の『自由を奪い』『守る』を、寄せ・アプローチ／守備の構え／味方のカバーという実在ノード名に置き換えた。"
+    },
+    {
+      "term": "レストディフェンス",
+      "reading": "れすとでぃふぇんす",
+      "aliases": [
+        "休息守備"
+      ],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "保持中に、ボールより後方（自陣ゴール側）に残しておく守備の人数と配置である。",
+      "notes": "数える範囲は測定条件付き。ボール位置、後方人数と配置、横幅、相手の前線残留人数、最寄りまでの距離をセットで書く。ボール後方の人数が前方に残る相手の人数を下回る状態と分けて書く。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "support_behind_ball",
+        "off_ball_positioning",
+        "def_recovery_line"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "人数と配置という状態であり技術ではない。後方のサポートは同じ選手が保持面で果たす技術で、レストディフェンスはその選手たちの配置を守備側から見た語。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "コンパクトネス",
+      "reading": "こんぱくとねす",
+      "aliases": [],
+      "category": "測定",
+      "grade": "測定条件付き作業定義",
+      "definition": "守備ブロックまたはチーム全体の、縦横の距離の詰まり具合を表す測定の軸である。",
+      "notes": "縦幅（最前線と最終ラインの縦距離）、横幅、ライン間隔、選手間距離を別々に数値で書き、対象範囲とブロック位置を添える。小さいほどコンパクトだが、良し悪しは被シュート等と結びつけて初めて言える。1つの数値に潰さない。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_stance",
+        "handing_over_marker"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "距離の測定値であり技術では説明できない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "数的優位",
+      "reading": "すうてきゆうい",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "一意定義",
+      "definition": "事前に固定したエリアで、味方の人数が相手の人数を上回る状態である。",
+      "notes": "エリアは事前に固定し受領時点で数える（例：ファイナルサード右ワイドで2対1）。関与できない遠方の選手やGKの扱いを明記する。同数でも位置取りで上回る配置的優位とは分ける。優位3種が重なる場合は主因を1つ選んで二重計上しない。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "support_angle",
+        "lateral_support",
+        "rotation_execution"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "人数の比較であり技術ではない。人数を集める過程はオーバーロード、集まるための個人技術はサポート類。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "配置的優位",
+      "reading": "はいちてきゆうい",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "人数が同数でも、ライン間に立つ・高さをずらして立つ・サポートの角度作りといったボールなしの位置取りにより、相手の間や背後など、受け手が前を向いて受けられる位置とパスラインを得ている状態である。",
+      "notes": "測定条件付き。どの相手のどの位置の間か（相手2DMの間、SBとCBの間、背後など）をゾーン名で添え、ライン間隔と最寄り相手までの距離を書く。同数でもライン間で受けられる場合はオーバーロードではなく配置的優位と書く。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "off_ball_positioning",
+        "between_lines",
+        "staggering_position",
+        "support_angle",
+        "open_passing_lane",
+        "half_turn_position"
+      ],
+      "technique_relation": "技術で実行される",
+      "relation_note": "状態そのものは位置関係だが、その中身はボールなしの位置取り技術の結果として具体的に説明できる。",
+      "rewritten": true,
+      "rewrite_note": "旧『有利な受け方・角度・スペース』という評価寄りの表現を、ライン間に立つ／高さをずらして立つ／サポートの角度作りという実在の位置取り技術と、観察可能な条件（前を向いて受けられる位置とパスライン）に書き換えた。"
+    },
+    {
+      "term": "質的優位",
+      "reading": "しつてきゆうい",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "個人の能力差で相手を上回るマッチアップの状態である。",
+      "notes": "測定条件付き。能力値、身体の向き、利き足、背後の空間、疲労を条件として書き、1対1等の試行回数を分母にする（成功した場面だけを数えない）。数的優位・配置的優位と分ける。加速力・ペース・空中戦の差と、ドリブル突破のような技術の差のどちらかを明示する。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "physical_capacity_boundary",
+        "maximal_speed_capacity",
+        "control.dribbling",
+        "aerial_restarts.aerial_duel"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "中心は技術マップが『身体能力そのもの（境界）』として技術と区別した能力の大きさであり、技術では説明できない。ドリブル突破の巧拙のような技術差が含まれる場合だけ部分的に技術で説明できる。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "マンツーマン",
+      "reading": "まんつーまん",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "一意定義",
+      "definition": "決めた相手選手に対して、密着マークや距離を取るマーク、ボールと相手を同時に見る身体の向きを用いて、その相手がゾーンを移ってもついていく守備方式である。",
+      "notes": "誰が誰に、どのゾーンまでつき、どこで受け渡すかを名前で書く。混合型は混合型と書く。fm27の相手指示『厳しくマーク』は対象選手へのマンツーマン寄りの指示として扱う。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_marking",
+        "def_tight_marking",
+        "def_loose_marking",
+        "def_ball_and_man",
+        "def_goalside",
+        "def_tracking_runner"
+      ],
+      "technique_relation": "技術で実行される",
+      "relation_note": "方式の選択は戦術側だが、実行はマークの個人技術そのものである（技術マップも『ゾーンか人かという方式の選択は戦術側』と明記）。",
+      "rewritten": true,
+      "rewrite_note": "旧『決めた相手選手についていく守備』に、密着マーク／距離を取るマーク／ボールと相手を同時に見るという実行技術を織り込んだ。"
+    },
+    {
+      "term": "ゾーンマーク",
+      "reading": "ぞーんまーく",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "一意定義",
+      "definition": "決めたスペースを守り、パスコースに立つ位置取りと守備の構えでそのゾーンへ入った相手に対応し、相手がゾーンを離れたらマークの受け渡しで次の選手へ渡す守備方式である。",
+      "notes": "守るゾーンを5レーン×3サードのゾーン名で書き、受け渡し条件、ボール近方・遠方での距離を添える。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "def_marking",
+        "def_screening",
+        "def_stance",
+        "handing_over_marker",
+        "def_handing_over",
+        "switching_markers"
+      ],
+      "technique_relation": "技術で実行される",
+      "relation_note": "マンツーマンと同じく方式は戦術側、実行はパスコースに立つ・受け渡し等の個人／連携技術である。",
+      "rewritten": true,
+      "rewrite_note": "旧定義にパスコースに立つ・マークの受け渡しという実在ノードを織り込み、マンツーマンとの違いが技術の違いとして読めるようにした。"
+    },
+    {
+      "term": "アイソレーション",
+      "reading": "あいそれーしょん",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "選手が相手1人との1対1で、カバー（2人目）が即時に来られない状況である。",
+      "notes": "測定条件付き作業定義。暫定基準：受領時点で最寄りの相手が1人、カバーまでの距離目安10m以上または到達見込み約2秒以上（8m・10m・12mで判定が変わる場面は感度を確かめる）。成立は(1)能力差の有無を別項目で記録、(2)攻められる空間、(3)カバー到達までの時間、(4)突破できない場合の次の選択肢を合わせて見る。静止して受けカバーに進路を塞がれサポートも遠い場合は孤立した不利として分ける。記録上は『アイソレーション状況』とし、直前のオーバーロードやサイドチェンジの有無を別項目で記録する。受けなくてもピン留めとして働く場面があるため受領場面だけに限定しない。チーム内では原則攻撃の意味。意図・能力差は定義に入れない。出典は一般解説（The Football Analyst、The Pressing Zone、UEFA）で数値は文献上の固定値ではない。",
+      "detail_ref": "アイソレーションとオーバーロード",
+      "technique_node_ids": [
+        "control.dribbling.situations.isolated_wing",
+        "control.dribbling",
+        "width_positioning",
+        "pinning_defender"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "1対1とカバー距離で決まる状況であり技術ではない。技術マップの『サイドの孤立1対1』はその状況で使うドリブル突破の型で、状況そのものとは別。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "オーバーロード",
+      "reading": "おーばーろーど",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "あるエリアで局所的な数的優位が生じている状態、またはその状態を作る過程である。",
+      "notes": "測定条件付き作業定義。範囲を先に固定し（例：ボールのあるレーンと隣接レーン、同一サード内）、味方−相手が+1以上で次のパスまで（または2タッチ以上）維持された場合に成立。瞬間的な+1は別に数える。成立は(1)局所的数的優位、(2)フリーな味方か使えるパスライン、(3)寄せた相手の背後や反対側に使える空間か味方が残ること。タッチライン際で次のパス先がない3対2は密集した不利として分ける。集めた分だけ反対側・背後・レストディフェンスが薄くなる代償も合わせて書く。保持側か非保持側かを明記。意図は定義に入れない。因果の流れ（集める→寄せる→サイドチェンジ→1対1）はゲームモデル第2章。",
+      "detail_ref": "アイソレーションとオーバーロード",
+      "technique_node_ids": [
+        "support_angle",
+        "lateral_support",
+        "triangle_combination",
+        "rotation_execution",
+        "counter_movement",
+        "control.carrying.draw_defender"
+      ],
+      "technique_relation": "技術の組み合わせ",
+      "relation_note": "人数差という状態の側は技術で説明できないが、作る過程はサポート・トライアングル・ローテーション・守備者を引きつける運びの組み合わせである。定義は状態と過程の両方を含むため、技術名で狭めず書き換えなかった。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "セカンドボール",
+      "reading": "せかんどぼーる",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "一意定義",
+      "definition": "競り合いやクリアでこぼれた、どちらの安定保持でもないボールである。",
+      "notes": "判定時点と、こぼれてからの秒数を書く。競り合いの種類（空中戦、クリア、ブロック、GKの弾き）と落下ゾーンを添えると母数がそろう。回収できたかどうかは結果として別集計。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "second_ball_movement",
+        "aerial_restarts.aerial_duel.second_ball",
+        "def_block_second_ball",
+        "rebound_positioning",
+        "finishing.situation.open_play.second_ball"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "技術マップにセカンドボール自体のノードはなく、『セカンドボールへの動き』『への備え』『ブロック後の反応』など、それを対象とする技術だけがある。同一概念ではない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ピン留め",
+      "reading": "ぴんどめ",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボールなしの選手が、担当する守備者が前へ出たり横へ寄ったりすれば自分がフリーで受けられる位置に立ち続ける位置取りである。",
+      "notes": "測定条件付き。辞書の主な用例はワイドで幅を保ち相手SBをワイドに残させる形だが、深さを取って最終ラインを押し下げる形も同じ概念である。記録では『相手SBが絞らなかった』という観察と、固定したという推定を分ける。受領した場面だけに限定して数えない。集計用語にする前に、立つ位置と守備者までの距離の条件を固定する。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "pinning_defender",
+        "width_positioning",
+        "hold_width_until_pass",
+        "depth_positioning"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの pinning_defender『守備者をピン留めする』と同一概念。ただしノードは深さを取るの下位で縦方向の固定が中心、辞書の用例は幅による横方向の固定が中心であり、統合時は両方向を含む1項目にすること。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語だったものを、技術マップの定義を用いて整備し、幅の固定と深さの固定の両方を含む形にした。測定条件は未固定のため格付けは測定条件付きのまま。"
+    },
+    {
+      "term": "オーバーラップ",
+      "reading": "おーばーらっぷ",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボール保持者の後方から走り出し、保持者の外側を回って保持者を追い越す、ボールなしの選手の動きである。",
+      "notes": "走った場面と受けた場面を分け、パスを受けずに守備者を外へ連れ出す囮のオーバーラップの扱いを明記する。集計用語にする前に、追い越しの判定（保持者より前方へ出たか）と開始ゾーンの条件を固定する。内側を回るものはインナーラップ。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "overlap",
+        "overlap_as_decoy",
+        "overlap_timing",
+        "passing.combination.overlap"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの overlap と同一概念。二重項目にしないこと。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語を技術マップの定義で整備した。ノード定義の『クロスの受け手になる』という用途は定義から外し、走路だけで判定できる形にした。"
+    },
+    {
+      "term": "インナーラップ",
+      "reading": "いんなーらっぷ",
+      "aliases": [
+        "アンダーラップ"
+      ],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボール保持者の後方または横から走り出し、保持者の内側を回ってハーフスペースへ入り、保持者を追い越すボールなしの選手の動きである。",
+      "notes": "技術マップではアンダーラップと呼ぶ。走った場面と受けた場面を分ける。到達ゾーン（ハーフスペースか、エリア内か）を添える。集計条件は未固定。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "underlap",
+        "underlap_half_space",
+        "passing.combination.underlap"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの underlap『アンダーラップ』と同一概念で、名前だけが違う。統合時は推奨語を1つに決め、他方を別名にすること（辞書はインナーラップ、技術マップはアンダーラップ）。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語をアンダーラップの定義で整備した。"
+    },
+    {
+      "term": "カットイン",
+      "reading": "かっといん",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "サイドのレーンでボールを持った選手が、運ぶドリブルの進路を中央方向へ変えて内側のレーンへ入る動きである。",
+      "notes": "開始・到達ゾーン、利き足と内側へ入った後の選択（シュート、スルーパス、横パス、喪失）を分けて書く。単に内側へ寄った保持と、守備者をかわして入った場面の区別など、集計条件は未固定。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "control.carrying.direction.inside",
+        "control.dribbling",
+        "overlap_as_decoy"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの control.carrying.direction.inside『中へ切り込むキャリー』（別名カットイン）と同一概念。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語を技術マップの定義で整備した。『シュートやスルーパスの角度を作る』という用途は定義から外した。"
+    },
+    {
+      "term": "裏抜け",
+      "reading": "うらぬけ",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボールなしの選手が、相手最終ラインの背後のスペースへ走り込む動きである。",
+      "notes": "開始・到達ゾーン、ボールが出たか出なかったか、オフサイドかどうかを分けて書く。パスが出なかった走りも母数に入れるかどうかを集計ごとに決める。中盤ラインの背後へ出る動き（技術マップ break_midfield_line_run）を含むかは未固定で、含める場合はその旨を明示する。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "run_in_behind",
+        "desmarque_ruptura",
+        "on_shoulder_positioning",
+        "movement_timing"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの run_in_behind『裏へ抜ける動き』と同一概念。ノードは最終ラインの背後に限定されており、辞書の一般語より狭い可能性がある。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語を技術マップの定義で整備した。"
+    },
+    {
+      "term": "スルーパス",
+      "reading": "するーぱす",
+      "aliases": [
+        "スルーボール"
+      ],
+      "category": "供給",
+      "grade": "測定条件付き作業定義",
+      "definition": "守備者の間または背後を通して、走る味方の進路の先へ送るパスである。",
+      "notes": "起点・終点ゾーン、跨いだライン、弾道（グラウンダー／浮き球）、受け手が走っていたか静止していたかを書く。意図したパスか偶然抜けたかは観察できないため、軌道と受け手の動きで判定する条件を集計ごとに固定する。ラインを割るパス全般（passing.progression.line_breaking）との境界は未固定。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "passing.final.through",
+        "passing.final.through.ground",
+        "passing.final.through.lofted",
+        "passing.final.through.early"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの passing.final.through と同一概念。ただしノードは『好機を作る最終パス』の下位で前線寄りであり、ミドルサードでラインの背後へ通すパスを含むかは統合時に決めること。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語を技術マップの定義で整備した。『ゴールへ向かわせる』という結果寄りの表現を進路の先へ送る形に直した。"
+    },
+    {
+      "term": "サイドチェンジ",
+      "reading": "さいどちぇんじ",
+      "aliases": [
+        "スイッチ"
+      ],
+      "category": "供給",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボールを、あるサイドのレーンから反対側のレーンへ移すパスまたは一連のパスである。",
+      "notes": "距離区分（ショート15m未満／ミドル15〜30m／ロング30m超）を添える。距離だけでは速さを表せないため、反対側へ届くまでのタッチ数と時間、相手ブロックが戻る前に受けられたかも記録する。1本のロングパスか、中央を経由する複数本かで分ける条件は未固定。",
+      "detail_ref": "アイソレーションとオーバーロード",
+      "technique_node_ids": [
+        "passing.distance.long.switch",
+        "passing.distance.long.switch.diagonal",
+        "passing.direction.lateral",
+        "speed_of_combination"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの passing.distance.long.switch と同一概念だが、ノードはロングパスの下位で1本の大きなパスに限定されている。辞書は距離区分とタッチ数を添える運用で、複数本の展開も含みうる。統合時は範囲をどちらに合わせるか決めること。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語を技術マップの定義を土台に整備しつつ、辞書の運用（距離区分・タッチ数・時間）に合わせて1本のロングパスに限定しなかった。"
+    },
+    {
+      "term": "ダイアゴナルラン",
+      "reading": "だいあごなるらん",
+      "aliases": [],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "ボールなしの選手が、中央から外へ、または外から中央へ斜めに走って守備者の受け渡しの隙間へ入る動きである。",
+      "notes": "開始・到達ゾーンと斜めの向き（内から外／外から内）、ボールが出たかを分けて書く。集計条件は未固定。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "diagonal_run",
+        "run_in_behind",
+        "crossing_runs_pair"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの diagonal_run『斜めの抜け出し』と同一概念。ただしノードは裏へ抜ける動きの下位で背後への抜け出しに限定されており、足元で受ける斜めの動きは含まない。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語を技術マップの定義で整備した。"
+    },
+    {
+      "term": "3人目の動き",
+      "reading": "さんにんめのうごき",
+      "aliases": [
+        "サードマン"
+      ],
+      "category": "戦術状況・行動",
+      "grade": "測定条件付き作業定義",
+      "definition": "最初のパスに関与しない3人目の選手が、2人目の選手を経由したボールを受けられる位置へ走り、直接パスでは届かない場所で前を向いて受ける連携である。",
+      "notes": "起点・経由・終点のゾーン、2人目がワンタッチだったか、跨いだラインを書く。意図した連携か偶然そうなったかは観察できないため、パスの本数と時間間隔で判定する条件を集計ごとに固定する。",
+      "detail_ref": "第2節",
+      "technique_node_ids": [
+        "third_man",
+        "third_man_run",
+        "third_man_pass",
+        "passing.combination.third_man",
+        "three_player_combination"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの third_man『サードマン』と同一概念。マップ内にも passing.combination.third_man『サードマンの連携』という重複ノードがあるため、統合時は3つを1項目にまとめること。",
+      "rewritten": true,
+      "rewrite_note": "定義未整備の一般語を技術マップのサードマンの定義で整備した。ノードの『ワンタッチを受けて』は条件として注記へ回し、定義では経由の形だけにした。"
+    },
+    {
+      "term": "クロス",
+      "reading": "くろす",
+      "aliases": [
+        "センタリング"
+      ],
+      "category": "供給",
+      "grade": "一意定義",
+      "definition": "サイドのレーンからペナルティエリア内またはその周辺の味方へ送る、横方向の成分を持つ供給のパスである。",
+      "notes": "新しい名前を作らず一般用語と測定条件の組み合わせで表す。判定は結果でなく上げる瞬間の状況で決める。コーナーキックとセットプレーは別集計。添える条件：局面（攻撃トランジション15秒以内／保持15秒以上）、弾道、距離区分、供給位置（ゾーン名＋ゴールラインからの深さと中央からの幅）、エリア内の味方・相手人数（蹴った時点と到達時点の両方）。上げた場面だけでなくファイナルサードワイド到達を母数にし、上げなかった場面も数える。クロスの効率の結論は定義ではなくゲームモデル第2章。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.final.cross",
+        "def_cross_block",
+        "gk_crosses",
+        "finishing.situation.open_play.cross"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの passing.final.cross と同一概念。ノード定義の『シュートを狙う』は意図なので辞書定義には入れていない。",
+      "rewritten": true,
+      "rewrite_note": "辞書本文にクロス自体の定義がなかったため（表し方だけ）、技術マップの定義から意図を外して項目化した。"
+    },
+    {
+      "term": "カットバック",
+      "reading": "かっとばっく",
+      "aliases": [
+        "マイナスの折り返し",
+        "折り返し"
+      ],
+      "category": "供給",
+      "grade": "一意定義",
+      "definition": "ゴールライン際まで入った選手が、ゴールと逆方向（後方）へ折り返すラストパスである。",
+      "notes": "供給位置、到達ゾーン、蹴った時点と到達時点のエリア内人数、弾道を書く。供給位置と方向で決まるため一意に定義できる（第0節）。ゴールライン際とみなす深さは集計ごとに数値で添える。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.final.cutback",
+        "passing.final.cutback.byline",
+        "passing.final.cutback.ground",
+        "cutback_positioning",
+        "penalty_spot_arrival"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの passing.final.cutback と同一概念。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "アーリークロス",
+      "reading": "あーりーくろす",
+      "aliases": [],
+      "category": "供給",
+      "grade": "測定条件付き作業定義",
+      "definition": "クロスのうち、ゴールライン際まで進む前に、深い位置へ入る手前から入れるものである。",
+      "notes": "『早い段階』の境界は未固定のため、供給ゾーンとゴールラインからの深さ（m）を必ず数値で添え、集計では深さの閾値を先に固定する。弾道とエリア内人数も添える。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.final.cross.early"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの passing.final.cross.early と同一概念。ノード定義の『守備が戻る前に競らせる』は意図・効果なので定義から外した。深さの境界は技術では決まらない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "グラウンダークロス",
+      "reading": "ぐらうんだーくろす",
+      "aliases": [],
+      "category": "供給",
+      "grade": "一意定義",
+      "definition": "クロスのうち、地面を転がるローボールで入れるものである。",
+      "notes": "弾道は2Dでは推定である旨、到達ゾーン、受け手と最寄り相手の距離を書く。ローボール（最高点0.6m未満）全般ではなく、地面を転がるものに限る。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.final.cross.low",
+        "passing.mechanics.trajectory.ground",
+        "gk_low_cross"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの passing.final.cross.low『低いクロス（グラウンダー）』と同一概念だが、ノード定義はローボール全般で辞書より広い。統合時は辞書の『地面を転がる』に合わせるか、低いクロスとグラウンダークロスを分けるか決めること。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "グラウンダー",
+      "reading": "ぐらうんだー",
+      "aliases": [],
+      "category": "供給",
+      "grade": "一意定義",
+      "definition": "ローボールのうち、地面を転がって進むボールである。",
+      "notes": "パスにもクロスにも使う。fm27の2Dでは弾道が推定になる場合はその旨を書く。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.mechanics.trajectory.ground",
+        "control.receiving.by_ball.ground"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "ボールの状態の区分。技術マップの『グラウンダーパス』はそれを蹴る技術で、パス以外にも使う辞書の語より狭い。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ローボール",
+      "reading": "ろーぼーる",
+      "aliases": [],
+      "category": "測定",
+      "grade": "一意定義",
+      "definition": "ボールの弾道の3区分のうち、最高点が0.6m未満のものである。",
+      "notes": "2026-12-08ユーザー追加指示。クロスにも通常のパスにも同じ区分を使う。閾値0.6m・1.8mは一般定義ではなくチーム内の暫定測定規約で、閾値で判定が変わる場合は感度を確かめる。旧表記『低球』は新規レポートで使わず読み替える。弾道と距離は別の軸で組み合わせて書く（例：ミドルパスのミドルボール）。fm27画面の項目値（例：クロスの種類＝低いクロス）は画面表記のまま書き必要なら括弧で添える。地面を転がるものはグラウンダー。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.mechanics.trajectory",
+        "passing.mechanics.trajectory.ground",
+        "passing.mechanics.trajectory.driven"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "技術マップに弾道3区分の個別ノードはなく、passing.mechanics.trajectory『弾道と高さ』がチーム言語の閾値を引用している。高さの選択という技術の結果を測る区分であり、閾値自体は技術では説明できない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ミドルボール",
+      "reading": "みどるぼーる",
+      "aliases": [],
+      "category": "測定",
+      "grade": "一意定義",
+      "definition": "ボールの弾道の3区分のうち、最高点が0.6m以上1.8m以下のものである。",
+      "notes": "2026-12-08ユーザー追加指示。クロスにも通常のパスにも同じ区分を使う。閾値0.6m・1.8mは一般定義ではなくチーム内の暫定測定規約で、閾値で判定が変わる場合は感度を確かめる。旧表記『中低球』は新規レポートで使わず読み替える。弾道と距離は別の軸で組み合わせて書く（例：ミドルパスのミドルボール）。fm27画面の項目値（例：クロスの種類＝低いクロス）は画面表記のまま書き必要なら括弧で添える。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.mechanics.trajectory",
+        "passing.mechanics.trajectory.chip",
+        "passing.mechanics.trajectory.bouncing"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "技術マップに弾道3区分の個別ノードはなく、passing.mechanics.trajectory『弾道と高さ』がチーム言語の閾値を引用している。高さの選択という技術の結果を測る区分であり、閾値自体は技術では説明できない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ハイボール",
+      "reading": "はいぼーる",
+      "aliases": [],
+      "category": "測定",
+      "grade": "一意定義",
+      "definition": "ボールの弾道の3区分のうち、最高点が1.8m超のものである。",
+      "notes": "2026-12-08ユーザー追加指示。クロスにも通常のパスにも同じ区分を使う。閾値0.6m・1.8mは一般定義ではなくチーム内の暫定測定規約で、閾値で判定が変わる場合は感度を確かめる。旧表記『高球』は新規レポートで使わず読み替える。弾道と距離は別の軸で組み合わせて書く（例：ミドルパスのミドルボール）。fm27画面の項目値（例：クロスの種類＝低いクロス）は画面表記のまま書き必要なら括弧で添える。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.mechanics.trajectory",
+        "passing.mechanics.trajectory.lofted",
+        "passing.final.cross.floated"
+      ],
+      "technique_relation": "技術の対象・状況",
+      "relation_note": "技術マップに弾道3区分の個別ノードはなく、passing.mechanics.trajectory『弾道と高さ』がチーム言語の閾値を引用している。高さの選択という技術の結果を測る区分であり、閾値自体は技術では説明できない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ショートパス",
+      "reading": "しょーとぱす",
+      "aliases": [],
+      "category": "測定",
+      "grade": "一意定義",
+      "definition": "パスの距離の3区分のうち、出し手から受け手までの直線距離が15m未満のパスである。",
+      "notes": "2026-12-08ユーザー追加指示。クロスの供給距離にも同じ区分を使う。サイドチェンジやGK配球も距離区分を添える（例：ロングパスのサイドチェンジ）。閾値15m・30mはチーム内の暫定測定規約。弾道とは別の軸で組み合わせて書く。受け手に届かなかったパスの距離の取り方（到達点までか、狙った味方までか）は集計ごとに固定する。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.distance.short",
+        "passing.distance"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの距離分類ノードと同一概念で、閾値も辞書のものをそのまま引用している。二重項目にしないこと。ただしノード定義に含まれる用途（保持を支える等）は辞書定義には入れない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ミドルパス",
+      "reading": "みどるぱす",
+      "aliases": [],
+      "category": "測定",
+      "grade": "一意定義",
+      "definition": "パスの距離の3区分のうち、出し手から受け手までの直線距離が15m以上30m以下のパスである。",
+      "notes": "2026-12-08ユーザー追加指示。クロスの供給距離にも同じ区分を使う。サイドチェンジやGK配球も距離区分を添える（例：ロングパスのサイドチェンジ）。閾値15m・30mはチーム内の暫定測定規約。弾道とは別の軸で組み合わせて書く。受け手に届かなかったパスの距離の取り方（到達点までか、狙った味方までか）は集計ごとに固定する。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.distance.medium",
+        "passing.distance"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの距離分類ノードと同一概念で、閾値も辞書のものをそのまま引用している。二重項目にしないこと。ただしノード定義に含まれる用途（保持を支える等）は辞書定義には入れない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ロングパス",
+      "reading": "ろんぐぱす",
+      "aliases": [],
+      "category": "測定",
+      "grade": "一意定義",
+      "definition": "パスの距離の3区分のうち、出し手から受け手までの直線距離が30m超のパスである。",
+      "notes": "2026-12-08ユーザー追加指示。クロスの供給距離にも同じ区分を使う。サイドチェンジやGK配球も距離区分を添える（例：ロングパスのサイドチェンジ）。閾値15m・30mはチーム内の暫定測定規約。弾道とは別の軸で組み合わせて書く。受け手に届かなかったパスの距離の取り方（到達点までか、狙った味方までか）は集計ごとに固定する。",
+      "detail_ref": "第3節",
+      "technique_node_ids": [
+        "passing.distance.long",
+        "passing.distance"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの距離分類ノードと同一概念で、閾値も辞書のものをそのまま引用している。二重項目にしないこと。ただしノード定義に含まれる用途（保持を支える等）は辞書定義には入れない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "xG",
+      "reading": "えっくすじー",
+      "aliases": [],
+      "category": "指標",
+      "grade": "測定規約",
+      "definition": "シュート1本ごとに、そのシュートの条件から推定した得点確率を表す指標である。",
+      "notes": "モデルの出所（fm27表示値か、fmlensの自前推定か）を必ず明示し、違うモデルの値を混ぜない。セットプレーと流れの中を分ける。効率は本数と合わせて書き、小さい標本の倍率は断定しない。ゾーン別の集計では母数（シュート総数、局面数など）を分けて示す。",
+      "detail_ref": "第4節",
+      "technique_node_ids": [
+        "finishing.situation",
+        "finishing.target"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "統計モデルの出力であり技術では説明できない。シュートの状況とコースの技術分類が入力条件の背景にあるだけである。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "被xG",
+      "reading": "ひえっくすじー",
+      "aliases": [],
+      "category": "指標",
+      "grade": "測定規約",
+      "definition": "相手のシュートについて計算したxGの合計または1本あたりの値である。",
+      "notes": "xGと同じモデルの出所を明示する。喪失危険・被進入危険の集計では、喪失後15秒以内の被xG、進入局面あたりの被xGのように母数と時間窓を添える。",
+      "detail_ref": "第4節",
+      "technique_node_ids": [
+        "def_shot_block",
+        "gk_shot_stopping"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "統計モデルの出力であり技術では説明できない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "シュート",
+      "reading": "しゅーと",
+      "aliases": [],
+      "category": "指標",
+      "grade": "一意定義",
+      "definition": "ゴールの方向へボールを蹴る、または頭などで送る、得点を狙う最後のプレーの1回である。",
+      "notes": "集計の単位として使う。打ったゾーン、エリア内か手前か、身体の部位、供給の種類、局面（保持／攻撃トランジション15秒以内／セットプレー）を分ける。ブロックされたものを含むかどうかは出所の基準を明示する。",
+      "detail_ref": "第4節",
+      "technique_node_ids": [
+        "finishing",
+        "finishing.technique",
+        "finishing.mechanics",
+        "aerial_restarts.heading"
+      ],
+      "technique_relation": "技術で実行される",
+      "relation_note": "出来事の1回を指す語で、実行はシュートの型・蹴り方・ヘディング等の技術である。技術マップの finishing『シュートとフィニッシュ』は技術の総称で、集計単位としてのシュートとは層が違う。統合時は同じ項目に束ねず、指標と技術を分けること。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "キーパス",
+      "reading": "きーぱす",
+      "aliases": [],
+      "category": "指標",
+      "grade": "測定規約",
+      "definition": "味方のシュートに直結した最後のパスである。",
+      "notes": "シュートが起きたことで後から決まる集計上の分類であり、パスの質そのものではない。シュートに至らなかった同種の供給が母数から消えるため、供給の評価では上げなかった到達や打てなかった場面も別に数える。出所（fm27表示か自前集計か）を明示する。",
+      "detail_ref": "第4節",
+      "technique_node_ids": [
+        "passing.final.key_pass",
+        "passing.final"
+      ],
+      "technique_relation": "同一概念",
+      "relation_note": "技術マップの passing.final.key_pass と同一概念。ただしノード自体が『集計上の分類』と明記しており、技術ではなく指標である。統合時は技術リスト側から指標へ寄せるのが妥当。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "パス成功率",
+      "reading": "ぱすせいこうりつ",
+      "aliases": [],
+      "category": "指標",
+      "grade": "測定規約",
+      "definition": "試行したパスのうち、味方に届いて保持が続いたパスの割合である。",
+      "notes": "出所の成功判定基準（fm27表示か自前集計か）、対象範囲（距離区分、ゾーン、局面）、本数を必ず添える。短い横パスが多いほど上がるため、距離区分と前進したかどうかを分けずに良し悪しを言わない。クロスとセットプレーを含むかも明示する。",
+      "detail_ref": "第4節",
+      "technique_node_ids": [
+        "passing.mechanics.weight",
+        "passing.mechanics.surface",
+        "control.receiving"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "集計値であり技術では説明できない。強さと届け先の調整や受け手のトラップが背景にあるが、率は選択したパスの難しさにも左右される。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "クロス後のxG",
+      "reading": "くろすごのえっくすじー",
+      "aliases": [],
+      "category": "指標",
+      "grade": "測定規約",
+      "definition": "クロスの後20フレーム以内に生じた自チームのxGの増分である。",
+      "notes": "帰属は近似と明記する。20フレームという窓はチーム内の暫定測定規約。クロス本数と、上げなかった到達を含む母数を合わせて書く。小さい標本の倍率は断定しない。",
+      "detail_ref": "第4節",
+      "technique_node_ids": [
+        "passing.final.cross",
+        "finishing.situation.open_play.cross"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "時間窓で帰属させた集計値であり技術では説明できない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "プレス距離",
+      "reading": "ぷれすきょり",
+      "aliases": [],
+      "category": "測定",
+      "grade": "測定条件付き作業定義",
+      "definition": "相手ボール保持者から、自チームの最寄り選手までの距離である。",
+      "notes": "測定条件付き。判定時点（受領時、放出時など）を固定する。単独で使わず、寄せる角度、塞いだパスコース、誘導方向、寄せた人数を伴わせる。近いことと、コースを消せていることは別である。",
+      "detail_ref": "第4節",
+      "technique_node_ids": [
+        "def_distance",
+        "def_approach",
+        "def_approach_angle",
+        "def_cover_shadow"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "距離の測定値であり技術ではない。技術マップの def_distance『間合い』はその距離を管理する技術で、測定値そのものとは別。",
+      "rewritten": false,
+      "rewrite_note": ""
+    },
+    {
+      "term": "ライン間隔",
+      "reading": "らいんかんかく",
+      "aliases": [],
+      "category": "測定",
+      "grade": "測定条件付き作業定義",
+      "definition": "DFラインとMFラインの縦方向の距離である。",
+      "notes": "測定条件付き。ラインの位置の取り方（各ラインの選手の重心か、最前／最後の選手か）と判定時点を固定する。コンパクトネスの構成要素の1つで、縦幅・横幅と別々に数値で書く。ライン間やバイタルエリアを言うときは必ず添える。",
+      "detail_ref": "第4節",
+      "technique_node_ids": [
+        "between_lines",
+        "def_stance"
+      ],
+      "technique_relation": "技術では説明できない",
+      "relation_note": "距離の測定値であり技術では説明できない。",
+      "rewritten": false,
+      "rewrite_note": ""
+    }
+  ]
+}

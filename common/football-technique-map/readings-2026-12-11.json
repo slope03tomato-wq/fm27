@@ -1,0 +1,4420 @@
+{
+  "rules_note": "読みはひらがなのみ（長音ーは保持、カタカナはひらがな化、記号・空白は除去、助詞のは・へ・を は表記かなのまま）。略語: GK=じーけー, CB=しーびー, CF=しーえふ, CK=しーけー, FK=えふけー, PK=ぴーけー, W=だぶりゅー, K=けー。数字: 1対1=いちたいいち, 2人=ふたり, 3人以上=さんにんいじょう, 180度=ひゃくはちじゅうど, 6ヤード=ろくやーど（今後の基準: 2対1=にたいいち, 3人目=さんにんめ, 90分=きゅうじゅっぷん）。機械読み(pykakasi)を全883件目視点検し、誤読は readings-2026-12-11.py の OVERRIDES で手直し（受け方=うけかた, 弾く=はじく, 甲=こう, 守備者=しゅびしゃ, 圧力下=あつりょくか, ライン間=らいんかん, 上角=じょうかく 等）。sort_key = 主キー|副キー|node id。主キーは濁点・半濁点を除き小書きを大書きに寄せ、長音ーは直前母音に展開した清音大書き列（Unicode順=五十音順）。副キーは各文字の種別1桁（0清音大,1清音小,2濁音大,3濁音小,4半濁音大,5半濁音小,6長音）で、同音では清音<濁音<半濁音・大書き<小書き・長音は母音表記の後。同音同名は node id で安定化。Pythonの文字列比較でそのまま並ぶ。行別件数は主キー1文字目の行で数える。詳細は readings-2026-12-11.py 冒頭。",
+  "readings": {
+    "football_technique": {
+      "name_ja": "サッカー技術",
+      "reading": "さっかーぎじゅつ",
+      "sort_key": "さつかあきしゆつ|01062210|football_technique"
+    },
+    "aerial_restarts": {
+      "name_ja": "ヘディング・空中・セットプレー・スローイン",
+      "reading": "へでぃんぐくうちゅうせっとぷれーすろーいん",
+      "sort_key": "へていんくくうちゆうせつとふれえすろおいん|021020001001040600600|aerial_restarts"
+    },
+    "body": {
+      "name_ja": "身体操作",
+      "reading": "しんたいそうさ",
+      "sort_key": "しんたいそうさ|0000000|body"
+    },
+    "cognition": {
+      "name_ja": "認知と判断",
+      "reading": "にんちとはんだん",
+      "sort_key": "にんちとはんたん|00000020|cognition"
+    },
+    "combination": {
+      "name_ja": "連携技術",
+      "reading": "れんけいぎじゅつ",
+      "sort_key": "れんけいきしゆつ|00002210|combination"
+    },
+    "control": {
+      "name_ja": "ボールコントロール",
+      "reading": "ぼーるこんとろーる",
+      "sort_key": "ほおるこんとろおる|260000060|control"
+    },
+    "defending": {
+      "name_ja": "守備の個人技術",
+      "reading": "しゅびのこじんぎじゅつ",
+      "sort_key": "しゆひのこしんきしゆつ|01200202210|defending"
+    },
+    "finishing": {
+      "name_ja": "シュートとフィニッシュ",
+      "reading": "しゅーととふぃにっしゅ",
+      "sort_key": "しゆうととふいにつしゆ|01600010101|finishing"
+    },
+    "goalkeeping": {
+      "name_ja": "GK技術",
+      "reading": "じーけーぎじゅつ",
+      "sort_key": "しいけえきしゆつ|26062210|goalkeeping"
+    },
+    "off_ball": {
+      "name_ja": "ボールなしの個人の動き",
+      "reading": "ぼーるなしのこじんのうごき",
+      "sort_key": "ほおるなしのこしんのうこき|2600000200020|off_ball"
+    },
+    "passing": {
+      "name_ja": "パスと配球",
+      "reading": "ぱすとはいきゅう",
+      "sort_key": "はすとはいきゆう|40000010|passing"
+    },
+    "aerial_restarts.aerial_control": {
+      "name_ja": "空中での処理",
+      "reading": "くうちゅうでのしょり",
+      "sort_key": "くうちゆうてのしより|0001020010|aerial_restarts.aerial_control"
+    },
+    "aerial_restarts.aerial_duel": {
+      "name_ja": "空中戦",
+      "reading": "くうちゅうせん",
+      "sort_key": "くうちゆうせん|0001000|aerial_restarts.aerial_duel"
+    },
+    "aerial_restarts.heading": {
+      "name_ja": "ヘディング",
+      "reading": "へでぃんぐ",
+      "sort_key": "へていんく|02102|aerial_restarts.heading"
+    },
+    "aerial_restarts.set_pieces": {
+      "name_ja": "セットプレー技術",
+      "reading": "せっとぷれーぎじゅつ",
+      "sort_key": "せつとふれえきしゆつ|0104062210|aerial_restarts.set_pieces"
+    },
+    "aerial_restarts.throw_in": {
+      "name_ja": "スローイン",
+      "reading": "すろーいん",
+      "sort_key": "すろおいん|00600|aerial_restarts.throw_in"
+    },
+    "anticipation_cognition": {
+      "name_ja": "予測",
+      "reading": "よそく",
+      "sort_key": "よそく|000|anticipation_cognition"
+    },
+    "attention_control": {
+      "name_ja": "注意と集中の操作",
+      "reading": "ちゅういとしゅうちゅうのそうさ",
+      "sort_key": "ちゆういとしゆうちゆうのそうさ|010000100100000|attention_control"
+    },
+    "balance_coordination": {
+      "name_ja": "バランスと協調",
+      "reading": "ばらんすときょうちょう",
+      "sort_key": "はらんすときようちよう|20000010010|balance_coordination"
+    },
+    "body_contact_use": {
+      "name_ja": "身体接触の使い方",
+      "reading": "しんたいせっしょくのつかいかた",
+      "sort_key": "しんたいせつしよくのつかいかた|000001010000000|body_contact_use"
+    },
+    "box_movement": {
+      "name_ja": "エリア内の動き",
+      "reading": "えりあないのうごき",
+      "sort_key": "えりあないのうこき|000000020|box_movement"
+    },
+    "combination_synchronisation": {
+      "name_ja": "連携の同期",
+      "reading": "れんけいのどうき",
+      "sort_key": "れんけいのとうき|00000200|combination_synchronisation"
+    },
+    "communication": {
+      "name_ja": "コミュニケーション",
+      "reading": "こみゅにけーしょん",
+      "sort_key": "こみゆにけえしよん|001006010|communication"
+    },
+    "control.aerial_mastery": {
+      "name_ja": "空中でのボール支配",
+      "reading": "くうちゅうでのぼーるしはい",
+      "sort_key": "くうちゆうてのほおるしはい|0001020260000|control.aerial_mastery"
+    },
+    "control.body_orientation": {
+      "name_ja": "体の向き・受け方",
+      "reading": "からだのむきうけかた",
+      "sort_key": "からたのむきうけかた|0020000000|control.body_orientation"
+    },
+    "control.carrying": {
+      "name_ja": "運ぶドリブル",
+      "reading": "はこぶどりぶる",
+      "sort_key": "はこふとりふる|0022020|control.carrying"
+    },
+    "control.decision": {
+      "name_ja": "コントロールの判断",
+      "reading": "こんとろーるのはんだん",
+      "sort_key": "こんとろおるのはんたん|00006000020|control.decision"
+    },
+    "control.dribbling": {
+      "name_ja": "ドリブル突破・1対1",
+      "reading": "どりぶるとっぱいちたいいち",
+      "sort_key": "とりふるとつはいちたいいち|2020014000000|control.dribbling"
+    },
+    "control.receiving": {
+      "name_ja": "ファーストタッチ・トラップ",
+      "reading": "ふぁーすとたっちとらっぷ",
+      "sort_key": "ふああすとたつちとらつふ|016000100014|control.receiving"
+    },
+    "control.shielding": {
+      "name_ja": "キープ・ボール保護",
+      "reading": "きーぷぼーるほご",
+      "sort_key": "きいふほおるほこ|06426002|control.shielding"
+    },
+    "control.surfaces": {
+      "name_ja": "部位・利き足別コントロール",
+      "reading": "ぶいききあしべつこんとろーる",
+      "sort_key": "ふいききあしへつこんとろおる|20000020000060|control.surfaces"
+    },
+    "control.touch_mechanics": {
+      "name_ja": "ボールタッチの力学",
+      "reading": "ぼーるたっちのりきがく",
+      "sort_key": "ほおるたつちのりきかく|26001000020|control.touch_mechanics"
+    },
+    "control.turning": {
+      "name_ja": "ターン",
+      "reading": "たーん",
+      "sort_key": "たあん|060|control.turning"
+    },
+    "decision_making": {
+      "name_ja": "意思決定",
+      "reading": "いしけってい",
+      "sort_key": "いしけつてい|000100|decision_making"
+    },
+    "def_approach": {
+      "name_ja": "寄せ・アプローチ",
+      "reading": "よせあぷろーち",
+      "sort_key": "よせあふろおち|0004060|def_approach"
+    },
+    "def_blocking": {
+      "name_ja": "ブロック",
+      "reading": "ぶろっく",
+      "sort_key": "ふろつく|2010|def_blocking"
+    },
+    "def_clearance": {
+      "name_ja": "クリア",
+      "reading": "くりあ",
+      "sort_key": "くりあ|000|def_clearance"
+    },
+    "def_communication": {
+      "name_ja": "守備の声かけ",
+      "reading": "しゅびのこえかけ",
+      "sort_key": "しゆひのこえかけ|01200000|def_communication"
+    },
+    "def_delay": {
+      "name_ja": "遅らせる・誘導する",
+      "reading": "おくらせるゆうどうする",
+      "sort_key": "おくらせるゆうとうする|00000002000|def_delay"
+    },
+    "def_duels": {
+      "name_ja": "競り合い・身体接触",
+      "reading": "せりあいしんたいせっしょく",
+      "sort_key": "せりあいしんたいせつしよく|0000000001010|def_duels"
+    },
+    "def_fouls": {
+      "name_ja": "ファウルの技術的側面",
+      "reading": "ふぁうるのぎじゅつてきそくめん",
+      "sort_key": "ふあうるのきしゆつてきそくめん|010002210000000|def_fouls"
+    },
+    "def_interception": {
+      "name_ja": "インターセプト",
+      "reading": "いんたーせぷと",
+      "sort_key": "いんたあせふと|0006040|def_interception"
+    },
+    "def_marking": {
+      "name_ja": "マークの個人技術",
+      "reading": "まーくのこじんぎじゅつ",
+      "sort_key": "まあくのこしんきしゆつ|06000202210|def_marking"
+    },
+    "def_recovery": {
+      "name_ja": "リカバリーラン・戻り",
+      "reading": "りかばりーらんもどり",
+      "sort_key": "りかはりいらんもとり|0020600020|def_recovery"
+    },
+    "def_stance": {
+      "name_ja": "守備の構え・間合い",
+      "reading": "しゅびのかまえまあい",
+      "sort_key": "しゆひのかまえまあい|0120000000|def_stance"
+    },
+    "def_tackling": {
+      "name_ja": "タックル",
+      "reading": "たっくる",
+      "sort_key": "たつくる|0100|def_tackling"
+    },
+    "defensive_combination_execution": {
+      "name_ja": "守備の連携の実行",
+      "reading": "しゅびのれんけいのじっこう",
+      "sort_key": "しゆひのれんけいのしつこう|0120000002100|defensive_combination_execution"
+    },
+    "desmarque": {
+      "name_ja": "マークを外す動き",
+      "reading": "まーくをはずすうごき",
+      "sort_key": "まあくをはすすうこき|0600020020|desmarque"
+    },
+    "finishing.mechanics": {
+      "name_ja": "シュートの蹴り方",
+      "reading": "しゅーとのけりかた",
+      "sort_key": "しゆうとのけりかた|016000000|finishing.mechanics"
+    },
+    "finishing.preparation": {
+      "name_ja": "打つ前の準備",
+      "reading": "うつまえのじゅんび",
+      "sort_key": "うつまえのしゆんひ|000002102|finishing.preparation"
+    },
+    "finishing.situation": {
+      "name_ja": "状況別のフィニッシュ",
+      "reading": "じょうきょうべつのふぃにっしゅ",
+      "sort_key": "しようきようへつのふいにつしゆ|210010200010101|finishing.situation"
+    },
+    "finishing.target": {
+      "name_ja": "狙うコース",
+      "reading": "ねらうこーす",
+      "sort_key": "ねらうこおす|000060|finishing.target"
+    },
+    "finishing.technique": {
+      "name_ja": "シュートの型",
+      "reading": "しゅーとのかた",
+      "sort_key": "しゆうとのかた|0160000|finishing.technique"
+    },
+    "gk_communication": {
+      "name_ja": "コーチングと声かけ",
+      "reading": "こーちんぐとこえかけ",
+      "sort_key": "こおちんくとこえかけ|0600200000|gk_communication"
+    },
+    "gk_concentration": {
+      "name_ja": "集中の維持",
+      "reading": "しゅうちゅうのいじ",
+      "sort_key": "しゆうちゆうのいし|010010002|gk_concentration"
+    },
+    "gk_crosses": {
+      "name_ja": "クロス対応",
+      "reading": "くろすたいおう",
+      "sort_key": "くろすたいおう|0000000|gk_crosses"
+    },
+    "gk_distribution": {
+      "name_ja": "配球",
+      "reading": "はいきゅう",
+      "sort_key": "はいきゆう|00010|gk_distribution"
+    },
+    "gk_diving": {
+      "name_ja": "ダイビング",
+      "reading": "だいびんぐ",
+      "sort_key": "たいひんく|20202|gk_diving"
+    },
+    "gk_handling": {
+      "name_ja": "キャッチング",
+      "reading": "きゃっちんぐ",
+      "sort_key": "きやつちんく|011002|gk_handling"
+    },
+    "gk_one_v_one": {
+      "name_ja": "1対1",
+      "reading": "いちたいいち",
+      "sort_key": "いちたいいち|000000|gk_one_v_one"
+    },
+    "gk_parrying": {
+      "name_ja": "パリイング・弾く",
+      "reading": "ぱりいんぐはじく",
+      "sort_key": "はりいんくはしく|40002020|gk_parrying"
+    },
+    "gk_set_pieces": {
+      "name_ja": "セットプレー対応",
+      "reading": "せっとぷれーたいおう",
+      "sort_key": "せつとふれえたいおう|0104060000|gk_set_pieces"
+    },
+    "gk_shot_stopping": {
+      "name_ja": "シュートストップ全般",
+      "reading": "しゅーとすとっぷぜんぱん",
+      "sort_key": "しゆうとすとつふせんはん|016000142040|gk_shot_stopping"
+    },
+    "gk_stance": {
+      "name_ja": "構えとポジショニング",
+      "reading": "かまえとぽじしょにんぐ",
+      "sort_key": "かまえとほししよにんく|00004201002|gk_stance"
+    },
+    "gk_sweeper": {
+      "name_ja": "スイーパーGK",
+      "reading": "すいーぱーじーけー",
+      "sort_key": "すいいはあしいけえ|006462606|gk_sweeper"
+    },
+    "jumping_landing": {
+      "name_ja": "ジャンプと着地",
+      "reading": "じゃんぷとちゃくち",
+      "sort_key": "しやんふとちやくち|210400100|jumping_landing"
+    },
+    "locomotion_technique": {
+      "name_ja": "移動の技術",
+      "reading": "いどうのぎじゅつ",
+      "sort_key": "いとうのきしゆつ|02002210|locomotion_technique"
+    },
+    "movement_timing": {
+      "name_ja": "動きのタイミング",
+      "reading": "うごきのたいみんぐ",
+      "sort_key": "うこきのたいみんく|020000002|movement_timing"
+    },
+    "off_ball_positioning": {
+      "name_ja": "ボールなしの位置取り",
+      "reading": "ぼーるなしのいちとり",
+      "sort_key": "ほおるなしのいちとり|2600000000|off_ball_positioning"
+    },
+    "passing.combination": {
+      "name_ja": "コンビネーションのパス",
+      "reading": "こんびねーしょんのぱす",
+      "sort_key": "こんひねえしよんのはす|00206010040|passing.combination"
+    },
+    "passing.direction": {
+      "name_ja": "方向による分類",
+      "reading": "ほうこうによるぶんるい",
+      "sort_key": "ほうこうによるふんるい|00000002000|passing.direction"
+    },
+    "passing.distance": {
+      "name_ja": "距離による分類",
+      "reading": "きょりによるぶんるい",
+      "sort_key": "きよりによるふんるい|0100002000|passing.distance"
+    },
+    "passing.distribution": {
+      "name_ja": "後方からの配球",
+      "reading": "こうほうからのはいきゅう",
+      "sort_key": "こうほうからのはいきゆう|000000000010|passing.distribution"
+    },
+    "passing.final": {
+      "name_ja": "好機を作る最終パス",
+      "reading": "こうきをつくるさいしゅうぱす",
+      "sort_key": "こうきをつくるさいしゆうはす|00000000001040|passing.final"
+    },
+    "passing.mechanics": {
+      "name_ja": "パスの蹴り方（キック動作）",
+      "reading": "ぱすのけりかたきっくどうさ",
+      "sort_key": "はすのけりかたきつくとうさ|4000000010200|passing.mechanics"
+    },
+    "passing.progression": {
+      "name_ja": "前進のためのパス",
+      "reading": "ぜんしんのためのぱす",
+      "sort_key": "せんしんのためのはす|2000000040|passing.progression"
+    },
+    "passing.special": {
+      "name_ja": "特殊なパス",
+      "reading": "とくしゅなぱす",
+      "sort_key": "とくしゆなはす|0001040|passing.special"
+    },
+    "passing.touch": {
+      "name_ja": "タッチ数とテンポ",
+      "reading": "たっちすうとてんぽ",
+      "sort_key": "たつちすうとてんほ|010000004|passing.touch"
+    },
+    "perception": {
+      "name_ja": "知覚",
+      "reading": "ちかく",
+      "sort_key": "ちかく|000|perception"
+    },
+    "physical_capacity_boundary": {
+      "name_ja": "身体能力そのもの（境界）",
+      "reading": "しんたいのうりょくそのものきょうかい",
+      "sort_key": "しんたいのうりよくそのものきようかい|000000010000001000|physical_capacity_boundary"
+    },
+    "running_economy": {
+      "name_ja": "走りの経済性",
+      "reading": "はしりのけいざいせい",
+      "sort_key": "はしりのけいさいせい|0000002000|running_economy"
+    },
+    "set_piece_combination_execution": {
+      "name_ja": "セットプレーの連携の実行",
+      "reading": "せっとぷれーのれんけいのじっこう",
+      "sort_key": "せつとふれえのれんけいのしつこう|0104060000002100|set_piece_combination_execution"
+    },
+    "situational_awareness": {
+      "name_ja": "状況認識",
+      "reading": "じょうきょうにんしき",
+      "sort_key": "しようきようにんしき|2100100000|situational_awareness"
+    },
+    "space_creation_off_ball": {
+      "name_ja": "スペースを作る動き",
+      "reading": "すぺーすをつくるうごき",
+      "sort_key": "すへえすをつくるうこき|04600000020|space_creation_off_ball"
+    },
+    "support_combination": {
+      "name_ja": "サポートを介した連携",
+      "reading": "さぽーとをかいしたれんけい",
+      "sort_key": "さほおとをかいしたれんけい|0460000000000|support_combination"
+    },
+    "three_player_combination": {
+      "name_ja": "3人以上の連携",
+      "reading": "さんにんいじょうのれんけい",
+      "sort_key": "さんにんいしようのれんけい|0000021000000|three_player_combination"
+    },
+    "transition_movement": {
+      "name_ja": "切り替えの個人の動き",
+      "reading": "きりかえのこじんのうごき",
+      "sort_key": "きりかえのこしんのうこき|000000200020|transition_movement"
+    },
+    "two_player_combination": {
+      "name_ja": "2人の連携",
+      "reading": "ふたりのれんけい",
+      "sort_key": "ふたりのれんけい|00000000|two_player_combination"
+    },
+    "vision_cognition": {
+      "name_ja": "視野と見える範囲",
+      "reading": "しやとみえるはんい",
+      "sort_key": "しやとみえるはんい|000000000|vision_cognition"
+    },
+    "absorbing_contact": {
+      "name_ja": "接触を受け流す",
+      "reading": "せっしょくをうけながす",
+      "sort_key": "せつしよくをうけなかす|01010000020|absorbing_contact"
+    },
+    "acceleration_technique": {
+      "name_ja": "加速の技術",
+      "reading": "かそくのぎじゅつ",
+      "sort_key": "かそくのきしゆつ|00002210|acceleration_technique"
+    },
+    "aerial_restarts.aerial_control.chest": {
+      "name_ja": "胸トラップ",
+      "reading": "むねとらっぷ",
+      "sort_key": "むねとらつふ|000014|aerial_restarts.aerial_control.chest"
+    },
+    "aerial_restarts.aerial_control.overhead_clearance": {
+      "name_ja": "オーバーヘッドクリア",
+      "reading": "おーばーへっどくりあ",
+      "sort_key": "おおはあへつとくりあ|0626012000|aerial_restarts.aerial_control.overhead_clearance"
+    },
+    "aerial_restarts.aerial_control.thigh": {
+      "name_ja": "ももでの処理",
+      "reading": "ももでのしょり",
+      "sort_key": "ももてのしより|0020010|aerial_restarts.aerial_control.thigh"
+    },
+    "aerial_restarts.aerial_control.volley_clearance": {
+      "name_ja": "ボレークリア",
+      "reading": "ぼれーくりあ",
+      "sort_key": "ほれえくりあ|206000|aerial_restarts.aerial_control.volley_clearance"
+    },
+    "aerial_restarts.aerial_duel.body_contact": {
+      "name_ja": "体での遮り",
+      "reading": "からだでのさえぎり",
+      "sort_key": "からたてのさえきり|002200020|aerial_restarts.aerial_duel.body_contact"
+    },
+    "aerial_restarts.aerial_duel.positioning": {
+      "name_ja": "落下点への位置取り",
+      "reading": "らっかてんへのいちとり",
+      "sort_key": "らつかてんへのいちとり|01000000000|aerial_restarts.aerial_duel.positioning"
+    },
+    "aerial_restarts.aerial_duel.second_ball": {
+      "name_ja": "セカンドボールへの備え",
+      "reading": "せかんどぼーるへのそなえ",
+      "sort_key": "せかんとほおるへのそなえ|000226000000|aerial_restarts.aerial_duel.second_ball"
+    },
+    "aerial_restarts.heading.attacking": {
+      "name_ja": "攻撃のヘディング",
+      "reading": "こうげきのへでぃんぐ",
+      "sort_key": "こうけきのへていんく|0020002102|aerial_restarts.heading.attacking"
+    },
+    "aerial_restarts.heading.defensive": {
+      "name_ja": "守備のヘディング",
+      "reading": "しゅびのへでぃんぐ",
+      "sort_key": "しゆひのへていんく|012002102|aerial_restarts.heading.defensive"
+    },
+    "aerial_restarts.heading.link": {
+      "name_ja": "つなぐヘディング",
+      "reading": "つなぐへでぃんぐ",
+      "sort_key": "つなくへていんく|00202102|aerial_restarts.heading.link"
+    },
+    "aerial_restarts.heading.mechanics": {
+      "name_ja": "ヘディングの基本動作",
+      "reading": "へでぃんぐのきほんどうさ",
+      "sort_key": "へていんくのきほんとうさ|021020000200|aerial_restarts.heading.mechanics"
+    },
+    "aerial_restarts.set_pieces.corner": {
+      "name_ja": "コーナーキック",
+      "reading": "こーなーきっく",
+      "sort_key": "こおなあきつく|0606010|aerial_restarts.set_pieces.corner"
+    },
+    "aerial_restarts.set_pieces.free_kick": {
+      "name_ja": "フリーキック",
+      "reading": "ふりーきっく",
+      "sort_key": "ふりいきつく|006010|aerial_restarts.set_pieces.free_kick"
+    },
+    "aerial_restarts.set_pieces.goal_kick": {
+      "name_ja": "ゴールキック",
+      "reading": "ごーるきっく",
+      "sort_key": "こおるきつく|260010|aerial_restarts.set_pieces.goal_kick"
+    },
+    "aerial_restarts.set_pieces.kick_off": {
+      "name_ja": "キックオフ",
+      "reading": "きっくおふ",
+      "sort_key": "きつくおふ|01000|aerial_restarts.set_pieces.kick_off"
+    },
+    "aerial_restarts.set_pieces.penalty": {
+      "name_ja": "ペナルティキック",
+      "reading": "ぺなるてぃきっく",
+      "sort_key": "へなるていきつく|40001010|aerial_restarts.set_pieces.penalty"
+    },
+    "aerial_restarts.throw_in.down_line": {
+      "name_ja": "ライン際へのスロー",
+      "reading": "らいんきわへのすろー",
+      "sort_key": "らいんきわへのすろお|0000000006|aerial_restarts.throw_in.down_line"
+    },
+    "aerial_restarts.throw_in.infield": {
+      "name_ja": "内側へのスロー",
+      "reading": "うちがわへのすろー",
+      "sort_key": "うちかわへのすろお|002000006|aerial_restarts.throw_in.infield"
+    },
+    "aerial_restarts.throw_in.long": {
+      "name_ja": "ロングスロー",
+      "reading": "ろんぐすろー",
+      "sort_key": "ろんくすろお|002006|aerial_restarts.throw_in.long"
+    },
+    "aerial_restarts.throw_in.quick": {
+      "name_ja": "クイックスロー",
+      "reading": "くいっくすろー",
+      "sort_key": "くいつくすろお|0010006|aerial_restarts.throw_in.quick"
+    },
+    "aerial_restarts.throw_in.short": {
+      "name_ja": "ショートスロー",
+      "reading": "しょーとすろー",
+      "sort_key": "しよおとすろお|0160006|aerial_restarts.throw_in.short"
+    },
+    "aerial_restarts.throw_in.technique": {
+      "name_ja": "スローインの基本動作",
+      "reading": "すろーいんのきほんどうさ",
+      "sort_key": "すろおいんのきほんとうさ|006000000200|aerial_restarts.throw_in.technique"
+    },
+    "aerial_restarts.throw_in.to_chest": {
+      "name_ja": "胸へのスロー",
+      "reading": "むねへのすろー",
+      "sort_key": "むねへのすろお|0000006|aerial_restarts.throw_in.to_chest"
+    },
+    "aerial_restarts.throw_in.to_feet": {
+      "name_ja": "足元へのスロー",
+      "reading": "あしもとへのすろー",
+      "sort_key": "あしもとへのすろお|000000006|aerial_restarts.throw_in.to_feet"
+    },
+    "aerial_timing": {
+      "name_ja": "空中戦のタイミング",
+      "reading": "くうちゅうせんのたいみんぐ",
+      "sort_key": "くうちゆうせんのたいみんく|0001000000002|aerial_timing"
+    },
+    "attack_cross_front": {
+      "name_ja": "クロスの前に入る",
+      "reading": "くろすのまえにはいる",
+      "sort_key": "くろすのまえにはいる|0000000000|attack_cross_front"
+    },
+    "backpedalling": {
+      "name_ja": "後ろ向きの移動",
+      "reading": "うしろむきのいどう",
+      "sort_key": "うしろむきのいとう|000000020|backpedalling"
+    },
+    "balance_under_contact": {
+      "name_ja": "接触下のバランス",
+      "reading": "せっしょくかのばらんす",
+      "sort_key": "せつしよくかのはらんす|01010002000|balance_under_contact"
+    },
+    "between_lines": {
+      "name_ja": "ライン間に立つ",
+      "reading": "らいんかんにたつ",
+      "sort_key": "らいんかんにたつ|00000000|between_lines"
+    },
+    "blocking_screen_set_piece": {
+      "name_ja": "ブロック（スクリーン）",
+      "reading": "ぶろっくすくりーん",
+      "sort_key": "ふろつくすくりいん|201000060|blocking_screen_set_piece"
+    },
+    "body_orientation_pre_receive": {
+      "name_ja": "受ける前の身体の向き",
+      "reading": "うけるまえのしんたいのむき",
+      "sort_key": "うけるまえのしんたいのむき|0000000000000|body_orientation_pre_receive"
+    },
+    "bounce_pass_combination": {
+      "name_ja": "戻して前を向かせる連携",
+      "reading": "もどしてまえをむかせるれんけい",
+      "sort_key": "もとしてまえをむかせるれんけい|020000000000000|bounce_pass_combination"
+    },
+    "change_of_direction": {
+      "name_ja": "方向転換",
+      "reading": "ほうこうてんかん",
+      "sort_key": "ほうこうてんかん|00000000|change_of_direction"
+    },
+    "change_of_pace_off_ball": {
+      "name_ja": "ボールなしのスピード変化",
+      "reading": "ぼーるなしのすぴーどへんか",
+      "sort_key": "ほおるなしのすひいとへんか|2600000462000|change_of_pace_off_ball"
+    },
+    "composure_cognition": {
+      "name_ja": "冷静さの保持",
+      "reading": "れいせいさのほじ",
+      "sort_key": "れいせいさのほし|00000002|composure_cognition"
+    },
+    "control.aerial_mastery.cushion_to_ground": {
+      "name_ja": "空中から地面へ移す",
+      "reading": "くうちゅうからじめんへうつす",
+      "sort_key": "くうちゆうからしめんへうつす|00010002000000|control.aerial_mastery.cushion_to_ground"
+    },
+    "control.aerial_mastery.juggling": {
+      "name_ja": "リフティング",
+      "reading": "りふてぃんぐ",
+      "sort_key": "りふていんく|000102|control.aerial_mastery.juggling"
+    },
+    "control.aerial_mastery.keep_up_under_pressure": {
+      "name_ja": "圧力下で浮かせ続ける",
+      "reading": "あつりょくかでうかせつづける",
+      "sort_key": "あつりよくかてうかせつつける|00010020000200|control.aerial_mastery.keep_up_under_pressure"
+    },
+    "control.aerial_mastery.volley_control": {
+      "name_ja": "ボレー前の置き",
+      "reading": "ぼれーまえのおき",
+      "sort_key": "ほれえまえのおき|20600000|control.aerial_mastery.volley_control"
+    },
+    "control.body_orientation.closed": {
+      "name_ja": "閉じた体の向き",
+      "reading": "とじたからだのむき",
+      "sort_key": "としたからたのむき|020002000|control.body_orientation.closed"
+    },
+    "control.body_orientation.foot_placement": {
+      "name_ja": "受ける足の置き方",
+      "reading": "うけるあしのおきかた",
+      "sort_key": "うけるあしのおきかた|0000000000|control.body_orientation.foot_placement"
+    },
+    "control.body_orientation.open": {
+      "name_ja": "開いた体の向き",
+      "reading": "ひらいたからだのむき",
+      "sort_key": "ひらいたからたのむき|0000002000|control.body_orientation.open"
+    },
+    "control.body_orientation.preparation": {
+      "name_ja": "受ける前の準備",
+      "reading": "うけるまえのじゅんび",
+      "sort_key": "うけるまえのしゆんひ|0000002102|control.body_orientation.preparation"
+    },
+    "control.body_orientation.side_on": {
+      "name_ja": "横向きで受ける",
+      "reading": "よこむきでうける",
+      "sort_key": "よこむきてうける|00002000|control.body_orientation.side_on"
+    },
+    "control.carrying.at_speed": {
+      "name_ja": "高速で運ぶ",
+      "reading": "こうそくではこぶ",
+      "sort_key": "こうそくてはこふ|00002002|control.carrying.at_speed"
+    },
+    "control.carrying.change_direction": {
+      "name_ja": "運びながらの方向転換",
+      "reading": "はこびながらのほうこうてんかん",
+      "sort_key": "はこひなからのほうこうてんかん|002020000000000|control.carrying.change_direction"
+    },
+    "control.carrying.change_pace": {
+      "name_ja": "運びながらの緩急",
+      "reading": "はこびながらのかんきゅう",
+      "sort_key": "はこひなからのかんきゆう|002020000010|control.carrying.change_pace"
+    },
+    "control.carrying.close": {
+      "name_ja": "近距離で運ぶ",
+      "reading": "きんきょりではこぶ",
+      "sort_key": "きんきよりてはこふ|000102002|control.carrying.close"
+    },
+    "control.carrying.direction": {
+      "name_ja": "運ぶ方向",
+      "reading": "はこぶほうこう",
+      "sort_key": "はこふほうこう|0020000|control.carrying.direction"
+    },
+    "control.carrying.draw_defender": {
+      "name_ja": "守備者を引きつける運び",
+      "reading": "しゅびしゃをひきつけるはこび",
+      "sort_key": "しゆひしやをひきつけるはこひ|01201000000002|control.carrying.draw_defender"
+    },
+    "control.carrying.head_up": {
+      "name_ja": "顔を上げて運ぶ",
+      "reading": "かおをあげてはこぶ",
+      "sort_key": "かおをあけてはこふ|000020002|control.carrying.head_up"
+    },
+    "control.carrying.touch_length": {
+      "name_ja": "タッチの長さの調整",
+      "reading": "たっちのながさのちょうせい",
+      "sort_key": "たつちのなかさのちようせい|0100020001000|control.carrying.touch_length"
+    },
+    "control.decision.dribble_or_pass": {
+      "name_ja": "運ぶか離すか",
+      "reading": "はこぶかはなすか",
+      "sort_key": "はこふかはなすか|00200000|control.decision.dribble_or_pass"
+    },
+    "control.decision.risk_by_zone": {
+      "name_ja": "ゾーン別のリスク",
+      "reading": "ぞーんべつのりすく",
+      "sort_key": "そおんへつのりすく|260200000|control.decision.risk_by_zone"
+    },
+    "control.decision.tempo": {
+      "name_ja": "保持でテンポを変える",
+      "reading": "ほじでてんぽをかえる",
+      "sort_key": "ほしててんほをかえる|0220040000|control.decision.tempo"
+    },
+    "control.decision.touch_count": {
+      "name_ja": "タッチ数の選択",
+      "reading": "たっちすうのせんたく",
+      "sort_key": "たつちすうのせんたく|0100000000|control.decision.touch_count"
+    },
+    "control.dribbling.beat": {
+      "name_ja": "抜き方（原理別）",
+      "reading": "ぬきかたげんりべつ",
+      "sort_key": "ぬきかたけんりへつ|000020020|control.dribbling.beat"
+    },
+    "control.dribbling.close_control": {
+      "name_ja": "密集での細かいドリブル",
+      "reading": "みっしゅうでのこまかいどりぶる",
+      "sort_key": "みつしゆうてのこまかいとりふる|010102000002020|control.dribbling.close_control"
+    },
+    "control.dribbling.combination": {
+      "name_ja": "連携で1対1を解く",
+      "reading": "れんけいでいちたいいちをとく",
+      "sort_key": "れんけいていちたいいちをとく|00002000000000|control.dribbling.combination"
+    },
+    "control.dribbling.feint": {
+      "name_ja": "フェイント",
+      "reading": "ふぇいんと",
+      "sort_key": "ふえいんと|01000|control.dribbling.feint"
+    },
+    "control.dribbling.moves": {
+      "name_ja": "具体的な抜き技",
+      "reading": "ぐたいてきなぬきわざ",
+      "sort_key": "くたいてきなぬきわさ|2000000002|control.dribbling.moves"
+    },
+    "control.dribbling.situations": {
+      "name_ja": "1対1の状況別",
+      "reading": "いちたいいちのじょうきょうべつ",
+      "sort_key": "いちたいいちのしようきようへつ|000000021001020|control.dribbling.situations"
+    },
+    "control.receiving.by_ball": {
+      "name_ja": "ボールの質別トラップ",
+      "reading": "ぼーるのしつべつとらっぷ",
+      "sort_key": "ほおるのしつへつとらつふ|260000200014|control.receiving.by_ball"
+    },
+    "control.receiving.classical": {
+      "name_ja": "古典的コントロール",
+      "reading": "こてんてきこんとろーる",
+      "sort_key": "こてんてきこんとろおる|00000000060|control.receiving.classical"
+    },
+    "control.receiving.on_move": {
+      "name_ja": "動きながら受ける",
+      "reading": "うごきながらうける",
+      "sort_key": "うこきなからうける|020020000|control.receiving.on_move"
+    },
+    "control.receiving.oriented": {
+      "name_ja": "方向付けコントロール",
+      "reading": "ほうこうづけこんとろーる",
+      "sort_key": "ほうこうつけこんとろおる|000020000060|control.receiving.oriented"
+    },
+    "control.receiving.under_pressure": {
+      "name_ja": "圧力下のトラップ",
+      "reading": "あつりょくかのとらっぷ",
+      "sort_key": "あつりよくかのとらつふ|00010000014|control.receiving.under_pressure"
+    },
+    "control.shielding.arm": {
+      "name_ja": "腕での距離作り",
+      "reading": "うででのきょりづくり",
+      "sort_key": "うててのきよりつくり|0220010200|control.shielding.arm"
+    },
+    "control.shielding.body_between": {
+      "name_ja": "体を間に入れる",
+      "reading": "からだをあいだにいれる",
+      "sort_key": "からたをあいたにいれる|00200020000|control.shielding.body_between"
+    },
+    "control.shielding.corner": {
+      "name_ja": "コーナー付近のキープ",
+      "reading": "こーなーふきんのきーぷ",
+      "sort_key": "こおなあふきんのきいふ|06060000064|control.shielding.corner"
+    },
+    "control.shielding.dynamic": {
+      "name_ja": "動きながらの保護",
+      "reading": "うごきながらのほご",
+      "sort_key": "うこきなからのほこ|020020002|control.shielding.dynamic"
+    },
+    "control.shielding.far_foot": {
+      "name_ja": "遠い足でキープ",
+      "reading": "とおいあしできーぷ",
+      "sort_key": "とおいあしてきいふ|000002064|control.shielding.far_foot"
+    },
+    "control.shielding.let_out": {
+      "name_ja": "ボールを切らせる保護",
+      "reading": "ぼーるをきらせるほご",
+      "sort_key": "ほおるをきらせるほこ|2600000002|control.shielding.let_out"
+    },
+    "control.shielding.low_centre": {
+      "name_ja": "低い重心でのキープ",
+      "reading": "ひくいじゅうしんでのきーぷ",
+      "sort_key": "ひくいしゆうしんてのきいふ|0002100020064|control.shielding.low_centre"
+    },
+    "control.shielding.post_up": {
+      "name_ja": "背負って収める",
+      "reading": "せおっておさめる",
+      "sort_key": "せおつておさめる|00100000|control.shielding.post_up"
+    },
+    "control.surfaces.body": {
+      "name_ja": "足以外でのコントロール",
+      "reading": "あしいがいでのこんとろーる",
+      "sort_key": "あしいかいてのこんとろおる|0002020000060|control.surfaces.body"
+    },
+    "control.surfaces.foot": {
+      "name_ja": "足でのコントロール",
+      "reading": "あしでのこんとろーる",
+      "sort_key": "あしてのこんとろおる|0020000060|control.surfaces.foot"
+    },
+    "control.surfaces.footedness": {
+      "name_ja": "利き足と逆足",
+      "reading": "ききあしとぎゃくあし",
+      "sort_key": "ききあしときやくあし|0000021000|control.surfaces.footedness"
+    },
+    "control.touch_mechanics.cushion": {
+      "name_ja": "吸収の動作",
+      "reading": "きゅうしゅうのどうさ",
+      "sort_key": "きゆうしゆうのとうさ|0100100200|control.touch_mechanics.cushion"
+    },
+    "control.touch_mechanics.frequency": {
+      "name_ja": "タッチ頻度",
+      "reading": "たっちひんど",
+      "sort_key": "たつちひんと|010002|control.touch_mechanics.frequency"
+    },
+    "control.touch_mechanics.no_look": {
+      "name_ja": "見ないタッチ",
+      "reading": "みないたっち",
+      "sort_key": "みないたつち|000010|control.touch_mechanics.no_look"
+    },
+    "control.touch_mechanics.second_touch": {
+      "name_ja": "セカンドタッチ",
+      "reading": "せかんどたっち",
+      "sort_key": "せかんとたつち|0002010|control.touch_mechanics.second_touch"
+    },
+    "control.touch_mechanics.surface_angle": {
+      "name_ja": "面の角度",
+      "reading": "めんのかくど",
+      "sort_key": "めんのかくと|000002|control.touch_mechanics.surface_angle"
+    },
+    "control.touch_mechanics.timing": {
+      "name_ja": "触れるタイミング",
+      "reading": "ふれるたいみんぐ",
+      "sort_key": "ふれるたいみんく|00000002|control.touch_mechanics.timing"
+    },
+    "control.touch_mechanics.weight": {
+      "name_ja": "タッチの強さ",
+      "reading": "たっちのつよさ",
+      "sort_key": "たつちのつよさ|0100000|control.touch_mechanics.weight"
+    },
+    "control.turning.against_defender": {
+      "name_ja": "守備者を支点にしたターン",
+      "reading": "しゅびしゃをしてんにしたたーん",
+      "sort_key": "しゆひしやをしてんにしたたあん|012010000000060|control.turning.against_defender"
+    },
+    "control.turning.cruyff": {
+      "name_ja": "クライフターン",
+      "reading": "くらいふたーん",
+      "sort_key": "くらいふたあん|0000060|control.turning.cruyff"
+    },
+    "control.turning.escape": {
+      "name_ja": "プレス回避のターン",
+      "reading": "ぷれすかいひのたーん",
+      "sort_key": "ふれすかいひのたあん|4000000060|control.turning.escape"
+    },
+    "control.turning.inside_hook": {
+      "name_ja": "インサイドフック",
+      "reading": "いんさいどふっく",
+      "sort_key": "いんさいとふつく|00002010|control.turning.inside_hook"
+    },
+    "control.turning.outside_hook": {
+      "name_ja": "アウトサイドフック",
+      "reading": "あうとさいどふっく",
+      "sort_key": "あうとさいとふつく|000002010|control.turning.outside_hook"
+    },
+    "control.turning.receive_turn": {
+      "name_ja": "受けながらのターン",
+      "reading": "うけながらのたーん",
+      "sort_key": "うけなからのたあん|000200060|control.turning.receive_turn"
+    },
+    "control.turning.sole": {
+      "name_ja": "足裏ターン",
+      "reading": "あしうらたーん",
+      "sort_key": "あしうらたあん|0000060|control.turning.sole"
+    },
+    "control.turning.spin": {
+      "name_ja": "回転で抜ける",
+      "reading": "かいてんでぬける",
+      "sort_key": "かいてんてぬける|00002000|control.turning.spin"
+    },
+    "coordination": {
+      "name_ja": "協調性",
+      "reading": "きょうちょうせい",
+      "sort_key": "きようちようせい|01001000|coordination"
+    },
+    "counter_movement": {
+      "name_ja": "逆方向の連動",
+      "reading": "ぎゃくほうこうのれんどう",
+      "sort_key": "きやくほうこうのれんとう|210000000020|counter_movement"
+    },
+    "counterattack_outlet_run": {
+      "name_ja": "カウンターの出口になる動き",
+      "reading": "かうんたーのでぐちになるうごき",
+      "sort_key": "かうんたあのてくちになるうこき|000060220000020|counterattack_outlet_run"
+    },
+    "cover_teammate": {
+      "name_ja": "味方のカバー",
+      "reading": "みかたのかばー",
+      "sort_key": "みかたのかはあ|0000026|cover_teammate"
+    },
+    "crossing_runs_pair": {
+      "name_ja": "交差する2人の動き",
+      "reading": "こうさするふたりのうごき",
+      "sort_key": "こうさするふたりのうこき|000000000020|crossing_runs_pair"
+    },
+    "cue_recognition": {
+      "name_ja": "手がかりの読み取り",
+      "reading": "てがかりのよみとり",
+      "sort_key": "てかかりのよみとり|020000000|cue_recognition"
+    },
+    "cutback_positioning": {
+      "name_ja": "折り返しを受ける位置取り",
+      "reading": "おりかえしをうけるいちとり",
+      "sort_key": "おりかえしをうけるいちとり|0000000000000|cutback_positioning"
+    },
+    "deceleration_technique": {
+      "name_ja": "減速の技術",
+      "reading": "げんそくのぎじゅつ",
+      "sort_key": "けんそくのきしゆつ|200002210|deceleration_technique"
+    },
+    "decision_speed": {
+      "name_ja": "判断の速さ",
+      "reading": "はんだんのはやさ",
+      "sort_key": "はんたんのはやさ|00200000|decision_speed"
+    },
+    "decision_under_pressure": {
+      "name_ja": "プレス下の判断",
+      "reading": "ぷれすかのはんだん",
+      "sort_key": "ふれすかのはんたん|400000020|decision_under_pressure"
+    },
+    "decoy_run": {
+      "name_ja": "デコイラン",
+      "reading": "でこいらん",
+      "sort_key": "てこいらん|20000|decoy_run"
+    },
+    "def_aerial_duel": {
+      "name_ja": "空中戦",
+      "reading": "くうちゅうせん",
+      "sort_key": "くうちゆうせん|0001000|def_aerial_duel"
+    },
+    "def_anticipation": {
+      "name_ja": "先読み・前に出る",
+      "reading": "さきよみまえにでる",
+      "sort_key": "さきよみまえにてる|000000020|def_anticipation"
+    },
+    "def_approach_angle": {
+      "name_ja": "寄せる角度",
+      "reading": "よせるかくど",
+      "sort_key": "よせるかくと|000002|def_approach_angle"
+    },
+    "def_approach_speed": {
+      "name_ja": "寄せの速度調節",
+      "reading": "よせのそくどちょうせつ",
+      "sort_key": "よせのそくとちようせつ|00000201000|def_approach_speed"
+    },
+    "def_approach_timing": {
+      "name_ja": "寄せるタイミング",
+      "reading": "よせるたいみんぐ",
+      "sort_key": "よせるたいみんく|00000002|def_approach_timing"
+    },
+    "def_arm_use": {
+      "name_ja": "腕の使い方",
+      "reading": "うでのつかいかた",
+      "sort_key": "うてのつかいかた|02000000|def_arm_use"
+    },
+    "def_avoiding_foul": {
+      "name_ja": "ファウルを避ける入り方",
+      "reading": "ふぁうるをさけるいりかた",
+      "sort_key": "ふあうるをさけるいりかた|010000000000|def_avoiding_foul"
+    },
+    "def_ball_and_man": {
+      "name_ja": "ボールと相手を同時に見る",
+      "reading": "ぼーるとあいてをどうじにみる",
+      "sort_key": "ほおるとあいてをとうしにみる|26000000202000|def_ball_and_man"
+    },
+    "def_block_second_ball": {
+      "name_ja": "ブロック後の反応",
+      "reading": "ぶろっくごのはんのう",
+      "sort_key": "ふろつくこのはんのう|2010200000|def_block_second_ball"
+    },
+    "def_body_between": {
+      "name_ja": "身体を入れる",
+      "reading": "しんたいをいれる",
+      "sort_key": "しんたいをいれる|00000000|def_body_between"
+    },
+    "def_body_shape": {
+      "name_ja": "身体の向き",
+      "reading": "しんたいのむき",
+      "sort_key": "しんたいのむき|0000000|def_body_shape"
+    },
+    "def_calling_man_on": {
+      "name_ja": "背後の警告",
+      "reading": "はいごのけいこく",
+      "sort_key": "はいこのけいこく|00200000|def_calling_man_on"
+    },
+    "def_clearance_direction": {
+      "name_ja": "クリアの方向",
+      "reading": "くりあのほうこう",
+      "sort_key": "くりあのほうこう|00000000|def_clearance_direction"
+    },
+    "def_clearance_foot": {
+      "name_ja": "足でのクリア",
+      "reading": "あしでのくりあ",
+      "sort_key": "あしてのくりあ|0020000|def_clearance_foot"
+    },
+    "def_clearance_header": {
+      "name_ja": "ヘディングクリア",
+      "reading": "へでぃんぐくりあ",
+      "sort_key": "へていんくくりあ|02102000|def_clearance_header"
+    },
+    "def_clearance_out_of_play": {
+      "name_ja": "外へ出す判断",
+      "reading": "そとへだすはんだん",
+      "sort_key": "そとへたすはんたん|000200020|def_clearance_out_of_play"
+    },
+    "def_cross_block": {
+      "name_ja": "クロスのブロック",
+      "reading": "くろすのぶろっく",
+      "sort_key": "くろすのふろつく|00002010|def_cross_block"
+    },
+    "def_cut_out": {
+      "name_ja": "パスコースを切る",
+      "reading": "ぱすこーすをきる",
+      "sort_key": "はすこおすをきる|40060000|def_cut_out"
+    },
+    "def_directing": {
+      "name_ja": "誘導",
+      "reading": "ゆうどう",
+      "sort_key": "ゆうとう|0020|def_directing"
+    },
+    "def_distance": {
+      "name_ja": "間合い",
+      "reading": "まあい",
+      "sort_key": "まあい|000|def_distance"
+    },
+    "def_goalside": {
+      "name_ja": "ゴール側に立つ",
+      "reading": "ごーるがわにたつ",
+      "sort_key": "こおるかわにたつ|26020000|def_goalside"
+    },
+    "def_ground_duel": {
+      "name_ja": "地上の競り合い",
+      "reading": "ちじょうのせりあい",
+      "sort_key": "ちしようのせりあい|021000000|def_ground_duel"
+    },
+    "def_handing_over": {
+      "name_ja": "受け渡しの声かけ",
+      "reading": "うけわたしのこえかけ",
+      "sort_key": "うけわたしのこえかけ|0000000000|def_handing_over"
+    },
+    "def_jockeying": {
+      "name_ja": "ジョッキーイング",
+      "reading": "じょっきーいんぐ",
+      "sort_key": "しよつきいいんく|21106002|def_jockeying"
+    },
+    "def_last_ditch": {
+      "name_ja": "最後の守備",
+      "reading": "さいごのしゅび",
+      "sort_key": "さいこのしゆひ|0020012|def_last_ditch"
+    },
+    "def_loose_marking": {
+      "name_ja": "距離を取るマーク",
+      "reading": "きょりをとるまーく",
+      "sort_key": "きよりをとるまあく|010000060|def_loose_marking"
+    },
+    "def_marking_cross": {
+      "name_ja": "クロス時のマーク",
+      "reading": "くろすじのまーく",
+      "sort_key": "くろすしのまあく|00020060|def_marking_cross"
+    },
+    "def_oriented_clearance": {
+      "name_ja": "味方へのクリア",
+      "reading": "みかたへのくりあ",
+      "sort_key": "みかたへのくりあ|00000000|def_oriented_clearance"
+    },
+    "def_patience": {
+      "name_ja": "飛び込まない我慢",
+      "reading": "とびこまないがまん",
+      "sort_key": "とひこまないかまん|020000200|def_patience"
+    },
+    "def_recovery_line": {
+      "name_ja": "戻るライン",
+      "reading": "もどるらいん",
+      "sort_key": "もとるらいん|020000|def_recovery_line"
+    },
+    "def_recovery_sprint": {
+      "name_ja": "戻りのスプリント",
+      "reading": "もどりのすぷりんと",
+      "sort_key": "もとりのすふりんと|020004000|def_recovery_sprint"
+    },
+    "def_screening": {
+      "name_ja": "パスコースに立つ",
+      "reading": "ぱすこーすにたつ",
+      "sort_key": "はすこおすにたつ|40060000|def_screening"
+    },
+    "def_second_ball": {
+      "name_ja": "こぼれ球への反応",
+      "reading": "こぼれたまへのはんのう",
+      "sort_key": "こほれたまへのはんのう|02000000000|def_second_ball"
+    },
+    "def_set_piece_marking": {
+      "name_ja": "セットプレーのマーク",
+      "reading": "せっとぷれーのまーく",
+      "sort_key": "せつとふれえのまあく|0104060060|def_set_piece_marking"
+    },
+    "def_shot_block": {
+      "name_ja": "シュートブロック",
+      "reading": "しゅーとぶろっく",
+      "sort_key": "しゆうとふろつく|01602010|def_shot_block"
+    },
+    "def_shoulder_charge": {
+      "name_ja": "ショルダーチャージ",
+      "reading": "しょるだーちゃーじ",
+      "sort_key": "しよるたあちやあし|010260162|def_shoulder_charge"
+    },
+    "def_slide_tackle": {
+      "name_ja": "スライディングタックル",
+      "reading": "すらいでぃんぐたっくる",
+      "sort_key": "すらいていんくたつくる|00021020100|def_slide_tackle"
+    },
+    "def_standing_tackle": {
+      "name_ja": "立ったままのタックル",
+      "reading": "たったままのたっくる",
+      "sort_key": "たつたままのたつくる|0100000100|def_standing_tackle"
+    },
+    "def_tackle_from_behind_risk": {
+      "name_ja": "後ろからのタックルの危険",
+      "reading": "うしろからのたっくるのきけん",
+      "sort_key": "うしろからのたつくるのきけん|00000001000000|def_tackle_from_behind_risk"
+    },
+    "def_tackle_from_side": {
+      "name_ja": "横からのタックル",
+      "reading": "よこからのたっくる",
+      "sort_key": "よこからのたつくる|000000100|def_tackle_from_side"
+    },
+    "def_tackle_timing": {
+      "name_ja": "タックルのタイミング",
+      "reading": "たっくるのたいみんぐ",
+      "sort_key": "たつくるのたいみんく|0100000002|def_tackle_timing"
+    },
+    "def_tactical_foul_exec": {
+      "name_ja": "戦術的ファウルの実行",
+      "reading": "せんじゅつてきふぁうるのじっこう",
+      "sort_key": "せんしゆつてきふあうるのしつこう|0021000010002100|def_tactical_foul_exec"
+    },
+    "def_tight_marking": {
+      "name_ja": "密着マーク",
+      "reading": "みっちゃくまーく",
+      "sort_key": "みつちやくまあく|01010060|def_tight_marking"
+    },
+    "def_turn_and_run": {
+      "name_ja": "振り向いて走る",
+      "reading": "ふりむいてはしる",
+      "sort_key": "ふりむいてはしる|00000000|def_turn_and_run"
+    },
+    "def_win_and_keep": {
+      "name_ja": "奪って保持する",
+      "reading": "うばってほじする",
+      "sort_key": "うはつてほしする|02100200|def_win_and_keep"
+    },
+    "delay_run": {
+      "name_ja": "走りを遅らせる",
+      "reading": "はしりをおくらせる",
+      "sort_key": "はしりをおくらせる|000000000|delay_run"
+    },
+    "delaying_for_teammate": {
+      "name_ja": "味方に合わせて待つ",
+      "reading": "みかたにあわせてまつ",
+      "sort_key": "みかたにあわせてまつ|0000000000|delaying_for_teammate"
+    },
+    "depth_positioning": {
+      "name_ja": "深さを取る",
+      "reading": "ふかさをとる",
+      "sort_key": "ふかさをとる|000000|depth_positioning"
+    },
+    "desmarque_apoyo": {
+      "name_ja": "サポートのデスマルケ",
+      "reading": "さぽーとのですまるけ",
+      "sort_key": "さほおとのてすまるけ|0460020000|desmarque_apoyo"
+    },
+    "desmarque_ruptura": {
+      "name_ja": "突破のデスマルケ",
+      "reading": "とっぱのですまるけ",
+      "sort_key": "とつはのてすまるけ|014020000|desmarque_ruptura"
+    },
+    "distance_from_ball": {
+      "name_ja": "ボールとの距離の調整",
+      "reading": "ぼーるとのきょりのちょうせい",
+      "sort_key": "ほおるとのきよりのちようせい|26000010001000|distance_from_ball"
+    },
+    "double_movement": {
+      "name_ja": "ダブルムーブメント",
+      "reading": "だぶるむーぶめんと",
+      "sort_key": "たふるむうふめんと|220062000|double_movement"
+    },
+    "double_team_execution": {
+      "name_ja": "2人で挟む",
+      "reading": "ふたりではさむ",
+      "sort_key": "ふたりてはさむ|0002000|double_team_execution"
+    },
+    "dummy_leave": {
+      "name_ja": "スルー（ダミー）",
+      "reading": "するーだみー",
+      "sort_key": "するうたみい|006206|dummy_leave"
+    },
+    "dynamic_balance": {
+      "name_ja": "動的バランス",
+      "reading": "どうてきばらんす",
+      "sort_key": "とうてきはらんす|20002000|dynamic_balance"
+    },
+    "endurance_capacity": {
+      "name_ja": "持久力の能力",
+      "reading": "じきゅうりょくののうりょく",
+      "sort_key": "しきゆうりよくののうりよく|2010010000010|endurance_capacity"
+    },
+    "far_post_run": {
+      "name_ja": "ファーポストへの動き",
+      "reading": "ふぁーぽすとへのうごき",
+      "sort_key": "ふああほすとへのうこき|01640000020|far_post_run"
+    },
+    "finishing.mechanics.body_over_ball": {
+      "name_ja": "体を被せる",
+      "reading": "からだをかぶせる",
+      "sort_key": "からたをかふせる|00200200|finishing.mechanics.body_over_ball"
+    },
+    "finishing.mechanics.follow_through": {
+      "name_ja": "フォロースルー",
+      "reading": "ふぉろーするー",
+      "sort_key": "ふおろおするう|0106006|finishing.mechanics.follow_through"
+    },
+    "finishing.mechanics.locked_ankle": {
+      "name_ja": "足首を固定する",
+      "reading": "あしくびをこていする",
+      "sort_key": "あしくひをこていする|0002000000|finishing.mechanics.locked_ankle"
+    },
+    "finishing.mechanics.plant_foot": {
+      "name_ja": "支持脚の置き方",
+      "reading": "しじきゃくのおきかた",
+      "sort_key": "ししきやくのおきかた|0201000000|finishing.mechanics.plant_foot"
+    },
+    "finishing.mechanics.weak_foot": {
+      "name_ja": "逆足のシュート",
+      "reading": "ぎゃくあしのしゅーと",
+      "sort_key": "きやくあしのしゆうと|2100000160|finishing.mechanics.weak_foot"
+    },
+    "finishing.preparation.disguise": {
+      "name_ja": "コースを隠す",
+      "reading": "こーすをかくす",
+      "sort_key": "こおすをかくす|0600000|finishing.preparation.disguise"
+    },
+    "finishing.preparation.early_decision": {
+      "name_ja": "早いコース決定",
+      "reading": "はやいこーすけってい",
+      "sort_key": "はやいこおすけつてい|0000600100|finishing.preparation.early_decision"
+    },
+    "finishing.preparation.follow_up": {
+      "name_ja": "打った後の詰め",
+      "reading": "うったあとのつめ",
+      "sort_key": "うつたあとのつめ|01000000|finishing.preparation.follow_up"
+    },
+    "finishing.preparation.scan_keeper": {
+      "name_ja": "GK位置の確認",
+      "reading": "じーけーいちのかくにん",
+      "sort_key": "しいけえいちのかくにん|26060000000|finishing.preparation.scan_keeper"
+    },
+    "finishing.preparation.setup_touch": {
+      "name_ja": "シュートのための置き所",
+      "reading": "しゅーとのためのおきどころ",
+      "sort_key": "しゆうとのためのおきところ|0160000000200|finishing.preparation.setup_touch"
+    },
+    "finishing.situation.open_play": {
+      "name_ja": "流れの中のフィニッシュ",
+      "reading": "ながれのなかのふぃにっしゅ",
+      "sort_key": "なかれのなかのふいにつしゆ|0200000010101|finishing.situation.open_play"
+    },
+    "finishing.target.across_keeper": {
+      "name_ja": "GKを横切るコース",
+      "reading": "じーけーをよこぎるこーす",
+      "sort_key": "しいけえをよこきるこおす|260600020060|finishing.target.across_keeper"
+    },
+    "finishing.target.against_grain": {
+      "name_ja": "重心の逆",
+      "reading": "じゅうしんのぎゃく",
+      "sort_key": "しゆうしんのきやく|210000210|finishing.target.against_grain"
+    },
+    "finishing.target.far_post": {
+      "name_ja": "ファーポスト",
+      "reading": "ふぁーぽすと",
+      "sort_key": "ふああほすと|016400|finishing.target.far_post"
+    },
+    "finishing.target.low_corner": {
+      "name_ja": "低い隅",
+      "reading": "ひくいすみ",
+      "sort_key": "ひくいすみ|00000|finishing.target.low_corner"
+    },
+    "finishing.target.near_post": {
+      "name_ja": "ニアポスト",
+      "reading": "にあぽすと",
+      "sort_key": "にあほすと|00400|finishing.target.near_post"
+    },
+    "finishing.target.through_legs": {
+      "name_ja": "GKの脚の間",
+      "reading": "じーけーのあしのあいだ",
+      "sort_key": "しいけえのあしのあいた|26060000002|finishing.target.through_legs"
+    },
+    "finishing.target.top_corner": {
+      "name_ja": "上角",
+      "reading": "じょうかく",
+      "sort_key": "しようかく|21000|finishing.target.top_corner"
+    },
+    "finishing.technique.backheel": {
+      "name_ja": "ヒールシュート",
+      "reading": "ひーるしゅーと",
+      "sort_key": "ひいるしゆうと|0600160|finishing.technique.backheel"
+    },
+    "finishing.technique.bicycle": {
+      "name_ja": "オーバーヘッドキック",
+      "reading": "おーばーへっどきっく",
+      "sort_key": "おおはあへつときつく|0626012010|finishing.technique.bicycle"
+    },
+    "finishing.technique.chip": {
+      "name_ja": "チップシュート",
+      "reading": "ちっぷしゅーと",
+      "sort_key": "ちつふしゆうと|0140160|finishing.technique.chip"
+    },
+    "finishing.technique.curled": {
+      "name_ja": "巻くシュート",
+      "reading": "まくしゅーと",
+      "sort_key": "まくしゆうと|000160|finishing.technique.curled"
+    },
+    "finishing.technique.dipping": {
+      "name_ja": "落ちるシュート",
+      "reading": "おちるしゅーと",
+      "sort_key": "おちるしゆうと|0000160|finishing.technique.dipping"
+    },
+    "finishing.technique.first_time": {
+      "name_ja": "ワンタッチシュート",
+      "reading": "わんたっちしゅーと",
+      "sort_key": "わんたつちしゆうと|000100160|finishing.technique.first_time"
+    },
+    "finishing.technique.half_volley": {
+      "name_ja": "ハーフボレー",
+      "reading": "はーふぼれー",
+      "sort_key": "はあふほれえ|060206|finishing.technique.half_volley"
+    },
+    "finishing.technique.instep_drive": {
+      "name_ja": "インステップの強射",
+      "reading": "いんすてっぷのきょうしゃ",
+      "sort_key": "いんすてつふのきようしや|000014001001|finishing.technique.instep_drive"
+    },
+    "finishing.technique.knuckleball": {
+      "name_ja": "無回転シュート",
+      "reading": "むかいてんしゅーと",
+      "sort_key": "むかいてんしゆうと|000000160|finishing.technique.knuckleball"
+    },
+    "finishing.technique.outside_foot": {
+      "name_ja": "アウトサイドのシュート",
+      "reading": "あうとさいどのしゅーと",
+      "sort_key": "あうとさいとのしゆうと|00000200160|finishing.technique.outside_foot"
+    },
+    "finishing.technique.rabona": {
+      "name_ja": "ラボーナシュート",
+      "reading": "らぼーなしゅーと",
+      "sort_key": "らほおなしゆうと|02600160|finishing.technique.rabona"
+    },
+    "finishing.technique.scissor": {
+      "name_ja": "シザースキック",
+      "reading": "しざーすきっく",
+      "sort_key": "しさあすきつく|0260010|finishing.technique.scissor"
+    },
+    "finishing.technique.sidefoot": {
+      "name_ja": "インサイドで流し込むシュート",
+      "reading": "いんさいどでながしこむしゅーと",
+      "sort_key": "いんさいとてなかしこむしゆうと|000022020000160|finishing.technique.sidefoot"
+    },
+    "finishing.technique.sliding": {
+      "name_ja": "滑り込みのシュート",
+      "reading": "すべりこみのしゅーと",
+      "sort_key": "すへりこみのしゆうと|0200000160|finishing.technique.sliding"
+    },
+    "finishing.technique.toe_poke": {
+      "name_ja": "つま先での素早いシュート",
+      "reading": "つまさきでのすばやいしゅーと",
+      "sort_key": "つまさきてのすはやいしゆうと|00002002000160|finishing.technique.toe_poke"
+    },
+    "finishing.technique.volley": {
+      "name_ja": "ボレー",
+      "reading": "ぼれー",
+      "sort_key": "ほれえ|206|finishing.technique.volley"
+    },
+    "flick_on_combination": {
+      "name_ja": "フリックオンの連携",
+      "reading": "ふりっくおんのれんけい",
+      "sort_key": "ふりつくおんのれんけい|00100000000|flick_on_combination"
+    },
+    "game_state_awareness": {
+      "name_ja": "試合状況の把握",
+      "reading": "しあいじょうきょうのはあく",
+      "sort_key": "しあいしようきようのはあく|0002100100000|game_state_awareness"
+    },
+    "gk_angle_play": {
+      "name_ja": "角度の取り方",
+      "reading": "かくどのとりかた",
+      "sort_key": "かくとのとりかた|00200000|gk_angle_play"
+    },
+    "gk_backpass": {
+      "name_ja": "バックパスの受け",
+      "reading": "ばっくぱすのうけ",
+      "sort_key": "はつくはすのうけ|21040000|gk_backpass"
+    },
+    "gk_basket_catch": {
+      "name_ja": "バスケットキャッチ",
+      "reading": "ばすけっときゃっち",
+      "sort_key": "はすけつときやつち|200100110|gk_basket_catch"
+    },
+    "gk_block_save": {
+      "name_ja": "ブロックセーブ",
+      "reading": "ぶろっくせーぶ",
+      "sort_key": "ふろつくせえふ|2010062|gk_block_save"
+    },
+    "gk_catch_or_parry": {
+      "name_ja": "掴むか弾くかの選択",
+      "reading": "つかむかはじくかのせんたく",
+      "sort_key": "つかむかはしくかのせんたく|0000020000000|gk_catch_or_parry"
+    },
+    "gk_chip_defence": {
+      "name_ja": "ループシュートへの備え",
+      "reading": "るーぷしゅーとへのそなえ",
+      "sort_key": "るうふしゆうとへのそなえ|064016000000|gk_chip_defence"
+    },
+    "gk_claiming_cross": {
+      "name_ja": "クロスを掴む",
+      "reading": "くろすをつかむ",
+      "sort_key": "くろすをつかむ|0000000|gk_claiming_cross"
+    },
+    "gk_clipped_pass": {
+      "name_ja": "浮き球の配球",
+      "reading": "うきたまのはいきゅう",
+      "sort_key": "うきたまのはいきゆう|0000000010|gk_clipped_pass"
+    },
+    "gk_closing_attacker": {
+      "name_ja": "距離を詰める",
+      "reading": "きょりをつめる",
+      "sort_key": "きよりをつめる|0100000|gk_closing_attacker"
+    },
+    "gk_collapse_dive": {
+      "name_ja": "コラプスダイブ",
+      "reading": "こらぷすだいぶ",
+      "sort_key": "こらふすたいふ|0040202|gk_collapse_dive"
+    },
+    "gk_come_or_stay": {
+      "name_ja": "出るか残るかの判断",
+      "reading": "でるかのこるかのはんだん",
+      "sort_key": "てるかのこるかのはんたん|200000000020|gk_come_or_stay"
+    },
+    "gk_corner": {
+      "name_ja": "コーナーキック対応",
+      "reading": "こーなーきっくたいおう",
+      "sort_key": "こおなあきつくたいおう|06060100000|gk_corner"
+    },
+    "gk_cross_start": {
+      "name_ja": "クロス時の初期位置",
+      "reading": "くろすじのしょきいち",
+      "sort_key": "くろすしのしよきいち|0002001000|gk_cross_start"
+    },
+    "gk_deflection": {
+      "name_ja": "ディフレクション対応",
+      "reading": "でぃふれくしょんたいおう",
+      "sort_key": "ていふれくしよんたいおう|210000100000|gk_deflection"
+    },
+    "gk_delay_attacker": {
+      "name_ja": "打たせず遅らせる",
+      "reading": "うたせずおくらせる",
+      "sort_key": "うたせすおくらせる|000200000|gk_delay_attacker"
+    },
+    "gk_driven_pass": {
+      "name_ja": "速いグラウンダーの配球",
+      "reading": "はやいぐらうんだーのはいきゅう",
+      "sort_key": "はやいくらうんたあのはいきゆう|000200026000010|gk_driven_pass"
+    },
+    "gk_extension_dive": {
+      "name_ja": "エクステンションダイブ",
+      "reading": "えくすてんしょんだいぶ",
+      "sort_key": "えくすてんしよんたいふ|00000010202|gk_extension_dive"
+    },
+    "gk_fingertip": {
+      "name_ja": "指先のセーブ",
+      "reading": "ゆびさきのせーぶ",
+      "sort_key": "ゆひさきのせえふ|02000062|gk_fingertip"
+    },
+    "gk_foot_save": {
+      "name_ja": "足でのセーブ",
+      "reading": "あしでのせーぶ",
+      "sort_key": "あしてのせえふ|0020062|gk_foot_save"
+    },
+    "gk_footwork": {
+      "name_ja": "フットワーク",
+      "reading": "ふっとわーく",
+      "sort_key": "ふつとわあく|010060|gk_footwork"
+    },
+    "gk_free_kick": {
+      "name_ja": "フリーキック対応",
+      "reading": "ふりーきっくたいおう",
+      "sort_key": "ふりいきつくたいおう|0060100000|gk_free_kick"
+    },
+    "gk_goal_kick": {
+      "name_ja": "ゴールキック",
+      "reading": "ごーるきっく",
+      "sort_key": "こおるきつく|260010|gk_goal_kick"
+    },
+    "gk_kicking_hands": {
+      "name_ja": "手からのキック",
+      "reading": "てからのきっく",
+      "sort_key": "てからのきつく|0000010|gk_kicking_hands"
+    },
+    "gk_landing": {
+      "name_ja": "着地",
+      "reading": "ちゃくち",
+      "sort_key": "ちやくち|0100|gk_landing"
+    },
+    "gk_line_calls": {
+      "name_ja": "ラインへの指示",
+      "reading": "らいんへのしじ",
+      "sort_key": "らいんへのしし|0000002|gk_line_calls"
+    },
+    "gk_long_shot": {
+      "name_ja": "ミドルシュート対応",
+      "reading": "みどるしゅーとたいおう",
+      "sort_key": "みとるしゆうとたいおう|02001600000|gk_long_shot"
+    },
+    "gk_low_cross": {
+      "name_ja": "低いクロス・折り返し対応",
+      "reading": "ひくいくろすおりかえしたいおう",
+      "sort_key": "ひくいくろすおりかえしたいおう|000000000000000|gk_low_cross"
+    },
+    "gk_marking_calls": {
+      "name_ja": "マークの指示",
+      "reading": "まーくのしじ",
+      "sort_key": "まあくのしし|060002|gk_marking_calls"
+    },
+    "gk_palm_save": {
+      "name_ja": "掌でのセーブ",
+      "reading": "てのひらでのせーぶ",
+      "sort_key": "てのひらてのせえふ|000020062|gk_palm_save"
+    },
+    "gk_parry_over": {
+      "name_ja": "上へ逸らす",
+      "reading": "うえへそらす",
+      "sort_key": "うえへそらす|000000|gk_parry_over"
+    },
+    "gk_parry_wide": {
+      "name_ja": "外へ弾く",
+      "reading": "そとへはじく",
+      "sort_key": "そとへはしく|000020|gk_parry_wide"
+    },
+    "gk_penalty": {
+      "name_ja": "ペナルティ対応",
+      "reading": "ぺなるてぃたいおう",
+      "sort_key": "へなるていたいおう|400010000|gk_penalty"
+    },
+    "gk_punching": {
+      "name_ja": "パンチング",
+      "reading": "ぱんちんぐ",
+      "sort_key": "はんちんく|40002|gk_punching"
+    },
+    "gk_quick_distribution": {
+      "name_ja": "速い配球",
+      "reading": "はやいはいきゅう",
+      "sort_key": "はやいはいきゆう|00000010|gk_quick_distribution"
+    },
+    "gk_rebound_control": {
+      "name_ja": "こぼれ球の管理",
+      "reading": "こぼれたまのかんり",
+      "sort_key": "こほれたまのかんり|020000000|gk_rebound_control"
+    },
+    "gk_recovery_save": {
+      "name_ja": "起き上がりと二度目のセーブ",
+      "reading": "おきあがりとにどめのせーぶ",
+      "sort_key": "おきあかりとにとめのせえふ|0002000200062|gk_recovery_save"
+    },
+    "gk_reflex_save": {
+      "name_ja": "反射のセーブ",
+      "reading": "はんしゃのせーぶ",
+      "sort_key": "はんしやのせえふ|00010062|gk_reflex_save"
+    },
+    "gk_scoop": {
+      "name_ja": "スクープ",
+      "reading": "すくーぷ",
+      "sort_key": "すくうふ|0064|gk_scoop"
+    },
+    "gk_securing": {
+      "name_ja": "保持の確定",
+      "reading": "ほじのかくてい",
+      "sort_key": "ほしのかくてい|0200000|gk_securing"
+    },
+    "gk_set_position": {
+      "name_ja": "セットポジション",
+      "reading": "せっとぽじしょん",
+      "sort_key": "せつとほししよん|01042010|gk_set_position"
+    },
+    "gk_sighted_late": {
+      "name_ja": "視界が塞がれたシュート",
+      "reading": "しかいがふさがれたしゅーと",
+      "sort_key": "しかいかふさかれたしゆうと|0002002000160|gk_sighted_late"
+    },
+    "gk_smother": {
+      "name_ja": "スマザー",
+      "reading": "すまざー",
+      "sort_key": "すまさあ|0026|gk_smother"
+    },
+    "gk_spread": {
+      "name_ja": "スプレッドセーブ",
+      "reading": "すぷれっどせーぶ",
+      "sort_key": "すふれつとせえふ|04012062|gk_spread"
+    },
+    "gk_starting_depth": {
+      "name_ja": "高い初期位置",
+      "reading": "たかいしょきいち",
+      "sort_key": "たかいしよきいち|00001000|gk_starting_depth"
+    },
+    "gk_staying_big": {
+      "name_ja": "身体を大きく保つ",
+      "reading": "しんたいをおおきくたもつ",
+      "sort_key": "しんたいをおおきくたもつ|000000000000|gk_staying_big"
+    },
+    "gk_through_ball": {
+      "name_ja": "スルーパスの処理",
+      "reading": "するーぱすのしょり",
+      "sort_key": "するうはすのしより|006400010|gk_through_ball"
+    },
+    "gk_throwing": {
+      "name_ja": "手での配球",
+      "reading": "てでのはいきゅう",
+      "sort_key": "ててのはいきゆう|02000010|gk_throwing"
+    },
+    "gk_top_hand": {
+      "name_ja": "上の手のセーブ",
+      "reading": "うえのてのせーぶ",
+      "sort_key": "うえのてのせえふ|00000062|gk_top_hand"
+    },
+    "gk_w_catch": {
+      "name_ja": "Wキャッチ",
+      "reading": "だぶりゅーきゃっち",
+      "sort_key": "たふりゆうきやつち|220160110|gk_w_catch"
+    },
+    "handing_over_marker": {
+      "name_ja": "マークの受け渡し",
+      "reading": "まーくのうけわたし",
+      "sort_key": "まあくのうけわたし|060000000|handing_over_marker"
+    },
+    "holding_off_defender": {
+      "name_ja": "守備者を背後に留める",
+      "reading": "しゅびしゃをはいごにとどめる",
+      "sort_key": "しゆひしやをはいこにととめる|01201000200200|holding_off_defender"
+    },
+    "initiating_contact": {
+      "name_ja": "先に接触を作る",
+      "reading": "さきにせっしょくをつくる",
+      "sort_key": "さきにせつしよくをつくる|000010100000|initiating_contact"
+    },
+    "landing_technique": {
+      "name_ja": "着地の技術",
+      "reading": "ちゃくちのぎじゅつ",
+      "sort_key": "ちやくちのきしゆつ|010002210|landing_technique"
+    },
+    "late_arrival": {
+      "name_ja": "遅れて入る動き",
+      "reading": "おくれてはいるうごき",
+      "sort_key": "おくれてはいるうこき|0000000020|late_arrival"
+    },
+    "maximal_speed_capacity": {
+      "name_ja": "最高速度の能力",
+      "reading": "さいこうそくどののうりょく",
+      "sort_key": "さいこうそくとののうりよく|0000002000010|maximal_speed_capacity"
+    },
+    "near_post_run": {
+      "name_ja": "ニアポストへの動き",
+      "reading": "にあぽすとへのうごき",
+      "sort_key": "にあほすとへのうこき|0040000020|near_post_run"
+    },
+    "nonverbal_communication": {
+      "name_ja": "非言語の伝達",
+      "reading": "ひげんごのでんたつ",
+      "sort_key": "ひけんこのてんたつ|020202000|nonverbal_communication"
+    },
+    "occupy_vacated_space": {
+      "name_ja": "空いたスペースに入る",
+      "reading": "あいたすぺーすにはいる",
+      "sort_key": "あいたすへえすにはいる|00004600000|occupy_vacated_space"
+    },
+    "off_ball_feint": {
+      "name_ja": "ボールなしのフェイント",
+      "reading": "ぼーるなしのふぇいんと",
+      "sort_key": "ほおるなしのふえいんと|26000001000|off_ball_feint"
+    },
+    "one_touch_combination": {
+      "name_ja": "ワンタッチの連携",
+      "reading": "わんたっちのれんけい",
+      "sort_key": "わんたつちのれんけい|0001000000|one_touch_combination"
+    },
+    "one_two": {
+      "name_ja": "ワンツー",
+      "reading": "わんつー",
+      "sort_key": "わんつう|0006|one_two"
+    },
+    "option_generation": {
+      "name_ja": "選択肢の生成",
+      "reading": "せんたくしのせいせい",
+      "sort_key": "せんたくしのせいせい|0000000000|option_generation"
+    },
+    "overlap": {
+      "name_ja": "オーバーラップ",
+      "reading": "おーばーらっぷ",
+      "sort_key": "おおはあらつふ|0626014|overlap"
+    },
+    "pass_and_move": {
+      "name_ja": "出して動く",
+      "reading": "だしてうごく",
+      "sort_key": "たしてうこく|200020|pass_and_move"
+    },
+    "pass_or_dribble_decision": {
+      "name_ja": "パスかドリブルかの判断",
+      "reading": "ぱすかどりぶるかのはんだん",
+      "sort_key": "はすかとりふるかのはんたん|4002020000020|pass_or_dribble_decision"
+    },
+    "passing.combination.double_pass": {
+      "name_ja": "ダブルパス",
+      "reading": "だぶるぱす",
+      "sort_key": "たふるはす|22040|passing.combination.double_pass"
+    },
+    "passing.combination.overlap": {
+      "name_ja": "オーバーラップへのパス",
+      "reading": "おーばーらっぷへのぱす",
+      "sort_key": "おおはあらつふへのはす|06260140040|passing.combination.overlap"
+    },
+    "passing.combination.third_man": {
+      "name_ja": "サードマンの連携",
+      "reading": "さーどまんのれんけい",
+      "sort_key": "さあとまんのれんけい|0620000000|passing.combination.third_man"
+    },
+    "passing.combination.underlap": {
+      "name_ja": "アンダーラップへのパス",
+      "reading": "あんだーらっぷへのぱす",
+      "sort_key": "あんたあらつふへのはす|00260140040|passing.combination.underlap"
+    },
+    "passing.combination.wall": {
+      "name_ja": "壁パス（ワンツー）",
+      "reading": "かべぱすわんつー",
+      "sort_key": "かへはすわんつう|02400006|passing.combination.wall"
+    },
+    "passing.direction.backward": {
+      "name_ja": "後方へのパス",
+      "reading": "こうほうへのぱす",
+      "sort_key": "こうほうへのはす|00000040|passing.direction.backward"
+    },
+    "passing.direction.diagonal": {
+      "name_ja": "斜めのパス",
+      "reading": "ななめのぱす",
+      "sort_key": "ななめのはす|000040|passing.direction.diagonal"
+    },
+    "passing.direction.forward": {
+      "name_ja": "前方へのパス",
+      "reading": "ぜんぽうへのぱす",
+      "sort_key": "せんほうへのはす|20400040|passing.direction.forward"
+    },
+    "passing.direction.lateral": {
+      "name_ja": "横パス",
+      "reading": "よこぱす",
+      "sort_key": "よこはす|0040|passing.direction.lateral"
+    },
+    "passing.distance.long": {
+      "name_ja": "ロングパス",
+      "reading": "ろんぐぱす",
+      "sort_key": "ろんくはす|00240|passing.distance.long"
+    },
+    "passing.distance.medium": {
+      "name_ja": "ミドルパス",
+      "reading": "みどるぱす",
+      "sort_key": "みとるはす|02040|passing.distance.medium"
+    },
+    "passing.distance.short": {
+      "name_ja": "ショートパス",
+      "reading": "しょーとぱす",
+      "sort_key": "しよおとはす|016040|passing.distance.short"
+    },
+    "passing.distribution.centre_back": {
+      "name_ja": "CBからの配球",
+      "reading": "しーびーからのはいきゅう",
+      "sort_key": "しいひいからのはいきゆう|062600000010|passing.distribution.centre_back"
+    },
+    "passing.distribution.clearance": {
+      "name_ja": "クリア",
+      "reading": "くりあ",
+      "sort_key": "くりあ|000|passing.distribution.clearance"
+    },
+    "passing.distribution.goalkeeper_long": {
+      "name_ja": "GKのロングキック",
+      "reading": "じーけーのろんぐきっく",
+      "sort_key": "しいけえのろんくきつく|26060002010|passing.distribution.goalkeeper_long"
+    },
+    "passing.distribution.goalkeeper_short": {
+      "name_ja": "GKの短い配球",
+      "reading": "じーけーのみじかいはいきゅう",
+      "sort_key": "しいけえのみしかいはいきゆう|26060020000010|passing.distribution.goalkeeper_short"
+    },
+    "passing.distribution.goalkeeper_throw": {
+      "name_ja": "GKのスローイング配球",
+      "reading": "じーけーのすろーいんぐはいきゅう",
+      "sort_key": "しいけえのすろおいんくはいきゆう|2606000600200010|passing.distribution.goalkeeper_throw"
+    },
+    "passing.final.cross": {
+      "name_ja": "クロス",
+      "reading": "くろす",
+      "sort_key": "くろす|000|passing.final.cross"
+    },
+    "passing.final.cutback": {
+      "name_ja": "カットバック",
+      "reading": "かっとばっく",
+      "sort_key": "かつとはつく|010210|passing.final.cutback"
+    },
+    "passing.final.key_pass": {
+      "name_ja": "キーパス",
+      "reading": "きーぱす",
+      "sort_key": "きいはす|0640|passing.final.key_pass"
+    },
+    "passing.final.through": {
+      "name_ja": "スルーパス",
+      "reading": "するーぱす",
+      "sort_key": "するうはす|00640|passing.final.through"
+    },
+    "passing.mechanics.disguise": {
+      "name_ja": "意図を隠すパス",
+      "reading": "いとをかくすぱす",
+      "sort_key": "いとをかくすはす|00000040|passing.mechanics.disguise"
+    },
+    "passing.mechanics.spin": {
+      "name_ja": "回転",
+      "reading": "かいてん",
+      "sort_key": "かいてん|0000|passing.mechanics.spin"
+    },
+    "passing.mechanics.surface": {
+      "name_ja": "蹴る部位",
+      "reading": "けるぶい",
+      "sort_key": "けるふい|0020|passing.mechanics.surface"
+    },
+    "passing.mechanics.trajectory": {
+      "name_ja": "弾道と高さ",
+      "reading": "だんどうとたかさ",
+      "sort_key": "たんとうとたかさ|20200000|passing.mechanics.trajectory"
+    },
+    "passing.mechanics.weak_foot": {
+      "name_ja": "利き足でない足のパス",
+      "reading": "ききあしでないあしのぱす",
+      "sort_key": "ききあしてないあしのはす|000020000040|passing.mechanics.weak_foot"
+    },
+    "passing.mechanics.weight": {
+      "name_ja": "強さと届け先",
+      "reading": "つよさととどけさき",
+      "sort_key": "つよさとととけさき|000002000|passing.mechanics.weight"
+    },
+    "passing.progression.between_lines": {
+      "name_ja": "ライン間へのパス",
+      "reading": "らいんかんへのぱす",
+      "sort_key": "らいんかんへのはす|000000040|passing.progression.between_lines"
+    },
+    "passing.progression.escape": {
+      "name_ja": "逃がしのパス",
+      "reading": "にがしのぱす",
+      "sort_key": "にかしのはす|020040|passing.progression.escape"
+    },
+    "passing.progression.half_space": {
+      "name_ja": "ハーフスペースへのパス",
+      "reading": "はーふすぺーすへのぱす",
+      "sort_key": "はあふすへえすへのはす|06004600040|passing.progression.half_space"
+    },
+    "passing.progression.line_breaking": {
+      "name_ja": "ラインを割るパス",
+      "reading": "らいんをわるぱす",
+      "sort_key": "らいんをわるはす|00000040|passing.progression.line_breaking"
+    },
+    "passing.progression.press_breaking": {
+      "name_ja": "プレスを外すパス",
+      "reading": "ぷれすをはずすぱす",
+      "sort_key": "ふれすをはすすはす|400002040|passing.progression.press_breaking"
+    },
+    "passing.progression.vertical": {
+      "name_ja": "縦パス",
+      "reading": "たてぱす",
+      "sort_key": "たてはす|0040|passing.progression.vertical"
+    },
+    "passing.special.chest_layoff": {
+      "name_ja": "胸での落とし",
+      "reading": "むねでのおとし",
+      "sort_key": "むねてのおとし|0020000|passing.special.chest_layoff"
+    },
+    "passing.special.headed": {
+      "name_ja": "ヘディングパス",
+      "reading": "へでぃんぐぱす",
+      "sort_key": "へていんくはす|0210240|passing.special.headed"
+    },
+    "passing.special.nutmeg": {
+      "name_ja": "股抜きパス",
+      "reading": "またぬきぱす",
+      "sort_key": "またぬきはす|000040|passing.special.nutmeg"
+    },
+    "passing.touch.bounce": {
+      "name_ja": "バウンスパス（当てて戻す）",
+      "reading": "ばうんすぱすあててもどす",
+      "sort_key": "はうんすはすあててもとす|200040000020|passing.touch.bounce"
+    },
+    "passing.touch.one_touch": {
+      "name_ja": "ワンタッチパス",
+      "reading": "わんたっちぱす",
+      "sort_key": "わんたつちはす|0001040|passing.touch.one_touch"
+    },
+    "passing.touch.two_touch": {
+      "name_ja": "ツータッチのパス",
+      "reading": "つーたっちのぱす",
+      "sort_key": "つうたつちのはす|06010040|passing.touch.two_touch"
+    },
+    "penalty_spot_arrival": {
+      "name_ja": "ペナルティスポット付近への到着",
+      "reading": "ぺなるてぃすぽっとふきんへのとうちゃく",
+      "sort_key": "へなるていすほつとふきんへのとうちやく|4000104100000000010|penalty_spot_arrival"
+    },
+    "predicting_opponent_action": {
+      "name_ja": "相手の次の動作の予測",
+      "reading": "あいてのつぎのどうさのよそく",
+      "sort_key": "あいてのつきのとうさのよそく|00000202000000|predicting_opponent_action"
+    },
+    "predicting_pass": {
+      "name_ja": "パスの予測",
+      "reading": "ぱすのよそく",
+      "sort_key": "はすのよそく|400000|predicting_pass"
+    },
+    "predicting_second_ball": {
+      "name_ja": "こぼれ球の予測",
+      "reading": "こぼれたまのよそく",
+      "sort_key": "こほれたまのよそく|020000000|predicting_second_ball"
+    },
+    "press_and_screen": {
+      "name_ja": "寄せる役とパスコースを消す役",
+      "reading": "よせるやくとぱすこーすをけすやく",
+      "sort_key": "よせるやくとはすこおすをけすやく|0000004006000000|press_and_screen"
+    },
+    "prospective_control": {
+      "name_ja": "先を見た行動の調整",
+      "reading": "さきをみたこうどうのちょうせい",
+      "sort_key": "さきをみたこうとうのちようせい|000000020001000|prospective_control"
+    },
+    "reactive_agility": {
+      "name_ja": "反応的敏捷性",
+      "reading": "はんのうてきびんしょうせい",
+      "sort_key": "はんのうてきひんしようせい|0000002001000|reactive_agility"
+    },
+    "ready_position": {
+      "name_ja": "構え",
+      "reading": "かまえ",
+      "sort_key": "かまえ|000|ready_position"
+    },
+    "rebound_positioning": {
+      "name_ja": "こぼれ球への位置取り",
+      "reading": "こぼれたまへのいちとり",
+      "sort_key": "こほれたまへのいちとり|02000000000|rebound_positioning"
+    },
+    "recovering_balance": {
+      "name_ja": "崩れからの立て直し",
+      "reading": "くずれからのたてなおし",
+      "sort_key": "くすれからのたてなおし|02000000000|recovering_balance"
+    },
+    "recovery_run": {
+      "name_ja": "帰陣の走り",
+      "reading": "きじんのはしり",
+      "sort_key": "きしんのはしり|0200000|recovery_run"
+    },
+    "refocusing_after_error": {
+      "name_ja": "ミスの後の切り替え",
+      "reading": "みすのあとのきりかえ",
+      "sort_key": "みすのあとのきりかえ|0000000000|refocusing_after_error"
+    },
+    "repeated_sprint_ability": {
+      "name_ja": "繰り返しスプリント能力",
+      "reading": "くりかえしすぷりんとのうりょく",
+      "sort_key": "くりかえしすふりんとのうりよく|000000400000010|repeated_sprint_ability"
+    },
+    "risk_judgement": {
+      "name_ja": "リスク判断",
+      "reading": "りすくはんだん",
+      "sort_key": "りすくはんたん|0000020|risk_judgement"
+    },
+    "rotation_execution": {
+      "name_ja": "ローテーションの実行",
+      "reading": "ろーてーしょんのじっこう",
+      "sort_key": "ろおてえしよんのしつこう|060601002100|rotation_execution"
+    },
+    "scanning": {
+      "name_ja": "スキャニング",
+      "reading": "すきゃにんぐ",
+      "sort_key": "すきやにんく|001002|scanning"
+    },
+    "screening_run_off_ball": {
+      "name_ja": "進路を塞ぐ動き",
+      "reading": "しんろをふさぐうごき",
+      "sort_key": "しんろをふさくうこき|0000002020|screening_run_off_ball"
+    },
+    "second_ball_movement": {
+      "name_ja": "セカンドボールへの動き",
+      "reading": "せかんどぼーるへのうごき",
+      "sort_key": "せかんとほおるへのうこき|000226000020|second_ball_movement"
+    },
+    "seeing_far_side": {
+      "name_ja": "遠いサイドを見る",
+      "reading": "とおいさいどをみる",
+      "sort_key": "とおいさいとをみる|000002000|seeing_far_side"
+    },
+    "seeing_next_pass": {
+      "name_ja": "次のパスまで見る",
+      "reading": "つぎのぱすまでみる",
+      "sort_key": "つきのはすまてみる|020400200|seeing_next_pass"
+    },
+    "seeing_through_lines": {
+      "name_ja": "ラインの向こうを見る",
+      "reading": "らいんのむこうをみる",
+      "sort_key": "らいんのむこうをみる|0000000000|seeing_through_lines"
+    },
+    "set_back": {
+      "name_ja": "落とし",
+      "reading": "おとし",
+      "sort_key": "おとし|000|set_back"
+    },
+    "shielding_with_body": {
+      "name_ja": "身体でボールを守る",
+      "reading": "しんたいでぼーるをまもる",
+      "sort_key": "しんたいてほおるをまもる|000022600000|shielding_with_body"
+    },
+    "shoulder_to_shoulder": {
+      "name_ja": "肩と肩の競り合い",
+      "reading": "かたとかたのせりあい",
+      "sort_key": "かたとかたのせりあい|0000000000|shoulder_to_shoulder"
+    },
+    "single_leg_balance": {
+      "name_ja": "片足のバランス",
+      "reading": "かたあしのばらんす",
+      "sort_key": "かたあしのはらんす|000002000|single_leg_balance"
+    },
+    "situational_probabilities": {
+      "name_ja": "状況の確率の読み",
+      "reading": "じょうきょうのかくりつのよみ",
+      "sort_key": "しようきようのかくりつのよみ|21001000000000|situational_probabilities"
+    },
+    "spatial_awareness": {
+      "name_ja": "空間認識",
+      "reading": "くうかんにんしき",
+      "sort_key": "くうかんにんしき|00000000|spatial_awareness"
+    },
+    "speed_of_combination": {
+      "name_ja": "連携の速度",
+      "reading": "れんけいのそくど",
+      "sort_key": "れんけいのそくと|00000002|speed_of_combination"
+    },
+    "staggering_position": {
+      "name_ja": "高さをずらして立つ",
+      "reading": "たかさをずらしてたつ",
+      "sort_key": "たかさをすらしてたつ|0000200000|staggering_position"
+    },
+    "strength_capacity": {
+      "name_ja": "筋力の能力",
+      "reading": "きんりょくののうりょく",
+      "sort_key": "きんりよくののうりよく|00010000010|strength_capacity"
+    },
+    "sustained_concentration": {
+      "name_ja": "集中の維持",
+      "reading": "しゅうちゅうのいじ",
+      "sort_key": "しゆうちゆうのいし|010010002|sustained_concentration"
+    },
+    "switching_markers": {
+      "name_ja": "担当の入れ替え",
+      "reading": "たんとうのいれかえ",
+      "sort_key": "たんとうのいれかえ|000000000|switching_markers"
+    },
+    "takeover": {
+      "name_ja": "テイクオーバー",
+      "reading": "ていくおーばー",
+      "sort_key": "ていくおおはあ|0000626|takeover"
+    },
+    "tempo_judgement": {
+      "name_ja": "テンポの判断",
+      "reading": "てんぽのはんだん",
+      "sort_key": "てんほのはんたん|00400020|tempo_judgement"
+    },
+    "third_man": {
+      "name_ja": "サードマン",
+      "reading": "さーどまん",
+      "sort_key": "さあとまん|06200|third_man"
+    },
+    "timing_run_to_pass": {
+      "name_ja": "パスに合わせた走り出し",
+      "reading": "ぱすにあわせたはしりだし",
+      "sort_key": "はすにあわせたはしりたし|400000000020|timing_run_to_pass"
+    },
+    "triangle_combination": {
+      "name_ja": "トライアングル",
+      "reading": "とらいあんぐる",
+      "sort_key": "とらいあんくる|0000020|triangle_combination"
+    },
+    "underlap": {
+      "name_ja": "アンダーラップ",
+      "reading": "あんだーらっぷ",
+      "sort_key": "あんたあらつふ|0026014|underlap"
+    },
+    "vacate_space": {
+      "name_ja": "スペースを空ける",
+      "reading": "すぺーすをあける",
+      "sort_key": "すへえすをあける|04600000|vacate_space"
+    },
+    "verbal_communication": {
+      "name_ja": "声による伝達",
+      "reading": "こえによるでんたつ",
+      "sort_key": "こえによるてんたつ|000002000|verbal_communication"
+    },
+    "vertical_jump_technique": {
+      "name_ja": "垂直跳びの技術",
+      "reading": "すいちょくとびのぎじゅつ",
+      "sort_key": "すいちよくとひのきしゆつ|000100202210|vertical_jump_technique"
+    },
+    "visual_search": {
+      "name_ja": "視覚探索",
+      "reading": "しかくたんさく",
+      "sort_key": "しかくたんさく|0000000|visual_search"
+    },
+    "when_to_release_ball": {
+      "name_ja": "ボールを離す時刻の判断",
+      "reading": "ぼーるをはなすじこくのはんだん",
+      "sort_key": "ほおるをはなすしこくのはんたん|260000020000020|when_to_release_ball"
+    },
+    "width_positioning": {
+      "name_ja": "幅を取る",
+      "reading": "はばをとる",
+      "sort_key": "ははをとる|02000|width_positioning"
+    },
+    "adjustment_steps": {
+      "name_ja": "調整の小さいステップ",
+      "reading": "ちょうせいのちいさいすてっぷ",
+      "sort_key": "ちようせいのちいさいすてつふ|01000000000014|adjustment_steps"
+    },
+    "advance_cues": {
+      "name_ja": "事前の手がかり",
+      "reading": "じぜんのてがかり",
+      "sort_key": "しせんのてかかり|22000200|advance_cues"
+    },
+    "aerial_restarts.heading.attacking.back_across": {
+      "name_ja": "折り返すヘディング",
+      "reading": "おりかえすへでぃんぐ",
+      "sort_key": "おりかえすへていんく|0000002102|aerial_restarts.heading.attacking.back_across"
+    },
+    "aerial_restarts.heading.attacking.diving": {
+      "name_ja": "ダイビングヘッド",
+      "reading": "だいびんぐへっど",
+      "sort_key": "たいひんくへつと|20202012|aerial_restarts.heading.attacking.diving"
+    },
+    "aerial_restarts.heading.attacking.downward": {
+      "name_ja": "叩きつけるヘディング",
+      "reading": "たたきつけるへでぃんぐ",
+      "sort_key": "たたきつけるへていんく|00000002102|aerial_restarts.heading.attacking.downward"
+    },
+    "aerial_restarts.heading.attacking.glancing": {
+      "name_ja": "そらすヘディング",
+      "reading": "そらすへでぃんぐ",
+      "sort_key": "そらすへていんく|00002102|aerial_restarts.heading.attacking.glancing"
+    },
+    "aerial_restarts.heading.attacking.looping": {
+      "name_ja": "ループ気味のヘディング",
+      "reading": "るーぷぎみのへでぃんぐ",
+      "sort_key": "るうふきみのへていんく|06420002102|aerial_restarts.heading.attacking.looping"
+    },
+    "aerial_restarts.heading.defensive.back_header": {
+      "name_ja": "GKへのヘディングの戻し",
+      "reading": "じーけーへのへでぃんぐのもどし",
+      "sort_key": "しいけえへのへていんくのもとし|260600021020020|aerial_restarts.heading.defensive.back_header"
+    },
+    "aerial_restarts.heading.defensive.clearance": {
+      "name_ja": "ヘディングクリア",
+      "reading": "へでぃんぐくりあ",
+      "sort_key": "へていんくくりあ|02102000|aerial_restarts.heading.defensive.clearance"
+    },
+    "aerial_restarts.heading.link.flick_on": {
+      "name_ja": "フリックオン（そらし）",
+      "reading": "ふりっくおんそらし",
+      "sort_key": "ふりつくおんそらし|001000000|aerial_restarts.heading.link.flick_on"
+    },
+    "aerial_restarts.heading.link.headed_pass": {
+      "name_ja": "ヘディングパス",
+      "reading": "へでぃんぐぱす",
+      "sort_key": "へていんくはす|0210240|aerial_restarts.heading.link.headed_pass"
+    },
+    "aerial_restarts.heading.link.knockdown": {
+      "name_ja": "落としのヘディング",
+      "reading": "おとしのへでぃんぐ",
+      "sort_key": "おとしのへていんく|000002102|aerial_restarts.heading.link.knockdown"
+    },
+    "aerial_restarts.heading.mechanics.attack_ball": {
+      "name_ja": "ボールへ向かう",
+      "reading": "ぼーるへむかう",
+      "sort_key": "ほおるへむかう|2600000|aerial_restarts.heading.mechanics.attack_ball"
+    },
+    "aerial_restarts.heading.mechanics.forehead": {
+      "name_ja": "額で捉える",
+      "reading": "ひたいでとらえる",
+      "sort_key": "ひたいてとらえる|00020000|aerial_restarts.heading.mechanics.forehead"
+    },
+    "aerial_restarts.heading.mechanics.jump_one_foot": {
+      "name_ja": "片足踏み切り",
+      "reading": "かたあしふみきり",
+      "sort_key": "かたあしふみきり|00000000|aerial_restarts.heading.mechanics.jump_one_foot"
+    },
+    "aerial_restarts.heading.mechanics.jump_two_feet": {
+      "name_ja": "両足踏み切り",
+      "reading": "りょうあしふみきり",
+      "sort_key": "りようあしふみきり|010000000|aerial_restarts.heading.mechanics.jump_two_feet"
+    },
+    "aerial_restarts.heading.mechanics.timing": {
+      "name_ja": "最高点でのタイミング",
+      "reading": "さいこうてんでのたいみんぐ",
+      "sort_key": "さいこうてんてのたいみんく|0000002000002|aerial_restarts.heading.mechanics.timing"
+    },
+    "aerial_restarts.heading.mechanics.trunk": {
+      "name_ja": "体幹と首のしなり",
+      "reading": "たいかんとくびのしなり",
+      "sort_key": "たいかんとくひのしなり|00000020000|aerial_restarts.heading.mechanics.trunk"
+    },
+    "aerial_restarts.set_pieces.corner.direct": {
+      "name_ja": "直接ゴールを狙うCK",
+      "reading": "ちょくせつごーるをねらうしーけー",
+      "sort_key": "ちよくせつこおるをねらうしいけえ|0100026000000606|aerial_restarts.set_pieces.corner.direct"
+    },
+    "aerial_restarts.set_pieces.corner.edge_of_box": {
+      "name_ja": "エリア手前へのCK",
+      "reading": "えりあてまえへのしーけー",
+      "sort_key": "えりあてまえへのしいけえ|000000000606|aerial_restarts.set_pieces.corner.edge_of_box"
+    },
+    "aerial_restarts.set_pieces.corner.far_post": {
+      "name_ja": "ファーポストCK",
+      "reading": "ふぁーぽすとしーけー",
+      "sort_key": "ふああほすとしいけえ|0164000606|aerial_restarts.set_pieces.corner.far_post"
+    },
+    "aerial_restarts.set_pieces.corner.inswinging": {
+      "name_ja": "インスイングCK",
+      "reading": "いんすいんぐしーけー",
+      "sort_key": "いんすいんくしいけえ|0000020606|aerial_restarts.set_pieces.corner.inswinging"
+    },
+    "aerial_restarts.set_pieces.corner.low": {
+      "name_ja": "低いCK",
+      "reading": "ひくいしーけー",
+      "sort_key": "ひくいしいけえ|0000606|aerial_restarts.set_pieces.corner.low"
+    },
+    "aerial_restarts.set_pieces.corner.near_post": {
+      "name_ja": "ニアポストCK",
+      "reading": "にあぽすとしーけー",
+      "sort_key": "にあほすとしいけえ|004000606|aerial_restarts.set_pieces.corner.near_post"
+    },
+    "aerial_restarts.set_pieces.corner.outswinging": {
+      "name_ja": "アウトスイングCK",
+      "reading": "あうとすいんぐしーけー",
+      "sort_key": "あうとすいんくしいけえ|00000020606|aerial_restarts.set_pieces.corner.outswinging"
+    },
+    "aerial_restarts.set_pieces.corner.short": {
+      "name_ja": "ショートコーナー",
+      "reading": "しょーとこーなー",
+      "sort_key": "しよおとこおなあ|01600606|aerial_restarts.set_pieces.corner.short"
+    },
+    "aerial_restarts.set_pieces.free_kick.delivery": {
+      "name_ja": "FKの配球",
+      "reading": "えふけーのはいきゅう",
+      "sort_key": "えふけえのはいきゆう|0006000010|aerial_restarts.set_pieces.free_kick.delivery"
+    },
+    "aerial_restarts.set_pieces.free_kick.direct": {
+      "name_ja": "直接FK",
+      "reading": "ちょくせつえふけー",
+      "sort_key": "ちよくせつえふけえ|010000006|aerial_restarts.set_pieces.free_kick.direct"
+    },
+    "aerial_restarts.set_pieces.free_kick.indirect": {
+      "name_ja": "間接FK",
+      "reading": "かんせつえふけー",
+      "sort_key": "かんせつえふけえ|00000006|aerial_restarts.set_pieces.free_kick.indirect"
+    },
+    "aerial_restarts.set_pieces.free_kick.routine": {
+      "name_ja": "FKの仕掛け",
+      "reading": "えふけーのしかけ",
+      "sort_key": "えふけえのしかけ|00060000|aerial_restarts.set_pieces.free_kick.routine"
+    },
+    "aerial_restarts.set_pieces.penalty.central": {
+      "name_ja": "中央へのPK",
+      "reading": "ちゅうおうへのぴーけー",
+      "sort_key": "ちゆうおうへのひいけえ|01000004606|aerial_restarts.set_pieces.penalty.central"
+    },
+    "aerial_restarts.set_pieces.penalty.keeper_dependent": {
+      "name_ja": "GKを見て決めるPK",
+      "reading": "じーけーをみてきめるぴーけー",
+      "sort_key": "しいけえをみてきめるひいけえ|26060000004606|aerial_restarts.set_pieces.penalty.keeper_dependent"
+    },
+    "aerial_restarts.set_pieces.penalty.keeper_independent": {
+      "name_ja": "決めたコースへ蹴るPK",
+      "reading": "きめたこーすへけるぴーけー",
+      "sort_key": "きめたこおすへけるひいけえ|0000600004606|aerial_restarts.set_pieces.penalty.keeper_independent"
+    },
+    "aerial_restarts.set_pieces.penalty.panenka": {
+      "name_ja": "パネンカ",
+      "reading": "ぱねんか",
+      "sort_key": "はねんか|4000|aerial_restarts.set_pieces.penalty.panenka"
+    },
+    "aerial_restarts.set_pieces.penalty.placed": {
+      "name_ja": "コースへ置くPK",
+      "reading": "こーすへおくぴーけー",
+      "sort_key": "こおすへおくひいけえ|0600004606|aerial_restarts.set_pieces.penalty.placed"
+    },
+    "aerial_restarts.set_pieces.penalty.power": {
+      "name_ja": "威力のPK",
+      "reading": "いりょくのぴーけー",
+      "sort_key": "いりよくのひいけえ|001004606|aerial_restarts.set_pieces.penalty.power"
+    },
+    "aerial_restarts.set_pieces.penalty.run_up": {
+      "name_ja": "PKの助走",
+      "reading": "ぴーけーのじょそう",
+      "sort_key": "ひいけえのしよそう|460602100|aerial_restarts.set_pieces.penalty.run_up"
+    },
+    "aerial_restarts.throw_in.long.flat": {
+      "name_ja": "低く速いロングスロー",
+      "reading": "ひくくはやいろんぐすろー",
+      "sort_key": "ひくくはやいろんくすろお|000000002006|aerial_restarts.throw_in.long.flat"
+    },
+    "aerial_restarts.throw_in.long.into_box": {
+      "name_ja": "エリア内へのロングスロー",
+      "reading": "えりあないへのろんぐすろー",
+      "sort_key": "えりあないへのろんくすろお|0000000002006|aerial_restarts.throw_in.long.into_box"
+    },
+    "aerial_restarts.throw_in.short.return": {
+      "name_ja": "投げて受け直す",
+      "reading": "なげてうけなおす",
+      "sort_key": "なけてうけなおす|02000000|aerial_restarts.throw_in.short.return"
+    },
+    "back_to_goal_positioning": {
+      "name_ja": "ゴールに背を向けて構える",
+      "reading": "ごーるにせをむけてかまえる",
+      "sort_key": "こおるにせをむけてかまえる|2600000000000|back_to_goal_positioning"
+    },
+    "blindside_positioning": {
+      "name_ja": "視野外に立つ",
+      "reading": "しやがいにたつ",
+      "sort_key": "しやかいにたつ|0020000|blindside_positioning"
+    },
+    "braking_steps": {
+      "name_ja": "ブレーキのステップ",
+      "reading": "ぶれーきのすてっぷ",
+      "sort_key": "ふれえきのすてつふ|206000014|braking_steps"
+    },
+    "break_midfield_line_run": {
+      "name_ja": "中盤ラインを越える受け",
+      "reading": "ちゅうばんらいんをこえるうけ",
+      "sort_key": "ちゆうはんらいんをこえるうけ|01020000000000|break_midfield_line_run"
+    },
+    "calling_for_ball": {
+      "name_ja": "ボールを呼ぶ",
+      "reading": "ぼーるをよぶ",
+      "sort_key": "ほおるをよふ|260002|calling_for_ball"
+    },
+    "come_short": {
+      "name_ja": "受けに来る動き",
+      "reading": "うけにくるうごき",
+      "sort_key": "うけにくるうこき|00000020|come_short"
+    },
+    "control.body_orientation.closed.back_to_goal": {
+      "name_ja": "ゴールに背を向けて受ける",
+      "reading": "ごーるにせをむけてうける",
+      "sort_key": "こおるにせをむけてうける|260000000000|control.body_orientation.closed.back_to_goal"
+    },
+    "control.body_orientation.foot_placement.across_body": {
+      "name_ja": "体を横切らせて受ける",
+      "reading": "からだをよこぎらせてうける",
+      "sort_key": "からたをよこきらせてうける|0020002000000|control.body_orientation.foot_placement.across_body"
+    },
+    "control.body_orientation.foot_placement.back_foot": {
+      "name_ja": "後ろ足で受ける",
+      "reading": "うしろあしでうける",
+      "sort_key": "うしろあしてうける|000002000|control.body_orientation.foot_placement.back_foot"
+    },
+    "control.body_orientation.foot_placement.front_foot": {
+      "name_ja": "前足で受ける",
+      "reading": "まえあしでうける",
+      "sort_key": "まえあしてうける|00002000|control.body_orientation.foot_placement.front_foot"
+    },
+    "control.body_orientation.open.half_turn": {
+      "name_ja": "ハーフターンで受ける",
+      "reading": "はーふたーんでうける",
+      "sort_key": "はあふたあんてうける|0600602000|control.body_orientation.open.half_turn"
+    },
+    "control.body_orientation.open.three_quarter": {
+      "name_ja": "スリークォーターの向き",
+      "reading": "すりーくぉーたーのむき",
+      "sort_key": "すりいくおおたあのむき|00601606000|control.body_orientation.open.three_quarter"
+    },
+    "control.body_orientation.preparation.on_toes": {
+      "name_ja": "つま先立ちの構え",
+      "reading": "つまさきだちのかまえ",
+      "sort_key": "つまさきたちのかまえ|0000200000|control.body_orientation.preparation.on_toes"
+    },
+    "control.body_orientation.preparation.scan_then_shape": {
+      "name_ja": "見てから向きを作る",
+      "reading": "みてからむきをつくる",
+      "sort_key": "みてからむきをつくる|0000000000|control.body_orientation.preparation.scan_then_shape"
+    },
+    "control.body_orientation.preparation.separation_step": {
+      "name_ja": "受ける前の一歩の剥がし",
+      "reading": "うけるまえのいっぽのはがし",
+      "sort_key": "うけるまえのいつほのはかし|0000000140020|control.body_orientation.preparation.separation_step"
+    },
+    "control.carrying.at_speed.open_field": {
+      "name_ja": "開けた空間でのキャリー",
+      "reading": "ひらけたくうかんでのきゃりー",
+      "sort_key": "ひらけたくうかんてのきやりい|00000000200106|control.carrying.at_speed.open_field"
+    },
+    "control.carrying.at_speed.under_chase": {
+      "name_ja": "追走されながらのキャリー",
+      "reading": "ついそうされながらのきゃりー",
+      "sort_key": "ついそうされなからのきやりい|00000002000106|control.carrying.at_speed.under_chase"
+    },
+    "control.carrying.direction.diagonal": {
+      "name_ja": "斜めへ運ぶ",
+      "reading": "ななめへはこぶ",
+      "sort_key": "ななめへはこふ|0000002|control.carrying.direction.diagonal"
+    },
+    "control.carrying.direction.inside": {
+      "name_ja": "中へ切り込むキャリー",
+      "reading": "なかへきりこむきゃりー",
+      "sort_key": "なかへきりこむきやりい|00000000106|control.carrying.direction.inside"
+    },
+    "control.carrying.direction.outside": {
+      "name_ja": "外へ開くキャリー",
+      "reading": "そとへひらくきゃりー",
+      "sort_key": "そとへひらくきやりい|0000000106|control.carrying.direction.outside"
+    },
+    "control.carrying.direction.retention": {
+      "name_ja": "保持のための運び",
+      "reading": "ほじのためのはこび",
+      "sort_key": "ほしのためのはこひ|020000002|control.carrying.direction.retention"
+    },
+    "control.carrying.direction.vertical": {
+      "name_ja": "縦へ運ぶ",
+      "reading": "たてへはこぶ",
+      "sort_key": "たてへはこふ|000002|control.carrying.direction.vertical"
+    },
+    "control.decision.risk_by_zone.final_third": {
+      "name_ja": "敵陣での挑戦",
+      "reading": "てきじんでのちょうせん",
+      "sort_key": "てきしんてのちようせん|00202001000|control.decision.risk_by_zone.final_third"
+    },
+    "control.decision.risk_by_zone.own_third": {
+      "name_ja": "自陣での安全な扱い",
+      "reading": "じじんでのあんぜんなあつかい",
+      "sort_key": "ししんてのあんせんなあつかい|22020002000000|control.decision.risk_by_zone.own_third"
+    },
+    "control.dribbling.beat.change_pace": {
+      "name_ja": "緩急で抜く",
+      "reading": "かんきゅうでぬく",
+      "sort_key": "かんきゆうてぬく|00010200|control.dribbling.beat.change_pace"
+    },
+    "control.dribbling.beat.contact": {
+      "name_ja": "接触しながら抜く",
+      "reading": "せっしょくしながらぬく",
+      "sort_key": "せつしよくしなからぬく|01010002000|control.dribbling.beat.contact"
+    },
+    "control.dribbling.beat.either_side": {
+      "name_ja": "両側へ抜ける脅威",
+      "reading": "りょうがわへぬけるきょうい",
+      "sort_key": "りようかわへぬけるきようい|0102000000100|control.dribbling.beat.either_side"
+    },
+    "control.dribbling.beat.knock_past": {
+      "name_ja": "蹴り出して追う",
+      "reading": "けりだしておう",
+      "sort_key": "けりたしておう|0020000|control.dribbling.beat.knock_past"
+    },
+    "control.dribbling.beat.over": {
+      "name_ja": "上を越す",
+      "reading": "うえをこす",
+      "sort_key": "うえをこす|00000|control.dribbling.beat.over"
+    },
+    "control.dribbling.beat.through_legs": {
+      "name_ja": "股を抜く",
+      "reading": "またをぬく",
+      "sort_key": "またをぬく|00000|control.dribbling.beat.through_legs"
+    },
+    "control.dribbling.beat.unbalance": {
+      "name_ja": "重心を外して抜く",
+      "reading": "じゅうしんをはずしてぬく",
+      "sort_key": "しゆうしんをはすしてぬく|210000020000|control.dribbling.beat.unbalance"
+    },
+    "control.dribbling.combination.dummy": {
+      "name_ja": "スルーで味方へ",
+      "reading": "するーでみかたへ",
+      "sort_key": "するうてみかたへ|00620000|control.dribbling.combination.dummy"
+    },
+    "control.dribbling.combination.pared": {
+      "name_ja": "ワンツー",
+      "reading": "わんつー",
+      "sort_key": "わんつう|0006|control.dribbling.combination.pared"
+    },
+    "control.dribbling.feint.body": {
+      "name_ja": "ボディフェイント",
+      "reading": "ぼでぃふぇいんと",
+      "sort_key": "ほていふえいんと|22101000|control.dribbling.feint.body"
+    },
+    "control.dribbling.feint.eyes": {
+      "name_ja": "視線のフェイント",
+      "reading": "しせんのふぇいんと",
+      "sort_key": "しせんのふえいんと|000001000|control.dribbling.feint.eyes"
+    },
+    "control.dribbling.feint.pass_fake": {
+      "name_ja": "パスフェイク",
+      "reading": "ぱすふぇいく",
+      "sort_key": "はすふえいく|400100|control.dribbling.feint.pass_fake"
+    },
+    "control.dribbling.feint.shot_fake": {
+      "name_ja": "シュートフェイク",
+      "reading": "しゅーとふぇいく",
+      "sort_key": "しゆうとふえいく|01600100|control.dribbling.feint.shot_fake"
+    },
+    "control.dribbling.feint.step": {
+      "name_ja": "ステップフェイント",
+      "reading": "すてっぷふぇいんと",
+      "sort_key": "すてつふふえいんと|001401000|control.dribbling.feint.step"
+    },
+    "control.dribbling.feint.without_ball": {
+      "name_ja": "ボールに触れないフェイント",
+      "reading": "ぼーるにふれないふぇいんと",
+      "sort_key": "ほおるにふれないふえいんと|2600000001000|control.dribbling.feint.without_ball"
+    },
+    "control.dribbling.moves.croqueta": {
+      "name_ja": "ラ・クロケータ",
+      "reading": "らくろけーた",
+      "sort_key": "らくろけえた|000060|control.dribbling.moves.croqueta"
+    },
+    "control.dribbling.moves.elastica": {
+      "name_ja": "エラスティコ",
+      "reading": "えらすてぃこ",
+      "sort_key": "えらすていこ|000010|control.dribbling.moves.elastica"
+    },
+    "control.dribbling.moves.hocus_pocus": {
+      "name_ja": "ホーカスポーカス",
+      "reading": "ほーかすぽーかす",
+      "sort_key": "ほおかすほおかす|06004600|control.dribbling.moves.hocus_pocus"
+    },
+    "control.dribbling.moves.laces_flick": {
+      "name_ja": "ラボーナ系のすくい",
+      "reading": "らぼーなけいのすくい",
+      "sort_key": "らほおなけいのすくい|0260000000|control.dribbling.moves.laces_flick"
+    },
+    "control.dribbling.moves.nutmeg": {
+      "name_ja": "股抜き",
+      "reading": "またぬき",
+      "sort_key": "またぬき|0000|control.dribbling.moves.nutmeg"
+    },
+    "control.dribbling.moves.rainbow": {
+      "name_ja": "レインボーフリック",
+      "reading": "れいんぼーふりっく",
+      "sort_key": "れいんほおふりつく|000260010|control.dribbling.moves.rainbow"
+    },
+    "control.dribbling.moves.roulette": {
+      "name_ja": "ルーレット",
+      "reading": "るーれっと",
+      "sort_key": "るうれつと|06010|control.dribbling.moves.roulette"
+    },
+    "control.dribbling.moves.scissors": {
+      "name_ja": "シザース",
+      "reading": "しざーす",
+      "sort_key": "しさあす|0260|control.dribbling.moves.scissors"
+    },
+    "control.dribbling.moves.sombrero": {
+      "name_ja": "ソンブレーロ",
+      "reading": "そんぶれーろ",
+      "sort_key": "そんふれえろ|002060|control.dribbling.moves.sombrero"
+    },
+    "control.dribbling.situations.goalkeeper": {
+      "name_ja": "GKとの1対1",
+      "reading": "じーけーとのいちたいいち",
+      "sort_key": "しいけえとのいちたいいち|260600000000|control.dribbling.situations.goalkeeper"
+    },
+    "control.dribbling.situations.isolated_wing": {
+      "name_ja": "サイドの孤立1対1",
+      "reading": "さいどのこりついちたいいち",
+      "sort_key": "さいとのこりついちたいいち|0020000000000|control.dribbling.situations.isolated_wing"
+    },
+    "control.dribbling.situations.multiple": {
+      "name_ja": "複数人を縫う",
+      "reading": "ふくすうにんをぬう",
+      "sort_key": "ふくすうにんをぬう|000000000|control.dribbling.situations.multiple"
+    },
+    "control.dribbling.situations.retreating": {
+      "name_ja": "後退する守備者相手",
+      "reading": "こうたいするしゅびしゃあいて",
+      "sort_key": "こうたいするしゆひしやあいて|00000001201000|control.dribbling.situations.retreating"
+    },
+    "control.dribbling.situations.set_defender": {
+      "name_ja": "構えた守備者相手",
+      "reading": "かまえたしゅびしゃあいて",
+      "sort_key": "かまえたしゆひしやあいて|000001201000|control.dribbling.situations.set_defender"
+    },
+    "control.receiving.by_ball.aerial": {
+      "name_ja": "高球のトラップ",
+      "reading": "たかたまのとらっぷ",
+      "sort_key": "たかたまのとらつふ|000000014|control.receiving.by_ball.aerial"
+    },
+    "control.receiving.by_ball.bouncing": {
+      "name_ja": "バウンドボールのトラップ",
+      "reading": "ばうんどぼーるのとらっぷ",
+      "sort_key": "はうんとほおるのとらつふ|200226000014|control.receiving.by_ball.bouncing"
+    },
+    "control.receiving.by_ball.ground": {
+      "name_ja": "グラウンダーのトラップ",
+      "reading": "ぐらうんだーのとらっぷ",
+      "sort_key": "くらうんたあのとらつふ|20002600014|control.receiving.by_ball.ground"
+    },
+    "control.receiving.by_ball.spinning": {
+      "name_ja": "回転ボールの処理",
+      "reading": "かいてんぼーるのしょり",
+      "sort_key": "かいてんほおるのしより|00002600010|control.receiving.by_ball.spinning"
+    },
+    "control.receiving.classical.amortiguamiento": {
+      "name_ja": "衝撃吸収",
+      "reading": "しょうげききゅうしゅう",
+      "sort_key": "しようけききゆうしゆう|01020010010|control.receiving.classical.amortiguamiento"
+    },
+    "control.receiving.classical.parada": {
+      "name_ja": "完全停止",
+      "reading": "かんぜんていし",
+      "sort_key": "かんせんていし|0020000|control.receiving.classical.parada"
+    },
+    "control.receiving.classical.semiparada": {
+      "name_ja": "半停止",
+      "reading": "はんていし",
+      "sort_key": "はんていし|00000|control.receiving.classical.semiparada"
+    },
+    "control.receiving.on_move.checking_back": {
+      "name_ja": "戻りながら受ける",
+      "reading": "もどりながらうける",
+      "sort_key": "もとりなからうける|020020000|control.receiving.on_move.checking_back"
+    },
+    "control.receiving.on_move.sprinting": {
+      "name_ja": "全力走での受け",
+      "reading": "ぜんりょくそうでのうけ",
+      "sort_key": "せんりよくそうてのうけ|20010002000|control.receiving.on_move.sprinting"
+    },
+    "control.receiving.oriented.away_from_pressure": {
+      "name_ja": "プレスと逆へ置く",
+      "reading": "ぷれすとぎゃくへおく",
+      "sort_key": "ふれすときやくへおく|4000210000|control.receiving.oriented.away_from_pressure"
+    },
+    "control.receiving.oriented.control_pass": {
+      "name_ja": "コントロール即パス",
+      "reading": "こんとろーるそくぱす",
+      "sort_key": "こんとろおるそくはす|0000600040|control.receiving.oriented.control_pass"
+    },
+    "control.receiving.oriented.forward": {
+      "name_ja": "前へ運ぶファーストタッチ",
+      "reading": "まえへはこぶふぁーすとたっち",
+      "sort_key": "まえへはこふふああすとたつち|00000201600010|control.receiving.oriented.forward"
+    },
+    "control.receiving.oriented.into_space": {
+      "name_ja": "空きスペースへ置く",
+      "reading": "あきすぺーすへおく",
+      "sort_key": "あきすへえすへおく|000460000|control.receiving.oriented.into_space"
+    },
+    "control.receiving.oriented.let_run": {
+      "name_ja": "スルーして受ける",
+      "reading": "するーしてうける",
+      "sort_key": "するうしてうける|00600000|control.receiving.oriented.let_run"
+    },
+    "control.receiving.oriented.with_feint": {
+      "name_ja": "フェイント付きコントロール",
+      "reading": "ふぇいんとつきこんとろーる",
+      "sort_key": "ふえいんとつきこんとろおる|0100000000060|control.receiving.oriented.with_feint"
+    },
+    "control.receiving.under_pressure.blind_side": {
+      "name_ja": "死角からのプレス下",
+      "reading": "しかくからのぷれすか",
+      "sort_key": "しかくからのふれすか|0000004000|control.receiving.under_pressure.blind_side"
+    },
+    "control.receiving.under_pressure.tight": {
+      "name_ja": "密着マーク下で受ける",
+      "reading": "みっちゃくまーくかでうける",
+      "sort_key": "みつちやくまあくかてうける|0101006002000|control.receiving.under_pressure.tight"
+    },
+    "control.shielding.post_up.roll_off": {
+      "name_ja": "背負いから反転",
+      "reading": "せおいからはんてん",
+      "sort_key": "せおいからはんてん|000000000|control.shielding.post_up.roll_off"
+    },
+    "control.surfaces.body.chest": {
+      "name_ja": "胸トラップ",
+      "reading": "むねとらっぷ",
+      "sort_key": "むねとらつふ|000014|control.surfaces.body.chest"
+    },
+    "control.surfaces.body.head": {
+      "name_ja": "頭でのコントロール",
+      "reading": "あたまでのこんとろーる",
+      "sort_key": "あたまてのこんとろおる|00020000060|control.surfaces.body.head"
+    },
+    "control.surfaces.body.shoulder": {
+      "name_ja": "肩・上体での処理",
+      "reading": "かたじょうたいでのしょり",
+      "sort_key": "かたしようたいてのしより|002100020010|control.surfaces.body.shoulder"
+    },
+    "control.surfaces.body.thigh": {
+      "name_ja": "腿トラップ",
+      "reading": "ももとらっぷ",
+      "sort_key": "ももとらつふ|000014|control.surfaces.body.thigh"
+    },
+    "control.surfaces.foot.heel": {
+      "name_ja": "かかと",
+      "reading": "かかと",
+      "sort_key": "かかと|000|control.surfaces.foot.heel"
+    },
+    "control.surfaces.foot.inside": {
+      "name_ja": "インサイド",
+      "reading": "いんさいど",
+      "sort_key": "いんさいと|00002|control.surfaces.foot.inside"
+    },
+    "control.surfaces.foot.instep": {
+      "name_ja": "甲",
+      "reading": "こう",
+      "sort_key": "こう|00|control.surfaces.foot.instep"
+    },
+    "control.surfaces.foot.outside": {
+      "name_ja": "アウトサイド",
+      "reading": "あうとさいど",
+      "sort_key": "あうとさいと|000002|control.surfaces.foot.outside"
+    },
+    "control.surfaces.foot.sole": {
+      "name_ja": "足裏",
+      "reading": "あしうら",
+      "sort_key": "あしうら|0000|control.surfaces.foot.sole"
+    },
+    "control.surfaces.foot.toe": {
+      "name_ja": "つま先",
+      "reading": "つまさき",
+      "sort_key": "つまさき|0000|control.surfaces.foot.toe"
+    },
+    "control.surfaces.footedness.both_feet": {
+      "name_ja": "両足交互のタッチ",
+      "reading": "りょうあしこうごのたっち",
+      "sort_key": "りようあしこうこのたつち|010000020010|control.surfaces.footedness.both_feet"
+    },
+    "control.surfaces.footedness.dominant": {
+      "name_ja": "利き足依存",
+      "reading": "ききあしいぞん",
+      "sort_key": "ききあしいそん|0000020|control.surfaces.footedness.dominant"
+    },
+    "control.surfaces.footedness.weak_foot": {
+      "name_ja": "逆足のコントロール",
+      "reading": "ぎゃくあしのこんとろーる",
+      "sort_key": "きやくあしのこんとろおる|210000000060|control.surfaces.footedness.weak_foot"
+    },
+    "control.touch_mechanics.weight.deliberate_big": {
+      "name_ja": "意図的な大きなタッチ",
+      "reading": "いとてきなおおきなたっち",
+      "sort_key": "いとてきなおおきなたつち|000000000010|control.touch_mechanics.weight.deliberate_big"
+    },
+    "control.touch_mechanics.weight.heavy": {
+      "name_ja": "強いタッチ",
+      "reading": "つよいたっち",
+      "sort_key": "つよいたつち|000010|control.touch_mechanics.weight.heavy"
+    },
+    "control.touch_mechanics.weight.soft": {
+      "name_ja": "柔らかいタッチ",
+      "reading": "やわらかいたっち",
+      "sort_key": "やわらかいたつち|00000010|control.touch_mechanics.weight.soft"
+    },
+    "control.turning.against_defender.cola_de_vaca": {
+      "name_ja": "コラ・デ・バカ",
+      "reading": "こらでばか",
+      "sort_key": "こらてはか|00220|control.turning.against_defender.cola_de_vaca"
+    },
+    "countermovement": {
+      "name_ja": "反動動作",
+      "reading": "はんどうどうさ",
+      "sort_key": "はんとうとうさ|0020200|countermovement"
+    },
+    "cover_vacated_position": {
+      "name_ja": "空けた位置の補填",
+      "reading": "あけたいちのほてん",
+      "sort_key": "あけたいちのほてん|000000000|cover_vacated_position"
+    },
+    "crossover_step": {
+      "name_ja": "クロスオーバーステップ",
+      "reading": "くろすおーばーすてっぷ",
+      "sort_key": "くろすおおはあすてつふ|00006260014|crossover_step"
+    },
+    "cutting_movement": {
+      "name_ja": "カット動作",
+      "reading": "かっとどうさ",
+      "sort_key": "かつととうさ|010200|cutting_movement"
+    },
+    "def_aerial_contact": {
+      "name_ja": "空中での身体の当て方",
+      "reading": "くうちゅうでのしんたいのあてかた",
+      "sort_key": "くうちゆうてのしんたいのあてかた|0001020000000000|def_aerial_contact"
+    },
+    "def_aerial_position": {
+      "name_ja": "落下点を取る",
+      "reading": "らっかてんをとる",
+      "sort_key": "らつかてんをとる|01000000|def_aerial_position"
+    },
+    "def_aerial_timing": {
+      "name_ja": "跳ぶタイミング",
+      "reading": "とぶたいみんぐ",
+      "sort_key": "とふたいみんく|0200002|def_aerial_timing"
+    },
+    "def_approach_ball_travelling": {
+      "name_ja": "ボール移動中のダッシュ",
+      "reading": "ぼーるいどうちゅうのだっしゅ",
+      "sort_key": "ほおるいとうちゆうのたつしゆ|26002001002101|def_approach_ball_travelling"
+    },
+    "def_approach_first_touch": {
+      "name_ja": "ファーストタッチへの寄せ",
+      "reading": "ふぁーすとたっちへのよせ",
+      "sort_key": "ふああすとたつちへのよせ|016000100000|def_approach_first_touch"
+    },
+    "def_approach_heavy_touch": {
+      "name_ja": "大きいタッチへの加速",
+      "reading": "おおきいたっちへのかそく",
+      "sort_key": "おおきいたつちへのかそく|000001000000|def_approach_heavy_touch"
+    },
+    "def_baiting_pass": {
+      "name_ja": "パスを誘う",
+      "reading": "ぱすをさそう",
+      "sort_key": "はすをさそう|400000|def_baiting_pass"
+    },
+    "def_block_lunge": {
+      "name_ja": "足を伸ばすブロック",
+      "reading": "あしをのばすぶろっく",
+      "sort_key": "あしをのはすふろつく|0000202010|def_block_lunge"
+    },
+    "def_block_tackle": {
+      "name_ja": "ブロックタックル",
+      "reading": "ぶろっくたっくる",
+      "sort_key": "ふろつくたつくる|20100100|def_block_tackle"
+    },
+    "def_block_technique_body": {
+      "name_ja": "身体を大きくする",
+      "reading": "しんたいをおおきくする",
+      "sort_key": "しんたいをおおきくする|00000000000|def_block_technique_body"
+    },
+    "def_blocking_run": {
+      "name_ja": "走り込みを止める身体の使い方",
+      "reading": "はしりこみをとめるしんたいのつかいかた",
+      "sort_key": "はしりこみをとめるしんたいのつかいかた|0000000000000000000|def_blocking_run"
+    },
+    "def_box_discipline": {
+      "name_ja": "エリア内での我慢",
+      "reading": "えりあないでのがまん",
+      "sort_key": "えりあないてのかまん|0000020200|def_box_discipline"
+    },
+    "def_charge_timing": {
+      "name_ja": "接触のタイミング",
+      "reading": "せっしょくのたいみんぐ",
+      "sort_key": "せつしよくのたいみんく|01010000002|def_charge_timing"
+    },
+    "def_checking_shoulder": {
+      "name_ja": "首振りと確認",
+      "reading": "くびふりとかくにん",
+      "sort_key": "くひふりとかくにん|020000000|def_checking_shoulder"
+    },
+    "def_clearance_volley": {
+      "name_ja": "ボレーでのクリア",
+      "reading": "ぼれーでのくりあ",
+      "sort_key": "ほれえてのくりあ|20620000|def_clearance_volley"
+    },
+    "def_clearance_weak_foot": {
+      "name_ja": "逆足でのクリア",
+      "reading": "ぎゃくあしでのくりあ",
+      "sort_key": "きやくあしてのくりあ|2100020000|def_clearance_weak_foot"
+    },
+    "def_curved_run": {
+      "name_ja": "カーブを描く寄せ",
+      "reading": "かーぶをえがくよせ",
+      "sort_key": "かあふをえかくよせ|062002000|def_curved_run"
+    },
+    "def_deceleration": {
+      "name_ja": "減速とステップの刻み",
+      "reading": "げんそくとすてっぷのきざみ",
+      "sort_key": "けんそくとすてつふのきさみ|2000000140020|def_deceleration"
+    },
+    "def_defensive_header_height": {
+      "name_ja": "高さと距離を出すヘディング",
+      "reading": "たかさときょりをだすへでぃんぐ",
+      "sort_key": "たかさときよりをたすへていんく|000001002002102|def_defensive_header_height"
+    },
+    "def_distance_back_to_goal": {
+      "name_ja": "背を向けた相手への密着",
+      "reading": "せをむけたあいてへのみっちゃく",
+      "sort_key": "せをむけたあいてへのみつちやく|000000000001010|def_distance_back_to_goal"
+    },
+    "def_distance_fast_attacker": {
+      "name_ja": "速い相手への間合い",
+      "reading": "はやいあいてへのまあい",
+      "sort_key": "はやいあいてへのまあい|00000000000|def_distance_fast_attacker"
+    },
+    "def_drop_step_def": {
+      "name_ja": "ドロップステップ",
+      "reading": "どろっぷすてっぷ",
+      "sort_key": "とろつふすてつふ|20140014|def_drop_step_def"
+    },
+    "def_eyes_on_ball": {
+      "name_ja": "ボールを見る視線",
+      "reading": "ぼーるをみるしせん",
+      "sort_key": "ほおるをみるしせん|260000000|def_eyes_on_ball"
+    },
+    "def_feint_press": {
+      "name_ja": "寄せるふり",
+      "reading": "よせるふり",
+      "sort_key": "よせるふり|00000|def_feint_press"
+    },
+    "def_foul_location": {
+      "name_ja": "止める場所の選び方",
+      "reading": "とめるばしょのえらびかた",
+      "sort_key": "とめるはしよのえらひかた|000201000200|def_foul_location"
+    },
+    "def_front_tackle": {
+      "name_ja": "正面からのタックル",
+      "reading": "しょうめんからのたっくる",
+      "sort_key": "しようめんからのたつくる|010000000100|def_front_tackle"
+    },
+    "def_giving_ground": {
+      "name_ja": "地面を譲る後退",
+      "reading": "じめんをゆずるこうたい",
+      "sort_key": "しめんをゆするこうたい|20000200000|def_giving_ground"
+    },
+    "def_goal_line_clearance": {
+      "name_ja": "ゴールライン上のクリア",
+      "reading": "ごーるらいんじょうのくりあ",
+      "sort_key": "こおるらいんしようのくりあ|2600002100000|def_goal_line_clearance"
+    },
+    "def_goalside_approach": {
+      "name_ja": "ゴール側を守る寄せ",
+      "reading": "ごーるがわをまもるよせ",
+      "sort_key": "こおるかわをまもるよせ|26020000000|def_goalside_approach"
+    },
+    "def_intercept_control": {
+      "name_ja": "奪ってコントロールする",
+      "reading": "うばってこんとろーるする",
+      "sort_key": "うはつてこんとろおるする|021000006000|def_intercept_control"
+    },
+    "def_intercept_deflect": {
+      "name_ja": "逸らすインターセプト",
+      "reading": "そらすいんたーせぷと",
+      "sort_key": "そらすいんたあせふと|0000006040|def_intercept_deflect"
+    },
+    "def_jockey_steps": {
+      "name_ja": "足を交差させないステップ",
+      "reading": "あしをこうささせないすてっぷ",
+      "sort_key": "あしをこうささせないすてつふ|00000000000014|def_jockey_steps"
+    },
+    "def_low_centre": {
+      "name_ja": "低い重心",
+      "reading": "ひくいじゅうしん",
+      "sort_key": "ひくいしゆうしん|00021000|def_low_centre"
+    },
+    "def_near_far_foot": {
+      "name_ja": "近い足・遠い足の選択",
+      "reading": "ちかいあしとおいあしのせんたく",
+      "sort_key": "ちかいあしとおいあしのせんたく|000000000000000|def_near_far_foot"
+    },
+    "def_open_body_marking": {
+      "name_ja": "開いた身体の向き",
+      "reading": "ひらいたしんたいのむき",
+      "sort_key": "ひらいたしんたいのむき|00000000000|def_open_body_marking"
+    },
+    "def_poke_tackle": {
+      "name_ja": "ポークタックル",
+      "reading": "ぽーくたっくる",
+      "sort_key": "ほおくたつくる|4600100|def_poke_tackle"
+    },
+    "def_reading_passer": {
+      "name_ja": "出し手を読む",
+      "reading": "だしてをよむ",
+      "sort_key": "たしてをよむ|200000|def_reading_passer"
+    },
+    "def_recovery_goalside": {
+      "name_ja": "ゴール側への回り込み",
+      "reading": "ごーるがわへのまわりこみ",
+      "sort_key": "こおるかわへのまわりこみ|260200000000|def_recovery_goalside"
+    },
+    "def_shielding_def": {
+      "name_ja": "守備側のシールド",
+      "reading": "しゅびがわのしーるど",
+      "sort_key": "しゆひかわのしいると|0122000602|def_shielding_def"
+    },
+    "def_show_inside": {
+      "name_ja": "内へ開く",
+      "reading": "うちへひらく",
+      "sort_key": "うちへひらく|000000|def_show_inside"
+    },
+    "def_show_outside": {
+      "name_ja": "外へ開く",
+      "reading": "そとへひらく",
+      "sort_key": "そとへひらく|000000|def_show_outside"
+    },
+    "def_side_on": {
+      "name_ja": "半身の構え",
+      "reading": "はんしんのかまえ",
+      "sort_key": "はんしんのかまえ|00000000|def_side_on"
+    },
+    "def_slide_clear": {
+      "name_ja": "弾き出すスライディング",
+      "reading": "はじきだすすらいでぃんぐ",
+      "sort_key": "はしきたすすらいていんく|020200002102|def_slide_clear"
+    },
+    "def_slide_hook": {
+      "name_ja": "フックするスライディング",
+      "reading": "ふっくするすらいでぃんぐ",
+      "sort_key": "ふつくするすらいていんく|010000002102|def_slide_hook"
+    },
+    "def_slide_safety": {
+      "name_ja": "安全な入り方",
+      "reading": "あんぜんないりかた",
+      "sort_key": "あんせんないりかた|002000000|def_slide_safety"
+    },
+    "def_straight_approach": {
+      "name_ja": "直線的な寄せ",
+      "reading": "ちょくせんてきなよせ",
+      "sort_key": "ちよくせんてきなよせ|0100000000|def_straight_approach"
+    },
+    "def_touchline_defender": {
+      "name_ja": "タッチラインを使う",
+      "reading": "たっちらいんをつかう",
+      "sort_key": "たつちらいんをつかう|0100000000|def_touchline_defender"
+    },
+    "def_tracking_runner": {
+      "name_ja": "走り込みにつく",
+      "reading": "はしりこみにつく",
+      "sort_key": "はしりこみにつく|00000000|def_tracking_runner"
+    },
+    "def_weak_foot": {
+      "name_ja": "逆足へ誘導",
+      "reading": "ぎゃくあしへゆうどう",
+      "sort_key": "きやくあしへゆうとう|2100000020|def_weak_foot"
+    },
+    "def_win_triggers": {
+      "name_ja": "奪いに行く合図",
+      "reading": "うばいにいくあいず",
+      "sort_key": "うはいにいくあいす|020000002|def_win_triggers"
+    },
+    "desdoblamiento": {
+      "name_ja": "味方の背後を補う動き",
+      "reading": "みかたのはいごをおぎなううごき",
+      "sort_key": "みかたのはいこをおきなううこき|000000200200020|desdoblamiento"
+    },
+    "drag_marker_deep": {
+      "name_ja": "マーカーを深く引く",
+      "reading": "まーかーをふかくひく",
+      "sort_key": "まあかあをふかくひく|0606000000|drag_marker_deep"
+    },
+    "drag_marker_wide": {
+      "name_ja": "マーカーを外へ引く",
+      "reading": "まーかーをそとへひく",
+      "sort_key": "まあかあをそとへひく|0606000000|drag_marker_wide"
+    },
+    "drop_off_marker": {
+      "name_ja": "マーカーから引いて受ける",
+      "reading": "まーかーからひいてうける",
+      "sort_key": "まあかあからひいてうける|060600000000|drop_off_marker"
+    },
+    "eye_contact_signal": {
+      "name_ja": "視線の合図",
+      "reading": "しせんのあいず",
+      "sort_key": "しせんのあいす|0000002|eye_contact_signal"
+    },
+    "fake_long_come_short": {
+      "name_ja": "裏と見せて手前へ",
+      "reading": "うらとみせててまえへ",
+      "sort_key": "うらとみせててまえへ|0000000000|fake_long_come_short"
+    },
+    "fake_short_go_long": {
+      "name_ja": "手前と見せて裏へ",
+      "reading": "てまえとみせてうらへ",
+      "sort_key": "てまえとみせてうらへ|0000000000|fake_short_go_long"
+    },
+    "finishing.preparation.setup_touch.out_of_feet": {
+      "name_ja": "足元から離す置き所",
+      "reading": "あしもとからはなすおきどころ",
+      "sort_key": "あしもとからはなすおきところ|00000000000200|finishing.preparation.setup_touch.out_of_feet"
+    },
+    "finishing.situation.open_play.back_to_goal": {
+      "name_ja": "背を向けた状態からのシュート",
+      "reading": "せをむけたじょうたいからのしゅーと",
+      "sort_key": "せをむけたしようたいからのしゆうと|00000210000000160|finishing.situation.open_play.back_to_goal"
+    },
+    "finishing.situation.open_play.close_range": {
+      "name_ja": "至近距離のフィニッシュ",
+      "reading": "しきんきょりのふぃにっしゅ",
+      "sort_key": "しきんきよりのふいにつしゆ|0000100010101|finishing.situation.open_play.close_range"
+    },
+    "finishing.situation.open_play.counterattack": {
+      "name_ja": "カウンターのフィニッシュ",
+      "reading": "かうんたーのふぃにっしゅ",
+      "sort_key": "かうんたあのふいにつしゆ|000060010101|finishing.situation.open_play.counterattack"
+    },
+    "finishing.situation.open_play.cross": {
+      "name_ja": "クロスへの合わせ",
+      "reading": "くろすへのあわせ",
+      "sort_key": "くろすへのあわせ|00000000|finishing.situation.open_play.cross"
+    },
+    "finishing.situation.open_play.cut_inside": {
+      "name_ja": "切り込んでからのシュート",
+      "reading": "きりこんでからのしゅーと",
+      "sort_key": "きりこんてからのしゆうと|000020000160|finishing.situation.open_play.cut_inside"
+    },
+    "finishing.situation.open_play.cutback": {
+      "name_ja": "カットバックへの合わせ",
+      "reading": "かっとばっくへのあわせ",
+      "sort_key": "かつとはつくへのあわせ|01021000000|finishing.situation.open_play.cutback"
+    },
+    "finishing.situation.open_play.long_range": {
+      "name_ja": "ミドル・ロングシュート",
+      "reading": "みどるろんぐしゅーと",
+      "sort_key": "みとるろんくしゆうと|0200020160|finishing.situation.open_play.long_range"
+    },
+    "finishing.situation.open_play.one_on_one": {
+      "name_ja": "GKとの1対1",
+      "reading": "じーけーとのいちたいいち",
+      "sort_key": "しいけえとのいちたいいち|260600000000|finishing.situation.open_play.one_on_one"
+    },
+    "finishing.situation.open_play.rebound": {
+      "name_ja": "こぼれ球の詰め",
+      "reading": "こぼれたまのつめ",
+      "sort_key": "こほれたまのつめ|02000000|finishing.situation.open_play.rebound"
+    },
+    "finishing.situation.open_play.second_ball": {
+      "name_ja": "セカンドボールからのシュート",
+      "reading": "せかんどぼーるからのしゅーと",
+      "sort_key": "せかんとほおるからのしゆうと|00022600000160|finishing.situation.open_play.second_ball"
+    },
+    "finishing.situation.open_play.tight_angle": {
+      "name_ja": "角度のない所からのシュート",
+      "reading": "かくどのないところからのしゅーと",
+      "sort_key": "かくとのないところからのしゆうと|0020000000000160|finishing.situation.open_play.tight_angle"
+    },
+    "finishing.situation.open_play.turn_and_shoot": {
+      "name_ja": "反転シュート",
+      "reading": "はんてんしゅーと",
+      "sort_key": "はんてんしゆうと|00000160|finishing.situation.open_play.turn_and_shoot"
+    },
+    "finishing.situation.open_play.under_pressure": {
+      "name_ja": "プレッシャー下のシュート",
+      "reading": "ぷれっしゃーかのしゅーと",
+      "sort_key": "ふれつしやあかのしゆうと|401016000160|finishing.situation.open_play.under_pressure"
+    },
+    "finishing.technique.chip.over_keeper": {
+      "name_ja": "飛び出すGKを越えるチップ",
+      "reading": "とびだすじーけーをこえるちっぷ",
+      "sort_key": "とひたすしいけえをこえるちつふ|022026060000014|finishing.technique.chip.over_keeper"
+    },
+    "finishing.technique.curled.far_corner": {
+      "name_ja": "ファー隅へのカーブ",
+      "reading": "ふぁーすみへのかーぶ",
+      "sort_key": "ふああすみへのかあふ|0160000062|finishing.technique.curled.far_corner"
+    },
+    "finishing.technique.first_time.redirect": {
+      "name_ja": "勢いを使った合わせ",
+      "reading": "いきおいをつかったあわせ",
+      "sort_key": "いきおいをつかつたあわせ|000000010000|finishing.technique.first_time.redirect"
+    },
+    "finishing.technique.instep_drive.low": {
+      "name_ja": "低く抑えた強射",
+      "reading": "ひくくおさえたきょうしゃ",
+      "sort_key": "ひくくおさえたきようしや|000000001001|finishing.technique.instep_drive.low"
+    },
+    "finishing.technique.instep_drive.rising": {
+      "name_ja": "伸び上がる強射",
+      "reading": "のびあがるきょうしゃ",
+      "sort_key": "のひあかるきようしや|0202001001|finishing.technique.instep_drive.rising"
+    },
+    "finishing.technique.sidefoot.low": {
+      "name_ja": "低いコースへのインサイド",
+      "reading": "ひくいこーすへのいんさいど",
+      "sort_key": "ひくいこおすへのいんさいと|0000600000002|finishing.technique.sidefoot.low"
+    },
+    "finishing.technique.volley.dropping": {
+      "name_ja": "落ち際のボレー",
+      "reading": "おちぎわのぼれー",
+      "sort_key": "おちきわのほれえ|00200206|finishing.technique.volley.dropping"
+    },
+    "finishing.technique.volley.front_on": {
+      "name_ja": "正面からのボレー",
+      "reading": "しょうめんからのぼれー",
+      "sort_key": "しようめんからのほれえ|01000000206|finishing.technique.volley.front_on"
+    },
+    "finishing.technique.volley.side_on": {
+      "name_ja": "横向きのボレー",
+      "reading": "よこむきのぼれー",
+      "sort_key": "よこむきのほれえ|00000206|finishing.technique.volley.side_on"
+    },
+    "first_step": {
+      "name_ja": "一歩目",
+      "reading": "いっぽめ",
+      "sort_key": "いつほめ|0140|first_step"
+    },
+    "fixation_strategy": {
+      "name_ja": "注視の配分",
+      "reading": "ちゅうしのはいぶん",
+      "sort_key": "ちゆうしのはいふん|010000020|fixation_strategy"
+    },
+    "footwork": {
+      "name_ja": "足運び",
+      "reading": "あしはこび",
+      "sort_key": "あしはこひ|00002|footwork"
+    },
+    "give_and_go_timing": {
+      "name_ja": "出して走るタイミング",
+      "reading": "だしてはしるたいみんぐ",
+      "sort_key": "たしてはしるたいみんく|20000000002|give_and_go_timing"
+    },
+    "gk_calling": {
+      "name_ja": "声を出して出る",
+      "reading": "こえをだしてでる",
+      "sort_key": "こえをたしててる|00020020|gk_calling"
+    },
+    "gk_clear_outside": {
+      "name_ja": "エリア外のクリア",
+      "reading": "えりあがいのくりあ",
+      "sort_key": "えりあかいのくりあ|000200000|gk_clear_outside"
+    },
+    "gk_crossover": {
+      "name_ja": "クロスオーバーステップ",
+      "reading": "くろすおーばーすてっぷ",
+      "sort_key": "くろすおおはあすてつふ|00006260014|gk_crossover"
+    },
+    "gk_depth": {
+      "name_ja": "ラインからの距離",
+      "reading": "らいんからのきょり",
+      "sort_key": "らいんからのきより|000000010|gk_depth"
+    },
+    "gk_dive_angle": {
+      "name_ja": "斜め前へ飛ぶ",
+      "reading": "ななめまえへとぶ",
+      "sort_key": "ななめまえへとふ|00000002|gk_dive_angle"
+    },
+    "gk_double_save": {
+      "name_ja": "ダブルセーブ",
+      "reading": "だぶるせーぶ",
+      "sort_key": "たふるせえふ|220062|gk_double_save"
+    },
+    "gk_drop_step_gk": {
+      "name_ja": "ドロップステップ",
+      "reading": "どろっぷすてっぷ",
+      "sort_key": "とろつふすてつふ|20140014|gk_drop_step_gk"
+    },
+    "gk_half_volley": {
+      "name_ja": "ハーフボレー",
+      "reading": "はーふぼれー",
+      "sort_key": "はあふほれえ|060206|gk_half_volley"
+    },
+    "gk_hands_ready": {
+      "name_ja": "手の準備",
+      "reading": "てのじゅんび",
+      "sort_key": "てのしゆんひ|002102|gk_hands_ready"
+    },
+    "gk_intercept_outside": {
+      "name_ja": "エリア外での奪取と保持",
+      "reading": "えりあがいでのだっしゅとほじ",
+      "sort_key": "えりあかいてのたつしゆとほし|00020202101002|gk_intercept_outside"
+    },
+    "gk_k_position": {
+      "name_ja": "Kポジション",
+      "reading": "けーぽじしょん",
+      "sort_key": "けえほししよん|0642010|gk_k_position"
+    },
+    "gk_knee_up": {
+      "name_ja": "膝を上げた跳躍",
+      "reading": "ひざをあげたちょうやく",
+      "sort_key": "ひさをあけたちようやく|02002001000|gk_knee_up"
+    },
+    "gk_lead_hand": {
+      "name_ja": "リードハンド",
+      "reading": "りーどはんど",
+      "sort_key": "りいとはんと|062002|gk_lead_hand"
+    },
+    "gk_long_goal_kick": {
+      "name_ja": "長いゴールキック",
+      "reading": "ながいごーるきっく",
+      "sort_key": "なかいこおるきつく|020260010|gk_long_goal_kick"
+    },
+    "gk_near_post": {
+      "name_ja": "ニアポストの守り",
+      "reading": "にあぽすとのまもり",
+      "sort_key": "にあほすとのまもり|004000000|gk_near_post"
+    },
+    "gk_one_fist": {
+      "name_ja": "片拳のパンチ",
+      "reading": "かたこぶしのぱんち",
+      "sort_key": "かたこふしのはんち|000200400|gk_one_fist"
+    },
+    "gk_overarm_throw": {
+      "name_ja": "オーバースロー",
+      "reading": "おーばーすろー",
+      "sort_key": "おおはあすろお|0626006|gk_overarm_throw"
+    },
+    "gk_penalty_read": {
+      "name_ja": "蹴り手を読む",
+      "reading": "けりてをよむ",
+      "sort_key": "けりてをよむ|000000|gk_penalty_read"
+    },
+    "gk_power_step": {
+      "name_ja": "パワーステップ",
+      "reading": "ぱわーすてっぷ",
+      "sort_key": "はわあすてつふ|4060014|gk_power_step"
+    },
+    "gk_punch_direction": {
+      "name_ja": "パンチの方向",
+      "reading": "ぱんちのほうこう",
+      "sort_key": "はんちのほうこう|40000000|gk_punch_direction"
+    },
+    "gk_roll_out": {
+      "name_ja": "転がす配球",
+      "reading": "ころがすはいきゅう",
+      "sort_key": "ころかすはいきゆう|002000010|gk_roll_out"
+    },
+    "gk_set_timing": {
+      "name_ja": "蹴る瞬間に止まる",
+      "reading": "けるしゅんかんにとまる",
+      "sort_key": "けるしゆんかんにとまる|00010000000|gk_set_timing"
+    },
+    "gk_short_goal_kick": {
+      "name_ja": "短いゴールキック",
+      "reading": "みじかいごーるきっく",
+      "sort_key": "みしかいこおるきつく|0200260010|gk_short_goal_kick"
+    },
+    "gk_shuffle": {
+      "name_ja": "シャッフルステップ",
+      "reading": "しゃっふるすてっぷ",
+      "sort_key": "しやつふるすてつふ|011000014|gk_shuffle"
+    },
+    "gk_side_volley_throw": {
+      "name_ja": "横手投げ",
+      "reading": "よこてなげ",
+      "sort_key": "よこてなけ|00002|gk_side_volley_throw"
+    },
+    "gk_sidewinder": {
+      "name_ja": "サイドワインダーキック",
+      "reading": "さいどわいんだーきっく",
+      "sort_key": "さいとわいんたあきつく|00200026010|gk_sidewinder"
+    },
+    "gk_soft_hands": {
+      "name_ja": "柔らかい手と強い手首",
+      "reading": "やわらかいてとつよいてくび",
+      "sort_key": "やわらかいてとつよいてくひ|0000000000002|gk_soft_hands"
+    },
+    "gk_swerve": {
+      "name_ja": "変化するボール",
+      "reading": "へんかするぼーる",
+      "sort_key": "へんかするほおる|00000260|gk_swerve"
+    },
+    "gk_two_fists": {
+      "name_ja": "両拳のパンチ",
+      "reading": "りょうけんのぱんち",
+      "sort_key": "りようけんのはんち|010000400|gk_two_fists"
+    },
+    "gk_under_pressure": {
+      "name_ja": "圧力下の足元",
+      "reading": "あつりょくかのあしもと",
+      "sort_key": "あつりよくかのあしもと|00010000000|gk_under_pressure"
+    },
+    "gk_volley_kick": {
+      "name_ja": "ボレーキック",
+      "reading": "ぼれーきっく",
+      "sort_key": "ほれえきつく|206010|gk_volley_kick"
+    },
+    "gk_wall": {
+      "name_ja": "壁の指示",
+      "reading": "かべのしじ",
+      "sort_key": "かへのしし|02002|gk_wall"
+    },
+    "gk_weight_forward": {
+      "name_ja": "前重心",
+      "reading": "まえじゅうしん",
+      "sort_key": "まえしゆうしん|0021000|gk_weight_forward"
+    },
+    "half_space_positioning": {
+      "name_ja": "ハーフスペースに立つ",
+      "reading": "はーふすぺーすにたつ",
+      "sort_key": "はあふすへえすにたつ|0600460000|half_space_positioning"
+    },
+    "half_turn_position": {
+      "name_ja": "ハーフターンで構える",
+      "reading": "はーふたーんでかまえる",
+      "sort_key": "はあふたあんてかまえる|06006020000|half_turn_position"
+    },
+    "hand_signal": {
+      "name_ja": "手の合図",
+      "reading": "てのあいず",
+      "sort_key": "てのあいす|00002|hand_signal"
+    },
+    "handover_call": {
+      "name_ja": "受け渡しの声",
+      "reading": "うけわたしのこえ",
+      "sort_key": "うけわたしのこえ|00000000|handover_call"
+    },
+    "hip_turn": {
+      "name_ja": "腰の切り返し",
+      "reading": "こしのきりかえし",
+      "sort_key": "こしのきりかえし|00000000|hip_turn"
+    },
+    "hip_use_in_contact": {
+      "name_ja": "腰の使い方",
+      "reading": "こしのつかいかた",
+      "sort_key": "こしのつかいかた|00000000|hip_use_in_contact"
+    },
+    "hold_width_until_pass": {
+      "name_ja": "パスが来るまで幅を保つ",
+      "reading": "ぱすがくるまではばをたもつ",
+      "sort_key": "はすかくるまてははをたもつ|4020002020000|hold_width_until_pass"
+    },
+    "knowing_opponents_positions": {
+      "name_ja": "相手の位置の把握",
+      "reading": "あいてのいちのはあく",
+      "sort_key": "あいてのいちのはあく|0000000000|knowing_opponents_positions"
+    },
+    "knowing_teammates_positions": {
+      "name_ja": "味方の位置の把握",
+      "reading": "みかたのいちのはあく",
+      "sort_key": "みかたのいちのはあく|0000000000|knowing_teammates_positions"
+    },
+    "land_and_reaccelerate": {
+      "name_ja": "着地から再加速する",
+      "reading": "ちゃくちからさいかそくする",
+      "sort_key": "ちやくちからさいかそくする|0100000000000|land_and_reaccelerate"
+    },
+    "lateral_support": {
+      "name_ja": "横のサポート",
+      "reading": "よこのさぽーと",
+      "sort_key": "よこのさほおと|0000460|lateral_support"
+    },
+    "legal_arm_use": {
+      "name_ja": "腕の合法的な使い方",
+      "reading": "うでのごうほうてきなつかいかた",
+      "sort_key": "うてのこうほうてきなつかいかた|020200000000000|legal_arm_use"
+    },
+    "man_on_call": {
+      "name_ja": "背後の相手を知らせる声",
+      "reading": "はいごのあいてをしらせるこえ",
+      "sort_key": "はいこのあいてをしらせるこえ|00200000000000|man_on_call"
+    },
+    "on_shoulder_positioning": {
+      "name_ja": "最終ラインの肩に立つ",
+      "reading": "さいしゅうらいんのかたにたつ",
+      "sort_key": "さいしゆうらいんのかたにたつ|00010000000000|on_shoulder_positioning"
+    },
+    "one_two_variations": {
+      "name_ja": "ワンツーの変形",
+      "reading": "わんつーのへんけい",
+      "sort_key": "わんつうのへんけい|000600000|one_two_variations"
+    },
+    "open_body_to_field": {
+      "name_ja": "ピッチへ身体を開く",
+      "reading": "ぴっちへしんたいをひらく",
+      "sort_key": "ひつちへしんたいをひらく|410000000000|open_body_to_field"
+    },
+    "overlap_as_decoy": {
+      "name_ja": "囮のオーバーラップ",
+      "reading": "おとりのおーばーらっぷ",
+      "sort_key": "おとりのおおはあらつふ|00000626014|overlap_as_decoy"
+    },
+    "overlap_timing": {
+      "name_ja": "オーバーラップのタイミング",
+      "reading": "おーばーらっぷのたいみんぐ",
+      "sort_key": "おおはあらつふのたいみんく|0626014000002|overlap_timing"
+    },
+    "passing.combination.third_man.layoff": {
+      "name_ja": "サードマンへの落とし",
+      "reading": "さーどまんへのおとし",
+      "sort_key": "さあとまんへのおとし|0620000000|passing.combination.third_man.layoff"
+    },
+    "passing.combination.third_man.up_back_through": {
+      "name_ja": "入れて・落として・スルー",
+      "reading": "いれておとしてするー",
+      "sort_key": "いれておとしてするう|0000000006|passing.combination.third_man.up_back_through"
+    },
+    "passing.combination.wall.return": {
+      "name_ja": "壁パスのリターンパス",
+      "reading": "かべぱすのりたーんぱす",
+      "sort_key": "かへはすのりたあんはす|02400006040|passing.combination.wall.return"
+    },
+    "passing.direction.diagonal.backward": {
+      "name_ja": "斜め後ろへのパス",
+      "reading": "ななめうしろへのぱす",
+      "sort_key": "ななめうしろへのはす|0000000040|passing.direction.diagonal.backward"
+    },
+    "passing.direction.diagonal.forward": {
+      "name_ja": "斜め前へのパス",
+      "reading": "ななめまえへのぱす",
+      "sort_key": "ななめまえへのはす|000000040|passing.direction.diagonal.forward"
+    },
+    "passing.distance.long.behind": {
+      "name_ja": "最終ラインの裏へのロングパス",
+      "reading": "さいしゅうらいんのうらへのろんぐぱす",
+      "sort_key": "さいしゆうらいんのうらへのろんくはす|000100000000000240|passing.distance.long.behind"
+    },
+    "passing.distance.long.channel": {
+      "name_ja": "チャンネルへのロングボール",
+      "reading": "ちゃんねるへのろんぐぼーる",
+      "sort_key": "ちやんねるへのろんくほおる|0100000002260|passing.distance.long.channel"
+    },
+    "passing.distance.long.switch": {
+      "name_ja": "サイドチェンジ",
+      "reading": "さいどちぇんじ",
+      "sort_key": "さいとちえんし|0020102|passing.distance.long.switch"
+    },
+    "passing.distance.long.target": {
+      "name_ja": "ターゲットへのロングボール",
+      "reading": "たーげっとへのろんぐぼーる",
+      "sort_key": "たあけつとへのろんくほおる|0621000002260|passing.distance.long.target"
+    },
+    "passing.distribution.clearance.directed": {
+      "name_ja": "味方を狙うクリア",
+      "reading": "みかたをねらうくりあ",
+      "sort_key": "みかたをねらうくりあ|0000000000|passing.distribution.clearance.directed"
+    },
+    "passing.distribution.goalkeeper_throw.long": {
+      "name_ja": "GKのロングスロー",
+      "reading": "じーけーのろんぐすろー",
+      "sort_key": "しいけえのろんくすろお|26060002006|passing.distribution.goalkeeper_throw.long"
+    },
+    "passing.final.cross.byline": {
+      "name_ja": "ゴールライン際からのクロス",
+      "reading": "ごーるらいんきわからのくろす",
+      "sort_key": "こおるらいんきわからのくろす|26000000000000|passing.final.cross.byline"
+    },
+    "passing.final.cross.deep": {
+      "name_ja": "深い位置へのクロス",
+      "reading": "ふかいいちへのくろす",
+      "sort_key": "ふかいいちへのくろす|0000000000|passing.final.cross.deep"
+    },
+    "passing.final.cross.early": {
+      "name_ja": "アーリークロス",
+      "reading": "あーりーくろす",
+      "sort_key": "あありいくろす|0606000|passing.final.cross.early"
+    },
+    "passing.final.cross.edge_of_box": {
+      "name_ja": "エリア手前への戻しクロス",
+      "reading": "えりあてまえへのもどしくろす",
+      "sort_key": "えりあてまえへのもとしくろす|00000000020000|passing.final.cross.edge_of_box"
+    },
+    "passing.final.cross.far_post": {
+      "name_ja": "ファーポストへのクロス",
+      "reading": "ふぁーぽすとへのくろす",
+      "sort_key": "ふああほすとへのくろす|01640000000|passing.final.cross.far_post"
+    },
+    "passing.final.cross.floated": {
+      "name_ja": "ふわりと浮かせるクロス",
+      "reading": "ふわりとうかせるくろす",
+      "sort_key": "ふわりとうかせるくろす|00000000000|passing.final.cross.floated"
+    },
+    "passing.final.cross.half_space": {
+      "name_ja": "ハーフスペースからのクロス",
+      "reading": "はーふすぺーすからのくろす",
+      "sort_key": "はあふすへえすからのくろす|0600460000000|passing.final.cross.half_space"
+    },
+    "passing.final.cross.inswinging": {
+      "name_ja": "インスイングのクロス",
+      "reading": "いんすいんぐのくろす",
+      "sort_key": "いんすいんくのくろす|0000020000|passing.final.cross.inswinging"
+    },
+    "passing.final.cross.low": {
+      "name_ja": "低いクロス（グラウンダー）",
+      "reading": "ひくいくろすぐらうんだー",
+      "sort_key": "ひくいくろすくらうんたあ|000000200026|passing.final.cross.low"
+    },
+    "passing.final.cross.near_post": {
+      "name_ja": "ニアポストへのクロス",
+      "reading": "にあぽすとへのくろす",
+      "sort_key": "にあほすとへのくろす|0040000000|passing.final.cross.near_post"
+    },
+    "passing.final.cross.outswinging": {
+      "name_ja": "アウトスイングのクロス",
+      "reading": "あうとすいんぐのくろす",
+      "sort_key": "あうとすいんくのくろす|00000020000|passing.final.cross.outswinging"
+    },
+    "passing.final.cross.whipped": {
+      "name_ja": "巻いて速いクロス",
+      "reading": "まいてはやいくろす",
+      "sort_key": "まいてはやいくろす|000000000|passing.final.cross.whipped"
+    },
+    "passing.final.cutback.aerial": {
+      "name_ja": "浮かせたカットバック",
+      "reading": "うかせたかっとばっく",
+      "sort_key": "うかせたかつとはつく|0000010210|passing.final.cutback.aerial"
+    },
+    "passing.final.cutback.byline": {
+      "name_ja": "ゴールライン際からのカットバック",
+      "reading": "ごーるらいんきわからのかっとばっく",
+      "sort_key": "こおるらいんきわからのかつとはつく|26000000000010210|passing.final.cutback.byline"
+    },
+    "passing.final.cutback.ground": {
+      "name_ja": "グラウンダーのカットバック",
+      "reading": "ぐらうんだーのかっとばっく",
+      "sort_key": "くらうんたあのかつとはつく|2000260010210|passing.final.cutback.ground"
+    },
+    "passing.final.through.curved": {
+      "name_ja": "曲げるスルーパス",
+      "reading": "まげるするーぱす",
+      "sort_key": "まけるするうはす|02000640|passing.final.through.curved"
+    },
+    "passing.final.through.early": {
+      "name_ja": "早いスルーパス",
+      "reading": "はやいするーぱす",
+      "sort_key": "はやいするうはす|00000640|passing.final.through.early"
+    },
+    "passing.final.through.ground": {
+      "name_ja": "グラウンダーのスルーパス",
+      "reading": "ぐらうんだーのするーぱす",
+      "sort_key": "くらうんたあのするうはす|200026000640|passing.final.through.ground"
+    },
+    "passing.final.through.lofted": {
+      "name_ja": "浮き球のスルーパス",
+      "reading": "うきたまのするーぱす",
+      "sort_key": "うきたまのするうはす|0000000640|passing.final.through.lofted"
+    },
+    "passing.mechanics.spin.backspin": {
+      "name_ja": "バックスピン",
+      "reading": "ばっくすぴん",
+      "sort_key": "はつくすひん|210040|passing.mechanics.spin.backspin"
+    },
+    "passing.mechanics.spin.no_spin": {
+      "name_ja": "無回転",
+      "reading": "むかいてん",
+      "sort_key": "むかいてん|00000|passing.mechanics.spin.no_spin"
+    },
+    "passing.mechanics.spin.sidespin": {
+      "name_ja": "サイドスピン（カーブ）",
+      "reading": "さいどすぴんかーぶ",
+      "sort_key": "さいとすひんかあふ|002040062|passing.mechanics.spin.sidespin"
+    },
+    "passing.mechanics.spin.topspin": {
+      "name_ja": "トップスピン",
+      "reading": "とっぷすぴん",
+      "sort_key": "とつふすひん|014040|passing.mechanics.spin.topspin"
+    },
+    "passing.mechanics.surface.heel": {
+      "name_ja": "ヒールパス",
+      "reading": "ひーるぱす",
+      "sort_key": "ひいるはす|06040|passing.mechanics.surface.heel"
+    },
+    "passing.mechanics.surface.inside": {
+      "name_ja": "インサイドキック",
+      "reading": "いんさいどきっく",
+      "sort_key": "いんさいときつく|00002010|passing.mechanics.surface.inside"
+    },
+    "passing.mechanics.surface.instep": {
+      "name_ja": "インステップキック",
+      "reading": "いんすてっぷきっく",
+      "sort_key": "いんすてつふきつく|000014010|passing.mechanics.surface.instep"
+    },
+    "passing.mechanics.surface.outside": {
+      "name_ja": "アウトサイドキック",
+      "reading": "あうとさいどきっく",
+      "sort_key": "あうとさいときつく|000002010|passing.mechanics.surface.outside"
+    },
+    "passing.mechanics.surface.rabona": {
+      "name_ja": "ラボーナ",
+      "reading": "らぼーな",
+      "sort_key": "らほおな|0260|passing.mechanics.surface.rabona"
+    },
+    "passing.mechanics.surface.sole": {
+      "name_ja": "足裏での転がしパス",
+      "reading": "あしうらでのころがしぱす",
+      "sort_key": "あしうらてのころかしはす|000020002040|passing.mechanics.surface.sole"
+    },
+    "passing.mechanics.surface.toe": {
+      "name_ja": "つま先での突き出しパス",
+      "reading": "つまさきでのつきだしぱす",
+      "sort_key": "つまさきてのつきたしはす|000020002040|passing.mechanics.surface.toe"
+    },
+    "passing.mechanics.trajectory.bouncing": {
+      "name_ja": "バウンドさせるパス",
+      "reading": "ばうんどさせるぱす",
+      "sort_key": "はうんとさせるはす|200200040|passing.mechanics.trajectory.bouncing"
+    },
+    "passing.mechanics.trajectory.chip": {
+      "name_ja": "チップパス",
+      "reading": "ちっぷぱす",
+      "sort_key": "ちつふはす|01440|passing.mechanics.trajectory.chip"
+    },
+    "passing.mechanics.trajectory.driven": {
+      "name_ja": "ライナー性の強いパス",
+      "reading": "らいなーせいのつよいぱす",
+      "sort_key": "らいなあせいのつよいはす|000600000040|passing.mechanics.trajectory.driven"
+    },
+    "passing.mechanics.trajectory.ground": {
+      "name_ja": "グラウンダーパス",
+      "reading": "ぐらうんだーぱす",
+      "sort_key": "くらうんたあはす|20002640|passing.mechanics.trajectory.ground"
+    },
+    "passing.mechanics.trajectory.lofted": {
+      "name_ja": "浮き球のパス",
+      "reading": "うきたまのぱす",
+      "sort_key": "うきたまのはす|0000040|passing.mechanics.trajectory.lofted"
+    },
+    "passing.mechanics.weight.firm": {
+      "name_ja": "強いパス",
+      "reading": "つよいぱす",
+      "sort_key": "つよいはす|00040|passing.mechanics.weight.firm"
+    },
+    "passing.mechanics.weight.into_space": {
+      "name_ja": "スペースへのパス",
+      "reading": "すぺーすへのぱす",
+      "sort_key": "すへえすへのはす|04600040|passing.mechanics.weight.into_space"
+    },
+    "passing.mechanics.weight.leading": {
+      "name_ja": "走る先へのリードパス",
+      "reading": "はしるさきへのりーどぱす",
+      "sort_key": "はしるさきへのりいとはす|000000006240|passing.mechanics.weight.leading"
+    },
+    "passing.mechanics.weight.soft": {
+      "name_ja": "柔らかいパス",
+      "reading": "やわらかいぱす",
+      "sort_key": "やわらかいはす|0000040|passing.mechanics.weight.soft"
+    },
+    "passing.mechanics.weight.to_feet": {
+      "name_ja": "足元へのパス",
+      "reading": "あしもとへのぱす",
+      "sort_key": "あしもとへのはす|00000040|passing.mechanics.weight.to_feet"
+    },
+    "passing.progression.line_breaking.aerial": {
+      "name_ja": "上を越えてラインを越えるパス",
+      "reading": "うえをこえてらいんをこえるぱす",
+      "sort_key": "うえをこえてらいんをこえるはす|000000000000040|passing.progression.line_breaking.aerial"
+    },
+    "passing.progression.line_breaking.ground": {
+      "name_ja": "地面でラインを割るパス",
+      "reading": "じめんでらいんをわるぱす",
+      "sort_key": "しめんてらいんをわるはす|200200000040|passing.progression.line_breaking.ground"
+    },
+    "passing.progression.vertical.to_striker": {
+      "name_ja": "CFへの縦パス",
+      "reading": "しーえふへのたてぱす",
+      "sort_key": "しいえふへのたてはす|0600000040|passing.progression.vertical.to_striker"
+    },
+    "passing.touch.one_touch.flick": {
+      "name_ja": "ワンタッチのフリック",
+      "reading": "わんたっちのふりっく",
+      "sort_key": "わんたつちのふりつく|0001000010|passing.touch.one_touch.flick"
+    },
+    "passing.touch.one_touch.layoff": {
+      "name_ja": "ワンタッチの落とし",
+      "reading": "わんたっちのおとし",
+      "sort_key": "わんたつちのおとし|000100000|passing.touch.one_touch.layoff"
+    },
+    "pattern_recognition": {
+      "name_ja": "パターンの認識",
+      "reading": "ぱたーんのにんしき",
+      "sort_key": "はたあんのにんしき|406000000|pattern_recognition"
+    },
+    "peripheral_vision": {
+      "name_ja": "周辺視",
+      "reading": "しゅうへんし",
+      "sort_key": "しゆうへんし|010000|peripheral_vision"
+    },
+    "permuta": {
+      "name_ja": "位置の入れ替え",
+      "reading": "いちのいれかえ",
+      "sort_key": "いちのいれかえ|0000000|permuta"
+    },
+    "pinning_defender": {
+      "name_ja": "守備者をピン留めする",
+      "reading": "しゅびしゃをぴんどめする",
+      "sort_key": "しゆひしやをひんとめする|012010402000|pinning_defender"
+    },
+    "postural_cues": {
+      "name_ja": "姿勢の手がかり",
+      "reading": "しせいのてがかり",
+      "sort_key": "しせいのてかかり|00000200|postural_cues"
+    },
+    "pre_receive_scanning": {
+      "name_ja": "受ける前のスキャニング",
+      "reading": "うけるまえのすきゃにんぐ",
+      "sort_key": "うけるまえのすきやにんく|000000001002|pre_receive_scanning"
+    },
+    "risk_by_zone": {
+      "name_ja": "ゾーン別のリスク判断",
+      "reading": "ぞーんべつのりすくはんだん",
+      "sort_key": "そおんへつのりすくはんたん|2602000000020|risk_by_zone"
+    },
+    "rondo_combination_skills": {
+      "name_ja": "狭い場所での回し合い",
+      "reading": "せまいばしょでのまわしあい",
+      "sort_key": "せまいはしよてのまわしあい|0002012000000|rondo_combination_skills"
+    },
+    "run_as_signal": {
+      "name_ja": "走り自体を合図にする",
+      "reading": "はしりじたいをあいずにする",
+      "sort_key": "はしりしたいをあいすにする|0002000002000|run_as_signal"
+    },
+    "run_in_behind": {
+      "name_ja": "裏へ抜ける動き",
+      "reading": "うらへぬけるうごき",
+      "sort_key": "うらへぬけるうこき|000000020|run_in_behind"
+    },
+    "safe_vs_progressive": {
+      "name_ja": "安全か前進かの判断",
+      "reading": "あんぜんかぜんしんかのはんだん",
+      "sort_key": "あんせんかせんしんかのはんたん|002002000000020|safe_vs_progressive"
+    },
+    "scanning_away_from_ball": {
+      "name_ja": "ボールから離れた場所の確認",
+      "reading": "ぼーるからはなれたばしょのかくにん",
+      "sort_key": "ほおるからはなれたはしよのかくにん|26000000020100000|scanning_away_from_ball"
+    },
+    "scanning_frequency": {
+      "name_ja": "スキャニングの頻度",
+      "reading": "すきゃにんぐのひんど",
+      "sort_key": "すきやにんくのひんと|0010020002|scanning_frequency"
+    },
+    "scanning_timing": {
+      "name_ja": "スキャニングの時期",
+      "reading": "すきゃにんぐのじき",
+      "sort_key": "すきやにんくのしき|001002020|scanning_timing"
+    },
+    "side_shuffle": {
+      "name_ja": "サイドステップ",
+      "reading": "さいどすてっぷ",
+      "sort_key": "さいとすてつふ|0020014|side_shuffle"
+    },
+    "single_leg_jump": {
+      "name_ja": "片足踏み切りのジャンプ",
+      "reading": "かたあしふみきりのじゃんぷ",
+      "sort_key": "かたあしふみきりのしやんふ|0000000002104|single_leg_jump"
+    },
+    "slow_then_burst": {
+      "name_ja": "緩めてから一気に加速する",
+      "reading": "ゆるめてからいっきにかそくする",
+      "sort_key": "ゆるめてからいつきにかそくする|000000010000000|slow_then_burst"
+    },
+    "slowing_down_play": {
+      "name_ja": "テンポを落とす判断",
+      "reading": "てんぽをおとすはんだん",
+      "sort_key": "てんほをおとすはんたん|00400000020|slowing_down_play"
+    },
+    "space_awareness": {
+      "name_ja": "空きの把握",
+      "reading": "あきのはあく",
+      "sort_key": "あきのはあく|000000|space_awareness"
+    },
+    "speeding_up_play": {
+      "name_ja": "テンポを上げる判断",
+      "reading": "てんぽをあげるはんだん",
+      "sort_key": "てんほをあけるはんたん|00400200020|speeding_up_play"
+    },
+    "sprint_mechanics": {
+      "name_ja": "スプリントの走法",
+      "reading": "すぷりんとのそうほう",
+      "sort_key": "すふりんとのそうほう|0400000000|sprint_mechanics"
+    },
+    "stay_onside": {
+      "name_ja": "オンサイドを保つ",
+      "reading": "おんさいどをたもつ",
+      "sort_key": "おんさいとをたもつ|000020000|stay_onside"
+    },
+    "stop_start_movement": {
+      "name_ja": "止まって再加速する",
+      "reading": "とまってさいかそくする",
+      "sort_key": "とまつてさいかそくする|00100000000|stop_start_movement"
+    },
+    "stopping_under_control": {
+      "name_ja": "制御して止まる",
+      "reading": "せいぎょしてとまる",
+      "sort_key": "せいきよしてとまる|002100000|stopping_under_control"
+    },
+    "support_angle": {
+      "name_ja": "サポートの角度作り",
+      "reading": "さぽーとのかくどづくり",
+      "sort_key": "さほおとのかくとつくり|04600002200|support_angle"
+    },
+    "support_behind_ball": {
+      "name_ja": "後方のサポート",
+      "reading": "こうほうのさぽーと",
+      "sort_key": "こうほうのさほおと|000000460|support_behind_ball"
+    },
+    "third_man_pass": {
+      "name_ja": "サードマンへのパス",
+      "reading": "さーどまんへのぱす",
+      "sort_key": "さあとまんへのはす|062000040|third_man_pass"
+    },
+    "third_man_run": {
+      "name_ja": "サードマンの走り",
+      "reading": "さーどまんのはしり",
+      "sort_key": "さあとまんのはしり|062000000|third_man_run"
+    },
+    "turn_180": {
+      "name_ja": "180度の反転",
+      "reading": "ひゃくはちじゅうどのはんてん",
+      "sort_key": "ひやくはちしゆうとのはんてん|01000210200000|turn_180"
+    },
+    "turn_call": {
+      "name_ja": "前を向けることを知らせる声",
+      "reading": "まえをむけることをしらせるこえ",
+      "sort_key": "まえをむけることをしらせるこえ|000000000000000|turn_call"
+    },
+    "two_foot_jump": {
+      "name_ja": "両足踏み切りのジャンプ",
+      "reading": "りょうあしふみきりのじゃんぷ",
+      "sort_key": "りようあしふみきりのしやんふ|01000000002104|two_foot_jump"
+    },
+    "underlap_half_space": {
+      "name_ja": "ハーフスペースへのアンダーラップ",
+      "reading": "はーふすぺーすへのあんだーらっぷ",
+      "sort_key": "はあふすへえすへのあんたあらつふ|0600460000026014|underlap_half_space"
+    },
+    "up_back_through": {
+      "name_ja": "縦・戻し・スルー",
+      "reading": "たてもどしするー",
+      "sort_key": "たてもとしするう|00020006|up_back_through"
+    },
+    "wall_player_execution": {
+      "name_ja": "壁役の実行",
+      "reading": "かべやくのじっこう",
+      "sort_key": "かへやくのしつこう|020002100|wall_player_execution"
+    },
+    "aerial_restarts.heading.attacking.downward.far_post": {
+      "name_ja": "ファーポストで叩きつける",
+      "reading": "ふぁーぽすとでたたきつける",
+      "sort_key": "ふああほすとてたたきつける|0164002000000|aerial_restarts.heading.attacking.downward.far_post"
+    },
+    "aerial_restarts.heading.attacking.glancing.near_post": {
+      "name_ja": "ニアでそらすヘディング",
+      "reading": "にあでそらすへでぃんぐ",
+      "sort_key": "にあてそらすへていんく|00200002102|aerial_restarts.heading.attacking.glancing.near_post"
+    },
+    "aerial_restarts.heading.defensive.clearance.wide": {
+      "name_ja": "サイドへ出すヘディングクリア",
+      "reading": "さいどへだすへでぃんぐくりあ",
+      "sort_key": "さいとへたすへていんくくりあ|00202002102000|aerial_restarts.heading.defensive.clearance.wide"
+    },
+    "aerial_restarts.heading.link.flick_on.near_post": {
+      "name_ja": "ニアポストのフリックオン",
+      "reading": "にあぽすとのふりっくおん",
+      "sort_key": "にあほすとのふりつくおん|004000001000|aerial_restarts.heading.link.flick_on.near_post"
+    },
+    "aerial_restarts.set_pieces.corner.short.return_cross": {
+      "name_ja": "ショートから戻してクロス",
+      "reading": "しょーとからもどしてくろす",
+      "sort_key": "しよおとからもとしてくろす|0160000200000|aerial_restarts.set_pieces.corner.short.return_cross"
+    },
+    "aerial_restarts.set_pieces.free_kick.delivery.deep": {
+      "name_ja": "深い位置のFK",
+      "reading": "ふかいいちのえふけー",
+      "sort_key": "ふかいいちのえふけえ|0000000006|aerial_restarts.set_pieces.free_kick.delivery.deep"
+    },
+    "aerial_restarts.set_pieces.free_kick.delivery.inswinging": {
+      "name_ja": "インスイングのFK配球",
+      "reading": "いんすいんぐのえふけーはいきゅう",
+      "sort_key": "いんすいんくのえふけえはいきゆう|0000020000600010|aerial_restarts.set_pieces.free_kick.delivery.inswinging"
+    },
+    "aerial_restarts.set_pieces.free_kick.delivery.outswinging": {
+      "name_ja": "アウトスイングのFK配球",
+      "reading": "あうとすいんぐのえふけーはいきゅう",
+      "sort_key": "あうとすいんくのえふけえはいきゆう|00000020000600010|aerial_restarts.set_pieces.free_kick.delivery.outswinging"
+    },
+    "aerial_restarts.set_pieces.free_kick.delivery.wide": {
+      "name_ja": "サイドのFK",
+      "reading": "さいどのえふけー",
+      "sort_key": "さいとのえふけえ|00200006|aerial_restarts.set_pieces.free_kick.delivery.wide"
+    },
+    "aerial_restarts.set_pieces.free_kick.direct.curled_over_wall": {
+      "name_ja": "壁を越えるカーブFK",
+      "reading": "かべをこえるかーぶえふけー",
+      "sort_key": "かへをこえるかあふえふけえ|0200000620006|aerial_restarts.set_pieces.free_kick.direct.curled_over_wall"
+    },
+    "aerial_restarts.set_pieces.free_kick.direct.knuckle": {
+      "name_ja": "無回転FK",
+      "reading": "むかいてんえふけー",
+      "sort_key": "むかいてんえふけえ|000000006|aerial_restarts.set_pieces.free_kick.direct.knuckle"
+    },
+    "aerial_restarts.set_pieces.free_kick.direct.near_post": {
+      "name_ja": "ニアを突く直接FK",
+      "reading": "にあをつくちょくせつえふけー",
+      "sort_key": "にあをつくちよくせつえふけえ|00000010000006|aerial_restarts.set_pieces.free_kick.direct.near_post"
+    },
+    "aerial_restarts.set_pieces.free_kick.direct.power": {
+      "name_ja": "威力の直接FK",
+      "reading": "いりょくのちょくせつえふけー",
+      "sort_key": "いりよくのちよくせつえふけえ|00100010000006|aerial_restarts.set_pieces.free_kick.direct.power"
+    },
+    "aerial_restarts.set_pieces.free_kick.direct.under_wall": {
+      "name_ja": "壁の下を抜くFK",
+      "reading": "かべのしたをぬくえふけー",
+      "sort_key": "かへのしたをぬくえふけえ|020000000006|aerial_restarts.set_pieces.free_kick.direct.under_wall"
+    },
+    "aerial_restarts.set_pieces.free_kick.routine.layoff_shot": {
+      "name_ja": "ずらしてシュート",
+      "reading": "ずらしてしゅーと",
+      "sort_key": "すらしてしゆうと|20000160|aerial_restarts.set_pieces.free_kick.routine.layoff_shot"
+    },
+    "aerial_restarts.set_pieces.free_kick.routine.short": {
+      "name_ja": "ショートFK",
+      "reading": "しょーとえふけー",
+      "sort_key": "しよおとえふけえ|01600006|aerial_restarts.set_pieces.free_kick.routine.short"
+    },
+    "aerial_restarts.set_pieces.penalty.placed.low_corner": {
+      "name_ja": "低い隅へのPK",
+      "reading": "ひくいすみへのぴーけー",
+      "sort_key": "ひくいすみへのひいけえ|00000004606|aerial_restarts.set_pieces.penalty.placed.low_corner"
+    },
+    "aerial_restarts.set_pieces.penalty.placed.top_corner": {
+      "name_ja": "上角へのPK",
+      "reading": "じょうかくへのぴーけー",
+      "sort_key": "しようかくへのひいけえ|21000004606|aerial_restarts.set_pieces.penalty.placed.top_corner"
+    },
+    "aerial_restarts.set_pieces.penalty.run_up.stutter": {
+      "name_ja": "間を取る助走",
+      "reading": "まをとるじょそう",
+      "sort_key": "まをとるしよそう|00002100|aerial_restarts.set_pieces.penalty.run_up.stutter"
+    },
+    "aerial_restarts.throw_in.long.into_box.near_post": {
+      "name_ja": "ニアへのロングスロー",
+      "reading": "にあへのろんぐすろー",
+      "sort_key": "にあへのろんくすろお|0000002006|aerial_restarts.throw_in.long.into_box.near_post"
+    },
+    "bend_run_onside": {
+      "name_ja": "ラインに沿って曲げて待つ",
+      "reading": "らいんにそってまげてまつ",
+      "sort_key": "らいんにそつてまけてまつ|000001002000|bend_run_onside"
+    },
+    "blindside_run": {
+      "name_ja": "ブラインドサイドの抜け出し",
+      "reading": "ぶらいんどさいどのぬけだし",
+      "sort_key": "ふらいんとさいとのぬけたし|2000200200020|blindside_run"
+    },
+    "channel_run": {
+      "name_ja": "チャンネルへの抜け出し",
+      "reading": "ちゃんねるへのぬけだし",
+      "sort_key": "ちやんねるへのぬけたし|01000000020|channel_run"
+    },
+    "check_away_then_come": {
+      "name_ja": "一度離れてから受けに来る",
+      "reading": "いちどはなれてからうけにくる",
+      "sort_key": "いちとはなれてからうけにくる|00200000000000|check_away_then_come"
+    },
+    "control.dribbling.beat.change_pace.stop_start": {
+      "name_ja": "止まって加速",
+      "reading": "とまってかそく",
+      "sort_key": "とまつてかそく|0010000|control.dribbling.beat.change_pace.stop_start"
+    },
+    "control.dribbling.beat.knock_past.along_line": {
+      "name_ja": "ライン際へ蹴り出す",
+      "reading": "らいんきわへけりだす",
+      "sort_key": "らいんきわへけりたす|0000000020|control.dribbling.beat.knock_past.along_line"
+    },
+    "control.dribbling.moves.scissors.double": {
+      "name_ja": "ダブルシザース",
+      "reading": "だぶるしざーす",
+      "sort_key": "たふるしさあす|2200260|control.dribbling.moves.scissors.double"
+    },
+    "control.receiving.by_ball.aerial.drop": {
+      "name_ja": "真下へ落とす",
+      "reading": "ましたへおとす",
+      "sort_key": "ましたへおとす|0000000|control.receiving.by_ball.aerial.drop"
+    },
+    "control.receiving.by_ball.aerial.into_stride": {
+      "name_ja": "走りながら下ろす",
+      "reading": "はしりながらおろす",
+      "sort_key": "はしりなからおろす|000020000|control.receiving.by_ball.aerial.into_stride"
+    },
+    "control.receiving.by_ball.ground.firm": {
+      "name_ja": "強いグラウンダーの処理",
+      "reading": "つよいぐらうんだーのしょり",
+      "sort_key": "つよいくらうんたあのしより|0002000260010|control.receiving.by_ball.ground.firm"
+    },
+    "control.surfaces.foot.sole.drag_back": {
+      "name_ja": "足裏で引く",
+      "reading": "あしうらでひく",
+      "sort_key": "あしうらてひく|0000200|control.surfaces.foot.sole.drag_back"
+    },
+    "control.surfaces.foot.sole.roll": {
+      "name_ja": "足裏ロール",
+      "reading": "あしうらろーる",
+      "sort_key": "あしうらろおる|0000060|control.surfaces.foot.sole.roll"
+    },
+    "curved_run": {
+      "name_ja": "カーブを描く抜け出し",
+      "reading": "かーぶをえがくぬけだし",
+      "sort_key": "かあふをえかくぬけたし|06200200020|curved_run"
+    },
+    "def_aerial_attack": {
+      "name_ja": "最高点でボールを攻める",
+      "reading": "さいこうてんでぼーるをせめる",
+      "sort_key": "さいこうてんてほおるをせめる|00000022600000|def_aerial_attack"
+    },
+    "def_arrive_balanced": {
+      "name_ja": "バランスのある到達",
+      "reading": "ばらんすのあるとうたつ",
+      "sort_key": "はらんすのあるとうたつ|20000000000|def_arrive_balanced"
+    },
+    "def_cover_shadow": {
+      "name_ja": "カバーシャドウ",
+      "reading": "かばーしゃどう",
+      "sort_key": "かはあしやとう|0260120|def_cover_shadow"
+    },
+    "def_front_post_run_def": {
+      "name_ja": "ニアへの走り込み対応",
+      "reading": "にあへのはしりこみたいおう",
+      "sort_key": "にあへのはしりこみたいおう|0000000000000|def_front_post_run_def"
+    },
+    "def_intercept_first_touch_away": {
+      "name_ja": "切った一歩目を前へ",
+      "reading": "きったいっぽめをまえへ",
+      "sort_key": "きつたいつほめをまえへ|01001400000|def_intercept_first_touch_away"
+    },
+    "def_slide_recovery": {
+      "name_ja": "滑った後の起き上がり",
+      "reading": "すべったあとのおきあがり",
+      "sort_key": "すへつたあとのおきあかり|021000000020|def_slide_recovery"
+    },
+    "def_square_stance_avoid": {
+      "name_ja": "正対を避ける",
+      "reading": "せいたいをさける",
+      "sort_key": "せいたいをさける|00000000|def_square_stance_avoid"
+    },
+    "def_stop_line": {
+      "name_ja": "下がり止める線",
+      "reading": "さがりどめるせん",
+      "sort_key": "さかりとめるせん|02020000|def_stop_line"
+    },
+    "diagonal_run": {
+      "name_ja": "斜めの抜け出し",
+      "reading": "ななめのぬけだし",
+      "sort_key": "ななめのぬけたし|00000020|diagonal_run"
+    },
+    "finishing.situation.open_play.long_range.blind": {
+      "name_ja": "守備者の陰からのミドル",
+      "reading": "しゅびしゃのかげからのみどる",
+      "sort_key": "しゆひしやのかけからのみとる|01201002000020|finishing.situation.open_play.long_range.blind"
+    },
+    "finishing.situation.open_play.long_range.edge_of_box": {
+      "name_ja": "エリア手前からのミドル",
+      "reading": "えりあてまえからのみどる",
+      "sort_key": "えりあてまえからのみとる|000000000020|finishing.situation.open_play.long_range.edge_of_box"
+    },
+    "finishing.situation.open_play.one_on_one.early_shot": {
+      "name_ja": "1対1の早いシュート",
+      "reading": "いちたいいちのはやいしゅーと",
+      "sort_key": "いちたいいちのはやいしゆうと|00000000000160|finishing.situation.open_play.one_on_one.early_shot"
+    },
+    "finishing.situation.open_play.one_on_one.low_finish": {
+      "name_ja": "1対1の低いフィニッシュ",
+      "reading": "いちたいいちのひくいふぃにっしゅ",
+      "sort_key": "いちたいいちのひくいふいにつしゆ|0000000000010101|finishing.situation.open_play.one_on_one.low_finish"
+    },
+    "finishing.situation.open_play.one_on_one.round_keeper": {
+      "name_ja": "GKをかわして流し込む",
+      "reading": "じーけーをかわしてながしこむ",
+      "sort_key": "しいけえをかわしてなかしこむ|26060000002000|finishing.situation.open_play.one_on_one.round_keeper"
+    },
+    "finishing.situation.open_play.one_on_one.wait": {
+      "name_ja": "GKを動かしてから打つ",
+      "reading": "じーけーをうごかしてからうつ",
+      "sort_key": "しいけえをうこかしてからうつ|26060020000000|finishing.situation.open_play.one_on_one.wait"
+    },
+    "finishing.technique.curled.far_corner.top": {
+      "name_ja": "ファー上角へのカーブ",
+      "reading": "ふぁーじょうかくへのかーぶ",
+      "sort_key": "ふああしようかくへのかあふ|0162100000062|finishing.technique.curled.far_corner.top"
+    },
+    "finishing.technique.sidefoot.low.far_post": {
+      "name_ja": "ファーポスト低めへのインサイド",
+      "reading": "ふぁーぽすとひくめへのいんさいど",
+      "sort_key": "ふああほすとひくめへのいんさいと|0164000000000002|finishing.technique.sidefoot.low.far_post"
+    },
+    "finishing.technique.volley.side_on.far_post": {
+      "name_ja": "ファーポストでの横向きボレー",
+      "reading": "ふぁーぽすとでのよこむきぼれー",
+      "sort_key": "ふああほすとてのよこむきほれえ|016400200000206|finishing.technique.volley.side_on.far_post"
+    },
+    "forward_lean_acceleration": {
+      "name_ja": "加速時の前傾",
+      "reading": "かそくじのぜんけい",
+      "sort_key": "かそくしのせんけい|000202000|forward_lean_acceleration"
+    },
+    "gk_claim_landing": {
+      "name_ja": "掴んで着地する",
+      "reading": "つかんでちゃくちする",
+      "sort_key": "つかんてちやくちする|0002010000|gk_claim_landing"
+    },
+    "gk_dive_hand_behind": {
+      "name_ja": "ボールの後ろに手を残す",
+      "reading": "ぼーるのうしろにてをのこす",
+      "sort_key": "ほおるのうしろにてをのこす|2600000000000|gk_dive_hand_behind"
+    },
+    "gk_half_volley_trajectory": {
+      "name_ja": "低く速い軌道の管理",
+      "reading": "ひくくはやいきどうのかんり",
+      "sort_key": "ひくくはやいきとうのかんり|0000000200000|gk_half_volley_trajectory"
+    },
+    "gk_k_position_scoop": {
+      "name_ja": "塞いでからすくう",
+      "reading": "ふさいでからすくう",
+      "sort_key": "ふさいてからすくう|000200000|gk_k_position_scoop"
+    },
+    "gk_penalty_support_foot": {
+      "name_ja": "支持足の向きを読む",
+      "reading": "しじあしのむきをよむ",
+      "sort_key": "ししあしのむきをよむ|0200000000|gk_penalty_support_foot"
+    },
+    "lowering_centre_of_mass": {
+      "name_ja": "重心を下げる",
+      "reading": "じゅうしんをさげる",
+      "sort_key": "しゆうしんをさける|210000020|lowering_centre_of_mass"
+    },
+    "max_velocity_mechanics": {
+      "name_ja": "最高速度域の走法",
+      "reading": "さいこうそくどいきのそうほう",
+      "sort_key": "さいこうそくといきのそうほう|00000020000000|max_velocity_mechanics"
+    },
+    "open_passing_lane": {
+      "name_ja": "パスラインを開く",
+      "reading": "ぱすらいんをひらく",
+      "sort_key": "はすらいんをひらく|400000000|open_passing_lane"
+    },
+    "passing.combination.third_man.up_back_through.diagonal": {
+      "name_ja": "斜めの入れて落としてスルー",
+      "reading": "ななめのいれておとしてするー",
+      "sort_key": "ななめのいれておとしてするう|00000000000006|passing.combination.third_man.up_back_through.diagonal"
+    },
+    "passing.distance.long.switch.diagonal": {
+      "name_ja": "斜めのサイドチェンジ",
+      "reading": "ななめのさいどちぇんじ",
+      "sort_key": "ななめのさいとちえんし|00000020102|passing.distance.long.switch.diagonal"
+    },
+    "passing.final.cross.low.driven": {
+      "name_ja": "速い低いクロス",
+      "reading": "はやいひくいくろす",
+      "sort_key": "はやいひくいくろす|000000000|passing.final.cross.low.driven"
+    },
+    "passing.final.cutback.ground.penalty_spot": {
+      "name_ja": "PKスポットへのカットバック",
+      "reading": "ぴーけーすぽっとへのかっとばっく",
+      "sort_key": "ひいけえすほつとへのかつとはつく|4606041000010210|passing.final.cutback.ground.penalty_spot"
+    },
+    "passing.final.through.ground.diagonal": {
+      "name_ja": "斜めのグラウンダースルー",
+      "reading": "ななめのぐらうんだーするー",
+      "sort_key": "ななめのくらうんたあするう|0000200026006|passing.final.through.ground.diagonal"
+    },
+    "passing.mechanics.surface.outside.trivela": {
+      "name_ja": "トリベーラ（アウトサイドの曲射）",
+      "reading": "とりべーらあうとさいどのきょくしゃ",
+      "sort_key": "とりへえらあうとさいとのきよくしや|00260000002001001|passing.mechanics.surface.outside.trivela"
+    },
+    "passing.progression.vertical.to_striker.layoff_setup": {
+      "name_ja": "落とし前提のCFへの縦パス",
+      "reading": "おとしぜんていのしーえふへのたてぱす",
+      "sort_key": "おとしせんていのしいえふへのたてはす|000200000600000040|passing.progression.vertical.to_striker.layoff_setup"
+    },
+    "return_pass_weight": {
+      "name_ja": "リターンパスの強さ",
+      "reading": "りたーんぱすのつよさ",
+      "sort_key": "りたあんはすのつよさ|0060400000|return_pass_weight"
+    },
+    "shoulder_check": {
+      "name_ja": "肩越しの確認",
+      "reading": "かたこしのかくにん",
+      "sort_key": "かたこしのかくにん|000000000|shoulder_check"
+    },
+    "aerial_restarts.heading.link.flick_on.near_post.set_piece": {
+      "name_ja": "セットプレーのニアそらし",
+      "reading": "せっとぷれーのにあそらし",
+      "sort_key": "せつとふれえのにあそらし|010406000000|aerial_restarts.heading.link.flick_on.near_post.set_piece"
+    },
+    "aerial_restarts.set_pieces.free_kick.direct.curled_over_wall.top_corner": {
+      "name_ja": "壁越しに上角へ",
+      "reading": "かべこしにじょうかくへ",
+      "sort_key": "かへこしにしようかくへ|02000210000|aerial_restarts.set_pieces.free_kick.direct.curled_over_wall.top_corner"
+    },
+    "check_shoulder_before_come": {
+      "name_ja": "受けに来る前の背後確認",
+      "reading": "うけにくるまえのはいごかくにん",
+      "sort_key": "うけにくるまえのはいこかくにん|000000000020000|check_shoulder_before_come"
+    },
+    "control.dribbling.beat.change_pace.stop_start.burst": {
+      "name_ja": "急停止後の爆発的加速",
+      "reading": "きゅうていしごのばくはつてきかそく",
+      "sort_key": "きゆうていしこのはくはつてきかそく|01000020200000000|control.dribbling.beat.change_pace.stop_start.burst"
+    },
+    "control.dribbling.moves.scissors.double.inside_exit": {
+      "name_ja": "ダブルシザースから中へ",
+      "reading": "だぶるしざーすからなかへ",
+      "sort_key": "たふるしさあすからなかへ|220026000000|control.dribbling.moves.scissors.double.inside_exit"
+    },
+    "control.dribbling.moves.scissors.double.outside_exit": {
+      "name_ja": "ダブルシザースから外へ",
+      "reading": "だぶるしざーすからそとへ",
+      "sort_key": "たふるしさあすからそとへ|220026000000|control.dribbling.moves.scissors.double.outside_exit"
+    },
+    "control.receiving.by_ball.aerial.drop.chest": {
+      "name_ja": "胸で真下へ落とす",
+      "reading": "むねでましたへおとす",
+      "sort_key": "むねてましたへおとす|0020000000|control.receiving.by_ball.aerial.drop.chest"
+    },
+    "control.receiving.by_ball.aerial.drop.instep": {
+      "name_ja": "甲で真下へ落とす",
+      "reading": "こうでましたへおとす",
+      "sort_key": "こうてましたへおとす|0020000000|control.receiving.by_ball.aerial.drop.instep"
+    },
+    "control.receiving.by_ball.ground.firm.inside_cushion": {
+      "name_ja": "強い球をインサイドで吸収",
+      "reading": "つよいたまをいんさいどできゅうしゅう",
+      "sort_key": "つよいたまをいんさいとてきゆうしゆう|000000000022010010|control.receiving.by_ball.ground.firm.inside_cushion"
+    },
+    "control.surfaces.foot.sole.roll.escape": {
+      "name_ja": "足裏ロールでの脱出",
+      "reading": "あしうらろーるでのだっしゅつ",
+      "sort_key": "あしうらろおるてのたつしゆつ|00000602021010|control.surfaces.foot.sole.roll.escape"
+    },
+    "def_cover_shadow_adjust": {
+      "name_ja": "陰の微調整",
+      "reading": "かげのびちょうせい",
+      "sort_key": "かけのひちようせい|020201000|def_cover_shadow_adjust"
+    },
+    "def_front_post_clear": {
+      "name_ja": "ニアで先に触る",
+      "reading": "にあでさきにさわる",
+      "sort_key": "にあてさきにさわる|002000000|def_front_post_clear"
+    },
+    "def_stop_and_engage": {
+      "name_ja": "線で止まって勝負する",
+      "reading": "せんでとまってしょうぶする",
+      "sort_key": "せんてとまつてしようふする|0020010010200|def_stop_and_engage"
+    },
+    "final_scan_before_arrival": {
+      "name_ja": "到着直前の最後の確認",
+      "reading": "とうちゃくちょくぜんのさいごのかくにん",
+      "sort_key": "とうちやくちよくせんのさいこのかくにん|0001001020000200000|final_scan_before_arrival"
+    },
+    "finishing.situation.open_play.one_on_one.low_finish.far_post": {
+      "name_ja": "1対1でファー低めへ",
+      "reading": "いちたいいちでふぁーひくめへ",
+      "sort_key": "いちたいいちてふああひくめへ|00000020160000|finishing.situation.open_play.one_on_one.low_finish.far_post"
+    },
+    "outside_to_inside_run": {
+      "name_ja": "外から中への斜めの抜け出し",
+      "reading": "そとからなかへのななめのぬけだし",
+      "sort_key": "そとからなかへのななめのぬけたし|0000000000000020|outside_to_inside_run"
+    },
+    "passing.final.cross.low.driven.six_yard": {
+      "name_ja": "6ヤードボックスを横切る速い低いクロス",
+      "reading": "ろくやーどぼっくすをよこぎるはやいひくいくろす",
+      "sort_key": "ろくやあとほつくすをよこきるはやいひくいくろす|00062210000020000000000|passing.final.cross.low.driven.six_yard"
+    },
+    "passing.final.through.ground.diagonal.reverse": {
+      "name_ja": "逆サイドへ折る斜めスルー",
+      "reading": "ぎゃくさいどへおるななめするー",
+      "sort_key": "きやくさいとへおるななめするう|210002000000006|passing.final.through.ground.diagonal.reverse"
+    },
+    "return_into_path": {
+      "name_ja": "進路の先へ返す",
+      "reading": "しんろのさきへかえす",
+      "sort_key": "しんろのさきへかえす|0000000000|return_into_path"
+    },
+    "shin_angle_acceleration": {
+      "name_ja": "脛の角度の操作",
+      "reading": "すねのかくどのそうさ",
+      "sort_key": "すねのかくとのそうさ|0000020000|shin_angle_acceleration"
+    },
+    "step_out_of_cover_shadow": {
+      "name_ja": "カバーシャドウから出る",
+      "reading": "かばーしゃどうからでる",
+      "sort_key": "かはあしやとうからてる|02601200020|step_out_of_cover_shadow"
+    }
+  }
+}
