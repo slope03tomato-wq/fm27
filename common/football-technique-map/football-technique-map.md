@@ -1,0 +1,920 @@
+# サッカー全技術マインドマップ（階層版）
+
+全883ノード。正本は `football-technique-map.json`。これは技術分類の資料であり、共通サッカー言語への新語追加ではない。
+
+## サッカー技術（Football technique / técnica del fútbol） `football_technique`
+
+ボール・身体・相手に対して個人が実行する技術の全体。
+
+### GK技術（Goalkeeping / técnica del portero） `goalkeeping`
+
+ゴールキーパーが失点を防ぎ、ボールを保持・配球するために実行する固有技術の全体。 〔FM: Reflexes, Handling, Positioning〕
+
+- **1対1**（One on one / uno contra uno） `gk_one_v_one` — 抜け出した攻撃者とGKだけの場面で角度とタイミングを制する技術。 〔FM: One on Ones, Reflexes, Decisions, Bravery〕
+  - **スプレッドセーブ**（Spread save） `gk_spread` — 腕脚を広げて身体の面を最大にし、至近距離のシュートをどこかに当てる構え。 〔FM: One on Ones, Bravery, Reflexes, Agility〕
+  - **スマザー**（Smothering） `gk_smother` — 相手の足元へ身体を投げ出してボールを手と身体で覆い取ること。 〔FM: One on Ones, Bravery, Handling, Acceleration〕
+  - **ブロックセーブ**（Block save） `gk_block_save` — 片膝を落とし身体を壁にして低いシュートのコースを塞ぐセーブ。 〔FM: One on Ones, Bravery, Positioning, Balance〕
+  - **ループシュートへの備え**（Defending the chip / vaselina） `gk_chip_defence` — 前に出過ぎず体重を残し、頭上を狙う柔らかいシュートにも下がって届く距離を保つこと。 〔FM: Positioning, Decisions, Agility, Aerial Reach〕
+  - **打たせず遅らせる**（Delaying the attacker） `gk_delay_attacker` — 飛び込まず構えを保って相手に余分なタッチをさせ、戻る味方の時間を稼ぐこと。 〔FM: One on Ones, Decisions, Composure, Positioning〕
+  - **距離を詰める**（Closing the attacker / salida） `gk_closing_attacker` — 相手のタッチが大きい間に前に出てシュート角度を狭め、打つ瞬間には止まること。 〔FM: One on Ones, Acceleration, Decisions, Positioning〕
+- **キャッチング**（Catching and handling / blocaje） `gk_handling` — ボールをこぼさず保持して危険を終わらせる手の技術。 〔FM: Handling, Reflexes, Concentration〕
+  - **Wキャッチ**（W catch / contour catch） `gk_w_catch` — 胸より高いボールを親指同士を近づけたW形の手で顔の前で捉えるキャッチ。 〔FM: Handling, Aerial Reach, Concentration〕
+    - **柔らかい手と強い手首**（Soft hands, strong wrists） `gk_soft_hands` — 指で衝撃を吸収しつつ手首は固定して、弾かずにボールを収める手の使い方。 〔FM: Handling, Reflexes〕
+  - **スクープ**（Scoop technique） `gk_scoop` — 低いボールの後ろに身体を入れ、小指同士を近づけた手ですくい上げて胸へ収める技術。 〔FM: Handling, Agility, Concentration〕
+    - **Kポジション**（K position） `gk_k_position` — 片膝を落として股下の隙間を脚で塞ぎ、すり抜けを防ぐ低いボールの受け方。 〔FM: Handling, Balance, Agility〕
+      - **塞いでからすくう**（Sealing then scooping） `gk_k_position_scoop` — 膝で隙間を塞いだ姿勢のまま手を地面に沿わせ、ボールを身体へ引き込むこと。 〔FM: Handling, Agility, Concentration〕
+  - **バスケットキャッチ**（Basket / cup catch） `gk_basket_catch` — 腹から胸の高さのボールを掌を上に向けて受け、前腕と胸で包み込むキャッチ。 〔FM: Handling, Concentration, Balance〕
+  - **保持の確定**（Securing the ball） `gk_securing` — 捉えたボールを胸へ引き寄せ身体で守り、相手の突っ込みでもこぼさないこと。 〔FM: Handling, Strength, Bravery〕
+  - **掴むか弾くかの選択**（Catch or parry decision） `gk_catch_or_parry` — 速さ・回転・混雑から保持の確実さを見積もり、無理なキャッチでこぼすより安全に弾く判断。 〔FM: Decisions, Handling, Concentration, Composure〕
+- **クロス対応**（Dealing with crosses） `gk_crosses` — サイドからの供給に出るか残るかを決め、空中で処理する技術。 〔FM: Command of Area, Aerial Reach, Handling, Decisions〕
+  - **クロスを掴む**（Claiming the cross） `gk_claiming_cross` — 声を出して最高点でボールを捉え、混雑の中でも保持して着地すること。 〔FM: Handling, Aerial Reach, Command of Area, Bravery〕
+    - **声を出して出る**（Calling for the ball） `gk_calling` — 出ると決めたら大きく声を出して味方をどかせ、衝突と譲り合いを防ぐこと。 〔FM: Communication, Command of Area, Decisions〕
+    - **膝を上げた跳躍**（Knee-up jump） `gk_knee_up` — 片膝を上げて身体を守りながら高さとバランスを作る空中での姿勢。 〔FM: Aerial Reach, Strength, Balance, Bravery〕
+      - **掴んで着地する**（Landing after a claim） `gk_claim_landing` — ボールを胸へ引き寄せながら両足か片足で安定して降り、接触でもこぼさないこと。 〔FM: Handling, Balance, Strength, Bravery〕
+  - **クロス時の初期位置**（Starting position for crosses） `gk_cross_start` — ボールの側へ寄りつつゴールから一歩出て、前向きに出ていける位置に立つこと。 〔FM: Positioning, Command of Area, Concentration〕
+  - **パンチング**（Punching / despeje de puños） `gk_punching` — 掴めない空中ボールを拳で遠く安全な側へ遠ざける技術。 〔FM: Punching (Tendency), Aerial Reach, Strength, Decisions〕
+    - **パンチの方向**（Punch direction） `gk_punch_direction` — 中央へ落とさずサイドやエリアの外へ、高さと距離を付けて送る方向付け。 〔FM: Decisions, Strength, Concentration〕
+    - **両拳のパンチ**（Two-fisted punch / despeje con ambos puños） `gk_two_fists` — 両拳を揃えて面と力を確保し、混雑の中のボールを遠くへ返すパンチング。 〔FM: Punching (Tendency), Strength, Bravery, Command of Area〕
+    - **片拳のパンチ**（One-fisted punch / despeje con un puño） `gk_one_fist` — 片腕を伸ばし切って到達距離を稼ぎ、遠いボールを弾くパンチング。 〔FM: Punching (Tendency), Aerial Reach, Strength〕
+  - **低いクロス・折り返し対応**（Low crosses and cutbacks） `gk_low_cross` — グラウンダーの供給にはニアを閉じつつ、折り返しのシュートへ身体を残す対応。 〔FM: Positioning, Reflexes, Anticipation, Decisions〕
+  - **出るか残るかの判断**（Come or stay decision） `gk_come_or_stay` — 軌道・混雑・自分の到達範囲から早めに決め、迷った中間の位置に残らない判断。 〔FM: Decisions, Command of Area, Anticipation, Concentration〕
+- **コーチングと声かけ**（Communication and organisation） `gk_communication` — 全体が見える位置から守備ラインへ短く具体的に指示する個人技術。 〔FM: Communication, Teamwork, Concentration, Decisions〕
+  - **マークの指示**（Marking instructions） `gk_marking_calls` — 空いた相手と担当すべき味方を名指しで伝え、クロスやセットプレーの漏れを消すこと。 〔FM: Communication, Concentration, Teamwork〕
+  - **ラインへの指示**（Calling the line up or back） `gk_line_calls` — 上げる・下がる・止まるをボールの圧力に合わせて早めに伝える声かけ。 〔FM: Communication, Anticipation, Decisions〕
+- **シュートストップ全般**（Shot stopping / paradas） `gk_shot_stopping` — 至近距離や視界の悪い場面を含め、シュートに反応して止める技術の束。 〔FM: Reflexes, Positioning, Concentration, Agility〕
+  - **ディフレクション対応**（Dealing with deflections） `gk_deflection` — 味方に当たって軌道が変わるボールに備え、体重を一方へ預け切らずに反応すること。 〔FM: Reflexes, Concentration, Balance〕
+  - **ミドルシュート対応**（Dealing with long shots） `gk_long_shot` — 軌道と回転を見極めてステップで正面に入り、飛ぶ前に位置で止める対応。 〔FM: Positioning, Handling, Concentration, Agility〕
+    - **変化するボール**（Swerving ball） `gk_swerve` — 無回転や大きく曲がるボールを最後まで見て、手の面を残して弾く選択も含めた処理。 〔FM: Concentration, Handling, Decisions, Reflexes〕
+  - **反射のセーブ**（Reflex save） `gk_reflex_save` — 考える時間のない至近距離のシュートに手や身体を反射で出すセーブ。 〔FM: Reflexes, Agility, Concentration〕
+  - **視界が塞がれたシュート**（Shots seen late） `gk_sighted_late` — 人の陰から出るボールを覗く位置の工夫と遅れた反応で処理すること。 〔FM: Positioning, Concentration, Reflexes〕
+  - **身体を大きく保つ**（Staying big） `gk_staying_big` — 早く倒れず胸と腕の面を残し、至近距離でも当たる面積を最大に保つこと。 〔FM: Positioning, Bravery, Reflexes, Composure〕
+- **スイーパーGK**（Sweeper-keeper play / portero líbero） `gk_sweeper` — 守備ラインの背後をカバーしエリアの外でも処理する個人技術で、ラインの高さ自体は戦術側。 〔FM: Rushing Out, Anticipation, Pace, Decisions〕
+  - **スルーパスの処理**（Dealing with through balls / salida fuera del área） `gk_through_ball` — パスの瞬間に判断して飛び出し、攻撃者より先にボールを処理すること。 〔FM: Rushing Out, Anticipation, Acceleration, Decisions〕
+    - **エリア外での奪取と保持**（Intercepting and keeping outside the box） `gk_intercept_outside` — 蹴り出さず足元に収めて味方へつなぎ、攻撃の起点に変える処理。 〔FM: First Touch, Technique, Composure, Passing〕
+    - **エリア外のクリア**（Clearing outside the box） `gk_clear_outside` — 手が使えない場所で足や頭を使い、ラインの外か安全な側へ確実に遠ざけること。 〔FM: Kicking, Decisions, Composure, Bravery〕
+  - **バックパスの受け**（Receiving back-passes） `gk_backpass` — 味方からのボールを身体を開いて受け、圧力の来ない側へ一歩目を置くこと。 〔FM: First Touch, Technique, Composure, Anticipation〕
+    - **圧力下の足元**（Playing under pressure） `gk_under_pressure` — 寄せる相手の角度を見て逆足やワンタッチで逃がし、奪われない足元の処理。 〔FM: Composure, First Touch, Passing, Decisions〕
+  - **高い初期位置**（High starting position） `gk_starting_depth` — ボールが遠い間はエリアの縁付近に立ち、背後へのボールに先に着ける距離を保つこと。 〔FM: Positioning, Anticipation, Concentration, Rushing Out〕
+- **セットプレー対応**（Set-piece goalkeeping） `gk_set_pieces` — コーナー、フリーキック、ペナルティでGK個人が実行する配置の指示と処理。 〔FM: Command of Area, Communication, Positioning, Concentration〕
+  - **コーナーキック対応**（Defending corners / córner） `gk_corner` — 初期位置と出る範囲を決め、混雑の中で掴む・弾く・残るを選ぶ対応。 〔FM: Command of Area, Aerial Reach, Handling, Bravery〕
+  - **フリーキック対応**（Defending free kicks / tiro libre） `gk_free_kick` — 壁の位置を指示し、自分の担当側が見える位置に立って蹴る瞬間に構える対応。 〔FM: Positioning, Communication, Reflexes, Concentration〕
+    - **壁の指示**（Setting the wall / barrera） `gk_wall` — 人数とポストとの重なりを声と手で合わせ、シュートコースの分担を明確にすること。 〔FM: Communication, Decisions, Positioning〕
+  - **ペナルティ対応**（Penalty saving / penalti） `gk_penalty` — 蹴り手の助走と身体の向きを読み、遅らせた反応か先読みのダイブかを選ぶ技術。 〔FM: Reflexes, Anticipation, Agility, Composure〕
+    - **蹴り手を読む**（Reading the penalty taker） `gk_penalty_read` — 支持足の向きや腰の開きからコースの手がかりを最後まで拾うこと。 〔FM: Anticipation, Concentration, Reflexes〕
+      - **支持足の向きを読む**（Reading the standing foot） `gk_penalty_support_foot` — 蹴る直前の支持足のつま先の向きからコースの手がかりを得て、踏み切りを遅らせ過ぎずに合わせること。 〔FM: Anticipation, Concentration, Reflexes〕
+- **ダイビング**（Diving / estirada） `gk_diving` — ステップでは届かないボールへ身体を伸ばして到達するセーブ技術。 〔FM: Reflexes, Agility, Aerial Reach, Bravery〕
+  - **エクステンションダイブ**（Extension dive / estirada） `gk_extension_dive` — 離れたボールへ近い足で踏み切り、斜め前へ身体を伸ばし切るダイビング。 〔FM: Reflexes, Agility, Strength, Aerial Reach〕
+    - **リードハンド**（Lead hand） `gk_lead_hand` — ボールに近い手を先に伸ばし、もう一方の手で上から押さえる手の順序。 〔FM: Handling, Reflexes, Agility〕
+    - **斜め前へ飛ぶ**（Diving at a forward angle） `gk_dive_angle` — ゴールラインに平行でなく斜め前へ飛んで、シュートの軌道を早い地点で切ること。 〔FM: Reflexes, Positioning, Agility〕
+      - **ボールの後ろに手を残す**（Hand behind the ball in a dive） `gk_dive_hand_behind` — 斜め前に飛んだ先で下の手をボールの後ろへ入れ、ゴール側へすり抜けさせないこと。 〔FM: Handling, Reflexes, Agility〕
+  - **コラプスダイブ**（Collapse dive） `gk_collapse_dive` — 身体の近くの低いボールへ横へ崩れるように倒れ、下の手で後ろを塞ぐダイビング。 〔FM: Reflexes, Agility, Handling〕
+  - **上の手のセーブ**（Top-hand save） `gk_top_hand` — 高いボールに反対側の腕を頭上から回して届かせ、到達高さを稼ぐセーブ。 〔FM: Aerial Reach, Reflexes, Agility〕
+  - **着地**（Landing technique / caída） `gk_landing` — 腹でなく身体の側面で受け、ボールと地面を第三の接点にして保持と安全を両立させること。 〔FM: Bravery, Agility, Handling, Balance〕
+  - **起き上がりと二度目のセーブ**（Recovery and second save） `gk_recovery_save` — 倒れた直後に膝と手で素早く起き、こぼれ球へもう一度構えること。 〔FM: Agility, Reflexes, Concentration, Acceleration〕
+    - **ダブルセーブ**（Double save） `gk_double_save` — 一度目のセーブのこぼれや折り返しを、起き上がりながら続けて止めること。 〔FM: Reflexes, Agility, Concentration, Bravery〕
+- **パリイング・弾く**（Parrying / desvío） `gk_parrying` — 掴めないボールの軌道を変え、危険の小さい場所へ送る技術。 〔FM: Reflexes, Decisions, Agility〕
+  - **こぼれ球の管理**（Rebound control / rechace） `gk_rebound_control` — 弾いた先に相手がいないかを意識し、セカンドシュートの危険まで含めて処理すること。 〔FM: Decisions, Concentration, Reflexes〕
+  - **上へ逸らす**（Tipping over the bar） `gk_parry_over` — 高いシュートを指先でバーの上へ逸らし、コーナーで済ませる技術。 〔FM: Reflexes, Aerial Reach, Agility〕
+  - **外へ弾く**（Parrying wide） `gk_parry_wide` — 中央へ返さずポストの外やサイドの空きへ掌で方向づけて弾くこと。 〔FM: Reflexes, Decisions, Handling〕
+  - **指先のセーブ**（Fingertip save） `gk_fingertip` — 到達限界のボールに指先だけを当てて軌道をわずかに変えるセーブ。 〔FM: Reflexes, Agility, Aerial Reach〕
+  - **掌でのセーブ**（Palm save） `gk_palm_save` — 掌の付け根で強く当て、速いボールを方向を決めて遠ざける弾き方。 〔FM: Reflexes, Strength, Decisions〕
+  - **足でのセーブ**（Foot save / desvío con el pie） `gk_foot_save` — 身体の近く低い速いボールに手が間に合わない時、足を伸ばして止めるセーブ。 〔FM: Reflexes, Agility, Decisions〕
+- **構えとポジショニング**（Set position and positioning / posición del portero） `gk_stance` — シュートの前に立つ場所と姿勢を整え、セーブを易しくするGKの土台。 〔FM: Positioning, Concentration, Agility〕
+  - **セットポジション**（Set position / posición preparatoria） `gk_set_position` — 足を肩幅に開き膝を軽く曲げ体重を前足部に置き、手を身体の前に出した反応可能な構え。 〔FM: Positioning, Agility, Balance, Reflexes〕
+    - **前重心**（Weight forward） `gk_weight_forward` — 踵に残らず鼻がつま先より前に来る程度に重心を前へ置き、一歩目を速くすること。 〔FM: Agility, Balance, Acceleration〕
+    - **手の準備**（Hand readiness） `gk_hands_ready` — 手をボールの幅ほど開いて身体の前に置き、キャッチの形へすぐ移れるようにすること。 〔FM: Handling, Reflexes, Concentration〕
+    - **蹴る瞬間に止まる**（Being set as the shot is struck） `gk_set_timing` — 小さな調整ステップを終え、シュートが蹴られる瞬間には静止してどちらへも踏み切れるようにすること。 〔FM: Concentration, Reflexes, Agility, Positioning〕
+  - **フットワーク**（Goalkeeper footwork / desplazamientos） `gk_footwork` — 飛ばずに済む位置へ先に移動するためのステップ技術の総称。 〔FM: Agility, Acceleration, Positioning〕
+    - **クロスオーバーステップ**（Crossover step） `gk_crossover` — 足を交差させて大きな距離を速く移動し、到着後に構え直すステップ。 〔FM: Agility, Acceleration, Pace〕
+    - **シャッフルステップ**（Shuffle steps） `gk_shuffle` — 肩をボールへ向けたまま小さな横ステップでゴールを横切る移動。 〔FM: Agility, Balance, Positioning〕
+    - **ドロップステップ**（Drop step） `gk_drop_step_gk` — 片足を後ろへ引いて腰を開き、頭上やファーへ下がりながらの移動を始める動き。 〔FM: Agility, Balance, Acceleration〕
+    - **パワーステップ**（Power step） `gk_power_step` — ボールに近い足を斜め前へ踏み込み、ダイビングの踏み切りと到達距離を作る一歩。 〔FM: Agility, Strength, Reflexes〕
+  - **角度の取り方**（Angle play / colocación） `gk_angle_play` — ボールとゴール中央を結ぶ線上に立ち、見えるゴールを最小にする位置取り。 〔FM: Positioning, Decisions, Concentration〕
+    - **ニアポストの守り**（Near-post positioning） `gk_near_post` — 鋭い角度ではニア側の隙間を身体で閉じ、ファーへのボールを反応の範囲に残す立ち方。 〔FM: Positioning, Reflexes, Concentration〕
+    - **ラインからの距離**（Depth off the line） `gk_depth` — ボールとの距離に応じて前に出て角度を狭めつつ、頭上を越される危険と釣り合わせること。 〔FM: Positioning, Decisions, Anticipation〕
+- **配球**（Distribution / saque） `gk_distribution` — 保持したボールを手や足で味方へ届け、次の攻撃を始める技術。 〔FM: Kicking, Throwing, Passing, Vision, Decisions〕
+  - **ゴールキック**（Goal kick / saque de puerta） `gk_goal_kick` — 止まったボールから短い構築か長い配球かを選んで蹴る技術。 〔FM: Kicking, Passing, Decisions, Vision〕
+    - **短いゴールキック**（Short goal kick / saque corto） `gk_short_goal_kick` — エリア内の味方へ受けやすい強さと足へ正確に出し、構築を始めるキック。 〔FM: Passing, Technique, Composure, Decisions〕
+    - **長いゴールキック**（Long goal kick / saque largo） `gk_long_goal_kick` — 競り合える味方や空いたサイドの地点へ距離と滞空を管理して送るキック。 〔FM: Kicking, Strength, Vision, Decisions〕
+  - **手からのキック**（Kicking from hands） `gk_kicking_hands` — 手で落としたボールを蹴って中長距離へ送る配球。 〔FM: Kicking, Technique, Vision〕
+    - **サイドワインダーキック**（Sidewinder kick） `gk_sidewinder` — 身体を横に倒して低いドライブ回転のボールを遠いサイドへ通す現代的な蹴り方。 〔FM: Kicking, Technique, Passing〕
+    - **ハーフボレー**（Half-volley / drop kick / bote pronto） `gk_half_volley` — バウンド直後を捉えて低く速い軌道でサイドの空きへ届けるキック。 〔FM: Kicking, Technique, Passing, Vision〕
+      - **低く速い軌道の管理**（Controlling a low driven trajectory） `gk_half_volley_trajectory` — 身体をかぶせてバウンド直後を捉え、浮き過ぎず受け手の足元へ速く届く高さに抑えること。 〔FM: Kicking, Technique, Passing〕
+    - **ボレーキック**（Volley kick / volea） `gk_volley_kick` — 空中で捉えて高さと距離を出し、前線の競り合いの地点へ送るキック。 〔FM: Kicking, Strength, Technique〕
+  - **手での配球**（Throwing distribution / saque con la mano） `gk_throwing` — 正確さと受けやすさを優先して手で味方へ届ける配球。 〔FM: Throwing, Vision, Decisions〕
+    - **オーバースロー**（Overarm throw） `gk_overarm_throw` — 肩の上から投げて中距離の空いた味方へ速く正確に届ける投げ方。 〔FM: Throwing, Strength, Vision〕
+    - **横手投げ**（Sidearm throw） `gk_side_volley_throw` — 身体の横から低い軌道で投げ、速いカウンターの受け手へ届ける投げ方。 〔FM: Throwing, Strength, Decisions〕
+    - **転がす配球**（Rolling the ball out） `gk_roll_out` — 地面を転がして近い味方の進行方向へ置き、そのまま運べるようにする配球。 〔FM: Throwing, Decisions, Vision〕
+  - **浮き球の配球**（Clipped pass to full-back） `gk_clipped_pass` — 寄せてくる相手の頭上を越してサイドの味方の足元へ落とす中距離の配球。 〔FM: Passing, Technique, Vision, Kicking〕
+  - **速いグラウンダーの配球**（Driven ground pass） `gk_driven_pass` — ライン間やサイドの味方へ低い速いボールを差し込み、圧力を一気に越える配球。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **速い配球**（Quick distribution） `gk_quick_distribution` — セーブやキャッチの直後に空いた味方を見つけ、相手が整う前に出す速さ。 〔FM: Vision, Decisions, Throwing, Kicking, Anticipation〕
+- **集中の維持**（Sustained concentration） `gk_concentration` — ボールが遠い長い時間の後でも最初のシュートに構えと位置が整っている状態を保つこと。 〔FM: Concentration, Positioning, Composure〕
+### シュートとフィニッシュ（Shooting and finishing / remate） `finishing`
+
+得点を狙う最後の蹴りとその選択の総称でスペイン語のdefiniciónは好機を決め切る側面を指す。 〔FM: Finishing, Composure, Technique, Decisions〕
+
+- **シュートの型**（Shot techniques） `finishing.technique` — 部位と弾道によるシュートの型。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **つま先での素早いシュート**（Toe-poke finish / punterazo） `finishing.technique.toe_poke` — 振りかぶらずつま先で突いてGKの反応前に打つシュート。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **アウトサイドのシュート**（Outside-foot shot / trivela） `finishing.technique.outside_foot` — アウトサイドで逆方向へ曲げGKの読みを外すシュート。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **インサイドで流し込むシュート**（Side-foot finish / remate con el interior） `finishing.technique.sidefoot` — インサイドで正確にコースへ置く近距離の基本フィニッシュ。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **低いコースへのインサイド**（Low placed finish / remate raso colocado） `finishing.technique.sidefoot.low` — 低く隅へ置いてGKを倒れさせるフィニッシュ。 〔FM: Finishing, Composure, Technique, Decisions〕
+      - **ファーポスト低めへのインサイド**（Low far-post placed finish） `finishing.technique.sidefoot.low.far_post` — GKから遠い低い隅へ流し込む定番のコース。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **インステップの強射**（Instep drive / remate con el empeine） `finishing.technique.instep_drive` — 甲で中心を捉え威力でGKを上回るシュート。 〔FM: Long Shots, Finishing, Technique, Strength, Composure〕
+    - **伸び上がる強射**（Rising shot） `finishing.technique.instep_drive.rising` — 少し浮かせてバーの下へ伸ばす威力のあるシュート。 〔FM: Long Shots, Finishing, Technique, Strength, Composure〕
+    - **低く抑えた強射**（Low driven shot） `finishing.technique.instep_drive.low` — 体を被せて低い弾道のまま強く打つシュート。 〔FM: Long Shots, Finishing, Technique, Strength, Composure〕
+  - **オーバーヘッドキック**（Bicycle kick / chilena） `finishing.technique.bicycle` — ゴールに背を向け両足を空中で入れ替えて頭上から打つシュート。 〔FM: Finishing, Composure, Technique, Decisions, Balance, Agility, Anticipation, Flair〕
+  - **シザースキック**（Scissor kick / tijereta） `finishing.technique.scissor` — 体を横に倒し両脚のはさみ動作で空中で打つシュート。 〔FM: Finishing, Composure, Technique, Decisions, Balance, Agility, Anticipation, Flair〕
+  - **チップシュート**（Chip shot / vaselina） `finishing.technique.chip` — 前に出たGKの上を柔らかく越えて落とすシュート。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **飛び出すGKを越えるチップ**（Chip over advancing keeper） `finishing.technique.chip.over_keeper` — 距離を詰めるGKの頭上を早めに越すチップ。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **ハーフボレー**（Half-volley / semivolea） `finishing.technique.half_volley` — バウンド直後を捉えて低い弾道で打つシュート。 〔FM: Finishing, Composure, Technique, Decisions, Balance, Agility, Anticipation, Flair〕
+  - **ヒールシュート**（Backheel finish / remate de tacón） `finishing.technique.backheel` — かかとで意表を突いてゴールへ送る近距離のシュート。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **ボレー**（Volley / volea） `finishing.technique.volley` — 落下中のボールを地面に落とさず打つシュート。 〔FM: Finishing, Composure, Technique, Decisions, Balance, Agility, Anticipation, Flair〕
+    - **横向きのボレー**（Side-on volley） `finishing.technique.volley.side_on` — クロスに体を横向きで合わせるボレー。 〔FM: Finishing, Composure, Technique, Decisions, Balance, Agility, Anticipation, Flair〕
+      - **ファーポストでの横向きボレー**（Far-post side-on volley） `finishing.technique.volley.side_on.far_post` — 奥でクロスに横向きで合わせゴールへ折るボレー。 〔FM: Finishing, Composure, Technique, Decisions, Balance, Agility, Anticipation, Flair〕
+    - **正面からのボレー**（Front-on volley） `finishing.technique.volley.front_on` — ボールの落下点に入り膝を被せて抑えるボレー。 〔FM: Finishing, Composure, Technique, Decisions, Balance, Agility, Anticipation, Flair〕
+    - **落ち際のボレー**（Dropping-ball volley） `finishing.technique.volley.dropping` — 高く落ちるボールを低い位置で捉えて抑えるボレー。 〔FM: Finishing, Composure, Technique, Decisions, Balance, Agility, Anticipation, Flair〕
+  - **ラボーナシュート**（Rabona shot / rabona） `finishing.technique.rabona` — 支持脚の後ろを通して蹴る応用のシュート。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **ワンタッチシュート**（First-time finish / remate de primeras） `finishing.technique.first_time` — 止めずに一触りで打ち守備とGKに整える時間を与えない。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **勢いを使った合わせ**（Redirected finish） `finishing.technique.first_time.redirect` — 来たボールの勢いを使い面の向きだけでコースへ折る合わせ。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **巻くシュート**（Curled shot / remate con efecto） `finishing.technique.curled` — インサイドで巻いてGKの届かない隅へ曲げるシュート。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **ファー隅へのカーブ**（Curled far-corner shot） `finishing.technique.curled.far_corner` — 内側へ切り込んで奥の隅へ巻き込む形。 〔FM: Finishing, Composure, Technique, Decisions〕
+      - **ファー上角へのカーブ**（Curled shot into top far corner / a la escuadra） `finishing.technique.curled.far_corner.top` — 奥の上角へ巻き落とす精度の要るカーブ。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **滑り込みのシュート**（Sliding finish） `finishing.technique.sliding` — 倒れ込みながら低いクロスやこぼれに触るフィニッシュ。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **無回転シュート**（Knuckleball shot / disparo sin efecto） `finishing.technique.knuckleball` — 回転を抑え揺れる弾道でGKを惑わせる強射。 〔FM: Long Shots, Finishing, Technique, Strength, Composure〕
+  - **落ちるシュート**（Dipping shot） `finishing.technique.dipping` — トップスピンでバーの手前から急に落とすシュート。 〔FM: Finishing, Composure, Technique, Decisions〕
+- **シュートの蹴り方**（Shooting mechanics / golpeo） `finishing.mechanics` — 支持脚・体の被せ・当てる面で弾道と威力を決める基本動作。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **フォロースルー**（Follow-through） `finishing.mechanics.follow_through` — 蹴り抜く方向と大きさで威力と弾道を調整する動作。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **体を被せる**（Body over the ball） `finishing.mechanics.body_over_ball` — 上体をボールの上に残して浮き上がりを抑える姿勢。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **支持脚の置き方**（Plant foot placement） `finishing.mechanics.plant_foot` — ボールの横に支持脚を置きつま先を狙いへ向ける準備。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **足首を固定する**（Locked ankle） `finishing.mechanics.locked_ankle` — 足首を固めて面を安定させ威力を逃がさない蹴り方。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **逆足のシュート**（Weak-foot shot） `finishing.mechanics.weak_foot` — 利き足でない足でも打てて守備にコースを限定させない技術。 〔FM: Finishing, Composure, Technique, Decisions〕
+- **打つ前の準備**（Preparation to shoot） `finishing.preparation` — 打つ前の視認と置き所で質を決める準備。 〔FM: Finishing, Composure, Technique, Decisions, Anticipation, Off the Ball, Concentration〕
+  - **GK位置の確認**（Scanning the goalkeeper） `finishing.preparation.scan_keeper` — 受ける前や運ぶ間にGKの位置を見てコースを決める。 〔FM: Finishing, Composure, Technique, Decisions, Anticipation, Off the Ball, Concentration〕
+  - **コースを隠す**（Disguising the shot） `finishing.preparation.disguise` — 視線や腰の向きでGKにコースを読ませない工夫。 〔FM: Finishing, Composure, Technique, Decisions, Anticipation, Off the Ball, Concentration〕
+  - **シュートのための置き所**（Setup touch） `finishing.preparation.setup_touch` — 一触りで打てる角度と距離へボールを置く技術。 〔FM: Finishing, Composure, Technique, Decisions, Anticipation, Off the Ball, Concentration〕
+    - **足元から離す置き所**（Touch out of feet） `finishing.preparation.setup_touch.out_of_feet` — 足元から少し離して振り抜ける間合いを作る置き所。 〔FM: Finishing, Composure, Technique, Decisions, Anticipation, Off the Ball, Concentration〕
+  - **打った後の詰め**（Following up the shot） `finishing.preparation.follow_up` — 打った直後にこぼれへ入る習慣。 〔FM: Finishing, Composure, Technique, Decisions, Anticipation, Off the Ball, Concentration〕
+  - **早いコース決定**（Early decision） `finishing.preparation.early_decision` — 打つ瞬間より前にコースを決めて迷いをなくす。 〔FM: Finishing, Composure, Technique, Decisions, Anticipation, Off the Ball, Concentration〕
+- **状況別のフィニッシュ**（Finishing by situation） `finishing.situation` — 局面ごとに求められる打ち方の選択。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **流れの中のフィニッシュ**（Open-play finishing） `finishing.situation.open_play` — 通常の攻撃の流れで打つフィニッシュ。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **GKとの1対1**（One-on-one with goalkeeper / uno contra uno） `finishing.situation.open_play.one_on_one` — GKだけを残してコースとタイミングを選ぶ局面。 〔FM: Finishing, Composure, Technique, Decisions, Dribbling, Acceleration, Anticipation〕
+      - **1対1の低いフィニッシュ**（Low one-on-one finish） `finishing.situation.open_play.one_on_one.low_finish` — 低く隅へ置く最も再現性の高い1対1の選択。 〔FM: Finishing, Composure, Technique, Decisions, Dribbling, Acceleration, Anticipation〕
+        - **1対1でファー低めへ**（Low far-post one-on-one finish） `finishing.situation.open_play.one_on_one.low_finish.far_post` — GKから遠い低い隅へ流し込む1対1の定番。 〔FM: Finishing, Composure, Technique, Decisions, Dribbling, Acceleration, Anticipation〕
+      - **1対1の早いシュート**（Early shot in one-on-one） `finishing.situation.open_play.one_on_one.early_shot` — GKが構える前に早く打って不意を突く選択。 〔FM: Finishing, Composure, Technique, Decisions, Dribbling, Acceleration, Anticipation〕
+      - **GKをかわして流し込む**（Rounding the goalkeeper / regate al portero） `finishing.situation.open_play.one_on_one.round_keeper` — GKをドリブルで外して空いたゴールへ入れる選択。 〔FM: Finishing, Composure, Technique, Decisions, Dribbling, Acceleration, Anticipation〕
+      - **GKを動かしてから打つ**（Waiting for the keeper to commit） `finishing.situation.open_play.one_on_one.wait` — フェイントや間合いでGKを先に動かして空きへ打つ選択。 〔FM: Finishing, Composure, Technique, Decisions, Dribbling, Acceleration, Anticipation〕
+    - **こぼれ球の詰め**（Rebound finish / rechace） `finishing.situation.open_play.rebound` — GKやポストのこぼれに先に触るフィニッシュ。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **カウンターのフィニッシュ**（Counterattack finish / contraataque） `finishing.situation.open_play.counterattack` — 速い前進の勢いのままコースを選ぶフィニッシュ。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **カットバックへの合わせ**（Cutback finish） `finishing.situation.open_play.cutback` — 戻されたボールに前向きで入ってワンタッチで打つ形。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **クロスへの合わせ**（Cross finish / remate tras centro） `finishing.situation.open_play.cross` — クロスに足や頭で合わせる形でヘディング詳細は空中技術と関連する。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **セカンドボールからのシュート**（Second-ball shot / segundo balón） `finishing.situation.open_play.second_ball` — クリアや競り合いの落ち際を拾って打つシュート。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **プレッシャー下のシュート**（Shot under pressure） `finishing.situation.open_play.under_pressure` — 寄せと接触の中で早く面を作って打つ技術。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **ミドル・ロングシュート**（Long-range shot / tiro lejano） `finishing.situation.open_play.long_range` — エリア外から威力と弾道で狙うシュート。 〔FM: Long Shots, Finishing, Technique, Strength, Composure〕
+      - **エリア手前からのミドル**（Edge-of-box shot / disparo desde la frontal） `finishing.situation.open_play.long_range.edge_of_box` — エリア手前の空きから低く隅やブラインドを狙うミドル。 〔FM: Long Shots, Finishing, Technique, Strength, Composure〕
+      - **守備者の陰からのミドル**（Shot through traffic） `finishing.situation.open_play.long_range.blind` — 守備者でGKの視界が切れる瞬間に打つミドル。 〔FM: Long Shots, Finishing, Technique, Strength, Composure〕
+    - **切り込んでからのシュート**（Cut-inside shot） `finishing.situation.open_play.cut_inside` — サイドから内へ切り込み利き足で巻くかニアを突く形。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **反転シュート**（Turn and shoot） `finishing.situation.open_play.turn_and_shoot` — 背を向けた受けから反転して間を置かず打つ形。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **背を向けた状態からのシュート**（Back-to-goal finish） `finishing.situation.open_play.back_to_goal` — 背負った守備者を外して体を開きながら打つ形。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **至近距離のフィニッシュ**（Close-range finish） `finishing.situation.open_play.close_range` — ゴール前至近で面を作って触ることが最優先の局面。 〔FM: Finishing, Composure, Technique, Decisions〕
+    - **角度のない所からのシュート**（Tight-angle finish） `finishing.situation.open_play.tight_angle` — 狭い角度でニア上や脚の間を狙う局面。 〔FM: Finishing, Composure, Technique, Decisions〕
+- **狙うコース**（Shot placement targets） `finishing.target` — ゴール内の狙い所の選択。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **GKの脚の間**（Through the goalkeeper legs） `finishing.target.through_legs` — 開いた脚の間を低く通す近距離のコース。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **GKを横切るコース**（Across the goalkeeper） `finishing.target.across_keeper` — GKの体の前を横切り逆側へ送るコース。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **ニアポスト**（Near-post finish / al primer palo） `finishing.target.near_post` — 手前のポスト際を突きGKの位置取りを罰するコース。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **ファーポスト**（Far-post finish / al segundo palo） `finishing.target.far_post` — 奥のポストへ送りGKの届く距離を最大にするコース。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **上角**（Top corner / escuadra） `finishing.target.top_corner` — バーとポストの角で止めにくいが外す危険も大きいコース。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **低い隅**（Low corner） `finishing.target.low_corner` — 倒れるGKが届きにくい低い隅のコース。 〔FM: Finishing, Composure, Technique, Decisions〕
+  - **重心の逆**（Against the grain） `finishing.target.against_grain` — 体の向きから読まれる側と逆へ折るコース選択。 〔FM: Finishing, Composure, Technique, Decisions〕
+### パスと配球（Passing and distribution / pase） `passing`
+
+味方へボールを送り保持・前進・好機創出につなげる技術の総称。 〔FM: Passing, Technique, Vision, Decisions〕
+
+- **コンビネーションのパス**（Combination passing） `passing.combination` — 複数選手の連動で相手を外すパスの型。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+  - **アンダーラップへのパス**（Pass to underlapping runner） `passing.combination.underlap` — 内側を抜ける味方へハーフスペースで通すパス。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+  - **オーバーラップへのパス**（Pass to overlapping runner） `passing.combination.overlap` — 外を追い越す味方の走る先へ送るパス。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+  - **サードマンの連携**（Third-man combination） `passing.combination.third_man` — 二人で相手を引き付け三人目をフリーで前向きにさせる連携。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+    - **サードマンへの落とし**（Layoff to the third man） `passing.combination.third_man.layoff` — 受け手が落として走り込む三人目に前向きで持たせるパス。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+    - **入れて・落として・スルー**（Up-back-and-through） `passing.combination.third_man.up_back_through` — 前へ入れ落としを受け背後へスルーパスを通す三手の連携。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation, Flair〕
+      - **斜めの入れて落としてスルー**（Diagonal up-back-and-through） `passing.combination.third_man.up_back_through.diagonal` — 落としの後に斜めのスルーでオフサイドラインを割る形。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation, Flair〕
+  - **ダブルパス**（Double pass） `passing.combination.double_pass` — 同じ二人の間で素早く往復させ相手の寄せを空転させる連携。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+  - **壁パス（ワンツー）**（Wall pass / one-two / pared） `passing.combination.wall` — 味方に当ててすぐ前で受け直し相手を置き去りにする連携。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+    - **壁パスのリターンパス**（Wall-pass return） `passing.combination.wall.return` — 壁役が走り込む出し手の前へワンタッチで返すパス。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+- **タッチ数とテンポ**（Touches and tempo） `passing.touch` — 受けてから出すまでの触球回数と速さの選択。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ツータッチのパス**（Two-touch pass） `passing.touch.two_touch` — 一触りで置き二触り目で出す基本のテンポ。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **バウンスパス（当てて戻す）**（Bounce pass） `passing.touch.bounce` — 前に当ててすぐ戻させ前向きの選手を作る組み立て。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ワンタッチパス**（One-touch pass / pase al primer toque） `passing.touch.one_touch` — 止めずに一触りで次へ送り相手の寄せを外すパス。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+    - **ワンタッチのフリック**（Flick-on pass） `passing.touch.one_touch.flick` — 来たボールの勢いを使い方向だけ変えて先へ送るパス。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+    - **ワンタッチの落とし**（One-touch layoff） `passing.touch.one_touch.layoff` — 背を向けた選手が一触りで味方の前へ落とすパス。 〔FM: Passing, Technique, Vision, Decisions, First Touch, Teamwork, Anticipation〕
+- **パスの蹴り方（キック動作）**（Passing mechanics / golpeo） `passing.mechanics` — 足の部位・弾道・回転・強さを選んでボールを送る基本動作。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **利き足でない足のパス**（Weak-foot pass） `passing.mechanics.weak_foot` — 逆足で出して体の向きや角度の制約を減らすパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **回転**（Spin and curl / efecto） `passing.mechanics.spin` — ボールに与える回転で曲がりと落ち際の挙動を制御する。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **サイドスピン（カーブ）**（Sidespin / curl） `passing.mechanics.spin.sidespin` — 横回転で左右へ曲げ相手の届かないコースを通す回転。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **トップスピン**（Topspin） `passing.mechanics.spin.topspin` — 前回転で早く落とし浮き球を伸びすぎさせない回転。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **バックスピン**（Backspin） `passing.mechanics.spin.backspin` — 逆回転で滞空を長くし着地後に止まりやすくする回転。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **無回転**（Knuckleball (no spin) / disparo sin efecto） `passing.mechanics.spin.no_spin` — 回転を抑え予測しにくい揺れを生む蹴り方でパスでは主に強い配球で現れる。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **強さと届け先**（Weight of pass） `passing.mechanics.weight` — 受け手の次のプレーに合わせた速度と到達点の調整。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **スペースへのパス**（Pass into space） `passing.mechanics.weight.into_space` — 受け手が走り込める空きへ先に送るパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **強いパス**（Firm pass） `passing.mechanics.weight.firm` — 速いボールで相手に寄せる時間を与えずに通すパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **柔らかいパス**（Soft pass） `passing.mechanics.weight.soft` — 受け手がワンタッチで扱えるよう速度を抑えたパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **走る先へのリードパス**（Leading pass） `passing.mechanics.weight.leading` — 走る味方の進行方向の少し前へ置き減速させないパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **足元へのパス**（Pass to feet） `passing.mechanics.weight.to_feet` — 受け手の足元へ正確に届け保持を安定させるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **弾道と高さ**（Trajectory and height） `passing.mechanics.trajectory` — ボールの高さの選択で、チーム言語ではロー0.6m未満・ミドル0.6-1.8m・ハイ1.8m超と区分する。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **グラウンダーパス**（Ground pass / pase raso） `passing.mechanics.trajectory.ground` — 地面を転がすローボールのパスで受け手が次へ移りやすい。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **チップパス**（Chip pass） `passing.mechanics.trajectory.chip` — ボールの下をすくい短い距離で相手の上を越すパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **バウンドさせるパス**（Bouncing pass） `passing.mechanics.trajectory.bouncing` — 受け手の手前で弾ませて速度を落とし処理しやすくするパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **ライナー性の強いパス**（Driven pass） `passing.mechanics.trajectory.driven` — 低い弾道で速く通しプレスやラインの間を割るパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **浮き球のパス**（Lofted pass / balón bombeado） `passing.mechanics.trajectory.lofted` — 相手のラインの上を越えて届けるハイボールのパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **意図を隠すパス**（Disguised pass） `passing.mechanics.disguise` — 視線や体の向きと違う方向へ出し相手の反応を遅らせるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **蹴る部位**（Striking surface） `passing.mechanics.surface` — ボールに当てる足の面の選択で精度と威力が変わる。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **つま先での突き出しパス**（Toe-poke pass / punterazo） `passing.mechanics.surface.toe` — つま先で素早く突き、狭い所で先に味方へ届けるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **アウトサイドキック**（Outside-foot pass / pase con el exterior） `passing.mechanics.surface.outside` — 足の外側で蹴り体の向きを変えずに角度と回転を付けるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+      - **トリベーラ（アウトサイドの曲射）**（Trivela pass / trivela） `passing.mechanics.surface.outside.trivela` — アウトサイドで強く巻いて相手の外側を回す曲線パス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **インサイドキック**（Inside-foot pass / pase con el interior） `passing.mechanics.surface.inside` — 足の内側の広い面で押し出す最も正確な基本パス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **インステップキック**（Instep pass / pase con el empeine） `passing.mechanics.surface.instep` — 甲でボールの中心を捉え強く遠くへ送るキック。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **ヒールパス**（Backheel pass） `passing.mechanics.surface.heel` — かかとで後方や側方へ意表を突いて送るパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **ラボーナ**（Rabona / rabona） `passing.mechanics.surface.rabona` — 支持脚の後ろに蹴り脚を通して蹴るパスやクロス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **足裏での転がしパス**（Sole pass） `passing.mechanics.surface.sole` — 足裏で転がして近くの味方へ正確に渡す短いパス。 〔FM: Passing, Technique, Vision, Decisions〕
+- **前進のためのパス**（Progressive passing） `passing.progression` — 相手のラインを越えて危険なゾーンへ運ぶパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ハーフスペースへのパス**（Pass into the half-space） `passing.progression.half_space` — 中央とサイドの間のレーンで前向きに受けさせるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **プレスを外すパス**（Press-breaking pass） `passing.progression.press_breaking` — 寄せてきた相手の脇や背後へ通してプレスを無効化するパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ラインを割るパス**（Line-breaking pass / pase que rompe líneas） `passing.progression.line_breaking` — 相手の守備ラインの選手間を通して一列を無効化するパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **上を越えてラインを越えるパス**（Lofted line-breaking pass） `passing.progression.line_breaking.aerial` — 浮き球でラインの上を越える前進パス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **地面でラインを割るパス**（Ground line-breaking pass） `passing.progression.line_breaking.ground` — グラウンダーで選手間を割る前進パス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ライン間へのパス**（Pass between the lines / pase entre líneas） `passing.progression.between_lines` — 相手の中盤と最終ラインの間で受けさせるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **縦パス**（Vertical pass / pase vertical） `passing.progression.vertical` — 中央を縦に通して相手を内側へ絞らせるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **CFへの縦パス**（Vertical pass to striker） `passing.progression.vertical.to_striker` — 最終ラインの手前のCFの足元へ入れる縦パス。 〔FM: Passing, Technique, Vision, Decisions〕
+      - **落とし前提のCFへの縦パス**（Vertical pass for striker layoff） `passing.progression.vertical.to_striker.layoff_setup` — CFの落としから前向きの選手を作ることを狙った縦パス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **逃がしのパス**（Escape pass） `passing.progression.escape` — 囲まれた所から空いた味方へ逃がして保持を続けるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+- **好機を作る最終パス**（Final ball） `passing.final` — シュートに直結する最後の配球。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+  - **カットバック**（Cutback / pase de la muerte） `passing.final.cutback` — ゴールライン近くから後方へ折り返し前向きの味方に打たせるパス。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **グラウンダーのカットバック**（Ground cutback） `passing.final.cutback.ground` — 地面で折り返しワンタッチシュートをしやすくする形。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+      - **PKスポットへのカットバック**（Cutback to the penalty spot） `passing.final.cutback.ground.penalty_spot` — PKスポット付近へ戻し走り込む選手に正面で打たせる形。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **ゴールライン際からのカットバック**（Byline cutback） `passing.final.cutback.byline` — 深くえぐってから浅い角度で戻すカットバック。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **浮かせたカットバック**（Aerial cutback） `passing.final.cutback.aerial` — 少し浮かせて守備者の足を越えさせる折り返し。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+  - **キーパス**（Key pass / pase clave） `passing.final.key_pass` — シュートに直結した最後のパスを指す集計上の分類。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+  - **クロス**（Cross / centro） `passing.final.cross` — サイドからゴール前へ送りシュートを狙う配球。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **ふわりと浮かせるクロス**（Floated cross / centro bombeado） `passing.final.cross.floated` — 滞空の長いハイボールで高さの勝負を作るクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **アウトスイングのクロス**（Outswinging cross / centro abierto） `passing.final.cross.outswinging` — ゴールから離れる軌道で攻撃側が前向きに合わせやすいクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **アーリークロス**（Early cross） `passing.final.cross.early` — 深く入る前に早く入れ守備が戻る前に競らせるクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **インスイングのクロス**（Inswinging cross / centro cerrado） `passing.final.cross.inswinging` — ゴールへ巻き込む軌道でGKに判断を迫るクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **エリア手前への戻しクロス**（Cross to edge of box） `passing.final.cross.edge_of_box` — エリア外の選手へ戻してミドルシュートを打たせる配球。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **ゴールライン際からのクロス**（Byline cross） `passing.final.cross.byline` — 深くえぐってから入れるクロスで守備者は自ゴール向きになる。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **ニアポストへのクロス**（Near-post cross / centro al primer palo） `passing.final.cross.near_post` — 手前のポストで先に触る勝負を作るクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **ハーフスペースからのクロス**（Half-space cross） `passing.final.cross.half_space` — 内側のレーンから斜めに入れ守備者の背中を狙うクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **ファーポストへのクロス**（Far-post cross / centro al segundo palo） `passing.final.cross.far_post` — 奥のポストのミスマッチやフリーを狙うクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **低いクロス（グラウンダー）**（Low cross / centro raso） `passing.final.cross.low` — ローボールでゴール前を横切り触れば得点に近づくクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+      - **速い低いクロス**（Driven low cross） `passing.final.cross.low.driven` — 速いグラウンダーでGKと守備者の間を通すクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+        - **6ヤードボックスを横切る速い低いクロス**（Driven low cross across the six-yard box） `passing.final.cross.low.driven.six_yard` — GKが出にくいゴール前至近を速く横切らせる低いクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **巻いて速いクロス**（Whipped cross） `passing.final.cross.whipped` — 速さと曲がりで守備者の前をかすめるクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **深い位置へのクロス**（Deep cross） `passing.final.cross.deep` — エリアの奥まで大きく入れて折り返しやヘディングを狙うクロス。 〔FM: Crossing, Technique, Vision, Decisions, Flair, Anticipation〕
+  - **スルーパス**（Through ball / pase filtrado） `passing.final.through` — 守備者の間や背後へ通し走る味方をゴールへ向かわせるパス。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **グラウンダーのスルーパス**（Ground through ball） `passing.final.through.ground` — 地面で最終ラインの間を割るスルーパス。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+      - **斜めのグラウンダースルー**（Diagonal ground through ball） `passing.final.through.ground.diagonal` — 斜めに通してオフサイドラインとGKの出足を難しくするスルー。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+        - **逆サイドへ折る斜めスルー**（Reverse diagonal through ball） `passing.final.through.ground.diagonal.reverse` — 体の向きと逆側へ折って守備者の重心を外す斜めスルー。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **早いスルーパス**（Early through ball） `passing.final.through.early` — 守備が整う前に一手で背後へ通すスルー。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **曲げるスルーパス**（Curved through ball） `passing.final.through.curved` — 回転で守備者の外を回し味方の走路へ戻すスルー。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+    - **浮き球のスルーパス**（Lofted through ball） `passing.final.through.lofted` — 最終ラインの上を越えて背後へ落とすスルー。 〔FM: Passing, Technique, Vision, Decisions, Flair, Anticipation〕
+- **後方からの配球**（Distribution from deep） `passing.distribution` — GKや最終ラインから攻撃を始める配球。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **CBからの配球**（Centre-back distribution） `passing.distribution.centre_back` — CBが運ぶか縦・斜め・サイドチェンジで相手を動かす配球。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **GKのスローイング配球**（Goalkeeper throw / saque con la mano） `passing.distribution.goalkeeper_throw` — 手で投げて速く正確にカウンターや保持へつなげる配球。 〔FM: Kicking, Throwing, Passing, Technique, Decisions〕
+    - **GKのロングスロー**（Long goalkeeper throw） `passing.distribution.goalkeeper_throw.long` — 中盤の空いた選手へ遠く投げて一気に前進する配球。 〔FM: Kicking, Throwing, Passing, Technique, Decisions, Strength〕
+  - **GKのロングキック**（Goalkeeper long kick / saque largo） `passing.distribution.goalkeeper_long` — 前線やチャンネルへ大きく蹴って陣地を変える配球。 〔FM: Kicking, Throwing, Passing, Technique, Decisions, Strength〕
+  - **GKの短い配球**（Goalkeeper short distribution） `passing.distribution.goalkeeper_short` — CBやSBへ短く渡してビルドアップを始める配球。 〔FM: Kicking, Throwing, Passing, Technique, Decisions〕
+  - **クリア**（Clearance / despeje） `passing.distribution.clearance` — 危険なゾーンから遠くへ蹴り出して守備を立て直すキック。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **味方を狙うクリア**（Directed clearance） `passing.distribution.clearance.directed` — ただ出すのでなく前線の味方や空きを狙うクリア。 〔FM: Passing, Technique, Vision, Decisions〕
+- **方向による分類**（Passing by direction） `passing.direction` — ゴール方向に対するパスの向きの分類。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **前方へのパス**（Forward pass） `passing.direction.forward` — 相手ゴール方向へ進めるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **後方へのパス**（Backward pass） `passing.direction.backward` — 自陣側へ戻してプレスをかわし作り直すパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **斜めのパス**（Diagonal pass） `passing.direction.diagonal` — 斜めに通して相手のマークの受け渡しを難しくするパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **斜め前へのパス**（Diagonal forward pass） `passing.direction.diagonal.forward` — 斜め前方へ割って受け手を前向きにさせるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+    - **斜め後ろへのパス**（Diagonal backward pass） `passing.direction.diagonal.backward` — 斜め後方へ逃がして角度を作り直すパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **横パス**（Lateral pass / pase horizontal） `passing.direction.lateral` — 同じ高さで左右へ動かし相手をスライドさせるパス。 〔FM: Passing, Technique, Vision, Decisions〕
+- **特殊なパス**（Special passes） `passing.special` — 狭い局面や意表を突く場面の応用パス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ヘディングパス**（Headed pass / pase de cabeza） `passing.special.headed` — 頭で味方へつなぐパスで詳細は空中技術のヘディングと関連する。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **股抜きパス**（Nutmeg pass / caño） `passing.special.nutmeg` — 相手の脚の間を通すパス。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **胸での落とし**（Chest layoff） `passing.special.chest_layoff` — 浮き球を胸で味方の前へ落とすパス。 〔FM: Passing, Technique, Vision, Decisions〕
+- **距離による分類**（Passing by distance） `passing.distance` — チーム言語ではショート15m未満・ミドル15-30m・ロング30m超と区分する。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ショートパス**（Short pass / pase corto） `passing.distance.short` — 15m未満の近い味方とのパスで保持と組み立てを支える。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ミドルパス**（Medium pass / pase medio） `passing.distance.medium` — 15-30mのパスでラインを越えたり近くのゾーンを変えたりする。 〔FM: Passing, Technique, Vision, Decisions〕
+  - **ロングパス**（Long pass / pase largo） `passing.distance.long` — 30m超のパスでサイドチェンジや背後への配球に使う。 〔FM: Passing, Technique, Vision, Decisions, Strength〕
+    - **サイドチェンジ**（Switch of play / cambio de orientación） `passing.distance.long.switch` — 混んだサイドから空いた逆サイドへ大きく振るロングパス。 〔FM: Passing, Technique, Vision, Decisions, Strength〕
+      - **斜めのサイドチェンジ**（Diagonal switch） `passing.distance.long.switch.diagonal` — 斜め前方へ振って受け手が前向きに進めるサイドチェンジ。 〔FM: Passing, Technique, Vision, Decisions, Strength〕
+    - **ターゲットへのロングボール**（Long ball to target forward） `passing.distance.long.target` — 前線の選手の体や頭を狙いセカンドボールまで含めて競る配球。 〔FM: Passing, Technique, Vision, Decisions, Strength〕
+    - **チャンネルへのロングボール**（Ball into the channel） `passing.distance.long.channel` — SBとCBの間の裏へ送り前線を走らせる配球。 〔FM: Passing, Technique, Vision, Decisions, Strength〕
+    - **最終ラインの裏へのロングパス**（Long pass in behind） `passing.distance.long.behind` — 高い最終ラインの背後のスペースへ送るロングパス。 〔FM: Passing, Technique, Vision, Decisions, Strength〕
+### ヘディング・空中・セットプレー・スローイン（Heading, aerial play, set pieces and throw-ins / juego aéreo y balón parado） `aerial_restarts`
+
+空中での競り合いと止まったボールからの再開技術の総称。 〔FM: Technique, First Touch, Balance, Strength, Anticipation〕
+
+- **スローイン**（Throw-in / saque de banda） `aerial_restarts.throw_in` — 両手で頭の後ろから頭上を通して投げる再開で直接得点とオフサイドはない。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+  - **クイックスロー**（Quick throw-in） `aerial_restarts.throw_in.quick` — 相手が整う前に早く再開して空きを使うスローイン。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+  - **ショートスロー**（Short throw-in） `aerial_restarts.throw_in.short` — 近くの味方へ正確に渡して保持を続けるスローイン。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+    - **投げて受け直す**（Throw and receive back） `aerial_restarts.throw_in.short.return` — 味方に当ててすぐ受け直しプレスを外す形。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+  - **スローインの基本動作**（Throw-in technique） `aerial_restarts.throw_in.technique` — 両足をライン上か外に残し両手で頭上から投げる合法な動作。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+  - **ライン際へのスロー**（Throw down the line） `aerial_restarts.throw_in.down_line` — サイドの裏や前線の体へ投げて陣地を進めるスローイン。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+  - **ロングスロー**（Long throw-in / saque de banda largo） `aerial_restarts.throw_in.long` — 遠くへ投げてクロスのようにゴール前へ入れるスローイン。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+    - **エリア内へのロングスロー**（Long throw into the box） `aerial_restarts.throw_in.long.into_box` — ゴール前へ直接入れてヘディングとこぼれを狙う形。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+      - **ニアへのロングスロー**（Near-post long throw） `aerial_restarts.throw_in.long.into_box.near_post` — 手前でそらして危険なゾーンへ送るロングスロー。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+    - **低く速いロングスロー**（Flat long throw） `aerial_restarts.throw_in.long.flat` — 滞空を短くして守備とGKに整える時間を与えない投げ方。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+  - **内側へのスロー**（Infield throw-in） `aerial_restarts.throw_in.infield` — 中央のフリーな味方へ入れて向きを変えるスローイン。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+  - **胸へのスロー**（Throw to chest） `aerial_restarts.throw_in.to_chest` — 背負った選手の胸へ投げて落としや保持につなげる。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+  - **足元へのスロー**（Throw to feet） `aerial_restarts.throw_in.to_feet` — 受け手がすぐ扱える高さと強さで足元へ投げる。 〔FM: Long Throws, Strength, Technique, Decisions, Teamwork〕
+- **セットプレー技術**（Set-piece technique / balón parado） `aerial_restarts.set_pieces` — 止まったボールから狙い通りに蹴る技術。 〔FM: Technique, First Touch, Balance, Strength, Anticipation〕
+  - **キックオフ**（Kick-off / saque inicial） `aerial_restarts.set_pieces.kick_off` — 開始と失点後の再開で保持か前への仕掛けを選ぶ。 〔FM: Technique, First Touch, Balance, Strength, Anticipation〕
+  - **コーナーキック**（Corner kick / córner） `aerial_restarts.set_pieces.corner` — コーナーアークからゴール前へ入れるキックで直接得点も可能。 〔FM: Corners, Crossing, Technique, Vision〕
+    - **アウトスイングCK**（Outswinging corner / córner abierto） `aerial_restarts.set_pieces.corner.outswinging` — ゴールから離れ前向きのヘディングを作るCK。 〔FM: Corners, Crossing, Technique, Vision〕
+    - **インスイングCK**（Inswinging corner / córner cerrado） `aerial_restarts.set_pieces.corner.inswinging` — ゴールへ巻き込み触れば危険になるCK。 〔FM: Corners, Crossing, Technique, Vision〕
+    - **エリア手前へのCK**（Corner to edge of box） `aerial_restarts.set_pieces.corner.edge_of_box` — エリア外の選手にミドルを打たせるCK。 〔FM: Corners, Crossing, Technique, Vision〕
+    - **ショートコーナー**（Short corner / córner en corto） `aerial_restarts.set_pieces.corner.short` — 近くへ渡して角度と人数を変えてから入れるCK。 〔FM: Corners, Crossing, Technique, Vision〕
+      - **ショートから戻してクロス**（Short corner return and cross） `aerial_restarts.set_pieces.corner.short.return_cross` — 短く渡して受け直し良い角度から入れる形。 〔FM: Corners, Crossing, Technique, Vision〕
+    - **ニアポストCK**（Near-post corner / centro al primer palo） `aerial_restarts.set_pieces.corner.near_post` — 手前でそらしや合わせを狙うCK。 〔FM: Corners, Crossing, Technique, Vision〕
+    - **ファーポストCK**（Far-post corner / centro al segundo palo） `aerial_restarts.set_pieces.corner.far_post` — 奥の高さやフリーを狙うCK。 〔FM: Corners, Crossing, Technique, Vision〕
+    - **低いCK**（Low corner / córner raso） `aerial_restarts.set_pieces.corner.low` — 低く手前やエリア手前へ送り空中戦を避けるCK。 〔FM: Corners, Crossing, Technique, Vision〕
+    - **直接ゴールを狙うCK**（Direct corner attempt） `aerial_restarts.set_pieces.corner.direct` — インスイングでそのままゴールを狙うCK。 〔FM: Corners, Crossing, Technique, Vision〕
+  - **ゴールキック**（Goal kick / saque de meta） `aerial_restarts.set_pieces.goal_kick` — ゴールエリアから再開する配球で短い組み立ても長い陣地回復も選べる。 〔FM: Kicking, Passing, Technique, Decisions〕
+  - **フリーキック**（Free kick / tiro libre） `aerial_restarts.set_pieces.free_kick` — 反則後の再開で直接狙うか配球するキック。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+    - **FKの仕掛け**（Free-kick routine / jugada ensayada） `aerial_restarts.set_pieces.free_kick.routine` — 短いパスやずらしで角度を作る約束事。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **ずらしてシュート**（Layoff free-kick shot） `aerial_restarts.set_pieces.free_kick.routine.layoff_shot` — 横へずらして壁の角度を変えて打つ仕掛け。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **ショートFK**（Short free kick） `aerial_restarts.set_pieces.free_kick.routine.short` — 短くつないで守備を引き出してから入れる仕掛け。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+    - **FKの配球**（Free-kick delivery / centro de falta） `aerial_restarts.set_pieces.free_kick.delivery` — エリアへ入れてヘディングや合わせを狙うFK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **アウトスイングのFK配球**（Outswinging free-kick delivery / centro abierto） `aerial_restarts.set_pieces.free_kick.delivery.outswinging` — ゴールから離れ攻撃側が前向きに合わせる配球。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **インスイングのFK配球**（Inswinging free-kick delivery / centro cerrado） `aerial_restarts.set_pieces.free_kick.delivery.inswinging` — ゴールへ巻き込みGKに判断を迫る配球。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **サイドのFK**（Wide free kick / falta lateral） `aerial_restarts.set_pieces.free_kick.delivery.wide` — サイドからクロスのように入れるFK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **深い位置のFK**（Deep free kick） `aerial_restarts.set_pieces.free_kick.delivery.deep` — 遠くから最終ラインとGKの間へ落とすFK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+    - **直接FK**（Direct free kick / tiro libre directo） `aerial_restarts.set_pieces.free_kick.direct` — 直接ゴールを決められるFK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **ニアを突く直接FK**（Near-post direct free kick） `aerial_restarts.set_pieces.free_kick.direct.near_post` — GKの位置の逆を突いて手前を狙う直接FK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **壁の下を抜くFK**（Free kick under the wall） `aerial_restarts.set_pieces.free_kick.direct.under_wall` — 跳ぶ壁の下を低いボールで抜く直接FK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **壁を越えるカーブFK**（Curled free kick over the wall） `aerial_restarts.set_pieces.free_kick.direct.curled_over_wall` — 壁の上を巻いて越え隅へ落とす直接FK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+        - **壁越しに上角へ**（Free kick over wall into top corner / a la escuadra） `aerial_restarts.set_pieces.free_kick.direct.curled_over_wall.top_corner` — 壁を越えて上角へ落とす最も精度の要る直接FK。 〔FM: Corners, Crossing, Technique, Vision〕
+      - **威力の直接FK**（Power free kick） `aerial_restarts.set_pieces.free_kick.direct.power` — GK側や壁の脇を威力で突く直接FK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+      - **無回転FK**（Knuckleball free kick / disparo sin efecto） `aerial_restarts.set_pieces.free_kick.direct.knuckle` — 回転を抑え揺れと落ちでGKを惑わせる直接FK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+    - **間接FK**（Indirect free kick / tiro libre indirecto） `aerial_restarts.set_pieces.free_kick.indirect` — 他の選手が触れて初めて得点になるFK。 〔FM: Free Kick Taking, Technique, Crossing, Long Shots, Vision〕
+  - **ペナルティキック**（Penalty kick / penalti） `aerial_restarts.set_pieces.penalty` — 11mのスポットからGKと1対1で蹴るキック。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+    - **GKを見て決めるPK**（Keeper-dependent penalty） `aerial_restarts.set_pieces.penalty.keeper_dependent` — GKの動きを見てからコースを決める蹴り方。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+    - **PKの助走**（Penalty run-up） `aerial_restarts.set_pieces.penalty.run_up` — 助走の速さと間合いでGKとの駆け引きを作る。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+      - **間を取る助走**（Stutter run-up） `aerial_restarts.set_pieces.penalty.run_up.stutter` — 助走に間を入れてGKを先に動かす工夫で蹴る直前の完全停止は反則になりうる。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+    - **コースへ置くPK**（Placed penalty / penalti colocado） `aerial_restarts.set_pieces.penalty.placed` — 正確に隅へ置くPK。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+      - **上角へのPK**（Top-corner penalty / a la escuadra） `aerial_restarts.set_pieces.penalty.placed.top_corner` — 止めにくいが外す危険も大きい上角のPK。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+      - **低い隅へのPK**（Low-corner penalty） `aerial_restarts.set_pieces.penalty.placed.low_corner` — 低くポスト際へ置く再現性の高いPK。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+    - **パネンカ**（Panenka / panenka） `aerial_restarts.set_pieces.penalty.panenka` — 中央へ柔らかく浮かせて倒れたGKの上を越すPK。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+    - **中央へのPK**（Central penalty / penalti por el centro） `aerial_restarts.set_pieces.penalty.central` — 早く倒れるGKのいた中央へ蹴るPK。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+    - **威力のPK**（Power penalty / penalti con potencia） `aerial_restarts.set_pieces.penalty.power` — 強く蹴ってGKの反応を上回るPK。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+    - **決めたコースへ蹴るPK**（Keeper-independent penalty） `aerial_restarts.set_pieces.penalty.keeper_independent` — 事前に決めたコースへGKに関係なく蹴る蹴り方。 〔FM: Penalty Taking, Finishing, Composure, Concentration〕
+- **ヘディング**（Heading / cabezazo） `aerial_restarts.heading` — 額でボールを捉え方向と威力を与える技術。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+  - **つなぐヘディング**（Link-up heading） `aerial_restarts.heading.link` — 味方へつないで攻撃を続けるヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **フリックオン（そらし）**（Flick-on / prolongación） `aerial_restarts.heading.link.flick_on` — 頭頂や額の側で触り同じ方向の背後へ送るヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+      - **ニアポストのフリックオン**（Near-post flick-on） `aerial_restarts.heading.link.flick_on.near_post` — 手前でそらして奥の味方や危険なゾーンへ送る形。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+        - **セットプレーのニアそらし**（Set-piece near-post flick-on） `aerial_restarts.heading.link.flick_on.near_post.set_piece` — CKやFKをニアでそらして守備の向きを崩す定番。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **ヘディングパス**（Headed pass / pase de cabeza） `aerial_restarts.heading.link.headed_pass` — 頭で味方の足元やスペースへ正確につなぐパス。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **落としのヘディング**（Headed knockdown） `aerial_restarts.heading.link.knockdown` — 前線で競って味方の足元や走路へ落とすヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+  - **ヘディングの基本動作**（Heading mechanics / golpeo de cabeza） `aerial_restarts.heading.mechanics` — 額・首と体幹・タイミングで正確に捉える基本。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **ボールへ向かう**（Attacking the ball） `aerial_restarts.heading.mechanics.attack_ball` — 待たずにボールの軌道へ入って主導権を取る。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **両足踏み切り**（Two-foot takeoff） `aerial_restarts.heading.mechanics.jump_two_feet` — その場で安定して跳ぶ跳躍。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **体幹と首のしなり**（Trunk and neck action） `aerial_restarts.heading.mechanics.trunk` — 上体を反らして前にしならせ首を固めて威力を出す。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **最高点でのタイミング**（Jump timing） `aerial_restarts.heading.mechanics.timing` — 落下点と跳躍の最高点を合わせて先に触る。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **片足踏み切り**（One-foot takeoff） `aerial_restarts.heading.mechanics.jump_one_foot` — 助走から片足で高く跳ぶ跳躍。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **額で捉える**（Forehead contact） `aerial_restarts.heading.mechanics.forehead` — 髪の生え際下の平らな額でボールを捉える。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+  - **守備のヘディング**（Defensive header / despeje de cabeza） `aerial_restarts.heading.defensive` — 高く遠く幅へ出して危険を解消するヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **GKへのヘディングの戻し**（Back header to goalkeeper） `aerial_restarts.heading.defensive.back_header` — 頭でGKへ戻して保持を安定させるプレー。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **ヘディングクリア**（Headed clearance） `aerial_restarts.heading.defensive.clearance` — ボールの下を捉え高さと距離を出すクリア。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+      - **サイドへ出すヘディングクリア**（Wide headed clearance） `aerial_restarts.heading.defensive.clearance.wide` — 中央のこぼれを避けてタッチライン側へ出すクリア。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+  - **攻撃のヘディング**（Attacking header / remate de cabeza） `aerial_restarts.heading.attacking` — ゴールを狙うヘディングで一般に低く隅へ向ける。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **そらすヘディング**（Glancing header） `aerial_restarts.heading.attacking.glancing` — 速いクロスの勢いを使い面の角度だけでそらすヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+      - **ニアでそらすヘディング**（Near-post glancing header） `aerial_restarts.heading.attacking.glancing.near_post` — 手前で先に触りゴールへそらすヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **ダイビングヘッド**（Diving header / palomita） `aerial_restarts.heading.attacking.diving` — 体を投げ出して低いクロスに頭で合わせるヘディングでpalomitaは地域によりGKの飛びつきも指す。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **ループ気味のヘディング**（Looping header） `aerial_restarts.heading.attacking.looping` — GKの頭上を越えて奥へ落とすヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **叩きつけるヘディング**（Downward header） `aerial_restarts.heading.attacking.downward` — ボールの上半分を捉えGKの手前で弾ませるヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+      - **ファーポストで叩きつける**（Far-post downward header） `aerial_restarts.heading.attacking.downward.far_post` — 奥で高さに勝ち低い隅へ叩きつけるヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+    - **折り返すヘディング**（Header back across goal） `aerial_restarts.heading.attacking.back_across` — 奥で来た方向へ折り返しGKの重心を外すヘディング。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+- **空中での処理**（Aerial control / control aéreo） `aerial_restarts.aerial_control` — 浮き球を落として次へつなげる処理。 〔FM: Technique, First Touch, Balance, Strength, Anticipation〕
+  - **ももでの処理**（Thigh control） `aerial_restarts.aerial_control.thigh` — ももで勢いを殺して落とす処理。 〔FM: Technique, First Touch, Balance, Strength, Anticipation〕
+  - **オーバーヘッドクリア**（Overhead clearance / chilena defensiva） `aerial_restarts.aerial_control.overhead_clearance` — 背を向けた状態で頭上から蹴り出すクリア。 〔FM: Technique, First Touch, Balance, Strength, Anticipation〕
+  - **ボレークリア**（Volleyed clearance / despeje de volea） `aerial_restarts.aerial_control.volley_clearance` — 落とさず蹴り出して危険を早めに解消するクリア。 〔FM: Technique, First Touch, Balance, Strength, Anticipation〕
+  - **胸トラップ**（Chest control / control con el pecho） `aerial_restarts.aerial_control.chest` — 胸で柔らかく受けて足元へ落とす処理。 〔FM: Technique, First Touch, Balance, Strength, Anticipation〕
+- **空中戦**（Aerial duel / duelo aéreo） `aerial_restarts.aerial_duel` — 浮き球の落下点で位置と体を使って勝つ競り合い。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+  - **セカンドボールへの備え**（Second-ball readiness / segundo balón） `aerial_restarts.aerial_duel.second_ball` — 競った後の落ち際を味方が拾える形にする備え。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+  - **体での遮り**（Body contact in the air） `aerial_restarts.aerial_duel.body_contact` — 腕と体で合法的に間合いを守り相手を前に出させない。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+  - **落下点への位置取り**（Aerial positioning） `aerial_restarts.aerial_duel.positioning` — 相手より先に落下点へ体を入れる位置取り。 〔FM: Heading, Jumping Reach, Strength, Bravery, Anticipation, Positioning〕
+### ボールなしの個人の動き（Off-the-ball individual movement / movimiento sin balón） `off_ball`
+
+ボールを持たない選手が受ける・抜ける・スペースを作るために行う移動と位置取りの実行技術である。 〔FM: Off The Ball, Anticipation, Decisions〕
+
+- **エリア内の動き**（Movement in the penalty area / movimiento en el área） `box_movement` — クロスや折り返しに合わせて、シュートできる場所へ守備者より先に入る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Anticipation〕
+  - **こぼれ球への位置取り**（Positioning for rebounds / rechace） `rebound_positioning` — シュートの跳ね返りやGKの弾く方向を予測し、次に触れる場所へ先に動くことである。 〔FM: Anticipation, Off The Ball, Acceleration〕
+  - **クロスの前に入る**（Getting in front for the cross / ganar la posición） `attack_cross_front` — 守備者とボールの間へ身体を入れ、先に触れる位置を競り合いで取る技術である。 〔FM: Off The Ball, Anticipation, Decisions, Strength, Balance〕
+  - **ニアポストへの動き**（Near-post run / desmarque al primer palo） `near_post_run` — クロスの手前側のポスト前へ先に入り、守備者の前で触る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Acceleration〕
+  - **ファーポストへの動き**（Far-post run / desmarque al segundo palo） `far_post_run` — ボールと反対側のポストへ入り、越えてきたクロスをゴールへ向けて触る動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+  - **ペナルティスポット付近への到着**（Arriving around the penalty spot） `penalty_spot_arrival` — 守備がゴール前へ下がる分だけ手前に残り、折り返しを前向きに打てる場所へ入る動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+  - **折り返しを受ける位置取り**（Positioning for the cutback / posición para el pase atrás） `cutback_positioning` — 深く入りすぎず、ゴールライン際からの折り返しの線に身体を開いて立つことである。 〔FM: Off The Ball, Anticipation, Decisions〕
+- **スペースを作る動き**（Creating space off the ball / creación de espacios libres） `space_creation_off_ball` — 自分が受けるためでなく、相手を動かして味方が使える空きを作る移動である。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+  - **スペースを空ける**（Vacating space / desocupar un espacio） `vacate_space` — 自分がいた場所を意図して離れ、後から入る味方の進路と受ける場所を作る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+  - **デコイラン**（Decoy run / arrastre） `decoy_run` — マーカーを引き連れて走り、空いた場所を味方に使わせる囮の動きである。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork, Pace〕
+    - **マーカーを外へ引く**（Dragging a marker wide / arrastre hacia fuera） `drag_marker_wide` — 中央の守備者をサイドへ連れ出し、中央の通路やシュートコースを空ける動きである。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+    - **マーカーを深く引く**（Dragging a marker deep） `drag_marker_deep` — 背後へ走って守備者を下げさせ、手前のライン間に味方の受ける場所を作る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Pace〕
+  - **空いたスペースに入る**（Occupying vacated space / ocupación de espacios libres） `occupy_vacated_space` — 味方の動きで生まれた空きを読み、相手が埋める前にそこへ入る動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+  - **逆方向の連動**（Counter-movement） `counter_movement` — 味方が近づけば離れ、味方が離れれば近づくように、重ならない逆の動きを選ぶ調整である。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+  - **進路を塞ぐ動き**（Screening run / pantalla ofensiva） `screening_run_off_ball` — 反則にならない範囲で守備者の進路に立ち、味方の走路を一瞬守る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Strength〕
+- **ボールなしの位置取り**（Off-the-ball positioning / posicionamiento sin balón） `off_ball_positioning` — ボールが来る前に、相手とスペースと味方との関係で立つ場所を選び調整し続ける技術である。 〔FM: Off The Ball, Anticipation, Decisions, Positioning〕
+  - **ボールとの距離の調整**（Adjusting distance from the ball / distancia de apoyo） `distance_from_ball` — 近すぎて相手を連れて来ず、遠すぎてパスが届かないこともないサポート距離を保つ調整である。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+  - **ライン間に立つ**（Positioning between the lines / entre líneas） `between_lines` — 相手の守備ラインと中盤ラインの間の帯に位置し、前向きに受けられる場所を取ることである。 〔FM: Off The Ball, Anticipation, Decisions, Vision〕
+    - **ハーフスペースに立つ**（Half-space positioning / pasillo interior） `half_space_positioning` — 中央とサイドの間のレーンに立ち、パス・ドリブル・シュートの複数方向を残す位置取りである。 〔FM: Off The Ball, Anticipation, Decisions〕
+    - **視野外に立つ**（Blindside positioning / lado ciego） `blindside_positioning` — 担当守備者がボールと自分を同時に見られない肩の外側に立ち続ける位置取りである。 〔FM: Off The Ball, Anticipation, Decisions, Anticipation〕
+  - **受ける前の身体の向き**（Body orientation before receiving / perfilación corporal） `body_orientation_pre_receive` — ボールと次のプレー方向の両方が見えるよう、受ける前に腰と肩の向きを作る技術である。 〔FM: Off The Ball, Anticipation, Decisions, Balance, First Touch〕
+    - **ゴールに背を向けて構える**（Back-to-goal positioning / de espaldas a portería） `back_to_goal_positioning` — 守備者を背後に置き、身体でボールを守りながら味方へ落とせる向きで受ける構えである。 〔FM: Off The Ball, Anticipation, Decisions, Strength, Balance〕
+    - **ハーフターンで構える**（Receiving position on the half-turn / recibir perfilado） `half_turn_position` — 身体を斜めに開き、一つのタッチで前を向ける向きでパスを待つ構えである。 〔FM: Off The Ball, Anticipation, Decisions, First Touch, Technique〕
+    - **ピッチへ身体を開く**（Opening the body to the field / perfil abierto） `open_body_to_field` — ボールに正対せず腰を開いて視野を広げ、遠い側の選択肢まで見える向きを取ることである。 〔FM: Off The Ball, Anticipation, Decisions, Vision〕
+  - **幅を取る**（Holding width / amplitud） `width_positioning` — タッチライン近くに広がって相手守備を横に伸ばし、中央や自分の1対1の間隔を作ることである。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+    - **パスが来るまで幅を保つ**（Staying wide until the pass） `hold_width_until_pass` — 早く中へ寄らず、ボールが届く直前まで幅を保って守備者の間隔を広げ続ける我慢である。 〔FM: Off The Ball, Anticipation, Decisions, Decisions〕
+  - **深さを取る**（Providing depth / profundidad） `depth_positioning` — 最終ライン近くや背後を狙える高さに位置し、守備を後ろへ押し下げることである。 〔FM: Off The Ball, Anticipation, Decisions〕
+    - **守備者をピン留めする**（Pinning a defender / fijar al defensor） `pinning_defender` — 守備者が前へ出たり横へ寄ったりできない位置に立ち、味方のためのスペースを固定することである。 〔FM: Off The Ball, Anticipation, Decisions, Strength, Teamwork〕
+    - **最終ラインの肩に立つ**（Playing on the shoulder / al límite del fuera de juego） `on_shoulder_positioning` — オフサイドライン際で守備者の肩の位置に立ち、背後への一歩目を最短にすることである。 〔FM: Off The Ball, Anticipation, Decisions, Acceleration〕
+  - **高さをずらして立つ**（Staggering positions / escalonamiento） `staggering_position` — 味方と同じ縦・横の線に重ならず高さをずらし、複数のパスラインを残す位置取りである。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+- **マークを外す動き**（Getting free from a marker / desmarque） `desmarque` — 味方がボールを保持する局面で、相手の監視やマークから離れてプレー可能になる動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+  - **サポートのデスマルケ**（Support movement to receive / desmarque de apoyo） `desmarque_apoyo` — ボール保持者に受けられる選択肢を与えるため、近づく・離れる・角度を変えてパスラインを作る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+    - **サポートの角度作り**（Creating a support angle / ángulo de apoyo） `support_angle` — 相手を挟まない斜めのパスラインができる位置へ小刻みに移動し続ける技術である。 〔FM: Off The Ball, Anticipation, Decisions, Vision〕
+      - **パスラインを開く**（Opening a passing lane / línea de pase） `open_passing_lane` — 保持者と自分を結ぶ線から相手が外れるよう横へずれ、通るパスを作る動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+        - **カバーシャドウから出る**（Stepping out of the cover shadow） `step_out_of_cover_shadow` — プレスする相手の身体の影に入った位置から一歩横へ出て、保持者から見える受け手になる動きである。 〔FM: Off The Ball, Anticipation, Decisions, Anticipation〕
+    - **マーカーから引いて受ける**（Dropping off the marker / alejarse del marcador） `drop_off_marker` — 密着する相手から後方や斜めへ距離を取り、競り合いなしに受けられる間合いを作る動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+    - **受けに来る動き**（Coming short to receive / venir a recibir） `come_short` — 前方の位置からボール側へ下がって近づき、足元で受けられる距離と角度を作る動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+      - **一度離れてから受けに来る**（Check away, then come short / finta de desmarque y apoyo） `check_away_then_come` — 裏や逆方向へ行く素振りでマーカーを動かしてから反転し、空いた手前で受ける二段の動きである。 〔FM: Off The Ball, Anticipation, Decisions, Agility〕
+        - **受けに来る前の背後確認**（Shoulder check before coming short） `check_shoulder_before_come` — 反転する直前に背後の相手とスペースを確認し、受ける向きと次のプレーを決める準備である。 〔FM: Anticipation, Decisions, Vision〕
+    - **後方のサポート**（Support behind the ball / apoyo por detrás） `support_behind_ball` — ボールの後方に残って戻すパスと再展開の出口を与えるサポートである。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork, Positioning〕
+    - **横のサポート**（Lateral support / apoyo lateral） `lateral_support` — ボールと同じ高さの横に位置し、横パスや方向転換の選択肢を与えるサポートである。 〔FM: Off The Ball, Anticipation, Decisions, Teamwork〕
+  - **ダブルムーブメント**（Double movement / doble desmarque） `double_movement` — 最初の動きでマーカーを誘い、逆方向の二つ目の動きでフリーになるフェイント付きの移動である。 〔FM: Off The Ball, Anticipation, Decisions, Agility〕
+    - **手前と見せて裏へ**（Fake short, go long） `fake_short_go_long` — 受けに来る素振りで守備者を前に引き出し、その背後へ反転して抜ける動きである。 〔FM: Off The Ball, Anticipation, Decisions, Acceleration〕
+    - **裏と見せて手前へ**（Fake long, come short） `fake_long_come_short` — 裏へ行く素振りで守備者を下げさせ、空いた手前で止まって受ける動きである。 〔FM: Off The Ball, Anticipation, Decisions, Agility〕
+  - **ボールなしのフェイント**（Off-the-ball feint / finta sin balón） `off_ball_feint` — 肩・腰・一歩目の向きで進行方向を偽り、マーカーの重心をずらす動きである。 〔FM: Off The Ball, Anticipation, Decisions, Agility, Balance〕
+  - **突破のデスマルケ**（Penetrating run / desmarque de ruptura） `desmarque_ruptura` — 相手のラインを越えて背後のスペースへ入り、前向きに受けて攻撃を前進させる動きである。 〔FM: Off The Ball, Anticipation, Decisions, Acceleration, Pace〕
+    - **中盤ラインを越える受け**（Receiving beyond the midfield line） `break_midfield_line_run` — 相手中盤の背後へ移動してから受け、一つのパスでラインを越える動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+    - **裏へ抜ける動き**（Run in behind / desmarque a la espalda） `run_in_behind` — 最終ラインの背後へ走り込み、スルーパスや背後へのパスを受ける動きである。 〔FM: Off The Ball, Anticipation, Decisions, Acceleration, Pace〕
+      - **カーブを描く抜け出し**（Curved run / desmarque en curva） `curved_run` — オフサイドラインに沿って弧を描き、速度を落とさずオンサイドから背後へ入る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Pace, Balance〕
+      - **チャンネルへの抜け出し**（Channel run / desmarque al intervalo） `channel_run` — CBとSBの間の縦の隙間へ走り、どちらが対応するか迷わせて受ける動きである。 〔FM: Off The Ball, Anticipation, Decisions, Pace〕
+      - **ブラインドサイドの抜け出し**（Blindside run / desmarque al lado ciego） `blindside_run` — 守備者の視野外の肩の外側から走り出し、気づかれる前に背後を取る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Anticipation〕
+      - **斜めの抜け出し**（Diagonal run / desmarque diagonal） `diagonal_run` — 中央から外、または外から中央へ斜めに走り、守備者の受け渡しの隙間を突く抜け出しである。 〔FM: Off The Ball, Anticipation, Decisions, Pace〕
+        - **外から中への斜めの抜け出し**（Outside-to-inside diagonal run） `outside_to_inside_run` — 幅を取った位置からCBとSBの間へ斜めに入り、ゴールへ向かう角度で受ける動きである。 〔FM: Off The Ball, Anticipation, Decisions, Acceleration〕
+- **切り替えの個人の動き**（Individual transition movement / movimiento en transición） `transition_movement` — ボールの奪取と喪失の直後に、攻撃の出口や守備の帰陣へ最短で向かう移動である。 〔FM: Off The Ball, Anticipation, Decisions, Work Rate, Acceleration〕
+  - **カウンターの出口になる動き**（Counter-attack outlet run / desmarque en contraataque） `counterattack_outlet_run` — 奪った瞬間に前方やサイドの空きへ走り、最初の縦パスの受け手になる動きである。 〔FM: Off The Ball, Anticipation, Decisions, Pace〕
+  - **セカンドボールへの動き**（Moving for the second ball / segunda jugada） `second_ball_movement` — 競り合いやクリアの落下地点を予測し、ボールが落ちる前にその周囲へ寄る動きである。 〔FM: Anticipation, Off The Ball, Aggression〕
+  - **帰陣の走り**（Recovery run / repliegue individual） `recovery_run` — 失った後にボールと自ゴールの間へ戻り、相手の進路を塞げる位置まで走る動きである。 〔FM: Work Rate, Pace, Positioning, Anticipation〕
+- **動きのタイミング**（Timing of movement / sincronización del desmarque） `movement_timing` — パスの出る瞬間と相手の視線・重心に合わせて、走り出す・止まる時刻を選ぶ技術である。 〔FM: Off The Ball, Anticipation, Decisions〕
+  - **パスに合わせた走り出し**（Timing the run to the pass） `timing_run_to_pass` — 保持者が蹴れる体勢に入った合図で走り出し、早すぎも遅すぎもしない同期である。 〔FM: Off The Ball, Anticipation, Decisions, Anticipation〕
+    - **オンサイドを保つ**（Staying onside / evitar el fuera de juego） `stay_onside` — 最終ラインとボールの位置を見ながら、パスが出るまでオフサイドにならない高さを保つ技術である。 〔FM: Off The Ball, Anticipation, Decisions〕
+      - **ラインに沿って曲げて待つ**（Bending the run to stay onside） `bend_run_onside` — 直進を横へ曲げて速度を保ちながらオンサイドに残り、パスと同時に縦へ切る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Pace, Balance〕
+  - **ボールなしのスピード変化**（Change of pace off the ball / cambio de ritmo） `change_of_pace_off_ball` — 歩き・ジョグ・スプリントを切り替え、マーカーの反応を遅らせて差を作る技術である。 〔FM: Off The Ball, Anticipation, Decisions, Acceleration, Agility〕
+    - **止まって再加速する**（Stop-start movement） `stop_start_movement` — 急停止で相手を通り過ぎさせ、逆方向や同じ方向へ再加速して離れる動きである。 〔FM: Off The Ball, Anticipation, Decisions, Agility, Balance〕
+    - **緩めてから一気に加速する**（Slow down, then burst） `slow_then_burst` — 一度速度を落として守備者を安心させ、合図と同時に最高速度へ入る動きである。 〔FM: Off The Ball, Anticipation, Decisions, Acceleration〕
+  - **走りを遅らせる**（Delaying the run / temporizar el desmarque） `delay_run` — スペースが開く前に走り切らず、相手が動くまで待ってから入る時間の調整である。 〔FM: Off The Ball, Anticipation, Decisions, Decisions〕
+  - **遅れて入る動き**（Late arrival / llegada desde segunda línea） `late_arrival` — 守備の視線がボールへ集まった後からエリアやその手前へ入り、マークされずに受ける動きである。 〔FM: Off The Ball, Anticipation, Decisions〕
+### ボールコントロール（Ball control / control del balón） `control`
+
+サッカー技術のうち、ボールを自分の支配下に置き次のプレーへ接続する個人技術の総体。 〔FM: First Touch, Technique〕
+
+- **キープ・ボール保護**（Shielding / ball protection / cobertura） `control.shielding` — ボールコントロールのうち、体を守備者とボールの間に入れて保持する技術。 〔FM: Strength, Balance, First Touch〕
+  - **コーナー付近のキープ**（Corner shielding） `control.shielding.corner` — キープのうち、ラインを味方にして時間稼ぎやファウル獲得を狙う型。 〔FM: Strength, Balance, First Touch〕
+  - **ボールを切らせる保護**（Shielding the ball out） `control.shielding.let_out` — キープのうち、触れずに体で遮りボールがラインを割るまで守る型。 〔FM: Strength, Balance, First Touch〕
+  - **低い重心でのキープ**（Low centre of gravity shielding） `control.shielding.low_centre` — キープのうち、腰を落とし支持基底を広げて押しに耐える型。 〔FM: Strength, Balance, First Touch〕
+  - **体を間に入れる**（Body between defender and ball） `control.shielding.body_between` — キープの基本で、守備者とボールを結ぶ線に体幹を置き足を届かせない型。 〔FM: Strength, Balance, First Touch〕
+  - **動きながらの保護**（Dynamic shielding / cobertura dinámica） `control.shielding.dynamic` — キープのうち、運びながら体の壁を維持し進路を変えない型。 〔FM: Strength, Balance, First Touch〕
+  - **背負って収める**（Posting up） `control.shielding.post_up` — キープのうち、前線で背後の守備者を背負い味方の上がりを待つ型。 〔FM: Strength, Balance, First Touch〕
+    - **背負いから反転**（Rolling off the defender） `control.shielding.post_up.roll_off` — 背負って収めるうち、守備者の重心の逆へ体を回して前を向く型。 〔FM: First Touch, Agility, Balance〕
+  - **腕での距離作り**（Arm to create distance） `control.shielding.arm` — キープのうち、合法範囲の腕で守備者の位置を感じ距離を保つ型。 〔FM: Strength, Balance, First Touch〕
+  - **遠い足でキープ**（Far-foot shielding） `control.shielding.far_foot` — キープのうち、守備者から遠い足でボールを扱い距離を最大化する型。 〔FM: Strength, Balance, First Touch〕
+- **コントロールの判断**（Control decisions） `control.decision` — ボールコントロールのうち、どの技術をいつ使うかを状況の損得で選ぶ判断層。 〔FM: Dribbling, Technique, Pace〕
+  - **ゾーン別のリスク**（Risk by zone） `control.decision.risk_by_zone` — コントロール判断のうち、自陣中央では安全、敵陣では突破を許容する場所別の線引き。 〔FM: Dribbling, Technique, Pace〕
+    - **敵陣での挑戦**（Risk-taking in final third） `control.decision.risk_by_zone.final_third` — ゾーン別リスクのうち、喪失コストより突破の得点価値を取る型。 〔FM: Dribbling, Technique, Agility〕
+    - **自陣での安全な扱い**（Safe control in own third） `control.decision.risk_by_zone.own_third` — ゾーン別リスクのうち、失点直結を避け遠い足と単純な置きを優先する型。 〔FM: First Touch, Technique〕
+  - **タッチ数の選択**（Choosing number of touches） `control.decision.touch_count` — コントロール判断のうち、ワンタッチ・ツータッチ・保持を圧力と目的で選ぶ型。 〔FM: Dribbling, Technique, Pace〕
+  - **保持でテンポを変える**（Controlling tempo with the ball） `control.decision.tempo` — コントロール判断のうち、止める・運ぶ・急ぐで試合速度を個人で調整する型。 〔FM: Dribbling, Technique, Pace〕
+  - **運ぶか離すか**（Carry or release） `control.decision.dribble_or_pass` — コントロール判断のうち、キャリーで守備を動かす価値とパス速度を比較する型。 〔FM: Dribbling, Technique, Pace〕
+- **ターン**（Turning with the ball） `control.turning` — ボールコントロールのうち、保持したまま体の向きと進路を大きく変える技術。 〔FM: First Touch, Agility, Balance〕
+  - **アウトサイドフック**（Outside hook turn） `control.turning.outside_hook` — ターンのうち、外側面でボールを回し守備者から遠い側へ抜ける型。 〔FM: First Touch, Agility, Balance〕
+  - **インサイドフック**（Inside hook turn） `control.turning.inside_hook` — ターンのうち、内側面でボールを引っ掛けて体の内側へ回す型。 〔FM: First Touch, Agility, Balance〕
+  - **クライフターン**（Cruyff turn） `control.turning.cruyff` — ターンのうち、キックの見せかけから支持足の裏へボールを引いて逆へ出る型。 〔FM: First Touch, Agility, Balance〕
+  - **プレス回避のターン**（Escape turn） `control.turning.escape` — ターンの目的別で、前進でなく囲みから安全な方向へ逃げる型。 〔FM: First Touch, Agility, Balance〕
+  - **受けながらのターン**（Turning on reception） `control.turning.receive_turn` — ターンのうち、ファーストタッチと回転を一体化して一動作で前を向く型。 〔FM: First Touch, Agility, Balance〕
+  - **回転で抜ける**（Spin turn） `control.turning.spin` — ターンのうち、ボールを中心に体を一回転させてプレスの逆へ出る型。 〔FM: First Touch, Agility, Balance〕
+  - **守備者を支点にしたターン**（Turning against a defender） `control.turning.against_defender` — ターンのうち、接触する守備者の重心と逆へ回って前を向く型。 〔FM: First Touch, Agility, Balance〕
+    - **コラ・デ・バカ**（Cola de vaca / cola de vaca） `control.turning.against_defender.cola_de_vaca` — 守備者を支点にしたターンの西語名で、背後の守備者に対しインサイドを付けたまま180度回る型。 〔FM: First Touch, Agility, Balance〕
+  - **足裏ターン**（Sole turn） `control.turning.sole` — ターンのうち、足裏で引く・転がす動作から回転する密集向きの型。 〔FM: First Touch, Agility, Balance〕
+- **ドリブル突破・1対1**（Dribbling past opponents / regate） `control.dribbling` — ボールコントロールのうち、守備者をかわして保持したまま越える技術で、単に運ぶconducciónと区別される。 〔FM: Dribbling, Technique, Agility〕
+  - **1対1の状況別**（One-v-one situations） `control.dribbling.situations` — ドリブル突破を、守備者の状態と場所で分けた分類。 〔FM: Dribbling, Technique, Agility〕
+    - **GKとの1対1**（One-v-one with goalkeeper） `control.dribbling.situations.goalkeeper` — 状況別のうち、飛び出すGKの重心と手の届く範囲を外してかわす型。 〔FM: Dribbling, Technique, Agility〕
+    - **サイドの孤立1対1**（Isolated wing one-v-one） `control.dribbling.situations.isolated_wing` — 状況別のうち、ワイドで味方の支援なしにSBと正対する型。 〔FM: Dribbling, Technique, Agility〕
+    - **後退する守備者相手**（Against a retreating defender） `control.dribbling.situations.retreating` — 状況別のうち、下がる守備者を押し込み角度が崩れた瞬間に仕掛ける型。 〔FM: Dribbling, Acceleration, Pace〕
+    - **構えた守備者相手**（Against a set defender） `control.dribbling.situations.set_defender` — 状況別のうち、止まって構える守備者の重心を先に動かす必要がある型。 〔FM: Dribbling, Technique, Agility〕
+    - **複数人を縫う**（Dribbling through multiple defenders） `control.dribbling.situations.multiple` — 状況別のうち、一人を抜いた直後の次守備者までタッチを設計する型。 〔FM: Dribbling, Technique, Agility〕
+  - **フェイント**（Feints / finta） `control.dribbling.feint` — ドリブル突破の構成要素で、ボール有無を問わず真の動作を偽って守備者を欺く動き。 〔FM: Dribbling, Technique, Agility〕
+    - **シュートフェイク**（Shot fake） `control.dribbling.feint.shot_fake` — フェイントのうち、シュート動作を見せてブロックの重心を固定させる型。 〔FM: Dribbling, Technique, Agility〕
+    - **ステップフェイント**（Step feint） `control.dribbling.feint.step` — フェイントのうち、ボールへ触れない足の踏み込みで守備者の一歩を誘う型。 〔FM: Dribbling, Technique, Agility〕
+    - **パスフェイク**（Pass fake） `control.dribbling.feint.pass_fake` — フェイントのうち、パス動作や視線で守備者の注意を味方へ移す型。 〔FM: Dribbling, Technique, Agility〕
+    - **ボディフェイント**（Body feint / amago） `control.dribbling.feint.body` — フェイントのうち、肩・腰・重心の移動で進路を誤認させる型。 〔FM: Dribbling, Technique, Agility〕
+    - **ボールに触れないフェイント**（No-touch feint） `control.dribbling.feint.without_ball` — フェイントのうち、転がるボールを跨ぐ・通すだけで守備者を外す型。 〔FM: Dribbling, Technique, Agility〕
+    - **視線のフェイント**（Eye feint） `control.dribbling.feint.eyes` — フェイントのうち、視線と顔の向きで次の方向を偽る型。 〔FM: Flair, Dribbling, Technique〕
+  - **具体的な抜き技**（Named dribbling moves） `control.dribbling.moves` — ドリブル突破のうち、原理の組み合わせに固有名が付いた実行型。 〔FM: Dribbling, Technique, Agility〕
+    - **エラスティコ**（Elastico / flip flap / elástica） `control.dribbling.moves.elastica` — 具体技のうち、同じ足の外側へ見せて内側へ急反転させる一足の型。 〔FM: Flair, Dribbling, Technique〕
+    - **シザース**（Scissors / stepovers / bicicleta） `control.dribbling.moves.scissors` — 具体技のうち、ボールの周りで脚を回して進路を偽り逆へ出る型。 〔FM: Dribbling, Technique, Agility〕
+      - **ダブルシザース**（Double scissors） `control.dribbling.moves.scissors.double` — シザースのうち、両脚を連続で回して守備者の反応を二度誘う型。 〔FM: Dribbling, Technique, Agility〕
+        - **ダブルシザースから中へ**（Double scissors inside exit） `control.dribbling.moves.scissors.double.inside_exit` — ダブルシザースのうち、外へ行く見せかけを重ねて中央へ切り込みシュート角度を作る型。 〔FM: Dribbling, Technique, Agility〕
+        - **ダブルシザースから外へ**（Double scissors outside exit） `control.dribbling.moves.scissors.double.outside_exit` — ダブルシザースのうち、二度目の偽動作後にタッチライン側へ加速してクロス角度を作る型。 〔FM: Dribbling, Technique, Agility〕
+    - **ソンブレーロ**（Sombrero flick / sombrero） `control.dribbling.moves.sombrero` — 具体技のうち、つま先等でボールをすくい上げ守備者の頭上を越す型。 〔FM: Flair, Dribbling, Technique〕
+    - **ホーカスポーカス**（Hocus pocus） `control.dribbling.moves.hocus_pocus` — 具体技のうち、支持足の裏へ引いてから同じ足で逆側へ出す型。 〔FM: Flair, Dribbling, Technique〕
+    - **ラボーナ系のすくい**（Flick-up moves） `control.dribbling.moves.laces_flick` — 具体技のうち、地面のボールを浮かせて空中戦へ持ち込む型。 〔FM: Flair, Dribbling, Technique〕
+    - **ラ・クロケータ**（La croqueta / croqueta） `control.dribbling.moves.croqueta` — 具体技のうち、片足インサイドから反対足インサイドへ素早く移して守備者の脇を抜ける型。 〔FM: Dribbling, Technique, Agility〕
+    - **ルーレット**（Roulette / ruleta marsellesa） `control.dribbling.moves.roulette` — 具体技のうち、足裏で押さえ体をボールの上で回転させて背後へ出る型。 〔FM: Dribbling, Technique, Agility〕
+    - **レインボーフリック**（Rainbow flick） `control.dribbling.moves.rainbow` — 具体技のうち、両脚で挟む等して自分の頭上越しに前方へ上げる型。 〔FM: Flair, Dribbling, Technique〕
+    - **股抜き**（Nutmeg / caño） `control.dribbling.moves.nutmeg` — 具体技のうち、守備者の脚の間へ正確に通して自分は脇を回る型。 〔FM: Flair, Dribbling, Technique〕
+  - **密集での細かいドリブル**（Close control in tight spaces） `control.dribbling.close_control` — ドリブル突破の状況別で、狭い空間で小さいタッチと両足で囲みを縫う型。 〔FM: Dribbling, Technique, Agility〕
+  - **抜き方（原理別）**（Ways to beat a defender） `control.dribbling.beat` — ドリブル突破を、守備者を越える原理で分けた分類。 〔FM: Dribbling, Technique, Agility〕
+    - **上を越す**（Over the defender / sombrero） `control.dribbling.beat.over` — 抜き方のうち、ボールを守備者の頭上へ上げて裏で回収する型。 〔FM: Flair, Dribbling, Technique〕
+    - **両側へ抜ける脅威**（Threat to go either side） `control.dribbling.beat.either_side` — 抜き方の前提で、左右両方向が本物であるため守備者を正面に固定させる能力。 〔FM: Dribbling, Technique, Agility〕
+    - **接触しながら抜く**（Beating through contact） `control.dribbling.beat.contact` — 抜き方のうち、肩の接触に耐え体を前へ入れて進路を確保する型。 〔FM: Strength, Balance, First Touch〕
+    - **緩急で抜く**（Beating by change of pace / cambio de ritmo） `control.dribbling.beat.change_pace` — 抜き方のうち、減速で守備者を止め加速で置き去りにする型。 〔FM: Dribbling, Acceleration, Pace〕
+      - **止まって加速**（Stop-start / freno） `control.dribbling.beat.change_pace.stop_start` — 緩急で抜くうち、急停止で守備者の慣性を流してから再加速する型。 〔FM: Dribbling, Acceleration, Pace〕
+        - **急停止後の爆発的加速**（Burst after stop） `control.dribbling.beat.change_pace.stop_start.burst` — 止まって加速のうち、守備者の重心が前へ流れた瞬間に最初の一歩を大きく取る型。 〔FM: Dribbling, Acceleration, Pace〕
+    - **股を抜く**（Through the legs / caño） `control.dribbling.beat.through_legs` — 抜き方のうち、守備者の開いた脚の間へボールを通して越える型。 〔FM: Flair, Dribbling, Technique〕
+    - **蹴り出して追う**（Knock past and chase / autopase） `control.dribbling.beat.knock_past` — 抜き方のうち、守備者の届かない空間へボールを出し速度で回収する自分へのパス型。 〔FM: Dribbling, Acceleration, Pace〕
+      - **ライン際へ蹴り出す**（Knocking along the line） `control.dribbling.beat.knock_past.along_line` — 蹴り出して追ううち、タッチラインと守備者の隙間へ出して縦へ抜ける型。 〔FM: Dribbling, Acceleration, Pace〕
+    - **重心を外して抜く**（Unbalancing the defender） `control.dribbling.beat.unbalance` — 抜き方のうち、フェイントで守備者の重心を一方へ移させ逆へ出る型。 〔FM: Dribbling, Technique, Agility〕
+  - **連携で1対1を解く**（Combination to beat a defender） `control.dribbling.combination` — ドリブル突破の接点で、単独でなく味方との交換で守備者を越える型。 〔FM: Dribbling, Technique, Agility〕
+    - **スルーで味方へ**（Dummy） `control.dribbling.combination.dummy` — 連携突破のうち、触れる見せかけでボールを味方へ通し守備者を自分へ固定する型。 〔FM: Dribbling, Technique, Agility〕
+    - **ワンツー**（Wall pass / one-two / pared） `control.dribbling.combination.pared` — 連携突破のうち、味方へ当てて素早いリターンを守備者の裏で受ける壁パス型。 〔FM: Dribbling, Technique, Agility〕
+- **ファーストタッチ・トラップ**（Receiving / first touch / control） `control.receiving` — ボールコントロールのうち、来たボールを支配し直後のプレーが可能な位置と状態に置く最初の接触。 〔FM: First Touch, Technique〕
+  - **ボールの質別トラップ**（Receiving by ball type） `control.receiving.by_ball` — ファーストタッチを、到達するボールの高さ・速さ・回転で分けた分類。 〔FM: First Touch, Technique〕
+    - **グラウンダーのトラップ**（Ground ball receiving） `control.receiving.by_ball.ground` — 質別トラップのうち、地面を転がるボールを足の面の角度で処理する型。 〔FM: First Touch, Technique〕
+      - **強いグラウンダーの処理**（Receiving a firm pass） `control.receiving.by_ball.ground.firm` — グラウンダーのトラップのうち、速いパスを足を引く吸収か面の角度変更で逸らさない型。 〔FM: First Touch, Technique〕
+        - **強い球をインサイドで吸収**（Inside cushion of firm pass） `control.receiving.by_ball.ground.firm.inside_cushion` — 強いグラウンダーの処理のうち、インサイドを接触と同時に引いて跳ね返りを足元に残す型。 〔FM: First Touch, Technique〕
+    - **バウンドボールのトラップ**（Bouncing ball receiving） `control.receiving.by_ball.bouncing` — 質別トラップのうち、跳ねの頂点や着地直後を捉えて勢いを殺す型。 〔FM: First Touch, Technique〕
+    - **回転ボールの処理**（Receiving spinning ball） `control.receiving.by_ball.spinning` — 質別トラップのうち、回転による跳ねのずれを見込んで面を合わせる型。 〔FM: First Touch, Technique〕
+    - **高球のトラップ**（Aerial ball receiving） `control.receiving.by_ball.aerial` — 質別トラップのうち、落下点を読み胸・腿・足などで地面へ下ろす型。 〔FM: First Touch, Technique, Balance〕
+      - **真下へ落とす**（Dropping the ball dead） `control.receiving.by_ball.aerial.drop` — 高球のトラップのうち、吸収を最大化し足元へ静かに落とす型。 〔FM: First Touch, Technique, Balance〕
+        - **甲で真下へ落とす**（Instep drop） `control.receiving.by_ball.aerial.drop.instep` — 真下へ落とす高球トラップのうち、甲を柔らかく下げて落下球を地面へ添わせる型。 〔FM: First Touch, Technique, Balance〕
+        - **胸で真下へ落とす**（Chest drop） `control.receiving.by_ball.aerial.drop.chest` — 真下へ落とす高球トラップのうち、胸を引いて自分の足元へ静かに落とす型。 〔FM: First Touch, Technique, Balance〕
+      - **走りながら下ろす**（Taking aerial ball in stride） `control.receiving.by_ball.aerial.into_stride` — 高球のトラップのうち、走行速度を保ったまま前方へ下ろす型。 〔FM: First Touch, Technique, Balance〕
+  - **動きながら受ける**（Receiving on the move） `control.receiving.on_move` — ファーストタッチのうち、受け手自身の移動方向と速度に合わせて置く型。 〔FM: First Touch, Technique〕
+    - **全力走での受け**（Receiving at full sprint） `control.receiving.on_move.sprinting` — 動きながら受けるうち、スルーパス等を減速せず前方へ置く型。 〔FM: Dribbling, Acceleration, Pace〕
+    - **戻りながら受ける**（Checking back to receive） `control.receiving.on_move.checking_back` — 動きながら受けるうち、ゴールから離れる動きで距離を作り前向き直しに備える型。 〔FM: First Touch, Technique〕
+  - **古典的コントロール**（Classical controls / controles clásicos） `control.receiving.classical` — ファーストタッチの西語指導分類で、まずボールの勢いを殺すことを主目的とする型。 〔FM: First Touch, Technique〕
+    - **半停止**（Semi-stop / semiparada） `control.receiving.classical.semiparada` — 古典的コントロールのうち、完全には止めず小さく動かして次の動作へ残す型。 〔FM: First Touch, Technique〕
+    - **完全停止**（Dead stop / parada） `control.receiving.classical.parada` — 古典的コントロールのうち、主に足裏でグラウンダーや高球を完全に静止させる型。 〔FM: First Touch, Technique〕
+    - **衝撃吸収**（Cushioning / amortiguamiento） `control.receiving.classical.amortiguamiento` — 古典的コントロールのうち、接触部位を引いてボールの速度を落とすキックの逆動作。 〔FM: First Touch, Technique〕
+  - **圧力下のトラップ**（Receiving under pressure） `control.receiving.under_pressure` — ファーストタッチのうち、守備者が接触距離にいる状況で失わないことを優先する型。 〔FM: Strength, Balance, First Touch〕
+    - **密着マーク下で受ける**（Receiving tightly marked） `control.receiving.under_pressure.tight` — 圧力下のトラップのうち、背後の守備者から遠い足と体の壁で受ける型。 〔FM: Strength, Balance, First Touch〕
+    - **死角からのプレス下**（Receiving with blind-side pressure） `control.receiving.under_pressure.blind_side` — 圧力下のトラップのうち、見えない側からの寄せを事前確認で想定して置く型。 〔FM: First Touch, Technique〕
+  - **方向付けコントロール**（Oriented / directional first touch / control orientado） `control.receiving.oriented` — ファーストタッチのうち、一度の接触で支配と次の方向への配置を同時に行う型。 〔FM: First Touch, Technique〕
+    - **コントロール即パス**（Control-pass / control-pase） `control.receiving.oriented.control_pass` — 方向付けコントロールの西語指導例で、置く位置そのものを次パスの助走にする型。 〔FM: First Touch, Technique〕
+    - **スルーして受ける**（Letting the ball run） `control.receiving.oriented.let_run` — 方向付けコントロールのうち、触れずにボールを体側へ通し守備者の裏で支配する型。 〔FM: First Touch, Technique〕
+    - **フェイント付きコントロール**（Control with a feint / doble control con finta） `control.receiving.oriented.with_feint` — 方向付けコントロールの西語指導例で、受ける見せかけで守備者を動かしてから支配する型。 〔FM: First Touch, Technique〕
+    - **プレスと逆へ置く**（Touch away from pressure） `control.receiving.oriented.away_from_pressure` — 方向付けコントロールのうち、寄せる守備者の反対側へ置いて接触を回避する型。 〔FM: First Touch, Technique〕
+    - **前へ運ぶファーストタッチ**（Positive forward first touch） `control.receiving.oriented.forward` — 方向付けコントロールのうち、受けながら前進方向へ出し攻撃の速度を落とさない型。 〔FM: First Touch, Technique〕
+    - **空きスペースへ置く**（First touch into space） `control.receiving.oriented.into_space` — 方向付けコントロールのうち、守備者のいない空間へボールを出して時間を作る型。 〔FM: First Touch, Technique〕
+- **ボールタッチの力学**（Touch mechanics） `control.touch_mechanics` — ボールコントロールを構成する接触の強さ・面の角度・タイミングの調整要素。 〔FM: Technique, Dribbling〕
+  - **セカンドタッチ**（Second touch） `control.touch_mechanics.second_touch` — タッチの力学のうち、最初の置きを修正または次プレーの助走へ変える二度目の接触。 〔FM: First Touch, Technique〕
+  - **タッチの強さ**（Touch weight） `control.touch_mechanics.weight` — タッチの力学のうち、ボールを何メートル先へ置くかを決める力加減。 〔FM: Technique, Dribbling〕
+    - **強いタッチ**（Heavy touch） `control.touch_mechanics.weight.heavy` — タッチの強さのうち、意図より遠くへ離れ守備者に奪取機会を与える失敗型。 〔FM: Technique, Dribbling〕
+    - **意図的な大きなタッチ**（Deliberate big touch） `control.touch_mechanics.weight.deliberate_big` — タッチの強さのうち、空き地へ大きく出して速度で回収する攻撃的な選択。 〔FM: Dribbling, Acceleration, Pace〕
+    - **柔らかいタッチ**（Soft touch） `control.touch_mechanics.weight.soft` — タッチの強さのうち、ボールを足元近くに残し密集で選択肢を保つ型。 〔FM: Technique, Dribbling〕
+  - **タッチ頻度**（Touch frequency） `control.touch_mechanics.frequency` — タッチの力学のうち、単位距離あたりの接触回数で支配と速度を交換する調整。 〔FM: Technique, Dribbling〕
+  - **吸収の動作**（Cushioning action / amortiguamiento） `control.touch_mechanics.cushion` — タッチの力学のうち、接触瞬間に部位を後退させ反発を減らす動作。 〔FM: First Touch, Technique〕
+  - **見ないタッチ**（No-look touch） `control.touch_mechanics.no_look` — タッチの力学のうち、視線を周囲へ残したまま感覚でボールを扱う能力。 〔FM: Technique, Dribbling〕
+  - **触れるタイミング**（Touch timing） `control.touch_mechanics.timing` — タッチの力学のうち、バウンドや守備者の一歩に合わせて触れる時点の選択。 〔FM: Technique, Dribbling〕
+  - **面の角度**（Surface angle） `control.touch_mechanics.surface_angle` — タッチの力学のうち、接触面の向きで反射方向と高さを決める調整。 〔FM: Technique, Dribbling〕
+- **体の向き・受け方**（Body orientation / perfil） `control.body_orientation` — ボールコントロールの前提で、受ける前後の体幹・腰・足の向きにより見える範囲と次の方向を決める技術。 〔FM: First Touch, Off The Ball, Anticipation〕
+  - **受ける前の準備**（Pre-reception preparation） `control.body_orientation.preparation` — 体の向きの前段で、ボールが来る前に情報収集と姿勢作りを済ませる一連の動作。 〔FM: First Touch, Off The Ball, Anticipation〕
+    - **つま先立ちの構え**（On toes ready stance） `control.body_orientation.preparation.on_toes` — 受ける前の準備のうち、重心を前足部に置き到達のずれへ即応できる構え。 〔FM: First Touch, Off The Ball, Anticipation〕
+    - **受ける前の一歩の剥がし**（Separation step） `control.body_orientation.preparation.separation_step` — 受ける前の準備のうち、寄る・離れる一歩で守備者との距離と角度を作る動き。 〔FM: First Touch, Off The Ball, Anticipation〕
+    - **見てから向きを作る**（Scan then shape） `control.body_orientation.preparation.scan_then_shape` — 受ける前の準備のうち、背後確認の結果に応じて開くか閉じるかを選ぶ手順。 〔FM: First Touch, Off The Ball, Anticipation〕
+  - **受ける足の置き方**（Receiving foot placement） `control.body_orientation.foot_placement` — 体の向きの要素で、支持足と受ける足の間隔・つま先方向で次の一歩を決める配置。 〔FM: First Touch, Off The Ball, Anticipation〕
+    - **体を横切らせて受ける**（Receiving across the body） `control.body_orientation.foot_placement.across_body` — 足の置き方のうち、ボールを体の前を通過させ反対側で受けて守備者を置き去りにする受け方。 〔FM: First Touch, Technique〕
+    - **前足で受ける**（Front-foot receiving） `control.body_orientation.foot_placement.front_foot` — 足の置き方のうち、出所に近い足で早く触れ守備者より先にボールを確保する受け方。 〔FM: First Touch, Technique〕
+    - **後ろ足で受ける**（Back-foot receiving） `control.body_orientation.foot_placement.back_foot` — 足の置き方のうち、出所から遠い足で受けて体を横切らせ前進を止めない受け方。 〔FM: First Touch, Technique〕
+  - **横向きで受ける**（Side-on receiving） `control.body_orientation.side_on` — 体の向きのうち、ボールと次の行き先を結ぶ線に横向きになり両方向へ出られる形。 〔FM: First Touch, Off The Ball, Anticipation〕
+  - **閉じた体の向き**（Closed body shape） `control.body_orientation.closed` — 体の向きのうち、出所に正対し視野が狭い代わりにボールを守りやすい形。 〔FM: First Touch, Off The Ball, Anticipation〕
+    - **ゴールに背を向けて受ける**（Receiving back to goal） `control.body_orientation.closed.back_to_goal` — 閉じた体の向きのうち、相手ゴールに背を向け守備者を背負って起点になる受け方。 〔FM: Strength, Balance, First Touch〕
+  - **開いた体の向き**（Open body shape） `control.body_orientation.open` — 体の向きのうち、腰と肩を進行方向へ開きボールと前方の両方を見られる形。 〔FM: First Touch, Off The Ball, Anticipation〕
+    - **スリークォーターの向き**（Three-quarter body shape） `control.body_orientation.open.three_quarter` — 開いた体の向きのうち、出所へ斜めに体を向け視野と両足の選択肢を両立する形。 〔FM: First Touch, Off The Ball, Anticipation〕
+    - **ハーフターンで受ける**（Receiving on the half-turn） `control.body_orientation.open.half_turn` — 開いた体の向きのうち、ボール到達前に約半回転して後ろ足で受け前向きに抜ける受け方。 〔FM: First Touch, Off The Ball, Anticipation〕
+- **空中でのボール支配**（Aerial ball mastery / habilidad y destreza） `control.aerial_mastery` — ボールコントロールのうち、地面と空中の双方で二回以上の接触により支配を続ける巧みさ。 〔FM: First Touch, Technique, Balance〕
+  - **ボレー前の置き**（Setting for a volley） `control.aerial_mastery.volley_control` — 空中支配のうち、シュートやパスを打ちやすい高さへ自分で上げる型。 〔FM: First Touch, Technique, Balance〕
+  - **リフティング**（Juggling） `control.aerial_mastery.juggling` — 空中支配のうち、落とさずに足・腿・頭等で触れ続ける基礎感覚の型。 〔FM: First Touch, Technique, Balance〕
+  - **圧力下で浮かせ続ける**（Keeping ball up under pressure） `control.aerial_mastery.keep_up_under_pressure` — 空中支配のうち、地面へ下ろすと奪われる場面で浮かせて逃げ場を作る型。 〔FM: First Touch, Technique, Balance〕
+  - **空中から地面へ移す**（Bringing aerial ball to ground） `control.aerial_mastery.cushion_to_ground` — 空中支配のうち、複数接触で段階的に勢いを殺して地面の支配へ移す型。 〔FM: First Touch, Technique, Balance〕
+- **運ぶドリブル**（Carrying the ball / conducción） `control.carrying` — ボールコントロールのうち、相手を抜くより空間を前進しボールを運ぶ技術で、西語ではregateと区別される。 〔FM: Dribbling, Technique, Pace〕
+  - **タッチの長さの調整**（Touch length management） `control.carrying.touch_length` — 運ぶドリブルの要素で、空間の広さと守備者距離に応じて出す距離を変える調整。 〔FM: Dribbling, Technique, Pace〕
+  - **守備者を引きつける運び**（Carrying to draw a defender） `control.carrying.draw_defender` — 運ぶドリブルのうち、意図的に守備者を寄せて味方をフリーにする型。 〔FM: Dribbling, Technique, Pace〕
+  - **近距離で運ぶ**（Close carrying） `control.carrying.close` — 運ぶドリブルのうち、短いタッチでボールを一歩以内に保ち密集や方向変更に備える型。 〔FM: Dribbling, Technique, Agility〕
+  - **運びながらの方向転換**（Change of direction while carrying / cambio de dirección） `control.carrying.change_direction` — 運ぶドリブルのうち、止まらずに進路を変えてプレスや密集を避ける型。 〔FM: Dribbling, Technique, Agility〕
+  - **運びながらの緩急**（Change of pace while carrying / cambio de ritmo） `control.carrying.change_pace` — 運ぶドリブルのうち、速度変化そのもので守備者との距離を操作する型。 〔FM: Dribbling, Acceleration, Pace〕
+  - **運ぶ方向**（Carrying direction） `control.carrying.direction` — 運ぶドリブルを、ピッチ上の進路の目的で分けた分類。 〔FM: Dribbling, Technique, Pace〕
+    - **中へ切り込むキャリー**（Carrying inside） `control.carrying.direction.inside` — 運ぶ方向のうち、サイドから中央へ入りシュートやスルーパスの角度を作る型。 〔FM: Dribbling, Technique, Pace〕
+    - **保持のための運び**（Retention carrying） `control.carrying.direction.retention` — 運ぶ方向のうち、前進よりプレス回避と味方の到着待ちを目的とする型。 〔FM: Dribbling, Technique, Agility〕
+    - **外へ開くキャリー**（Carrying outside） `control.carrying.direction.outside` — 運ぶ方向のうち、タッチライン側へ開いて幅とクロス角度を作る型。 〔FM: Dribbling, Technique, Pace〕
+    - **斜めへ運ぶ**（Diagonal carry） `control.carrying.direction.diagonal` — 運ぶ方向のうち、斜めに進んで守備者の角度をずらしパスコースを開く型。 〔FM: Dribbling, Technique, Pace〕
+    - **縦へ運ぶ**（Vertical carry） `control.carrying.direction.vertical` — 運ぶ方向のうち、ライン間や裏へ直進して守備を後退させる型。 〔FM: Dribbling, Technique, Pace〕
+  - **顔を上げて運ぶ**（Head-up carrying） `control.carrying.head_up` — 運ぶドリブルのうち、タッチ間に視線を上げ次の選択肢を更新し続ける型。 〔FM: Dribbling, Technique, Pace〕
+  - **高速で運ぶ**（Carrying at speed） `control.carrying.at_speed` — 運ぶドリブルのうち、タッチ間隔を伸ばし走行速度を落とさず空間を食う型。 〔FM: Dribbling, Acceleration, Pace〕
+    - **追走されながらのキャリー**（Carrying under chase） `control.carrying.at_speed.under_chase` — 高速で運ぶうち、背後や横の追走者から遠い足で触れ続ける型。 〔FM: Dribbling, Acceleration, Pace〕
+    - **開けた空間でのキャリー**（Open-field carry） `control.carrying.at_speed.open_field` — 高速で運ぶうち、守備者が遠いときに大きく出して直線的に進む型。 〔FM: Dribbling, Acceleration, Pace〕
+- **部位・利き足別コントロール**（Control surfaces and footedness / superficies de contacto） `control.surfaces` — ボールコントロールを、接触する身体部位と左右の足で分けた分類。 〔FM: Technique, First Touch〕
+  - **利き足と逆足**（Footedness） `control.surfaces.footedness` — 部位別コントロールの軸で、左右どちらの足で同質に扱えるかという能力。 〔FM: Technique, First Touch〕
+    - **両足交互のタッチ**（Alternating feet） `control.surfaces.footedness.both_feet` — 利き足のうち、両足を交互に使いボールを体の中心に保つ型。 〔FM: Dribbling, Technique, Agility〕
+    - **利き足依存**（Dominant-foot reliance） `control.surfaces.footedness.dominant` — 利き足のうち、選択が片足に偏り守備者に読まれやすい状態。 〔FM: Technique, First Touch〕
+    - **逆足のコントロール**（Weak-foot control） `control.surfaces.footedness.weak_foot` — 利き足のうち、非利き足でも受ける・運ぶ・抜くを成立させる能力。 〔FM: Technique, First Touch〕
+  - **足でのコントロール**（Foot control） `control.surfaces.foot` — 部位別コントロールのうち、足の各面を使い分ける最も基本的な型。 〔FM: Technique, First Touch〕
+    - **かかと**（Heel） `control.surfaces.foot.heel` — 足のコントロールのうち、かかとで背後や逆方向へ意表を突いて置く型。 〔FM: Technique, First Touch〕
+    - **つま先**（Toe） `control.surfaces.foot.toe` — 足のコントロールのうち、つま先の小さい面で届くか届かないボールを突く型。 〔FM: Technique, First Touch〕
+    - **アウトサイド**（Outside of foot / exterior） `control.surfaces.foot.outside` — 足のコントロールのうち、外側面で体の開きを保ったまま外へ運ぶ型。 〔FM: Technique, First Touch〕
+    - **インサイド**（Inside of foot / interior） `control.surfaces.foot.inside` — 足のコントロールのうち、広い内側面で確実性と方向付けを両立する型。 〔FM: Technique, First Touch〕
+    - **甲**（Instep / empeine） `control.surfaces.foot.instep` — 足のコントロールのうち、甲で高球を下ろし走行中の前進にも使う型。 〔FM: Technique, First Touch〕
+    - **足裏**（Sole / planta） `control.surfaces.foot.sole` — 足のコントロールのうち、足裏で止める・引く・転がす密集向きの型。 〔FM: Technique, First Touch〕
+      - **足裏で引く**（Drag back） `control.surfaces.foot.sole.drag_back` — 足裏コントロールのうち、ボールを手前へ引いて方向転換の起点にする型。 〔FM: Dribbling, Technique, Agility〕
+      - **足裏ロール**（Sole roll） `control.surfaces.foot.sole.roll` — 足裏コントロールのうち、ボールを転がして横や斜めへ位置を変える型。 〔FM: Dribbling, Technique, Agility〕
+        - **足裏ロールでの脱出**（Sole-roll escape） `control.surfaces.foot.sole.roll.escape` — 足裏ロールのうち、囲まれた側と逆へボールを転がしながら体を抜く型。 〔FM: Dribbling, Technique, Agility〕
+  - **足以外でのコントロール**（Body control） `control.surfaces.body` — 部位別コントロールのうち、胸・腿・頭等で高球や強い球を収める型。 〔FM: First Touch, Technique, Balance〕
+    - **肩・上体での処理**（Shoulder and trunk control） `control.surfaces.body.shoulder` — 足以外のコントロールのうち、肩や上体で不規則な高球を落とす型。 〔FM: First Touch, Technique, Balance〕
+    - **胸トラップ**（Chest control / pecho） `control.surfaces.body.chest` — 足以外のコントロールのうち、胸を引いて高球を足元へ落とす型。 〔FM: First Touch, Technique, Balance〕
+    - **腿トラップ**（Thigh control / muslo） `control.surfaces.body.thigh` — 足以外のコントロールのうち、腿の上面で落下球の勢いを殺す型。 〔FM: First Touch, Technique, Balance〕
+    - **頭でのコントロール**（Head control / cabeza） `control.surfaces.body.head` — 足以外のコントロールのうち、額で高球を自分や味方の足元へ下ろす型。 〔FM: First Touch, Technique, Balance〕
+### 守備の個人技術（Individual defending / técnica defensiva） `defending`
+
+相手の前進・シュート・パスを止めボールを奪うために個人が実行する技術で、プレス構造などのチーム戦術そのものは含まない。 〔FM: Tackling, Marking, Positioning, Anticipation〕
+
+- **インターセプト**（Interception / interceptación） `def_interception` — 相手のパスやクロスの軌道に入り、届く前にボールを奪うか逸らす技術。 〔FM: Anticipation, Positioning, Decisions〕
+  - **パスコースに立つ**（Screening a passing lane） `def_screening` — ボールと受け手の結ぶ線上に立ち続け、そもそもそのパスを選ばせない位置取り。 〔FM: Positioning, Concentration, Anticipation〕
+  - **パスコースを切る**（Cutting out a pass / corte） `def_cut_out` — コース上に身体や足を入れてボールを止める、または味方の側へ落とすこと。 〔FM: Anticipation, Positioning, Technique〕
+    - **奪ってコントロールする**（Intercepting into control） `def_intercept_control` — 切ったボールを弾かず足元に収め、即座に攻撃へ転じられるインターセプト。 〔FM: First Touch, Technique, Composure, Anticipation〕
+      - **切った一歩目を前へ**（First touch away from pressure） `def_intercept_first_touch_away` — インターセプトのタッチを圧力のない側へ置き、そのまま運び出せるようにすること。 〔FM: First Touch, Technique, Composure, Acceleration〕
+    - **逸らすインターセプト**（Deflecting interception / desvío） `def_intercept_deflect` — 保持できない速いボールを危険の小さい方向へ逸らして攻撃を止めること。 〔FM: Anticipation, Decisions, Agility〕
+  - **先読み・前に出る**（Anticipation / anticipación） `def_anticipation` — 出し手の向きと受け手の動きからパスを予測し、受け手より先にボールの前に出ること。 〔FM: Anticipation, Acceleration, Decisions〕
+    - **パスを誘う**（Baiting the pass） `def_baiting_pass` — コースが空いているように見せてから、蹴られた瞬間にそのコースへ飛び出す駆け引き。 〔FM: Anticipation, Decisions, Acceleration〕
+    - **出し手を読む**（Reading the passer） `def_reading_passer` — 視線、腰の向き、蹴り足の開きからパスの方向と強さを早めに読み取ること。 〔FM: Anticipation, Concentration〕
+- **クリア**（Clearance / despeje） `def_clearance` — 危険地帯からボールを遠ざける技術で、方向と高さの選び方まで含む。 〔FM: Heading, Strength, Decisions, Composure〕
+  - **クリアの方向**（Clearance direction） `def_clearance_direction` — 中央や低く返さず、遠く・高く・サイドへという原則で次の危険を小さくする方向選択。 〔FM: Decisions, Composure, Positioning〕
+  - **ヘディングクリア**（Headed clearance / despeje de cabeza） `def_clearance_header` — クロスやロングボールを額で捉え、高く遠くへ返すクリア。 〔FM: Heading, Jumping Reach, Strength, Bravery〕
+    - **高さと距離を出すヘディング**（Heading for height and distance） `def_defensive_header_height` — ボールの下側を捉えて滞空時間を稼ぎ、味方が戻る時間まで作るヘディング。 〔FM: Heading, Jumping Reach, Strength〕
+  - **味方へのクリア**（Oriented clearance / despeje orientado） `def_oriented_clearance` — 味方や空きスペースへ向けて遠ざけ、守備を保持や反撃につなげるクリア。 〔FM: Passing, Technique, Vision, Composure〕
+  - **外へ出す判断**（Clearing out of play） `def_clearance_out_of_play` — 保持や方向付けが危ない場面でラインの外へ出し、プレーを止めて整え直す選択。 〔FM: Decisions, Composure, Concentration〕
+  - **足でのクリア**（Clearing with the foot） `def_clearance_foot` — インステップなどで強く蹴り切り、中途半端に残さないクリア。 〔FM: Strength, Technique, Decisions〕
+    - **ボレーでのクリア**（Volleyed clearance） `def_clearance_volley` — 落ち切る前のボールを捉え、バウンドの不確実さを避けて遠ざけるクリア。 〔FM: Technique, Bravery, Balance〕
+    - **逆足でのクリア**（Clearing with the weaker foot） `def_clearance_weak_foot` — 身体の向き上利き足が使えない場面で、持ち替えず逆足で処理し切ること。 〔FM: Technique, Decisions, Composure〕
+- **タックル**（Tackling / entrada） `def_tackling` — 保持者のボールに働きかけて奪う、弾く、止めるための足の技術の総称。 〔FM: Tackling, Aggression, Decisions〕
+  - **スライディングタックル**（Sliding tackle / entrada con deslizamiento） `def_slide_tackle` — 滑りながら足を伸ばしてボールに触れる、届かない距離を補うが外すと守備から消える最後の手段。 〔FM: Tackling, Bravery, Decisions〕
+    - **フックするスライディング**（Hook slide tackle） `def_slide_hook` — 滑りながら遠い足を回し込み、ボールを自分の側へ残して保持まで狙う形。 〔FM: Tackling, Agility, Technique〕
+      - **滑った後の起き上がり**（Recovering after a slide） `def_slide_recovery` — ボールを残した直後に手と膝で素早く立ち、保持か次の守備へ戻ること。 〔FM: Agility, Balance, Acceleration〕
+    - **安全な入り方**（Safe sliding technique） `def_slide_safety` — スタッズを見せず地面を滑らせ、相手の脚でなくボールへ先に触れる入り方。 〔FM: Tackling, Decisions, Concentration〕
+    - **弾き出すスライディング**（Sliding block / clearing slide） `def_slide_clear` — 保持を狙わずボールだけをラインの外や安全な側へ弾くスライディング。 〔FM: Tackling, Bravery, Decisions〕
+  - **タックルのタイミング**（Tackle timing） `def_tackle_timing` — 相手がボールをコントロールし切る前やタッチとタッチの間など、ボールが無防備な瞬間に入ること。 〔FM: Anticipation, Tackling, Decisions〕
+  - **奪って保持する**（Winning and keeping the ball） `def_win_and_keep` — 弾くだけでなく味方や自分の足元にボールを残し、次のプレーにつなげる奪取。 〔FM: Tackling, Technique, First Touch, Composure〕
+  - **後ろからのタックルの危険**（Tackling from behind (risk) / entrada por detrás） `def_tackle_from_behind_risk` — ボールに触れにくくファウルとカードの危険が高いため、原則として並走や回り込みに替えるべき入り方。 〔FM: Tackling, Decisions, Concentration〕
+  - **横からのタックル**（Tackle from the side / entrada lateral） `def_tackle_from_side` — 並走しながら横から足を入れてボールを奪う、身体の入れ方と足の選び方が重要なタックル。 〔FM: Tackling, Pace, Balance〕
+    - **近い足・遠い足の選択**（Near-foot and far-foot tackling） `def_near_far_foot` — 相手に近い足で身体を残すか、遠い足を回してボールを包むかを状況で選ぶこと。 〔FM: Tackling, Decisions, Agility〕
+  - **立ったままのタックル**（Standing tackle / entrada de pie） `def_standing_tackle` — 倒れずに前足を出してボールを奪うか弾く、失敗しても守備に戻りやすい基本のタックル。 〔FM: Tackling, Balance, Decisions〕
+    - **ブロックタックル**（Block tackle） `def_block_tackle` — 五分五分のボールに足首を固定しインサイドでボールの中心へ強く入る競り合い型のタックル。 〔FM: Tackling, Strength, Bravery〕
+    - **ポークタックル**（Poke tackle） `def_poke_tackle` — つま先やインステップで素早く突いてボールを相手の歩幅の外へ弾き出すタックル。 〔FM: Tackling, Acceleration, Agility〕
+    - **正面からのタックル**（Front tackle / entrada de frente） `def_front_tackle` — 保持者の正面でボールが足元を離れた瞬間に入るタックル。 〔FM: Tackling, Anticipation, Balance〕
+- **ファウルの技術的側面**（Fouls: technical aspects / falta） `def_fouls` — ファウルになる接触と避け方、および意図的に止める場合の実行技術を扱い、止めるべきかという戦術的ファウルの判断基準は戦術側との境界に置く。 〔FM: Decisions, Concentration, Aggression, Tackling〕
+  - **ファウルを避ける入り方**（Avoiding the foul） `def_avoiding_foul` — エリア内やカード圏では足を出さず身体と位置で守り、接触の強さを抑えること。 〔FM: Decisions, Concentration, Composure, Tackling〕
+    - **エリア内での我慢**（Discipline in the box） `def_box_discipline` — ペナルティエリア内では倒れず掴まず、シュートコースを塞ぐことを優先する守り方。 〔FM: Concentration, Decisions, Composure, Positioning〕
+  - **戦術的ファウルの実行**（Executing a tactical foul / falta táctica） `def_tactical_foul_exec` — カウンターの芽を摘むため軽い接触や掴みでプレーを止める実行技術で、使う場面の設計はチーム戦術との境界にある。 〔FM: Decisions, Aggression, Concentration〕
+    - **止める場所の選び方**（Choosing where to foul） `def_foul_location` — 自陣ゴールから遠く危険なフリーキックにならない地点で、早い段階で止めること。 〔FM: Decisions, Anticipation, Concentration〕
+- **ブロック**（Blocking） `def_blocking` — シュートやクロスの軌道に身体を入れてゴールを守る技術。 〔FM: Bravery, Positioning, Anticipation〕
+  - **クロスのブロック**（Blocking the cross） `def_cross_block` — クロスの蹴り出しに合わせて近づき、足や身体でエリアへの供給を止めること。 〔FM: Positioning, Bravery, Anticipation〕
+  - **シュートブロック**（Shot blocking） `def_shot_block` — 蹴り足の振りに合わせて身体を大きくし、ゴールへの軌道を塞ぐこと。 〔FM: Bravery, Positioning, Decisions〕
+    - **足を伸ばすブロック**（Lunging block） `def_block_lunge` — 一歩踏み込んで足を軌道へ伸ばし、近い距離のシュートを止めること。 〔FM: Bravery, Agility, Anticipation〕
+    - **身体を大きくする**（Making the body big） `def_block_technique_body` — 横向きに身体の面を広げ腕は身体に沿わせ、ハンドの危険を抑えながら塞ぐ面積を増やすこと。 〔FM: Bravery, Balance, Decisions〕
+  - **ブロック後の反応**（Reacting after the block） `def_block_second_ball` — 弾いたボールの落下点へ先に動き、こぼれ球を相手に打たせないこと。 〔FM: Anticipation, Acceleration, Concentration〕
+- **マークの個人技術**（Individual marking technique / marcaje） `def_marking` — 担当する相手を受けさせず、受けても前を向かせないための個人の位置と接触の技術で、ゾーンか人かという方式の選択は戦術側。 〔FM: Marking, Positioning, Concentration〕
+  - **クロス時のマーク**（Marking against crosses） `def_marking_cross` — クロスが上がる前に担当相手のゴール側とボールの両方を捉え、走り込みについて行くこと。 〔FM: Marking, Jumping Reach, Strength, Concentration〕
+    - **走り込みにつく**（Tracking the runner） `def_tracking_runner` — 相手の加速に合わせて自分も走り、ボールを見て止まって置いていかれないこと。 〔FM: Marking, Pace, Concentration, Work Rate〕
+      - **ニアへの走り込み対応**（Defending the near-post run） `def_front_post_run_def` — ニアポストへ先に入ろうとする相手の前を切り、身体でコースを塞いで触らせないこと。 〔FM: Marking, Acceleration, Strength, Anticipation〕
+        - **ニアで先に触る**（Getting first contact at the near post） `def_front_post_clear` — 相手の前を切った勢いのまま足か頭で先に触れ、シュートになる前にボールを逃がすこと。 〔FM: Anticipation, Marking, Agility, Bravery〕
+  - **ゴール側に立つ**（Goal-side positioning） `def_goalside` — 相手と自陣ゴールの間を基準に立ち、抜け出しでもゴールへ直行させないこと。 〔FM: Marking, Positioning, Concentration〕
+  - **セットプレーのマーク**（Set-piece marking） `def_set_piece_marking` — 蹴られる前から担当相手に触れて位置を感じ、動き出しに遅れず競る個人技術（配置方式は戦術側）。 〔FM: Marking, Jumping Reach, Strength, Concentration〕
+    - **走り込みを止める身体の使い方**（Impeding the run legally） `def_blocking_run` — 掴まずに進路に身体を置いて相手の助走を鈍らせ、跳ぶ高さを下げること。 〔FM: Strength, Marking, Decisions〕
+  - **ボールと相手を同時に見る**（Seeing ball and man） `def_ball_and_man` — 身体を開いてボールと担当相手の両方が視野に入る向きを取り続けること。 〔FM: Concentration, Positioning, Anticipation〕
+    - **開いた身体の向き**（Open body position in marking） `def_open_body_marking` — 半身でピッチの内側を開き、首振りなしでも両方を捉えられる姿勢。 〔FM: Positioning, Concentration, Balance〕
+    - **首振りと確認**（Shoulder checking） `def_checking_shoulder` — ボールが遠い間に担当相手の位置を繰り返し確かめ、背後への移動を見逃さないこと。 〔FM: Concentration, Anticipation, Marking〕
+  - **受け渡しの声かけ**（Handing over a man） `def_handing_over` — 担当が自分の区域を離れる時に味方へ声と指差しで確実に渡す個人の伝達技術。 〔FM: Teamwork, Concentration, Decisions〕
+  - **密着マーク**（Tight marking / marcaje al hombre） `def_tight_marking` — 受け手に触れられる距離でつき、パスそのものや振り向きを防ぐマーク。 〔FM: Marking, Strength, Aggression, Concentration〕
+  - **距離を取るマーク**（Loose marking / vigilance / vigilancia） `def_loose_marking` — ボールから遠い相手には距離を残してカバーと両立させつつ、位置だけは把握し続けること。 〔FM: Marking, Positioning, Concentration〕
+- **リカバリーラン・戻り**（Recovery running / repliegue） `def_recovery` — 抜かれた後やボール喪失後に、守れる位置へ最速で戻る走りの技術。 〔FM: Pace, Acceleration, Work Rate, Stamina〕
+  - **戻りのスプリント**（Recovery sprint） `def_recovery_sprint` — ジョグで様子見せず、状況が決まる前に全力で距離を戻す走りの強度。 〔FM: Pace, Stamina, Work Rate, Determination〕
+  - **戻るライン**（Recovery line） `def_recovery_line` — ボールへ直行せずゴールとボールの間へ戻るなど、危険を消す走路の選び方。 〔FM: Positioning, Decisions, Pace〕
+    - **ゴール側への回り込み**（Recovering goal-side） `def_recovery_goalside` — 抜かれた相手の内側を通って再びゴール側の位置を取り戻す走り方。 〔FM: Pace, Acceleration, Positioning〕
+  - **振り向いて走る**（Turning and running） `def_turn_and_run` — 背後のボールに対して腰を早く返し、後ろ歩きでなく前向きのスプリントに変えること。 〔FM: Agility, Acceleration, Balance〕
+    - **ドロップステップ**（Drop step） `def_drop_step_def` — 片足を後ろへ引いて腰を開き、背後方向へ一歩目を速く出す動き。 〔FM: Agility, Acceleration, Balance〕
+  - **最後の守備**（Last-ditch defending） `def_last_ditch` — ゴール前でシュートや抜け出しを身体を投げ出して止める切迫した守備。 〔FM: Bravery, Tackling, Pace, Decisions〕
+    - **ゴールライン上のクリア**（Goal-line clearance） `def_goal_line_clearance` — GKを越えたボールをライン上で読み、足や頭で掻き出すこと。 〔FM: Anticipation, Positioning, Bravery, Agility〕
+- **守備の声かけ**（Defensive communication） `def_communication` — マークや背後の危険を短い言葉で味方へ伝え、自分の守備を成立させる個人技術。 〔FM: Teamwork, Concentration, Decisions〕
+  - **背後の警告**（Warning of pressure） `def_calling_man_on` — 味方の背後から来る相手や空いた選手を、間に合う早さで知らせること。 〔FM: Teamwork, Concentration, Anticipation〕
+- **守備の構え・間合い**（Defensive stance and distance） `def_stance` — 保持者の前で抜かれず、誘導と奪取の両方ができる身体の向き・重心・距離の作り方。 〔FM: Positioning, Balance, Agility〕
+  - **腕の使い方**（Use of the arms） `def_arm_use` — 相手の位置を感じ距離を測るために腕を合法の範囲で使い、押しや掴みにならないようにすること。 〔FM: Strength, Balance, Decisions〕
+  - **身体の向き**（Body shape / perfilado） `def_body_shape` — 正面で正対せず半身に構え、開く方向と閉じる方向を身体の角度で決めること。 〔FM: Positioning, Balance, Decisions〕
+    - **ボールを見る視線**（Eyes on the ball） `def_eyes_on_ball` — フェイントの多い上体や足先ではなくボールに視線の基準を置き、反応の遅れと釣られを減らすこと。 〔FM: Concentration, Anticipation〕
+    - **低い重心**（Low centre of gravity） `def_low_centre` — 膝と股関節を曲げ前足部に体重を置き、方向転換と接触に強い低い姿勢を保つこと。 〔FM: Balance, Strength, Agility〕
+    - **半身の構え**（Side-on stance / perfilado） `def_side_on` — 片足と片肩を前に出し、前後左右へ動き出せる斜めの構え。 〔FM: Balance, Agility, Positioning〕
+      - **正対を避ける**（Avoiding a square stance） `def_square_stance_avoid` — 両足が横一線に並ぶと両方向と股下を開くため、常に足を前後にずらしておくこと。 〔FM: Balance, Concentration, Positioning〕
+  - **間合い**（Defensive distance / distancia） `def_distance` — 触れられるほど近く、しかし一つのタッチで抜き去られない保持者との距離の管理。 〔FM: Positioning, Decisions, Acceleration〕
+    - **背を向けた相手への密着**（Tight distance on a player with back to goal） `def_distance_back_to_goal` — ゴールに背を向けた受け手には近づいて触れ、振り向きそのものを防ぐ間合いの詰め方。 〔FM: Strength, Marking, Aggression〕
+    - **速い相手への間合い**（Distance against a faster attacker） `def_distance_fast_attacker` — 速度で劣る相手には一歩余分に空け、早めに身体の角度を作って背後のスペースを守ること。 〔FM: Positioning, Pace, Decisions〕
+- **寄せ・アプローチ**（Closing down / approach） `def_approach` — ボール保持者との距離を詰め、自由なプレーをさせない位置に到達するまでの技術。 〔FM: Acceleration, Pace, Anticipation, Decisions〕
+  - **寄せの速度調節**（Speed control on approach） `def_approach_speed` — 速く詰める局面と減速してバランスを作る局面を切り替える技術。 〔FM: Acceleration, Agility, Balance, Decisions〕
+    - **寄せるふり**（Feinting to press） `def_feint_press` — 一歩踏み込む動きで相手に早い判断を促しつつ、自分は抜かれない距離に残る駆け引き。 〔FM: Decisions, Anticipation, Agility〕
+    - **減速とステップの刻み**（Decelerating and shortening steps） `def_deceleration` — 到達直前に歩幅を小さく刻んで減速し、切り返しに対応できるバランスで止まること。 〔FM: Agility, Balance, Decisions〕
+      - **バランスのある到達**（Arriving balanced） `def_arrive_balanced` — 勢い余って行き過ぎず、どちらの方向へも一歩目が出せる姿勢で間合いに入ること。 〔FM: Balance, Agility, Concentration〕
+  - **寄せるタイミング**（Timing of the approach） `def_approach_timing` — パスが移動している間や相手のファーストタッチの瞬間など、到達が間に合う機を捉えて寄せ始める判断と実行。 〔FM: Anticipation, Decisions, Acceleration〕
+    - **ファーストタッチへの寄せ**（Closing on the first touch） `def_approach_first_touch` — 相手がボールを止め切る前に到達し、次の選択肢を狭める寄せ。 〔FM: Anticipation, Acceleration, Aggression〕
+    - **ボール移動中のダッシュ**（Sprinting while the ball travels） `def_approach_ball_travelling` — パスが受け手に届く前に距離の大半を詰め、受けた直後に圧力をかけられるようにする走り方。 〔FM: Acceleration, Pace, Anticipation〕
+    - **大きいタッチへの加速**（Attacking a heavy touch） `def_approach_heavy_touch` — 相手のタッチが足元から離れた瞬間を奪取の合図として一気に距離を詰めること。 〔FM: Anticipation, Acceleration, Aggression〕
+  - **寄せる角度**（Angle of approach） `def_approach_angle` — 守りたいコースを身体で塞ぎながら到達できるよう、直線か弧を描くかを含めた接近ラインの選び方。 〔FM: Positioning, Decisions, Anticipation〕
+    - **カーブを描く寄せ**（Curved pressing run） `def_curved_run` — 弧を描いて寄せることで特定のパスコースを自分の陰に入れながら保持者へ近づく走り方。 〔FM: Positioning, Work Rate, Anticipation〕
+      - **カバーシャドウ**（Cover shadow） `def_cover_shadow` — 寄せる選手の身体の陰に相手選手やパスコースを入れ、一人で保持者と受け手の両方に影響すること（チームのプレス設計自体は戦術側）。 〔FM: Positioning, Anticipation, Decisions〕
+        - **陰の微調整**（Adjusting the cover shadow） `def_cover_shadow_adjust` — 保持者の向きや受け手の移動に合わせて小さなステップで陰の位置を合わせ直すこと。 〔FM: Positioning, Agility, Concentration〕
+    - **ゴール側を守る寄せ**（Goal-side approach） `def_goalside_approach` — 自分と自陣ゴールの間に相手を入れない側から近づき、抜かれてもゴールへ直行させない寄せ。 〔FM: Positioning, Decisions〕
+    - **直線的な寄せ**（Straight approach） `def_straight_approach` — 最短距離で圧力をかける寄せ方で、コースを塞ぐ効果より到達速度を優先する。 〔FM: Acceleration, Pace, Aggression〕
+- **競り合い・身体接触**（Duels and physical contact / carga） `def_duels` — 肩や身体を使って相手とボールの間に入り、競り合いに勝つ技術。 〔FM: Strength, Balance, Aggression, Bravery〕
+  - **こぼれ球への反応**（Second-ball reaction / segunda jugada） `def_second_ball` — 競り合いの後に落ちるボールの位置を予測し、先に身体を向けておくこと。 〔FM: Anticipation, Acceleration, Concentration〕
+  - **ショルダーチャージ**（Shoulder charge / carga hombro a hombro） `def_shoulder_charge` — 肩と肩を合わせて相手のバランスを崩し、ボールの側を取る合法的な接触。 〔FM: Strength, Balance, Aggression〕
+    - **接触のタイミング**（Timing the charge） `def_charge_timing` — 相手の支持足が身体から離れバランスを失いやすい瞬間に接触すること。 〔FM: Strength, Anticipation, Balance〕
+  - **地上の競り合い**（Ground duel） `def_ground_duel` — ルーズボールや五分五分の場面で身体の軸を低く保ち先に触れる競り合い。 〔FM: Strength, Acceleration, Aggression, Balance〕
+  - **空中戦**（Aerial duel / juego aéreo） `def_aerial_duel` — 落下点の予測、跳ぶタイミング、身体の当て方で空中ボールを競る技術。 〔FM: Jumping Reach, Heading, Strength, Anticipation〕
+    - **空中での身体の当て方**（Body contact in the air） `def_aerial_contact` — 腕で距離を感じつつ肩を入れて相手の跳躍を妨げすぎず自分の軸を保つこと。 〔FM: Strength, Balance, Bravery〕
+    - **落下点を取る**（Taking the drop zone） `def_aerial_position` — 相手より先に落下点へ入り、前向きに跳べる位置を確保すること。 〔FM: Anticipation, Positioning, Strength〕
+    - **跳ぶタイミング**（Jump timing） `def_aerial_timing` — 最高点でボールに会えるよう、軌道に合わせて踏み切りの瞬間を合わせること。 〔FM: Jumping Reach, Anticipation, Heading〕
+      - **最高点でボールを攻める**（Attacking the ball at its highest point） `def_aerial_attack` — 待って受けるのでなく前へ跳び、自分が届く最も高い地点で額を合わせること。 〔FM: Jumping Reach, Heading, Bravery, Anticipation〕
+  - **身体を入れる**（Getting the body between） `def_body_between` — 相手とボールの間に自分の身体を割り込ませ、触れなくても保持を奪うこと。 〔FM: Strength, Balance, Acceleration, Positioning〕
+    - **守備側のシールド**（Shielding as a defender） `def_shielding_def` — 背や腰で相手を遠ざけながらボールをラインの外やGKまで運ばせること。 〔FM: Strength, Balance, Composure〕
+- **遅らせる・誘導する**（Delaying and directing / temporización） `def_delay` — すぐ奪わず相手の前進を遅らせ、危険の小さい方向へ進ませる個人技術。 〔FM: Positioning, Decisions, Concentration〕
+  - **ジョッキーイング**（Jockeying / temporización） `def_jockeying` — 小さなステップで後退・横移動しながら間合いを保ち、保持者について行く動き。 〔FM: Agility, Balance, Positioning〕
+    - **地面を譲る後退**（Giving ground） `def_giving_ground` — 味方が戻る時間を買うため、ゴール前の決定的な線までは計画的に下がり続けること。 〔FM: Decisions, Positioning, Concentration〕
+      - **下がり止める線**（Knowing when to stop dropping） `def_stop_line` — エリア手前などこれ以上下がればシュートを許す地点で後退を止め、勝負に転じる判断。 〔FM: Decisions, Positioning, Bravery〕
+        - **線で止まって勝負する**（Stopping and engaging） `def_stop_and_engage` — 下がり止めた地点で一歩前に出てシュート角度を閉じ、遅延から奪取へ切り替えること。 〔FM: Decisions, Bravery, Tackling, Acceleration〕
+    - **足を交差させないステップ**（Shuffle steps without crossing feet） `def_jockey_steps` — 足を交差させず短く速いステップで移動し、いつでも方向転換できる状態を保つこと。 〔FM: Agility, Balance〕
+  - **誘導**（Directing the attacker） `def_directing` — 身体の角度で相手の進路を一方に限定し、守備側に都合のよい場所や足へ進ませること。 〔FM: Positioning, Decisions, Anticipation〕
+    - **タッチラインを使う**（Using the touchline） `def_touchline_defender` — ライン際へ追い込み、ラインの外側には逃げ場がない状態を作って奪取やクリアを狙うこと。 〔FM: Positioning, Strength, Decisions〕
+    - **内へ開く**（Showing inside） `def_show_inside` — カバーする味方や密集のある中央側へあえて進ませ、囲みの中で奪う前提の誘導（囲む配置自体は戦術側）。 〔FM: Positioning, Teamwork, Decisions〕
+    - **外へ開く**（Showing outside） `def_show_outside` — 中央へのカットインを閉じ、タッチライン側の狭い進路だけを開けて見せる誘導。 〔FM: Positioning, Decisions〕
+    - **逆足へ誘導**（Forcing onto the weaker foot） `def_weak_foot` — 利き足側の進路とシュート角度を閉じ、精度の落ちる逆足でプレーさせる誘導。 〔FM: Positioning, Anticipation, Decisions〕
+  - **飛び込まない我慢**（Patience / not diving in） `def_patience` — ボールの下にある間は足を出さず、奪える合図が出るまで構えを崩さないこと。 〔FM: Concentration, Decisions, Composure〕
+    - **奪いに行く合図**（Triggers to engage） `def_win_triggers` — 大きいタッチ、頭が下がる、背を向ける、カバーの到着など勝負に出てよい瞬間の見極め。 〔FM: Anticipation, Decisions, Concentration〕
+### 認知と判断（Perception, cognition and decision-making / percepción y toma de decisiones） `cognition`
+
+情報を集め、状況を読み、選択肢から実行するプレーを決める知覚・認知の過程である。 〔FM: Anticipation, Decisions, Vision, Composure〕
+
+- **コミュニケーション**（Communication / comunicación） `communication` — 声・身振り・動きで味方と情報を共有し、互いの判断をそろえる技術である。 〔FM: Teamwork, Decisions, Leadership〕
+  - **声による伝達**（Verbal communication / comunicación verbal） `verbal_communication` — 短い決まった言葉で、相手の接近や自分の意図を即時に伝えることである。 〔FM: Teamwork, Leadership〕
+    - **ボールを呼ぶ**（Calling for the ball / pedir el balón） `calling_for_ball` — 自分がフリーであることと欲しい場所を、保持者が見なくても分かるよう声で示すことである。 〔FM: Teamwork, Off The Ball〕
+    - **前を向けることを知らせる声**（'Turn' call） `turn_call` — 背後に相手がいないことを知らせ、受け手に前向きのタッチを選ばせる声である。 〔FM: Teamwork, Decisions〕
+    - **受け渡しの声**（Handover call） `handover_call` — マークや担当を味方へ渡すときに、誰が誰を見るかを声で確定させることである。 〔FM: Teamwork, Positioning, Marking〕
+    - **背後の相手を知らせる声**（'Man on' call / aviso de presión） `man_on_call` — 受ける味方の背後から相手が来ていることを知らせ、タッチ方向を変えさせる声である。 〔FM: Teamwork, Anticipation〕
+  - **非言語の伝達**（Non-verbal communication / comunicación no verbal） `nonverbal_communication` — 手・視線・身体の向き・走り出しで意図を伝える、声以外の合図である。 〔FM: Teamwork, Off The Ball〕
+    - **手の合図**（Hand signal） `hand_signal` — 欲しいパス先や走る方向を手で示し、保持者の選択を助ける合図である。 〔FM: Teamwork, Off The Ball〕
+    - **視線の合図**（Eye-contact signal） `eye_contact_signal` — 目が合った瞬間を走り出しやパスの合図として共有することである。 〔FM: Teamwork, Anticipation〕
+    - **走り自体を合図にする**（The run as a signal） `run_as_signal` — 走り出しの方向と速度そのもので、欲しいパスの場所と強さを示すことである。 〔FM: Off The Ball, Teamwork〕
+- **予測**（Anticipation / anticipación） `anticipation_cognition` — 現在の手がかりと過去の知識から、ボールと選手が次にどこへ行くかを先に見積もることである。 〔FM: Anticipation, Decisions〕
+  - **こぼれ球の予測**（Predicting the second ball） `predicting_second_ball` — 競り合いや弾き返しの方向と落下地点を見積もり、先に動き出すことである。 〔FM: Anticipation, Acceleration〕
+  - **パスの予測**（Predicting the pass / anticipar el pase） `predicting_pass` — 保持者の視線・体勢・選択肢から、パス先と出る時刻を先に読むことである。 〔FM: Anticipation, Positioning〕
+  - **先を見た行動の調整**（Prospective control） `prospective_control` — 未来のボールの位置に合わせて現在の走路と速度を調整し続けることである。 〔FM: Anticipation, Off The Ball〕
+  - **状況の確率の読み**（Situational probabilities） `situational_probabilities` — その局面で相手が選びやすいプレーの起こりやすさを知り、備える方向を決めることである。 〔FM: Anticipation, Decisions〕
+  - **相手の次の動作の予測**（Predicting the opponent's action） `predicting_opponent_action` — 相手が仕掛ける・戻す・蹴るのどれを選ぶかを手がかりから先に絞ることである。 〔FM: Anticipation, Decisions〕
+- **意思決定**（Decision-making / toma de decisiones） `decision_making` — 見えた選択肢の中から、局面の目的に合うプレーを時間内に一つ選ぶことである。 〔FM: Decisions, Vision, Composure〕
+  - **テンポの判断**（Tempo judgement / ritmo de juego） `tempo_judgement` — 攻撃を速めるか緩めるかを、相手の整い方と味方の配置から決める判断である。 〔FM: Decisions, Composure, Teamwork〕
+    - **テンポを上げる判断**（Speeding up play / acelerar el juego） `speeding_up_play` — 相手が整う前に縦パスやワンタッチで攻撃の速度を上げる選択である。 〔FM: Decisions, Vision〕
+    - **テンポを落とす判断**（Slowing down play / temporización） `slowing_down_play` — 味方が上がる時間や相手を引き出す時間を作るため、意図してプレーを遅くする選択である。 〔FM: Decisions, Composure〕
+  - **パスかドリブルかの判断**（Pass or dribble decision） `pass_or_dribble_decision` — 相手の寄せと味方の空きを比べ、運ぶか渡すかを決める判断である。 〔FM: Decisions, Dribbling, Passing〕
+  - **プレス下の判断**（Decision-making under pressure） `decision_under_pressure` — 相手が迫り時間が短い中でも、見えた情報を捨てずに選択を終えることである。 〔FM: Decisions, Composure, Technique〕
+  - **ボールを離す時刻の判断**（Timing the release of the ball） `when_to_release_ball` — 相手を引きつけてから出すか早く出すか、パスの時刻を選ぶ判断である。 〔FM: Decisions, Composure, Vision〕
+  - **リスク判断**（Risk judgement / gestión del riesgo） `risk_judgement` — 成功したときの利益と失ったときの被害を比べ、危険なプレーを選ぶか決めることである。 〔FM: Decisions, Composure, Concentration〕
+    - **ゾーン別のリスク判断**（Risk judgement by zone） `risk_by_zone` — 自陣中央では安全に、相手エリア付近では大胆にという場所ごとの危険の許容である。 〔FM: Decisions, Positioning〕
+    - **安全か前進かの判断**（Safe versus progressive choice） `safe_vs_progressive` — 保持を守るパスとラインを越えるパスのどちらが今の目的に合うかを選ぶことである。 〔FM: Decisions, Vision, Passing〕
+  - **判断の速さ**（Decision speed / velocidad de decisión） `decision_speed` — 情報が揃ってから実行に移るまでの短さであり、足の速さとは別の速さである。 〔FM: Decisions, Anticipation〕
+  - **選択肢の生成**（Generating options） `option_generation` — パス・ドリブル・シュート・保持など実行可能な候補を複数思い浮かべることである。 〔FM: Decisions, Vision, Anticipation〕
+- **注意と集中の操作**（Attention and concentration / concentración） `attention_control` — 必要な情報へ注意を向け続け、失点やミスの後にも注意を戻す操作である。 〔FM: Concentration, Composure, Decisions〕
+  - **ミスの後の切り替え**（Refocusing after an error） `refocusing_after_error` — 失敗を引きずらず、次の局面の情報収集へ注意を戻す手順である。 〔FM: Concentration, Composure, Determination〕
+  - **冷静さの保持**（Composure / serenidad） `composure_cognition` — 圧力や好機の興奮の中でも、普段と同じ手順で見て決めて実行することである。 〔FM: Composure, Decisions〕
+  - **集中の維持**（Sustained concentration） `sustained_concentration` — ボールが遠い時間も位置と相手を確認し続け、関与の瞬間に備えることである。 〔FM: Concentration, Positioning〕
+- **状況認識**（Situational awareness / conciencia situacional） `situational_awareness` — 自分・味方・相手・ボール・得点状況を一つの絵として把握し更新し続けることである。 〔FM: Anticipation, Decisions, Vision, Positioning〕
+  - **空間認識**（Spatial awareness / percepción espacial） `spatial_awareness` — ピッチ上の距離・角度・空きの大きさを、見ていない場所も含めて把握することである。 〔FM: Anticipation, Decisions, Vision〕
+    - **味方の位置の把握**（Knowing teammates' positions） `knowing_teammates_positions` — パス先の味方がどこにどの向きでいるかを、ボールを受ける前に知っていることである。 〔FM: Anticipation, Decisions, Vision, Teamwork〕
+    - **相手の位置の把握**（Knowing opponents' positions） `knowing_opponents_positions` — 寄せてくる相手の方向と距離を知り、安全なタッチ方向を選べる状態である。 〔FM: Anticipation, Decisions, Vision〕
+    - **空きの把握**（Awareness of space） `space_awareness` — 相手の間や背後に今ある空きと、次に開く空きを見分けることである。 〔FM: Anticipation, Decisions, Vision〕
+  - **試合状況の把握**（Game-state awareness） `game_state_awareness` — 得点・時間・人数・疲労を踏まえ、今取るべき危険の大きさを変える認識である。 〔FM: Decisions, Composure, Concentration〕
+- **知覚**（Perception / percepción） `perception` — 視覚を中心に、ボール・味方・相手・スペースの情報を環境から拾う過程である。 〔FM: Anticipation, Decisions, Vision〕
+  - **スキャニング**（Scanning / escaneo visual） `scanning` — ボールから一時的に顔を離して周囲の情報を集める、能動的な頭の動きである。 〔FM: Anticipation, Decisions, Vision〕
+    - **スキャニングの時期**（Scanning timing） `scanning_timing` — ボールの移動中など、情報を更新すべき瞬間に見るタイミングの選び方である。 〔FM: Anticipation, Decisions, Vision〕
+    - **スキャニングの頻度**（Scanning frequency） `scanning_frequency` — 一定時間に何回周囲を見るかという、研究で測定される探索の多さである。 〔FM: Anticipation, Decisions, Vision〕
+    - **ボールから離れた場所の確認**（Scanning away from the ball） `scanning_away_from_ball` — ボール周辺だけでなく遠いサイドや背後のラインまで視線を運ぶ探索の広さである。 〔FM: Anticipation, Decisions, Vision〕
+    - **受ける前のスキャニング**（Scanning before receiving / escaneo antes de recibir） `pre_receive_scanning` — パスが届く前に背後と横を確認し、受ける向きと次のプレーを先に決める情報収集である。 〔FM: Anticipation, Decisions, Vision〕
+      - **肩越しの確認**（Shoulder check / mirar por encima del hombro） `shoulder_check` — 肩越しに短く振り向き、背後の相手の距離と空きを確かめる一回のスキャンである。 〔FM: Anticipation, Decisions, Vision〕
+        - **到着直前の最後の確認**（Final scan before the ball arrives） `final_scan_before_arrival` — ボールが転がる間に最後にもう一度確認し、寄せてきた相手に合わせてタッチ方向を修正することである。 〔FM: Anticipation, Decisions, Vision, Composure〕
+  - **手がかりの読み取り**（Cue recognition） `cue_recognition` — 相手の姿勢・視線・足の向きなど、次に起きることを示す手がかりを拾うことである。 〔FM: Anticipation, Decisions〕
+    - **パターンの認識**（Pattern recognition / reconocimiento de patrones） `pattern_recognition` — 選手配置の典型的な形を一つのまとまりとして認識し、展開を早く理解することである。 〔FM: Anticipation, Decisions, Vision〕
+    - **事前の手がかり**（Advance cues） `advance_cues` — キックやパスが実行される前に現れる、方向や強さを予測させる情報である。 〔FM: Anticipation〕
+    - **姿勢の手がかり**（Postural cues） `postural_cues` — 腰の開きや軸足の向きなど、相手の身体の形から次の動作を読む情報である。 〔FM: Anticipation〕
+  - **視覚探索**（Visual search / búsqueda visual） `visual_search` — 視線をどこへ何回向けるかという、情報源の選び方と移動の戦略である。 〔FM: Anticipation, Decisions, Vision〕
+    - **周辺視**（Peripheral vision / visión periférica） `peripheral_vision` — 中心で見ていない範囲の相手の寄せや味方の動きを捉える視覚の使い方である。 〔FM: Anticipation, Decisions, Vision〕
+    - **注視の配分**（Fixation strategy） `fixation_strategy` — ボール・保持者・空きなど情報価値の高い場所へ注視を配分し、無駄な注視を減らすことである。 〔FM: Anticipation, Decisions, Vision〕
+- **視野と見える範囲**（Vision / visión de juego） `vision_cognition` — 遠くの味方やラインの向こうの選択肢まで、プレー中に実際に見えている範囲の広さである。 〔FM: Vision, Decisions, Anticipation〕
+  - **ラインの向こうを見る**（Seeing through the lines） `seeing_through_lines` — 手前の味方だけでなく、相手ラインの向こうで受ける選手まで視線を通すことである。 〔FM: Vision, Anticipation〕
+  - **次のパスまで見る**（Seeing the next pass） `seeing_next_pass` — 自分が渡す相手の先の選択肢まで見て、受け手が次をしやすいパスを選ぶことである。 〔FM: Vision, Decisions, Teamwork〕
+  - **遠いサイドを見る**（Seeing the far side） `seeing_far_side` — ボールと反対側のフリーな味方を見つけ、サイドチェンジの候補に入れることである。 〔FM: Vision, Passing〕
+### 身体操作（Body control and movement technique / control corporal） `body`
+
+筋力や速さそのものではなく、姿勢・接地・重心・タイミングを操作して身体能力をプレーに変える方法である。 〔FM: Agility, Balance, Acceleration〕
+
+- **ジャンプと着地**（Jumping and landing / salto y caída） `jumping_landing` — 踏み切り・空中姿勢・着地の方法であり、跳べる高さの能力そのものとは区別される。 〔FM: Jumping Reach, Balance, Strength〕
+  - **垂直跳びの技術**（Vertical jump technique / técnica de salto vertical） `vertical_jump_technique` — 反動・腕振り・伸展の順序をそろえて高さと到達時刻を作る跳び方である。 〔FM: Jumping Reach, Strength〕
+    - **両足踏み切りのジャンプ**（Two-foot jump / salto a dos piernas） `two_foot_jump` — 両足で踏み切って真上へ跳び、競り合いで身体を安定させる跳び方である。 〔FM: Jumping Reach, Strength, Balance〕
+    - **反動動作**（Countermovement） `countermovement` — 跳ぶ直前に股関節と膝を曲げて沈み、伸展の力を大きくする準備動作である。 〔FM: Jumping Reach, Strength〕
+    - **片足踏み切りのジャンプ**（Single-leg jump / salto a una pierna） `single_leg_jump` — 走りながら片足で踏み切り、前進の勢いを高さへ変える跳び方である。 〔FM: Jumping Reach, Balance, Pace〕
+  - **着地の技術**（Landing technique / técnica de caída） `landing_technique` — 股関節と膝で衝撃を吸収し、倒れず次の動きへつなげる降り方である。 〔FM: Balance, Strength, Agility〕
+    - **着地から再加速する**（Landing and re-accelerating） `land_and_reaccelerate` — 着地の足をそのまま次の一歩へ変え、こぼれ球へ遅れず向かうつなぎである。 〔FM: Balance, Acceleration, Anticipation〕
+  - **空中戦のタイミング**（Timing the jump / sincronización del salto） `aerial_timing` — ボールの到達時刻に最高点が合うよう踏み切る時刻を選ぶ技術である。 〔FM: Jumping Reach, Anticipation, Heading〕
+- **バランスと協調**（Balance and coordination / equilibrio y coordinación） `balance_coordination` — 重心と四肢の動きをそろえ、崩れた姿勢からでもプレーを続けられる身体の操作である。 〔FM: Balance, Agility, Technique〕
+  - **動的バランス**（Dynamic balance / equilibrio dinámico） `dynamic_balance` — 移動や方向転換の最中に重心を支持基底の近くへ保ち続けることである。 〔FM: Balance, Agility〕
+  - **協調性**（Coordination / coordinación） `coordination` — 目・体幹・四肢の動きの順序と強さをそろえ、複雑な動作を滑らかに行うことである。 〔FM: Agility, Technique, Balance〕
+    - **足運び**（Footwork / juego de pies） `footwork` — 小さい速いステップで位置と向きを整え、ボール操作の前準備をする足の使い方である。 〔FM: Agility, Balance, Technique〕
+  - **崩れからの立て直し**（Recovering balance） `recovering_balance` — つまずきや接触の後に素早く足を出し直し、プレー可能な姿勢へ戻ることである。 〔FM: Balance, Agility〕
+  - **接触下のバランス**（Balance under contact） `balance_under_contact` — 押されても足幅と重心を直し、ボールと次の動作を失わないことである。 〔FM: Balance, Strength〕
+  - **片足のバランス**（Single-leg balance / equilibrio a una pierna） `single_leg_balance` — キックやタックルの軸足一本で姿勢を保ち、動作の正確さを守ることである。 〔FM: Balance, Technique, Strength〕
+- **移動の技術**（Locomotion technique / técnica de desplazamiento） `locomotion_technique` — 走る・止まる・曲がる際の姿勢と接地の方法であり、最高速度や筋力の大きさそのものではない。 〔FM: Acceleration, Agility, Balance〕
+  - **加速の技術**（Acceleration technique / técnica de aceleración） `acceleration_technique` — 前傾と後方への押し出しで、静止や低速から短い距離で速度を上げる方法である。 〔FM: Acceleration, Agility〕
+    - **スプリントの走法**（Sprint mechanics / técnica de carrera） `sprint_mechanics` — 腕振り・膝の引き上げ・接地位置をそろえ、速度を落とさず走り続ける走法である。 〔FM: Pace, Acceleration〕
+      - **最高速度域の走法**（Maximum-velocity mechanics） `max_velocity_mechanics` — 直立に近い姿勢で重心の真下近くに接地し、短い接地時間で速度を保つ走法である。 〔FM: Pace, Balance〕
+    - **一歩目**（First step / primer paso） `first_step` — 反応の後に最初の一歩を進行方向へ無駄なく出し、差を作る出だしの技術である。 〔FM: Acceleration, Anticipation, Agility〕
+      - **加速時の前傾**（Forward lean in acceleration） `forward_lean_acceleration` — 身体全体を前へ傾けて地面を後ろへ押し、水平方向の力を大きくする姿勢である。 〔FM: Acceleration, Balance〕
+        - **脛の角度の操作**（Shin angle in acceleration） `shin_angle_acceleration` — 接地時に脛を進行方向へ倒し、ブレーキにならない押し出しの角度を作る細部である。 〔FM: Acceleration, Agility〕
+  - **反応的敏捷性**（Reactive agility / agilidad reactiva） `reactive_agility` — 相手やボールの刺激に反応して方向と速度を変える、知覚と移動が結びついた敏捷性である。 〔FM: Agility, Anticipation, Decisions〕
+  - **後ろ向きの移動**（Backpedalling / carrera hacia atrás） `backpedalling` — 相手とボールを見ながら後方へ下がり、いつでも前へ出られる姿勢を保つ移動である。 〔FM: Agility, Balance, Positioning〕
+  - **方向転換**（Change of direction / cambio de dirección） `change_of_direction` — あらかじめ決めた新しい方向へ、減速・踏み込み・再加速をつないで向きを変える技術である。 〔FM: Agility, Balance, Acceleration〕
+    - **180度の反転**（180-degree turn / giro de 180 grados） `turn_180` — 制動から腰を回して真逆へ再加速する、最も減速の大きい方向転換である。 〔FM: Agility, Acceleration, Balance〕
+    - **カット動作**（Cutting movement） `cutting_movement` — 外側の足で踏み込んで身体を新しい方向へ押し出す、鋭角の方向転換である。 〔FM: Agility, Balance〕
+    - **クロスオーバーステップ**（Crossover step） `crossover_step` — 一方の足を身体の前や後ろで交差させ、横方向へ速く移動を始める足運びである。 〔FM: Agility, Acceleration〕
+    - **サイドステップ**（Side shuffle / desplazamiento lateral） `side_shuffle` — 身体の向きを保ったまま横へ小刻みに移動し、相手とボールを同時に見続ける足運びである。 〔FM: Agility, Balance, Positioning〕
+    - **腰の切り返し**（Hip turn / giro de cadera） `hip_turn` — 腰の向きを素早く入れ替えて、後ろ向きの移動からスプリントへ移る操作である。 〔FM: Agility, Acceleration〕
+  - **構え**（Ready position / posición de espera） `ready_position` — 膝を緩め重心をやや前に置き、どの方向へも一歩目を出せる待機姿勢である。 〔FM: Balance, Agility, Anticipation〕
+    - **調整の小さいステップ**（Adjustment steps） `adjustment_steps` — 小さい足踏みで間合いと向きを微調整し、止まったまま固まらない足運びである。 〔FM: Agility, Balance, Positioning〕
+  - **減速の技術**（Deceleration technique / técnica de frenada） `deceleration_technique` — 重心を下げて前方で接地し、短い距離で安全に速度を落とす方法である。 〔FM: Agility, Balance, Strength〕
+    - **ブレーキのステップ**（Braking steps） `braking_steps` — 止まる前の数歩で歩幅と接地位置を変え、制動力を分散させる足運びである。 〔FM: Agility, Balance〕
+      - **重心を下げる**（Lowering the centre of mass） `lowering_centre_of_mass` — 股関節と膝を曲げて重心高を下げ、制動と方向転換を安定させる姿勢の操作である。 〔FM: Balance, Agility, Strength〕
+    - **制御して止まる**（Stopping under control） `stopping_under_control` — 次のプレーをできる向きと足幅で止まり、流れすぎない停止の技術である。 〔FM: Balance, Agility〕
+- **走りの経済性**（Running economy / economía de carrera） `running_economy` — 無駄な上下動や制動を減らし、同じ速度を少ないエネルギーで保つ走法の技術である。 〔FM: Stamina, Balance, Work Rate〕
+- **身体接触の使い方**（Using the body in contact / uso del cuerpo en el contacto） `body_contact_use` — 筋力の大きさではなく、肩・腰・腕の置き方と当たる時刻で競り合いを有利にする方法である。 〔FM: Strength, Balance, Aggression〕
+  - **先に接触を作る**（Initiating contact） `initiating_contact` — ボールが来る前に自分から軽く当たって相手の位置を知り、有利な間合いを作ることである。 〔FM: Strength, Anticipation, Balance〕
+  - **守備者を背後に留める**（Holding off a defender / aguantar al defensor） `holding_off_defender` — 背後の相手を身体で受け止め、味方が来るまでボールを失わない保持である。 〔FM: Strength, Balance, Teamwork〕
+  - **接触を受け流す**（Absorbing contact） `absorbing_contact` — 当たられた力を一歩の譲りや回転で逃がし、倒れずにプレーを続けることである。 〔FM: Balance, Strength, Agility〕
+  - **肩と肩の競り合い**（Shoulder-to-shoulder contact / carga hombro a hombro） `shoulder_to_shoulder` — 並走しながら肩を合わせて相手の進路とバランスを合法的に崩す接触である。 〔FM: Strength, Balance, Pace〕
+  - **身体でボールを守る**（Shielding the ball with the body / proteger el balón con el cuerpo） `shielding_with_body` — 相手とボールの間に身体を入れ、遠い足でボールを扱いながら守る技術である。 〔FM: Strength, Balance, Technique〕
+    - **腕の合法的な使い方**（Legal use of the arm） `legal_arm_use` — 押さずに腕で相手の距離を感じ取り、間合いを保つ腕の置き方である。 〔FM: Strength, Balance〕
+    - **腰の使い方**（Using the hips in contact） `hip_use_in_contact` — 腰を低く相手側へ入れて重心で押し返し、ボールを守る土台を作ることである。 〔FM: Strength, Balance〕
+- **身体能力そのもの（境界）**（Physical capacities (boundary) / capacidades físicas） `physical_capacity_boundary` — 操作の方法ではなく身体が持つ量や大きさであり、本資料では技術と区別して境界としてのみ示す。 〔FM: Strength, Pace, Stamina, Natural Fitness〕
+  - **持久力の能力**（Endurance capacity / resistencia） `endurance_capacity` — 長時間運動を続けられる生理的な容量であり、走りの経済性という技術とは分けて扱う能力である。 〔FM: Stamina, Natural Fitness〕
+  - **最高速度の能力**（Maximal speed capacity / velocidad máxima） `maximal_speed_capacity` — 到達できる走速度の上限そのものであり、走法という技術とは分けて扱う能力である。 〔FM: Pace〕
+  - **筋力の能力**（Strength capacity / fuerza） `strength_capacity` — 発揮できる力の大きさそのものであり、接触の使い方という技術とは分けて扱う能力である。 〔FM: Strength〕
+  - **繰り返しスプリント能力**（Repeated sprint ability / capacidad de sprints repetidos） `repeated_sprint_ability` — 短い休息を挟んでスプリントを繰り返しても速度低下を小さく保てる生理的な能力である。 〔FM: Stamina, Natural Fitness, Pace, Work Rate〕
+### 連携技術（Combination play technique / juego combinado） `combination`
+
+2人から数人がパスと動きを同期させて相手を外す実行技術であり、チーム全体の配置構造そのものではない。 〔FM: Teamwork, Off The Ball, Decisions, Vision〕
+
+- **2人の連携**（Two-player combinations / combinaciones de dos jugadores） `two_player_combination` — 保持者と一人の味方のパスと動きだけで相手一人やラインを外す連携である。 〔FM: Teamwork, Decisions, Off The Ball〕
+  - **アンダーラップ**（Underlap / doblada interior） `underlap` — 保持者の内側を回ってハーフスペースへ入り、CBとSBの間で受ける追い越しである。 〔FM: Teamwork, Decisions, Off The Ball, Acceleration〕
+    - **ハーフスペースへのアンダーラップ**（Underlap into the half-space） `underlap_half_space` — 幅を取る味方の内側から斜めに入り、シュートと折り返しの両方ができる場所で受ける動きである。 〔FM: Teamwork, Decisions, Off The Ball〕
+  - **オーバーラップ**（Overlap / doblada） `overlap` — 後方から保持者の外側を回って追い越し、サイドの2対1やクロスの受け手になる動きである。 〔FM: Teamwork, Decisions, Off The Ball, Pace, Work Rate〕
+    - **オーバーラップのタイミング**（Overlap timing） `overlap_timing` — 保持者が守備者を固定した後に走り出し、早すぎて対応されず遅すぎて間に合わない時刻の選び方である。 〔FM: Teamwork, Decisions, Off The Ball, Acceleration〕
+    - **囮のオーバーラップ**（Overlap as a decoy） `overlap_as_decoy` — パスを受けずに守備者を外へ連れ出し、保持者のカットインの通路を空ける追い越しである。 〔FM: Teamwork, Decisions, Off The Ball〕
+  - **スルー（ダミー）**（Dummy / leave / dejar pasar el balón） `dummy_leave` — 受ける素振りで守備者を引きつけ、触らずに後方の味方へボールを流す連携である。 〔FM: Teamwork, Decisions, Off The Ball, Anticipation, Composure〕
+  - **テイクオーバー**（Takeover / relevo） `takeover` — ドリブルする味方の進路を交差してボールをそのまま引き継ぎ、方向を変える連携である。 〔FM: Teamwork, Decisions, Off The Ball, Dribbling, Technique〕
+  - **ワンツー**（One-two / pared） `one_two` — パスを出して走り、ワンタッチのリターンパスを守備者の先で受け直す2人の連携である。 〔FM: Teamwork, Decisions, Off The Ball, Passing, Acceleration〕
+    - **ワンツーの変形**（One-two variations / tipos de pared） `one_two_variations` — 正面・深さ方向・囮として使わない形など、返す方向と意図によるワンツーの使い分けである。 〔FM: Teamwork, Decisions, Off The Ball〕
+    - **出して走るタイミング**（Give-and-go timing） `give_and_go_timing` — パスを出した直後に守備者の視線がボールへ移る瞬間を突いて走り出す同期である。 〔FM: Teamwork, Decisions, Off The Ball, Acceleration〕
+    - **壁役の実行**（Execution by the wall player / jugador eje de la pared） `wall_player_execution` — 壁になる選手が身体の向きと当てる面を作り、ワンタッチで返せるよう受ける準備である。 〔FM: Teamwork, Decisions, Off The Ball, First Touch, Technique〕
+      - **リターンパスの強さ**（Weight of the return pass） `return_pass_weight` — 走る味方が減速せず触れるよう、リターンの強さと回転を調整する技術である。 〔FM: Passing, Technique, Teamwork〕
+        - **進路の先へ返す**（Returning the ball into the runner's path） `return_into_path` — 足元ではなく走路の先のスペースへ返し、守備者の届かない場所で受けさせる置き方である。 〔FM: Passing, Vision, Teamwork〕
+  - **交差する2人の動き**（Crossing runs / cruce） `crossing_runs_pair` — 2人が進路を交差させてマーカーの受け渡しを乱し、どちらかがフリーになる動きである。 〔FM: Teamwork, Decisions, Off The Ball〕
+- **3人以上の連携**（Three-player combinations / combinaciones de tres jugadores） `three_player_combination` — 三人目を関与させて、直接パスでは届かない選手やラインの向こうへボールを運ぶ連携である。 〔FM: Teamwork, Decisions, Off The Ball, Vision〕
+  - **サードマン**（Third man / tercer hombre） `third_man` — 最初のパスに関与しない三人目が、二人目のワンタッチを受けて前向きにプレーする連携である。 〔FM: Teamwork, Decisions, Off The Ball, Vision, Anticipation〕
+    - **サードマンの走り**（Third-man run / desmarque del tercer hombre） `third_man_run` — パス交換が始まる前から空く場所へ走り出し、二人目から受けられる時刻に到着する動きである。 〔FM: Teamwork, Decisions, Off The Ball, Acceleration〕
+    - **サードマンへのパス**（Third-man pass） `third_man_pass` — 二人目が受ける前から三人目を見ておき、ワンタッチでその進路へつなぐパスである。 〔FM: Passing, Vision, Teamwork, First Touch〕
+    - **縦・戻し・スルー**（Up, back and through） `up_back_through` — 前線へ縦に入れて戻させ、三人目がラインの向こうへスルーパスを出す三手の連携である。 〔FM: Teamwork, Decisions, Off The Ball, Passing, Vision〕
+  - **トライアングル**（Triangle combination / triangulación） `triangle_combination` — 3人が三角形の角度を保ってパスを回し、常に前と横の選択肢を残す連携である。 〔FM: Teamwork, Decisions, Off The Ball, Passing〕
+    - **狭い場所での回し合い**（Combination in tight spaces / rondo） `rondo_combination_skills` — 狭い範囲でワンタッチと角度の作り直しを続け、寄せる相手の間を通す実行技術である。 〔FM: Teamwork, Decisions, Off The Ball, Technique, First Touch, Composure〕
+  - **ローテーションの実行**（Executing rotations / rotación） `rotation_execution` — 選手同士が位置を入れ替える際に、空く場所と入る時刻をそろえて均衡を崩さない実行である。 〔FM: Teamwork, Decisions, Off The Ball, Positioning〕
+    - **位置の入れ替え**（Position interchange / permuta） `permuta` — 一人が離れた位置を別の選手が占め、チームの占拠と均衡を保つ入れ替えである。 〔FM: Teamwork, Decisions, Off The Ball, Positioning〕
+    - **味方の背後を補う動き**（Covering a teammate's advance / desdoblamiento） `desdoblamiento` — 攻撃へ出た味方の背後や空けた場所を別の選手が補い、理にかなった占拠を保つ古典的なスペイン語の概念である。 〔FM: Teamwork, Decisions, Off The Ball, Positioning, Work Rate〕
+    - **空けた位置の補填**（Covering the vacated position） `cover_vacated_position` — 前に出た味方の元の場所へ下がって入り、失った直後に守れる配置を保つ動きである。 〔FM: Teamwork, Decisions, Off The Ball, Positioning〕
+- **サポートを介した連携**（Support combinations / apoyos） `support_combination` — 受ける選手を経由点にして、戻し・落とし・フリックで次の選手へつなぐ連携である。 〔FM: Teamwork, Decisions, Off The Ball, First Touch〕
+  - **フリックオンの連携**（Flick-on combination / prolongación） `flick_on_combination` — 長いボールを頭や足でそらし、背後へ走る味方の進路へつなぐ連携である。 〔FM: Teamwork, Decisions, Off The Ball, Heading, Anticipation〕
+  - **ワンタッチの連携**（One-touch combination / juego a un toque） `one_touch_combination` — 全員が受ける前に次を決め、一つのタッチずつで相手の寄せより速くボールを進める連携である。 〔FM: Teamwork, Decisions, Off The Ball, Technique, First Touch, Decisions〕
+  - **戻して前を向かせる連携**（Bounce pass combination / pase de cara） `bounce_pass_combination` — 背を向けた選手へ入れて前向きの味方へ戻させ、守備の向きを変える連携である。 〔FM: Teamwork, Decisions, Off The Ball, Passing, First Touch〕
+  - **落とし**（Set-back / lay-off / dejada） `set_back` — 受けたボールをシュートや前進のできる味方の足前へ短く置くパスである。 〔FM: Teamwork, Decisions, Off The Ball, First Touch, Technique〕
+- **セットプレーの連携の実行**（Set-piece combination execution / combinaciones a balón parado） `set_piece_combination_execution` — 決めた走路・ブロック・キックの時刻を数人でそろえる、静止球からの連携の実行である。 〔FM: Teamwork, Decisions, Off The Ball, Anticipation〕
+  - **ブロック（スクリーン）**（Block / screen at set pieces / bloqueo） `blocking_screen_set_piece` — 反則にならない範囲で守備者の進路に立ち、味方をフリーで跳ばせる役割である。 〔FM: Teamwork, Decisions, Off The Ball, Strength, Positioning〕
+- **守備の連携の実行**（Defensive combination execution / combinaciones defensivas） `defensive_combination_execution` — 受け渡し・カバー・挟み込みを数人で同期させる実行技術であり、守備ブロックの構造そのものではない。 〔FM: Teamwork, Positioning, Marking, Decisions〕
+  - **2人で挟む**（Double-teaming / ayuda defensiva） `double_team_execution` — 一人が進路を限定し、もう一人がボールを奪いに来る役割分担の挟み込みである。 〔FM: Teamwork, Tackling, Aggression, Positioning〕
+  - **マークの受け渡し**（Handing over a marker / cambio de marca） `handing_over_marker` — 移動する相手の担当を声と位置で味方へ渡し、二人が同じ相手へ寄らないようにすることである。 〔FM: Teamwork, Marking, Positioning〕
+  - **味方のカバー**（Covering a teammate / cobertura） `cover_teammate` — 味方が抜かれる可能性に備え、その背後の進路を塞げる位置へ先に寄ることである。 〔FM: Teamwork, Positioning, Anticipation〕
+  - **寄せる役とパスコースを消す役**（Pressing and screening） `press_and_screen` — 一人が保持者へ寄せ、もう一人が最も危険なパスラインの上に立つ分担である。 〔FM: Teamwork, Positioning, Work Rate〕
+  - **担当の入れ替え**（Switching markers / permuta defensiva） `switching_markers` — 抜かれた選手がカバーした味方の元の担当や場所を引き継ぐ入れ替えである。 〔FM: Teamwork, Marking, Positioning〕
+- **連携の同期**（Synchronisation of combinations / sincronización） `combination_synchronisation` — 走り出し・パスの時刻・速度を味方同士でそろえ、連携が成立する一瞬を作る技術である。 〔FM: Teamwork, Decisions, Off The Ball, Anticipation〕
+  - **出して動く**（Pass and move / pase y desmarque） `pass_and_move` — パスを出した選手が止まらず、次の受け手や囮になれる場所へ即座に移動する習慣である。 〔FM: Teamwork, Decisions, Off The Ball, Work Rate〕
+  - **味方に合わせて待つ**（Delaying for a teammate） `delaying_for_teammate` — 保持者が一瞬ボールを運んで待ち、追い越す味方の到着とパスの時刻を合わせることである。 〔FM: Teamwork, Decisions, Off The Ball, Composure, Dribbling〕
+  - **連携の速度**（Speed of combination / velocidad de circulación） `speed_of_combination` — タッチ数と判断の速さでボールの移動速度を上げ、守備のスライドより先に進むことである。 〔FM: Teamwork, Decisions, Off The Ball, Technique, Passing〕
