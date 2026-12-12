@@ -54,4 +54,4 @@
 
 ## ビジュアライズ
 チームシートの更新でも、数値比較は表や簡易グラフ、構造は図解で示す。fmlensがある場合は2D選手の動きの読み取り結果を還元する。
-- 用語は templates/football-language.md の共通言語を使う。
+- 用語は common/templates/football-language.md の共通言語を使う（ローカル正本では files/templates/football-language.md）。位置は5レーン×3サードで書く。
