@@ -90,3 +90,11 @@ press 4／phenomena 3／zone 3／t02 3／oi 2／right-sb 2 ＝ 計17チャンク
 - テスト: `continuous-background/large-json-transfer-test-2026-12-12.py`
   （分割・gzip+base64・minifyの実測と復元assert。原典は変更しない）
 - 復元: `continuous-background/large-json-restore.py`
+
+## 追加収載（2026-12-12、承認束D-8）
+
+| 略称 | ファイル | 原典バイト | SHA-256 | gzip | gzip+base64 |
+|---|---|---:|---|---:|---:|
+| minute-bins-canonical | minute-bins-canonical-2026-12-11.json | 3,800,422 | 1cd548adc98f4944e69e484efbaee24bdce664e775597dd459413923744eb7a0 | 107,317 | 144,975 |
+
+Q-141で62列に再生成された共通基盤の明細JSON。単体でコミット分割目安（3.4MB）を超過するため、D-8の推奨どおり規則10（gzip→base64）で `minute-bins-canonical-2026-12-11.json.gz.b64` として収載する。作成時に復元→SHA-256完全一致を確認済み。原典 .json はローカル正本のまま。

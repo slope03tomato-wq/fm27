@@ -6,6 +6,13 @@
    1分単位区間の行明細（共通基盤）。母数の切り方は
    daytime-t17-t19-f05-2026-12-11.py の make_bins をそのまま import して再現し
    （FORMAT.md第9節7）、その行へ列を足すだけ。旧件数を変える抽出はしない。
+   【Q-141（2026-12-12、承認B-4／FORMAT第9節20項b）】 受領のサード3×レーン3列を
+   両軍分追加した（nojima_receptions_by_third_lane／opp_receptions_by_third_lane）。
+   受領は正本どおり完了パス（種別7・スローイン除外）の受け手で、位置は軌跡終点。
+   サードは fmlens_metrics.third_of（各チームの攻撃方向基準。相手は180度回転）、
+   レーン3は同 side_of（左／中央／右、境界±9.16m）。グリッド合計が両軍の
+   完了パス数・ファイナルサード受領数と一致することを reproduction で照合し、
+   既存の再現20項目と合わせて main で assert する（壊れたら再生成を止める）。
 2. t09-gk-long-s16-2026-12-11.json
    T-09相手GKロング131本へ第9節16項（前進成分・宛先レーン等）を追加。
    母数は nightly-gates-t04-t09-2026-12-10.json detail.gk_opp_long のまま。
@@ -44,6 +51,21 @@
 import collections, importlib.util, json, pathlib, statistics, sys
 
 BASE = pathlib.Path(__file__).resolve().parent
+
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
 sys.path.insert(0, str(BASE))
 import fmlens_metrics as M  # noqa: E402
 
@@ -54,6 +76,15 @@ B = D.B
 
 SUBS = json.loads((BASE / "substitutions-canonical-2026-12-11.json").read_text(encoding="utf-8"))
 BELEZA = M.BELEZA_DATES
+
+
+THIRDS = ("自陣サード", "ミドルサード", "ファイナルサード")
+LANE3 = ("左", "中央", "右")
+
+
+def grid_of(counter):
+    """受領グリッドの Counter（(サード, レーン3) キー）を9セル全て持つ辞書へ。"""
+    return {t: {s: counter.get((t, s), 0) for s in LANE3} for t in THIRDS}
 
 
 def band15(m):
@@ -135,7 +166,9 @@ def build_bins(data, id2name, name2pid):
             nojima_shots_open=0, nojima_shots_setpiece=0, nojima_xg_open=0.0, nojima_xg_setpiece=0.0,
             opp_shots_open=0, opp_shots_setpiece=0, opp_xg_open=0.0, opp_xg_setpiece=0.0,
             opp_final_third_receptions=0, player=collections.defaultdict(collections.Counter),
-            player_xg=collections.Counter()) for m in legacy}
+            player_xg=collections.Counter(),
+            recv_grid_nojima=collections.Counter(),
+            recv_grid_opp=collections.Counter()) for m in legacy}
         for r in d["rows"]:
             m = int(r["minute"])
             if m not in ev:
@@ -159,10 +192,16 @@ def build_bins(data, id2name, name2pid):
                 x[f"{lab}_passes_{k}"] += 1
                 if own:
                     x["player"][r["pid"]]["passes_completed_by"] += 1
+                    # Q-141 受領グリッド（ノジマ攻撃方向基準、軌跡終点）
+                    x["recv_grid_nojima"][(M.third_of(r["eay"], d["halfL"]),
+                                           M.side_of(r["elx"]))] += 1
                 else:
                     x["opp_passes_completed"] += 1
                     if M.third_of(-r["eay"], d["halfL"]) == "ファイナルサード":
                         x["opp_final_third_receptions"] += 1
+                    # Q-141 受領グリッド（相手攻撃方向基準へ180度回転、軌跡終点）
+                    x["recv_grid_opp"][(M.third_of(-r["eay"], d["halfL"]),
+                                        M.side_of(-r["elx"]))] += 1
         wins = {"own": sub_windows(date, "ノジマ"), "opp": sub_windows(date, "相手")}
         for m in sorted(legacy):
             b, x, e = legacy[m], extra[m], ev[m]
@@ -218,13 +257,17 @@ def build_bins(data, id2name, name2pid):
                 nojima_shots=b["shots"], nojima_xg=round(b["xg"], 4),
                 opp_shots=b["opp_shots"], opp_xg=round(b["opp_xg"], 4),
                 **{k: (round(v, 4) if isinstance(v, float) else v)
-                   for k, v in e.items() if k not in ("player", "player_xg")},
+                   for k, v in e.items()
+                   if k not in ("player", "player_xg", "recv_grid_nojima", "recv_grid_opp")},
+                nojima_receptions_by_third_lane=grid_of(e["recv_grid_nojima"]),
+                opp_receptions_by_third_lane=grid_of(e["recv_grid_opp"]),
                 nojima_player_counts=counts,
                 subs_own=sub_info["own"], subs_opp=sub_info["opp"]))
     return rows
 
 
 def bins_reproduction(rows, name2pid):
+    rows = _base(rows)   # Q-132: 再現確認の期待値20項目は既存9試合分に限定して比べる（postmatch §2 共通・区間）
     old = json.loads((BASE / "daytime-t17-t19-f05-2026-12-11.json").read_text(encoding="utf-8"))
     sasai = json.loads((BASE / "sasai-hazekawa-load-analysis.json").read_text(encoding="utf-8"))
     absent = [r for r in rows if not r["hazekawa_on"] and r["sasai_on"]]
@@ -292,6 +335,52 @@ def bins_reproduction(rows, name2pid):
                 sasai_absent_bins=[dict(date=r["date"], minute=r["minute"],
                                         score_state=r["score_state"], band=r["band"])
                                    for r in s_off])
+
+
+def reception_grid_checks(rows):
+    """Q-141: 受領グリッドの整合照合（既存9試合分で判定、全行分は合計表のみ）。
+
+    グリッド合計＝完了パス数、ファイナルサード行の合計＝既存の
+    ファイナルサード受領数、に両軍とも一致すること。新規試合の行は
+    合計表には入るが、照合の判定は既存9試合分に限る（Q-132と同じ形）。
+    """
+    def grid_total(rs, col):
+        return sum(sum(lane.values()) for r in rs for lane in r[col].values())
+
+    def grid_ft(rs, col):
+        return sum(sum(r[col]["ファイナルサード"].values()) for r in rs)
+
+    def grid_totals(rs, col):
+        return {t: {s: sum(r[col][t][s] for r in rs) for s in LANE3} for t in THIRDS}
+
+    base = _base(rows)
+    checks = dict(
+        nojima_grid_total_eq_passes_completed=(
+            grid_total(base, "nojima_receptions_by_third_lane")
+            == sum(r["nojima_passes_completed"] for r in base)),
+        nojima_grid_ft_eq_final_third_receptions=(
+            grid_ft(base, "nojima_receptions_by_third_lane")
+            == sum(r["nojima_final_third_receptions"] for r in base)),
+        opp_grid_total_eq_passes_completed=(
+            grid_total(base, "opp_receptions_by_third_lane")
+            == sum(r["opp_passes_completed"] for r in base)),
+        opp_grid_ft_eq_final_third_receptions=(
+            grid_ft(base, "opp_receptions_by_third_lane")
+            == sum(r["opp_final_third_receptions"] for r in base)))
+    return dict(
+        checks=checks,
+        baseline_values=dict(
+            nojima_grid_total=grid_total(base, "nojima_receptions_by_third_lane"),
+            nojima_passes_completed=sum(r["nojima_passes_completed"] for r in base),
+            nojima_grid_ft=grid_ft(base, "nojima_receptions_by_third_lane"),
+            nojima_final_third_receptions=sum(r["nojima_final_third_receptions"] for r in base),
+            opp_grid_total=grid_total(base, "opp_receptions_by_third_lane"),
+            opp_passes_completed=sum(r["opp_passes_completed"] for r in base),
+            opp_grid_ft=grid_ft(base, "opp_receptions_by_third_lane"),
+            opp_final_third_receptions=sum(r["opp_final_third_receptions"] for r in base)),
+        totals_all_rows=dict(
+            nojima=grid_totals(rows, "nojima_receptions_by_third_lane"),
+            opp=grid_totals(rows, "opp_receptions_by_third_lane")))
 
 
 # ---------------------------------------------------------------- 2. T-09 第9節16
@@ -401,6 +490,12 @@ def main():
 
     bins = build_bins(data, id2name, name2pid)
     brep = bins_reproduction(bins, name2pid)
+    # Q-141: 既存の再現項目が全て再現することと、受領グリッドの整合を assert で確認。
+    # 壊れたらここで止めて、基盤JSONは上書きしない。
+    assert not brep["mismatches"], f"再現確認の不一致: {brep['mismatches']}"
+    gchecks = reception_grid_checks(bins)
+    assert all(gchecks["checks"].values()), f"受領グリッド照合の不一致: {gchecks}"
+    brep["reception_grid_q141"] = gchecks
     dump("minute-bins-canonical-2026-12-11.json", dict(
         title="1分単位区間の行明細（共通基盤、T-17／T-19／T-02）",
         definitions=dict(
@@ -416,7 +511,15 @@ def main():
             minutes_two_systems="区間数と frame_dt_minutes（フレーム積算）は別系統。スクリプト冒頭参照",
             subs="交代機会は substitutions-canonical-2026-12-11.json。差は区間開始時点から",
             coordinates="第9節18。ファイナルサード受領は各チームの攻撃方向基準（相手は180度回転）",
-            definition_version="FORMAT.md第9節 2026-12-11固定（1・4・6・7・12・13・18項）＋ fmlens_metrics.py",
+            receptions_grid="Q-141（2026-12-12、承認B-4／第9節20項b）: nojima_receptions_by_third_lane／"
+                            "opp_receptions_by_third_lane は受領のサード3×レーン3グリッド（区間内の件数）。"
+                            "受領＝完了パス（種別7・スローイン除外）の受け手、正本 make_bins と同一の母数で、"
+                            "位置は軌跡終点。サード＝fmlens_metrics.third_of（自陣／ミドル／ファイナル、"
+                            "各チームの攻撃方向基準、相手は180度回転）、レーン3＝同 side_of（左／中央／右、"
+                            "境界は横位置±9.16m）。9セルの合計はその区間の完了パス数と一致し、"
+                            "ファイナルサード行の合計は *_final_third_receptions と一致する（照合は "
+                            "reproduction.reception_grid_q141）。選手別スキャンの受領8,780行は定義が違うため合算していない",
+            definition_version="FORMAT.md第9節 2026-12-11固定（1・4・6・7・12・13・18項）＋20項（2026-12-12承認B-4）＋ fmlens_metrics.py",
             bin_length_caution="区間は等長ではない。試合時計45〜48分の26区間は両ピリオドが同じ整数分に"
                      "入って約2分ぶん（フレーム約480。通例240）、最終区間は数フレームしかない試合がある。"
                      "旧母数（T-17の189/638等）はこの区間数を分として数えたものなので再現のため変えていないが、"
@@ -474,6 +577,7 @@ def main():
         reproduction=t16rep, rows=t16))
 
     print(json.dumps(dict(bins=brep["values"], bins_mismatches=brep["mismatches"],
+                          reception_grid=gchecks,
                           t09=t09rep, t09_band=t09table, t16=t16rep),
                      ensure_ascii=False, indent=1))
 

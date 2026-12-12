@@ -37,6 +37,21 @@ import collections, json, math, pathlib, statistics as st, sys
 import numpy as np
 
 BASE = pathlib.Path(__file__).resolve().parent
+
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
 sys.path.insert(0, str(BASE))
 from fmlens_metrics import goal_angle_deg  # noqa: E402
 
@@ -310,9 +325,9 @@ for m in B.collect_matches():
 ent = [r for r in entries if r.get("how_speed_x_facing")]
 _old = json.loads((BASE / "t20-opponent-contrast-2026-12-11.json").read_text(encoding="utf-8"))
 _old_by = {r["seq_id"]: r for t in ("ノジマ", "相手") for r in _old["teams"][t]["records"]}
-assert len(entries) == 585 and len(ent) == 261, (len(entries), len(ent))
+assert len(_base(entries)) == 585 and len(_base(ent)) == 261, (len(_base(entries)), len(_base(ent)))  # Q-132
 _mm = collections.Counter()
-for r in entries:
+for r in _base(entries):
     o = _old_by.get(r["seq_id"])
     if o is None:
         _mm["seq_idなし"] += 1; continue
@@ -327,11 +342,11 @@ for r in ent:
     r["entry_ff"] = bool(r["entry_speed_ms"] > FAST and r["entry_facing_goal_deg"] <= FWD)
 _ga = json.loads((BASE / "t20-hypothesis-e-goal-angle-2026-12-11.json").read_text(encoding="utf-8"))
 _ga_by = {r["seq_id"]: r for r in _ga["records"]}
-assert not [r["seq_id"] for r in ent
-            if abs(r["entry_angle_deg"] - _ga_by[r["seq_id"]]["entry_angle_deg"]) > 0.05]
+assert not [r["seq_id"] for r in _base(ent)
+            if abs(r["entry_angle_deg"] - _ga_by[r["seq_id"]]["entry_angle_deg"]) > 0.05]  # Q-132
 entry_supply_recs = [r for r in entries if r["what_choice"] in ("パス", "クロス")]
-assert len(entry_supply_recs) == 426, len(entry_supply_recs)
-_completed = [r for r in entry_supply_recs if r.get("entrant_pid") is not None
+assert len(_base(entry_supply_recs)) == 426, len(_base(entry_supply_recs))  # Q-132
+_completed = [r for r in _base(entry_supply_recs) if r.get("entrant_pid") is not None
               and r.get("how_speed_x_facing")]
 assert len(_completed) == 160 and sum(r["entry_ff"] for r in _completed) == 32
 print("REPRO OK 585局面・進入者261・進入角度261件・進入供給426本・通った160本・走って前向き32本")
@@ -542,7 +557,7 @@ def group_of(r):
 
 FF = [r for r in ent if group_of(r) == "走って前向き"]
 FNF = [r for r in ent if group_of(r) == "走って前向きでない"]
-assert len(FF) == 58 and len(FNF) == 83
+assert len(_base(FF)) == 58 and len(_base(FNF)) == 83  # Q-132
 mate_ledger = []
 for gname, rs in (("走って前向き", FF), ("走って前向きでない", FNF)):
     for r in rs:

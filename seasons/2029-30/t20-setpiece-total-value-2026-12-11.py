@@ -60,6 +60,21 @@ import collections, json, math, pathlib, statistics as st, sys
 import numpy as np
 
 BASE = pathlib.Path(__file__).resolve().parent
+
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
 sys.path.insert(0, str(BASE))
 SEED, REPS = 20261211, 4000
 import fmlens_metrics as FM  # noqa: E402
@@ -190,9 +205,9 @@ for m in B.collect_matches():
 ent = [r for r in rows if r.get("how_speed_x_facing")]
 _prev = json.loads((BASE / "t20-post-entry-dynamics-2026-12-11.json").read_text(encoding="utf-8"))
 _prev_by = {r["seq_id"]: r for r in _prev["records"]}
-assert len(rows) == 585 and len(ent) == 261, (len(rows), len(ent))
+assert len(_base(rows)) == 585 and len(_base(ent)) == 261, (len(_base(rows)), len(_base(ent)))  # Q-132
 _mm = collections.Counter()
-for r in ent:
+for r in _base(ent):
     p = _prev_by[r["seq_id"]]
     for f in ("xg", "shots", "goals", "cut_kind", "team", "entrant_pid"):
         if r.get(f) != p.get(f):
@@ -215,11 +230,11 @@ assert not _mm, dict(_mm)
 def grp(rs, g):
     return [r for r in rs if r["group"] == g]
 
-assert [len(grp(ent, g)) for g in GROUPS] == [58, 83, 56, 64]
-assert round(st.mean(r["xg"] for r in grp(ent, FF)), 4) == 0.1039
-assert round(st.mean(r["xg"] for r in grp(ent, FNF)), 4) == 0.0208
+assert [len(grp(_base(ent), g)) for g in GROUPS] == [58, 83, 56, 64]  # Q-132: 値の門は既存9試合分
+assert round(st.mean(r["xg"] for r in grp(_base(ent), FF)), 4) == 0.1039
+assert round(st.mean(r["xg"] for r in grp(_base(ent), FNF)), 4) == 0.0208
 _noshot_cut = {g: sum(bool(r["cut_kind"]) and r["outcome3"] == "シュートなし"
-                      for r in grp(ent, g)) for g in GROUPS}
+                      for r in grp(_base(ent), g)) for g in GROUPS}
 assert (_noshot_cut[FF], _noshot_cut[FNF]) == (1, 8), _noshot_cut
 assert all(len(u.get("credited_to", [])) <= 1 for u in units)   # 1区間を2局面に付けない
 print("REPRO OK 585局面・進入者261・58/83/56/64・0.1039対0.0208・シュートなし切断1対8")

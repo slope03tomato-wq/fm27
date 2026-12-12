@@ -29,6 +29,21 @@ import sys
 
 BASE = pathlib.Path(__file__).resolve().parent
 
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
+
 
 def load(name):
     return json.loads((BASE / name).read_text(encoding="utf-8"))
@@ -64,6 +79,7 @@ def do_261():
             rows = d["records"]
             if order is None:
                 order = [r["seq_id"] for r in rows]
+        rows = _base(rows)   # Q-132: 261正本は発見標本専用。新規分は sample 列で別に積む側へ回し、ここへ混ぜない
         per_source[key] = {r["seq_id"]: r for r in rows}
         assert len(per_source[key]) == len(rows), f"{key}: seq_id重複"
     ids = set(order)
@@ -274,8 +290,8 @@ def _cell(rows, shots_key):
 
 
 def do_f14():
-    opp = load("t20-cross-conditions-f13-subs-2026-12-11.json")["F-13C"]["rows"]
-    own_all = load("daytime-t12-t16-2026-12-11.json")["T-16（旧U-16）"]["rows"]
+    opp = _base(load("t20-cross-conditions-f13-subs-2026-12-11.json")["F-13C"]["rows"])   # Q-132: 表は既存9試合分のまま
+    own_all = _base(load("daytime-t12-t16-2026-12-11.json")["T-16（旧U-16）"]["rows"])
     own = [r for r in own_all if r["open_exists"]]
     assert len(opp) == 942 and len(own) == 931, (len(opp), len(own))
     before = load("nightly-2d-recheck-2026-12-10.json")["F-14_opp_by_score"]["all"]

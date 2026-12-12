@@ -23,7 +23,7 @@ Football Manager 27でノジマステラ神奈川相模原（WEリーグ）を�
 | [common/templates/](common/templates/) | **テンプレートはここ1か所だけ**（2026-12-12に一本化）。参謀編成表、共通サッカー言語と用語集、ゲームモデルの雛形、試合・チーム・プレゼン・レポートの各シート雛形 |
 | [seasons/2029-30/](seasons/2029-30/) | 2029-30シーズンの分析・シート・データ。今季フォルダの歩き方は [seasons/2029-30/README.md](seasons/2029-30/README.md) |
 | [archive/](archive/) | 削除したファイルの保管と、二重管理だった旧置き場。普段は読まなくてよい |
-| outputs/ | 整理中（中身は重複1件のみ。削除承認後にフォルダごと消える予定。台本の正本は [seasons/2029-30/fm27-2d-analysis-presentation/](seasons/2029-30/fm27-2d-analysis-presentation/)） |
+| （旧 outputs/） | 2026-12-12に重複台本を削除しフォルダごと消去済み。台本の正本は [seasons/2029-30/fm27-2d-analysis-presentation/](seasons/2029-30/fm27-2d-analysis-presentation/) |
 
 ## 決めごと（抜粋）
 

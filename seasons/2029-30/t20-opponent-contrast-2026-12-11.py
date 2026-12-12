@@ -49,6 +49,21 @@ from math import comb
 import numpy as np
 
 BASE = pathlib.Path(__file__).resolve().parent
+
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
 sys.path.insert(0, str(BASE))
 
 # ---------------------------------------------------- speed保持パーサー（原典と同一）
@@ -597,9 +612,10 @@ for m in B.collect_matches():
 _old = json.loads((BASE / "t20-box-entry-method-2026-12-10.json").read_text(encoding="utf-8"))
 _oldc = json.loads((BASE / "t20-cross-conditions-f13-subs-2026-12-11.json").read_text(encoding="utf-8"))
 NR, NC = DATA["ノジマ"]["records"], DATA["ノジマ"]["crosses"]
+NR, NC = _base(NR), _base(NC)   # Q-132: 再現確認は既存9試合分だけ（新規分は DATA 側に残る）
 repro = dict(
     entries_new=len(NR), entries_old=len(_old["records"]),
-    ft_new=len(DATA["ノジマ"]["ft"]),
+    ft_new=len([r for r in DATA["ノジマ"]["ft"] if r["date"] in BASELINE_DATES]),
     xg_new=round(sum(r["xg"] for r in NR), 3),
     xg_old=round(sum(r["xg"] for r in _old["records"]), 3),
     shots_new=sum(r["shots"] for r in NR), goals_new=sum(r["goals"] for r in NR),

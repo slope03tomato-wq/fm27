@@ -77,6 +77,21 @@ import collections, json, math, pathlib, statistics as st, sys
 import numpy as np
 
 BASE = pathlib.Path(__file__).resolve().parent
+
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
 sys.path.insert(0, str(BASE))
 SEED, REPS = 20261211, 4000
 TIMES = [0.0, 0.5, 1.0, 1.5, 2.0, 3.0, 4.0]
@@ -252,9 +267,9 @@ for m in B.collect_matches():
 ent = [r for r in rows if r.get("how_speed_x_facing")]
 _old = json.loads((BASE / "t20-opponent-contrast-2026-12-11.json").read_text(encoding="utf-8"))
 _old_by = {r["seq_id"]: r for t in ("ノジマ", "相手") for r in _old["teams"][t]["records"]}
-assert len(rows) == 585 and len(ent) == 261, (len(rows), len(ent))
+assert len(_base(rows)) == 585 and len(_base(ent)) == 261, (len(_base(rows)), len(_base(ent)))  # Q-132
 _mm = collections.Counter()
-for r in rows:
+for r in _base(rows):
     o = _old_by.get(r["seq_id"])
     if o is None:
         _mm["seq_idなし"] += 1; continue
@@ -276,9 +291,9 @@ for r in ent:
     r["group"] = r["how_speed_x_facing"]
     r["cluster"] = f'{r["date"]}-{r["team"]}'
     r["supply2"] = "運び" if r["what_choice"] == "運び" else "パス・クロス"
-assert [sum(r["group"] == g for r in ent) for g in GROUPS] == [58, 83, 56, 64]
-# 前段の主要数字の再現
-_chk = {g: [r for r in ent if r["group"] == g] for g in GROUPS}
+assert [sum(r["group"] == g for r in _base(ent)) for g in GROUPS] == [58, 83, 56, 64]  # Q-132
+# 前段の主要数字の再現（既存9試合分で照合）
+_chk = {g: [r for r in _base(ent) if r["group"] == g] for g in GROUPS}
 assert round(st.mean(r["xg"] for r in _chk[FF]), 4) == 0.1039
 assert round(st.mean(r["xg"] for r in _chk[FNF]), 4) == 0.0208
 assert sum(r["outcome3"] == SELF for r in _chk[FF]) == 19

@@ -73,6 +73,21 @@ import collections, json, math, pathlib, random, statistics as st
 import numpy as np
 
 BASE = pathlib.Path(__file__).resolve().parent
+
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
 SRC = BASE / "t20-opponent-contrast-2026-12-11.json"
 SEED = 20261211
 REPS = 4000
@@ -104,6 +119,7 @@ GROUPS = [FF, FNF, SF, SNF]
 SHORT = {FF: "走って・前向き", FNF: "走って・前向きでない",
          SF: "走らず・前向き", SNF: "走らず・前向きでない"}
 
+rows = _base(rows)   # Q-132: 本脚本は発見標本の再分析。新規分は混ぜない（件数門は不変で通る）
 ent = [r for r in rows if r.get("how_speed_x_facing")]
 repro = {}
 for team, exp in (("ノジマ", dict(n=342, xg=10.772, shots=66, goals=9, ent=167,

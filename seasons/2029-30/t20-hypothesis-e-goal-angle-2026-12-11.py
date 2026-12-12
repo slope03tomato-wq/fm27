@@ -61,6 +61,21 @@ import collections, json, math, pathlib, statistics as st, sys
 import numpy as np
 
 BASE = pathlib.Path(__file__).resolve().parent
+
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
 sys.path.insert(0, str(BASE))
 SEED, REPS, POST = 20261211, 4000, 3.66
 
@@ -93,6 +108,7 @@ for r in reasons["records"]:          # 理由測定の明細の並びのまま�
               "opp_in_box", "ball_entry_lx", "ball_entry_depth_m", "kick_lane"):
         r[f] = o.get(f)
     ent.append(r)
+ent = _base(ent)   # Q-132: 本脚本は発見標本261の再判定専用。新規分は混ぜない
 assert len(ent) == 261
 
 FF, FNF = "走って（4.5m/s超）・前向き", "走って（4.5m/s超）・前向きでない"

@@ -69,6 +69,21 @@ import collections, json, math, pathlib, statistics as st, sys
 import numpy as np
 
 BASE = pathlib.Path(__file__).resolve().parent
+
+# --- Q-132（2026-12-12、承認A-6(1)）: 凍結assertの部分集合化 ---
+# 既存9試合（発見標本）の日付。門（件数・照合・値のassert）は全行でなく
+# この部分集合に対して旧件数を再現する形へ書き換えた。新規試合の行は
+# 門の対象から外れるだけで、抽出・集計の流れからは落とさない。
+# 定義・母数・境界は不変（postmatch-fixed-observation-2026-12-11.md §7-1）。
+BASELINE_DATES = frozenset((
+    "2029-08-26", "2029-09-01", "2029-09-16", "2029-09-22", "2029-09-26",
+    "2029-10-07", "2029-10-13", "2029-10-20", "2029-10-24"))
+
+
+def _base(rows):
+    """既存9試合分の部分集合（発見標本）だけを返す。"""
+    return [r for r in rows if r.get("date") in BASELINE_DATES]
+
 sys.path.insert(0, str(BASE))
 SEED, REPS, KNN_K = 20261211, 4000, 8
 POST = 3.66
@@ -241,7 +256,7 @@ for r in ent:
 _orig = json.loads((BASE / "t20-post-entry-dynamics-2026-12-11.json").read_text(encoding="utf-8"))
 _by = {r["seq_id"]: r for r in _orig["records"]}
 _mm = collections.Counter()
-for r in ent:
+for r in _base(ent):   # Q-132: 原典明細との照合は既存9試合分だけ
     o = _by.get(r["seq_id"])
     if o is None:
         _mm["seq_idなし"] += 1; continue
@@ -250,20 +265,24 @@ for r in ent:
               "entrant_pid", "entry_speed_ms", "entry_facing_goal_deg", "team", "beleza"):
         if r.get(f) != o.get(f):
             _mm[f] += 1
-assert len(rows) == 585 and len(ent) == 261 and not _mm, (len(rows), len(ent), dict(_mm))
+assert len(_base(rows)) == 585 and len(_base(ent)) == 261 and not _mm, (len(_base(rows)), len(_base(ent)), dict(_mm))  # Q-132: 件数・照合とも既存9試合分（照合ループも上で _base(ent) に限定済み）
 grp = lambda rs, g: [r for r in rs if r["group"] == g]
 target = [r for r in grp(ent, FNF) if r["outcome3"] == NONE
           and r["entrant_first_action"] == "クロス"]
 self_all = [r for r in ent if r["outcome3"] == SELF]
+# Q-132: checks（再現確認の束）は既存9試合分で作る。target/self_all 等の本分析は全行のまま
+_ent_b, _rows_b = _base(ent), _base(rows)
+_target_b = [r for r in grp(_ent_b, FNF) if r["outcome3"] == NONE
+             and r["entrant_first_action"] == "クロス"]
 checks = dict(
-    全局面=len(rows), 進入者あり=len(ent),
-    群別={g: len(grp(ent, g)) for g in (FF, FNF, SF, SNF)},
-    主対照xG=[round(st.mean(r["xg"] for r in grp(ent, FF)), 4),
-              round(st.mean(r["xg"] for r in grp(ent, FNF)), 4)],
-    本人シュート=[sum(r["outcome3"] == SELF for r in grp(ent, g)) for g in (FF, FNF, SF, SNF)],
-    FNFシュートなし=sum(r["outcome3"] == NONE for r in grp(ent, FNF)),
-    FNF最初の行動クロス=sum(r["entrant_first_action"] == "クロス" for r in grp(ent, FNF)),
-    対象34=len(target), 対象の切断=sum(bool(r["cut_kind"]) for r in target),
+    全局面=len(_rows_b), 進入者あり=len(_ent_b),
+    群別={g: len(grp(_ent_b, g)) for g in (FF, FNF, SF, SNF)},
+    主対照xG=[round(st.mean(r["xg"] for r in grp(_ent_b, FF)), 4),
+              round(st.mean(r["xg"] for r in grp(_ent_b, FNF)), 4)],
+    本人シュート=[sum(r["outcome3"] == SELF for r in grp(_ent_b, g)) for g in (FF, FNF, SF, SNF)],
+    FNFシュートなし=sum(r["outcome3"] == NONE for r in grp(_ent_b, FNF)),
+    FNF最初の行動クロス=sum(r["entrant_first_action"] == "クロス" for r in grp(_ent_b, FNF)),
+    対象34=len(_target_b), 対象の切断=sum(bool(r["cut_kind"]) for r in _target_b),
     原典明細との不一致=dict(_mm))
 assert checks["群別"] == {FF: 58, FNF: 83, SF: 56, SNF: 64}
 assert checks["主対照xG"] == [0.1039, 0.0208] and checks["本人シュート"] == [19, 4, 16, 14]
@@ -314,7 +333,7 @@ def snap_block(snaps):
 
 # 位置だけの目安: 最初のシュート88本への k近傍平均xG
 shots88 = [r for r in ent if r["shot_pos"]]
-assert len(shots88) == 88, len(shots88)
+assert len([r for r in _base(ent) if r["shot_pos"]]) == 88, len([r for r in _base(ent) if r["shot_pos"]])  # Q-132
 _X = np.array([[r["shot_pos"]["abs_lx"], r["shot_pos"]["depth_m"]] for r in shots88], float)
 _SD = _X.std(axis=0)
 _Y = np.array([r["shot_pos"]["xg"] for r in shots88], float)
