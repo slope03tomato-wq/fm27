@@ -232,7 +232,7 @@ else:
          [ft["lateral_ge10_pct"],ft["lateral_ge15_pct"],100*ft["wide_to_central"]/ft["passes"],
           100*ft["wide_to_half_or_central"]/ft["passes"]],
          [f"{ft['lateral_ge10_pct']:.1f}%\n{ft['lateral_ge10']}本",f"{ft['lateral_ge15_pct']:.1f}%\n{ft['lateral_ge15']}本",
-          f"1.3%\n{ft['wide_to_central']}本",f"20.1%\n{ft['wide_to_half_or_central']}本"],
+          f"1.3%（全FT発）\n2.6%（ワイド発）\n{ft['wide_to_central']}本",f"20.1%\n{ft['wide_to_half_or_central']}本"],
          [STEEL,STEEL,NAVY,GOLD],ymax=38)
     ax.set_title("ファイナルサード発パス1,267本",fontsize=11,fontweight="bold",color=NAVY); ax.set_ylabel("%")
     ax2=f.add_axes([.58,.2,.38,.58]); fp=rc["FT発パス開始レーン別"]
@@ -242,5 +242,5 @@ else:
        ("到達: HS",[100*fp[k]["end_lane"].get("ハーフスペース",0)/fp[k]["n"] for k in ["ワイド","ハーフスペース","中央"]],
         [fp[k]["n"] for k in ["ワイド","ハーフスペース","中央"]],GOLD)],ymax=45)
     ax2.set_title("開始レーン別の到達レーン %",fontsize=11,fontweight="bold",color=NAVY)
-    foot(f,"読み方: 横移動10m以上のパス自体は32.3%あるが、ワイドから一本で中央へ届くのは1.3%。ワイド発は39.4%がハーフスペース到達。\n留保: パス本数の母数であり局面の母数ではない。クロスは含まない（パス種別のみ、スローイン除外）。")
+    foot(f,"読み方: 横移動10m以上のパス自体は32.3%あるが、ワイドから一本で中央へ届くのは16本で、全ファイナルサード発パス1,267本に対して1.3%、ワイド発606本に対しては2.6%。ワイド発は39.4%がハーフスペース到達。\n留保: パス本数の母数であり局面の母数ではない。クロスは含まない（パス種別のみ、スローイン除外）。")
     save(f,"fig5-lateral-passes.png")

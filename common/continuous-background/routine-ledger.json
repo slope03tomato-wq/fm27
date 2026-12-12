@@ -75,11 +75,51 @@
       "line_end": 42,
       "start_pct": 30,
       "start_observed_at": "2026-12-12T09:00:00.097397+09:00",
+      "end_pct": 35,
+      "consumed_points": 5,
+      "items_done": 17,
+      "last_pct": 33,
+      "last_observed_at": "2026-12-12T14:05:08.074372+09:00",
+      "closed_at": "2026-12-12T21:56:43.554630+09:00"
+    },
+    {
+      "key": "2026-12-12/standby_evening",
+      "kind": "standby_evening",
+      "label": "スタンバイ(夕)",
+      "date": "2026-12-12",
+      "scheduled_start": "2026-12-12T17:00:00+09:00",
+      "scheduled_end": "2026-12-12T22:00:00+09:00",
+      "scheduled_hours": 5.0,
+      "allocation_points": 3,
+      "line_start": 42,
+      "line_end": 45,
+      "start_pct": 35,
+      "start_observed_at": "2026-12-12T21:56:43.554630+09:00",
+      "end_pct": 35,
+      "consumed_points": 0,
+      "items_done": 0,
+      "last_pct": 35,
+      "last_observed_at": "2026-12-12T21:57:49.126761+09:00",
+      "closed_at": "2026-12-12T22:00:50.657833+09:00"
+    },
+    {
+      "key": "2026-12-12/night",
+      "kind": "night",
+      "label": "夜ルーティン",
+      "date": "2026-12-12",
+      "scheduled_start": "2026-12-12T22:00:00+09:00",
+      "scheduled_end": "2026-12-13T06:00:00+09:00",
+      "scheduled_hours": 8.0,
+      "allocation_points": 5,
+      "line_start": 45,
+      "line_end": 50,
+      "start_pct": 35,
+      "start_observed_at": "2026-12-12T22:00:50.657833+09:00",
       "end_pct": null,
       "consumed_points": null,
       "items_done": null,
-      "last_pct": 33,
-      "last_observed_at": "2026-12-12T14:05:08.074372+09:00"
+      "last_pct": 36,
+      "last_observed_at": "2026-12-12T22:37:46.975613+09:00"
     }
   ]
 }

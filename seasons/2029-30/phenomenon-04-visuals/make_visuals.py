@@ -37,7 +37,7 @@ ax.set_xlim(0,12); ax.set_ylim(0,6); ax.axis("off")
 ax.add_patch(FancyBboxPatch((.3,2.1),3.5,1.9,boxstyle="round,pad=.08",facecolor=NAVY,edgecolor="none"))
 ax.text(2.05,3.65,"現象",ha="center",color=GOLD,fontsize=12,fontweight="bold")
 ax.text(2.05,2.85,"最前線は中央線から自陣側へ\n中央値22.7m、受け手候補19.3%\n（254局面）",ha="center",color="white",fontsize=10.5,linespacing=1.6)
-hyps=[("A 出口の受け手不在","現象としては主因／前進効果は未証明"),("B クリアの質・方向","着地点と弾道が主因、方向は不支持"),
+hyps=[("A 出口の受け手不在","現象の主因候補／前進効果は未証明"),("B クリアの質・方向","着地点と弾道が主因候補、方向は不支持"),
 ("C 押し込まれる逆因果","支持・切り分け不能"),("D 中央を閉じる設計の代償として機能","主目的は実現、代償は未分離"),
 ("E スコア・時間帯","副因・未確定"),("F 代償（再攻撃・消耗）","再攻撃は部分支持、消耗は未測定")]
 for i,(t,v) in enumerate(hyps):

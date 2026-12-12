@@ -62,13 +62,13 @@ def hypmap(fname,title,phen,hyps,foottext):
     ax=f.add_axes([0,0.08,1,0.78]); ax.set_xlim(0,100); ax.set_ylim(0,100); ax.axis("off")
     ax.add_patch(FancyBboxPatch((3,38),26,24,boxstyle="round,pad=1",facecolor=NAVY,edgecolor="none"))
     ax.text(16,50,phen,ha="center",va="center",color="white",fontsize=11,fontweight="bold",linespacing=1.6)
-    cols={"主因":NAVY,"副因":GOLD,"不支持":STEEL,"未分離":STEEL,"代償支持":GOLD}
+    cols={"主因":NAVY,"主因候補":NAVY,"副因":GOLD,"不支持":STEEL,"未分離":STEEL,"代償支持":GOLD}
     for i,(code,text,verdict) in enumerate(hyps):
         y=88-i*15.5
         ax.add_patch(FancyBboxPatch((38,y-6),42,12,boxstyle="round,pad=.6",facecolor="white",edgecolor=GRID))
         ax.text(40,y,f"{code} {text}",fontsize=10,va="center")
-        ax.add_patch(FancyBboxPatch((83,y-6),14,12,boxstyle="round,pad=.6",facecolor=cols[verdict],edgecolor="none"))
-        ax.text(90,y,verdict,ha="center",va="center",color="white",fontsize=10,fontweight="bold")
+        ax.add_patch(FancyBboxPatch((83,y-6),14,12,boxstyle="round,pad=.6",facecolor=cols[verdict.split("\n")[0]],edgecolor="none"))
+        ax.text(90,y,verdict,ha="center",va="center",color="white",fontsize=8.5 if "\n" in verdict else 10,fontweight="bold",linespacing=1.35)
         ax.plot([29,38],[50,y],color=STEEL,lw=1.2)
     foot(f,foottext); save(f,fname)
 
@@ -76,7 +76,7 @@ if MODE=="05":
     reg=D["regain"]["全9試合"]; regb=D["regain"]["ベレーザ除外7試合"]; rc=R["phenomenon05"]
     hypmap("fig0-hypothesis-map.png","図0 現象→仮説マップ（項目5）",
       "現象\n奪取後1本目が後ろの局面は\n同一局面シュート率が高い",
-      [("A","確保してから出直す二段階が効く","主因"),("B","後ろに出せる奪取自体が良い局面（選択）","未分離"),
+      [("A","確保してから出直す二段階が効く","主因候補\n（仮説Bと未分離）"),("B","後ろに出せる奪取自体が良い局面（選択）","未分離"),
        ("C","奪取ゾーン（深さ・レーン）の交絡","副因"),("D","相手前方人数・戻りの交絡","副因"),
        ("E","スコア・相手による変換差","副因"),("F","代償＝奪取直後のシュート機会の喪失","代償支持")],
       "母数: 奪取854局面のうち1本目のパス/クロスがある713局面（9試合）。Aの「幅を開く」部分は不支持で、実態は確保→前へ出直す形。")

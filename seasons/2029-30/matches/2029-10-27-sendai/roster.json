@@ -1,0 +1,10 @@
+{"players": {
+ "Endo": {"pid": 2000231911},
+ "Salvador": {"pid": 2000173699},
+ "Tsujisawa": {"pid": 2000358029},
+ "Hiyoshi": {"pid": 2002088593},
+ "Sasai": {"pid": 2000499814},
+ "Imai": {"pid": 2000515643},
+ "Briede": {"pid": 2000204799}},
+ "_names_by_pid": {"2000231911": "Endo", "2000173699": "Salvador", "2000358029": "Tsujisawa", "2002088593": "Hiyoshi", "2000499814": "Sasai", "2000515643": "Imai", "2000204799": "Briede"},
+ "_note": "2026-12-12: fmlens_metadata.py で .fmlens 本体の名前辞書から同定（推測ではない）。ノジマ実スタメン: Iwasaki; Shimabukuro, Sokolowska, Tsutsui, Kitahara; Barreiros; Hazekawa, Sasai; Viklund, Otake, Tomoe。交代（フレーム在場）: 35:31 Kitahara→Nagao、49:00 Sokolowska→Ohashi と Sasai→Kamogawa、59:41 Barreiros→Nakao、70:59 Tomoe→Hamada。控え未出場: Ikeda, Kiryu。仙台実スタメン: Yokobori; Osajima, Henschen, Veefkind; Kashimura, Imai, Briede, Sato; Salvador, Endo, Tsujisawa。Amanoは登録メンバー18名に不在＝欠場確定。"}

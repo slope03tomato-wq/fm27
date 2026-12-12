@@ -1,0 +1,224 @@
+{
+ "matches": [
+  {
+   "date": "2029-10-24",
+   "opponent": "三菱重工浦和レッズレディース",
+   "segs": 146,
+   "segs_sp": 3
+  },
+  {
+   "date": "2029-08-26",
+   "opponent": "AC長野パルセイロ・レディース",
+   "segs": 121,
+   "segs_sp": 2
+  },
+  {
+   "date": "2029-09-01",
+   "opponent": "アルビレックス新潟レディース",
+   "segs": 117,
+   "segs_sp": 8
+  },
+  {
+   "date": "2029-09-16",
+   "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+   "segs": 127,
+   "segs_sp": 7
+  },
+  {
+   "date": "2029-09-22",
+   "opponent": "RB大宮アルディージャWOMEN",
+   "segs": 125,
+   "segs_sp": 3
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "segs": 133,
+   "segs_sp": 8
+  },
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "segs": 135,
+   "segs_sp": 10
+  },
+  {
+   "date": "2029-10-13",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "segs": 113,
+   "segs_sp": 6
+  },
+  {
+   "date": "2029-10-20",
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "segs": 105,
+   "segs_sp": 9
+  }
+ ],
+ "overlap": {
+  "right_shimabukuro_over_tomoe": {
+   "opp_segments": 377,
+   "events": 7,
+   "segments_with_event": 7,
+   "pct_segments_with": 1.9,
+   "events_per_segment": 0.019,
+   "ahead_frame_share": 7.3,
+   "events_while_tomoe_holding": 0
+  },
+  "left_kitahara_over_viklund": {
+   "opp_segments": 184,
+   "events": 13,
+   "segments_with_event": 13,
+   "pct_segments_with": 7.1,
+   "events_per_segment": 0.071,
+   "ahead_frame_share": 13.1
+  }
+ },
+ "phases": {
+  "all_with_tomoe_touch": {
+   "n": 315,
+   "ft": 81.9,
+   "area": 46.3,
+   "shot_seg": 11.1,
+   "shots": 35,
+   "xg": 5.929,
+   "xg_per": 0.0188,
+   "goals": 5
+  },
+  "all_without_tomoe_touch": {
+   "n": 807,
+   "ft": 57.7,
+   "area": 29.2,
+   "shot_seg": 4.2,
+   "shots": 34,
+   "xg": 4.896,
+   "xg_per": 0.0061,
+   "goals": 3
+  },
+  "ft_with_tomoe_touch": {
+   "n": 258,
+   "area": 56.6,
+   "shot_seg": 13.6,
+   "shots": 35,
+   "xg": 5.929,
+   "xg_per": 0.023,
+   "goals": 5
+  },
+  "ft_without_tomoe_touch": {
+   "n": 466,
+   "area": 50.6,
+   "shot_seg": 7.3,
+   "shots": 34,
+   "xg": 4.896,
+   "xg_per": 0.0105,
+   "goals": 3
+  }
+ },
+ "goals_detail": [
+  {
+   "date": "2029-08-26",
+   "opponent": "AC長野パルセイロ・レディース",
+   "tomoe_touch": true,
+   "tomoe_events": 1,
+   "shooters": [
+    "Mayu Otake"
+   ],
+   "last_pass": null
+  },
+  {
+   "date": "2029-08-26",
+   "opponent": "AC長野パルセイロ・レディース",
+   "tomoe_touch": false,
+   "tomoe_events": 0,
+   "shooters": [
+    "Yua Sasai"
+   ],
+   "last_pass": "Mayu Otake"
+  },
+  {
+   "date": "2029-09-01",
+   "opponent": "アルビレックス新潟レディース",
+   "tomoe_touch": false,
+   "tomoe_events": 0,
+   "shooters": [
+    "Yua Sasai"
+   ],
+   "last_pass": "Mayu Otake"
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "tomoe_touch": true,
+   "tomoe_events": 1,
+   "shooters": [
+    "Emma Viklund"
+   ],
+   "last_pass": "Yuna Hazekawa"
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "tomoe_touch": false,
+   "tomoe_events": 0,
+   "shooters": [
+    "Mayu Otake"
+   ],
+   "last_pass": "Namie Shimabukuro"
+  },
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "tomoe_touch": true,
+   "tomoe_events": 2,
+   "shooters": [
+    "Mayu Otake"
+   ],
+   "last_pass": "Moe Tomoe"
+  },
+  {
+   "date": "2029-10-13",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "tomoe_touch": true,
+   "tomoe_events": 3,
+   "shooters": [
+    "Moe Tomoe"
+   ],
+   "last_pass": "Moe Tomoe"
+  },
+  {
+   "date": "2029-10-20",
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "tomoe_touch": true,
+   "tomoe_events": 2,
+   "shooters": [
+    "Mayu Otake"
+   ],
+   "last_pass": "Moe Tomoe"
+  }
+ ],
+ "tomoe_completed_pass_to_phase_end": {
+  "total": 267,
+  "shot": 9.4,
+  "goals": 4,
+  "by_direction": {
+   "前": {
+    "n": 93,
+    "shot": 10.8,
+    "goals": 4,
+    "xg": 2.199
+   },
+   "横": {
+    "n": 40,
+    "shot": 12.5,
+    "goals": 0,
+    "xg": 1.021
+   },
+   "後ろ": {
+    "n": 134,
+    "shot": 7.5,
+    "goals": 0,
+    "xg": 1.183
+   }
+  }
+ }
+}
