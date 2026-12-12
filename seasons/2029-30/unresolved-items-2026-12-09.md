@@ -3,7 +3,6 @@
 | [F-05（旧U-05）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-05.pdf) | 奪った直後の1本目を後ろへ出す方がシュートに繋がる理由がまだ分からない | 無理な前パスが一番薄いことまでは確か。条件を束で比べる | A |
 | [T-12（旧U-12）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-12.pdf) | GKから始まる局面は相手より30m以上の配球に寄っており、前を向いて受けられる味方が前にいないことがその入り方を決めているのかはまだ分からない | 30m以上は57.0%対相手36.9%、距離を揃えた回収率はほぼ同じ。一般の形と分けて頻度・入り方を3試合追加後に再集計 | A |
 | [T-20](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/T-20.pdf) | エリアへどう入れたかでシュートの価値が決まるのか、入口のレーンより大事なのかがまだ分からない | 価値は内側から手前を越えて走って前向きへ通ったかに寄る。見返りは未解決 | A |
-| [T-01（旧U-01）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-01.pdf) | 左から来る被クロスは右より危なそうだが、まだ数が足りなくて判断できない | 保留。シーズン終わりに検証 | A |
 | [T-09（旧U-09）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-09.pdf) | 相手GKの長い配球は競り合いでは拾えているが、ワイドのフリーな受け手へ半分通されている | 完了25/48本でも下流の損は軽かった。再現待ち | B |
 | [T-11（旧U-11）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-11.pdf) | コーナーのこぼれは取れているが、ミドルボール7本の無駄と、回収した後にシュートへ変える変換がまだ分からない | 第二波はある。回収後の変換を基準線と比べる | B |
 | [T-16（旧U-16）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-16.pdf) | 終盤の山はセットプレーと同点の試合に寄っており、自軍交代直後には出ていない | 60〜75分の谷も含め、シーズン終わりに再集計 | B |
