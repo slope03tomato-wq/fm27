@@ -2,10 +2,8 @@
 |---|---|---|---|
 | [F-05（旧U-05）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-05.pdf) | 奪った直後の1本目を後ろへ出す方がシュートに繋がる理由がまだ分からない | 無理な前パスが一番薄いことまでは確か。条件を束で比べる | A |
 | [T-12（旧U-12）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-12.pdf) | GKから始まる局面は相手より30m以上の配球に寄っており、前を向いて受けられる味方が前にいないことがその入り方を決めているのかはまだ分からない | 30m以上は57.0%対相手36.9%、距離を揃えた回収率はほぼ同じ。一般の形と分けて頻度・入り方を3試合追加後に再集計 | A |
-| [T-20](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/T-20.pdf) | エリアへどう入れたかでシュートの価値が決まるのか、入口のレーンより大事なのかがまだ分からない | 価値は内側から手前を越えて走って前向きへ通ったかに寄る。見返りは未解決 | A |
 | [T-09（旧U-09）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-09.pdf) | 相手GKの長い配球は競り合いでは拾えているが、ワイドのフリーな受け手へ半分通されている | 完了25/48本でも下流の損は軽かった。再現待ち | B |
 | [T-11（旧U-11）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-11.pdf) | コーナーのこぼれは取れているが、ミドルボール7本の無駄と、回収した後にシュートへ変える変換がまだ分からない | 第二波はある。回収後の変換を基準線と比べる | B |
-| [T-16（旧U-16）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-16.pdf) | 終盤の山はセットプレーと同点の試合に寄っており、自軍交代直後には出ていない | 60〜75分の谷も含め、シーズン終わりに再集計 | B |
 | [T-21](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/T-21.pdf) | 中央で失ったときの代償はどれだけで、中央以外で打たれにくいのは形のせいか、シュート15回の偏りかはまだ分からない | 中央3.5%対中央以外0.9%。判定は新規分のみ | B |
 | [T-17（旧U-17）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-17.pdf) | Hazekawaが抜けるとボールの回りの量は本当に細るが、決定機まで減るかはまだ分からない | 量は本物・xGは保留。不在300分超で再判定 | A |
 | [T-18（旧U-18）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-18.pdf) | Otakeのシュートは中央かつエリア内に13/15本と集中して地点が良く、6得点が決定力か地点と上振れかは15本では分けられない | 空いた場面自体が稀。シュート30本で再判定 | A |
