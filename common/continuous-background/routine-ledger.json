@@ -55,11 +55,31 @@
       "line_end": 37,
       "start_pct": 26,
       "start_observed_at": "2026-12-12T06:00:05.107872+09:00",
+      "end_pct": 30,
+      "consumed_points": 4,
+      "items_done": 1,
+      "last_pct": 30,
+      "last_observed_at": "2026-12-12T08:01:05.198713+09:00",
+      "closed_at": "2026-12-12T09:00:00.097397+09:00"
+    },
+    {
+      "key": "2026-12-12/day",
+      "kind": "day",
+      "label": "昼ルーティン",
+      "date": "2026-12-12",
+      "scheduled_start": "2026-12-12T09:00:00+09:00",
+      "scheduled_end": "2026-12-12T17:00:00+09:00",
+      "scheduled_hours": 8.0,
+      "allocation_points": 5,
+      "line_start": 37,
+      "line_end": 42,
+      "start_pct": 30,
+      "start_observed_at": "2026-12-12T09:00:00.097397+09:00",
       "end_pct": null,
       "consumed_points": null,
       "items_done": null,
-      "last_pct": 26,
-      "last_observed_at": "2026-12-12T06:00:05.107872+09:00"
+      "last_pct": 31,
+      "last_observed_at": "2026-12-12T09:04:33.827007+09:00"
     }
   ]
 }

@@ -20,14 +20,17 @@
 2. continuous-background/**     → common/continuous-background/** （前例なし、承認束24の推奨配置）
 3. analysis-data-index.md/.json → seasons/2029-30/             （同上）
 4. assets/**, football-technique-map/** → common/ 配下の同名   （既存ミラーどおり）
-5. templates/ は分割配置（既存ミラーどおり）:
-   - common/templates/: football-language* 5件、game-model-template.md、
-     postmatch-presentation-template.md
-     （seasons側の football-language.md は291Bの移転案内スタブで正本ではない。
-       seasons側の残り2件は内容完全一致の重複として削除計画に入る）
-   - seasons/2029-30/templates/: agent-roster、game-model、game-model-analysis、
-     game-model-verification、match-sheet-template、presentation-template、
-     report-template、team-sheet-template
+5. templates/ は common/templates/ へ一本化（2026-12-12ユーザー指示で変更）:
+   - テンプレート類は全て common/templates/ に置く（football-language*、
+     agent-roster、各 *-template.md）。
+   - seasons/2029-30/templates/ 側の同一内容の重複5件（agent-roster、
+     match-sheet-template、presentation-template、report-template、
+     team-sheet-template）は削除計画に入る（削除は承認後）。
+     seasons側 football-language.md は移転案内スタブで正本ではない
+     （スタブの扱い自体も削除承認と一緒に決める）。
+   - 例外: game-model.md、game-model-analysis.md、game-model-verification.md は
+     テンプレートではなく今季のゲームモデル文書で、参照が多数あるため
+     当面 seasons/2029-30/templates/ に残す（置き場所の移動は承認束で扱う）。
    - どちらにも無い新しい templates/ ファイルは推測せず「未分類」へ
 6. 直下の共通文書 → common/: FORMAT.md、ROUTINE.md、overnight-routine.md、
    football-analysis-perspectives.md、small-tasks-procedures.md、
@@ -45,6 +48,11 @@
 9. 上のどれにも当たらないもの（未知の新ディレクトリ、data/2029-30/ 以外の data/、
    未知の拡張子、新しい templates/ ファイル）は**推測配置せず「未分類」一覧**に出す。
    配置案として承認束で承認を取ってから、本ファイルの規則へ足す。
+10. 5MB級を超える明細JSONは、原典 .json をそのまま入れず、gzip圧縮→base64
+    テキスト化した `.json.gz.b64` を正方式で収載する（2026-12-12承認D-1）。
+    配置は原典 .json と同じ規則（直下なら seasons/2029-30/）。復元は
+    continuous-background/large-json-restore.py（復号→展開→SHA-256照合）で、
+    原典SHA-256の台帳は large-json-transfer-2026-12-12.md。
 
 == 除外規則 ==
 - バイナリ（ローカル正本、ROUTINE.md「PDF・画像・mp4・.fmlens等のバイナリはローカルが正」）:
@@ -104,15 +112,15 @@ COMMON_TOP = {
     "football-analysis-perspectives.md", "small-tasks-procedures.md",
     "token-usage-management.md", "work-time-estimates.md",
 }
-COMMON_TEMPLATES = {
+COMMON_TEMPLATES = {  # 2026-12-12一本化: テンプレート類は全て common/templates/
     "football-language.md", "football-language.json", "football-language-terms.md",
     "football-language-build.py", "football-language-existing-terms-2026-12-11.json",
     "game-model-template.md", "postmatch-presentation-template.md",
+    "agent-roster.md", "match-sheet-template.md", "presentation-template.md",
+    "report-template.md", "team-sheet-template.md",
 }
-SEASON_TEMPLATES = {
-    "agent-roster.md", "game-model.md", "game-model-analysis.md",
-    "game-model-verification.md", "match-sheet-template.md",
-    "presentation-template.md", "report-template.md", "team-sheet-template.md",
+SEASON_TEMPLATES = {  # 例外: テンプレートでなく今季のゲームモデル文書（当面残置）
+    "game-model.md", "game-model-analysis.md", "game-model-verification.md",
 }
 # ミラー seasons/2029-30/ に同名が実在するディレクトリ（2026-12-11実測）。
 # 新しいディレクトリはここへ勝手に足さず、未分類→承認→追記、の順。
@@ -145,6 +153,12 @@ MEDIA_GENERATION_MIRROR_DELETIONS = [  # B-11（C-06）削除対象。seasons側
     f"{SEASON}/team-icons/media-generation-team-icons-1796723559.json",
 ]
 DELETIONS = [  # (削除するミラーパス, 正本のミラーパス)
+    # 2026-12-12 テンプレート一本化: seasons側の重複5件（削除は承認後）
+    (f"{SEASON}/templates/agent-roster.md", "common/templates/agent-roster.md"),
+    (f"{SEASON}/templates/match-sheet-template.md", "common/templates/match-sheet-template.md"),
+    (f"{SEASON}/templates/presentation-template.md", "common/templates/presentation-template.md"),
+    (f"{SEASON}/templates/report-template.md", "common/templates/report-template.md"),
+    (f"{SEASON}/templates/team-sheet-template.md", "common/templates/team-sheet-template.md"),
     (f"{SEASON}/templates/game-model-template.md", "common/templates/game-model-template.md"),
     (f"{SEASON}/templates/postmatch-presentation-template.md",
      "common/templates/postmatch-presentation-template.md"),
@@ -166,9 +180,11 @@ def classify(rel: pathlib.PurePosixPath):
         return "excluded", "archive側と同一内容（承認束23）"
     if name.startswith("media-generation-") and rel.suffix == ".json":
         return "excluded", "生成メタデータJSON（恒久除外）"
+    if str(rel).endswith(".json.gz.b64"):
+        pass  # 規則10: 明細JSONの圧縮テキスト化はテキストとして通常配置へ通す
     if rel.suffix in BINARY_EXT:
         return "excluded", "バイナリ（ローカル正本）"
-    if rel.suffix not in TEXT_EXT:
+    if rel.suffix not in TEXT_EXT and not str(rel).endswith(".json.gz.b64"):
         return "unclassified", f"未知の拡張子 {rel.suffix or '(なし)'}"
 
     if len(parts) == 1:
