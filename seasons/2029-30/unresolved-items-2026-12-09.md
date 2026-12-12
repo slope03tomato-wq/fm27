@@ -13,4 +13,3 @@
 | [T-22](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/T-22.pdf) | 右SBがミドルサードで受けるとよく前へ届くが、選手の力か受ける形の値打ちかはまだ分からない | 発見標本181回中143回（79.0%）が10秒内到達、位置を揃えると+6.5〜+8.4ポイント。判定は新規分のみ、受領150回超で1回だけ読む | B |
 | [F-13（旧U-13）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-13.pdf) | 75分以降は相手に打たれる回数が増えるが1本は軽く、守り切れているのか数が少ないだけか分からない | 山の芯は75〜84分。交代・疲労・時間は分けられない | B |
 | [F-14（旧U-14）](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/U-14.pdf) | 負けている時間帯は相手の攻撃が一番強くなるが、前に出る代償なのか相手が強いだけなのか分からない | ビハインド局面は全部ベレーザ戦。他の相手の母数待ち | C |
-| [F-22](https://github.com/slope03tomato-wq/fm27/blob/main/seasons/2029-30/unresolved-reports-2026-12-10/pdf/F-22.pdf) | スローインを前へ投げ入れると10秒以内に半分近く失うが、後ろへ回す代償と比べてどちらが得かはまだ分からない | 前47.4%対後ろ16.0%喪失。被シュート接続は母数待ち | C |
