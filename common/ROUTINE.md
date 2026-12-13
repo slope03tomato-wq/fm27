@@ -243,7 +243,7 @@ continuous-background/log.md、区間記録は routine-ledger.json）。状態�
 
 ## エージェント別やり方シート（2026-12-13ユーザー指示）
 
-各エージェントは自分のやり方シートに従って作業する。正本は `templates/` の5本: ノエルシート `templates/noel-sheet.md`（サッカー分析のやり方の正本）、`templates/claude-sheet.md`（統括）、`templates/miel-sheet.md`（ミエル）、`templates/rutil-sheet.md`（ルチル）、`templates/lili-sheet.md`（リリ）。編成表 `templates/agent-roster.md` の「エージェント別やり方シート」節が索引。分析の観点・仮説の型・考察の順番・ユーザーの解決の型・図の型はノエルシートに集約し、本書や編成表へは写しを作らない。
+各エージェントは自分のやり方シートに従って作業する。正本は `templates/` の5本: ノエルシート `templates/noel-sheet.md`（サッカー分析のやり方の正本）、`templates/claude-sheet.md`（統括）、`templates/miel-sheet.md`（ミエル）、`templates/rutil-sheet.md`（ルチル）、`templates/lili-sheet.md`（リリ）。編成表 `templates/agent-roster.md` の「エージェント別やり方シート」節が索引。分析の観点・仮説の型・考察の順番・ユーザーの解決の型・図の型はノエルシートに集約し、本書や編成表へは写しを作らない。ノエルシートは2026-12-13改訂1でバックグラウンド運用（最終出力＝推論の提示＋戦術提案、基盤整備型／監視型／推論型の3分類、トリガー表、実行予算、索引のstatus・version管理等）を統合済みで、その自走範囲は本書のルーティンの枠（時間帯・優先順位・承認束・キューの正本は `continuous-background/queue.json`）の内側に限る。ノエルのセッション跨ぎの裏作業メモは `work-queue.md`（queue.jsonの写しは作らない）。ノエルの分析は改訂2で、ノエルシート・サッカー言語シート系・ゲームモデルの3系統同時読み込みが必須と明記された。
 
 ## ボロノイ分析の活用（2026-12-13ユーザー指示）
 

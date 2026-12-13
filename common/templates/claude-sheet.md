@@ -42,4 +42,4 @@
 - データの集約先はGitHub。OneDriveは取得のみ（取り込み定型ルーティンは `small-tasks-procedures.md` 第1節）。
 
 ## 7. 参照関係
-- 編成: `templates/agent-roster.md`／ルーティン・優先順位: `ROUTINE.md`／分析のやり方: `templates/noel-sheet.md`／各担当: `templates/miel-sheet.md`・`rutil-sheet.md`・`lili-sheet.md`／手順書: `small-tasks-procedures.md`。
+- 編成: `templates/agent-roster.md`／ルーティン・優先順位: `ROUTINE.md`／分析のやり方: `templates/noel-sheet.md`（2026-12-13改訂1でバックグラウンド運用を統合、改訂2で3系統同時読み込みの明記と重複のリンク化・簡潔化。ノエルからの受け渡しには参照成果物のstatusとversionが含まれる＝同シート第4節ハンドオフ契約）／各担当: `templates/miel-sheet.md`・`rutil-sheet.md`・`lili-sheet.md`／手順書: `small-tasks-procedures.md`。
