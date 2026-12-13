@@ -1,0 +1,139 @@
+{
+ "file": "2029-10-24-nojima-vs-urawa-1-0.fmlens",
+ "date": "2029-10-24",
+ "match": "ノジマステラ神奈川相模原 1-0 三菱重工浦和レッズレディース",
+ "share_by_category": {
+  "trans_regain": {
+   "focus_share_pct": 45.7,
+   "samples": 762
+  },
+  "trans_loss": {
+   "focus_share_pct": 64.9,
+   "samples": 680
+  },
+  "poss_7_15": {
+   "focus_share_pct": 58.0,
+   "samples": 625
+  },
+  "poss_15_30": {
+   "focus_share_pct": 65.3,
+   "samples": 774
+  },
+  "poss_30plus": {
+   "focus_share_pct": 76.1,
+   "samples": 877
+  },
+  "opp_7_15": {
+   "focus_share_pct": 52.4,
+   "samples": 565
+  },
+  "opp_15_30": {
+   "focus_share_pct": 50.3,
+   "samples": 660
+  },
+  "opp_30plus": {
+   "focus_share_pct": 35.5,
+   "samples": 839
+  }
+ },
+ "spread_by_category": {
+  "trans_regain": {
+   "width": 43.4,
+   "length": 29.1,
+   "samples": 762
+  },
+  "trans_loss": {
+   "width": 37.9,
+   "length": 34.5,
+   "samples": 680
+  },
+  "poss_7_15": {
+   "width": 49.8,
+   "length": 33.2,
+   "samples": 625
+  },
+  "poss_15_30": {
+   "width": 47.9,
+   "length": 33.3,
+   "samples": 774
+  },
+  "poss_30plus": {
+   "width": 47.7,
+   "length": 37.9,
+   "samples": 877
+  },
+  "opp_7_15": {
+   "width": 37.3,
+   "length": 31.0,
+   "samples": 565
+  },
+  "opp_15_30": {
+   "width": 35.7,
+   "length": 29.6,
+   "samples": 660
+  },
+  "opp_30plus": {
+   "width": 35.2,
+   "length": 22.5,
+   "samples": 839
+  }
+ },
+ "score_state_share": {
+  "lead_opp": {
+   "focus_share_pct": 39.4,
+   "samples": 332
+  },
+  "lead_poss": {
+   "focus_share_pct": 59.0,
+   "samples": 334
+  },
+  "lead_trans": {
+   "focus_share_pct": 50.9,
+   "samples": 192
+  },
+  "tied_opp": {
+   "focus_share_pct": 45.9,
+   "samples": 1732
+  },
+  "tied_poss": {
+   "focus_share_pct": 68.9,
+   "samples": 1942
+  },
+  "tied_trans": {
+   "focus_share_pct": 55.4,
+   "samples": 1250
+  }
+ },
+ "watch_players": {
+  "Sasai": {
+   "opp_30plus": 87.4,
+   "trans_regain": 95.5,
+   "poss_7_15": 113.0,
+   "poss_15_30": 96.1,
+   "poss_30plus": 67.5,
+   "trans_loss": 84.0,
+   "opp_7_15": 86.3,
+   "opp_15_30": 83.9
+  },
+  "Barreiros": {
+   "opp_30plus": 122.4,
+   "trans_regain": 91.3,
+   "poss_7_15": 90.3,
+   "poss_15_30": 102.9,
+   "poss_30plus": 396.9,
+   "trans_loss": 122.7,
+   "opp_7_15": 116.2,
+   "opp_15_30": 119.8
+  },
+  "Hazekawa": {
+   "opp_30plus": 101.7,
+   "trans_regain": 80.1,
+   "poss_7_15": 100.4,
+   "poss_15_30": 105.3,
+   "poss_30plus": 179.8,
+   "trans_loss": 99.7,
+   "opp_7_15": 108.7,
+   "opp_15_30": 99.3
+  }
+ }
+}

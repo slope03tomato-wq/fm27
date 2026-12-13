@@ -1,0 +1,139 @@
+{
+ "file": "2029-10-20-_______________-vs-____________-3-1_8_pzu9.fmlens",
+ "date": "2029-10-20",
+ "match": "日テレ・東京ヴェルディベレーザ 3-1 ノジマステラ神奈川相模原",
+ "share_by_category": {
+  "trans_regain": {
+   "focus_share_pct": 39.9,
+   "samples": 557
+  },
+  "trans_loss": {
+   "focus_share_pct": 57.9,
+   "samples": 556
+  },
+  "poss_7_15": {
+   "focus_share_pct": 50.7,
+   "samples": 407
+  },
+  "poss_15_30": {
+   "focus_share_pct": 55.8,
+   "samples": 529
+  },
+  "poss_30plus": {
+   "focus_share_pct": 70.8,
+   "samples": 980
+  },
+  "opp_7_15": {
+   "focus_share_pct": 50.8,
+   "samples": 517
+  },
+  "opp_15_30": {
+   "focus_share_pct": 43.3,
+   "samples": 694
+  },
+  "opp_30plus": {
+   "focus_share_pct": 25.7,
+   "samples": 1547
+  }
+ },
+ "spread_by_category": {
+  "trans_regain": {
+   "width": 39.8,
+   "length": 29.8,
+   "samples": 557
+  },
+  "trans_loss": {
+   "width": 37.9,
+   "length": 33.2,
+   "samples": 556
+  },
+  "poss_7_15": {
+   "width": 47.9,
+   "length": 36.3,
+   "samples": 407
+  },
+  "poss_15_30": {
+   "width": 45.5,
+   "length": 35.7,
+   "samples": 529
+  },
+  "poss_30plus": {
+   "width": 44.5,
+   "length": 40.1,
+   "samples": 980
+  },
+  "opp_7_15": {
+   "width": 36.7,
+   "length": 31.2,
+   "samples": 517
+  },
+  "opp_15_30": {
+   "width": 34.0,
+   "length": 27.5,
+   "samples": 694
+  },
+  "opp_30plus": {
+   "width": 31.3,
+   "length": 20.6,
+   "samples": 1547
+  }
+ },
+ "score_state_share": {
+  "tied_opp": {
+   "focus_share_pct": 32.5,
+   "samples": 310
+  },
+  "tied_poss": {
+   "focus_share_pct": 69.4,
+   "samples": 202
+  },
+  "tied_trans": {
+   "focus_share_pct": 43.5,
+   "samples": 86
+  },
+  "trail_opp": {
+   "focus_share_pct": 35.1,
+   "samples": 2448
+  },
+  "trail_poss": {
+   "focus_share_pct": 61.6,
+   "samples": 1714
+  },
+  "trail_trans": {
+   "focus_share_pct": 49.3,
+   "samples": 1027
+  }
+ },
+ "watch_players": {
+  "Sasai": {
+   "opp_30plus": 69.1,
+   "trans_regain": 84.1,
+   "poss_7_15": 93.8,
+   "poss_15_30": 94.2,
+   "poss_30plus": 127.5,
+   "trans_loss": 82.2,
+   "opp_7_15": 92.2,
+   "opp_15_30": 82.3
+  },
+  "Barreiros": {
+   "opp_30plus": 61.0,
+   "trans_regain": 85.8,
+   "poss_7_15": 108.7,
+   "poss_15_30": 100.6,
+   "poss_30plus": 428.3,
+   "trans_loss": 117.5,
+   "opp_7_15": 118.1,
+   "opp_15_30": 91.1
+  },
+  "Hazekawa": {
+   "opp_30plus": 84.9,
+   "trans_regain": 81.8,
+   "poss_7_15": 100.1,
+   "poss_15_30": 101.8,
+   "poss_30plus": 246.4,
+   "trans_loss": 113.9,
+   "opp_7_15": 122.3,
+   "opp_15_30": 95.7
+  }
+ }
+}

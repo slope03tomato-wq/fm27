@@ -1,0 +1,139 @@
+{
+ "file": "2029-08-26-Nojima_Stella_Sagamihara-vs-AC_Nagano_Parceiro-3-0_14_mhiq.fmlens",
+ "date": "2029-08-26",
+ "match": "Nojima Stella Sagamihara 3-0 AC Nagano Parceiro",
+ "share_by_category": {
+  "trans_regain": {
+   "focus_share_pct": 45.2,
+   "samples": 614
+  },
+  "trans_loss": {
+   "focus_share_pct": 62.6,
+   "samples": 600
+  },
+  "poss_7_15": {
+   "focus_share_pct": 53.7,
+   "samples": 490
+  },
+  "poss_15_30": {
+   "focus_share_pct": 60.7,
+   "samples": 624
+  },
+  "poss_30plus": {
+   "focus_share_pct": 72.1,
+   "samples": 792
+  },
+  "opp_7_15": {
+   "focus_share_pct": 52.4,
+   "samples": 506
+  },
+  "opp_15_30": {
+   "focus_share_pct": 51.9,
+   "samples": 698
+  },
+  "opp_30plus": {
+   "focus_share_pct": 36.3,
+   "samples": 1459
+  }
+ },
+ "spread_by_category": {
+  "trans_regain": {
+   "width": 41.8,
+   "length": 29.8,
+   "samples": 614
+  },
+  "trans_loss": {
+   "width": 38.3,
+   "length": 34.5,
+   "samples": 600
+  },
+  "poss_7_15": {
+   "width": 49.4,
+   "length": 37.1,
+   "samples": 490
+  },
+  "poss_15_30": {
+   "width": 46.2,
+   "length": 36.2,
+   "samples": 624
+  },
+  "poss_30plus": {
+   "width": 43.8,
+   "length": 37.9,
+   "samples": 792
+  },
+  "opp_7_15": {
+   "width": 35.9,
+   "length": 30.9,
+   "samples": 506
+  },
+  "opp_15_30": {
+   "width": 37.2,
+   "length": 28.9,
+   "samples": 698
+  },
+  "opp_30plus": {
+   "width": 35.7,
+   "length": 22.7,
+   "samples": 1459
+  }
+ },
+ "score_state_share": {
+  "lead_opp": {
+   "focus_share_pct": 40.8,
+   "samples": 1185
+  },
+  "lead_poss": {
+   "focus_share_pct": 63.0,
+   "samples": 884
+  },
+  "lead_trans": {
+   "focus_share_pct": 54.3,
+   "samples": 498
+  },
+  "tied_opp": {
+   "focus_share_pct": 45.6,
+   "samples": 1478
+  },
+  "tied_poss": {
+   "focus_share_pct": 64.2,
+   "samples": 1022
+  },
+  "tied_trans": {
+   "focus_share_pct": 53.5,
+   "samples": 716
+  }
+ },
+ "watch_players": {
+  "Sasai": {
+   "opp_30plus": 71.7,
+   "trans_regain": 72.2,
+   "poss_7_15": 97.9,
+   "trans_loss": 75.8,
+   "opp_7_15": 78.7,
+   "opp_15_30": 85.8,
+   "poss_15_30": 89.5,
+   "poss_30plus": 150.3
+  },
+  "Barreiros": {
+   "opp_30plus": 109.8,
+   "trans_regain": 90.1,
+   "poss_7_15": 145.2,
+   "trans_loss": 123.3,
+   "opp_7_15": 114.6,
+   "opp_15_30": 114.2,
+   "poss_15_30": 171.4,
+   "poss_30plus": 299.4
+  },
+  "Hazekawa": {
+   "opp_30plus": 68.0,
+   "trans_regain": 88.5,
+   "poss_7_15": 120.3,
+   "trans_loss": 104.3,
+   "opp_7_15": 78.9,
+   "opp_15_30": 84.0,
+   "poss_15_30": 117.8,
+   "poss_30plus": 162.2
+  }
+ }
+}

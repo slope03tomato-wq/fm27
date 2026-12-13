@@ -1,0 +1,127 @@
+{
+ "file": "2029-09-22-Nojima_Stella_Sagamihara-vs-RB_Omiya_Ardija-0-0.fmlens",
+ "date": "2029-09-22",
+ "match": "Nojima Stella Sagamihara 0-0 RB Omiya Ardija",
+ "share_by_category": {
+  "trans_regain": {
+   "focus_share_pct": 53.9,
+   "samples": 734
+  },
+  "trans_loss": {
+   "focus_share_pct": 61.2,
+   "samples": 593
+  },
+  "poss_7_15": {
+   "focus_share_pct": 59.7,
+   "samples": 497
+  },
+  "poss_15_30": {
+   "focus_share_pct": 64.2,
+   "samples": 617
+  },
+  "poss_30plus": {
+   "focus_share_pct": 75.7,
+   "samples": 792
+  },
+  "opp_7_15": {
+   "focus_share_pct": 50.8,
+   "samples": 482
+  },
+  "opp_15_30": {
+   "focus_share_pct": 44.5,
+   "samples": 690
+  },
+  "opp_30plus": {
+   "focus_share_pct": 34.9,
+   "samples": 1395
+  }
+ },
+ "spread_by_category": {
+  "trans_regain": {
+   "width": 41.3,
+   "length": 31.2,
+   "samples": 734
+  },
+  "trans_loss": {
+   "width": 37.4,
+   "length": 35.1,
+   "samples": 593
+  },
+  "poss_7_15": {
+   "width": 48.4,
+   "length": 34.4,
+   "samples": 497
+  },
+  "poss_15_30": {
+   "width": 45.8,
+   "length": 34.5,
+   "samples": 617
+  },
+  "poss_30plus": {
+   "width": 45.0,
+   "length": 40.8,
+   "samples": 792
+  },
+  "opp_7_15": {
+   "width": 37.2,
+   "length": 30.9,
+   "samples": 482
+  },
+  "opp_15_30": {
+   "width": 33.5,
+   "length": 28.0,
+   "samples": 690
+  },
+  "opp_30plus": {
+   "width": 33.4,
+   "length": 22.6,
+   "samples": 1395
+  }
+ },
+ "score_state_share": {
+  "tied_opp": {
+   "focus_share_pct": 40.5,
+   "samples": 2567
+  },
+  "tied_poss": {
+   "focus_share_pct": 67.8,
+   "samples": 1906
+  },
+  "tied_trans": {
+   "focus_share_pct": 57.1,
+   "samples": 1327
+  }
+ },
+ "watch_players": {
+  "Sasai": {
+   "opp_30plus": 76.2,
+   "trans_regain": 115.1,
+   "poss_7_15": 93.0,
+   "poss_15_30": 82.4,
+   "poss_30plus": 125.0,
+   "trans_loss": 90.4,
+   "opp_7_15": 90.3,
+   "opp_15_30": 87.1
+  },
+  "Barreiros": {
+   "opp_30plus": 62.9,
+   "trans_regain": 287.0,
+   "poss_7_15": 159.7,
+   "poss_15_30": 166.3,
+   "poss_30plus": 852.5,
+   "trans_loss": 178.0,
+   "opp_7_15": 90.0,
+   "opp_15_30": 65.8
+  },
+  "Hazekawa": {
+   "opp_30plus": 86.8,
+   "trans_regain": 122.6,
+   "poss_7_15": 99.5,
+   "poss_15_30": 85.3,
+   "poss_30plus": 239.4,
+   "trans_loss": 100.7,
+   "opp_7_15": 96.9,
+   "opp_15_30": 93.6
+  }
+ }
+}

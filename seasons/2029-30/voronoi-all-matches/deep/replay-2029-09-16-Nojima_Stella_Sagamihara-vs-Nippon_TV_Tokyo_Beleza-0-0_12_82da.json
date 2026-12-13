@@ -1,0 +1,127 @@
+{
+ "file": "2029-09-16-Nojima_Stella_Sagamihara-vs-Nippon_TV_Tokyo_Beleza-0-0_12_82da.fmlens",
+ "date": "2029-09-16",
+ "match": "Nojima Stella Sagamihara 0-0 Nippon TV Tokyo Beleza",
+ "share_by_category": {
+  "trans_regain": {
+   "focus_share_pct": 41.2,
+   "samples": 617
+  },
+  "trans_loss": {
+   "focus_share_pct": 57.5,
+   "samples": 697
+  },
+  "poss_7_15": {
+   "focus_share_pct": 53.2,
+   "samples": 528
+  },
+  "poss_15_30": {
+   "focus_share_pct": 59.9,
+   "samples": 694
+  },
+  "poss_30plus": {
+   "focus_share_pct": 70.1,
+   "samples": 884
+  },
+  "opp_7_15": {
+   "focus_share_pct": 50.8,
+   "samples": 545
+  },
+  "opp_15_30": {
+   "focus_share_pct": 46.0,
+   "samples": 730
+  },
+  "opp_30plus": {
+   "focus_share_pct": 33.2,
+   "samples": 1149
+  }
+ },
+ "spread_by_category": {
+  "trans_regain": {
+   "width": 42.6,
+   "length": 30.1,
+   "samples": 617
+  },
+  "trans_loss": {
+   "width": 39.2,
+   "length": 32.5,
+   "samples": 697
+  },
+  "poss_7_15": {
+   "width": 49.2,
+   "length": 36.8,
+   "samples": 528
+  },
+  "poss_15_30": {
+   "width": 47.2,
+   "length": 35.5,
+   "samples": 694
+  },
+  "poss_30plus": {
+   "width": 46.1,
+   "length": 37.2,
+   "samples": 884
+  },
+  "opp_7_15": {
+   "width": 37.7,
+   "length": 30.8,
+   "samples": 545
+  },
+  "opp_15_30": {
+   "width": 36.3,
+   "length": 27.8,
+   "samples": 730
+  },
+  "opp_30plus": {
+   "width": 34.7,
+   "length": 23.1,
+   "samples": 1149
+  }
+ },
+ "score_state_share": {
+  "tied_opp": {
+   "focus_share_pct": 41.0,
+   "samples": 2424
+  },
+  "tied_poss": {
+   "focus_share_pct": 62.5,
+   "samples": 2106
+  },
+  "tied_trans": {
+   "focus_share_pct": 49.9,
+   "samples": 1314
+  }
+ },
+ "watch_players": {
+  "Sasai": {
+   "poss_30plus": 144.9,
+   "trans_loss": 86.3,
+   "opp_7_15": 95.8,
+   "trans_regain": 89.1,
+   "poss_7_15": 101.8,
+   "poss_15_30": 101.3,
+   "opp_15_30": 84.8,
+   "opp_30plus": 77.2
+  },
+  "Barreiros": {
+   "poss_30plus": 267.5,
+   "trans_loss": 107.4,
+   "opp_7_15": 123.0,
+   "trans_regain": 92.7,
+   "poss_7_15": 112.0,
+   "poss_15_30": 148.7,
+   "opp_15_30": 112.4,
+   "opp_30plus": 129.2
+  },
+  "Hazekawa": {
+   "poss_30plus": 182.4,
+   "trans_loss": 99.1,
+   "opp_7_15": 111.2,
+   "trans_regain": 89.0,
+   "poss_7_15": 115.1,
+   "poss_15_30": 131.7,
+   "opp_15_30": 96.9,
+   "opp_30plus": 121.2
+  }
+ }
+}

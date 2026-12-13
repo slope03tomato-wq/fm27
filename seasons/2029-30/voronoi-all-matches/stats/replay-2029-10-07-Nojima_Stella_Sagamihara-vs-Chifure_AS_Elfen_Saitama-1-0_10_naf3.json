@@ -1,0 +1,292 @@
+{
+ "file": "2029-10-07-Nojima_Stella_Sagamihara-vs-Chifure_AS_Elfen_Saitama-1-0_10_naf3.fmlens",
+ "date": "2029-10-07",
+ "match": "Nojima Stella Sagamihara 1-0 Chifure AS Elfen Saitama",
+ "pitch_area_m2": 6907.2,
+ "team_share": {
+  "phase0_third0": {
+   "focus_share_pct": 39.7,
+   "samples": 537
+  },
+  "phase0_third1": {
+   "focus_share_pct": 60.5,
+   "samples": 627
+  },
+  "phase0_third2": {
+   "focus_share_pct": 84.7,
+   "samples": 1150
+  },
+  "phase1_third0": {
+   "focus_share_pct": 22.9,
+   "samples": 569
+  },
+  "phase1_third1": {
+   "focus_share_pct": 42.4,
+   "samples": 726
+  },
+  "phase1_third2": {
+   "focus_share_pct": 66.8,
+   "samples": 822
+  },
+  "phase2_third0": {
+   "focus_share_pct": 31.2,
+   "samples": 331
+  },
+  "phase2_third1": {
+   "focus_share_pct": 53.1,
+   "samples": 530
+  },
+  "phase2_third2": {
+   "focus_share_pct": 75.3,
+   "samples": 449
+  }
+ },
+ "phase_share": {
+  "0": 67.7,
+  "1": 46.6,
+  "2": 55.2
+ },
+ "players": {
+  "Uruha Iwasaki": {
+   "pos": "GK",
+   "isGK": true,
+   "mean_area_by_phase": [
+    1356.5,
+    1010.3,
+    1110.9
+   ],
+   "samples": [
+    2314,
+    2117,
+    1310
+   ]
+  },
+  "Namie Shimabukuro": {
+   "pos": "WBR",
+   "isGK": false,
+   "mean_area_by_phase": [
+    343.1,
+    433.0,
+    465.1
+   ],
+   "samples": [
+    1900,
+    1890,
+    1160
+   ]
+  },
+  "Sakurako Ohashi": {
+   "pos": "DC",
+   "isGK": false,
+   "mean_area_by_phase": [
+    573.2,
+    289.8,
+    452.7
+   ],
+   "samples": [
+    2314,
+    2117,
+    1310
+   ]
+  },
+  "Riko Tsutsui": {
+   "pos": "DC",
+   "isGK": false,
+   "mean_area_by_phase": [
+    483.5,
+    259.8,
+    401.7
+   ],
+   "samples": [
+    2314,
+    2117,
+    1310
+   ]
+  },
+  "Shuka Kitahara": {
+   "pos": "WBL",
+   "isGK": false,
+   "mean_area_by_phase": [
+    534.7,
+    348.9,
+    450.5
+   ],
+   "samples": [
+    1900,
+    1890,
+    1160
+   ]
+  },
+  "Yuna Hazekawa": {
+   "pos": "MC",
+   "isGK": false,
+   "mean_area_by_phase": [
+    235.8,
+    80.7,
+    99.0
+   ],
+   "samples": [
+    1275,
+    1552,
+    910
+   ]
+  },
+  "Yua Sasai": {
+   "pos": "MC",
+   "isGK": false,
+   "mean_area_by_phase": [
+    100.0,
+    69.0,
+    75.8
+   ],
+   "samples": [
+    1455,
+    1644,
+    969
+   ]
+  },
+  "Patrícia Barreiros": {
+   "pos": "DM",
+   "isGK": false,
+   "mean_area_by_phase": [
+    372.1,
+    87.4,
+    148.1
+   ],
+   "samples": [
+    2314,
+    2117,
+    1310
+   ]
+  },
+  "Moe Tomoe": {
+   "pos": "ST",
+   "isGK": false,
+   "mean_area_by_phase": [
+    302.3,
+    286.8,
+    311.5
+   ],
+   "samples": [
+    1455,
+    1644,
+    969
+   ]
+  },
+  "Emma Viklund": {
+   "pos": "AML",
+   "isGK": false,
+   "mean_area_by_phase": [
+    291.8,
+    277.4,
+    246.3
+   ],
+   "samples": [
+    2314,
+    2117,
+    1310
+   ]
+  },
+  "Mayu Otake": {
+   "pos": "GK",
+   "isGK": false,
+   "mean_area_by_phase": [
+    94.5,
+    74.8,
+    64.3
+   ],
+   "samples": [
+    2314,
+    2117,
+    1310
+   ]
+  },
+  "Aki Kiryu": {
+   "pos": "WBR",
+   "isGK": false,
+   "mean_area_by_phase": [
+    474.4,
+    394.4,
+    489.0
+   ],
+   "samples": [
+    414,
+    227,
+    150
+   ]
+  },
+  "Nonoka Nagao": {
+   "pos": "DL",
+   "isGK": false,
+   "mean_area_by_phase": [
+    399.0,
+    351.1,
+    315.0
+   ],
+   "samples": [
+    414,
+    227,
+    150
+   ]
+  },
+  "Momo Nakao": {
+   "pos": "MC",
+   "isGK": false,
+   "mean_area_by_phase": [
+    203.1,
+    88.7,
+    91.8
+   ],
+   "samples": [
+    859,
+    473,
+    341
+   ]
+  },
+  "Yurara Hamada": {
+   "pos": "AMR",
+   "isGK": false,
+   "mean_area_by_phase": [
+    278.3,
+    297.1,
+    289.8
+   ],
+   "samples": [
+    859,
+    473,
+    341
+   ]
+  },
+  "Miho Kamogawa": {
+   "pos": "AMC",
+   "isGK": false,
+   "mean_area_by_phase": [
+    153.1,
+    81.8,
+    96.3
+   ],
+   "samples": [
+    1039,
+    565,
+    400
+   ]
+  }
+ },
+ "spread_m": {
+  "0": {
+   "width": 45.9,
+   "length": 38.4,
+   "samples": 2314
+  },
+  "2": {
+   "width": 40.0,
+   "length": 31.1,
+   "samples": 1310
+  },
+  "1": {
+   "width": 35.4,
+   "length": 26.2,
+   "samples": 2117
+  }
+ }
+}
