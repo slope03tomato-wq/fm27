@@ -1,9 +1,48 @@
 #!/usr/bin/env python3
-"""fmlens再生データJSONから、リリのアニメーションと同じフォーマットでmp4を作る。
+"""【正本形式v9（2026-12-13ユーザー確定）】fmlens再生データJSONからmp4を作る。
 
-フォーマット: 全22選手が動く / 小さいアイコン (半径11px) / アイコン内は背番号
-(実番号が無い選手はポジション番号で、対応表と注記を下部バーに表示) /
-ピッチ色背景 / 黄色ボール / フレーム間補間 / 静止区間スキップ (任意) /
+形式の正本は files/assets/animation-format.md。本ツールは試作v1〜v9の
+評価を経て確定した v9 形式を実装する（2026-12-13に正本へ反映）。
+
+v9形式の要点:
+  - 出力は 1920×1080（1080p）。上下バーは置かず、文字情報はすべて
+    左端1列のブロック（塊）へ集約する（上から: 試合情報／向き／凡例／
+    情報／対応表）。右側にはブロックを置かず、ピッチは左列の右側の
+    残り全面を使う（表示約1604×1039px）。
+  - 身体の向きは矢印/三角ではなく「両手」で表す。肩ラインに沿って
+    開き（開き半角約74°）、腕は短め（1080pスケールで手先は
+    前+6・横±25px相当のベクトルを約0.65倍に短縮した形）。
+  - フォーメーションの横のつながりの薄線は局面連動にする:
+     - 保持チームは保持時（ポゼッション時）陣形のライン構成で結ぶ
+     - 非保持チームは非保持時陣形のライン構成で結ぶ
+     - トランジション区間は線を消す。線を消す区間の長さは、集計の
+       定義（正本 templates/football-language.md の15秒）とは別に、
+       見た目の判定として奪回または喪失から7秒に変更する
+       （2026-12-13ユーザー指示「見た目の判定は、7秒にして」）。
+       集計の定義15秒は変更しない。局面判定は fmlens の保持表示
+       (frames.poss) の切り替わりを起点にする。
+     ライン構成の名前表（LINES_IP／LINES_OOP）は試合ごとに編集する。
+     現在の表は仙台戦（2029-10-27）の例:
+       ノジマ保持時: DF=Kitahara・Tsutsui・Sokolowska・Shimabukuro /
+         MF=Barreiros・Hazekawa・Sasai / FW=Viklund・Otake・Tomoe
+       ノジマ非保持時: Otake がAMへ下がるため MF に Otake が加わり
+         FW=Viklund・Tomoe の2枚
+       仙台保持時 (3-4-2-1): DF=Osajima・Henschen・Veefkind /
+         MF=Kashimura・Sato・Imai・Briede / AM=Salvador・Endo / ST=Tsujisawa
+       仙台非保持時: WBが下がって DF=Kashimura・Osajima・Henschen・
+         Veefkind・Sato の5枚 / MF=Imai・Briede・Salvador・Endo / FW=Tsujisawa
+     名前表に無い選手（交代出場等）はメタデータのポジションで振り分ける。
+  - ボロノイ図は任意オプション（--voronoi で有効化、既定OFF）。
+    全選手の支配領域をチーム色の半透明セルで描き、境界は全セル均一の
+    白線（幅2）。保持者セルの強調はしない（2026-12-13ユーザー指示）。
+    選手アイコン周りの保持者リングは従来どおり残す。
+
+その他の形式: 全22選手が動く / 小さいアイコン (1080pで半径14px) /
+アイコン内は背番号 (実番号が無い選手はポジション番号で、対応表は
+左列の対応表ブロックに表示) / ピッチはゾーン境界 (5レーンx3サード) の
+市松模様 / 白い実物風ボール (濃紺の輪郭+五角形パッチ) / フレーム間
+補間は Catmull-Rom で 30fps 化 (角度は最短弧補間) / 静止区間スキップ
+(任意) / 時間表示は90分制（前半／後半の表現はしない）/
 デザイン統一 (深紺 #0B2535・スチールブルー #8597B2・金 #C49363、赤は警告のみ)。
 
 ピッチ・選手・ボール描画は要素ストック files/assets/pitch.py (105×68m全面ピッチ)
@@ -21,16 +60,19 @@
 import argparse, json, math, os, subprocess, sys, unicodedata
 # 要素ストック (files/assets/pitch.py) を正として使う。ミラー側も探索する。
 _here = os.path.dirname(os.path.abspath(__file__))
-for _cand in (os.path.join(_here, "..", "..", "files", "assets"),
+for _cand in (os.path.join(_here, "..", "..", "assets"),
+              os.path.join(_here, "..", "..", "files", "assets"),
               os.path.join(_here, "..", "..", "common", "assets"),
               os.path.join(_here, "..", "..", "github-export", "fm27", "common", "assets")):
     if os.path.exists(os.path.join(_cand, "pitch.py")):
         sys.path.insert(0, os.path.normpath(_cand)); break
 import pitch as stock
+from scipy.spatial import Voronoi
 from PIL import Image, ImageDraw, ImageFont
 
-W, H = 1120, 800          # ピッチ描画キャンバス (HTMLプレイヤーと同じ)
-TOP_BAR, BOT_BAR = 54, 86 # スコア/時計バー、対応表バー
+W, H = 1920, 1080         # 上下バーは置かず、全面をピッチ領域にする
+TOP_BAR, BOT_BAR = 0, 0   # 情報束は左端のブロック列へ統合
+LEFT_COL = 308            # 左端のブロック列の幅（ピッチはこの右側へ寄せる）
 NAVY = (11, 37, 53); STEEL = (133, 151, 178); GOLD = (196, 147, 99)
 BALL = (255, 212, 0); WHITE = (255, 255, 255); PAPER = (238, 242, 246)
 MUTED = (185, 198, 212); GRASS_A = (23, 74, 42); GRASS_B = (30, 92, 52)
@@ -38,7 +80,25 @@ F_SANS = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
 F_SERIF = "/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc"
 def font(size, serif=False):
     return ImageFont.truetype(F_SERIF if serif else F_SANS, size)
-F11, F12, F13, F15, F17, F20 = font(11), font(12), font(13), font(15), font(17), font(20)
+F11, F12, F13, F15, F17, F20 = font(14), font(15), font(16), font(19), font(21), font(25)
+
+# ライン構成表（試合ごとに編集する）（名前部分一致 → ライン名）。home=仙台、away=ノジマ。
+LINES_IP = {
+    "away": {"Kitahara": "DEF", "Tsutsui": "DEF", "Soko": "DEF",
+             "Shimabukuro": "DEF", "Barreiros": "MID", "Hazekawa": "MID",
+             "Sasai": "MID", "Viklund": "FWD", "Otake": "FWD", "Tomoe": "FWD"},
+    "home": {"Osajima": "DEF", "Henschen": "DEF", "Veefkind": "DEF",
+             "Kashimura": "MID", "Sato": "MID", "Imai": "MID", "Briede": "MID",
+             "Salvador": "AM", "Endo": "AM", "Tsujisawa": "ST"},
+}
+LINES_OOP = {
+    "away": {"Kitahara": "DEF", "Tsutsui": "DEF", "Soko": "DEF",
+             "Shimabukuro": "DEF", "Barreiros": "MID", "Hazekawa": "MID",
+             "Sasai": "MID", "Otake": "MID", "Viklund": "FWD", "Tomoe": "FWD"},
+    "home": {"Kashimura": "DEF", "Osajima": "DEF", "Henschen": "DEF",
+             "Veefkind": "DEF", "Sato": "DEF", "Imai": "MID", "Briede": "MID",
+             "Salvador": "MID", "Endo": "MID", "Tsujisawa": "FWD"},
+}
 
 
 class Pitch:
@@ -46,7 +106,7 @@ class Pitch:
     def __init__(self, meta):
         self.halfL, self.halfW = meta["halfL"], meta["halfW"]
         self.L, self.Wd = self.halfL * 2, self.halfW * 2
-        margin_x, top, bottom = 52, 58, 44
+        margin_x, top, bottom = 16, 7, 7  # （Pitchクラスは実ピッチ寸法の保持用。描画はストック側）
         self.scale = min((W - margin_x * 2) / self.L, (H - top - bottom) / self.Wd)
         self.pw, self.ph = self.L * self.scale, self.Wd * self.scale
         self.ox = (W - self.pw) / 2
@@ -129,8 +189,9 @@ def main():
     ap.add_argument("--start-frame", type=int, help="開始フレーム")
     ap.add_argument("--seconds", type=float, help="開始からの試合時間（秒）")
     ap.add_argument("--speed", type=float, default=1.0, help="再生速度（試合時間/実時間）。既定1.0=リアルタイム")
-    ap.add_argument("--fps", type=int, default=20)
+    ap.add_argument("--fps", type=int, default=30)
     ap.add_argument("--still-skip", action="store_true", help="静止区間を飛ばす（既定OFF。明示時のみ実時間より短くなる）")
+    ap.add_argument("--voronoi", action="store_true", help="ボロノイ図（支配領域）を重ねる（任意オプション、既定OFF）")
     args = ap.parse_args()
 
     data = json.load(open(args.data))
@@ -161,6 +222,26 @@ def main():
     g = Pitch(meta)
     focus_side = meta["focusSide"]
 
+    # 局面判定: frames.poss の切り替わり = 奪回/喪失。
+    # 線の消去は見た目の判定として切り替わりから7秒以内のみ
+    # （2026-12-13ユーザー確定）。集計の定義15秒は変更しない。
+    # それ以降は保持/非保持（線ON）。poss=-1（不明）は直前の既知保持を継続する。
+    TRANS_TICKS = 7 * tps
+    phase_poss = []      # フレームごとの保持チーム (0=home, 1=away, -1=不明)
+    phase_trans = []     # そのフレームがトランジション区間か
+    _last_known, _change_dt = -1, None
+    for i in range(n):
+        p = frames["poss"][i]
+        if p in (0, 1):
+            if _last_known in (0, 1) and p != _last_known:
+                _change_dt = frames["dt"][i]
+            elif _last_known == -1:
+                _change_dt = None  # 試合冒頭の初回確定は切り替わりとしない
+            _last_known = p
+        phase_poss.append(_last_known)
+        phase_trans.append(_change_dt is not None
+                           and frames["dt"][i] - _change_dt < TRANS_TICKS)
+
     def frame_map(fi):
         return {pi: pos for pi, pos in zip(frames["idx"][fi], frames["pos"][fi])}
 
@@ -186,8 +267,7 @@ def main():
         roster_lines.append(f"{meta[side]}: " + " ".join(
             f"{p['number']} {surname(p['name'])}" for p in lst))
     pos_only = [p["name"] for p in players if p["numberSource"] != "shirt"]
-    note = ("※アイコン内の数字は実背番号（fmlensメタデータ）" if not pos_only else
-            "※実背番号が確認できない選手（" + "、".join(pos_only) + "）はポジション番号で表示")
+    # 注記は左列の凡例ブロックへ置く（上下バーは置かない）。
 
     def draw(playhead):
         img = Image.new("RGB", (W, TOP_BAR + H + BOT_BAR), NAVY)
@@ -199,28 +279,106 @@ def main():
         # ピッチ部分: 要素ストックの全面ピッチ (105x68m) で描く
         pitch = Image.new("RGBA", (W, H), GRASS_A + (255,))
         pd = ImageDraw.Draw(pitch, "RGBA")
-        scale = min(g.pw / 105, g.ph / 68)
-        T = stock.Transform((W - 105 * scale) / 2, g.oy + (g.ph - 68 * scale) / 2, scale)
+        # ピッチは左端のブロック列を避けて右へ寄せ、残りの全面を使う
+        scale = min((W - LEFT_COL - 8) / 105, (H - 16) / 68)
+        T = stock.Transform(LEFT_COL + (W - LEFT_COL - 105 * scale) / 2,
+                            (H - 68 * scale) / 2, scale)
         stock.draw_pitch(pd, T)
         focus = meta["home"] if meta["focusSide"] == "home" else meta["away"]
         opp = meta["away"] if meta["focusSide"] == "home" else meta["home"]
-        pd.text((T.x(0) + 12, T.y(0) - 40), f"{focus} 攻撃 →", font=F17, fill=WHITE)
-        t = f"{opp} ゴール"
-        pd.text((T.x(105) - 12 - pd.textlength(t, font=F17), T.y(0) - 40), t, font=F17, fill=WHITE)
-        pd.text((T.x(0) + 12, T.y(0) + 8), f"画面上＝{focus} 左／{opp} 右", font=F13, fill=WHITE)
-        pd.text((T.x(0) + 12, T.y(68) - 24), f"画面下＝{focus} 右／{opp} 左", font=F13, fill=WHITE)
-        t = f"実測座標（fmlens）｜実ピッチ {g.L:.1f}m × {g.Wd:.1f}m → 要素ストック全面ピッチ"
-        pd.text((T.x(105) - 12 - pd.textlength(t, font=F13), T.y(68) + 10), t, font=F13, fill=WHITE)
+        # 文字情報は全て左端の1列のブロック（塊）へ集約する
+        # （上から: 試合情報／向き／凡例／情報／対応表）。右側には置かない。
+        def short(name):
+            return (name.replace("マイナビ", "").replace("レディース", "")
+                        .replace("神奈川相模原", ""))
+        def draw_block(lines, y, size0=17):
+            size = size0
+            while size > 10 and max(pd.textlength(s, font=font(size)) for s in lines) > LEFT_COL - 28:
+                size -= 1
+            f = font(size)
+            bw = max(pd.textlength(s, font=f) for s in lines) + 20
+            bh = len(lines) * (size + 6) + 14
+            pd.rectangle([8, y, 8 + bw, y + bh], fill=(11, 37, 53, 205),
+                         outline=GOLD + (255,), width=2)
+            for i, s in enumerate(lines):
+                pd.text((18, y + 7 + i * (size + 6)), s, font=f, fill=PAPER)
+            return y + bh + 8
+        # 試合情報ブロック（旧・上部バーのタイトルを移設）
+        _score = frames["score"][fi]
+        # 時間表示は90分制とし、前半／後半の表現はしない（形式の正本 §4）
+        _poss = frames["poss"][fi]
+        _poss_name = meta["home"] if _poss == 0 else meta["away"] if _poss == 1 else "—"
+        _focus_poss = phase_poss[fi] == (0 if focus_side == "home" else 1)
+        if phase_trans[fi]:
+            _phase_label = "攻撃トランジション" if _focus_poss else "守備トランジション"
+        else:
+            _phase_label = "保持" if _focus_poss else "非保持"
+        _by = 10
+        _by = draw_block([f"{clock_str(frames['dt'][fi], tps)}",
+                          f"{short(meta['home'])} {_score[0]} - {_score[1]} {short(meta['away'])}",
+                          f"保持: {short(_poss_name)}",
+                          f"局面: {_phase_label}（ノジマ基準）",
+                          f"再生 x{args.speed:g}"
+                          + ("（リアルタイム）" if args.speed == 1.0 and not args.still_skip else "")], _by)
+        _by = draw_block([f"{short(focus)} 攻撃 →",
+                          f"画面上＝{short(focus)}左／{short(opp)}右",
+                          f"画面下＝{short(focus)}右／{short(opp)}左"], _by)
+        legend = (["ボロノイ図＝各選手の支配領域"] if args.voronoi else []) + [
+                  "薄線＝ラインの横のつながり",
+                  "（トランジション中は消去・7秒）",
+                  "両手＝身体の向き",
+                  "数字＝実背番号（fmlens）" if not pos_only
+                  else "数字＝実背番号（一部は位置番号）"]
+        _by = draw_block(legend, _by)
+        _by = draw_block(["実測座標（fmlens）",
+                          f"実ピッチ {g.L:.1f}m × {g.Wd:.1f}m",
+                          "1080p／正本形式v9"], _by)
+        # 対応表ブロック（旧・下部バーを移設）: 幅に合わせて折り返す
+        def wrap_roster(line, size):
+            f = font(size)
+            out, cur = [], ""
+            for w_ in line.split(" "):
+                t = (cur + " " + w_).strip()
+                if cur and pd.textlength(t, font=f) > LEFT_COL - 28:
+                    out.append(cur); cur = w_
+                else:
+                    cur = t
+            if cur:
+                out.append(cur)
+            return out
+        roster_wrapped = []
+        for line in roster_lines:
+            roster_wrapped += wrap_roster(line, 13)
+        draw_block(roster_wrapped, _by, size0=13)
         direction = meta["dirP1"] if period == 1 else -meta["dirP1"]
         def to_stock(x_cm, y_cm):
             # fmlens相対位置を保ち、ストックのメートル座標 (x 0..105, y 0..68) へ
             return ((y_cm / 100 * direction + g.halfL) / (2 * g.halfL) * 105,
                     (g.halfW + x_cm / 100 * direction) / (2 * g.halfW) * 68)
-        map_a, map_b = frame_map(fi), frame_map(fj)
+        # 補間 (2026-12-13): 位置は前後4フレームの Catmull-Rom で滑らかに
+        # つなぎ、30fps の中間フレームを生成する。4点そろわない選手
+        # (出場/交代の端) は線形補間に落とす。角度は最短弧で補間する。
+        def cr(p0, p1, p2, p3, t):
+            return 0.5 * ((2 * p1) + (-p0 + p2) * t
+                          + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t
+                          + (-p0 + 3 * p1 - 3 * p2 + p3) * t * t * t)
+        maps = [frame_map(max(0, fi - 1)), frame_map(fi), frame_map(fj),
+                frame_map(min(n - 1, fj + 1))]
+        def ang_map(f):
+            if "ang" not in frames:
+                return {}
+            return {pi: a for pi, a in zip(frames["idx"][f], frames["ang"][f])}
+        ang_a, ang_b = ang_map(fi), ang_map(fj)
+        map_a, map_b = maps[1], maps[2]
         holder = frames["holder"][fi]
+        entries = []
         for pi in sorted(set(map_a) | set(map_b)):
             a, b = map_a.get(pi), map_b.get(pi)
-            if a and b:
+            pts = [m.get(pi) for m in maps]
+            if all(p is not None for p in pts):
+                x = cr(pts[0][0], pts[1][0], pts[2][0], pts[3][0], k)
+                y = cr(pts[0][1], pts[1][1], pts[2][1], pts[3][1], k)
+            elif a and b:
                 x = a[0] + (b[0] - a[0]) * k; y = a[1] + (b[1] - a[1]) * k
             elif a:
                 x, y = a
@@ -229,42 +387,162 @@ def main():
             pos = to_stock(x, y)
             pl = players[pi]
             is_focus = pl["team"] == focus_side
+            # 身体の向き: angle (度、0=ファイル+y・時計回り、ベクトル
+            # (sin, cos)) を画面ベクトルへ変換する。画面では
+            # dx ∝ cos*d, dy ∝ sin*d (d は攻撃方向係数、to_stock と同じ)。
+            facing = None
+            aa, ab = ang_a.get(pi, -1), ang_b.get(pi, -1)
+            if aa >= 0 and ab >= 0:
+                diff = (ab - aa + 540) % 360 - 180
+                theta = math.radians(aa + diff * k)
+            elif aa >= 0 or ab >= 0:
+                theta = math.radians(aa if aa >= 0 else ab)
+            else:
+                theta = None
+            if theta is not None:
+                facing = math.atan2(math.sin(theta) * direction,
+                                    math.cos(theta) * direction)
+            entries.append((pi, pos, facing, pl, is_focus))
+        # ボロノイ図（任意オプション --voronoi）: 全選手の位置（ストック座標 m）から各選手の
+        # 支配領域（最も近い範囲）を計算し、ピッチ矩形で切り取って
+        # チーム色の半透明で塗り、境界を白線で描く（選手・ボールの下）。
+        def _clip_rect(poly, x0, y0, x1, y1):
+            def clip(poly, inside, intersect):
+                if not poly:
+                    return poly
+                out = []
+                prev = poly[-1]
+                pin = inside(prev)
+                for cur in poly:
+                    cin = inside(cur)
+                    if cin:
+                        if not pin:
+                            out.append(intersect(prev, cur))
+                        out.append(cur)
+                    elif pin:
+                        out.append(intersect(prev, cur))
+                    prev, pin = cur, cin
+                return out
+            poly = clip(poly, lambda p: p[0] >= x0,
+                        lambda a, b: (x0, a[1] + (b[1] - a[1]) * (x0 - a[0]) / (b[0] - a[0]) if b[0] != a[0] else a[1]))
+            poly = clip(poly, lambda p: p[0] <= x1,
+                        lambda a, b: (x1, a[1] + (b[1] - a[1]) * (x1 - a[0]) / (b[0] - a[0]) if b[0] != a[0] else a[1]))
+            poly = clip(poly, lambda p: p[1] >= y0,
+                        lambda a, b: (a[0] + (b[0] - a[0]) * (y0 - a[1]) / (b[1] - a[1]) if b[1] != a[1] else a[0], y0))
+            poly = clip(poly, lambda p: p[1] <= y1,
+                        lambda a, b: (a[0] + (b[0] - a[0]) * (y1 - a[1]) / (b[1] - a[1]) if b[1] != a[1] else a[0], y1))
+            return poly
+        if args.voronoi and len(entries) >= 4:
+            pts = [e[1] for e in entries]
+            # 端のセルを有限化するため、ピッチ矩形の4辺で鏡像点を追加
+            ext = list(pts)
+            for (px_, py_) in pts:
+                ext += [(-px_, py_), (210 - px_, py_), (px_, -py_), (px_, 136 - py_)]
+            try:
+                vor = Voronoi(ext)
+                cells = []
+                for ei, e in enumerate(entries):
+                    region = vor.regions[vor.point_region[ei]]
+                    if not region or -1 in region:
+                        continue
+                    poly = [tuple(vor.vertices[v]) for v in region]
+                    poly = _clip_rect(poly, 0, 0, 105, 68)
+                    if len(poly) < 3:
+                        continue
+                    cells.append(([T.pt(p) for p in poly], e))
+                def _draw_vor(od):
+                    for spoly, e in cells:
+                        fillc = (133, 151, 178, 66) if e[4] else (196, 147, 99, 66)
+                        od.polygon(spoly, fill=fillc)
+                    # 保持者セルの太線強調はせず、全セル同じ白線で描く
+                    # （2026-12-13ユーザー指示）
+                    for spoly, e in cells:
+                        od.line(spoly + [spoly[0]], fill=(255, 255, 255, 120), width=2)
+                stock._overlay(pd, _draw_vor)
+            except Exception:
+                pass
+        # 横のつながりの薄線は局面連動: トランジション区間は
+        # 消し、保持チームは保持時陣形、非保持チームは非保持時陣形の
+        # ライン構成で、ライン内に横座標 (ストック座標の y) 順に隣同士を
+        # 薄線で結ぶ (選手の下に描く)。
+        def line_of(pl, in_possession):
+            if pl["isGK"]:
+                return None
+            nm = pl["name"]
+            table = LINES_IP if in_possession else LINES_OOP
+            for key, ln in table.get(pl["team"], {}).items():
+                if key in nm:
+                    return ln
+            posn = pl["position"]
+            if posn.startswith(("DC", "DL", "DR", "WB")):
+                return "DEF"
+            if posn.startswith(("DM", "MC", "ML", "MR")):
+                return "MID"
+            if posn.startswith(("AM", "ST")):
+                return "FWD"
+            return None
+        if not phase_trans[fi]:  # トランジション中は消去（見た目の判定7秒）
+            poss_team = "home" if phase_poss[fi] == 0 else \
+                "away" if phase_poss[fi] == 1 else None
+            groups = {}
+            for pi, pos, facing, pl, is_focus in entries:
+                ln = line_of(pl, pl["team"] == poss_team)
+                if ln:
+                    groups.setdefault((pl["team"], ln), []).append(pos)
+            for (team, ln), pts in groups.items():
+                if len(pts) < 2:
+                    continue
+                pts = sorted(pts, key=lambda p: p[1])
+                col = (198, 214, 228, 150) if team == focus_side else (224, 188, 128, 150)
+                pd.line([T.pt(p) for p in pts], fill=col, width=3)
+        # 身体の向きは「両手」で表す: 肩口から向きの左右斜め前へ
+        # 腕を出し、先端に手の丸を描く (白縁→地色の順で重ねる)。
+        def draw_hands(cx, cy, facing, fill):
+            # v2 (2026-12-13): ユーザー指摘「手が狭い」を受けて、ネット事例を
+            # 参考に腕の付け根と開きを人体比率へ寄せた。前回は肩口±8px・
+            # 先端 (前18, 横±14) で腕が前方約22°の狭いV字だった。
+            # 参考: (a) Arbués-Sangüesa et al. (ICIP 2020) — 身体の向きは
+            # 上半身の法線で、肩ラインはその垂直方向。腕は肩から肩ライン
+            # 方向へ出すのが自然。(b) OpenPose (CMU) のスティック
+            # フィギュア描画 — 肩関節を左右に置き腕を横へ伸ばす。
+            # (c) 人体比率 (肩幅2〜3頭身幅、腕は肩関節から横へ)。
+            # 変更: 肩口を向きと垂直に±10px (アイコン半径11の縁=肩幅)、
+            # 手先は (前+7, 横±25) で開き半角約74°、手の間隔は約50px
+            # (アイコン直径の約2.3倍)。腕は真横より少し前へ倒し、
+            # 前方向がどちらかも同時に読めるようにする。
+            # v4 (2026-12-13): ユーザー指示「腕をもう少し短くして」を受け、
+            # 開き (腕ベクトルの角度) はそのままに長さだけを約0.65倍へ。
+            # 腕ベクトル (前6, 横15) → (前3.9, 横9.8)、長さ約16.2px→約10.5px。
+            # 手先は (前+5, 横±20)、手の間隔は約50px→約40px。
+            ux, uy = math.cos(facing), math.sin(facing)
+            px, py = -uy, ux
+            for s in (1, -1):
+                bx, by = cx + ux * 1 + px * 12.5 * s, cy + uy * 1 + py * 12.5 * s
+                tx, ty = cx + ux * 6 + px * 25 * s, cy + uy * 6 + py * 25 * s
+                pd.line([bx, by, tx, ty], fill=WHITE, width=8)
+                pd.line([bx, by, tx, ty], fill=fill, width=5)
+                pd.ellipse([tx - 5, ty - 5, tx + 5, ty + 5], fill=fill, outline=WHITE, width=1)
+        for pi, pos, facing, pl, is_focus in entries:
             if pi == holder:
                 cx, cy = T.pt(pos)
-                pd.ellipse([cx - 16, cy - 16, cx + 16, cy + 16], outline=WHITE, width=2)
+                pd.ellipse([cx - 20, cy - 20, cx + 20, cy + 20], outline=WHITE, width=3)
             fill = GOLD if pl["isGK"] else STEEL if is_focus else NAVY
             edge = NAVY if (pl["isGK"] or is_focus) else GOLD
             stock.draw_player(pd, T, pos, fill, edge, pl["number"],
-                              NAVY if (pl["isGK"] or is_focus) else PAPER, F11, radius=11)
-        ba, bb = frames["ball"][fi], frames["ball"][fj]
-        bx = ba[0] + (bb[0] - ba[0]) * k; by = ba[1] + (bb[1] - ba[1]) * k
-        bz = (ba[2] + (bb[2] - ba[2]) * k) / 100
+                              NAVY if (pl["isGK"] or is_focus) else PAPER, F11, radius=14,
+                              facing=None)
+            if facing is not None:
+                cx, cy = T.pt(pos)
+                draw_hands(cx, cy, facing, fill)
+        balls = [frames["ball"][max(0, fi - 1)], frames["ball"][fi],
+                 frames["ball"][fj], frames["ball"][min(n - 1, fj + 1)]]
+        bx = cr(balls[0][0], balls[1][0], balls[2][0], balls[3][0], k)
+        by = cr(balls[0][1], balls[1][1], balls[2][1], balls[3][1], k)
+        bz = cr(balls[0][2], balls[1][2], balls[2][2], balls[3][2], k) / 100
         stock.draw_ball(pd, T, to_stock(bx, by), air=min(max(bz, 0) / 3, 1))
         img.paste(pitch, (0, TOP_BAR), pitch)
-        # 上部バー: スコア・時計・保持
-        score = frames["score"][fi]
-        period_label = "前半" if period == 1 else "後半" if period == 2 else "終了"
-        poss = frames["poss"][fi]
-        poss_name = meta["home"] if poss == 0 else meta["away"] if poss == 1 else "—"
-        title = (f"{period_label} {clock_str(frames['dt'][fi], tps)}｜"
-                 f"{meta['home']} {score[0]} - {score[1]} {meta['away']}｜保持: {poss_name}"
-                 f"｜再生 x{args.speed:g}" + ("（リアルタイム）" if args.speed == 1.0 and not args.still_skip else ""))
-        tsize = 20
-        while tsize > 12 and d.textlength(title, font=font(tsize)) > W - 24:
-            tsize -= 1
-        tf = font(tsize)
-        d.text(((W - d.textlength(title, font=tf)) / 2, 14), title, font=tf, fill=PAPER)
-        d.line([0, TOP_BAR - 2, W, TOP_BAR - 2], fill=GOLD, width=2)
-        # 下部バー: 対応表と注記
-        y0 = TOP_BAR + H
-        d.line([0, y0, W, y0], fill=GOLD, width=2)
-        for i, line in enumerate(roster_lines):
-            size = 12
-            while size > 8 and d.textlength(line, font=font(size)) > W - 24:
-                size -= 1
-            f = font(size)
-            d.text(((W - d.textlength(line, font=f)) / 2, y0 + 8 + i * 22), line, font=f, fill=PAPER)
-        d.text(((W - d.textlength(note, font=F12)) / 2, y0 + 54), note, font=F12, fill=MUTED)
+        # 上部バー（タイトル）と下部バー（対応表）は置かない。
+        # 情報束はピッチ描画時に左端のブロック列へ描き済み。
         return img
 
     if args.speed <= 0:

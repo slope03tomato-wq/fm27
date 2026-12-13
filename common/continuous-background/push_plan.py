@@ -53,6 +53,14 @@
     配置は原典 .json と同じ規則（直下なら seasons/2029-30/）。復元は
     continuous-background/large-json-restore.py（復号→展開→SHA-256照合）で、
     原典SHA-256の台帳は large-json-transfer-2026-12-12.md。
+11. エージェント別やり方シート（templates/ の *-sheet.md、2026-12-13ユーザー
+    指示で新設）は common/templates/ へ置く（規則5の一本化の内数）。
+12. voronoi-all-matches/ は seasons/2029-30/voronoi-all-matches/ へ置く
+    （2026-12-13ユーザー指示「全資料をGitHubへ」）。ただし配下の
+    replay-json/*.json（1件約10MBのリプレイJSON）は、仙台戦リプレイJSONの
+    従来扱い（2026-12-13承認束・件2）と同じくローカル正本のまま保持し、
+    GitHubへ載せない（.fmlensから再生成可能）。stats/・deep/ の集計JSON、
+    分析md、集計スクリプト、ログ類は通常どおり収載する。
 
 == 除外規則 ==
 - バイナリ（ローカル正本、ROUTINE.md「PDF・画像・mp4・.fmlens等のバイナリはローカルが正」）:
@@ -103,7 +111,8 @@ MIRROR = FILES.parent / "github-export" / "fm27"
 SEASON = "seasons/2029-30"
 LIMIT = 3_400_000  # 各コミット3.4MB以下目安（バイトで固定）
 
-TEXT_EXT = {".md", ".py", ".json", ".html", ".csv", ".js", ".css", ".svg", ".sha256", ".txt"}
+TEXT_EXT = {".md", ".py", ".json", ".html", ".csv", ".js", ".css", ".svg", ".sha256", ".txt",
+            ".log", ".sh"}
 BINARY_EXT = {".png", ".pdf", ".mp4", ".webp", ".jpg", ".jpeg", ".gif",
               ".fmlens", ".pptx", ".pyc"}
 
@@ -118,6 +127,9 @@ COMMON_TEMPLATES = {  # 2026-12-12一本化: テンプレート類は全て comm
     "game-model-template.md", "postmatch-presentation-template.md",
     "agent-roster.md", "match-sheet-template.md", "presentation-template.md",
     "report-template.md", "team-sheet-template.md",
+    # 2026-12-13新設: エージェント別やり方シート（規則11）
+    "noel-sheet.md", "claude-sheet.md", "miel-sheet.md", "rutil-sheet.md",
+    "lili-sheet.md",
 }
 SEASON_TEMPLATES = {  # 例外: テンプレートでなく今季のゲームモデル文書（当面残置）
     "game-model.md", "game-model-analysis.md", "game-model-verification.md",
@@ -136,6 +148,7 @@ SEASON_DIRS = {
     "press-and-corner-visuals", "sasai-hazekawa-load-visuals", "team-icons", "teams",
     "unresolved-reports-2026-12-10", "wide-to-central-and-regain-distribution-visuals",
     "winger-brake-sb-acceleration-visuals",
+    "voronoi-all-matches",  # 2026-12-13追加（規則12）
 }
 EXCLUDED_FILES = {"mod-watch-2026-12-08.md"}  # archive側と同一（承認束23）
 MEDIA_GENERATION_MIRROR_DELETIONS = [  # B-11（C-06）削除対象。seasons側12件のみ（各631〜632B、計7,573B）。archive側12件は残置
@@ -180,6 +193,8 @@ def classify(rel: pathlib.PurePosixPath):
         return "excluded", "archive側と同一内容（承認束23）"
     if name.startswith("media-generation-") and rel.suffix == ".json":
         return "excluded", "生成メタデータJSON（恒久除外）"
+    if parts[:2] == ("voronoi-all-matches", "replay-json"):
+        return "excluded", "リプレイJSON（ローカル正本、規則12）"
     if str(rel).endswith(".json.gz.b64"):
         pass  # 規則10: 明細JSONの圧縮テキスト化はテキストとして通常配置へ通す
     if rel.suffix in BINARY_EXT:

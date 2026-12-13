@@ -15,8 +15,11 @@ const PITCH = {
   penaltySpot: 11, penaltyArcR: 9.15,
   goal: {width: 7.32, y0: 30.34, y1: 37.66, depth: 1.5},
   laneY: [13.6, 27.2, 40.8, 54.4], thirdX: [35, 70],
+  // Zone boundaries (2026-12-13): thirds x=35/70; lanes from centre y=34
+  // at +/-9.16m and +/-20.16m -> 13.84/24.84/43.16/54.16.
+  zoneX: [0, 35, 70, 105], zoneY: [0, 13.84, 24.84, 43.16, 54.16, 68],
   colours: {navy:"#0B2535", steel:"#8597B2", gold:"#C49363",
-            pitchDark:"#174A2A", pitchLight:"#1E5C34", ball:"#FFD400"}
+            pitchDark:"#174A2A", pitchLight:"#1E5C34", ball:"#FFFFFF"}
 };
 function makePitchTransform(originX, originY, pxPerMetre) {
   return {ox: originX, oy: originY, s: pxPerMetre,
@@ -26,9 +29,15 @@ function makePitchTransform(originX, originY, pxPerMetre) {
 }
 function drawPitch(ctx, T, opts = {}) {
   const {length:L, width:W} = PITCH;
-  for (let i = 0; i < 20; i++) {
-    ctx.fillStyle = i % 2 ? PITCH.colours.pitchLight : PITCH.colours.pitchDark;
-    ctx.fillRect(T.x(i * L / 20), T.y(0), L / 20 * T.s + 1, W * T.s);
+  // Checkerboard (2026-12-13): the two greens alternate on the 5-lane x
+  // 3-third zone grid itself, so the colour breaks ARE the zone breaks.
+  for (let ix = 0; ix < PITCH.zoneX.length - 1; ix++) {
+    for (let iy = 0; iy < PITCH.zoneY.length - 1; iy++) {
+      ctx.fillStyle = (ix + iy) % 2 ? PITCH.colours.pitchLight : PITCH.colours.pitchDark;
+      ctx.fillRect(T.x(PITCH.zoneX[ix]), T.y(PITCH.zoneY[iy]),
+                   (PITCH.zoneX[ix+1]-PITCH.zoneX[ix]) * T.s + 1,
+                   (PITCH.zoneY[iy+1]-PITCH.zoneY[iy]) * T.s + 1);
+    }
   }
   ctx.strokeStyle = "rgba(255,255,255,.92)"; ctx.lineWidth = 2.5;
   ctx.strokeRect(T.x(0), T.y(0), L * T.s, W * T.s);
@@ -52,17 +61,31 @@ function drawPitch(ctx, T, opts = {}) {
   ctx.fillStyle = "#fff";
   [52.5,11,94].forEach(x=>{ctx.beginPath();ctx.arc(T.x(x),T.y(34),3.5,0,Math.PI*2);ctx.fill();});
   if (opts.guides !== false) {
-    ctx.save(); ctx.strokeStyle="rgba(255,255,255,.16)"; ctx.lineWidth=1.5; ctx.setLineDash([7,9]);
-    PITCH.laneY.forEach(y=>line({x:0,y},{x:L,y}));
-    PITCH.thirdX.forEach(x=>line({x,y:0},{x,y:W}));
+    // Zone boundary lines on top of the checkerboard colour breaks.
+    ctx.save(); ctx.strokeStyle="rgba(255,255,255,.35)"; ctx.lineWidth=1.5;
+    PITCH.zoneY.slice(1,-1).forEach(y=>line({x:0,y},{x:L,y}));
+    PITCH.zoneX.slice(1,-1).forEach(x=>line({x,y:0},{x,y:W}));
     ctx.restore();
   }
 }
 // Small icon (radius 11px at 1120px canvas) with number inside, no name label.
-function drawPlayer(ctx, T, posM, {fill, stroke, number, numberColour, radius=11, wedge}={}) {
+function drawPlayer(ctx, T, posM, {fill, stroke, number, numberColour, radius=11, wedge, facing}={}) {
   const p = T.pt(posM);
   ctx.beginPath(); ctx.ellipse(p.x,p.y+12,12,4,0,0,Math.PI*2);
   ctx.fillStyle="rgba(0,0,0,.28)"; ctx.fill();
+  if (facing !== undefined && facing !== null) {
+    // Body-orientation marker (2026-12-13): small triangle just outside
+    // the circle, pointing along `facing` (screen radians, y down).
+    // It never overlaps the shirt number.
+    const ux = Math.cos(facing), uy = Math.sin(facing), px = -uy, py = ux;
+    ctx.beginPath();
+    ctx.moveTo(p.x + ux*(radius+10), p.y + uy*(radius+10));
+    ctx.lineTo(p.x + ux*(radius+1) + px*5, p.y + uy*(radius+1) + py*5);
+    ctx.lineTo(p.x + ux*(radius+1) - px*5, p.y + uy*(radius+1) - py*5);
+    ctx.closePath();
+    ctx.fillStyle = fill; ctx.fill();
+    ctx.lineWidth = 2; ctx.strokeStyle = "#FFFFFF"; ctx.stroke();
+  }
   if (wedge !== undefined) {
     const base = -2.55 + 1.0 * wedge;
     ctx.beginPath(); ctx.moveTo(p.x,p.y); ctx.arc(p.x,p.y,30,base,base+0.85); ctx.closePath();
@@ -78,14 +101,25 @@ function drawPlayer(ctx, T, posM, {fill, stroke, number, numberColour, radius=11
   ctx.textAlign="left"; ctx.textBaseline="alphabetic";
 }
 function drawBall(ctx, T, posM, air=0) {
-  const p = T.pt(posM), lift = air*26, r = 11 + air*3;
+  // White realistic ball (2026-12-13): white body, thick navy outline and
+  // pentagon patches, clipped to the circle. Yellow ball retired.
+  const p = T.pt(posM), lift = air*26, r = 11 + air*3, cy = p.y - lift;
   ctx.beginPath(); ctx.ellipse(p.x,p.y+8,11-air*3,4,0,0,Math.PI*2);
   ctx.fillStyle="rgba(0,0,0,.35)"; ctx.fill();
-  ctx.beginPath(); ctx.arc(p.x,p.y-lift,r,0,Math.PI*2);
-  ctx.fillStyle=PITCH.colours.ball; ctx.fill();
+  ctx.save();
+  ctx.beginPath(); ctx.arc(p.x,cy,r,0,Math.PI*2); ctx.clip();
+  ctx.fillStyle=PITCH.colours.ball; ctx.fillRect(p.x-r,cy-r,2*r,2*r);
+  ctx.fillStyle=PITCH.colours.navy;
+  ctx.beginPath();
+  for (let i=0;i<5;i++){ const a=-Math.PI/2+i*2*Math.PI/5;
+    const vx=p.x+Math.cos(a)*r*0.40, vy=cy+Math.sin(a)*r*0.40;
+    i?ctx.lineTo(vx,vy):ctx.moveTo(vx,vy); }
+  ctx.closePath(); ctx.fill();
+  for (let i=0;i<5;i++){ const a=-Math.PI/2+i*2*Math.PI/5+Math.PI/5;
+    ctx.beginPath(); ctx.arc(p.x+Math.cos(a)*r*0.88, cy+Math.sin(a)*r*0.88, r*0.19, 0, Math.PI*2); ctx.fill(); }
+  ctx.restore();
+  ctx.beginPath(); ctx.arc(p.x,cy,r,0,Math.PI*2);
   ctx.lineWidth=2.5; ctx.strokeStyle=PITCH.colours.navy; ctx.stroke();
-  ctx.beginPath(); ctx.arc(p.x-4,p.y-lift-4,3.5,0,Math.PI*2);
-  ctx.fillStyle="rgba(255,255,255,.85)"; ctx.fill();
 }
 if (typeof module !== "undefined") module.exports = {PITCH, makePitchTransform, drawPitch, drawPlayer, drawBall};
 // --- Overlay parts (2026-12-08 stock expansion) ---

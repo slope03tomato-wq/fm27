@@ -20,6 +20,10 @@
 //             holder=ボール保持者の players 添字 (-1:なし),
 //             ball=[x,y,z] (cm, 元座標系), idx=出場中選手の players 添字配列,
 //             pos=idx と同じ順の [x,y] (cm, 元座標系)
+//             ang=idx と同じ順の身体の向き (度, 2026-12-13追加)。
+//             約束事は実測検証済み (fmlens-facing-angle-investigation-2026-12-10):
+//             0度=ファイル座標の +y (ピッチ縦方向)、時計回り、
+//             方向ベクトルは (sin, cos) (x=幅, y=長さ)。不明は -1。
 //   events  : スコアが変わったフレーム (ゴール) の一覧。
 import fs from 'fs'
 import path from 'path'
@@ -80,7 +84,7 @@ export async function buildReplayData(file) {
     })
   }
 
-  const frames = { dt: [], per: [], score: [], poss: [], holder: [], ball: [], idx: [], pos: [] }
+  const frames = { dt: [], per: [], score: [], poss: [], holder: [], ball: [], idx: [], pos: [], ang: [] }
   const events = []
   let prevScore = null
   for (const f of p.frames) {
@@ -95,14 +99,16 @@ export async function buildReplayData(file) {
     frames.poss.push(f.possessionTeam === 'home' ? 0 : f.possessionTeam === 'away' ? 1 : -1)
     frames.holder.push(f.ballHolderPlayerId != null && indexOf[f.ballHolderPlayerId] != null ? indexOf[f.ballHolderPlayerId] : -1)
     frames.ball.push([f.ballXCentimeters, f.ballYCentimeters, f.ballZCentimeters])
-    const idx = [], pos = []
+    const idx = [], pos = [], ang = []
     for (const pl of f.players) {
       if (!pl.isOnPitch || indexOf[pl.playerId] == null) continue
       idx.push(indexOf[pl.playerId])
       pos.push([Math.round(pl.x * 100), Math.round(pl.y * 100)])
+      ang.push(Number.isFinite(pl.angleDegrees) ? Math.round(pl.angleDegrees) : -1)
     }
     frames.idx.push(idx)
     frames.pos.push(pos)
+    frames.ang.push(ang)
     if (prevScore && (f.home.goals !== prevScore[0] || f.away.goals !== prevScore[1])) {
       events.push({ frame: fi, dt: f.displayTick, period: f.period, home: f.home.goals, away: f.away.goals })
     }

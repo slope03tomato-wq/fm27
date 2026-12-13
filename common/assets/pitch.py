@@ -16,8 +16,13 @@ PITCH = dict(length=105, width=68, halfway=52.5, centre=(52.5, 34),
              goal=dict(y0=30.34, y1=37.66, depth=1.5),
              lane_y=[13.6, 27.2, 40.8, 54.4], third_x=[35, 70])
 NAVY = (11, 37, 53); STEEL = (133, 151, 178); GOLD = (196, 147, 99)
-BALL = (255, 212, 0); WHITE = (255, 255, 255)
+BALL = (255, 255, 255); WHITE = (255, 255, 255)
 PITCH_DARK = (23, 74, 42); PITCH_LIGHT = (30, 92, 52)
+# ゾーン境界 (2026-12-13): 3サード x 境界は 35/70m。5レーン y 境界は
+# 中央線 (y=34) から ±9.16m (中央/ハーフスペース境) と ±20.16m
+# (ハーフスペース/ワイド境) で、13.84/24.84/43.16/54.16m。
+ZONE_X = [0, 35, 70, 105]
+ZONE_Y = [0, 13.84, 24.84, 43.16, 54.16, 68]
 
 
 class Transform:
@@ -30,9 +35,14 @@ class Transform:
 
 def draw_pitch(d, T, guides=True):
     L, W = PITCH["length"], PITCH["width"]
-    for i in range(20):
-        d.rectangle([T.x(i * L / 20), T.y(0), T.x((i + 1) * L / 20) + 1, T.y(W)],
-                    fill=PITCH_LIGHT if i % 2 else PITCH_DARK)
+    # 市松模様 (2026-12-13): 2色の切り替えは 5レーンx3サードのゾーン境界
+    # そのもので行う。セル (ix+iy) の偶奇で交互に塗り、区切りがそのまま
+    # ゾーンの区切りになる。
+    for ix in range(len(ZONE_X) - 1):
+        for iy in range(len(ZONE_Y) - 1):
+            d.rectangle([T.x(ZONE_X[ix]), T.y(ZONE_Y[iy]),
+                         T.x(ZONE_X[ix + 1]) + 1, T.y(ZONE_Y[iy + 1]) + 1],
+                        fill=PITCH_LIGHT if (ix + iy) % 2 else PITCH_DARK)
     d.rectangle([T.x(0), T.y(0), T.x(L), T.y(W)], outline=WHITE, width=3)
     d.line([T.x(52.5), T.y(0), T.x(52.5), T.y(W)], fill=WHITE, width=3)
     r = PITCH["centre_circle_r"] * T.s
@@ -55,19 +65,32 @@ def draw_pitch(d, T, guides=True):
     for x in (52.5, 11, 94):
         d.ellipse([T.x(x) - 3.5, T.y(34) - 3.5, T.x(x) + 3.5, T.y(34) + 3.5], fill=WHITE)
     if guides:
-        for y in PITCH["lane_y"]:
-            for x in range(0, 105, 2):
-                d.line([T.x(x), T.y(y), T.x(min(x + 1, 105)), T.y(y)],
-                       fill=(255, 255, 255, 60), width=2)
-        for x in PITCH["third_x"]:
-            for y in range(0, 68, 2):
-                d.line([T.x(x), T.y(y), T.x(x), T.y(min(y + 1, 68))],
-                       fill=(255, 255, 255, 60), width=2)
+        # ゾーン境界線: 市松の色境界に重ねて細線を引き、区切りを明示する。
+        for y in ZONE_Y[1:-1]:
+            d.line([T.x(0), T.y(y), T.x(L), T.y(y)],
+                   fill=(255, 255, 255, 90), width=2)
+        for x in ZONE_X[1:-1]:
+            d.line([T.x(x), T.y(0), T.x(x), T.y(W)],
+                   fill=(255, 255, 255, 90), width=2)
 
 
-def draw_player(d, T, pos_m, fill, stroke, number, number_colour, font, radius=11, wedge=None):
-    """Small icon with number inside, no name label."""
+def draw_player(d, T, pos_m, fill, stroke, number, number_colour, font, radius=11, wedge=None,
+                facing=None):
+    """Small icon with number inside, no name label.
+
+    facing: 身体の向き (画面座標のラジアン、x右・y下が正の PIL 画面系)。
+    与えられたとき、円の外側に小さな三角矢印を描く (2026-12-13追加)。
+    三角は円の外にだけ出るので背番号とは重ならない。色はアイコンの地色
+    + 白縁で、芝の上でも両チーム分とも見分けられるようにする。
+    """
     x, y = T.pt(pos_m)
+    if facing is not None:
+        ux, uy = math.cos(facing), math.sin(facing)
+        px, py = -uy, ux
+        tip = (x + ux * (radius + 10), y + uy * (radius + 10))
+        b1 = (x + ux * (radius + 1) + px * 5, y + uy * (radius + 1) + py * 5)
+        b2 = (x + ux * (radius + 1) - px * 5, y + uy * (radius + 1) - py * 5)
+        d.polygon([tip, b1, b2], fill=fill, outline=WHITE, width=2)
     if wedge is not None:
         base = math.degrees(-2.55 + 1.0 * wedge); end = base + math.degrees(.85)
         d.pieslice([x - 30, y - 30, x + 30, y + 30], base, end,
@@ -81,12 +104,33 @@ def draw_player(d, T, pos_m, fill, stroke, number, number_colour, font, radius=1
 
 
 def draw_ball(d, T, pos_m, air=0):
+    """白い実物風ボール (2026-12-13): 白地に濃紺の太い輪郭と五角形の
+    パッチ模様。黄色ボールは廃止し、芝・選手アイコンとの区別は
+    輪郭と模様で付ける。空中は従来どおり影を地面に残して高さを示す。"""
     x, y = T.pt(pos_m); lift = air * 26; r = 11 + air * 3
+    cy = y - lift
     d.ellipse([x - 11, y + 4, x + 11, y + 12], fill=(0, 0, 0, 90))
-    d.ellipse([x - r, y - lift - r, x + r, y - lift + r],
-              fill=BALL, outline=NAVY, width=3)
-    d.ellipse([x - 7.5, y - lift - 7.5, x - 0.5, y - lift - 0.5],
-              fill=(255, 255, 255, 215))
+    # 白地+模様は円マスクで切り抜いてから重ね、模様が輪郭の外に出ない
+    from PIL import Image, ImageDraw
+    base = d._image
+    layer = Image.new("RGBA", base.size, (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    ld.ellipse([x - r, cy - r, x + r, cy + r], fill=(255, 255, 255, 255))
+    pent = [(x + (r * 0.40) * math.cos(-math.pi / 2 + i * 2 * math.pi / 5),
+             cy + (r * 0.40) * math.sin(-math.pi / 2 + i * 2 * math.pi / 5))
+            for i in range(5)]
+    ld.polygon(pent, fill=NAVY + (255,))
+    for i in range(5):
+        a = -math.pi / 2 + i * 2 * math.pi / 5 + math.pi / 5
+        sx, sy = x + r * 0.88 * math.cos(a), cy + r * 0.88 * math.sin(a)
+        ld.ellipse([sx - r * 0.19, sy - r * 0.19, sx + r * 0.19, sy + r * 0.19],
+                   fill=NAVY + (255,))
+    mask = Image.new("L", base.size, 0)
+    ImageDraw.Draw(mask).ellipse([x - r, cy - r, x + r, cy + r], fill=255)
+    base.alpha_composite(Image.composite(layer, Image.new("RGBA", base.size, (0, 0, 0, 0)), mask))
+    d.ellipse([x - r, cy - r, x + r, cy + r], outline=NAVY, width=3)
+    d.ellipse([x - r * 0.62, cy - r * 0.80, x - r * 0.20, cy - r * 0.38],
+              fill=(255, 255, 255, 160))
 
 
 # --- Overlay parts (2026-12-08 stock expansion) ---

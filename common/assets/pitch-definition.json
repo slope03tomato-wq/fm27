@@ -1,6 +1,7 @@
 {
   "name": "fm27 common pitch definition",
-  "version": "2026-12-08",
+  "version": "2026-12-13",
+  "changelog_2026-12-13": "Checkerboard: the two greens alternate on the 5-lane x 3-third zone grid (zoneX/zoneY below) so colour breaks are the zone breaks, with thin zone boundary lines on top. Ball is now a white realistic ball (white fill, navy outline, pentagon patches); yellow retired. Player icons gain an optional body-orientation triangle (facing, screen radians) drawn outside the circle.",
   "coordinate_system": {
     "unit": "metre",
     "origin": "top-left corner of pitch",
@@ -59,7 +60,24 @@
       35,
       70
     ],
-    "style": "faint dashed, optional"
+    "style": "faint dashed, optional",
+    "zone_boundaries_m": {
+      "note": "2026-12-13: checkerboard cells and boundary lines use these, not the equal-split guides above. Lane boundaries are centre +/-9.16m (centre/half-space) and +/-20.16m (half-space/wide).",
+      "x": [
+        0,
+        35,
+        70,
+        105
+      ],
+      "y": [
+        0,
+        13.84,
+        24.84,
+        43.16,
+        54.16,
+        68
+      ]
+    }
   },
   "conditional_zone_example": {
     "definition": "depth <=5m from attacking goal line and 14-22m from centre toward the flank",
@@ -81,7 +99,8 @@
     "warn_red_only": "#D64541",
     "pitch_dark": "#174A2A",
     "pitch_light": "#1E5C34",
-    "ball": "#FFD400",
+    "ball": "#FFFFFF",
+    "ball_outline": "#0B2535",
     "line": "#FFFFFF"
   },
   "player_icon": {
@@ -104,9 +123,15 @@
     }
   },
   "ball": {
-    "fill": "#FFD400",
+    "fill": "#FFFFFF",
     "stroke": "#0B2535",
+    "stroke_width": "thick (3px at 1120 canvas)",
+    "pattern": "navy pentagon patches, clipped to the circle (realistic ball look, 2026-12-13)",
     "radius_px_at_1120_canvas": 11
+  },
+  "player_orientation": {
+    "note": "2026-12-13: optional small triangle outside the icon circle pointing along the player's body facing (fmlens angle). Fill = icon fill, white outline; never overlaps the shirt number. Omit when angle is unknown (sentinel).",
+    "fmlens_angle": "degrees, 0 = file +y (pitch length), clockwise; vector (sin, cos) in file (x=width, y=length) coords"
   },
   "rendering": {
     "scale": "use one px-per-metre scale for x and y",

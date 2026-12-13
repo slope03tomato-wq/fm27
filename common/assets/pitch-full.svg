@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-4 -4 113 76" role="img" aria-label="105m x 68m football pitch, full pitch">
 <title>Common full pitch (105m x 68m)</title>
-<desc>Metre coordinates: x 0-105 left to right goal line, y 0-68 top to bottom touchline. Penalty area 16.5x40.32m, goal area 5.5x18.32m, penalty spot 11m, arcs radius 9.15m drawn outside the penalty area only, goal width 7.32m.</desc>
+<desc>Metre coordinates: x 0-105 left to right goal line, y 0-68 top to bottom touchline. Penalty area 16.5x40.32m, goal area 5.5x18.32m, penalty spot 11m, arcs radius 9.15m drawn outside the penalty area only, goal width 7.32m. Checkerboard (2026-12-13): the two greens alternate on the 5-lane x 3-third zone grid (x 0/35/70/105, y 0/13.84/24.84/43.16/54.16/68) so the colour breaks are the zone breaks, with zone boundary lines on top.</desc>
 <rect x="-4" y="-4" width="113" height="76" fill="#0B2535"/>
-<rect x="0.00" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="5.25" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="10.50" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="15.75" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="21.00" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="26.25" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="31.50" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="36.75" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="42.00" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="47.25" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="52.50" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="57.75" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="63.00" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="68.25" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="73.50" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="78.75" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="84.00" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="89.25" y="0" width="5.25" height="68" fill="#1E5C34"/><rect x="94.50" y="0" width="5.25" height="68" fill="#174A2A"/><rect x="99.75" y="0" width="5.25" height="68" fill="#1E5C34"/>
+<rect x="0.00" y="0.00" width="35.00" height="13.84" fill="#174A2A"/><rect x="0.00" y="13.84" width="35.00" height="11.00" fill="#1E5C34"/><rect x="0.00" y="24.84" width="35.00" height="18.32" fill="#174A2A"/><rect x="0.00" y="43.16" width="35.00" height="11.00" fill="#1E5C34"/><rect x="0.00" y="54.16" width="35.00" height="13.84" fill="#174A2A"/><rect x="35.00" y="0.00" width="35.00" height="13.84" fill="#1E5C34"/><rect x="35.00" y="13.84" width="35.00" height="11.00" fill="#174A2A"/><rect x="35.00" y="24.84" width="35.00" height="18.32" fill="#1E5C34"/><rect x="35.00" y="43.16" width="35.00" height="11.00" fill="#174A2A"/><rect x="35.00" y="54.16" width="35.00" height="13.84" fill="#1E5C34"/><rect x="70.00" y="0.00" width="35.00" height="13.84" fill="#174A2A"/><rect x="70.00" y="13.84" width="35.00" height="11.00" fill="#1E5C34"/><rect x="70.00" y="24.84" width="35.00" height="18.32" fill="#174A2A"/><rect x="70.00" y="43.16" width="35.00" height="11.00" fill="#1E5C34"/><rect x="70.00" y="54.16" width="35.00" height="13.84" fill="#174A2A"/>
 <g fill="none" stroke="#FFFFFF" stroke-width="0.28">
 <rect x="0" y="0" width="105" height="68"/>
 <line x1="52.5" y1="0" x2="52.5" y2="68"/>
@@ -19,9 +19,9 @@
 <rect x="105" y="30.34" width="1.5" height="7.32" fill="#FFFFFF"/>
 </g>
 <g fill="#FFFFFF"><circle cx="52.5" cy="34" r="0.35"/><circle cx="11" cy="34" r="0.35"/><circle cx="94" cy="34" r="0.35"/></g>
-<g stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.18" stroke-dasharray="1 1.2">
-<line x1="0" y1="13.6" x2="105" y2="13.6"/><line x1="0" y1="27.2" x2="105" y2="27.2"/>
-<line x1="0" y1="40.8" x2="105" y2="40.8"/><line x1="0" y1="54.4" x2="105" y2="54.4"/>
+<g stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="0.18">
+<line x1="0" y1="13.84" x2="105" y2="13.84"/><line x1="0" y1="24.84" x2="105" y2="24.84"/>
+<line x1="0" y1="43.16" x2="105" y2="43.16"/><line x1="0" y1="54.16" x2="105" y2="54.16"/>
 <line x1="35" y1="0" x2="35" y2="68"/><line x1="70" y1="0" x2="70" y2="68"/>
 </g>
 </svg>

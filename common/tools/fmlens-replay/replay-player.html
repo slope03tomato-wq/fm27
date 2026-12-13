@@ -10,7 +10,7 @@
      ピッチ色背景・黄色ボールはアニメーション標準仕様。 */
   :root{
     --navy:#0B2535; --navy-deep:#071826; --steel:#8597B2; --gold:#C49363;
-    --warn:#D64541; --paper:#EEF2F6; --ink:#E8EEF4; --muted:#B9C6D4; --ball:#FFD400;
+    --warn:#D64541; --paper:#EEF2F6; --ink:#E8EEF4; --muted:#B9C6D4; --ball:#FFFFFF;
     --serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
     --sans:"Hiragino Kaku Gothic ProN","Yu Gothic UI","Noto Sans JP",system-ui,sans-serif;
   }
@@ -106,7 +106,7 @@ const DATA_B64 = "__DATA_B64__";
 const canvas = document.getElementById("pitch");
 const ctx = canvas.getContext("2d");
 const W = canvas.width, H = canvas.height;
-const COL = { navy:"#0B2535", steel:"#8597B2", gold:"#C49363", ball:"#FFD400",
+const COL = { navy:"#0B2535", steel:"#8597B2", gold:"#C49363", ball:"#FFFFFF",
               paper:"#EEF2F6", white:"#FFFFFF", grassA:"#174A2A", grassB:"#1E5C34" };
 let D = null;            // replay data
 let playhead = 0;        // frame index (float)
@@ -142,11 +142,22 @@ function pitchGeom(){
 
 function drawPitch(g){
   const { halfL, halfW } = D.meta;
-  // 芝の縞 (長さ方向12分割)
-  for (let i = 0; i < 12; i++){
-    ctx.fillStyle = i % 2 ? COL.grassB : COL.grassA;
-    ctx.fillRect(g.ox + g.pw/12*i, g.oy, g.pw/12 + 1, g.ph);
+  // 芝は市松模様 (2026-12-13): 2色の切り替えは 5レーンx3サードの
+  // ゾーン境界そのもの。縦 (攻撃方向) は3サード、横は中央から
+  // ±9.16m / ±20.16m のレーン境界で割り、境界線も重ねる。
+  const zx = [-halfL, -halfL + g.L/3, -halfL + 2*g.L/3, halfL];
+  const zy = [-halfW, -20.16, -9.16, 9.16, 20.16, halfW];
+  for (let ix = 0; ix < 3; ix++){
+    for (let iy = 0; iy < 5; iy++){
+      ctx.fillStyle = (ix + iy) % 2 ? COL.grassB : COL.grassA;
+      ctx.fillRect(g.X(zx[ix]), g.Y(zy[iy+1]), (zx[ix+1]-zx[ix])*g.scale + 1, (zy[iy+1]-zy[iy])*g.scale + 1);
+    }
   }
+  ctx.save();
+  ctx.strokeStyle = "rgba(255,255,255,.35)"; ctx.lineWidth = 1.5;
+  for (const y of zy.slice(1,-1)){ ctx.beginPath(); ctx.moveTo(g.X(-halfL), g.Y(y)); ctx.lineTo(g.X(halfL), g.Y(y)); ctx.stroke(); }
+  for (const x of zx.slice(1,-1)){ ctx.beginPath(); ctx.moveTo(g.X(x), g.Y(-halfW)); ctx.lineTo(g.X(x), g.Y(halfW)); ctx.stroke(); }
+  ctx.restore();
   ctx.strokeStyle = COL.white; ctx.lineWidth = 2.5;
   ctx.strokeRect(g.ox, g.oy, g.pw, g.ph);
   const line = (x1,y1,x2,y2) => { ctx.beginPath(); ctx.moveTo(g.X(x1),g.Y(y1)); ctx.lineTo(g.X(x2),g.Y(y2)); ctx.stroke(); };
@@ -212,6 +223,14 @@ function frameMap(fi){
   for (let i = 0; i < idx.length; i++) m.set(idx[i], pos[i]);
   return m;
 }
+function angMap(fi){
+  const m = new Map();
+  if (!D.frames.ang) return m;
+  const idx = D.frames.idx[fi], ang = D.frames.ang[fi];
+  for (let i = 0; i < idx.length; i++) m.set(idx[i], ang[i]);
+  return m;
+}
+const cr = (p0,p1,p2,p3,t) => 0.5*((2*p1) + (-p0+p2)*t + (2*p0-5*p1+4*p2-p3)*t*t + (-p0+3*p1-3*p2+p3)*t*t*t);
 
 function draw(){
   if (!D) return;
@@ -226,10 +245,22 @@ function draw(){
   const holder = D.frames.holder[fi];
   const focusSide = D.meta.focusSide;
 
-  const drawPlayer = (pi, xCm, yCm) => {
+  const drawPlayer = (pi, xCm, yCm, facing) => {
     const pl = D.players[pi];
     const [mx, my] = toPitch(xCm/100, yCm/100, period);
     const cx = g.X(mx), cy = g.Y(my), R = 11;
+    if (facing !== null && facing !== undefined){
+      // 身体の向き (2026-12-13): 円の外側の小三角。背番号とは重ならない。
+      const ux = Math.cos(facing), uy = Math.sin(facing), px = -uy, py = ux;
+      ctx.beginPath();
+      ctx.moveTo(cx + ux*(R+10), cy + uy*(R+10));
+      ctx.lineTo(cx + ux*(R+1) + px*5, cy + uy*(R+1) + py*5);
+      ctx.lineTo(cx + ux*(R+1) - px*5, cy + uy*(R+1) - py*5);
+      ctx.closePath();
+      ctx.fillStyle = pl.isGK ? COL.gold : (pl.team === focusSide ? COL.steel : COL.navy);
+      ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = COL.white; ctx.stroke();
+    }
     ctx.beginPath(); ctx.ellipse(cx, cy + R - 2, R, 4, 0, 0, Math.PI*2);
     ctx.fillStyle = "rgba(0,0,0,.45)"; ctx.fill();
     if (pi === holder){
@@ -249,25 +280,61 @@ function draw(){
     ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
   };
 
-  // 補間: 両フレームにいる選手は線形補間、片方だけならその位置
+  // 補間 (2026-12-13): 位置は前後4フレームの Catmull-Rom、片方だけなら
+  // その位置。身体の向きは最短弧補間し、画面ベクトルへ変換する
+  // (dx ∝ cos*d, dy ∝ sin*d。d は攻撃方向係数)。
+  const mapP = frameMap(Math.max(0, fi - 1)), mapN = frameMap(Math.min(D.meta.frameCount - 1, fj + 1));
+  const angA = angMap(fi), angB = angMap(fj);
+  const dir = dirOf(period);
   const all = new Set([...mapA.keys(), ...mapB.keys()]);
   for (const pi of all){
     const a = mapA.get(pi), b = mapB.get(pi);
-    if (a && b) drawPlayer(pi, lerp(a[0],b[0],k), lerp(a[1],b[1],k));
-    else if (a) drawPlayer(pi, a[0], a[1]);
-    else drawPlayer(pi, b[0], b[1]);
+    let x, y;
+    const p0 = mapP.get(pi), p3 = mapN.get(pi);
+    if (a && b && p0 && p3){ x = cr(p0[0],a[0],b[0],p3[0],k); y = cr(p0[1],a[1],b[1],p3[1],k); }
+    else if (a && b){ x = lerp(a[0],b[0],k); y = lerp(a[1],b[1],k); }
+    else if (a){ x = a[0]; y = a[1]; }
+    else { x = b[0]; y = b[1]; }
+    let facing = null;
+    const aa = angA.get(pi), ab = angB.get(pi);
+    if (aa !== undefined && aa >= 0 && ab !== undefined && ab >= 0){
+      const diff = ((ab - aa + 540) % 360) - 180;
+      const th = (aa + diff * k) * Math.PI / 180;
+      facing = Math.atan2(Math.sin(th) * dir, Math.cos(th) * dir);
+    } else if ((aa !== undefined && aa >= 0) || (ab !== undefined && ab >= 0)){
+      const th = (aa >= 0 ? aa : ab) * Math.PI / 180;
+      facing = Math.atan2(Math.sin(th) * dir, Math.cos(th) * dir);
+    }
+    drawPlayer(pi, x, y, facing);
   }
 
-  // ボール (黄色、高さは影と浮きで表現)
+  // ボール (白い実物風、2026-12-13。黄色は廃止。高さは影と浮きで表現)
   const ba = D.frames.ball[fi], bb = D.frames.ball[fj];
-  const bx = lerp(ba[0],bb[0],k)/100, by = lerp(ba[1],bb[1],k)/100, bz = lerp(ba[2],bb[2],k)/100;
+  const bp = D.frames.ball[Math.max(0, fi - 1)], bn = D.frames.ball[Math.min(D.meta.frameCount - 1, fj + 1)];
+  const bx = cr(bp[0],ba[0],bb[0],bn[0],k)/100, by = cr(bp[1],ba[1],bb[1],bn[1],k)/100, bz = cr(bp[2],ba[2],bb[2],bn[2],k)/100;
   const [bmx, bmy] = toPitch(bx, by, period);
   const bcx = g.X(bmx), bcy = g.Y(bmy);
   const lift = Math.min(bz, 6) * g.scale * 0.55;
+  const br = 8 + Math.min(bz,6)*0.5, bcyL = bcy - lift;
   ctx.beginPath(); ctx.ellipse(bcx, bcy + 5, 9, 3.5, 0, 0, Math.PI*2);
   ctx.fillStyle = "rgba(0,0,0,.5)"; ctx.fill();
-  ctx.beginPath(); ctx.arc(bcx, bcy - lift, 8 + Math.min(bz,6)*0.5, 0, Math.PI*2);
-  ctx.fillStyle = COL.ball; ctx.fill();
+  ctx.save();
+  ctx.beginPath(); ctx.arc(bcx, bcyL, br, 0, Math.PI*2); ctx.clip();
+  ctx.fillStyle = COL.ball; ctx.fillRect(bcx - br, bcyL - br, 2*br, 2*br);
+  ctx.fillStyle = COL.navy;
+  ctx.beginPath();
+  for (let i = 0; i < 5; i++){
+    const a = -Math.PI/2 + i*2*Math.PI/5;
+    const vx = bcx + Math.cos(a)*br*0.40, vy = bcyL + Math.sin(a)*br*0.40;
+    if (i) ctx.lineTo(vx, vy); else ctx.moveTo(vx, vy);
+  }
+  ctx.closePath(); ctx.fill();
+  for (let i = 0; i < 5; i++){
+    const a = -Math.PI/2 + i*2*Math.PI/5 + Math.PI/5;
+    ctx.beginPath(); ctx.arc(bcx + Math.cos(a)*br*0.88, bcyL + Math.sin(a)*br*0.88, br*0.19, 0, Math.PI*2); ctx.fill();
+  }
+  ctx.restore();
+  ctx.beginPath(); ctx.arc(bcx, bcyL, br, 0, Math.PI*2);
   ctx.lineWidth = 2.5; ctx.strokeStyle = COL.navy; ctx.stroke();
 
   // HUD
@@ -390,7 +457,7 @@ function init(data){
     '<span><span class="dot" style="background:#8597B2"></span>' + focusName + '（画面右へ攻撃）</span>' +
     '<span><span class="dot" style="background:#0B2535"></span>' + oppName + '</span>' +
     '<span><span class="dot" style="background:#C49363"></span>GK</span>' +
-    '<span><span class="dot" style="background:#FFD400"></span>ボール</span>' +
+    '<span><span class="dot" style="background:#FFFFFF;border:1px solid #0B2535"></span>ボール</span>' +
     '<span>白い破線リング＝ボール保持者</span>';
   const rosterHtml = side => {
     const list = D.players.filter(p => p.team === side)
