@@ -1,0 +1,1472 @@
+{
+ "targets": [
+  "F-05",
+  "T-12",
+  "T-09",
+  "T-11",
+  "T-21",
+  "T-17",
+  "T-18",
+  "T-19",
+  "T-22",
+  "F-13",
+  "F-14"
+ ],
+ "excluded_on_hold": [
+  "T-01",
+  "T-02",
+  "T-04",
+  "T-16"
+ ],
+ "results": [
+  {
+   "id": "F-05",
+   "file": "U-05.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": false,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 2053,
+    "2": 2977,
+    "3": 5257,
+    "4": 1975,
+    "5": 306,
+    "6": 85
+   },
+   "C_thin_sections": [
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 9,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 9,
+   "E_hyp_details": [
+    {
+     "title": "A：「確保→出直し」の形そのものが効く（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：後ろに出せる奪取自体が良い局面の印（選択効果）（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "C：奪取の質（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "D：2本目が本丸（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：同一局面シュート率という指標の産物（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "F：位置による条件付け（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "G：受け手の質と誰へ出したか（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "H：相手の再プレスと指示の産物（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "I：「1本目なし」141局面を除いた選択（新規、2026-12-10）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": false,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": false,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": false,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 8,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": true,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": false
+  },
+  {
+   "id": "T-12",
+   "file": "U-12.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": true,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 2008,
+    "2": 4848,
+    "3": 6805,
+    "4": 2317,
+    "5": 634,
+    "6": 249
+   },
+   "C_thin_sections": [],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 11,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 11,
+   "E_hyp_details": [
+    {
+     "title": "A：ロング配球は競り合いに委ねられ、自軍の形で保持が始まらない（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：ロングが選ばれる局面自体が苦しい局面の印（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "C：到達後の人数（既存）",
+     "hyp8_present": [
+      "理由",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "D：回避の価値（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：目的は陣地回復であり、達成している（§4の分岐を取り込み、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "F：定義の産物（30mの境界と配球の種類の混在）（新規、2026-12-10）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "G：受け手の向きと第一タッチ（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "H：GK個人差（IwasakiとIkeda）（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "I：スコア・相手のプレス指示の交絡（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "J：守り切った直後のGKの長い配球は、候補がいても競り合いで失われる（T-04から移行、2026-12-11）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "K：頻度の差は、前を向いて受けられる形の少なさで説明される（2026-12-11対照から）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": false,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": true,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": false,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 9,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": false,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": true
+  },
+  {
+   "id": "T-09",
+   "file": "U-09.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": true,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 706,
+    "2": 2792,
+    "3": 3460,
+    "4": 2072,
+    "5": 444,
+    "6": 132
+   },
+   "C_thin_sections": [
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 6,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 6,
+   "E_hyp_details": [
+    {
+     "title": "A：プレスの配置がワイドの出口を空けており、中央を閉じる代償である",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：出口を通されるのはGKが落ち着いて蹴れる条件のときだけ",
+     "hyp8_present": [
+      "理由",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "C：相手の質（GKのキック精度と受け手）で完了率が決まる",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "D：通されても損は小さい（損失の置き場所）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：ワイドは1人で拾う形で、こぼれの2枚目が薄い",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "F：ハイプレスと下げる守備ラインの間の空きに出口がある",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": true,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": false,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": false,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 6,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": false,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": true
+  },
+  {
+   "id": "T-11",
+   "file": "U-11.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": false,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 1787,
+    "2": 2858,
+    "3": 4774,
+    "4": 2027,
+    "5": 224,
+    "6": 98
+   },
+   "C_thin_sections": [
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 10,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 10,
+   "E_hyp_details": [
+    {
+     "title": "A：キッカー差が無駄を作っている（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：こぼれ回収の準備が無駄を作っている（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "C：配置の問題（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "D：セカンドフェーズの設計（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：完了率そのもの（§4の分岐を取り込み、2026-12-10）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "F：小標本と軌道分類の定義（新規、2026-12-10）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "G：相手の守備方式とGK（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "H：コーナーの発生文脈（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "I：委任の範囲（アシスタントの既定の産物）（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "J：回収後の変換（2026-12-11新規）",
+     "hyp8_present": [
+      "理由",
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 3,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": false,
+   "F3_if_not_reached_in_s5": false,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": true,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": false,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 8,
+   "X_s5_future_reaggregation": false,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": true,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": true
+  },
+  {
+   "id": "T-21",
+   "file": "T-21.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": true,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 2112,
+    "2": 1567,
+    "3": 4230,
+    "4": 1764,
+    "5": 401,
+    "6": 110
+   },
+   "C_thin_sections": [
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 9,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 9,
+   "E_hyp_details": [
+    {
+     "title": "A：中央の喪失は配置によらず代償が大きい",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：代償は喪失瞬間の配置で決まる",
+     "hyp8_present": [
+      "理由",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "C：中央以外の低さはレストディフェンスの形（強みの裏面）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "D：中央以外の低さは相手の選び方",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：シュート15回の偏り（事後の畳み方と多重比較）",
+     "hyp8_present": [
+      "理由",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "F：喪失の種類の混在",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "G：直前保持が短い喪失が重い（事後の小仮説）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "H：中央へ入れた見返りが代償を上回る",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "I：定義の産物",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": true,
+   "F1b_new_sample_in_s1": true,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": false,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": false,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": true,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 3,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": false,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": true
+  },
+  {
+   "id": "T-17",
+   "file": "U-17.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": false,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 871,
+    "2": 2070,
+    "3": 4119,
+    "4": 1523,
+    "5": 202,
+    "6": 70
+   },
+   "C_thin_sections": [
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 9,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 9,
+   "E_hyp_details": [
+    {
+     "title": "A：Hazekawaが受け手のハブで、不在だと循環が細る（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：不在区間は試合状況（リードして守る時間帯）に偏っている（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "C：周囲の信頼（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "D：区間の偏り（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：代替の「型」の不在（§4の分岐を取り込み、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "F：同時に変わった編成（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "G：疲労の時計（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "H：役割と指示が代替に渡っていない（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "I：相手対策の変化（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": true,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": false,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": true,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 9,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": true,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": false
+  },
+  {
+   "id": "T-18",
+   "file": "U-18.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": false,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 857,
+    "2": 2881,
+    "3": 4382,
+    "4": 1644,
+    "5": 277,
+    "6": 93
+   },
+   "C_thin_sections": [
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 9,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 9,
+   "E_hyp_details": [
+    {
+     "title": "A：関与は少なくても決定の質が高い（効率の再現）（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：関与を増やす余地がある（受領位置の問題）（既存）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "C：シュート選択の質（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "D：引きつけの貢献（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：関与の少なさが効率の条件（§4の分岐を取り込み、2026-12-10）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "F：小標本と平均への回帰（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "G：供給の質とセットプレーの混入（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "H：相手・スコア・時間帯の文脈（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "I：役割（CFD）と指示の産物（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": false,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": false,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": false,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 9,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": true,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": true
+  },
+  {
+   "id": "T-19",
+   "file": "U-19.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": false,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 438,
+    "2": 1608,
+    "3": 3946,
+    "4": 1327,
+    "5": 987,
+    "6": 86
+   },
+   "C_thin_sections": [
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 9,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 9,
+   "E_hyp_details": [
+    {
+     "title": "A：密度は起用時間帯（終盤の交代出場）に支えられている（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：受け手・供給役としての実質的な密度（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "C：投入時点の効果（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "D：選択の偏り（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：役割の限定による密度（§4の分岐を取り込み、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "F：相手・スコアの偏り（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "G：同時に出ている味方の編成（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "H：密度の物差しの産物（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "I：小標本と平均への回帰（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": true,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": true,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": true,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": false,
+   "X_hyp_denominator_word": 9,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": false,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": false
+  },
+  {
+   "id": "T-22",
+   "file": "T-22.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": true,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 773,
+    "2": 792,
+    "3": 373,
+    "4": 303,
+    "5": 279,
+    "6": 93
+   },
+   "C_thin_sections": [
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 0,
+   "E_hyp_table_only": true,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 0,
+   "E_hyp_details": [],
+   "F1_new_sample_only_in_s5": true,
+   "F1b_new_sample_in_s1": true,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": true,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": false,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": true,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 0,
+   "X_s5_future_reaggregation": false,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": false,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": false
+  },
+  {
+   "id": "F-13",
+   "file": "U-13.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": true,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 1156,
+    "2": 5533,
+    "3": 3915,
+    "4": 2035,
+    "5": 633,
+    "6": 466
+   },
+   "C_thin_sections": [],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": false,
+   "E_hyp_block_count": 6,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 6,
+   "E_hyp_details": [
+    {
+     "title": "A：終盤は打たせる場所を選べており、本数の割に軽い",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：スコア状態の交絡",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "C：交代と疲労の時計（谷の60〜75分と、その後の本数）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "D：帯の切り方と小標本の偶然",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "E：セットプレー起点の混入と局面の定義",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "F：試合が開くのは両軍共通で、差は重さの非対称だけ",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": false,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": false,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": true,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 6,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": true,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": true
+  },
+  {
+   "id": "F-14",
+   "file": "U-14.md",
+   "A_mgmt_exists": false,
+   "A1_mode": false,
+   "A2_viewpoint_id": false,
+   "A3_gamemodel_id": false,
+   "A4_coverage": false,
+   "A5_ref_status_version": false,
+   "A6_mirror_field": false,
+   "A7_denominator_flow_field": false,
+   "B_header": {
+    "分類": true,
+    "区分": true,
+    "状態": true,
+    "重要度": false,
+    "出所": true,
+    "運用": true
+   },
+   "C_sections": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true
+   },
+   "C_section_chars": {
+    "1": 1003,
+    "2": 1812,
+    "3": 3785,
+    "4": 2310,
+    "5": 167,
+    "6": 44
+   },
+   "C_thin_sections": [
+    "5",
+    "6"
+   ],
+   "D1_denominator_flow_in_s1": false,
+   "D1b_denominator_numbers_in_s1": true,
+   "D2_independent_obs_in_s1": false,
+   "D2b_match_opp_player_counts_in_s1": false,
+   "D3_exclusion_before_after_in_s1": true,
+   "E_hyp_block_count": 8,
+   "E_hyp_table_only": false,
+   "E_hyp8_full_count": 0,
+   "E_old4_full_count": 8,
+   "E_hyp_details": [
+    {
+     "title": "A：追う側が前に出る分、後ろが空く（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "B：ビハインドは強い相手との試合に偏っている（既存）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "C：再形成の遅れ（既存）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "D：スコアが開くと守備側の主導権が落ちる（新規、2026-12-10）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "E：時間帯の交絡（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "F：交代と指示変更の産物（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    },
+    {
+     "title": "G：小標本とxGの裾、局面の定義（新規、2026-12-10）",
+     "hyp8_present": [
+      "母数",
+      "反証条件"
+     ],
+     "hyp8_count": 2,
+     "old4_count": 4
+    },
+    {
+     "title": "H：相手側の戦い方の変化（新規、2026-12-10）",
+     "hyp8_present": [
+      "反証条件"
+     ],
+     "hyp8_count": 1,
+     "old4_count": 4
+    }
+   ],
+   "F1_new_sample_only_in_s5": false,
+   "F1b_new_sample_in_s1": false,
+   "F2_required_n_in_s5": true,
+   "F3_if_not_reached_in_s5": false,
+   "G1_sections_ascending": true,
+   "G2_judgement_impossible_phrase": false,
+   "G2b_inseparable_phrase": true,
+   "G2c_will_not_judge_phrase": true,
+   "X_s1_starts_9matches": true,
+   "X_s1_flow_substance": true,
+   "X_hyp_denominator_word": 8,
+   "X_s5_future_reaggregation": true,
+   "X_s6_cannot": true,
+   "X_s6_next_trigger": true,
+   "X_s4_inseparable_stated": true,
+   "H_status_version_anywhere": false,
+   "H_vp_anywhere": false,
+   "H_mirror_in_body": true
+  }
+ ]
+}

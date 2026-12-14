@@ -201,7 +201,8 @@ for date, M in matches.items():
 
 # --- 守り切った直後（254局面由来）と移行8局面
 box = GATES["detail"]["box_seqs"]
-assert len(box) == 254
+BASELINE_DATES = {"2029-08-26","2029-09-01","2029-09-16","2029-09-22","2029-09-26","2029-10-07","2029-10-13","2029-10-20","2029-10-24"}  # Q-147当日分: 門は既存9試合分の部分集合で再現（Q-132と同形）
+assert len([s for s in box if s["date"] in BASELINE_DATES]) == 254
 gk_names = {}
 for s in box:
     fd = s.get("first_distribution")
@@ -227,7 +228,7 @@ for s in box:
                        fd=fd, box_minute=s["minute"])
 
 c37 = [s for s in box if s.get("exit_candidate") and s.get("first_distribution")]
-assert len(c37) == 37
+assert len([s for s in c37 if s["date"] in BASELINE_DATES]) == 37
 migrated8 = {}
 for s in c37:
     fd = s["first_distribution"]
@@ -241,7 +242,7 @@ for s in c37:
     if fd["actor_pid"] in gk_names and not fd.get("receiver_recorded") \
             and fd["type"] in FM.PASS_TYPES:
         migrated8[(s["date"], fd["tick"])] = group
-assert len(migrated8) == 8, migrated8
+assert len([k for k in migrated8 if k[0] in BASELINE_DATES]) == 8, migrated8
 
 
 def short_outlets(M, e):

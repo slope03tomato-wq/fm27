@@ -1,0 +1,221 @@
+{
+ "definition": "フリー受領=S1(相手4m超)。成功=受け手記録あり(receiver_recorded)。定義は元チェーン t12-gk-success-failure-reasons のまま",
+ "reproduction": {
+  "baseline_rows": 288,
+  "reason_mismatches_vs_original": 0
+ },
+ "sendai": {
+  "ノジマ": {
+   "n": 17,
+   "success": 12,
+   "free": 9,
+   "free_pct_of_all": 52.9,
+   "free_pct_of_success": 75.0,
+   "reasons": {
+    "近くまでは来たが体は入っていない": 2,
+    "フリーで受けた（相手4m超）": 9,
+    "競り合い成立したが負けた": 2,
+    "相手は近くにいたが届かなかった（2〜4m）": 1,
+    "付かれていたが収めた（相手2m以内）": 2,
+    "競り合いすら届いていない": 1
+   },
+   "bands": {
+    "30m未満": {
+     "n": 9,
+     "success": 9,
+     "free": 9,
+     "free_pct_of_band": 100.0
+    },
+    "30〜40m": {
+     "n": 2,
+     "success": 0,
+     "free": 0,
+     "free_pct_of_band": 0.0
+    },
+    "40〜50m": {
+     "n": 2,
+     "success": 2,
+     "free": 0,
+     "free_pct_of_band": 0.0
+    },
+    "50m以上": {
+     "n": 4,
+     "success": 1,
+     "free": 0,
+     "free_pct_of_band": 0.0
+    }
+   }
+  },
+  "相手": {
+   "n": 24,
+   "success": 15,
+   "free": 12,
+   "free_pct_of_all": 50.0,
+   "free_pct_of_success": 80.0,
+   "reasons": {
+    "フリーで受けた（相手4m超）": 12,
+    "競り合いすら届いていない": 4,
+    "近くまでは来たが体は入っていない": 3,
+    "競り合い成立したが負けた": 1,
+    "付かれていたが収めた（相手2m以内）": 2,
+    "相手は近くにいたが届かなかった（2〜4m）": 1,
+    "途中で切られた（代理）": 1
+   },
+   "bands": {
+    "30m未満": {
+     "n": 9,
+     "success": 9,
+     "free": 9,
+     "free_pct_of_band": 100.0
+    },
+    "30〜40m": {
+     "n": 2,
+     "success": 1,
+     "free": 1,
+     "free_pct_of_band": 50.0
+    },
+    "40〜50m": {
+     "n": 3,
+     "success": 3,
+     "free": 2,
+     "free_pct_of_band": 66.7
+    },
+    "50m以上": {
+     "n": 10,
+     "success": 2,
+     "free": 0,
+     "free_pct_of_band": 0.0
+    }
+   }
+  }
+ },
+ "sendai_both": {
+  "n": 41,
+  "success": 27,
+  "free": 21,
+  "free_pct_of_all": 51.2,
+  "free_pct_of_success": 77.8,
+  "reasons": {
+   "近くまでは来たが体は入っていない": 5,
+   "フリーで受けた（相手4m超）": 21,
+   "競り合い成立したが負けた": 3,
+   "相手は近くにいたが届かなかった（2〜4m）": 2,
+   "付かれていたが収めた（相手2m以内）": 4,
+   "競り合いすら届いていない": 5,
+   "途中で切られた（代理）": 1
+  },
+  "bands": {
+   "30m未満": {
+    "n": 18,
+    "success": 18,
+    "free": 18,
+    "free_pct_of_band": 100.0
+   },
+   "30〜40m": {
+    "n": 4,
+    "success": 1,
+    "free": 1,
+    "free_pct_of_band": 25.0
+   },
+   "40〜50m": {
+    "n": 5,
+    "success": 5,
+    "free": 2,
+    "free_pct_of_band": 40.0
+   },
+   "50m以上": {
+    "n": 14,
+    "success": 3,
+    "free": 0,
+    "free_pct_of_band": 0.0
+   }
+  }
+ },
+ "baseline9": {
+  "ノジマ": {
+   "n": 128,
+   "success": 87,
+   "free": 71,
+   "free_pct_of_all": 55.5,
+   "free_pct_of_success": 81.6,
+   "reasons": {
+    "フリーで受けた（相手4m超）": 71,
+    "相手は近くにいたが届かなかった（2〜4m）": 9,
+    "競り合い成立したが負けた": 17,
+    "付かれていたが収めた（相手2m以内）": 7,
+    "競り合いすら届いていない": 8,
+    "途中で切られた（代理）": 10,
+    "近くまでは来たが体は入っていない": 5,
+    "ピッチ外": 1
+   },
+   "bands": {
+    "30m未満": {
+     "n": 55,
+     "success": 55,
+     "free": 55,
+     "free_pct_of_band": 100.0
+    },
+    "30〜40m": {
+     "n": 15,
+     "success": 15,
+     "free": 14,
+     "free_pct_of_band": 93.3
+    },
+    "40〜50m": {
+     "n": 16,
+     "success": 11,
+     "free": 2,
+     "free_pct_of_band": 12.5
+    },
+    "50m以上": {
+     "n": 42,
+     "success": 6,
+     "free": 0,
+     "free_pct_of_band": 0.0
+    }
+   }
+  },
+  "相手": {
+   "n": 160,
+   "success": 126,
+   "free": 114,
+   "free_pct_of_all": 71.2,
+   "free_pct_of_success": 90.5,
+   "reasons": {
+    "フリーで受けた（相手4m超）": 114,
+    "競り合い成立したが負けた": 13,
+    "近くまでは来たが体は入っていない": 5,
+    "競り合いすら届いていない": 11,
+    "相手は近くにいたが届かなかった（2〜4m）": 3,
+    "付かれていたが収めた（相手2m以内）": 9,
+    "途中で切られた（代理）": 5
+   },
+   "bands": {
+    "30m未満": {
+     "n": 101,
+     "success": 101,
+     "free": 101,
+     "free_pct_of_band": 100.0
+    },
+    "30〜40m": {
+     "n": 8,
+     "success": 8,
+     "free": 7,
+     "free_pct_of_band": 87.5
+    },
+    "40〜50m": {
+     "n": 14,
+     "success": 8,
+     "free": 4,
+     "free_pct_of_band": 28.6
+    },
+    "50m以上": {
+     "n": 37,
+     "success": 9,
+     "free": 2,
+     "free_pct_of_band": 5.4
+    }
+   }
+  }
+ }
+}

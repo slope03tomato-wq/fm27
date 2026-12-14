@@ -89,6 +89,16 @@
     "home": 123,
     "away": 122
    }
+  },
+  {
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "nojima": "away",
+   "beleza": false,
+   "seqs": {
+    "home": 111,
+    "away": 114
+   }
   }
  ],
  "xg_diag": {
@@ -235,34 +245,50 @@
     "step_before_shot": 0,
     "unmatched_steps": 0
    }
+  },
+  "2029-10-27": {
+   "home": {
+    "shots": 5,
+    "xg_steps": 5,
+    "matched": 5,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "away": {
+    "shots": 16,
+    "xg_steps": 16,
+    "matched": 16,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
   }
  },
  "A_nojima_losses": {
   "all": {
-   "n": 840,
-   "reach_final": 272,
-   "reach_final_pct": 32.4,
-   "box": 97,
-   "box_pct": 11.5,
-   "shot_n": 15,
+   "n": 942,
+   "reach_final": 300,
+   "reach_final_pct": 31.8,
+   "box": 103,
+   "box_pct": 10.9,
+   "shot_n": 17,
    "shot_pct": 1.8,
-   "shots": 16,
+   "shots": 18,
    "goals": 1,
-   "xg_total": 1.469,
-   "xg_per": 0.0017
+   "xg_total": 1.519,
+   "xg_per": 0.0016
   },
   "beleza_excl": {
-   "n": 665,
-   "reach_final": 218,
-   "reach_final_pct": 32.8,
-   "box": 69,
-   "box_pct": 10.4,
-   "shot_n": 12,
+   "n": 767,
+   "reach_final": 246,
+   "reach_final_pct": 32.1,
+   "box": 75,
+   "box_pct": 9.8,
+   "shot_n": 14,
    "shot_pct": 1.8,
-   "shots": 12,
+   "shots": 14,
    "goals": 0,
-   "xg_total": 1.045,
-   "xg_per": 0.0016
+   "xg_total": 1.095,
+   "xg_per": 0.0014
   },
   "beleza_only": {
    "n": 175,
@@ -279,124 +305,124 @@
   },
   "by_third": {
    "自陣サード": {
-    "n": 36,
-    "reach_final": 36,
+    "n": 41,
+    "reach_final": 41,
     "reach_final_pct": 100.0,
-    "box": 17,
-    "box_pct": 47.2,
+    "box": 18,
+    "box_pct": 43.9,
     "shot_n": 1,
-    "shot_pct": 2.8,
+    "shot_pct": 2.4,
     "shots": 1,
     "goals": 0,
     "xg_total": 0.284,
-    "xg_per": 0.0079
+    "xg_per": 0.0069
    },
    "ミドルサード": {
-    "n": 254,
-    "reach_final": 128,
-    "reach_final_pct": 50.4,
-    "box": 51,
-    "box_pct": 20.1,
-    "shot_n": 11,
-    "shot_pct": 4.3,
-    "shots": 12,
+    "n": 286,
+    "reach_final": 140,
+    "reach_final_pct": 49.0,
+    "box": 53,
+    "box_pct": 18.5,
+    "shot_n": 12,
+    "shot_pct": 4.2,
+    "shots": 13,
     "goals": 1,
-    "xg_total": 1.036,
-    "xg_per": 0.0041
+    "xg_total": 1.07,
+    "xg_per": 0.0037
    },
    "ファイナルサード": {
-    "n": 550,
-    "reach_final": 108,
-    "reach_final_pct": 19.6,
-    "box": 29,
-    "box_pct": 5.3,
-    "shot_n": 3,
-    "shot_pct": 0.5,
-    "shots": 3,
+    "n": 615,
+    "reach_final": 119,
+    "reach_final_pct": 19.3,
+    "box": 32,
+    "box_pct": 5.2,
+    "shot_n": 4,
+    "shot_pct": 0.7,
+    "shots": 4,
     "goals": 0,
-    "xg_total": 0.149,
+    "xg_total": 0.166,
     "xg_per": 0.0003
    }
   },
   "by_third_beleza_excl": {
    "自陣サード": {
-    "n": 29,
-    "reach_final": 29,
+    "n": 34,
+    "reach_final": 34,
     "reach_final_pct": 100.0,
-    "box": 14,
-    "box_pct": 48.3,
+    "box": 15,
+    "box_pct": 44.1,
     "shot_n": 1,
-    "shot_pct": 3.4,
+    "shot_pct": 2.9,
     "shots": 1,
     "goals": 0,
     "xg_total": 0.284,
-    "xg_per": 0.0098
+    "xg_per": 0.0083
    },
    "ミドルサード": {
-    "n": 197,
-    "reach_final": 97,
-    "reach_final_pct": 49.2,
-    "box": 35,
-    "box_pct": 17.8,
-    "shot_n": 8,
-    "shot_pct": 4.1,
-    "shots": 8,
+    "n": 229,
+    "reach_final": 109,
+    "reach_final_pct": 47.6,
+    "box": 37,
+    "box_pct": 16.2,
+    "shot_n": 9,
+    "shot_pct": 3.9,
+    "shots": 9,
     "goals": 0,
-    "xg_total": 0.612,
-    "xg_per": 0.0031
+    "xg_total": 0.646,
+    "xg_per": 0.0028
    },
    "ファイナルサード": {
-    "n": 439,
-    "reach_final": 92,
-    "reach_final_pct": 21.0,
-    "box": 20,
+    "n": 504,
+    "reach_final": 103,
+    "reach_final_pct": 20.4,
+    "box": 23,
     "box_pct": 4.6,
-    "shot_n": 3,
-    "shot_pct": 0.7,
-    "shots": 3,
+    "shot_n": 4,
+    "shot_pct": 0.8,
+    "shots": 4,
     "goals": 0,
-    "xg_total": 0.149,
+    "xg_total": 0.166,
     "xg_per": 0.0003
    }
   },
   "by_lane": {
    "中央": {
-    "n": 286,
-    "reach_final": 96,
-    "reach_final_pct": 33.6,
-    "box": 39,
-    "box_pct": 13.6,
+    "n": 332,
+    "reach_final": 106,
+    "reach_final_pct": 31.9,
+    "box": 42,
+    "box_pct": 12.7,
     "shot_n": 10,
-    "shot_pct": 3.5,
+    "shot_pct": 3.0,
     "shots": 10,
     "goals": 1,
     "xg_total": 1.104,
-    "xg_per": 0.0039
+    "xg_per": 0.0033
    },
    "ハーフスペース": {
-    "n": 240,
-    "reach_final": 91,
-    "reach_final_pct": 37.9,
-    "box": 35,
-    "box_pct": 14.6,
-    "shot_n": 2,
-    "shot_pct": 0.8,
-    "shots": 2,
+    "n": 264,
+    "reach_final": 101,
+    "reach_final_pct": 38.3,
+    "box": 36,
+    "box_pct": 13.6,
+    "shot_n": 3,
+    "shot_pct": 1.1,
+    "shots": 3,
     "goals": 0,
-    "xg_total": 0.086,
+    "xg_total": 0.102,
     "xg_per": 0.0004
    },
    "ワイド": {
-    "n": 314,
-    "reach_final": 85,
-    "reach_final_pct": 27.1,
-    "box": 23,
-    "box_pct": 7.3,
-    "shot_n": 3,
-    "shot_pct": 1.0,
-    "shots": 4,
+    "n": 346,
+    "reach_final": 93,
+    "reach_final_pct": 26.9,
+    "box": 25,
+    "box_pct": 7.2,
+    "shot_n": 4,
+    "shot_pct": 1.2,
+    "shots": 5,
     "goals": 0,
-    "xg_total": 0.279,
+    "xg_total": 0.314,
     "xg_per": 0.0009
    }
   },
@@ -415,11 +441,11 @@
     "xg_per": 0.0405
    },
    "自陣サード×ハーフスペース": {
-    "n": 10,
-    "reach_final": 10,
+    "n": 12,
+    "reach_final": 12,
     "reach_final_pct": 100.0,
     "box": 8,
-    "box_pct": 80.0,
+    "box_pct": 66.7,
     "shot_n": 0,
     "shot_pct": 0.0,
     "shots": 0,
@@ -428,11 +454,11 @@
     "xg_per": 0.0
    },
    "自陣サード×ワイド": {
-    "n": 19,
-    "reach_final": 19,
+    "n": 22,
+    "reach_final": 22,
     "reach_final_pct": 100.0,
-    "box": 3,
-    "box_pct": 15.8,
+    "box": 4,
+    "box_pct": 18.2,
     "shot_n": 0,
     "shot_pct": 0.0,
     "shots": 0,
@@ -441,76 +467,76 @@
     "xg_per": 0.0
    },
    "ミドルサード×中央": {
-    "n": 85,
-    "reach_final": 52,
-    "reach_final_pct": 61.2,
-    "box": 24,
-    "box_pct": 28.2,
+    "n": 93,
+    "reach_final": 57,
+    "reach_final_pct": 61.3,
+    "box": 25,
+    "box_pct": 26.9,
     "shot_n": 6,
-    "shot_pct": 7.1,
+    "shot_pct": 6.5,
     "shots": 6,
     "goals": 1,
     "xg_total": 0.67,
-    "xg_per": 0.0079
+    "xg_per": 0.0072
    },
    "ミドルサード×ハーフスペース": {
-    "n": 70,
-    "reach_final": 40,
-    "reach_final_pct": 57.1,
+    "n": 80,
+    "reach_final": 44,
+    "reach_final_pct": 55.0,
     "box": 15,
-    "box_pct": 21.4,
+    "box_pct": 18.8,
     "shot_n": 2,
-    "shot_pct": 2.9,
+    "shot_pct": 2.5,
     "shots": 2,
     "goals": 0,
     "xg_total": 0.086,
-    "xg_per": 0.0012
+    "xg_per": 0.0011
    },
    "ミドルサード×ワイド": {
-    "n": 99,
-    "reach_final": 36,
-    "reach_final_pct": 36.4,
-    "box": 12,
-    "box_pct": 12.1,
-    "shot_n": 3,
-    "shot_pct": 3.0,
-    "shots": 4,
+    "n": 113,
+    "reach_final": 39,
+    "reach_final_pct": 34.5,
+    "box": 13,
+    "box_pct": 11.5,
+    "shot_n": 4,
+    "shot_pct": 3.5,
+    "shots": 5,
     "goals": 0,
-    "xg_total": 0.279,
+    "xg_total": 0.314,
     "xg_per": 0.0028
    },
    "ファイナルサード×中央": {
-    "n": 194,
-    "reach_final": 37,
-    "reach_final_pct": 19.1,
-    "box": 9,
-    "box_pct": 4.6,
+    "n": 232,
+    "reach_final": 42,
+    "reach_final_pct": 18.1,
+    "box": 11,
+    "box_pct": 4.7,
     "shot_n": 3,
-    "shot_pct": 1.5,
+    "shot_pct": 1.3,
     "shots": 3,
     "goals": 0,
     "xg_total": 0.149,
-    "xg_per": 0.0008
+    "xg_per": 0.0006
    },
    "ファイナルサード×ハーフスペース": {
-    "n": 160,
-    "reach_final": 41,
-    "reach_final_pct": 25.6,
-    "box": 12,
-    "box_pct": 7.5,
-    "shot_n": 0,
-    "shot_pct": 0.0,
-    "shots": 0,
+    "n": 172,
+    "reach_final": 45,
+    "reach_final_pct": 26.2,
+    "box": 13,
+    "box_pct": 7.6,
+    "shot_n": 1,
+    "shot_pct": 0.6,
+    "shots": 1,
     "goals": 0,
-    "xg_total": 0,
-    "xg_per": 0.0
+    "xg_total": 0.016,
+    "xg_per": 0.0001
    },
    "ファイナルサード×ワイド": {
-    "n": 196,
-    "reach_final": 30,
-    "reach_final_pct": 15.3,
+    "n": 211,
+    "reach_final": 32,
+    "reach_final_pct": 15.2,
     "box": 8,
-    "box_pct": 4.1,
+    "box_pct": 3.8,
     "shot_n": 0,
     "shot_pct": 0.0,
     "shots": 0,
@@ -520,11 +546,11 @@
    }
   },
   "after_own_shot": {
-   "n": 54,
+   "n": 66,
    "reach_final": 4,
-   "reach_final_pct": 7.4,
+   "reach_final_pct": 6.1,
    "box": 1,
-   "box_pct": 1.9,
+   "box_pct": 1.5,
    "shot_n": 0,
    "shot_pct": 0.0,
    "shots": 0,
@@ -533,35 +559,35 @@
    "xg_per": 0.0
   },
   "no_own_shot": {
-   "n": 786,
-   "reach_final": 268,
-   "reach_final_pct": 34.1,
-   "box": 96,
-   "box_pct": 12.2,
-   "shot_n": 15,
+   "n": 876,
+   "reach_final": 296,
+   "reach_final_pct": 33.8,
+   "box": 102,
+   "box_pct": 11.6,
+   "shot_n": 17,
    "shot_pct": 1.9,
-   "shots": 16,
+   "shots": 18,
    "goals": 1,
-   "xg_total": 1.469,
-   "xg_per": 0.0019
+   "xg_total": 1.519,
+   "xg_per": 0.0017
   },
   "regained_5s_by_third": {
    "自陣サード": {
-    "n": 36,
-    "k": 9,
-    "pct": 25.0,
-    "gainer_seq_sec_med": 24.6
+    "n": 41,
+    "k": 11,
+    "pct": 26.8,
+    "gainer_seq_sec_med": 17.0
    },
    "ミドルサード": {
-    "n": 254,
-    "k": 54,
-    "pct": 21.3,
-    "gainer_seq_sec_med": 12.8
+    "n": 286,
+    "k": 65,
+    "pct": 22.7,
+    "gainer_seq_sec_med": 12.9
    },
    "ファイナルサード": {
-    "n": 550,
-    "k": 94,
-    "pct": 17.1,
+    "n": 615,
+    "k": 108,
+    "pct": 17.6,
     "gainer_seq_sec_med": 23.2
    }
   },
@@ -682,122 +708,135 @@
     "goals": 0,
     "xg_total": 0.063,
     "xg_per": 0.0006
+   },
+   "2029-10-27": {
+    "n": 102,
+    "reach_final": 28,
+    "reach_final_pct": 27.5,
+    "box": 6,
+    "box_pct": 5.9,
+    "shot_n": 2,
+    "shot_pct": 2.0,
+    "shots": 2,
+    "goals": 0,
+    "xg_total": 0.05,
+    "xg_per": 0.0005
    }
   },
   "shot_window_duplicates": 0,
-  "unique_shots_in_windows": 16,
+  "unique_shots_in_windows": 18,
   "posthoc": {
    "central": {
-    "n": 286,
-    "reach_final": 96,
-    "reach_final_pct": 33.6,
-    "box": 39,
-    "box_pct": 13.6,
+    "n": 332,
+    "reach_final": 106,
+    "reach_final_pct": 31.9,
+    "box": 42,
+    "box_pct": 12.7,
     "shot_n": 10,
-    "shot_pct": 3.5,
+    "shot_pct": 3.0,
     "shots": 10,
     "goals": 1,
     "xg_total": 1.104,
-    "xg_per": 0.0039
+    "xg_per": 0.0033
    },
    "noncentral": {
-    "n": 554,
-    "reach_final": 176,
+    "n": 610,
+    "reach_final": 194,
     "reach_final_pct": 31.8,
-    "box": 58,
-    "box_pct": 10.5,
-    "shot_n": 5,
-    "shot_pct": 0.9,
-    "shots": 6,
+    "box": 61,
+    "box_pct": 10.0,
+    "shot_n": 7,
+    "shot_pct": 1.1,
+    "shots": 8,
     "goals": 0,
-    "xg_total": 0.365,
+    "xg_total": 0.416,
     "xg_per": 0.0007
    },
    "central_beleza_excl": {
-    "n": 223,
-    "reach_final": 77,
-    "reach_final_pct": 34.5,
-    "box": 31,
-    "box_pct": 13.9,
+    "n": 269,
+    "reach_final": 87,
+    "reach_final_pct": 32.3,
+    "box": 34,
+    "box_pct": 12.6,
     "shot_n": 9,
-    "shot_pct": 4.0,
+    "shot_pct": 3.3,
     "shots": 9,
     "goals": 0,
     "xg_total": 0.928,
-    "xg_per": 0.0042
+    "xg_per": 0.0035
    },
    "noncentral_beleza_excl": {
-    "n": 442,
-    "reach_final": 141,
+    "n": 498,
+    "reach_final": 159,
     "reach_final_pct": 31.9,
-    "box": 38,
-    "box_pct": 8.6,
-    "shot_n": 3,
-    "shot_pct": 0.7,
-    "shots": 3,
+    "box": 41,
+    "box_pct": 8.2,
+    "shot_n": 5,
+    "shot_pct": 1.0,
+    "shots": 5,
     "goals": 0,
-    "xg_total": 0.116,
+    "xg_total": 0.166,
     "xg_per": 0.0003
    },
    "middle_central_beleza_excl": {
-    "n": 64,
-    "reach_final": 39,
-    "reach_final_pct": 60.9,
-    "box": 18,
-    "box_pct": 28.1,
+    "n": 72,
+    "reach_final": 44,
+    "reach_final_pct": 61.1,
+    "box": 19,
+    "box_pct": 26.4,
     "shot_n": 5,
-    "shot_pct": 7.8,
+    "shot_pct": 6.9,
     "shots": 5,
     "goals": 0,
     "xg_total": 0.495,
-    "xg_per": 0.0077
+    "xg_per": 0.0069
    },
    "middle_noncentral": {
-    "n": 169,
-    "reach_final": 76,
-    "reach_final_pct": 45.0,
-    "box": 27,
-    "box_pct": 16.0,
-    "shot_n": 5,
-    "shot_pct": 3.0,
-    "shots": 6,
+    "n": 193,
+    "reach_final": 83,
+    "reach_final_pct": 43.0,
+    "box": 28,
+    "box_pct": 14.5,
+    "shot_n": 6,
+    "shot_pct": 3.1,
+    "shots": 7,
     "goals": 0,
-    "xg_total": 0.365,
-    "xg_per": 0.0022
+    "xg_total": 0.4,
+    "xg_per": 0.0021
    },
    "prev_seq_le10s": {
-    "n": 293,
-    "reach_final": 122,
-    "reach_final_pct": 41.6,
-    "box": 53,
-    "box_pct": 18.1,
+    "n": 332,
+    "reach_final": 131,
+    "reach_final_pct": 39.5,
+    "box": 54,
+    "box_pct": 16.3,
     "shot_n": 8,
-    "shot_pct": 2.7,
+    "shot_pct": 2.4,
     "shots": 9,
     "goals": 1,
     "xg_total": 0.914,
-    "xg_per": 0.0031
+    "xg_per": 0.0028
    },
    "prev_seq_gt10s": {
-    "n": 547,
-    "reach_final": 150,
-    "reach_final_pct": 27.4,
-    "box": 44,
+    "n": 610,
+    "reach_final": 169,
+    "reach_final_pct": 27.7,
+    "box": 49,
     "box_pct": 8.0,
-    "shot_n": 7,
-    "shot_pct": 1.3,
-    "shots": 7,
+    "shot_n": 9,
+    "shot_pct": 1.5,
+    "shots": 9,
     "goals": 0,
-    "xg_total": 0.555,
+    "xg_total": 0.605,
     "xg_per": 0.001
    },
    "prev_seq_le10s_by_third": {
     "自陣サード": {
-     "n": 28,
-     "reach_final": 28,
+     "n": 32,
+     "reach_final": 32,
      "reach_final_pct": 100.0,
-     "box": 16,
-     "box_pct": 57.1,
+     "box": 17,
+     "box_pct": 53.1,
      "shot_n": 0,
      "shot_pct": 0.0,
      "shots": 0,
@@ -806,24 +845,24 @@
      "xg_per": 0.0
     },
     "ミドルサード": {
-     "n": 146,
-     "reach_final": 73,
-     "reach_final_pct": 50.0,
+     "n": 164,
+     "reach_final": 78,
+     "reach_final_pct": 47.6,
      "box": 32,
-     "box_pct": 21.9,
+     "box_pct": 19.5,
      "shot_n": 8,
-     "shot_pct": 5.5,
+     "shot_pct": 4.9,
      "shots": 9,
      "goals": 1,
      "xg_total": 0.914,
-     "xg_per": 0.0063
+     "xg_per": 0.0056
     },
     "ファイナルサード": {
-     "n": 119,
+     "n": 136,
      "reach_final": 21,
-     "reach_final_pct": 17.6,
+     "reach_final_pct": 15.4,
      "box": 5,
-     "box_pct": 4.2,
+     "box_pct": 3.7,
      "shot_n": 0,
      "shot_pct": 0.0,
      "shots": 0,
@@ -834,42 +873,42 @@
    },
    "prev_seq_gt10s_by_third": {
     "自陣サード": {
-     "n": 8,
-     "reach_final": 8,
+     "n": 9,
+     "reach_final": 9,
      "reach_final_pct": 100.0,
      "box": 1,
-     "box_pct": 12.5,
+     "box_pct": 11.1,
      "shot_n": 1,
-     "shot_pct": 12.5,
+     "shot_pct": 11.1,
      "shots": 1,
      "goals": 0,
      "xg_total": 0.284,
-     "xg_per": 0.0355
+     "xg_per": 0.0315
     },
     "ミドルサード": {
-     "n": 108,
-     "reach_final": 55,
-     "reach_final_pct": 50.9,
-     "box": 19,
-     "box_pct": 17.6,
-     "shot_n": 3,
-     "shot_pct": 2.8,
-     "shots": 3,
+     "n": 122,
+     "reach_final": 62,
+     "reach_final_pct": 50.8,
+     "box": 21,
+     "box_pct": 17.2,
+     "shot_n": 4,
+     "shot_pct": 3.3,
+     "shots": 4,
      "goals": 0,
-     "xg_total": 0.122,
-     "xg_per": 0.0011
+     "xg_total": 0.156,
+     "xg_per": 0.0013
     },
     "ファイナルサード": {
-     "n": 431,
-     "reach_final": 87,
-     "reach_final_pct": 20.2,
-     "box": 24,
+     "n": 479,
+     "reach_final": 98,
+     "reach_final_pct": 20.5,
+     "box": 27,
      "box_pct": 5.6,
-     "shot_n": 3,
-     "shot_pct": 0.7,
-     "shots": 3,
+     "shot_n": 4,
+     "shot_pct": 0.8,
+     "shots": 4,
      "goals": 0,
-     "xg_total": 0.149,
+     "xg_total": 0.166,
      "xg_per": 0.0003
     }
    }
@@ -877,30 +916,30 @@
  },
  "A_opponent_losses_mirror": {
   "all": {
-   "n": 845,
-   "reach_final": 376,
-   "reach_final_pct": 44.5,
-   "box": 127,
-   "box_pct": 15.0,
-   "shot_n": 20,
-   "shot_pct": 2.4,
-   "shots": 20,
-   "goals": 4,
-   "xg_total": 4.472,
-   "xg_per": 0.0053
+   "n": 948,
+   "reach_final": 426,
+   "reach_final_pct": 44.9,
+   "box": 145,
+   "box_pct": 15.3,
+   "shot_n": 24,
+   "shot_pct": 2.5,
+   "shots": 24,
+   "goals": 6,
+   "xg_total": 4.971,
+   "xg_per": 0.0052
   },
   "beleza_excl": {
-   "n": 668,
-   "reach_final": 302,
-   "reach_final_pct": 45.2,
-   "box": 102,
-   "box_pct": 15.3,
-   "shot_n": 19,
-   "shot_pct": 2.8,
-   "shots": 19,
-   "goals": 4,
-   "xg_total": 4.368,
-   "xg_per": 0.0065
+   "n": 771,
+   "reach_final": 352,
+   "reach_final_pct": 45.7,
+   "box": 120,
+   "box_pct": 15.6,
+   "shot_n": 23,
+   "shot_pct": 3.0,
+   "shots": 23,
+   "goals": 6,
+   "xg_total": 4.867,
+   "xg_per": 0.0063
   },
   "beleza_only": {
    "n": 177,
@@ -917,225 +956,225 @@
   },
   "by_third": {
    "自陣サード": {
-    "n": 50,
-    "reach_final": 50,
+    "n": 53,
+    "reach_final": 53,
     "reach_final_pct": 100.0,
-    "box": 24,
-    "box_pct": 48.0,
-    "shot_n": 5,
-    "shot_pct": 10.0,
-    "shots": 5,
-    "goals": 0,
-    "xg_total": 1.132,
-    "xg_per": 0.0226
+    "box": 25,
+    "box_pct": 47.2,
+    "shot_n": 7,
+    "shot_pct": 13.2,
+    "shots": 7,
+    "goals": 1,
+    "xg_total": 1.367,
+    "xg_per": 0.0258
    },
    "ミドルサード": {
-    "n": 340,
-    "reach_final": 209,
-    "reach_final_pct": 61.5,
-    "box": 79,
-    "box_pct": 23.2,
-    "shot_n": 10,
-    "shot_pct": 2.9,
-    "shots": 10,
-    "goals": 2,
-    "xg_total": 2.035,
-    "xg_per": 0.006
+    "n": 394,
+    "reach_final": 247,
+    "reach_final_pct": 62.7,
+    "box": 95,
+    "box_pct": 24.1,
+    "shot_n": 12,
+    "shot_pct": 3.0,
+    "shots": 12,
+    "goals": 3,
+    "xg_total": 2.299,
+    "xg_per": 0.0058
    },
    "ファイナルサード": {
-    "n": 455,
-    "reach_final": 117,
-    "reach_final_pct": 25.7,
-    "box": 24,
-    "box_pct": 5.3,
+    "n": 501,
+    "reach_final": 126,
+    "reach_final_pct": 25.1,
+    "box": 25,
+    "box_pct": 5.0,
     "shot_n": 5,
-    "shot_pct": 1.1,
+    "shot_pct": 1.0,
     "shots": 5,
     "goals": 2,
     "xg_total": 1.305,
-    "xg_per": 0.0029
+    "xg_per": 0.0026
    }
   },
   "by_third_beleza_excl": {
    "自陣サード": {
-    "n": 42,
-    "reach_final": 42,
+    "n": 45,
+    "reach_final": 45,
     "reach_final_pct": 100.0,
-    "box": 20,
-    "box_pct": 47.6,
-    "shot_n": 5,
-    "shot_pct": 11.9,
-    "shots": 5,
-    "goals": 0,
-    "xg_total": 1.132,
-    "xg_per": 0.027
+    "box": 21,
+    "box_pct": 46.7,
+    "shot_n": 7,
+    "shot_pct": 15.6,
+    "shots": 7,
+    "goals": 1,
+    "xg_total": 1.367,
+    "xg_per": 0.0304
    },
    "ミドルサード": {
-    "n": 277,
-    "reach_final": 170,
-    "reach_final_pct": 61.4,
-    "box": 61,
-    "box_pct": 22.0,
-    "shot_n": 10,
+    "n": 331,
+    "reach_final": 208,
+    "reach_final_pct": 62.8,
+    "box": 77,
+    "box_pct": 23.3,
+    "shot_n": 12,
     "shot_pct": 3.6,
-    "shots": 10,
-    "goals": 2,
-    "xg_total": 2.035,
-    "xg_per": 0.0073
+    "shots": 12,
+    "goals": 3,
+    "xg_total": 2.299,
+    "xg_per": 0.0069
    },
    "ファイナルサード": {
-    "n": 349,
-    "reach_final": 90,
-    "reach_final_pct": 25.8,
-    "box": 21,
-    "box_pct": 6.0,
+    "n": 395,
+    "reach_final": 99,
+    "reach_final_pct": 25.1,
+    "box": 22,
+    "box_pct": 5.6,
     "shot_n": 4,
-    "shot_pct": 1.1,
+    "shot_pct": 1.0,
     "shots": 4,
     "goals": 2,
     "xg_total": 1.201,
-    "xg_per": 0.0034
+    "xg_per": 0.003
    }
   },
   "by_lane": {
    "中央": {
-    "n": 268,
-    "reach_final": 114,
-    "reach_final_pct": 42.5,
-    "box": 37,
-    "box_pct": 13.8,
-    "shot_n": 6,
-    "shot_pct": 2.2,
-    "shots": 6,
-    "goals": 1,
-    "xg_total": 1.246,
-    "xg_per": 0.0047
+    "n": 299,
+    "reach_final": 129,
+    "reach_final_pct": 43.1,
+    "box": 43,
+    "box_pct": 14.4,
+    "shot_n": 7,
+    "shot_pct": 2.3,
+    "shots": 7,
+    "goals": 2,
+    "xg_total": 1.479,
+    "xg_per": 0.0049
    },
    "ハーフスペース": {
-    "n": 235,
-    "reach_final": 114,
-    "reach_final_pct": 48.5,
-    "box": 36,
-    "box_pct": 15.3,
-    "shot_n": 5,
-    "shot_pct": 2.1,
-    "shots": 5,
-    "goals": 1,
-    "xg_total": 1.13,
-    "xg_per": 0.0048
+    "n": 267,
+    "reach_final": 131,
+    "reach_final_pct": 49.1,
+    "box": 44,
+    "box_pct": 16.5,
+    "shot_n": 7,
+    "shot_pct": 2.6,
+    "shots": 7,
+    "goals": 2,
+    "xg_total": 1.393,
+    "xg_per": 0.0052
    },
    "ワイド": {
-    "n": 342,
-    "reach_final": 148,
-    "reach_final_pct": 43.3,
-    "box": 54,
-    "box_pct": 15.8,
-    "shot_n": 9,
+    "n": 382,
+    "reach_final": 166,
+    "reach_final_pct": 43.5,
+    "box": 58,
+    "box_pct": 15.2,
+    "shot_n": 10,
     "shot_pct": 2.6,
-    "shots": 9,
+    "shots": 10,
     "goals": 2,
-    "xg_total": 2.096,
-    "xg_per": 0.0061
+    "xg_total": 2.099,
+    "xg_per": 0.0055
    }
   },
   "by_third_lane": {
    "自陣サード×中央": {
-    "n": 11,
-    "reach_final": 11,
+    "n": 12,
+    "reach_final": 12,
     "reach_final_pct": 100.0,
-    "box": 6,
-    "box_pct": 54.5,
-    "shot_n": 1,
-    "shot_pct": 9.1,
-    "shots": 1,
-    "goals": 0,
-    "xg_total": 0.077,
-    "xg_per": 0.007
+    "box": 7,
+    "box_pct": 58.3,
+    "shot_n": 2,
+    "shot_pct": 16.7,
+    "shots": 2,
+    "goals": 1,
+    "xg_total": 0.31,
+    "xg_per": 0.0258
    },
    "自陣サード×ハーフスペース": {
-    "n": 8,
-    "reach_final": 8,
+    "n": 9,
+    "reach_final": 9,
     "reach_final_pct": 100.0,
     "box": 5,
-    "box_pct": 62.5,
+    "box_pct": 55.6,
     "shot_n": 1,
-    "shot_pct": 12.5,
+    "shot_pct": 11.1,
     "shots": 1,
     "goals": 0,
     "xg_total": 0.101,
-    "xg_per": 0.0126
+    "xg_per": 0.0112
    },
    "自陣サード×ワイド": {
-    "n": 31,
-    "reach_final": 31,
+    "n": 32,
+    "reach_final": 32,
     "reach_final_pct": 100.0,
     "box": 13,
-    "box_pct": 41.9,
-    "shot_n": 3,
-    "shot_pct": 9.7,
-    "shots": 3,
+    "box_pct": 40.6,
+    "shot_n": 4,
+    "shot_pct": 12.5,
+    "shots": 4,
     "goals": 0,
-    "xg_total": 0.954,
-    "xg_per": 0.0308
+    "xg_total": 0.957,
+    "xg_per": 0.0299
    },
    "ミドルサード×中央": {
-    "n": 99,
-    "reach_final": 62,
-    "reach_final_pct": 62.6,
-    "box": 24,
-    "box_pct": 24.2,
+    "n": 115,
+    "reach_final": 74,
+    "reach_final_pct": 64.3,
+    "box": 28,
+    "box_pct": 24.3,
     "shot_n": 2,
-    "shot_pct": 2.0,
+    "shot_pct": 1.7,
     "shots": 2,
     "goals": 0,
     "xg_total": 0.285,
-    "xg_per": 0.0029
+    "xg_per": 0.0025
    },
    "ミドルサード×ハーフスペース": {
-    "n": 100,
-    "reach_final": 68,
-    "reach_final_pct": 68.0,
-    "box": 25,
-    "box_pct": 25.0,
-    "shot_n": 4,
-    "shot_pct": 4.0,
-    "shots": 4,
-    "goals": 1,
-    "xg_total": 1.03,
-    "xg_per": 0.0103
+    "n": 115,
+    "reach_final": 80,
+    "reach_final_pct": 69.6,
+    "box": 33,
+    "box_pct": 28.7,
+    "shot_n": 6,
+    "shot_pct": 5.2,
+    "shots": 6,
+    "goals": 2,
+    "xg_total": 1.293,
+    "xg_per": 0.0112
    },
    "ミドルサード×ワイド": {
-    "n": 141,
-    "reach_final": 79,
-    "reach_final_pct": 56.0,
-    "box": 30,
-    "box_pct": 21.3,
+    "n": 164,
+    "reach_final": 93,
+    "reach_final_pct": 56.7,
+    "box": 34,
+    "box_pct": 20.7,
     "shot_n": 4,
-    "shot_pct": 2.8,
+    "shot_pct": 2.4,
     "shots": 4,
     "goals": 1,
     "xg_total": 0.72,
-    "xg_per": 0.0051
+    "xg_per": 0.0044
    },
    "ファイナルサード×中央": {
-    "n": 158,
-    "reach_final": 41,
-    "reach_final_pct": 25.9,
-    "box": 7,
-    "box_pct": 4.4,
+    "n": 172,
+    "reach_final": 43,
+    "reach_final_pct": 25.0,
+    "box": 8,
+    "box_pct": 4.7,
     "shot_n": 3,
-    "shot_pct": 1.9,
+    "shot_pct": 1.7,
     "shots": 3,
     "goals": 1,
     "xg_total": 0.884,
-    "xg_per": 0.0056
+    "xg_per": 0.0051
    },
    "ファイナルサード×ハーフスペース": {
-    "n": 127,
-    "reach_final": 38,
-    "reach_final_pct": 29.9,
+    "n": 143,
+    "reach_final": 42,
+    "reach_final_pct": 29.4,
     "box": 6,
-    "box_pct": 4.7,
+    "box_pct": 4.2,
     "shot_n": 0,
     "shot_pct": 0.0,
     "shots": 0,
@@ -1144,25 +1183,25 @@
     "xg_per": 0.0
    },
    "ファイナルサード×ワイド": {
-    "n": 170,
-    "reach_final": 38,
-    "reach_final_pct": 22.4,
+    "n": 186,
+    "reach_final": 41,
+    "reach_final_pct": 22.0,
     "box": 11,
-    "box_pct": 6.5,
+    "box_pct": 5.9,
     "shot_n": 2,
-    "shot_pct": 1.2,
+    "shot_pct": 1.1,
     "shots": 2,
     "goals": 1,
     "xg_total": 0.421,
-    "xg_per": 0.0025
+    "xg_per": 0.0023
    }
   },
   "after_own_shot": {
-   "n": 33,
+   "n": 36,
    "reach_final": 2,
-   "reach_final_pct": 6.1,
+   "reach_final_pct": 5.6,
    "box": 1,
-   "box_pct": 3.0,
+   "box_pct": 2.8,
    "shot_n": 0,
    "shot_pct": 0.0,
    "shots": 0,
@@ -1171,36 +1210,36 @@
    "xg_per": 0.0
   },
   "no_own_shot": {
-   "n": 812,
-   "reach_final": 374,
-   "reach_final_pct": 46.1,
-   "box": 126,
-   "box_pct": 15.5,
-   "shot_n": 20,
-   "shot_pct": 2.5,
-   "shots": 20,
-   "goals": 4,
-   "xg_total": 4.472,
+   "n": 912,
+   "reach_final": 424,
+   "reach_final_pct": 46.5,
+   "box": 144,
+   "box_pct": 15.8,
+   "shot_n": 24,
+   "shot_pct": 2.6,
+   "shots": 24,
+   "goals": 6,
+   "xg_total": 4.971,
    "xg_per": 0.0055
   },
   "regained_5s_by_third": {
    "自陣サード": {
-    "n": 50,
-    "k": 10,
-    "pct": 20.0,
-    "gainer_seq_sec_med": 9.1
+    "n": 53,
+    "k": 12,
+    "pct": 22.6,
+    "gainer_seq_sec_med": 9.0
    },
    "ミドルサード": {
-    "n": 340,
-    "k": 82,
+    "n": 394,
+    "k": 95,
     "pct": 24.1,
-    "gainer_seq_sec_med": 13.5
+    "gainer_seq_sec_med": 13.1
    },
    "ファイナルサード": {
-    "n": 455,
-    "k": 56,
-    "pct": 12.3,
-    "gainer_seq_sec_med": 24.5
+    "n": 501,
+    "k": 68,
+    "pct": 13.6,
+    "gainer_seq_sec_med": 24.0
    }
   },
   "per_match": {
@@ -1320,148 +1359,161 @@
     "goals": 0,
     "xg_total": 0.02,
     "xg_per": 0.0002
+   },
+   "2029-10-27": {
+    "n": 103,
+    "reach_final": 50,
+    "reach_final_pct": 48.5,
+    "box": 18,
+    "box_pct": 17.5,
+    "shot_n": 4,
+    "shot_pct": 3.9,
+    "shots": 4,
+    "goals": 2,
+    "xg_total": 0.498,
+    "xg_per": 0.0048
    }
   },
-  "shot_window_duplicates": 1,
-  "unique_shots_in_windows": 19,
+  "shot_window_duplicates": 2,
+  "unique_shots_in_windows": 22,
   "posthoc": {
    "central": {
-    "n": 268,
-    "reach_final": 114,
-    "reach_final_pct": 42.5,
-    "box": 37,
-    "box_pct": 13.8,
-    "shot_n": 6,
-    "shot_pct": 2.2,
-    "shots": 6,
-    "goals": 1,
-    "xg_total": 1.246,
-    "xg_per": 0.0047
+    "n": 299,
+    "reach_final": 129,
+    "reach_final_pct": 43.1,
+    "box": 43,
+    "box_pct": 14.4,
+    "shot_n": 7,
+    "shot_pct": 2.3,
+    "shots": 7,
+    "goals": 2,
+    "xg_total": 1.479,
+    "xg_per": 0.0049
    },
    "noncentral": {
-    "n": 577,
-    "reach_final": 262,
-    "reach_final_pct": 45.4,
-    "box": 90,
-    "box_pct": 15.6,
-    "shot_n": 14,
-    "shot_pct": 2.4,
-    "shots": 14,
-    "goals": 3,
-    "xg_total": 3.226,
-    "xg_per": 0.0056
+    "n": 649,
+    "reach_final": 297,
+    "reach_final_pct": 45.8,
+    "box": 102,
+    "box_pct": 15.7,
+    "shot_n": 17,
+    "shot_pct": 2.6,
+    "shots": 17,
+    "goals": 4,
+    "xg_total": 3.492,
+    "xg_per": 0.0054
    },
    "central_beleza_excl": {
-    "n": 205,
-    "reach_final": 89,
-    "reach_final_pct": 43.4,
-    "box": 28,
-    "box_pct": 13.7,
-    "shot_n": 6,
-    "shot_pct": 2.9,
-    "shots": 6,
-    "goals": 1,
-    "xg_total": 1.246,
-    "xg_per": 0.0061
+    "n": 236,
+    "reach_final": 104,
+    "reach_final_pct": 44.1,
+    "box": 34,
+    "box_pct": 14.4,
+    "shot_n": 7,
+    "shot_pct": 3.0,
+    "shots": 7,
+    "goals": 2,
+    "xg_total": 1.479,
+    "xg_per": 0.0063
    },
    "noncentral_beleza_excl": {
-    "n": 463,
-    "reach_final": 213,
-    "reach_final_pct": 46.0,
-    "box": 74,
-    "box_pct": 16.0,
-    "shot_n": 13,
-    "shot_pct": 2.8,
-    "shots": 13,
-    "goals": 3,
-    "xg_total": 3.122,
-    "xg_per": 0.0067
+    "n": 535,
+    "reach_final": 248,
+    "reach_final_pct": 46.4,
+    "box": 86,
+    "box_pct": 16.1,
+    "shot_n": 16,
+    "shot_pct": 3.0,
+    "shots": 16,
+    "goals": 4,
+    "xg_total": 3.388,
+    "xg_per": 0.0063
    },
    "middle_central_beleza_excl": {
-    "n": 79,
-    "reach_final": 49,
-    "reach_final_pct": 62.0,
-    "box": 19,
-    "box_pct": 24.1,
+    "n": 95,
+    "reach_final": 61,
+    "reach_final_pct": 64.2,
+    "box": 23,
+    "box_pct": 24.2,
     "shot_n": 2,
-    "shot_pct": 2.5,
+    "shot_pct": 2.1,
     "shots": 2,
     "goals": 0,
     "xg_total": 0.285,
-    "xg_per": 0.0036
+    "xg_per": 0.003
    },
    "middle_noncentral": {
-    "n": 241,
-    "reach_final": 147,
-    "reach_final_pct": 61.0,
-    "box": 55,
-    "box_pct": 22.8,
-    "shot_n": 8,
-    "shot_pct": 3.3,
-    "shots": 8,
-    "goals": 2,
-    "xg_total": 1.75,
-    "xg_per": 0.0073
+    "n": 279,
+    "reach_final": 173,
+    "reach_final_pct": 62.0,
+    "box": 67,
+    "box_pct": 24.0,
+    "shot_n": 10,
+    "shot_pct": 3.6,
+    "shots": 10,
+    "goals": 3,
+    "xg_total": 2.013,
+    "xg_per": 0.0072
    },
    "prev_seq_le10s": {
-    "n": 266,
-    "reach_final": 150,
-    "reach_final_pct": 56.4,
-    "box": 54,
-    "box_pct": 20.3,
-    "shot_n": 8,
-    "shot_pct": 3.0,
-    "shots": 8,
-    "goals": 1,
-    "xg_total": 1.222,
-    "xg_per": 0.0046
+    "n": 300,
+    "reach_final": 171,
+    "reach_final_pct": 57.0,
+    "box": 62,
+    "box_pct": 20.7,
+    "shot_n": 11,
+    "shot_pct": 3.7,
+    "shots": 11,
+    "goals": 3,
+    "xg_total": 1.69,
+    "xg_per": 0.0056
    },
    "prev_seq_gt10s": {
-    "n": 579,
-    "reach_final": 226,
-    "reach_final_pct": 39.0,
-    "box": 73,
-    "box_pct": 12.6,
-    "shot_n": 12,
-    "shot_pct": 2.1,
-    "shots": 12,
+    "n": 648,
+    "reach_final": 255,
+    "reach_final_pct": 39.4,
+    "box": 83,
+    "box_pct": 12.8,
+    "shot_n": 13,
+    "shot_pct": 2.0,
+    "shots": 13,
     "goals": 3,
-    "xg_total": 3.25,
-    "xg_per": 0.0056
+    "xg_total": 3.28,
+    "xg_per": 0.0051
    },
    "prev_seq_le10s_by_third": {
     "自陣サード": {
-     "n": 38,
-     "reach_final": 38,
+     "n": 41,
+     "reach_final": 41,
      "reach_final_pct": 100.0,
-     "box": 19,
-     "box_pct": 50.0,
-     "shot_n": 4,
-     "shot_pct": 10.5,
-     "shots": 4,
-     "goals": 0,
-     "xg_total": 0.654,
-     "xg_per": 0.0172
+     "box": 20,
+     "box_pct": 48.8,
+     "shot_n": 6,
+     "shot_pct": 14.6,
+     "shots": 6,
+     "goals": 1,
+     "xg_total": 0.889,
+     "xg_per": 0.0217
     },
     "ミドルサード": {
-     "n": 144,
-     "reach_final": 87,
-     "reach_final_pct": 60.4,
-     "box": 30,
-     "box_pct": 20.8,
-     "shot_n": 4,
-     "shot_pct": 2.8,
-     "shots": 4,
-     "goals": 1,
-     "xg_total": 0.569,
-     "xg_per": 0.0039
+     "n": 165,
+     "reach_final": 101,
+     "reach_final_pct": 61.2,
+     "box": 36,
+     "box_pct": 21.8,
+     "shot_n": 5,
+     "shot_pct": 3.0,
+     "shots": 5,
+     "goals": 2,
+     "xg_total": 0.801,
+     "xg_per": 0.0049
     },
     "ファイナルサード": {
-     "n": 84,
-     "reach_final": 25,
-     "reach_final_pct": 29.8,
-     "box": 5,
-     "box_pct": 6.0,
+     "n": 94,
+     "reach_final": 29,
+     "reach_final_pct": 30.9,
+     "box": 6,
+     "box_pct": 6.4,
      "shot_n": 0,
      "shot_pct": 0.0,
      "shots": 0,
@@ -1485,30 +1537,30 @@
      "xg_per": 0.0399
     },
     "ミドルサード": {
-     "n": 196,
-     "reach_final": 122,
-     "reach_final_pct": 62.2,
-     "box": 49,
-     "box_pct": 25.0,
-     "shot_n": 6,
+     "n": 229,
+     "reach_final": 146,
+     "reach_final_pct": 63.8,
+     "box": 59,
+     "box_pct": 25.8,
+     "shot_n": 7,
      "shot_pct": 3.1,
-     "shots": 6,
+     "shots": 7,
      "goals": 1,
-     "xg_total": 1.467,
-     "xg_per": 0.0075
+     "xg_total": 1.497,
+     "xg_per": 0.0065
     },
     "ファイナルサード": {
-     "n": 371,
-     "reach_final": 92,
-     "reach_final_pct": 24.8,
+     "n": 407,
+     "reach_final": 97,
+     "reach_final_pct": 23.8,
      "box": 19,
-     "box_pct": 5.1,
+     "box_pct": 4.7,
      "shot_n": 5,
-     "shot_pct": 1.3,
+     "shot_pct": 1.2,
      "shots": 5,
      "goals": 2,
      "xg_total": 1.305,
-     "xg_per": 0.0035
+     "xg_per": 0.0032
     }
    }
   }
@@ -1844,96 +1896,140 @@
    ],
    "goals": 0,
    "xg": 0.0068
+  },
+  {
+   "date": "2029-10-27",
+   "beleza": false,
+   "minute": 28.3,
+   "third": "ミドルサード",
+   "lane": "ワイド",
+   "lx": -32.8,
+   "ay": -15.0,
+   "gap_sec": 0.25,
+   "own_shot_5s_before": false,
+   "gainer_seq_sec": 12.8,
+   "regained_5s": false,
+   "prev_seq_sec": 28.0,
+   "reach_final": true,
+   "box": true,
+   "shots": 1,
+   "shot_ids": [
+    6843
+   ],
+   "goals": 0,
+   "xg": 0.0341
+  },
+  {
+   "date": "2029-10-27",
+   "beleza": false,
+   "minute": 55.7,
+   "third": "ファイナルサード",
+   "lane": "ハーフスペース",
+   "lx": -11.1,
+   "ay": 31.6,
+   "gap_sec": 0.25,
+   "own_shot_5s_before": false,
+   "gainer_seq_sec": 51.8,
+   "regained_5s": false,
+   "prev_seq_sec": 49.2,
+   "reach_final": true,
+   "box": true,
+   "shots": 1,
+   "shot_ids": [
+    14457
+   ],
+   "goals": 0,
+   "xg": 0.016
   }
  ],
  "B_block_exit": {
   "all": {
-   "n": 518,
-   "box": 243,
-   "box_pct": 46.9,
+   "n": 567,
+   "box": 265,
+   "box_pct": 46.7,
    "endings": {
-    "シュートで終了側": 32,
-    "シュートなしで終了": 433,
-    "セットプレーを取られた（FK）": 19,
-    "セットプレーを取られた（コーナー）": 34
+    "シュートで終了側": 35,
+    "シュートなしで終了": 472,
+    "セットプレーを取られた（FK）": 21,
+    "セットプレーを取られた（コーナー）": 39
    },
-   "shot_n": 47,
-   "shots": 48,
+   "shot_n": 51,
+   "shots": 52,
    "goals": 2,
-   "xg_total": 4.717,
-   "xg_per": 0.0091,
+   "xg_total": 4.879,
+   "xg_per": 0.0086,
    "dur_med": 28.0,
    "sec_in_def_third_med": 6.2,
-   "crosses": 100,
-   "recycle": 156
+   "crosses": 105,
+   "recycle": 167
   },
   "beleza_excl": {
-   "n": 390,
-   "box": 179,
-   "box_pct": 45.9,
+   "n": 439,
+   "box": 201,
+   "box_pct": 45.8,
    "endings": {
-    "シュートで終了側": 24,
-    "シュートなしで終了": 329,
-    "セットプレーを取られた（FK）": 12,
-    "セットプレーを取られた（コーナー）": 25
-   },
-   "shot_n": 36,
-   "shots": 36,
-   "goals": 1,
-   "xg_total": 2.85,
-   "xg_per": 0.0073,
-   "dur_med": 27.9,
-   "sec_in_def_third_med": 6.2,
-   "crosses": 73,
-   "recycle": 123
-  },
-  "carried_in": {
-   "n": 441,
-   "box": 195,
-   "box_pct": 44.2,
-   "endings": {
-    "シュートで終了側": 28,
-    "シュートなしで終了": 378,
-    "セットプレーを取られた（FK）": 16,
-    "セットプレーを取られた（コーナー）": 19
+    "シュートで終了側": 27,
+    "シュートなしで終了": 368,
+    "セットプレーを取られた（FK）": 14,
+    "セットプレーを取られた（コーナー）": 30
    },
    "shot_n": 40,
-   "shots": 41,
+   "shots": 40,
    "goals": 1,
-   "xg_total": 3.681,
-   "xg_per": 0.0083,
+   "xg_total": 3.012,
+   "xg_per": 0.0069,
+   "dur_med": 27.8,
+   "sec_in_def_third_med": 6.2,
+   "crosses": 78,
+   "recycle": 134
+  },
+  "carried_in": {
+   "n": 482,
+   "box": 216,
+   "box_pct": 44.8,
+   "endings": {
+    "シュートで終了側": 31,
+    "シュートなしで終了": 412,
+    "セットプレーを取られた（FK）": 17,
+    "セットプレーを取られた（コーナー）": 22
+   },
+   "shot_n": 44,
+   "shots": 45,
+   "goals": 1,
+   "xg_total": 3.842,
+   "xg_per": 0.008,
    "dur_med": 30.0,
    "sec_in_def_third_med": 6.0,
-   "crosses": 88,
-   "recycle": 126
+   "crosses": 93,
+   "recycle": 133
   },
   "started_there": {
-   "n": 77,
-   "box": 48,
-   "box_pct": 62.3,
+   "n": 85,
+   "box": 49,
+   "box_pct": 57.6,
    "endings": {
-    "シュートなしで終了": 55,
-    "セットプレーを取られた（コーナー）": 15,
-    "セットプレーを取られた（FK）": 3,
+    "シュートなしで終了": 60,
+    "セットプレーを取られた（コーナー）": 17,
+    "セットプレーを取られた（FK）": 4,
     "シュートで終了側": 4
    },
    "shot_n": 7,
    "shots": 7,
    "goals": 1,
    "xg_total": 1.036,
-   "xg_per": 0.0135,
-   "dur_med": 26.8,
-   "sec_in_def_third_med": 19.2,
+   "xg_per": 0.0122,
+   "dur_med": 25.8,
+   "sec_in_def_third_med": 19.0,
    "crosses": 12,
-   "recycle": 30
+   "recycle": 34
   },
   "carried_by_entry_lane": {
    "中央": {
-    "n": 87,
-    "box": 32,
-    "box_pct": 36.8,
+    "n": 92,
+    "box": 34,
+    "box_pct": 37.0,
     "endings": {
-     "シュートなしで終了": 72,
+     "シュートなしで終了": 77,
      "セットプレーを取られた（FK）": 5,
      "シュートで終了側": 7,
      "セットプレーを取られた（コーナー）": 3
@@ -1942,60 +2038,60 @@
     "shots": 11,
     "goals": 0,
     "xg_total": 0.755,
-    "xg_per": 0.0087,
-    "dur_med": 20.0,
+    "xg_per": 0.0082,
+    "dur_med": 19.1,
     "sec_in_def_third_med": 3.0,
-    "crosses": 11,
-    "recycle": 25
+    "crosses": 12,
+    "recycle": 26
    },
    "ハーフスペース": {
-    "n": 110,
-    "box": 52,
-    "box_pct": 47.3,
+    "n": 122,
+    "box": 58,
+    "box_pct": 47.5,
     "endings": {
-     "シュートで終了側": 6,
-     "シュートなしで終了": 88,
+     "シュートで終了側": 7,
+     "シュートなしで終了": 98,
      "セットプレーを取られた（FK）": 5,
-     "セットプレーを取られた（コーナー）": 11
+     "セットプレーを取られた（コーナー）": 12
     },
-    "shot_n": 12,
-    "shots": 12,
+    "shot_n": 13,
+    "shots": 13,
     "goals": 0,
-    "xg_total": 0.888,
-    "xg_per": 0.0081,
+    "xg_total": 0.922,
+    "xg_per": 0.0076,
     "dur_med": 30.4,
-    "sec_in_def_third_med": 6.1,
-    "crosses": 19,
-    "recycle": 30
+    "sec_in_def_third_med": 5.9,
+    "crosses": 20,
+    "recycle": 32
    },
    "ワイド": {
-    "n": 244,
-    "box": 111,
-    "box_pct": 45.5,
+    "n": 268,
+    "box": 124,
+    "box_pct": 46.3,
     "endings": {
-     "シュートで終了側": 15,
-     "シュートなしで終了": 218,
-     "セットプレーを取られた（FK）": 6,
-     "セットプレーを取られた（コーナー）": 5
+     "シュートで終了側": 17,
+     "シュートなしで終了": 237,
+     "セットプレーを取られた（FK）": 7,
+     "セットプレーを取られた（コーナー）": 7
     },
-    "shot_n": 18,
-    "shots": 18,
+    "shot_n": 21,
+    "shots": 21,
     "goals": 1,
-    "xg_total": 2.038,
-    "xg_per": 0.0084,
-    "dur_med": 34.8,
+    "xg_total": 2.166,
+    "xg_per": 0.0081,
+    "dur_med": 35.0,
     "sec_in_def_third_med": 6.8,
-    "crosses": 58,
-    "recycle": 71
+    "crosses": 61,
+    "recycle": 75
    }
   },
   "carried_no_box": {
-   "n": 246,
+   "n": 266,
    "box": 0,
    "box_pct": 0.0,
    "endings": {
-    "シュートなしで終了": 219,
-    "セットプレーを取られた（FK）": 11,
+    "シュートなしで終了": 238,
+    "セットプレーを取られた（FK）": 12,
     "シュートで終了側": 13,
     "セットプレーを取られた（コーナー）": 3
    },
@@ -2003,39 +2099,39 @@
    "shots": 16,
    "goals": 1,
    "xg_total": 0.582,
-   "xg_per": 0.0024,
-   "dur_med": 27.5,
+   "xg_per": 0.0022,
+   "dur_med": 26.8,
    "sec_in_def_third_med": 3.2,
    "crosses": 3,
-   "recycle": 73
+   "recycle": 77
   },
   "carried_box": {
-   "n": 195,
-   "box": 195,
+   "n": 216,
+   "box": 216,
    "box_pct": 100.0,
    "endings": {
-    "シュートで終了側": 15,
-    "シュートなしで終了": 159,
+    "シュートで終了側": 18,
+    "シュートなしで終了": 174,
     "セットプレーを取られた（FK）": 5,
-    "セットプレーを取られた（コーナー）": 16
+    "セットプレーを取られた（コーナー）": 19
    },
-   "shot_n": 24,
-   "shots": 25,
+   "shot_n": 28,
+   "shots": 29,
    "goals": 0,
-   "xg_total": 3.099,
-   "xg_per": 0.0159,
-   "dur_med": 32.0,
-   "sec_in_def_third_med": 8.5,
-   "crosses": 85,
-   "recycle": 53
+   "xg_total": 3.26,
+   "xg_per": 0.0151,
+   "dur_med": 32.6,
+   "sec_in_def_third_med": 8.3,
+   "crosses": 90,
+   "recycle": 56
   },
   "carried_no_box_by_lane": {
    "中央": {
-    "n": 55,
+    "n": 58,
     "box": 0,
     "box_pct": 0.0,
     "endings": {
-     "シュートなしで終了": 46,
+     "シュートなしで終了": 49,
      "シュートで終了側": 5,
      "セットプレーを取られた（コーナー）": 2,
      "セットプレーを取られた（FK）": 2
@@ -2044,18 +2140,18 @@
     "shots": 7,
     "goals": 0,
     "xg_total": 0.316,
-    "xg_per": 0.0057,
-    "dur_med": 18.5,
+    "xg_per": 0.0054,
+    "dur_med": 18.2,
     "sec_in_def_third_med": 1.5,
     "crosses": 0,
     "recycle": 18
    },
    "ハーフスペース": {
-    "n": 58,
+    "n": 64,
     "box": 0,
     "box_pct": 0.0,
     "endings": {
-     "シュートなしで終了": 49,
+     "シュートなしで終了": 55,
      "シュートで終了側": 4,
      "セットプレーを取られた（FK）": 4,
      "セットプレーを取られた（コーナー）": 1
@@ -2064,299 +2160,299 @@
     "shots": 5,
     "goals": 0,
     "xg_total": 0.173,
-    "xg_per": 0.003,
+    "xg_per": 0.0027,
     "dur_med": 25.4,
-    "sec_in_def_third_med": 3.1,
+    "sec_in_def_third_med": 3.2,
     "crosses": 1,
-    "recycle": 15
+    "recycle": 17
    },
    "ワイド": {
-    "n": 133,
+    "n": 144,
     "box": 0,
     "box_pct": 0.0,
     "endings": {
-     "シュートなしで終了": 124,
-     "セットプレーを取られた（FK）": 5,
+     "シュートなしで終了": 134,
+     "セットプレーを取られた（FK）": 6,
      "シュートで終了側": 4
     },
     "shot_n": 4,
     "shots": 4,
     "goals": 1,
     "xg_total": 0.093,
-    "xg_per": 0.0007,
-    "dur_med": 34.2,
+    "xg_per": 0.0006,
+    "dur_med": 33.4,
     "sec_in_def_third_med": 4.0,
     "crosses": 2,
-    "recycle": 40
+    "recycle": 42
    }
   }
  },
  "C_throw_ins": {
   "ノジマ": {
    "all": {
-    "n": 132,
-    "kept_10s": 99,
-    "kept_10s_pct": 75.0,
-    "lost_10s": 42,
-    "lost_10s_pct": 31.8,
-    "reach_final_pct": 80.3,
-    "shots_30s": 6,
-    "shot_n": 6,
-    "xg_total": 1.232,
-    "xg_per": 0.0093,
+    "n": 144,
+    "kept_10s": 107,
+    "kept_10s_pct": 74.3,
+    "lost_10s": 46,
+    "lost_10s_pct": 31.9,
+    "reach_final_pct": 79.2,
+    "shots_30s": 7,
+    "shot_n": 7,
+    "xg_total": 1.249,
+    "xg_per": 0.0087,
     "directions": {
-     "横": 25,
-     "前": 57,
-     "後ろ": 50
+     "横": 26,
+     "前": 64,
+     "後ろ": 54
     }
    },
    "beleza_excl": {
-    "n": 104,
-    "kept_10s": 78,
-    "kept_10s_pct": 75.0,
-    "lost_10s": 32,
-    "lost_10s_pct": 30.8,
-    "reach_final_pct": 77.9,
-    "shots_30s": 6,
-    "shot_n": 6,
-    "xg_total": 1.232,
-    "xg_per": 0.0118,
+    "n": 116,
+    "kept_10s": 86,
+    "kept_10s_pct": 74.1,
+    "lost_10s": 36,
+    "lost_10s_pct": 31.0,
+    "reach_final_pct": 76.7,
+    "shots_30s": 7,
+    "shot_n": 7,
+    "xg_total": 1.249,
+    "xg_per": 0.0108,
     "directions": {
-     "横": 21,
-     "前": 49,
-     "後ろ": 34
+     "横": 22,
+     "前": 56,
+     "後ろ": 38
     }
    },
    "by_third": {
     "自陣サード": {
-     "n": 52,
-     "kept_10s": 40,
-     "kept_10s_pct": 76.9,
-     "lost_10s": 17,
-     "lost_10s_pct": 32.7,
-     "reach_final_pct": 55.8,
+     "n": 57,
+     "kept_10s": 43,
+     "kept_10s_pct": 75.4,
+     "lost_10s": 20,
+     "lost_10s_pct": 35.1,
+     "reach_final_pct": 52.6,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.014,
-     "xg_per": 0.0003,
+     "xg_per": 0.0002,
      "directions": {
-      "前": 38,
-      "後ろ": 12,
+      "前": 41,
+      "後ろ": 14,
       "横": 2
      }
     },
     "ミドルサード": {
-     "n": 43,
-     "kept_10s": 36,
-     "kept_10s_pct": 83.7,
+     "n": 46,
+     "kept_10s": 39,
+     "kept_10s_pct": 84.8,
      "lost_10s": 7,
-     "lost_10s_pct": 16.3,
-     "reach_final_pct": 93.0,
+     "lost_10s_pct": 15.2,
+     "reach_final_pct": 93.5,
      "shots_30s": 4,
      "shot_n": 4,
      "xg_total": 1.207,
-     "xg_per": 0.0281,
+     "xg_per": 0.0262,
      "directions": {
       "横": 11,
-      "後ろ": 23,
-      "前": 9
+      "後ろ": 24,
+      "前": 11
      }
     },
     "ファイナルサード": {
-     "n": 37,
-     "kept_10s": 23,
-     "kept_10s_pct": 62.2,
-     "lost_10s": 18,
-     "lost_10s_pct": 48.6,
+     "n": 41,
+     "kept_10s": 25,
+     "kept_10s_pct": 61.0,
+     "lost_10s": 19,
+     "lost_10s_pct": 46.3,
      "reach_final_pct": 100.0,
-     "shots_30s": 1,
-     "shot_n": 1,
-     "xg_total": 0.011,
-     "xg_per": 0.0003,
+     "shots_30s": 2,
+     "shot_n": 2,
+     "xg_total": 0.028,
+     "xg_per": 0.0007,
      "directions": {
-      "横": 12,
-      "前": 10,
-      "後ろ": 15
+      "横": 13,
+      "前": 12,
+      "後ろ": 16
      }
     }
    },
    "by_third_beleza_excl": {
     "自陣サード": {
-     "n": 45,
-     "kept_10s": 35,
-     "kept_10s_pct": 77.8,
-     "lost_10s": 15,
-     "lost_10s_pct": 33.3,
-     "reach_final_pct": 53.3,
+     "n": 50,
+     "kept_10s": 38,
+     "kept_10s_pct": 76.0,
+     "lost_10s": 18,
+     "lost_10s_pct": 36.0,
+     "reach_final_pct": 50.0,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.014,
      "xg_per": 0.0003,
      "directions": {
-      "前": 34,
-      "後ろ": 9,
+      "前": 37,
+      "後ろ": 11,
       "横": 2
      }
     },
     "ミドルサード": {
-     "n": 34,
-     "kept_10s": 28,
-     "kept_10s_pct": 82.4,
+     "n": 37,
+     "kept_10s": 31,
+     "kept_10s_pct": 83.8,
      "lost_10s": 6,
-     "lost_10s_pct": 17.6,
-     "reach_final_pct": 94.1,
+     "lost_10s_pct": 16.2,
+     "reach_final_pct": 94.6,
      "shots_30s": 4,
      "shot_n": 4,
      "xg_total": 1.207,
-     "xg_per": 0.0355,
+     "xg_per": 0.0326,
      "directions": {
       "横": 9,
-      "後ろ": 17,
-      "前": 8
+      "後ろ": 18,
+      "前": 10
      }
     },
     "ファイナルサード": {
-     "n": 25,
-     "kept_10s": 15,
-     "kept_10s_pct": 60.0,
-     "lost_10s": 11,
-     "lost_10s_pct": 44.0,
+     "n": 29,
+     "kept_10s": 17,
+     "kept_10s_pct": 58.6,
+     "lost_10s": 12,
+     "lost_10s_pct": 41.4,
      "reach_final_pct": 100.0,
-     "shots_30s": 1,
-     "shot_n": 1,
-     "xg_total": 0.011,
-     "xg_per": 0.0005,
+     "shots_30s": 2,
+     "shot_n": 2,
+     "xg_total": 0.028,
+     "xg_per": 0.001,
      "directions": {
-      "横": 10,
-      "前": 7,
-      "後ろ": 8
+      "横": 11,
+      "前": 9,
+      "後ろ": 9
      }
     }
    },
    "by_direction": {
     "前": {
-     "n": 57,
-     "kept_10s": 40,
-     "kept_10s_pct": 70.2,
-     "lost_10s": 27,
-     "lost_10s_pct": 47.4,
-     "reach_final_pct": 61.4,
+     "n": 64,
+     "kept_10s": 44,
+     "kept_10s_pct": 68.8,
+     "lost_10s": 31,
+     "lost_10s_pct": 48.4,
+     "reach_final_pct": 60.9,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.503,
-     "xg_per": 0.0088,
+     "xg_per": 0.0079,
      "directions": {
-      "前": 57
+      "前": 64
      }
     },
     "横": {
-     "n": 25,
+     "n": 26,
      "kept_10s": 19,
-     "kept_10s_pct": 76.0,
+     "kept_10s_pct": 73.1,
      "lost_10s": 7,
-     "lost_10s_pct": 28.0,
-     "reach_final_pct": 96.0,
-     "shots_30s": 2,
-     "shot_n": 2,
-     "xg_total": 0.138,
-     "xg_per": 0.0055,
+     "lost_10s_pct": 26.9,
+     "reach_final_pct": 96.2,
+     "shots_30s": 3,
+     "shot_n": 3,
+     "xg_total": 0.154,
+     "xg_per": 0.0059,
      "directions": {
-      "横": 25
+      "横": 26
      }
     },
     "後ろ": {
-     "n": 50,
-     "kept_10s": 40,
-     "kept_10s_pct": 80.0,
+     "n": 54,
+     "kept_10s": 44,
+     "kept_10s_pct": 81.5,
      "lost_10s": 8,
-     "lost_10s_pct": 16.0,
-     "reach_final_pct": 94.0,
+     "lost_10s_pct": 14.8,
+     "reach_final_pct": 92.6,
      "shots_30s": 3,
      "shot_n": 3,
      "xg_total": 0.592,
-     "xg_per": 0.0118,
+     "xg_per": 0.011,
      "directions": {
-      "後ろ": 50
+      "後ろ": 54
      }
     }
    }
   },
   "相手": {
    "all": {
-    "n": 146,
-    "kept_10s": 104,
-    "kept_10s_pct": 71.2,
-    "lost_10s": 37,
-    "lost_10s_pct": 25.3,
-    "reach_final_pct": 76.0,
+    "n": 157,
+    "kept_10s": 114,
+    "kept_10s_pct": 72.6,
+    "lost_10s": 39,
+    "lost_10s_pct": 24.8,
+    "reach_final_pct": 74.5,
     "shots_30s": 8,
     "shot_n": 8,
     "xg_total": 0.534,
-    "xg_per": 0.0037,
+    "xg_per": 0.0034,
     "directions": {
-     "後ろ": 48,
-     "横": 25,
-     "前": 73
+     "後ろ": 52,
+     "横": 26,
+     "前": 79
     }
    },
    "beleza_excl": {
-    "n": 115,
-    "kept_10s": 81,
-    "kept_10s_pct": 70.4,
-    "lost_10s": 29,
-    "lost_10s_pct": 25.2,
-    "reach_final_pct": 75.7,
+    "n": 126,
+    "kept_10s": 91,
+    "kept_10s_pct": 72.2,
+    "lost_10s": 31,
+    "lost_10s_pct": 24.6,
+    "reach_final_pct": 73.8,
     "shots_30s": 6,
     "shot_n": 6,
     "xg_total": 0.412,
-    "xg_per": 0.0036,
+    "xg_per": 0.0033,
     "directions": {
-     "後ろ": 40,
-     "横": 21,
-     "前": 54
+     "後ろ": 44,
+     "横": 22,
+     "前": 60
     }
    },
    "by_third": {
     "自陣サード": {
-     "n": 61,
-     "kept_10s": 47,
-     "kept_10s_pct": 77.0,
-     "lost_10s": 14,
-     "lost_10s_pct": 23.0,
-     "reach_final_pct": 54.1,
+     "n": 68,
+     "kept_10s": 53,
+     "kept_10s_pct": 77.9,
+     "lost_10s": 15,
+     "lost_10s_pct": 22.1,
+     "reach_final_pct": 52.9,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.054,
-     "xg_per": 0.0009,
+     "xg_per": 0.0008,
      "directions": {
-      "後ろ": 19,
-      "前": 35,
-      "横": 7
+      "後ろ": 21,
+      "前": 39,
+      "横": 8
      }
     },
     "ミドルサード": {
-     "n": 47,
-     "kept_10s": 35,
-     "kept_10s_pct": 74.5,
+     "n": 50,
+     "kept_10s": 38,
+     "kept_10s_pct": 76.0,
      "lost_10s": 9,
-     "lost_10s_pct": 19.1,
-     "reach_final_pct": 85.1,
+     "lost_10s_pct": 18.0,
+     "reach_final_pct": 84.0,
      "shots_30s": 4,
      "shot_n": 4,
      "xg_total": 0.41,
-     "xg_per": 0.0087,
+     "xg_per": 0.0082,
      "directions": {
-      "前": 19,
-      "後ろ": 22,
+      "前": 21,
+      "後ろ": 23,
       "横": 6
      }
     },
     "ファイナルサード": {
-     "n": 38,
-     "kept_10s": 22,
-     "kept_10s_pct": 57.9,
-     "lost_10s": 14,
-     "lost_10s_pct": 36.8,
+     "n": 39,
+     "kept_10s": 23,
+     "kept_10s_pct": 59.0,
+     "lost_10s": 15,
+     "lost_10s_pct": 38.5,
      "reach_final_pct": 100.0,
      "shots_30s": 3,
      "shot_n": 3,
@@ -2365,51 +2461,51 @@
      "directions": {
       "横": 12,
       "前": 19,
-      "後ろ": 7
+      "後ろ": 8
      }
     }
    },
    "by_third_beleza_excl": {
     "自陣サード": {
-     "n": 46,
-     "kept_10s": 34,
-     "kept_10s_pct": 73.9,
-     "lost_10s": 12,
-     "lost_10s_pct": 26.1,
-     "reach_final_pct": 50.0,
+     "n": 53,
+     "kept_10s": 40,
+     "kept_10s_pct": 75.5,
+     "lost_10s": 13,
+     "lost_10s_pct": 24.5,
+     "reach_final_pct": 49.1,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.054,
-     "xg_per": 0.0012,
+     "xg_per": 0.001,
      "directions": {
-      "後ろ": 18,
-      "前": 24,
-      "横": 4
+      "後ろ": 20,
+      "前": 28,
+      "横": 5
      }
     },
     "ミドルサード": {
-     "n": 38,
-     "kept_10s": 28,
-     "kept_10s_pct": 73.7,
+     "n": 41,
+     "kept_10s": 31,
+     "kept_10s_pct": 75.6,
      "lost_10s": 7,
-     "lost_10s_pct": 18.4,
-     "reach_final_pct": 86.8,
+     "lost_10s_pct": 17.1,
+     "reach_final_pct": 85.4,
      "shots_30s": 3,
      "shot_n": 3,
      "xg_total": 0.34,
-     "xg_per": 0.0089,
+     "xg_per": 0.0083,
      "directions": {
-      "前": 14,
-      "後ろ": 18,
+      "前": 16,
+      "後ろ": 19,
       "横": 6
      }
     },
     "ファイナルサード": {
-     "n": 31,
-     "kept_10s": 19,
-     "kept_10s_pct": 61.3,
-     "lost_10s": 10,
-     "lost_10s_pct": 32.3,
+     "n": 32,
+     "kept_10s": 20,
+     "kept_10s_pct": 62.5,
+     "lost_10s": 11,
+     "lost_10s_pct": 34.4,
      "reach_final_pct": 100.0,
      "shots_30s": 2,
      "shot_n": 2,
@@ -2418,54 +2514,54 @@
      "directions": {
       "横": 11,
       "前": 16,
-      "後ろ": 4
+      "後ろ": 5
      }
     }
    },
    "by_direction": {
     "前": {
-     "n": 73,
-     "kept_10s": 45,
-     "kept_10s_pct": 61.6,
-     "lost_10s": 27,
-     "lost_10s_pct": 37.0,
-     "reach_final_pct": 69.9,
+     "n": 79,
+     "kept_10s": 50,
+     "kept_10s_pct": 63.3,
+     "lost_10s": 28,
+     "lost_10s_pct": 35.4,
+     "reach_final_pct": 70.9,
      "shots_30s": 4,
      "shot_n": 4,
      "xg_total": 0.391,
-     "xg_per": 0.0054,
+     "xg_per": 0.0049,
      "directions": {
-      "前": 73
+      "前": 79
      }
     },
     "横": {
-     "n": 25,
-     "kept_10s": 18,
-     "kept_10s_pct": 72.0,
+     "n": 26,
+     "kept_10s": 19,
+     "kept_10s_pct": 73.1,
      "lost_10s": 6,
-     "lost_10s_pct": 24.0,
-     "reach_final_pct": 92.0,
+     "lost_10s_pct": 23.1,
+     "reach_final_pct": 88.5,
      "shots_30s": 2,
      "shot_n": 2,
      "xg_total": 0.067,
-     "xg_per": 0.0027,
+     "xg_per": 0.0026,
      "directions": {
-      "横": 25
+      "横": 26
      }
     },
     "後ろ": {
-     "n": 48,
-     "kept_10s": 41,
-     "kept_10s_pct": 85.4,
-     "lost_10s": 4,
-     "lost_10s_pct": 8.3,
-     "reach_final_pct": 77.1,
+     "n": 52,
+     "kept_10s": 45,
+     "kept_10s_pct": 86.5,
+     "lost_10s": 5,
+     "lost_10s_pct": 9.6,
+     "reach_final_pct": 73.1,
      "shots_30s": 2,
      "shot_n": 2,
      "xg_total": 0.076,
-     "xg_per": 0.0016,
+     "xg_per": 0.0015,
      "directions": {
-      "後ろ": 48
+      "後ろ": 52
      }
     }
    }
@@ -2473,18 +2569,18 @@
   "posthoc_third_direction": {
    "ノジマ": {
     "自陣サード×前": {
-     "n": 38,
-     "kept_10s": 26,
-     "kept_10s_pct": 68.4,
-     "lost_10s": 17,
-     "lost_10s_pct": 44.7,
-     "reach_final_pct": 42.1,
+     "n": 41,
+     "kept_10s": 27,
+     "kept_10s_pct": 65.9,
+     "lost_10s": 20,
+     "lost_10s_pct": 48.8,
+     "reach_final_pct": 39.0,
      "shots_30s": 0,
      "shot_n": 0,
      "xg_total": 0,
      "xg_per": 0.0,
      "directions": {
-      "前": 38
+      "前": 41
      }
     },
     "自陣サード×横": {
@@ -2503,33 +2599,33 @@
      }
     },
     "自陣サード×後ろ": {
-     "n": 12,
-     "kept_10s": 12,
+     "n": 14,
+     "kept_10s": 14,
      "kept_10s_pct": 100.0,
      "lost_10s": 0,
      "lost_10s_pct": 0.0,
-     "reach_final_pct": 91.7,
+     "reach_final_pct": 85.7,
      "shots_30s": 0,
      "shot_n": 0,
      "xg_total": 0,
      "xg_per": 0.0,
      "directions": {
-      "後ろ": 12
+      "後ろ": 14
      }
     },
     "ミドルサード×前": {
-     "n": 9,
-     "kept_10s": 7,
-     "kept_10s_pct": 77.8,
+     "n": 11,
+     "kept_10s": 9,
+     "kept_10s_pct": 81.8,
      "lost_10s": 2,
-     "lost_10s_pct": 22.2,
+     "lost_10s_pct": 18.2,
      "reach_final_pct": 100.0,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.503,
-     "xg_per": 0.0559,
+     "xg_per": 0.0457,
      "directions": {
-      "前": 9
+      "前": 11
      }
     },
     "ミドルサード×横": {
@@ -2548,125 +2644,125 @@
      }
     },
     "ミドルサード×後ろ": {
-     "n": 23,
-     "kept_10s": 21,
-     "kept_10s_pct": 91.3,
+     "n": 24,
+     "kept_10s": 22,
+     "kept_10s_pct": 91.7,
      "lost_10s": 2,
-     "lost_10s_pct": 8.7,
-     "reach_final_pct": 91.3,
+     "lost_10s_pct": 8.3,
+     "reach_final_pct": 91.7,
      "shots_30s": 2,
      "shot_n": 2,
      "xg_total": 0.58,
-     "xg_per": 0.0252,
+     "xg_per": 0.0242,
      "directions": {
-      "後ろ": 23
+      "後ろ": 24
      }
     },
     "ファイナルサード×前": {
-     "n": 10,
-     "kept_10s": 7,
-     "kept_10s_pct": 70.0,
-     "lost_10s": 8,
-     "lost_10s_pct": 80.0,
+     "n": 12,
+     "kept_10s": 8,
+     "kept_10s_pct": 66.7,
+     "lost_10s": 9,
+     "lost_10s_pct": 75.0,
      "reach_final_pct": 100.0,
      "shots_30s": 0,
      "shot_n": 0,
      "xg_total": 0,
      "xg_per": 0.0,
      "directions": {
-      "前": 10
+      "前": 12
      }
     },
     "ファイナルサード×横": {
-     "n": 12,
+     "n": 13,
      "kept_10s": 9,
-     "kept_10s_pct": 75.0,
+     "kept_10s_pct": 69.2,
      "lost_10s": 4,
-     "lost_10s_pct": 33.3,
+     "lost_10s_pct": 30.8,
      "reach_final_pct": 100.0,
-     "shots_30s": 0,
-     "shot_n": 0,
-     "xg_total": 0,
-     "xg_per": 0.0,
+     "shots_30s": 1,
+     "shot_n": 1,
+     "xg_total": 0.016,
+     "xg_per": 0.0013,
      "directions": {
-      "横": 12
+      "横": 13
      }
     },
     "ファイナルサード×後ろ": {
-     "n": 15,
-     "kept_10s": 7,
-     "kept_10s_pct": 46.7,
+     "n": 16,
+     "kept_10s": 8,
+     "kept_10s_pct": 50.0,
      "lost_10s": 6,
-     "lost_10s_pct": 40.0,
+     "lost_10s_pct": 37.5,
      "reach_final_pct": 100.0,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.011,
-     "xg_per": 0.0008,
+     "xg_per": 0.0007,
      "directions": {
-      "後ろ": 15
+      "後ろ": 16
      }
     }
    },
    "相手": {
     "自陣サード×前": {
-     "n": 35,
-     "kept_10s": 23,
-     "kept_10s_pct": 65.7,
-     "lost_10s": 12,
-     "lost_10s_pct": 34.3,
-     "reach_final_pct": 45.7,
+     "n": 39,
+     "kept_10s": 26,
+     "kept_10s_pct": 66.7,
+     "lost_10s": 13,
+     "lost_10s_pct": 33.3,
+     "reach_final_pct": 48.7,
      "shots_30s": 0,
      "shot_n": 0,
      "xg_total": 0,
      "xg_per": 0.0,
      "directions": {
-      "前": 35
+      "前": 39
      }
     },
     "自陣サード×横": {
-     "n": 7,
-     "kept_10s": 6,
-     "kept_10s_pct": 85.7,
+     "n": 8,
+     "kept_10s": 7,
+     "kept_10s_pct": 87.5,
      "lost_10s": 1,
-     "lost_10s_pct": 14.3,
-     "reach_final_pct": 85.7,
+     "lost_10s_pct": 12.5,
+     "reach_final_pct": 75.0,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.054,
-     "xg_per": 0.0077,
+     "xg_per": 0.0068,
      "directions": {
-      "横": 7
+      "横": 8
      }
     },
     "自陣サード×後ろ": {
-     "n": 19,
-     "kept_10s": 18,
-     "kept_10s_pct": 94.7,
+     "n": 21,
+     "kept_10s": 20,
+     "kept_10s_pct": 95.2,
      "lost_10s": 1,
-     "lost_10s_pct": 5.3,
-     "reach_final_pct": 57.9,
+     "lost_10s_pct": 4.8,
+     "reach_final_pct": 52.4,
      "shots_30s": 0,
      "shot_n": 0,
      "xg_total": 0,
      "xg_per": 0.0,
      "directions": {
-      "後ろ": 19
+      "後ろ": 21
      }
     },
     "ミドルサード×前": {
-     "n": 19,
-     "kept_10s": 13,
-     "kept_10s_pct": 68.4,
+     "n": 21,
+     "kept_10s": 15,
+     "kept_10s_pct": 71.4,
      "lost_10s": 6,
-     "lost_10s_pct": 31.6,
-     "reach_final_pct": 84.2,
+     "lost_10s_pct": 28.6,
+     "reach_final_pct": 85.7,
      "shots_30s": 3,
      "shot_n": 3,
      "xg_total": 0.386,
-     "xg_per": 0.0203,
+     "xg_per": 0.0184,
      "directions": {
-      "前": 19
+      "前": 21
      }
     },
     "ミドルサード×横": {
@@ -2685,18 +2781,18 @@
      }
     },
     "ミドルサード×後ろ": {
-     "n": 22,
-     "kept_10s": 18,
-     "kept_10s_pct": 81.8,
+     "n": 23,
+     "kept_10s": 19,
+     "kept_10s_pct": 82.6,
      "lost_10s": 2,
-     "lost_10s_pct": 9.1,
-     "reach_final_pct": 86.4,
+     "lost_10s_pct": 8.7,
+     "reach_final_pct": 82.6,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.024,
-     "xg_per": 0.0011,
+     "xg_per": 0.001,
      "directions": {
-      "後ろ": 22
+      "後ろ": 23
      }
     },
     "ファイナルサード×前": {
@@ -2730,18 +2826,18 @@
      }
     },
     "ファイナルサード×後ろ": {
-     "n": 7,
-     "kept_10s": 5,
-     "kept_10s_pct": 71.4,
-     "lost_10s": 1,
-     "lost_10s_pct": 14.3,
+     "n": 8,
+     "kept_10s": 6,
+     "kept_10s_pct": 75.0,
+     "lost_10s": 2,
+     "lost_10s_pct": 25.0,
      "reach_final_pct": 100.0,
      "shots_30s": 1,
      "shot_n": 1,
      "xg_total": 0.052,
-     "xg_per": 0.0074,
+     "xg_per": 0.0065,
      "directions": {
-      "後ろ": 7
+      "後ろ": 8
      }
     }
    }
@@ -2749,36 +2845,36 @@
  },
  "D_free_kicks": {
   "ノジマ": {
-   "n": 23,
+   "n": 27,
    "by_third": {
     "自陣サード": {
      "n": 0
     },
     "ミドルサード": {
-     "n": 9,
-     "reach_final": 9,
+     "n": 12,
+     "reach_final": 12,
      "reach_final_pct": 100.0,
-     "box": 8,
-     "box_pct": 88.9,
-     "shot_n": 0,
-     "shot_pct": 0.0,
-     "shots": 0,
+     "box": 10,
+     "box_pct": 83.3,
+     "shot_n": 1,
+     "shot_pct": 8.3,
+     "shots": 1,
      "goals": 0,
-     "xg_total": 0,
-     "xg_per": 0.0
+     "xg_total": 0.011,
+     "xg_per": 0.0009
     },
     "ファイナルサード": {
-     "n": 14,
-     "reach_final": 14,
+     "n": 15,
+     "reach_final": 15,
      "reach_final_pct": 100.0,
-     "box": 12,
-     "box_pct": 85.7,
-     "shot_n": 5,
-     "shot_pct": 35.7,
-     "shots": 6,
+     "box": 13,
+     "box_pct": 86.7,
+     "shot_n": 6,
+     "shot_pct": 40.0,
+     "shots": 7,
      "goals": 2,
-     "xg_total": 1.802,
-     "xg_per": 0.1287
+     "xg_total": 1.814,
+     "xg_per": 0.1209
     }
    },
    "stopped_transition": 0,
@@ -3276,40 +3372,128 @@
      "shot_secs": [],
      "lx": 25.8,
      "ay": 11.3
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "ノジマ",
+     "third": "ミドルサード",
+     "lane": "中央",
+     "type": 7,
+     "minute": 5.0,
+     "sec_since_seq_start": 69.5,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": false,
+     "shots": 0,
+     "goals": 0,
+     "xg": 0,
+     "shots_15s": 0,
+     "xg_15s": 0,
+     "shot_secs": [],
+     "lx": -2.4,
+     "ay": 3.7
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "ノジマ",
+     "third": "ミドルサード",
+     "lane": "ワイド",
+     "type": 10,
+     "minute": 48.3,
+     "sec_since_seq_start": 45.2,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": true,
+     "shots": 0,
+     "goals": 0,
+     "xg": 0,
+     "shots_15s": 0,
+     "xg_15s": 0,
+     "shot_secs": [],
+     "lx": 26.1,
+     "ay": 13.8
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "ノジマ",
+     "third": "ファイナルサード",
+     "lane": "ワイド",
+     "type": 12,
+     "minute": 58.8,
+     "sec_since_seq_start": 97.5,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": true,
+     "shots": 1,
+     "goals": 0,
+     "xg": 0.0117,
+     "shots_15s": 1,
+     "xg_15s": 0.0117,
+     "shot_secs": [
+      2.5
+     ],
+     "lx": -32.5,
+     "ay": 23.2
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "ノジマ",
+     "third": "ミドルサード",
+     "lane": "ハーフスペース",
+     "type": 7,
+     "minute": 69.4,
+     "sec_since_seq_start": 72.2,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": true,
+     "shots": 1,
+     "goals": 0,
+     "xg": 0.0112,
+     "shots_15s": 1,
+     "xg_15s": 0.0112,
+     "shot_secs": [
+      2.0
+     ],
+     "lx": 15.2,
+     "ay": 10.6
     }
    ]
   },
   "相手": {
-   "n": 26,
+   "n": 31,
    "by_third": {
     "自陣サード": {
      "n": 0
     },
     "ミドルサード": {
-     "n": 15,
-     "reach_final": 15,
+     "n": 19,
+     "reach_final": 19,
      "reach_final_pct": 100.0,
-     "box": 12,
-     "box_pct": 80.0,
+     "box": 16,
+     "box_pct": 84.2,
      "shot_n": 1,
-     "shot_pct": 6.7,
+     "shot_pct": 5.3,
      "shots": 1,
      "goals": 0,
      "xg_total": 0.063,
-     "xg_per": 0.0042
+     "xg_per": 0.0033
     },
     "ファイナルサード": {
-     "n": 11,
-     "reach_final": 11,
+     "n": 12,
+     "reach_final": 12,
      "reach_final_pct": 100.0,
-     "box": 9,
-     "box_pct": 81.8,
-     "shot_n": 2,
-     "shot_pct": 18.2,
-     "shots": 2,
-     "goals": 0,
-     "xg_total": 0.268,
-     "xg_per": 0.0244
+     "box": 10,
+     "box_pct": 83.3,
+     "shot_n": 3,
+     "shot_pct": 25.0,
+     "shots": 3,
+     "goals": 1,
+     "xg_total": 0.281,
+     "xg_per": 0.0234
     }
    },
    "stopped_transition": 0,
@@ -3865,6 +4049,113 @@
      "shot_secs": [],
      "lx": 1.1,
      "ay": 12.2
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "相手",
+     "third": "ミドルサード",
+     "lane": "ワイド",
+     "type": 10,
+     "minute": 5.9,
+     "sec_since_seq_start": 25.2,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": true,
+     "shots": 0,
+     "goals": 0,
+     "xg": 0,
+     "shots_15s": 0,
+     "xg_15s": 0,
+     "shot_secs": [],
+     "lx": 22.0,
+     "ay": 12.4
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "相手",
+     "third": "ミドルサード",
+     "lane": "ワイド",
+     "type": 10,
+     "minute": 14.4,
+     "sec_since_seq_start": 82.5,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": true,
+     "shots": 0,
+     "goals": 0,
+     "xg": 0,
+     "shots_15s": 0,
+     "xg_15s": 0,
+     "shot_secs": [],
+     "lx": 25.8,
+     "ay": 9.3
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "相手",
+     "third": "ファイナルサード",
+     "lane": "ワイド",
+     "type": 15,
+     "minute": 23.9,
+     "sec_since_seq_start": 118.2,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": true,
+     "shots": 1,
+     "goals": 1,
+     "xg": 0.0123,
+     "shots_15s": 1,
+     "xg_15s": 0.0123,
+     "shot_secs": [
+      7.0
+     ],
+     "lx": 24.3,
+     "ay": 36.5
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "相手",
+     "third": "ミドルサード",
+     "lane": "ワイド",
+     "type": 10,
+     "minute": 48.0,
+     "sec_since_seq_start": 36.5,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": true,
+     "shots": 0,
+     "goals": 0,
+     "xg": 0,
+     "shots_15s": 0,
+     "xg_15s": 0,
+     "shot_secs": [],
+     "lx": -23.1,
+     "ay": 15.8
+    },
+    {
+     "date": "2029-10-27",
+     "beleza": false,
+     "side": "相手",
+     "third": "ミドルサード",
+     "lane": "中央",
+     "type": 10,
+     "minute": 47.2,
+     "sec_since_seq_start": 92.5,
+     "stopped_transition": false,
+     "reach_final": true,
+     "box": true,
+     "shots": 0,
+     "goals": 0,
+     "xg": 0,
+     "shots_15s": 0,
+     "xg_15s": 0,
+     "shot_secs": [],
+     "lx": -4.8,
+     "ay": 8.9
     }
    ]
   },
@@ -3872,42 +4163,42 @@
  },
  "E_opp_setpiece_second_ball": {
   "all": {
-   "n": 68,
-   "noj_clear_10s": 28,
+   "n": 79,
+   "noj_clear_10s": 32,
    "first_after_clear": {
-    "相手": 17,
-    "None": 3,
+    "相手": 20,
+    "None": 4,
     "ノジマ": 8
    },
-   "shot_n": 9,
-   "shots": 10,
+   "shot_n": 10,
+   "shots": 11,
    "second_shot_n": 1,
-   "goals": 0,
-   "xg_total": 1.518,
+   "goals": 1,
+   "xg_total": 1.53,
    "xg_second_plus": 0.569
   },
   "beleza_excl": {
-   "n": 46,
-   "noj_clear_10s": 23,
+   "n": 57,
+   "noj_clear_10s": 27,
    "first_after_clear": {
-    "相手": 12,
-    "None": 3,
+    "相手": 15,
+    "None": 4,
     "ノジマ": 8
    },
-   "shot_n": 5,
-   "shots": 5,
+   "shot_n": 6,
+   "shots": 6,
    "second_shot_n": 0,
-   "goals": 0,
-   "xg_total": 0.603,
+   "goals": 1,
+   "xg_total": 0.615,
    "xg_second_plus": 0
   },
   "corner": {
-   "n": 42,
-   "noj_clear_10s": 22,
+   "n": 48,
+   "noj_clear_10s": 25,
    "first_after_clear": {
-    "None": 3,
+    "None": 4,
     "ノジマ": 8,
-    "相手": 11
+    "相手": 13
    },
    "shot_n": 6,
    "shots": 7,
@@ -3917,16 +4208,16 @@
    "xg_second_plus": 0.569
   },
   "fk": {
-   "n": 26,
-   "noj_clear_10s": 6,
+   "n": 31,
+   "noj_clear_10s": 7,
    "first_after_clear": {
-    "相手": 6
+    "相手": 7
    },
-   "shot_n": 3,
-   "shots": 3,
+   "shot_n": 4,
+   "shots": 4,
    "second_shot_n": 0,
-   "goals": 0,
-   "xg_total": 0.331,
+   "goals": 1,
+   "xg_total": 0.343,
    "xg_second_plus": 0
   },
   "rows": [
@@ -4813,17 +5104,160 @@
     "goals": 0,
     "xg": 0.0941,
     "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "FK",
+    "third": "ミドルサード",
+    "noj_clear_10s": false,
+    "first_ball_after_clear": null,
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "コーナー",
+    "third": "ファイナルサード",
+    "noj_clear_10s": true,
+    "first_ball_after_clear": "相手",
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "FK",
+    "third": "ミドルサード",
+    "noj_clear_10s": true,
+    "first_ball_after_clear": "相手",
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "コーナー",
+    "third": "ファイナルサード",
+    "noj_clear_10s": false,
+    "first_ball_after_clear": null,
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "FK",
+    "third": "ファイナルサード",
+    "noj_clear_10s": false,
+    "first_ball_after_clear": null,
+    "shots_20s": 1,
+    "second_shot": false,
+    "goals": 1,
+    "xg": 0.0123,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "コーナー",
+    "third": "ファイナルサード",
+    "noj_clear_10s": false,
+    "first_ball_after_clear": null,
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "コーナー",
+    "third": "ファイナルサード",
+    "noj_clear_10s": true,
+    "first_ball_after_clear": "相手",
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "FK",
+    "third": "ミドルサード",
+    "noj_clear_10s": false,
+    "first_ball_after_clear": null,
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "FK",
+    "third": "ミドルサード",
+    "noj_clear_10s": false,
+    "first_ball_after_clear": null,
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "コーナー",
+    "third": "ファイナルサード",
+    "noj_clear_10s": true,
+    "first_ball_after_clear": null,
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleza": false,
+    "kind": "コーナー",
+    "third": "ファイナルサード",
+    "noj_clear_10s": false,
+    "first_ball_after_clear": null,
+    "shots_20s": 0,
+    "second_shot": false,
+    "goals": 0,
+    "xg": 0,
+    "xg_second_plus": 0
    }
   ]
  },
  "F_after_shot": {
   "ノジマ": {
    "all": {
-    "n": 73,
-    "again_n": 2,
-    "again_pct": 2.7,
-    "again_shots": 2,
-    "again_xg": 0.429,
+    "n": 87,
+    "again_n": 3,
+    "again_pct": 3.4,
+    "again_shots": 3,
+    "again_xg": 0.52,
     "counter_n": 0,
     "counter_pct": 0.0,
     "counter_shots": 0,
@@ -4831,11 +5265,11 @@
     "counter_goals": 0
    },
    "beleza_excl": {
-    "n": 59,
-    "again_n": 1,
-    "again_pct": 1.7,
-    "again_shots": 1,
-    "again_xg": 0.192,
+    "n": 73,
+    "again_n": 2,
+    "again_pct": 2.7,
+    "again_shots": 2,
+    "again_xg": 0.282,
     "counter_n": 0,
     "counter_pct": 0.0,
     "counter_shots": 0,
@@ -4843,11 +5277,11 @@
     "counter_goals": 0
    },
    "in_box": {
-    "n": 59,
-    "again_n": 0,
-    "again_pct": 0.0,
-    "again_shots": 0,
-    "again_xg": 0,
+    "n": 71,
+    "again_n": 1,
+    "again_pct": 1.4,
+    "again_shots": 1,
+    "again_xg": 0.091,
     "counter_n": 0,
     "counter_pct": 0.0,
     "counter_shots": 0,
@@ -4855,9 +5289,9 @@
     "counter_goals": 0
    },
    "out_box": {
-    "n": 14,
+    "n": 16,
     "again_n": 2,
-    "again_pct": 14.3,
+    "again_pct": 12.5,
     "again_shots": 2,
     "again_xg": 0.429,
     "counter_n": 0,
@@ -4869,9 +5303,9 @@
   },
   "相手": {
    "all": {
-    "n": 58,
+    "n": 62,
     "again_n": 2,
-    "again_pct": 3.4,
+    "again_pct": 3.2,
     "again_shots": 2,
     "again_xg": 0.61,
     "counter_n": 0,
@@ -4881,7 +5315,7 @@
     "counter_goals": 0
    },
    "beleza_excl": {
-    "n": 40,
+    "n": 44,
     "again_n": 0,
     "again_pct": 0.0,
     "again_shots": 0,
@@ -4893,9 +5327,9 @@
     "counter_goals": 0
    },
    "in_box": {
-    "n": 37,
+    "n": 41,
     "again_n": 2,
-    "again_pct": 5.4,
+    "again_pct": 4.9,
     "again_shots": 2,
     "again_xg": 0.61,
     "counter_n": 0,
@@ -4920,7 +5354,7 @@
   "posthoc_by_type": {
    "ノジマ": {
     "2": {
-     "n": 19,
+     "n": 23,
      "again_n": 0,
      "again_pct": 0.0,
      "again_shots": 0,
@@ -4932,9 +5366,9 @@
      "counter_goals": 0
     },
     "3": {
-     "n": 7,
+     "n": 8,
      "again_n": 2,
-     "again_pct": 28.6,
+     "again_pct": 25.0,
      "again_shots": 2,
      "again_xg": 0.429,
      "counter_n": 0,
@@ -4944,7 +5378,7 @@
      "counter_goals": 0
     },
     "4": {
-     "n": 29,
+     "n": 37,
      "again_n": 0,
      "again_pct": 0.0,
      "again_shots": 0,
@@ -4956,11 +5390,11 @@
      "counter_goals": 0
     },
     "5": {
-     "n": 18,
-     "again_n": 0,
-     "again_pct": 0.0,
-     "again_shots": 0,
-     "again_xg": 0,
+     "n": 19,
+     "again_n": 1,
+     "again_pct": 5.3,
+     "again_shots": 1,
+     "again_xg": 0.091,
      "counter_n": 0,
      "counter_pct": 0.0,
      "counter_shots": 0,
@@ -4994,7 +5428,7 @@
      "counter_goals": 0
     },
     "4": {
-     "n": 23,
+     "n": 26,
      "again_n": 0,
      "again_pct": 0.0,
      "again_shots": 0,
@@ -5006,9 +5440,9 @@
      "counter_goals": 0
     },
     "5": {
-     "n": 18,
+     "n": 19,
      "again_n": 2,
-     "again_pct": 11.1,
+     "again_pct": 10.5,
      "again_shots": 2,
      "again_xg": 0.61,
      "counter_n": 0,
@@ -5022,11 +5456,11 @@
  },
  "G_flag_diagnosis": {
   "flags2": {
-   "n": 153,
+   "n": 172,
    "types": {
-    "7": 97,
-    "12": 41,
-    "9": 2,
+    "7": 112,
+    "12": 44,
+    "9": 3,
     "10": 2,
     "52": 4,
     "31": 2,
@@ -5034,29 +5468,29 @@
     "15": 3
    },
    "thirds": {
-    "ファイナルサード": 135,
+    "ファイナルサード": 150,
     "自陣サード": 3,
-    "ミドルサード": 15
+    "ミドルサード": 19
    },
    "slots": {
-    "8": 26,
+    "8": 29,
+    "9": 25,
     "5": 22,
-    "9": 21,
-    "6": 19,
-    "10": 11,
-    "7": 11,
-    "4": 9,
+    "6": 21,
+    "10": 13,
+    "7": 13,
+    "4": 10,
     "1": 7
    },
-   "ay_med": 34.6,
-   "lx_abs_med": 16.2,
-   "minute_med": 51.2
+   "ay_med": 34.0,
+   "lx_abs_med": 16.3,
+   "minute_med": 52.6
   },
   "flags1024": {
-   "n": 55,
+   "n": 57,
    "types": {
-    "7": 30,
-    "12": 18,
+    "7": 31,
+    "12": 19,
     "10": 2,
     "52": 2,
     "14": 1,
@@ -5065,49 +5499,49 @@
    },
    "thirds": {
     "ミドルサード": 3,
-    "ファイナルサード": 52
+    "ファイナルサード": 54
    },
    "slots": {
     "8": 10,
     "6": 8,
     "9": 7,
+    "10": 6,
     "5": 6,
-    "10": 5,
     "7": 4,
-    "12": 4,
-    "16": 3
+    "16": 4,
+    "12": 4
    },
    "ay_med": 35.3,
    "lx_abs_med": 15.6,
    "minute_med": 45.0
   },
   "flags32": {
-   "n": 52,
+   "n": 63,
    "types": {
-    "7": 48,
-    "8": 1,
+    "7": 58,
+    "8": 2,
     "10": 2,
     "11": 1
    },
    "thirds": {
-    "自陣サード": 34,
-    "ミドルサード": 18
+    "自陣サード": 42,
+    "ミドルサード": 21
    },
    "slots": {
-    "0": 21,
-    "3": 12,
-    "2": 9,
-    "1": 5,
+    "0": 28,
+    "3": 13,
+    "2": 10,
+    "1": 6,
     "4": 3,
-    "13": 2
+    "13": 3
    },
-   "ay_med": -29.1,
-   "lx_abs_med": 10.1,
-   "minute_med": 53.0
+   "ay_med": -29.3,
+   "lx_abs_med": 8.6,
+   "minute_med": 53.5
   }
  },
  "H_kickoff": {
-  "n": 36,
+  "n": 41,
   "rows": [
    {
     "date": "2029-08-26",
@@ -5465,6 +5899,56 @@
     "side": "相手",
     "minute": 79.7,
     "seq_sec": 49.8,
+    "reach_final": false,
+    "shots": 0,
+    "xg": 0
+   },
+   {
+    "date": "2029-10-27",
+    "kind": "ピリオド開始",
+    "side": "ノジマ",
+    "minute": 0.0,
+    "seq_sec": 15.5,
+    "reach_final": true,
+    "shots": 0,
+    "xg": 0
+   },
+   {
+    "date": "2029-10-27",
+    "kind": "得点直後",
+    "side": "ノジマ",
+    "minute": 24.0,
+    "seq_sec": 38.0,
+    "reach_final": false,
+    "shots": 0,
+    "xg": 0
+   },
+   {
+    "date": "2029-10-27",
+    "kind": "得点直後",
+    "side": "相手",
+    "minute": 33.5,
+    "seq_sec": 79.5,
+    "reach_final": false,
+    "shots": 0,
+    "xg": 0
+   },
+   {
+    "date": "2029-10-27",
+    "kind": "得点直後",
+    "side": "相手",
+    "minute": 40.5,
+    "seq_sec": 42.8,
+    "reach_final": false,
+    "shots": 0,
+    "xg": 0
+   },
+   {
+    "date": "2029-10-27",
+    "kind": "ピリオド開始",
+    "side": "相手",
+    "minute": 49.0,
+    "seq_sec": 40.8,
     "reach_final": false,
     "shots": 0,
     "xg": 0

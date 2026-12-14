@@ -1,0 +1,330 @@
+{
+ "title": "Q-189 F-14（旧U-14）仙台戦ビハインド局面の同定義切り出し（2026-12-14昼）",
+ "definition": "セットプレー除外・除外区間方式（FORMAT.md第9節4）、xGはシュート単位帰属（第9節1）、スコア状態はノジマ基準・局面開始時点。土台は F-13C.rows（相手保持・除外後）と T-16 open_exists（自軍鏡像）で、公式表 f14-score-state-table-2026-12-11 と同一母数。",
+ "sources": [
+  "f14-score-state-table-2026-12-11.json（公式表・9試合）",
+  "f14-rows-forwardness-2026-12-11.json（現行明細・Q-147で仙台分を追加済み）",
+  "fixedobs-sendai-bundle-2026-12-13.json（Q-147束・仙台分のみ）",
+  "data-stock-q009-round2-2026-12-11.py（F-14行の生成経路）"
+ ],
+ "checks": {
+  "bundle_f14_opp_equals_current_sendai_slice": true,
+  "bundle_f14_own_equals_current_sendai_slice": true,
+  "bundle_baseline_rows": {
+   "opponent": 942,
+   "own_mirror": 931,
+   "expected_opponent": 942,
+   "expected_own_mirror": 931,
+   "match": true
+  },
+  "f14_opp_same_phases_as_f13_sendai": true,
+  "baseline_reproduces_official_table": true,
+  "sendai_behind_start_minutes": [
+   24.6,
+   25.1,
+   25.7,
+   27.2,
+   27.8,
+   28.3,
+   28.6,
+   29.3,
+   29.7,
+   30.3,
+   31.5,
+   32.4,
+   33.1
+  ],
+  "sendai_behind_all_start_within_23_58_to_33_30": true,
+  "sendai_behind_bands": {
+   "15-30分": 9,
+   "30-45分": 4
+  }
+ },
+ "sendai_opponent": {
+  "ビハインド": {
+   "n": 13,
+   "shot_phases": 2,
+   "shots": 2,
+   "xg": 0.1331,
+   "xg_per_phase": 0.0102,
+   "shot_rate": 0.1538,
+   "goals": 0,
+   "fwd_missing": 4
+  },
+  "同点": {
+   "n": 33,
+   "shot_phases": 0,
+   "shots": 0,
+   "xg": 0,
+   "xg_per_phase": 0.0,
+   "shot_rate": 0.0,
+   "goals": 0,
+   "fwd_missing": 7
+  },
+  "リード": {
+   "n": 63,
+   "shot_phases": 2,
+   "shots": 2,
+   "xg": 0.0285,
+   "xg_per_phase": 0.0005,
+   "shot_rate": 0.0317,
+   "goals": 0,
+   "fwd_missing": 9
+  }
+ },
+ "sendai_own_mirror": {
+  "ビハインド": {
+   "n": 12,
+   "shot_phases": 2,
+   "shots": 2,
+   "xg": 0.1511,
+   "xg_per_phase": 0.0126,
+   "shot_rate": 0.1667,
+   "goals": 1,
+   "fwd_missing": 1
+  },
+  "同点": {
+   "n": 34,
+   "shot_phases": 1,
+   "shots": 1,
+   "xg": 0.2325,
+   "xg_per_phase": 0.0068,
+   "shot_rate": 0.0294,
+   "goals": 1,
+   "fwd_missing": 4
+  },
+  "リード": {
+   "n": 64,
+   "shot_phases": 6,
+   "shots": 6,
+   "xg": 0.7598,
+   "xg_per_phase": 0.0119,
+   "shot_rate": 0.0938,
+   "goals": 0,
+   "fwd_missing": 11
+  }
+ },
+ "sendai_behind_rows": [
+  {
+   "seq_id": "2029-10-27-opp-028",
+   "minute": 24.6,
+   "band": "15-30分",
+   "dur": 12.25,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": false
+  },
+  {
+   "seq_id": "2029-10-27-opp-029",
+   "minute": 25.1,
+   "band": "15-30分",
+   "dur": 8.75,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": false
+  },
+  {
+   "seq_id": "2029-10-27-opp-030",
+   "minute": 25.7,
+   "band": "15-30分",
+   "dur": 55.5,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": false
+  },
+  {
+   "seq_id": "2029-10-27-opp-031",
+   "minute": 27.2,
+   "band": "15-30分",
+   "dur": 38.5,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": false
+  },
+  {
+   "seq_id": "2029-10-27-opp-032",
+   "minute": 27.8,
+   "band": "15-30分",
+   "dur": 0.75,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": true
+  },
+  {
+   "seq_id": "2029-10-27-opp-033",
+   "minute": 28.3,
+   "band": "15-30分",
+   "dur": 12.75,
+   "shots": [
+    {
+     "xg": 0.0341,
+     "minute": 28.5,
+     "shooter_pid": 2000231911,
+     "shooter_is_sub": false,
+     "goal": false,
+     "in_box": true,
+     "dist_goal": 15.42
+    }
+   ],
+   "xg": 0.0341,
+   "shot": true,
+   "forwardness_missing": false
+  },
+  {
+   "seq_id": "2029-10-27-opp-034",
+   "minute": 28.6,
+   "band": "15-30分",
+   "dur": 1.25,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": true
+  },
+  {
+   "seq_id": "2029-10-27-opp-035",
+   "minute": 29.3,
+   "band": "15-30分",
+   "dur": 1.5,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": true
+  },
+  {
+   "seq_id": "2029-10-27-opp-036",
+   "minute": 29.7,
+   "band": "15-30分",
+   "dur": 28.75,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": false
+  },
+  {
+   "seq_id": "2029-10-27-opp-037",
+   "minute": 30.3,
+   "band": "30-45分",
+   "dur": 69.75,
+   "shots": [
+    {
+     "xg": 0.099,
+     "minute": 31.5,
+     "shooter_pid": 2000358029,
+     "shooter_is_sub": false,
+     "goal": false,
+     "in_box": true,
+     "dist_goal": 15.45
+    }
+   ],
+   "xg": 0.099,
+   "shot": true,
+   "forwardness_missing": false
+  },
+  {
+   "seq_id": "2029-10-27-opp-038",
+   "minute": 31.5,
+   "band": "30-45分",
+   "dur": 31.0,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": true
+  },
+  {
+   "seq_id": "2029-10-27-opp-039",
+   "minute": 32.4,
+   "band": "30-45分",
+   "dur": 32.25,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": false
+  },
+  {
+   "seq_id": "2029-10-27-opp-040",
+   "minute": 33.1,
+   "band": "30-45分",
+   "dur": 4.0,
+   "shots": [],
+   "xg": 0,
+   "shot": false,
+   "forwardness_missing": false
+  }
+ ],
+ "combined_reference_only": {
+  "note": "定義一致を確認したため機械的には合算可能だが、公式表・項目レポートへの反映は承認待ち。本節は合算した場合の参考値であり、採用値ではない。判定・支持度・卒業条件（ビハインド相手局面200回超で再集計）は変更しない。",
+  "opponent": {
+   "ビハインド": {
+    "n": 99,
+    "shot_phases": 9,
+    "shots": 10,
+    "xg": 1.2218,
+    "xg_per_phase": 0.0123,
+    "shot_rate": 0.0909,
+    "goals": 1,
+    "fwd_missing": 11
+   },
+   "同点": {
+    "n": 562,
+    "shot_phases": 22,
+    "shots": 22,
+    "xg": 2.1501,
+    "xg_per_phase": 0.0038,
+    "shot_rate": 0.0391,
+    "goals": 0,
+    "fwd_missing": 98
+   },
+   "リード": {
+    "n": 390,
+    "shot_phases": 20,
+    "shots": 20,
+    "xg": 1.5067,
+    "xg_per_phase": 0.0039,
+    "shot_rate": 0.0513,
+    "goals": 1,
+    "fwd_missing": 50
+   }
+  },
+  "own_mirror": {
+   "ビハインド": {
+    "n": 93,
+    "shot_phases": 5,
+    "shots": 5,
+    "xg": 0.8368,
+    "xg_per_phase": 0.009,
+    "shot_rate": 0.0538,
+    "goals": 2,
+    "fwd_missing": 14
+   },
+   "同点": {
+    "n": 564,
+    "shot_phases": 40,
+    "shots": 40,
+    "xg": 6.1916,
+    "xg_per_phase": 0.011,
+    "shot_rate": 0.0709,
+    "goals": 6,
+    "fwd_missing": 69
+   },
+   "リード": {
+    "n": 384,
+    "shot_phases": 35,
+    "shots": 35,
+    "xg": 5.506,
+    "xg_per_phase": 0.0143,
+    "shot_rate": 0.0911,
+    "goals": 3,
+    "fwd_missing": 56
+   }
+  }
+ },
+ "caveats": [
+  "現行明細 f14-rows-forwardness の definitions/confound/reproduction.by_score は既存9試合分（ベースライン）の文面・照合のままで、仙台分を含む行数（相手1,051・自軍1,041）と文面がずれている。行そのものは本スクリプトの検算で公式表を再現する既存分＋仙台分に分離できることを確認済み。",
+  "仙台ビハインドの独立な観測はこの1試合のみ追加。合算してもビハインドは2試合（ベレーザ2029-10-20・仙台2029-10-27）で、交絡は解けない。"
+ ]
+}

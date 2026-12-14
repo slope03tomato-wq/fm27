@@ -1,0 +1,476 @@
+{
+ "match": "2029-10-27",
+ "reproduction": {
+  "F-05": {
+   "regains": 854,
+   "with_first": 713,
+   "no_first": 141,
+   "by_dir": {
+    "横": 102,
+    "前": 430,
+    "後ろ": 181
+   },
+   "main_n": 581,
+   "std30_ensure": {
+    "shot_pct": 3.5,
+    "xg_per_segment": 0.0052,
+    "n": 211
+   },
+   "std30_front": {
+    "shot_pct": 4.7,
+    "xg_per_segment": 0.0062,
+    "n": 370
+   },
+   "expected": {
+    "regains": 854,
+    "with_first": 713,
+    "no_first": 141,
+    "by_dir": {
+     "後ろ": 181,
+     "横": 102,
+     "前": 430
+    },
+    "main_n": 581,
+    "std30_ensure": {
+     "shot_pct": 3.5,
+     "xg_per_segment": 0.0052
+    },
+    "std30_front": {
+     "shot_pct": 4.7,
+     "xg_per_segment": 0.0062
+    }
+   },
+   "passed": true
+  },
+  "T-12": {
+   "ノジマ": {
+    "n": 128,
+    "bands": {
+     "30m未満": 55,
+     "40〜50m": 16,
+     "30〜40m": 15,
+     "50m以上": 42
+    },
+    "expected_n": 128,
+    "expected_bands": {
+     "30m未満": 55,
+     "30〜40m": 15,
+     "40〜50m": 16,
+     "50m以上": 42
+    },
+    "passed": true
+   },
+   "相手": {
+    "n": 160,
+    "bands": {
+     "30m未満": 101,
+     "50m以上": 37,
+     "30〜40m": 8,
+     "40〜50m": 14
+    },
+    "expected_n": 160,
+    "expected_bands": {
+     "30m未満": 101,
+     "30〜40m": 8,
+     "40〜50m": 14,
+     "50m以上": 37
+    },
+    "passed": true
+   }
+  },
+  "T-17/T-19": {
+   "bins": 856,
+   "actual_minutes": 866.3,
+   "A_hazekawa_absent_sasai_on": {
+    "bins": 189,
+    "actual_minutes": 183.19
+   },
+   "B_both_on": {
+    "bins": 638,
+    "actual_minutes": 654.77
+   },
+   "sasai_absent_bins": 29,
+   "hazekawa_absent_all_bins": 218,
+   "K_kiryu_on": {
+    "bins": 177,
+    "actual_minutes": 169.62,
+    "team_passes_completed": 712,
+    "kiryu_receptions": 97
+   },
+   "hazekawa_receptions_all": 463,
+   "team_passes_completed_all": 4293,
+   "expected": {
+    "bins": 856,
+    "A": 189,
+    "B": 638,
+    "K": 177,
+    "sasai_absent": 29
+   },
+   "passed": true
+  }
+ },
+ "sendai": {
+  "F-05": {
+   "regains": 105,
+   "with_first": 84,
+   "no_first": 21,
+   "by_dir": {
+    "前": 50,
+    "後ろ": 23,
+    "横": 11
+   },
+   "main_ay_le_0": {
+    "n": 64,
+    "bundles": {
+     "前": 37,
+     "確保（後ろ・横）": 27
+    },
+    "raw30": {
+     "確保（後ろ・横）": {
+      "n": 27,
+      "shot_segments": 1,
+      "shot_pct": 3.7,
+      "shots_n": 1,
+      "xg_sum": 0.011,
+      "xg_per_segment": 0.0004
+     },
+     "前": {
+      "n": 37,
+      "shot_segments": 3,
+      "shot_pct": 8.1,
+      "shots_n": 3,
+      "xg_sum": 0.665,
+      "xg_per_segment": 0.018
+     }
+    },
+    "raw_all_windows": {
+     "15秒": {
+      "確保（後ろ・横）": {
+       "n": 27,
+       "shot_segments": 0,
+       "shot_pct": 0.0,
+       "shots_n": 0,
+       "xg_sum": 0,
+       "xg_per_segment": 0.0
+      },
+      "前": {
+       "n": 37,
+       "shot_segments": 1,
+       "shot_pct": 2.7,
+       "shots_n": 1,
+       "xg_sum": 0.03,
+       "xg_per_segment": 0.0008
+      }
+     },
+     "60秒": {
+      "確保（後ろ・横）": {
+       "n": 27,
+       "shot_segments": 2,
+       "shot_pct": 7.4,
+       "shots_n": 2,
+       "xg_sum": 0.041,
+       "xg_per_segment": 0.0015
+      },
+      "前": {
+       "n": 37,
+       "shot_segments": 4,
+       "shot_pct": 10.8,
+       "shots_n": 4,
+       "xg_sum": 0.809,
+       "xg_per_segment": 0.0219
+      }
+     },
+     "局面全体": {
+      "確保（後ろ・横）": {
+       "n": 27,
+       "shot_segments": 4,
+       "shot_pct": 14.8,
+       "shots_n": 6,
+       "xg_sum": 0.176,
+       "xg_per_segment": 0.0065
+      },
+      "前": {
+       "n": 37,
+       "shot_segments": 6,
+       "shot_pct": 16.2,
+       "shots_n": 7,
+       "xg_sum": 0.901,
+       "xg_per_segment": 0.0243
+      }
+     }
+    },
+    "layers30": {
+     "('-17以上0以下', '前向き', 'それ以外')": {
+      "前": 7,
+      "確保（後ろ・横）": 6
+     },
+     "('-17以上0以下', '前向き', '相手のパスに起因')": {
+      "前": 3,
+      "確保（後ろ・横）": 1
+     },
+     "('-17以上0以下', '後ろ向き', 'それ以外')": {
+      "前": 2,
+      "確保（後ろ・横）": 2
+     },
+     "('-17以上0以下', '後ろ向き', '相手のパスに起因')": {
+      "確保（後ろ・横）": 2,
+      "前": 2
+     },
+     "('-17以上0以下', '横向き', 'それ以外')": {
+      "確保（後ろ・横）": 1,
+      "前": 1
+     },
+     "('-17以上0以下', '横向き', '相手のパスに起因')": {
+      "確保（後ろ・横）": 2,
+      "前": 1
+     },
+     "('-42以上-17未満', '前向き', 'それ以外')": {
+      "確保（後ろ・横）": 1,
+      "前": 2
+     },
+     "('-42以上-17未満', '前向き', '相手のパスに起因')": {
+      "確保（後ろ・横）": 3,
+      "前": 1
+     },
+     "('-42以上-17未満', '後ろ向き', 'それ以外')": {
+      "前": 1
+     },
+     "('-42以上-17未満', '後ろ向き', '相手のパスに起因')": {
+      "確保（後ろ・横）": 1,
+      "前": 2
+     },
+     "('-42以上-17未満', '横向き', 'それ以外')": {
+      "確保（後ろ・横）": 3
+     },
+     "('-42以上-17未満', '横向き', '相手のパスに起因')": {
+      "前": 3,
+      "確保（後ろ・横）": 1
+     },
+     "('ay<-42', '前向き', 'それ以外')": {
+      "前": 2
+     },
+     "('ay<-42', '前向き', '相手のパスに起因')": {
+      "前": 2
+     },
+     "('ay<-42', '後ろ向き', '相手のパスに起因')": {
+      "確保（後ろ・横）": 1
+     },
+     "('ay<-42', '横向き', 'それ以外')": {
+      "前": 2,
+      "確保（後ろ・横）": 2
+     },
+     "('ay<-42', '横向き', '相手のパスに起因')": {
+      "前": 6,
+      "確保（後ろ・横）": 1
+     }
+    },
+    "main_shots_30s_after_setpiece_cut": 0
+   },
+   "ay_gt_0_n": 20
+  },
+  "T-12": {
+   "ノジマ": {
+    "n": 17,
+    "bands": {
+     "30m未満": {
+      "n": 9,
+      "lanes": {
+       "ハーフスペース": 7,
+       "中央": 2
+      },
+      "fwd_med": 1.35,
+      "lat_med": 8.63,
+      "recovered": {
+       "k": 9,
+       "n": 9,
+       "pct": 100.0
+      },
+      "reach_final": 4,
+      "open_shots": 1,
+      "open_xg": 0.0302
+     },
+     "30〜40m": {
+      "n": 2,
+      "lanes": {
+       "ワイド": 1,
+       "ハーフスペース": 1
+      },
+      "fwd_med": 34.84,
+      "lat_med": 4.77,
+      "recovered": {
+       "k": 0,
+       "n": 2,
+       "pct": 0.0
+      },
+      "reach_final": 0,
+      "open_shots": 0,
+      "open_xg": 0
+     },
+     "40〜50m": {
+      "n": 2,
+      "lanes": {
+       "中央": 2
+      },
+      "fwd_med": 45.23,
+      "lat_med": 4.02,
+      "recovered": {
+       "k": 2,
+       "n": 2,
+       "pct": 100.0
+      },
+      "reach_final": 1,
+      "open_shots": 0,
+      "open_xg": 0
+     },
+     "50m以上": {
+      "n": 4,
+      "lanes": {
+       "ハーフスペース": 3,
+       "中央": 1
+      },
+      "fwd_med": 60.11,
+      "lat_med": 6.37,
+      "recovered": {
+       "k": 1,
+       "n": 4,
+       "pct": 25.0
+      },
+      "reach_final": 2,
+      "open_shots": 0,
+      "open_xg": 0
+     }
+    },
+    "long30": {
+     "k": 8,
+     "n": 17,
+     "pct": 47.1
+    },
+    "central50": {
+     "k": 1,
+     "n": 17,
+     "pct": 5.9
+    },
+    "central50_of_50plus": {
+     "k": 1,
+     "n": 4,
+     "pct": 25.0
+    }
+   },
+   "相手": {
+    "n": 24,
+    "bands": {
+     "30m未満": {
+      "n": 9,
+      "lanes": {
+       "ハーフスペース": 7,
+       "中央": 1,
+       "ワイド": 1
+      },
+      "fwd_med": 9.05,
+      "lat_med": 12.31,
+      "recovered": {
+       "k": 9,
+       "n": 9,
+       "pct": 100.0
+      },
+      "reach_final": 3,
+      "open_shots": 1,
+      "open_xg": 0.099
+     },
+     "30〜40m": {
+      "n": 2,
+      "lanes": {
+       "ハーフスペース": 1,
+       "ワイド": 1
+      },
+      "fwd_med": 29.13,
+      "lat_med": 20.18,
+      "recovered": {
+       "k": 1,
+       "n": 2,
+       "pct": 50.0
+      },
+      "reach_final": 0,
+      "open_shots": 0,
+      "open_xg": 0
+     },
+     "40〜50m": {
+      "n": 3,
+      "lanes": {
+       "ワイド": 2,
+       "ハーフスペース": 1
+      },
+      "fwd_med": 33.34,
+      "lat_med": 23.3,
+      "recovered": {
+       "k": 3,
+       "n": 3,
+       "pct": 100.0
+      },
+      "reach_final": 2,
+      "open_shots": 0,
+      "open_xg": 0
+     },
+     "50m以上": {
+      "n": 10,
+      "lanes": {
+       "中央": 5,
+       "ハーフスペース": 4,
+       "ワイド": 1
+      },
+      "fwd_med": 52.98,
+      "lat_med": 7.56,
+      "recovered": {
+       "k": 2,
+       "n": 10,
+       "pct": 20.0
+      },
+      "reach_final": 2,
+      "open_shots": 1,
+      "open_xg": 0.0125
+     }
+    },
+    "long30": {
+     "k": 15,
+     "n": 24,
+     "pct": 62.5
+    },
+    "central50": {
+     "k": 5,
+     "n": 24,
+     "pct": 20.8
+    },
+    "central50_of_50plus": {
+     "k": 5,
+     "n": 10,
+     "pct": 50.0
+    }
+   }
+  },
+  "T-17/T-19": {
+   "bins": 97,
+   "actual_minutes": 100.66,
+   "A_hazekawa_absent_sasai_on": {
+    "bins": 0,
+    "actual_minutes": 0
+   },
+   "B_both_on": {
+    "bins": 49,
+    "actual_minutes": 53.0
+   },
+   "sasai_absent_bins": 48,
+   "hazekawa_absent_all_bins": 0,
+   "K_kiryu_on": {
+    "bins": 0,
+    "actual_minutes": 0,
+    "team_passes_completed": 0,
+    "kiryu_receptions": 0
+   },
+   "hazekawa_receptions_all": 76,
+   "team_passes_completed_all": 475,
+   "kiryu_pid_found": true,
+   "hazekawa_pid_found": true
+  }
+ },
+ "all_reproduction_passed": true
+}

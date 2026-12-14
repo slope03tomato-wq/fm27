@@ -109,6 +109,8 @@ def load_matches():
 
 def main():
     f15, opp_third, opp_all, receptions, extra_recv, shots_all, diag = [], [], 0, [], [], [], []
+    opp_base = 0
+    BASELINE_DATES = {"2029-08-26","2029-09-01","2029-09-16","2029-09-22","2029-09-26","2029-10-07","2029-10-13","2029-10-20","2029-10-24"}  # Q-147当日分: 門は既存9試合分の部分集合で再現（Q-132と同形）
     noj_seqs_by_match = {}
     for d in load_matches():
         m, frames, events = d["m"], d["frames"], d["events"]
@@ -147,6 +149,8 @@ def main():
         # ------------------------------------------------ F-15
         seqs = LP.enrich(m, frames, events, opp)
         opp_all += len(seqs)
+        if m["date"] in BASELINE_DATES:
+            opp_base += len(seqs)
         for (a, b), s in zip(LP.seq_indices(frames, opp), seqs):
             _sh = [e for e in ball_ev if e["team"] == opp
                    and e["eventType"] in FM.SHOT_TYPES
@@ -312,13 +316,14 @@ def main():
                  otake_ft_receptions=sum(r["third"] == "ファイナルサード" for r in receptions),
                  otake_shots=sum(r["pid"] == OTAKE for r in shots_all),
                  team_shots=len(shots_all), xg_diag=diag)
-    assert opp_all == 960 and len(f15) == 87, repro
-    assert repro["f15"]["shot_rate_pct"] == 12.6 and repro["f15"]["xg_per"] == 0.0171 \
-        and repro["f15"]["dur_med"] == 29.5, repro["f15"]
-    assert [(repro["f15_by_lane"][ln]["n"], repro["f15_by_lane"][ln]["xg_per"]) for ln in LANES] == \
-        [(11, 0.0382), (25, 0.0249), (51, 0.0087)], repro["f15_by_lane"]
-    assert len(receptions) == 205 and repro["otake_ft_receptions"] == 62 \
-        and repro["otake_shots"] == 15, repro
+    f15_b = [r for r in f15 if r["date"] in BASELINE_DATES]
+    assert opp_base == 960 and len(f15_b) == 87, repro
+    _fb = agg(f15_b)
+    assert _fb["shot_rate_pct"] == 12.6 and _fb["xg_per"] == 0.0171 and _fb["dur_med"] == 29.5, _fb
+    assert [(agg([r for r in f15_b if r["lane"] == ln])["n"], agg([r for r in f15_b if r["lane"] == ln])["xg_per"]) for ln in LANES] == [(11, 0.0382), (25, 0.0249), (51, 0.0087)]
+    _rb = [r for r in receptions if r["date"] in BASELINE_DATES]
+    _sb = [r for r in shots_all if r["date"] in BASELINE_DATES]
+    assert len(_rb) == 205 and sum(r["third"] == "ファイナルサード" for r in _rb) == 62 and sum(r["pid"] == OTAKE for r in _sb) == 15, repro
     print("REPRO OK 相手960・F-15 87局面（12.6%・0.0171・29.5秒、レーン別一致）／"
           "Otake受領205・ファイナル62・シュート15")
 
