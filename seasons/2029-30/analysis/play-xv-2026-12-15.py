@@ -6,6 +6,15 @@
   両チーム合算グリッドが正本。ファイナルサードはエリア内／外で細分）。
   被カウンターリスクは xV に入れない（ユーザー決定）。
 
+版: xV v1.1（係数調整版、2026-12-15ユーザー指示）。
+  xV には係数 XV_COEF を掛ける。係数は v1.0（係数なし）の全10試合の
+  総xV 92.13137（1試合あたり平均 9.21314）から 3 ÷ 9.21314 で決めた
+  固定値で、「1試合の全選手総xVが平均3になる」物差しにするための調整。
+  試合ごとの総xVは3前後に分布する（各試合を個別に3へは丸めない）。
+  係数は版ごとに固定し、試合が増えても v1.1 の係数は変えない。
+  選び損ない等の差分値も同じ係数で換算され、順位・比率は v1.0 と
+  変わらない（「最善が上にあった割合」の閾値も係数倍して読む）。
+
 算定の固定（結果を見る前にここで決めた）:
 - 判断時点 = オープンプレーのボールイベント（パス試行 種別7/8/10/11、
   クロス 12/13/15/16、シュート 1〜5）。再開フラグ（スローイン8・FK16・
@@ -56,6 +65,9 @@ FDIR = BASE / "data/2029-30/fmlens"
 PATHS = {p.name[:10]: p for p in sorted(FDIR.glob("*.fmlens"))}
 GRID = json.loads((BASE / "zone-value-grid-2026-12-15.json").read_text(encoding="utf-8"))
 GRID_VAL = {z: c["value"] for z, c in GRID["tables"]["両チーム合算（正本）"]["cells"].items()}
+# xV v1.1 の係数（固定値）: v1.0総xV 92.13137 ÷ 10試合 = 平均9.21314、係数 = 3 ÷ 9.21314
+XV_COEF = 0.325622
+XV_VERSION = "xV v1.1（係数調整版）"
 RESTART_BITS = M.THROW_BIT | M.FK_BIT | M.CORNER_BIT | 32
 
 
@@ -211,14 +223,22 @@ def main():
                               chosen_xv=round(chosen, 5), best_xv=round(best, 5),
                               best_kind=best_kind, diff=round(best - chosen, 5),
                               shot_xg=(r.get("_xg") if kind == "シュート" else None)))
+    # ---- xV v1.1: 係数を掛けて明細を換算する（順位・比率は変わらない）
+    for r in plays:
+        r["chosen_xv"] = round(r["chosen_xv"] * XV_COEF, 5)
+        r["best_xv"] = round(r["best_xv"] * XV_COEF, 5)
+        r["diff"] = round(r["best_xv"] - r["chosen_xv"], 5)
     def agg(rows):
         n = len(rows)
         return dict(n=n, xv_sum=round(sum(r["chosen_xv"] for r in rows), 3),
                     xv_mean=round(sum(r["chosen_xv"] for r in rows) / n, 5) if n else None,
                     diff_mean=round(sum(r["diff"] for r in rows) / n, 5) if n else None,
-                    diff_pos_share=round(100 * sum(1 for r in rows if r["diff"] > 0.005) / n, 1) if n else None)
+                    diff_pos_share=round(100 * sum(1 for r in rows if r["diff"] > 0.005 * XV_COEF) / n, 1) if n else None)
     out = dict(
-        definition="xV = 成功確率（種別×距離帯×終点プレッシャー帯の層別率、母数30未満は周辺率へ畳む）× 到達ゾーンの価値（両チーム合算グリッド zone-value-grid-2026-12-15）。被カウンターリスクは含まない。ドリブルはイベント同定不能のため選択種別に含まない。",
+        version=XV_VERSION,
+        coefficient=XV_COEF,
+        coefficient_basis="係数 = 3 ÷（1試合あたり平均総xV）。v1.0（係数なし）の総xV 92.13137（全10試合・両チーム全プレー11,108件）÷ 10試合 = 9.21314。3 ÷ 9.21314 = 0.325622（固定値）。試合ごとの総xVは3前後に分布する。",
+        definition="xV = 係数0.325622 × 成功確率（種別×距離帯×終点プレッシャー帯の層別率、母数30未満は周辺率へ畳む）× 到達ゾーンの価値（両チーム合算グリッド zone-value-grid-2026-12-15）。係数は1試合の全選手総xVが平均3になるための調整（xV v1.1）。被カウンターリスクは含まない。ドリブルはイベント同定不能のため選択種別に含まない。",
         diag=dict(diag), layer_table=layer_table,
         overall={s: agg([r for r in plays if r["side"] == s]) for s in ("ノジマ", "相手")},
         by_kind={s: {k: agg([r for r in plays if r["side"] == s and r["kind"] == k])
@@ -230,6 +250,11 @@ def main():
         if r["side"] == "ノジマ" and r["player"]:
             pp[r["player"]].append(r)
     out["by_player_nojima"] = {k: agg(v) for k, v in sorted(pp.items(), key=lambda kv: -sum(x["chosen_xv"] for x in kv[1]))}
+    mm = collections.defaultdict(list)
+    for r in plays:
+        mm[r["date"]].append(r)
+    out["by_match"] = {dt: dict(opponent=MATCH_INFO[dt]["opponent"], **agg(v))
+                       for dt, v in sorted(mm.items())}
     (BASE / "play-xv-2026-12-15.json").write_text(
         json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(json.dumps({k: out[k] for k in ("diag", "overall", "by_kind")}, ensure_ascii=False, indent=1))
