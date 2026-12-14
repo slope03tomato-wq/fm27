@@ -1,0 +1,469 @@
+{
+ "definition": "ゾーン価値 = そのゾーンに初回到達した保持（オープンプレー、同一保持で同一ゾーンは1回）の中で到達以降に出たシュートのxG合計 ÷ 到達回数。ファイナルサードはエリア内（ポケットを含む）／エリア外で細分。全18セル。正本は両チーム合算。",
+ "smoothing": "全体値へ k=30 で縮める平滑化値を併記",
+ "diag": {
+  "保持区間全件": 1933,
+  "セットプレー除外と重なる区間（除外）": 144
+ },
+ "tables": {
+  "両チーム合算（正本）": {
+   "meta": {
+    "total_arrivals": 9310,
+    "total_xg": 101.497,
+    "global_value": 0.0109
+   },
+   "cells": {
+    "ファイナルサード-中央-エリア内": {
+     "arrivals": 346,
+     "shots": 57,
+     "xg": 10.595,
+     "value": 0.0306,
+     "value_smoothed": 0.029,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-中央-エリア外": {
+     "arrivals": 371,
+     "shots": 45,
+     "xg": 6.44,
+     "value": 0.0174,
+     "value_smoothed": 0.0169,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ハーフスペース-エリア内": {
+     "arrivals": 285,
+     "shots": 37,
+     "xg": 5.615,
+     "value": 0.0197,
+     "value_smoothed": 0.0189,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ハーフスペース-エリア外": {
+     "arrivals": 334,
+     "shots": 35,
+     "xg": 5.174,
+     "value": 0.0155,
+     "value_smoothed": 0.0151,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ワイド-エリア外": {
+     "arrivals": 489,
+     "shots": 41,
+     "xg": 5.88,
+     "value": 0.012,
+     "value_smoothed": 0.012,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ハーフスペース-エリア内": {
+     "arrivals": 272,
+     "shots": 37,
+     "xg": 5.14,
+     "value": 0.0189,
+     "value_smoothed": 0.0181,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ハーフスペース-エリア外": {
+     "arrivals": 323,
+     "shots": 40,
+     "xg": 5.406,
+     "value": 0.0167,
+     "value_smoothed": 0.0162,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ワイド-エリア外": {
+     "arrivals": 446,
+     "shots": 43,
+     "xg": 5.577,
+     "value": 0.0125,
+     "value_smoothed": 0.0124,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-中央": {
+     "arrivals": 945,
+     "shots": 54,
+     "xg": 8.448,
+     "value": 0.0089,
+     "value_smoothed": 0.009,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-右ハーフスペース": {
+     "arrivals": 723,
+     "shots": 41,
+     "xg": 5.866,
+     "value": 0.0081,
+     "value_smoothed": 0.0082,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-右ワイド": {
+     "arrivals": 676,
+     "shots": 47,
+     "xg": 6.367,
+     "value": 0.0094,
+     "value_smoothed": 0.0095,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-左ハーフスペース": {
+     "arrivals": 716,
+     "shots": 49,
+     "xg": 7.248,
+     "value": 0.0101,
+     "value_smoothed": 0.0102,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-左ワイド": {
+     "arrivals": 657,
+     "shots": 40,
+     "xg": 5.419,
+     "value": 0.0082,
+     "value_smoothed": 0.0084,
+     "confidence": "そのまま"
+    },
+    "自陣サード-中央": {
+     "arrivals": 846,
+     "shots": 40,
+     "xg": 5.077,
+     "value": 0.006,
+     "value_smoothed": 0.0062,
+     "confidence": "そのまま"
+    },
+    "自陣サード-右ハーフスペース": {
+     "arrivals": 536,
+     "shots": 32,
+     "xg": 3.697,
+     "value": 0.0069,
+     "value_smoothed": 0.0071,
+     "confidence": "そのまま"
+    },
+    "自陣サード-右ワイド": {
+     "arrivals": 378,
+     "shots": 28,
+     "xg": 3.414,
+     "value": 0.009,
+     "value_smoothed": 0.0092,
+     "confidence": "そのまま"
+    },
+    "自陣サード-左ハーフスペース": {
+     "arrivals": 563,
+     "shots": 28,
+     "xg": 3.312,
+     "value": 0.0059,
+     "value_smoothed": 0.0061,
+     "confidence": "そのまま"
+    },
+    "自陣サード-左ワイド": {
+     "arrivals": 404,
+     "shots": 19,
+     "xg": 2.822,
+     "value": 0.007,
+     "value_smoothed": 0.0073,
+     "confidence": "そのまま"
+    }
+   }
+  },
+  "ノジマ分のみ": {
+   "meta": {
+    "total_arrivals": 4630,
+    "total_xg": 72.553,
+    "global_value": 0.0157
+   },
+   "cells": {
+    "ファイナルサード-中央-エリア内": {
+     "arrivals": 215,
+     "shots": 42,
+     "xg": 8.092,
+     "value": 0.0376,
+     "value_smoothed": 0.0349,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-中央-エリア外": {
+     "arrivals": 207,
+     "shots": 29,
+     "xg": 4.856,
+     "value": 0.0235,
+     "value_smoothed": 0.0225,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ハーフスペース-エリア内": {
+     "arrivals": 170,
+     "shots": 23,
+     "xg": 3.616,
+     "value": 0.0213,
+     "value_smoothed": 0.0204,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ハーフスペース-エリア外": {
+     "arrivals": 186,
+     "shots": 23,
+     "xg": 3.973,
+     "value": 0.0214,
+     "value_smoothed": 0.0206,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ワイド-エリア外": {
+     "arrivals": 276,
+     "shots": 26,
+     "xg": 3.539,
+     "value": 0.0128,
+     "value_smoothed": 0.0131,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ハーフスペース-エリア内": {
+     "arrivals": 164,
+     "shots": 27,
+     "xg": 3.856,
+     "value": 0.0235,
+     "value_smoothed": 0.0223,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ハーフスペース-エリア外": {
+     "arrivals": 191,
+     "shots": 27,
+     "xg": 4.04,
+     "value": 0.0212,
+     "value_smoothed": 0.0204,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ワイド-エリア外": {
+     "arrivals": 244,
+     "shots": 32,
+     "xg": 4.889,
+     "value": 0.02,
+     "value_smoothed": 0.0196,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-中央": {
+     "arrivals": 453,
+     "shots": 32,
+     "xg": 5.729,
+     "value": 0.0126,
+     "value_smoothed": 0.0128,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-右ハーフスペース": {
+     "arrivals": 351,
+     "shots": 24,
+     "xg": 3.452,
+     "value": 0.0098,
+     "value_smoothed": 0.0103,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-右ワイド": {
+     "arrivals": 329,
+     "shots": 30,
+     "xg": 3.908,
+     "value": 0.0119,
+     "value_smoothed": 0.0122,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-左ハーフスペース": {
+     "arrivals": 351,
+     "shots": 36,
+     "xg": 6.312,
+     "value": 0.018,
+     "value_smoothed": 0.0178,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-左ワイド": {
+     "arrivals": 313,
+     "shots": 25,
+     "xg": 4.232,
+     "value": 0.0135,
+     "value_smoothed": 0.0137,
+     "confidence": "そのまま"
+    },
+    "自陣サード-中央": {
+     "arrivals": 353,
+     "shots": 24,
+     "xg": 3.136,
+     "value": 0.0089,
+     "value_smoothed": 0.0094,
+     "confidence": "そのまま"
+    },
+    "自陣サード-右ハーフスペース": {
+     "arrivals": 222,
+     "shots": 20,
+     "xg": 2.068,
+     "value": 0.0093,
+     "value_smoothed": 0.0101,
+     "confidence": "そのまま"
+    },
+    "自陣サード-右ワイド": {
+     "arrivals": 177,
+     "shots": 17,
+     "xg": 2.465,
+     "value": 0.0139,
+     "value_smoothed": 0.0142,
+     "confidence": "そのまま"
+    },
+    "自陣サード-左ハーフスペース": {
+     "arrivals": 242,
+     "shots": 16,
+     "xg": 2.163,
+     "value": 0.0089,
+     "value_smoothed": 0.0097,
+     "confidence": "そのまま"
+    },
+    "自陣サード-左ワイド": {
+     "arrivals": 186,
+     "shots": 11,
+     "xg": 2.227,
+     "value": 0.012,
+     "value_smoothed": 0.0125,
+     "confidence": "そのまま"
+    }
+   }
+  },
+  "相手分のみ": {
+   "meta": {
+    "total_arrivals": 4680,
+    "total_xg": 28.944,
+    "global_value": 0.0062
+   },
+   "cells": {
+    "ファイナルサード-中央-エリア内": {
+     "arrivals": 131,
+     "shots": 15,
+     "xg": 2.502,
+     "value": 0.0191,
+     "value_smoothed": 0.0167,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-中央-エリア外": {
+     "arrivals": 164,
+     "shots": 16,
+     "xg": 1.583,
+     "value": 0.0097,
+     "value_smoothed": 0.0091,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ハーフスペース-エリア内": {
+     "arrivals": 115,
+     "shots": 14,
+     "xg": 1.999,
+     "value": 0.0174,
+     "value_smoothed": 0.0151,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ハーフスペース-エリア外": {
+     "arrivals": 148,
+     "shots": 12,
+     "xg": 1.2,
+     "value": 0.0081,
+     "value_smoothed": 0.0078,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-右ワイド-エリア外": {
+     "arrivals": 213,
+     "shots": 15,
+     "xg": 2.342,
+     "value": 0.011,
+     "value_smoothed": 0.0104,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ハーフスペース-エリア内": {
+     "arrivals": 108,
+     "shots": 10,
+     "xg": 1.284,
+     "value": 0.0119,
+     "value_smoothed": 0.0106,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ハーフスペース-エリア外": {
+     "arrivals": 132,
+     "shots": 13,
+     "xg": 1.366,
+     "value": 0.0104,
+     "value_smoothed": 0.0096,
+     "confidence": "そのまま"
+    },
+    "ファイナルサード-左ワイド-エリア外": {
+     "arrivals": 202,
+     "shots": 11,
+     "xg": 0.689,
+     "value": 0.0034,
+     "value_smoothed": 0.0038,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-中央": {
+     "arrivals": 492,
+     "shots": 22,
+     "xg": 2.719,
+     "value": 0.0055,
+     "value_smoothed": 0.0056,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-右ハーフスペース": {
+     "arrivals": 372,
+     "shots": 17,
+     "xg": 2.414,
+     "value": 0.0065,
+     "value_smoothed": 0.0065,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-右ワイド": {
+     "arrivals": 347,
+     "shots": 17,
+     "xg": 2.459,
+     "value": 0.0071,
+     "value_smoothed": 0.007,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-左ハーフスペース": {
+     "arrivals": 365,
+     "shots": 13,
+     "xg": 0.936,
+     "value": 0.0026,
+     "value_smoothed": 0.0028,
+     "confidence": "そのまま"
+    },
+    "ミドルサード-左ワイド": {
+     "arrivals": 344,
+     "shots": 15,
+     "xg": 1.187,
+     "value": 0.0035,
+     "value_smoothed": 0.0037,
+     "confidence": "そのまま"
+    },
+    "自陣サード-中央": {
+     "arrivals": 493,
+     "shots": 16,
+     "xg": 1.941,
+     "value": 0.0039,
+     "value_smoothed": 0.0041,
+     "confidence": "そのまま"
+    },
+    "自陣サード-右ハーフスペース": {
+     "arrivals": 314,
+     "shots": 12,
+     "xg": 1.628,
+     "value": 0.0052,
+     "value_smoothed": 0.0053,
+     "confidence": "そのまま"
+    },
+    "自陣サード-右ワイド": {
+     "arrivals": 201,
+     "shots": 11,
+     "xg": 0.949,
+     "value": 0.0047,
+     "value_smoothed": 0.0049,
+     "confidence": "そのまま"
+    },
+    "自陣サード-左ハーフスペース": {
+     "arrivals": 321,
+     "shots": 12,
+     "xg": 1.15,
+     "value": 0.0036,
+     "value_smoothed": 0.0038,
+     "confidence": "そのまま"
+    },
+    "自陣サード-左ワイド": {
+     "arrivals": 218,
+     "shots": 8,
+     "xg": 0.595,
+     "value": 0.0027,
+     "value_smoothed": 0.0031,
+     "confidence": "そのまま"
+    }
+   }
+  }
+ }
+}
