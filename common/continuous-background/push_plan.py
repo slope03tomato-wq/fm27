@@ -162,34 +162,16 @@ SEASON_DIRS = {
     "q147-logs",  # 2026-12-15追加（規則13）
 }
 EXCLUDED_FILES = {"mod-watch-2026-12-08.md"}  # archive側と同一（承認束23）
-MEDIA_GENERATION_MIRROR_DELETIONS = [  # B-11（C-06）削除対象。seasons側12件のみ（各631〜632B、計7,573B）。archive側12件は残置
-    f"{SEASON}/fm27-2d-analysis-presentation/.src/media/media-generation-stella-blue-cover-hero-1796704380.json",
-    f"{SEASON}/fm27-2d-analysis-presentation/.src/media/media-generation-stella-blue-defense-1796704385.json",
-    f"{SEASON}/fm27-2d-analysis-presentation/.src/media/media-generation-stella-blue-possession-1796704384.json",
-    f"{SEASON}/fm27-2d-analysis-presentation/.src/media/media-generation-stella-blue-transition-1796704382.json",
-    f"{SEASON}/fm27-2d-analysis-presentation/.src/media/media-generation-stella-cover-hero-1796703636.json",
-    f"{SEASON}/fm27-2d-analysis-presentation/.src/media/media-generation-stella-defense-central-1796703648.json",
-    f"{SEASON}/fm27-2d-analysis-presentation/.src/media/media-generation-stella-possession-wide-1796703644.json",
-    f"{SEASON}/fm27-2d-analysis-presentation/.src/media/media-generation-stella-transition-counter-1796703642.json",
-    f"{SEASON}/matches/2029-10-24-urawa/media-generation-cover-illustration-1796722840.json",
-    f"{SEASON}/team-icons/media-generation-team-group-1796723561.json",
-    f"{SEASON}/team-icons/media-generation-team-group-soccer-1796723619.json",
-    f"{SEASON}/team-icons/media-generation-team-icons-1796723559.json",
+MEDIA_GENERATION_MIRROR_DELETIONS = [
+    # 2026-12-15 掃除済み: 旧対象12件（B-11／C-06、seasons側media-generation-*.json）は
+    # 2026-12-15の機械確認で全件ミラーに実在しない（削除実施済み）ことを確認し、
+    # 計画リストを空にした。archive側12件は従来どおり残置。新規の削除対象が出たら
+    # ここへ再登録する。
 ]
 DELETIONS = [  # (削除するミラーパス, 正本のミラーパス)
-    # 2026-12-12 テンプレート一本化: seasons側の重複5件（削除は承認後）
-    (f"{SEASON}/templates/agent-roster.md", "common/templates/agent-roster.md"),
-    (f"{SEASON}/templates/match-sheet-template.md", "common/templates/match-sheet-template.md"),
-    (f"{SEASON}/templates/presentation-template.md", "common/templates/presentation-template.md"),
-    (f"{SEASON}/templates/report-template.md", "common/templates/report-template.md"),
-    (f"{SEASON}/templates/team-sheet-template.md", "common/templates/team-sheet-template.md"),
-    (f"{SEASON}/templates/game-model-template.md", "common/templates/game-model-template.md"),
-    (f"{SEASON}/templates/postmatch-presentation-template.md",
-     "common/templates/postmatch-presentation-template.md"),
-    (f"{SEASON}/data/2029-30/angle-ledger/build_cross_ledger.py",
-     f"{SEASON}/data/angle-ledger/build_cross_ledger.py"),
-    (f"{SEASON}/data/2029-30/images/2029-10-27-sendai/MANIFEST.csv",
-     f"{SEASON}/data/images/2029-10-27-sendai/MANIFEST.csv"),
+    # 2026-12-15 掃除済み: 旧対象9件（テンプレート一本化の重複7件ほか）は
+    # 2026-12-15の機械確認で全件ミラーに実在しない（削除実施済み）ことを確認し、
+    # 計画リストを空にした。新規の削除対象が出たらここへ再登録する。
 ]
 
 def classify(rel: pathlib.PurePosixPath):
