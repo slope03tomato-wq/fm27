@@ -1,0 +1,1757 @@
+{
+ "groups": {
+  "all10": {
+   "matches": 10,
+   "samples_total": 58231,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 63.8,
+     "opp_share_pct": 36.2,
+     "samples": 8178,
+     "matches": 7,
+     "focus_width_m": 45.7,
+     "focus_length_m": 36.5,
+     "opp_width_m": 36.6,
+     "opp_length_m": 30.0
+    },
+    "lead_opp": {
+     "focus_share_pct": 41.4,
+     "opp_share_pct": 58.6,
+     "samples": 9370,
+     "matches": 7,
+     "focus_width_m": 34.5,
+     "focus_length_m": 25.1,
+     "opp_width_m": 48.3,
+     "opp_length_m": 35.0
+    },
+    "lead_trans": {
+     "focus_share_pct": 51.7,
+     "opp_share_pct": 48.3,
+     "samples": 4767,
+     "matches": 7,
+     "focus_width_m": 39.6,
+     "focus_length_m": 30.8,
+     "opp_width_m": 42.4,
+     "opp_length_m": 32.6
+    },
+    "tied_poss": {
+     "focus_share_pct": 65.4,
+     "opp_share_pct": 34.6,
+     "samples": 11107,
+     "matches": 10,
+     "focus_width_m": 47.3,
+     "focus_length_m": 36.4,
+     "opp_width_m": 34.6,
+     "opp_length_m": 26.4
+    },
+    "tied_opp": {
+     "focus_share_pct": 42.2,
+     "opp_share_pct": 57.8,
+     "samples": 12259,
+     "matches": 10,
+     "focus_width_m": 35.2,
+     "focus_length_m": 25.7,
+     "opp_width_m": 47.6,
+     "opp_length_m": 35.2
+    },
+    "tied_trans": {
+     "focus_share_pct": 53.4,
+     "opp_share_pct": 46.6,
+     "samples": 6789,
+     "matches": 10,
+     "focus_width_m": 40.2,
+     "focus_length_m": 31.5,
+     "opp_width_m": 40.4,
+     "opp_length_m": 31.2
+    },
+    "trail_poss": {
+     "focus_share_pct": 60.9,
+     "opp_share_pct": 39.1,
+     "samples": 1895,
+     "matches": 2,
+     "focus_width_m": 46.3,
+     "focus_length_m": 37.8,
+     "opp_width_m": 34.8,
+     "opp_length_m": 29.0
+    },
+    "trail_opp": {
+     "focus_share_pct": 36.1,
+     "opp_share_pct": 63.9,
+     "samples": 2689,
+     "matches": 2,
+     "focus_width_m": 32.8,
+     "focus_length_m": 24.7,
+     "opp_width_m": 45.7,
+     "opp_length_m": 36.6
+    },
+    "trail_trans": {
+     "focus_share_pct": 49.7,
+     "opp_share_pct": 50.3,
+     "samples": 1177,
+     "matches": 2,
+     "focus_width_m": 39.1,
+     "focus_length_m": 31.3,
+     "opp_width_m": 40.4,
+     "opp_length_m": 33.1
+    }
+   },
+   "score_only": {
+    "lead": {
+     "focus_share_pct": 51.8,
+     "opp_share_pct": 48.2,
+     "samples": 22315,
+     "matches": 7,
+     "focus_width_m": 39.7,
+     "focus_length_m": 30.5,
+     "opp_width_m": 42.7,
+     "opp_length_m": 32.7
+    },
+    "tied": {
+     "focus_share_pct": 53.3,
+     "opp_share_pct": 46.7,
+     "samples": 30155,
+     "matches": 10,
+     "focus_width_m": 40.8,
+     "focus_length_m": 30.9,
+     "opp_width_m": 41.2,
+     "opp_length_m": 31.1
+    },
+    "trail": {
+     "focus_share_pct": 47.0,
+     "opp_share_pct": 53.0,
+     "samples": 5761,
+     "matches": 2,
+     "focus_width_m": 38.5,
+     "focus_length_m": 30.4,
+     "opp_width_m": 41.0,
+     "opp_length_m": 33.4
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 64.4,
+     "opp_share_pct": 35.6,
+     "samples": 21180,
+     "matches": 10,
+     "focus_width_m": 46.6,
+     "focus_length_m": 36.5,
+     "opp_width_m": 35.4,
+     "opp_length_m": 28.1
+    },
+    "opp": {
+     "focus_share_pct": 41.2,
+     "opp_share_pct": 58.8,
+     "samples": 24318,
+     "matches": 10,
+     "focus_width_m": 34.7,
+     "focus_length_m": 25.3,
+     "opp_width_m": 47.7,
+     "opp_length_m": 35.3
+    },
+    "trans": {
+     "focus_share_pct": 52.4,
+     "opp_share_pct": 47.6,
+     "samples": 12733,
+     "matches": 10,
+     "focus_width_m": 39.9,
+     "focus_length_m": 31.2,
+     "opp_width_m": 41.2,
+     "opp_length_m": 31.9
+    }
+   },
+   "overall": {
+    "focus_share_pct": 52.1,
+    "opp_share_pct": 47.9,
+    "samples": 58231,
+    "matches": 10,
+    "focus_width_m": 40.1,
+    "focus_length_m": 30.7,
+    "opp_width_m": 41.8,
+    "opp_length_m": 31.9
+   }
+  },
+  "beleza2": {
+   "matches": 2,
+   "samples_total": 11631,
+   "score_x_phase": {
+    "tied_poss": {
+     "focus_share_pct": 63.1,
+     "opp_share_pct": 36.9,
+     "samples": 2308,
+     "matches": 2,
+     "focus_width_m": 46.6,
+     "focus_length_m": 36.4,
+     "opp_width_m": 36.6,
+     "opp_length_m": 27.8
+    },
+    "tied_opp": {
+     "focus_share_pct": 40.0,
+     "opp_share_pct": 60.0,
+     "samples": 2734,
+     "matches": 2,
+     "focus_width_m": 35.8,
+     "focus_length_m": 25.8,
+     "opp_width_m": 47.8,
+     "opp_length_m": 35.6
+    },
+    "tied_trans": {
+     "focus_share_pct": 49.5,
+     "opp_share_pct": 50.5,
+     "samples": 1400,
+     "matches": 2,
+     "focus_width_m": 40.6,
+     "focus_length_m": 31.3,
+     "opp_width_m": 42.9,
+     "opp_length_m": 32.9
+    },
+    "trail_poss": {
+     "focus_share_pct": 61.6,
+     "opp_share_pct": 38.4,
+     "samples": 1714,
+     "matches": 1,
+     "focus_width_m": 46.1,
+     "focus_length_m": 38.4,
+     "opp_width_m": 34.5,
+     "opp_length_m": 29.2
+    },
+    "trail_opp": {
+     "focus_share_pct": 35.1,
+     "opp_share_pct": 64.9,
+     "samples": 2448,
+     "matches": 1,
+     "focus_width_m": 32.7,
+     "focus_length_m": 24.6,
+     "opp_width_m": 45.6,
+     "opp_length_m": 36.9
+    },
+    "trail_trans": {
+     "focus_share_pct": 49.3,
+     "opp_share_pct": 50.7,
+     "samples": 1027,
+     "matches": 1,
+     "focus_width_m": 38.9,
+     "focus_length_m": 31.5,
+     "opp_width_m": 40.5,
+     "opp_length_m": 33.7
+    }
+   },
+   "score_only": {
+    "tied": {
+     "focus_share_pct": 50.4,
+     "opp_share_pct": 49.6,
+     "samples": 6442,
+     "matches": 2,
+     "focus_width_m": 40.8,
+     "focus_length_m": 30.8,
+     "opp_width_m": 42.7,
+     "opp_length_m": 32.2
+    },
+    "trail": {
+     "focus_share_pct": 46.7,
+     "opp_share_pct": 53.3,
+     "samples": 5189,
+     "matches": 1,
+     "focus_width_m": 38.4,
+     "focus_length_m": 30.5,
+     "opp_width_m": 40.9,
+     "opp_length_m": 33.7
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 62.4,
+     "opp_share_pct": 37.6,
+     "samples": 4022,
+     "matches": 2,
+     "focus_width_m": 46.4,
+     "focus_length_m": 37.3,
+     "opp_width_m": 35.7,
+     "opp_length_m": 28.4
+    },
+    "opp": {
+     "focus_share_pct": 37.7,
+     "opp_share_pct": 62.3,
+     "samples": 5182,
+     "matches": 2,
+     "focus_width_m": 34.3,
+     "focus_length_m": 25.2,
+     "opp_width_m": 46.8,
+     "opp_length_m": 36.2
+    },
+    "trans": {
+     "focus_share_pct": 49.4,
+     "opp_share_pct": 50.6,
+     "samples": 2427,
+     "matches": 2,
+     "focus_width_m": 39.9,
+     "focus_length_m": 31.4,
+     "opp_width_m": 41.9,
+     "opp_length_m": 33.3
+    }
+   },
+   "overall": {
+    "focus_share_pct": 48.7,
+    "opp_share_pct": 51.3,
+    "samples": 11631,
+    "matches": 2,
+    "focus_width_m": 39.7,
+    "focus_length_m": 30.7,
+    "opp_width_m": 41.9,
+    "opp_length_m": 32.9
+   }
+  },
+  "urawa1": {
+   "matches": 1,
+   "samples_total": 5782,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 59.0,
+     "opp_share_pct": 41.0,
+     "samples": 334,
+     "matches": 1,
+     "focus_width_m": 44.9,
+     "focus_length_m": 30.3,
+     "opp_width_m": 39.0,
+     "opp_length_m": 22.8
+    },
+    "lead_opp": {
+     "focus_share_pct": 39.4,
+     "opp_share_pct": 60.6,
+     "samples": 332,
+     "matches": 1,
+     "focus_width_m": 34.1,
+     "focus_length_m": 26.8,
+     "opp_width_m": 47.4,
+     "opp_length_m": 32.5
+    },
+    "lead_trans": {
+     "focus_share_pct": 50.9,
+     "opp_share_pct": 49.1,
+     "samples": 192,
+     "matches": 1,
+     "focus_width_m": 38.7,
+     "focus_length_m": 31.9,
+     "opp_width_m": 39.7,
+     "opp_length_m": 29.5
+    },
+    "tied_poss": {
+     "focus_share_pct": 68.9,
+     "opp_share_pct": 31.1,
+     "samples": 1942,
+     "matches": 1,
+     "focus_width_m": 49.0,
+     "focus_length_m": 35.9,
+     "opp_width_m": 34.1,
+     "opp_length_m": 26.4
+    },
+    "tied_opp": {
+     "focus_share_pct": 45.9,
+     "opp_share_pct": 54.1,
+     "samples": 1732,
+     "matches": 1,
+     "focus_width_m": 36.3,
+     "focus_length_m": 27.2,
+     "opp_width_m": 49.6,
+     "opp_length_m": 34.2
+    },
+    "tied_trans": {
+     "focus_share_pct": 55.4,
+     "opp_share_pct": 44.6,
+     "samples": 1250,
+     "matches": 1,
+     "focus_width_m": 41.1,
+     "focus_length_m": 31.6,
+     "opp_width_m": 39.4,
+     "opp_length_m": 30.3
+    }
+   },
+   "score_only": {
+    "lead": {
+     "focus_share_pct": 49.6,
+     "opp_share_pct": 50.4,
+     "samples": 858,
+     "matches": 1,
+     "focus_width_m": 39.3,
+     "focus_length_m": 29.3,
+     "opp_width_m": 42.4,
+     "opp_length_m": 28.0
+    },
+    "tied": {
+     "focus_share_pct": 57.4,
+     "opp_share_pct": 42.6,
+     "samples": 4924,
+     "matches": 1,
+     "focus_width_m": 42.5,
+     "focus_length_m": 31.7,
+     "opp_width_m": 40.9,
+     "opp_length_m": 30.1
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 67.5,
+     "opp_share_pct": 32.5,
+     "samples": 2276,
+     "matches": 1,
+     "focus_width_m": 48.4,
+     "focus_length_m": 35.1,
+     "opp_width_m": 34.9,
+     "opp_length_m": 25.9
+    },
+    "opp": {
+     "focus_share_pct": 44.9,
+     "opp_share_pct": 55.1,
+     "samples": 2064,
+     "matches": 1,
+     "focus_width_m": 36.0,
+     "focus_length_m": 27.1,
+     "opp_width_m": 49.2,
+     "opp_length_m": 33.9
+    },
+    "trans": {
+     "focus_share_pct": 54.8,
+     "opp_share_pct": 45.2,
+     "samples": 1442,
+     "matches": 1,
+     "focus_width_m": 40.8,
+     "focus_length_m": 31.6,
+     "opp_width_m": 39.4,
+     "opp_length_m": 30.1
+    }
+   },
+   "overall": {
+    "focus_share_pct": 56.2,
+    "opp_share_pct": 43.8,
+    "samples": 5782,
+    "matches": 1,
+    "focus_width_m": 42.0,
+    "focus_length_m": 31.4,
+    "opp_width_m": 41.1,
+    "opp_length_m": 29.8
+   }
+  },
+  "strong3": {
+   "matches": 3,
+   "samples_total": 17413,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 59.0,
+     "opp_share_pct": 41.0,
+     "samples": 334,
+     "matches": 1,
+     "focus_width_m": 44.9,
+     "focus_length_m": 30.3,
+     "opp_width_m": 39.0,
+     "opp_length_m": 22.8
+    },
+    "lead_opp": {
+     "focus_share_pct": 39.4,
+     "opp_share_pct": 60.6,
+     "samples": 332,
+     "matches": 1,
+     "focus_width_m": 34.1,
+     "focus_length_m": 26.8,
+     "opp_width_m": 47.4,
+     "opp_length_m": 32.5
+    },
+    "lead_trans": {
+     "focus_share_pct": 50.9,
+     "opp_share_pct": 49.1,
+     "samples": 192,
+     "matches": 1,
+     "focus_width_m": 38.7,
+     "focus_length_m": 31.9,
+     "opp_width_m": 39.7,
+     "opp_length_m": 29.5
+    },
+    "tied_poss": {
+     "focus_share_pct": 65.7,
+     "opp_share_pct": 34.3,
+     "samples": 4250,
+     "matches": 3,
+     "focus_width_m": 47.7,
+     "focus_length_m": 36.2,
+     "opp_width_m": 35.5,
+     "opp_length_m": 27.1
+    },
+    "tied_opp": {
+     "focus_share_pct": 42.3,
+     "opp_share_pct": 57.7,
+     "samples": 4466,
+     "matches": 3,
+     "focus_width_m": 36.0,
+     "focus_length_m": 26.3,
+     "opp_width_m": 48.5,
+     "opp_length_m": 35.1
+    },
+    "tied_trans": {
+     "focus_share_pct": 52.3,
+     "opp_share_pct": 47.7,
+     "samples": 2650,
+     "matches": 3,
+     "focus_width_m": 40.8,
+     "focus_length_m": 31.5,
+     "opp_width_m": 41.3,
+     "opp_length_m": 31.7
+    },
+    "trail_poss": {
+     "focus_share_pct": 61.6,
+     "opp_share_pct": 38.4,
+     "samples": 1714,
+     "matches": 1,
+     "focus_width_m": 46.1,
+     "focus_length_m": 38.4,
+     "opp_width_m": 34.5,
+     "opp_length_m": 29.2
+    },
+    "trail_opp": {
+     "focus_share_pct": 35.1,
+     "opp_share_pct": 64.9,
+     "samples": 2448,
+     "matches": 1,
+     "focus_width_m": 32.7,
+     "focus_length_m": 24.6,
+     "opp_width_m": 45.6,
+     "opp_length_m": 36.9
+    },
+    "trail_trans": {
+     "focus_share_pct": 49.3,
+     "opp_share_pct": 50.7,
+     "samples": 1027,
+     "matches": 1,
+     "focus_width_m": 38.9,
+     "focus_length_m": 31.5,
+     "opp_width_m": 40.5,
+     "opp_length_m": 33.7
+    }
+   },
+   "score_only": {
+    "lead": {
+     "focus_share_pct": 49.6,
+     "opp_share_pct": 50.4,
+     "samples": 858,
+     "matches": 1,
+     "focus_width_m": 39.3,
+     "focus_length_m": 29.3,
+     "opp_width_m": 42.4,
+     "opp_length_m": 28.0
+    },
+    "tied": {
+     "focus_share_pct": 53.4,
+     "opp_share_pct": 46.6,
+     "samples": 11366,
+     "matches": 3,
+     "focus_width_m": 41.5,
+     "focus_length_m": 31.2,
+     "opp_width_m": 41.9,
+     "opp_length_m": 31.3
+    },
+    "trail": {
+     "focus_share_pct": 46.7,
+     "opp_share_pct": 53.3,
+     "samples": 5189,
+     "matches": 1,
+     "focus_width_m": 38.4,
+     "focus_length_m": 30.5,
+     "opp_width_m": 40.9,
+     "opp_length_m": 33.7
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 64.3,
+     "opp_share_pct": 35.7,
+     "samples": 6298,
+     "matches": 3,
+     "focus_width_m": 47.1,
+     "focus_length_m": 36.5,
+     "opp_width_m": 35.4,
+     "opp_length_m": 27.5
+    },
+    "opp": {
+     "focus_share_pct": 39.8,
+     "opp_share_pct": 60.2,
+     "samples": 7246,
+     "matches": 3,
+     "focus_width_m": 34.8,
+     "focus_length_m": 25.8,
+     "opp_width_m": 47.5,
+     "opp_length_m": 35.6
+    },
+    "trans": {
+     "focus_share_pct": 51.4,
+     "opp_share_pct": 48.6,
+     "samples": 3869,
+     "matches": 3,
+     "focus_width_m": 40.2,
+     "focus_length_m": 31.5,
+     "opp_width_m": 41.0,
+     "opp_length_m": 32.1
+    }
+   },
+   "overall": {
+    "focus_share_pct": 51.2,
+    "opp_share_pct": 48.8,
+    "samples": 17413,
+    "matches": 3,
+    "focus_width_m": 40.5,
+    "focus_length_m": 30.9,
+    "opp_width_m": 41.7,
+    "opp_length_m": 31.9
+   }
+  },
+  "others7": {
+   "matches": 7,
+   "samples_total": 40818,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 64.0,
+     "opp_share_pct": 36.0,
+     "samples": 7844,
+     "matches": 6,
+     "focus_width_m": 45.7,
+     "focus_length_m": 36.7,
+     "opp_width_m": 36.5,
+     "opp_length_m": 30.3
+    },
+    "lead_opp": {
+     "focus_share_pct": 41.5,
+     "opp_share_pct": 58.5,
+     "samples": 9038,
+     "matches": 6,
+     "focus_width_m": 34.6,
+     "focus_length_m": 25.0,
+     "opp_width_m": 48.3,
+     "opp_length_m": 35.1
+    },
+    "lead_trans": {
+     "focus_share_pct": 51.7,
+     "opp_share_pct": 48.3,
+     "samples": 4575,
+     "matches": 6,
+     "focus_width_m": 39.6,
+     "focus_length_m": 30.7,
+     "opp_width_m": 42.5,
+     "opp_length_m": 32.7
+    },
+    "tied_poss": {
+     "focus_share_pct": 65.2,
+     "opp_share_pct": 34.8,
+     "samples": 6857,
+     "matches": 7,
+     "focus_width_m": 47.0,
+     "focus_length_m": 36.5,
+     "opp_width_m": 34.0,
+     "opp_length_m": 26.0
+    },
+    "tied_opp": {
+     "focus_share_pct": 42.1,
+     "opp_share_pct": 57.9,
+     "samples": 7793,
+     "matches": 7,
+     "focus_width_m": 34.7,
+     "focus_length_m": 25.3,
+     "opp_width_m": 47.1,
+     "opp_length_m": 35.3
+    },
+    "tied_trans": {
+     "focus_share_pct": 54.2,
+     "opp_share_pct": 45.8,
+     "samples": 4139,
+     "matches": 7,
+     "focus_width_m": 39.9,
+     "focus_length_m": 31.6,
+     "opp_width_m": 39.9,
+     "opp_length_m": 30.8
+    },
+    "trail_poss": {
+     "focus_share_pct": 54.3,
+     "opp_share_pct": 45.7,
+     "samples": 181,
+     "matches": 1,
+     "focus_width_m": 47.6,
+     "focus_length_m": 32.3,
+     "opp_width_m": 37.4,
+     "opp_length_m": 27.1
+    },
+    "trail_opp": {
+     "focus_share_pct": 45.7,
+     "opp_share_pct": 54.3,
+     "samples": 241,
+     "matches": 1,
+     "focus_width_m": 34.0,
+     "focus_length_m": 25.6,
+     "opp_width_m": 46.4,
+     "opp_length_m": 33.5
+    },
+    "trail_trans": {
+     "focus_share_pct": 52.2,
+     "opp_share_pct": 47.8,
+     "samples": 150,
+     "matches": 1,
+     "focus_width_m": 40.2,
+     "focus_length_m": 29.5,
+     "opp_width_m": 40.2,
+     "opp_length_m": 28.6
+    }
+   },
+   "score_only": {
+    "lead": {
+     "focus_share_pct": 51.9,
+     "opp_share_pct": 48.1,
+     "samples": 21457,
+     "matches": 6,
+     "focus_width_m": 39.7,
+     "focus_length_m": 30.5,
+     "opp_width_m": 42.7,
+     "opp_length_m": 32.9
+    },
+    "tied": {
+     "focus_share_pct": 53.2,
+     "opp_share_pct": 46.8,
+     "samples": 18789,
+     "matches": 7,
+     "focus_width_m": 40.4,
+     "focus_length_m": 30.8,
+     "opp_width_m": 40.7,
+     "opp_length_m": 30.9
+    },
+    "trail": {
+     "focus_share_pct": 50.1,
+     "opp_share_pct": 49.9,
+     "samples": 572,
+     "matches": 1,
+     "focus_width_m": 39.9,
+     "focus_length_m": 28.7,
+     "opp_width_m": 41.9,
+     "opp_length_m": 30.2
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 64.4,
+     "opp_share_pct": 35.6,
+     "samples": 14882,
+     "matches": 7,
+     "focus_width_m": 46.3,
+     "focus_length_m": 36.6,
+     "opp_width_m": 35.4,
+     "opp_length_m": 28.3
+    },
+    "opp": {
+     "focus_share_pct": 41.8,
+     "opp_share_pct": 58.2,
+     "samples": 17072,
+     "matches": 7,
+     "focus_width_m": 34.6,
+     "focus_length_m": 25.1,
+     "opp_width_m": 47.7,
+     "opp_length_m": 35.2
+    },
+    "trans": {
+     "focus_share_pct": 52.9,
+     "opp_share_pct": 47.1,
+     "samples": 8864,
+     "matches": 7,
+     "focus_width_m": 39.7,
+     "focus_length_m": 31.1,
+     "opp_width_m": 41.3,
+     "opp_length_m": 31.8
+    }
+   },
+   "overall": {
+    "focus_share_pct": 52.5,
+    "opp_share_pct": 47.5,
+    "samples": 40818,
+    "matches": 7,
+    "focus_width_m": 40.0,
+    "focus_length_m": 30.6,
+    "opp_width_m": 41.8,
+    "opp_length_m": 31.9
+   }
+  }
+ },
+ "group_members": {
+  "beleza2": [
+   "Nojima Stella Sagamihara 0-0 Nippon TV Tokyo Beleza",
+   "日テレ・東京ヴェルディベレーザ 3-1 ノジマステラ神奈川相模原"
+  ],
+  "urawa1": [
+   "ノジマステラ神奈川相模原 1-0 三菱重工浦和レッズレディース"
+  ],
+  "others7": [
+   "Nojima Stella Sagamihara 3-0 AC Nagano Parceiro",
+   "Albirex Niigata 0-2 Nojima Stella Sagamihara",
+   "Nojima Stella Sagamihara 0-0 RB Omiya Ardija",
+   "Cerezo Osaka Yanmar 1-4 Nojima Stella Sagamihara",
+   "Nojima Stella Sagamihara 1-0 Chifure AS Elfen Saitama",
+   "Nojima Stella Sagamihara 1-1 JEF United Chiba",
+   "マイナビ仙台レディース 1-2 ノジマステラ神奈川相模原"
+  ]
+ },
+ "per_match": [
+  {
+   "match": "Nojima Stella Sagamihara 3-0 AC Nagano Parceiro",
+   "opponent": "AC Nagano Parceiro",
+   "samples_total": 5783,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 63.0,
+     "opp_share_pct": 37.0,
+     "samples": 884,
+     "focus_width_m": 45.4,
+     "focus_length_m": 38.8,
+     "opp_width_m": 34.3,
+     "opp_length_m": 29.3
+    },
+    "lead_opp": {
+     "focus_share_pct": 40.8,
+     "opp_share_pct": 59.2,
+     "samples": 1185,
+     "focus_width_m": 38.3,
+     "focus_length_m": 24.6,
+     "opp_width_m": 50.5,
+     "opp_length_m": 33.0
+    },
+    "lead_trans": {
+     "focus_share_pct": 54.3,
+     "opp_share_pct": 45.7,
+     "samples": 498,
+     "focus_width_m": 41.7,
+     "focus_length_m": 32.5,
+     "opp_width_m": 42.6,
+     "opp_length_m": 30.8
+    },
+    "tied_poss": {
+     "focus_share_pct": 64.2,
+     "opp_share_pct": 35.8,
+     "samples": 1022,
+     "focus_width_m": 46.6,
+     "focus_length_m": 35.8,
+     "opp_width_m": 37.2,
+     "opp_length_m": 28.9
+    },
+    "tied_opp": {
+     "focus_share_pct": 45.6,
+     "opp_share_pct": 54.4,
+     "samples": 1478,
+     "focus_width_m": 34.3,
+     "focus_length_m": 26.9,
+     "opp_width_m": 43.6,
+     "opp_length_m": 34.9
+    },
+    "tied_trans": {
+     "focus_share_pct": 53.5,
+     "opp_share_pct": 46.5,
+     "samples": 716,
+     "focus_width_m": 39.0,
+     "focus_length_m": 31.8,
+     "opp_width_m": 39.4,
+     "opp_length_m": 31.5
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 63.6,
+     "opp_share_pct": 36.4,
+     "samples": 1906,
+     "focus_width_m": 46.0,
+     "focus_length_m": 37.2,
+     "opp_width_m": 35.8,
+     "opp_length_m": 29.1
+    },
+    "opp": {
+     "focus_share_pct": 43.5,
+     "opp_share_pct": 56.5,
+     "samples": 2663,
+     "focus_width_m": 36.1,
+     "focus_length_m": 25.9,
+     "opp_width_m": 46.7,
+     "opp_length_m": 34.1
+    },
+    "trans": {
+     "focus_share_pct": 53.8,
+     "opp_share_pct": 46.2,
+     "samples": 1214,
+     "focus_width_m": 40.1,
+     "focus_length_m": 32.1,
+     "opp_width_m": 40.7,
+     "opp_length_m": 31.2
+    }
+   },
+   "overall": {
+    "focus_share_pct": 52.3,
+    "opp_share_pct": 47.7,
+    "samples": 5783,
+    "focus_width_m": 40.2,
+    "focus_length_m": 30.9,
+    "opp_width_m": 41.8,
+    "opp_length_m": 31.8
+   }
+  },
+  {
+   "match": "Albirex Niigata 0-2 Nojima Stella Sagamihara",
+   "opponent": "Albirex Niigata",
+   "samples_total": 5776,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 62.8,
+     "opp_share_pct": 37.2,
+     "samples": 1318,
+     "focus_width_m": 45.0,
+     "focus_length_m": 37.7,
+     "opp_width_m": 32.7,
+     "opp_length_m": 28.1
+    },
+    "lead_opp": {
+     "focus_share_pct": 38.3,
+     "opp_share_pct": 61.7,
+     "samples": 2016,
+     "focus_width_m": 32.9,
+     "focus_length_m": 23.2,
+     "opp_width_m": 47.6,
+     "opp_length_m": 36.2
+    },
+    "lead_trans": {
+     "focus_share_pct": 49.6,
+     "opp_share_pct": 50.4,
+     "samples": 860,
+     "focus_width_m": 39.6,
+     "focus_length_m": 29.5,
+     "opp_width_m": 40.9,
+     "opp_length_m": 32.2
+    },
+    "tied_poss": {
+     "focus_share_pct": 64.7,
+     "opp_share_pct": 35.3,
+     "samples": 672,
+     "focus_width_m": 43.9,
+     "focus_length_m": 33.3,
+     "opp_width_m": 31.2,
+     "opp_length_m": 26.9
+    },
+    "tied_opp": {
+     "focus_share_pct": 42.4,
+     "opp_share_pct": 57.6,
+     "samples": 609,
+     "focus_width_m": 35.2,
+     "focus_length_m": 23.9,
+     "opp_width_m": 46.3,
+     "opp_length_m": 34.8
+    },
+    "tied_trans": {
+     "focus_share_pct": 49.3,
+     "opp_share_pct": 50.7,
+     "samples": 301,
+     "focus_width_m": 39.4,
+     "focus_length_m": 27.0,
+     "opp_width_m": 39.7,
+     "opp_length_m": 32.1
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 63.4,
+     "opp_share_pct": 36.6,
+     "samples": 1990,
+     "focus_width_m": 44.6,
+     "focus_length_m": 36.2,
+     "opp_width_m": 32.2,
+     "opp_length_m": 27.7
+    },
+    "opp": {
+     "focus_share_pct": 39.2,
+     "opp_share_pct": 60.8,
+     "samples": 2625,
+     "focus_width_m": 33.5,
+     "focus_length_m": 23.4,
+     "opp_width_m": 47.3,
+     "opp_length_m": 35.9
+    },
+    "trans": {
+     "focus_share_pct": 49.6,
+     "opp_share_pct": 50.4,
+     "samples": 1161,
+     "focus_width_m": 39.5,
+     "focus_length_m": 28.8,
+     "opp_width_m": 40.6,
+     "opp_length_m": 32.1
+    }
+   },
+   "overall": {
+    "focus_share_pct": 49.6,
+    "opp_share_pct": 50.4,
+    "samples": 5776,
+    "focus_width_m": 38.5,
+    "focus_length_m": 28.9,
+    "opp_width_m": 40.8,
+    "opp_length_m": 32.3
+   }
+  },
+  {
+   "match": "Nojima Stella Sagamihara 0-0 Nippon TV Tokyo Beleza",
+   "opponent": "Nippon TV Tokyo Beleza",
+   "samples_total": 5844,
+   "score_x_phase": {
+    "tied_poss": {
+     "focus_share_pct": 62.5,
+     "opp_share_pct": 37.5,
+     "samples": 2106,
+     "focus_width_m": 47.2,
+     "focus_length_m": 36.5,
+     "opp_width_m": 36.6,
+     "opp_length_m": 27.9
+    },
+    "tied_opp": {
+     "focus_share_pct": 41.0,
+     "opp_share_pct": 59.0,
+     "samples": 2424,
+     "focus_width_m": 35.9,
+     "focus_length_m": 26.3,
+     "opp_width_m": 47.7,
+     "opp_length_m": 35.9
+    },
+    "tied_trans": {
+     "focus_share_pct": 49.9,
+     "opp_share_pct": 50.1,
+     "samples": 1314,
+     "focus_width_m": 40.8,
+     "focus_length_m": 31.4,
+     "opp_width_m": 43.1,
+     "opp_length_m": 32.8
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 62.5,
+     "opp_share_pct": 37.5,
+     "samples": 2106,
+     "focus_width_m": 47.2,
+     "focus_length_m": 36.5,
+     "opp_width_m": 36.6,
+     "opp_length_m": 27.9
+    },
+    "opp": {
+     "focus_share_pct": 41.0,
+     "opp_share_pct": 59.0,
+     "samples": 2424,
+     "focus_width_m": 35.9,
+     "focus_length_m": 26.3,
+     "opp_width_m": 47.7,
+     "opp_length_m": 35.9
+    },
+    "trans": {
+     "focus_share_pct": 49.9,
+     "opp_share_pct": 50.1,
+     "samples": 1314,
+     "focus_width_m": 40.8,
+     "focus_length_m": 31.4,
+     "opp_width_m": 43.1,
+     "opp_length_m": 32.8
+    }
+   },
+   "overall": {
+    "focus_share_pct": 50.7,
+    "opp_share_pct": 49.3,
+    "samples": 5844,
+    "focus_width_m": 41.1,
+    "focus_length_m": 31.1,
+    "opp_width_m": 42.6,
+    "opp_length_m": 32.3
+   }
+  },
+  {
+   "match": "Nojima Stella Sagamihara 0-0 RB Omiya Ardija",
+   "opponent": "RB Omiya Ardija",
+   "samples_total": 5800,
+   "score_x_phase": {
+    "tied_poss": {
+     "focus_share_pct": 67.8,
+     "opp_share_pct": 32.2,
+     "samples": 1906,
+     "focus_width_m": 46.1,
+     "focus_length_m": 37.1,
+     "opp_width_m": 34.1,
+     "opp_length_m": 25.9
+    },
+    "tied_opp": {
+     "focus_share_pct": 40.5,
+     "opp_share_pct": 59.5,
+     "samples": 2567,
+     "focus_width_m": 34.1,
+     "focus_length_m": 25.6,
+     "opp_width_m": 48.1,
+     "opp_length_m": 36.1
+    },
+    "tied_trans": {
+     "focus_share_pct": 57.1,
+     "opp_share_pct": 42.9,
+     "samples": 1327,
+     "focus_width_m": 39.6,
+     "focus_length_m": 33.0,
+     "opp_width_m": 39.5,
+     "opp_length_m": 29.8
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 67.8,
+     "opp_share_pct": 32.2,
+     "samples": 1906,
+     "focus_width_m": 46.1,
+     "focus_length_m": 37.1,
+     "opp_width_m": 34.1,
+     "opp_length_m": 25.9
+    },
+    "opp": {
+     "focus_share_pct": 40.5,
+     "opp_share_pct": 59.5,
+     "samples": 2567,
+     "focus_width_m": 34.1,
+     "focus_length_m": 25.6,
+     "opp_width_m": 48.1,
+     "opp_length_m": 36.1
+    },
+    "trans": {
+     "focus_share_pct": 57.1,
+     "opp_share_pct": 42.9,
+     "samples": 1327,
+     "focus_width_m": 39.6,
+     "focus_length_m": 33.0,
+     "opp_width_m": 39.5,
+     "opp_length_m": 29.8
+    }
+   },
+   "overall": {
+    "focus_share_pct": 53.3,
+    "opp_share_pct": 46.7,
+    "samples": 5800,
+    "focus_width_m": 39.3,
+    "focus_length_m": 31.1,
+    "opp_width_m": 41.5,
+    "opp_length_m": 31.3
+   }
+  },
+  {
+   "match": "Cerezo Osaka Yanmar 1-4 Nojima Stella Sagamihara",
+   "opponent": "Cerezo Osaka Yanmar",
+   "samples_total": 5813,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 61.3,
+     "opp_share_pct": 38.7,
+     "samples": 2003,
+     "focus_width_m": 46.2,
+     "focus_length_m": 36.8,
+     "opp_width_m": 35.8,
+     "opp_length_m": 29.0
+    },
+    "lead_opp": {
+     "focus_share_pct": 36.4,
+     "opp_share_pct": 63.6,
+     "samples": 2395,
+     "focus_width_m": 33.3,
+     "focus_length_m": 23.4,
+     "opp_width_m": 44.8,
+     "opp_length_m": 34.1
+    },
+    "lead_trans": {
+     "focus_share_pct": 48.8,
+     "opp_share_pct": 51.2,
+     "samples": 1215,
+     "focus_width_m": 39.5,
+     "focus_length_m": 30.4,
+     "opp_width_m": 39.8,
+     "opp_length_m": 32.5
+    },
+    "tied_poss": {
+     "focus_share_pct": 60.9,
+     "opp_share_pct": 39.1,
+     "samples": 101,
+     "focus_width_m": 47.9,
+     "focus_length_m": 29.6,
+     "opp_width_m": 37.0,
+     "opp_length_m": 25.5
+    },
+    "tied_opp": {
+     "focus_share_pct": 47.8,
+     "opp_share_pct": 52.2,
+     "samples": 36,
+     "focus_width_m": 40.2,
+     "focus_length_m": 27.9,
+     "opp_width_m": 54.6,
+     "opp_length_m": 33.0
+    },
+    "tied_trans": {
+     "focus_share_pct": 49.7,
+     "opp_share_pct": 50.3,
+     "samples": 63,
+     "focus_width_m": 40.0,
+     "focus_length_m": 29.8,
+     "opp_width_m": 41.8,
+     "opp_length_m": 30.7
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 61.2,
+     "opp_share_pct": 38.8,
+     "samples": 2104,
+     "focus_width_m": 46.2,
+     "focus_length_m": 36.4,
+     "opp_width_m": 35.8,
+     "opp_length_m": 28.8
+    },
+    "opp": {
+     "focus_share_pct": 36.6,
+     "opp_share_pct": 63.4,
+     "samples": 2431,
+     "focus_width_m": 33.4,
+     "focus_length_m": 23.5,
+     "opp_width_m": 44.9,
+     "opp_length_m": 34.1
+    },
+    "trans": {
+     "focus_share_pct": 48.8,
+     "opp_share_pct": 51.2,
+     "samples": 1278,
+     "focus_width_m": 39.6,
+     "focus_length_m": 30.4,
+     "opp_width_m": 39.9,
+     "opp_length_m": 32.4
+    }
+   },
+   "overall": {
+    "focus_share_pct": 48.2,
+    "opp_share_pct": 51.8,
+    "samples": 5813,
+    "focus_width_m": 39.4,
+    "focus_length_m": 29.7,
+    "opp_width_m": 40.5,
+    "opp_length_m": 31.8
+   }
+  },
+  {
+   "match": "Nojima Stella Sagamihara 1-0 Chifure AS Elfen Saitama",
+   "opponent": "Chifure AS Elfen Saitama",
+   "samples_total": 5741,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 67.9,
+     "opp_share_pct": 32.1,
+     "samples": 1195,
+     "focus_width_m": 46.8,
+     "focus_length_m": 39.4,
+     "opp_width_m": 32.4,
+     "opp_length_m": 29.7
+    },
+    "lead_opp": {
+     "focus_share_pct": 50.7,
+     "opp_share_pct": 49.3,
+     "samples": 815,
+     "focus_width_m": 36.2,
+     "focus_length_m": 27.4,
+     "opp_width_m": 47.0,
+     "opp_length_m": 33.5
+    },
+    "lead_trans": {
+     "focus_share_pct": 56.6,
+     "opp_share_pct": 43.4,
+     "samples": 535,
+     "focus_width_m": 40.1,
+     "focus_length_m": 31.7,
+     "opp_width_m": 39.5,
+     "opp_length_m": 31.0
+    },
+    "tied_poss": {
+     "focus_share_pct": 67.6,
+     "opp_share_pct": 32.4,
+     "samples": 1119,
+     "focus_width_m": 44.9,
+     "focus_length_m": 37.3,
+     "opp_width_m": 30.9,
+     "opp_length_m": 26.2
+    },
+    "tied_opp": {
+     "focus_share_pct": 44.1,
+     "opp_share_pct": 55.9,
+     "samples": 1302,
+     "focus_width_m": 34.9,
+     "focus_length_m": 25.4,
+     "opp_width_m": 45.3,
+     "opp_length_m": 34.2
+    },
+    "tied_trans": {
+     "focus_share_pct": 54.2,
+     "opp_share_pct": 45.8,
+     "samples": 775,
+     "focus_width_m": 39.9,
+     "focus_length_m": 30.7,
+     "opp_width_m": 38.9,
+     "opp_length_m": 30.8
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 67.7,
+     "opp_share_pct": 32.3,
+     "samples": 2314,
+     "focus_width_m": 45.9,
+     "focus_length_m": 38.4,
+     "opp_width_m": 31.7,
+     "opp_length_m": 28.0
+    },
+    "opp": {
+     "focus_share_pct": 46.6,
+     "opp_share_pct": 53.4,
+     "samples": 2117,
+     "focus_width_m": 35.4,
+     "focus_length_m": 26.2,
+     "opp_width_m": 46.0,
+     "opp_length_m": 33.9
+    },
+    "trans": {
+     "focus_share_pct": 55.2,
+     "opp_share_pct": 44.8,
+     "samples": 1310,
+     "focus_width_m": 40.0,
+     "focus_length_m": 31.1,
+     "opp_width_m": 39.2,
+     "opp_length_m": 30.9
+    }
+   },
+   "overall": {
+    "focus_share_pct": 57.1,
+    "opp_share_pct": 42.9,
+    "samples": 5741,
+    "focus_width_m": 40.7,
+    "focus_length_m": 32.2,
+    "opp_width_m": 38.7,
+    "opp_length_m": 30.9
+   }
+  },
+  {
+   "match": "Nojima Stella Sagamihara 1-1 JEF United Chiba",
+   "opponent": "JEF United Chiba",
+   "samples_total": 5844,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 65.7,
+     "opp_share_pct": 34.3,
+     "samples": 1074,
+     "focus_width_m": 47.8,
+     "focus_length_m": 35.7,
+     "opp_width_m": 32.6,
+     "opp_length_m": 23.1
+    },
+    "lead_opp": {
+     "focus_share_pct": 46.4,
+     "opp_share_pct": 53.6,
+     "samples": 1174,
+     "focus_width_m": 37.6,
+     "focus_length_m": 28.3,
+     "opp_width_m": 51.6,
+     "opp_length_m": 34.6
+    },
+    "lead_trans": {
+     "focus_share_pct": 51.8,
+     "opp_share_pct": 48.2,
+     "samples": 662,
+     "focus_width_m": 39.7,
+     "focus_length_m": 30.0,
+     "opp_width_m": 41.7,
+     "opp_length_m": 30.3
+    },
+    "tied_poss": {
+     "focus_share_pct": 66.8,
+     "opp_share_pct": 33.2,
+     "samples": 1319,
+     "focus_width_m": 47.2,
+     "focus_length_m": 36.4,
+     "opp_width_m": 33.8,
+     "opp_length_m": 23.2
+    },
+    "tied_opp": {
+     "focus_share_pct": 42.7,
+     "opp_share_pct": 57.3,
+     "samples": 1049,
+     "focus_width_m": 37.7,
+     "focus_length_m": 25.4,
+     "opp_width_m": 52.8,
+     "opp_length_m": 35.7
+    },
+    "tied_trans": {
+     "focus_share_pct": 53.4,
+     "opp_share_pct": 46.6,
+     "samples": 566,
+     "focus_width_m": 41.0,
+     "focus_length_m": 33.1,
+     "opp_width_m": 42.2,
+     "opp_length_m": 32.4
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 66.3,
+     "opp_share_pct": 33.7,
+     "samples": 2393,
+     "focus_width_m": 47.5,
+     "focus_length_m": 36.1,
+     "opp_width_m": 33.3,
+     "opp_length_m": 23.1
+    },
+    "opp": {
+     "focus_share_pct": 44.6,
+     "opp_share_pct": 55.4,
+     "samples": 2223,
+     "focus_width_m": 37.7,
+     "focus_length_m": 27.0,
+     "opp_width_m": 52.2,
+     "opp_length_m": 35.1
+    },
+    "trans": {
+     "focus_share_pct": 52.5,
+     "opp_share_pct": 47.5,
+     "samples": 1228,
+     "focus_width_m": 40.3,
+     "focus_length_m": 31.4,
+     "opp_width_m": 41.9,
+     "opp_length_m": 31.3
+    }
+   },
+   "overall": {
+    "focus_share_pct": 55.2,
+    "opp_share_pct": 44.8,
+    "samples": 5844,
+    "focus_width_m": 42.2,
+    "focus_length_m": 31.6,
+    "opp_width_m": 42.3,
+    "opp_length_m": 29.4
+   }
+  },
+  {
+   "match": "日テレ・東京ヴェルディベレーザ 3-1 ノジマステラ神奈川相模原",
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "samples_total": 5787,
+   "score_x_phase": {
+    "tied_poss": {
+     "focus_share_pct": 69.4,
+     "opp_share_pct": 30.6,
+     "samples": 202,
+     "focus_width_m": 40.4,
+     "focus_length_m": 35.1,
+     "opp_width_m": 37.1,
+     "opp_length_m": 26.1
+    },
+    "tied_opp": {
+     "focus_share_pct": 32.5,
+     "opp_share_pct": 67.5,
+     "samples": 310,
+     "focus_width_m": 35.5,
+     "focus_length_m": 22.2,
+     "opp_width_m": 48.9,
+     "opp_length_m": 33.6
+    },
+    "tied_trans": {
+     "focus_share_pct": 43.5,
+     "opp_share_pct": 56.5,
+     "samples": 86,
+     "focus_width_m": 38.1,
+     "focus_length_m": 30.8,
+     "opp_width_m": 40.5,
+     "opp_length_m": 34.7
+    },
+    "trail_poss": {
+     "focus_share_pct": 61.6,
+     "opp_share_pct": 38.4,
+     "samples": 1714,
+     "focus_width_m": 46.1,
+     "focus_length_m": 38.4,
+     "opp_width_m": 34.5,
+     "opp_length_m": 29.2
+    },
+    "trail_opp": {
+     "focus_share_pct": 35.1,
+     "opp_share_pct": 64.9,
+     "samples": 2448,
+     "focus_width_m": 32.7,
+     "focus_length_m": 24.6,
+     "opp_width_m": 45.6,
+     "opp_length_m": 36.9
+    },
+    "trail_trans": {
+     "focus_share_pct": 49.3,
+     "opp_share_pct": 50.7,
+     "samples": 1027,
+     "focus_width_m": 38.9,
+     "focus_length_m": 31.5,
+     "opp_width_m": 40.5,
+     "opp_length_m": 33.7
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 62.4,
+     "opp_share_pct": 37.6,
+     "samples": 1916,
+     "focus_width_m": 45.5,
+     "focus_length_m": 38.1,
+     "opp_width_m": 34.8,
+     "opp_length_m": 28.9
+    },
+    "opp": {
+     "focus_share_pct": 34.8,
+     "opp_share_pct": 65.2,
+     "samples": 2758,
+     "focus_width_m": 33.0,
+     "focus_length_m": 24.3,
+     "opp_width_m": 46.0,
+     "opp_length_m": 36.5
+    },
+    "trans": {
+     "focus_share_pct": 48.9,
+     "opp_share_pct": 51.1,
+     "samples": 1113,
+     "focus_width_m": 38.8,
+     "focus_length_m": 31.5,
+     "opp_width_m": 40.5,
+     "opp_length_m": 33.8
+    }
+   },
+   "overall": {
+    "focus_share_pct": 46.6,
+    "opp_share_pct": 53.4,
+    "samples": 5787,
+    "focus_width_m": 38.3,
+    "focus_length_m": 30.3,
+    "opp_width_m": 41.2,
+    "opp_length_m": 33.4
+   }
+  },
+  {
+   "match": "ノジマステラ神奈川相模原 1-0 三菱重工浦和レッズレディース",
+   "opponent": "三菱重工浦和レッズレディース",
+   "samples_total": 5782,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 59.0,
+     "opp_share_pct": 41.0,
+     "samples": 334,
+     "focus_width_m": 44.9,
+     "focus_length_m": 30.3,
+     "opp_width_m": 39.0,
+     "opp_length_m": 22.8
+    },
+    "lead_opp": {
+     "focus_share_pct": 39.4,
+     "opp_share_pct": 60.6,
+     "samples": 332,
+     "focus_width_m": 34.1,
+     "focus_length_m": 26.8,
+     "opp_width_m": 47.4,
+     "opp_length_m": 32.5
+    },
+    "lead_trans": {
+     "focus_share_pct": 50.9,
+     "opp_share_pct": 49.1,
+     "samples": 192,
+     "focus_width_m": 38.7,
+     "focus_length_m": 31.9,
+     "opp_width_m": 39.7,
+     "opp_length_m": 29.5
+    },
+    "tied_poss": {
+     "focus_share_pct": 68.9,
+     "opp_share_pct": 31.1,
+     "samples": 1942,
+     "focus_width_m": 49.0,
+     "focus_length_m": 35.9,
+     "opp_width_m": 34.1,
+     "opp_length_m": 26.4
+    },
+    "tied_opp": {
+     "focus_share_pct": 45.9,
+     "opp_share_pct": 54.1,
+     "samples": 1732,
+     "focus_width_m": 36.3,
+     "focus_length_m": 27.2,
+     "opp_width_m": 49.6,
+     "opp_length_m": 34.2
+    },
+    "tied_trans": {
+     "focus_share_pct": 55.4,
+     "opp_share_pct": 44.6,
+     "samples": 1250,
+     "focus_width_m": 41.1,
+     "focus_length_m": 31.6,
+     "opp_width_m": 39.4,
+     "opp_length_m": 30.3
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 67.5,
+     "opp_share_pct": 32.5,
+     "samples": 2276,
+     "focus_width_m": 48.4,
+     "focus_length_m": 35.1,
+     "opp_width_m": 34.9,
+     "opp_length_m": 25.9
+    },
+    "opp": {
+     "focus_share_pct": 44.9,
+     "opp_share_pct": 55.1,
+     "samples": 2064,
+     "focus_width_m": 36.0,
+     "focus_length_m": 27.1,
+     "opp_width_m": 49.2,
+     "opp_length_m": 33.9
+    },
+    "trans": {
+     "focus_share_pct": 54.8,
+     "opp_share_pct": 45.2,
+     "samples": 1442,
+     "focus_width_m": 40.8,
+     "focus_length_m": 31.6,
+     "opp_width_m": 39.4,
+     "opp_length_m": 30.1
+    }
+   },
+   "overall": {
+    "focus_share_pct": 56.2,
+    "opp_share_pct": 43.8,
+    "samples": 5782,
+    "focus_width_m": 42.0,
+    "focus_length_m": 31.4,
+    "opp_width_m": 41.1,
+    "opp_length_m": 29.8
+   }
+  },
+  {
+   "match": "マイナビ仙台レディース 1-2 ノジマステラ神奈川相模原",
+   "opponent": "マイナビ仙台レディース",
+   "samples_total": 6061,
+   "score_x_phase": {
+    "lead_poss": {
+     "focus_share_pct": 65.1,
+     "opp_share_pct": 34.9,
+     "samples": 1370,
+     "focus_width_m": 43.4,
+     "focus_length_m": 33.1,
+     "opp_width_m": 49.0,
+     "opp_length_m": 41.4
+    },
+    "lead_opp": {
+     "focus_share_pct": 45.6,
+     "opp_share_pct": 54.4,
+     "samples": 1453,
+     "focus_width_m": 32.4,
+     "focus_length_m": 26.4,
+     "opp_width_m": 51.4,
+     "opp_length_m": 38.3
+    },
+    "lead_trans": {
+     "focus_share_pct": 53.6,
+     "opp_share_pct": 46.4,
+     "samples": 805,
+     "focus_width_m": 38.1,
+     "focus_length_m": 31.3,
+     "opp_width_m": 51.0,
+     "opp_length_m": 37.9
+    },
+    "tied_poss": {
+     "focus_share_pct": 54.1,
+     "opp_share_pct": 45.9,
+     "samples": 718,
+     "focus_width_m": 55.9,
+     "focus_length_m": 39.0,
+     "opp_width_m": 37.0,
+     "opp_length_m": 26.5
+    },
+    "tied_opp": {
+     "focus_share_pct": 36.1,
+     "opp_share_pct": 63.9,
+     "samples": 752,
+     "focus_width_m": 32.7,
+     "focus_length_m": 21.4,
+     "opp_width_m": 46.1,
+     "opp_length_m": 34.7
+    },
+    "tied_trans": {
+     "focus_share_pct": 51.3,
+     "opp_share_pct": 48.7,
+     "samples": 391,
+     "focus_width_m": 40.8,
+     "focus_length_m": 30.2,
+     "opp_width_m": 40.7,
+     "opp_length_m": 29.7
+    },
+    "trail_poss": {
+     "focus_share_pct": 54.3,
+     "opp_share_pct": 45.7,
+     "samples": 181,
+     "focus_width_m": 47.6,
+     "focus_length_m": 32.3,
+     "opp_width_m": 37.4,
+     "opp_length_m": 27.1
+    },
+    "trail_opp": {
+     "focus_share_pct": 45.7,
+     "opp_share_pct": 54.3,
+     "samples": 241,
+     "focus_width_m": 34.0,
+     "focus_length_m": 25.6,
+     "opp_width_m": 46.4,
+     "opp_length_m": 33.5
+    },
+    "trail_trans": {
+     "focus_share_pct": 52.2,
+     "opp_share_pct": 47.8,
+     "samples": 150,
+     "focus_width_m": 40.2,
+     "focus_length_m": 29.5,
+     "opp_width_m": 40.2,
+     "opp_length_m": 28.6
+    }
+   },
+   "phase_only": {
+    "poss": {
+     "focus_share_pct": 60.8,
+     "opp_share_pct": 39.2,
+     "samples": 2269,
+     "focus_width_m": 47.7,
+     "focus_length_m": 34.9,
+     "opp_width_m": 44.3,
+     "opp_length_m": 35.6
+    },
+    "opp": {
+     "focus_share_pct": 42.7,
+     "opp_share_pct": 57.3,
+     "samples": 2446,
+     "focus_width_m": 32.7,
+     "focus_length_m": 24.8,
+     "opp_width_m": 49.3,
+     "opp_length_m": 36.7
+    },
+    "trans": {
+     "focus_share_pct": 52.8,
+     "opp_share_pct": 47.2,
+     "samples": 1346,
+     "focus_width_m": 39.1,
+     "focus_length_m": 30.8,
+     "opp_width_m": 46.8,
+     "opp_length_m": 34.5
+    }
+   },
+   "overall": {
+    "focus_share_pct": 51.7,
+    "opp_share_pct": 48.3,
+    "samples": 6061,
+    "focus_width_m": 39.7,
+    "focus_length_m": 29.9,
+    "opp_width_m": 46.9,
+    "opp_length_m": 35.8
+   }
+  }
+ ]
+}

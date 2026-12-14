@@ -1,0 +1,7396 @@
+{
+ "matches": 10,
+ "samples_total": 58231,
+ "time_bands_pooled": {
+  "0-15": {
+   "samples": 9000,
+   "share_pct": 53.8,
+   "width_m": 41.5,
+   "length_m": 30.8,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 64.4,
+     "samples": 3533
+    },
+    "1": {
+     "share_pct": 43.8,
+     "samples": 3514
+    },
+    "2": {
+     "share_pct": 52.5,
+     "samples": 1953
+    }
+   },
+   "share_range_by_match": [
+    45.8,
+    62.7
+   ]
+  },
+  "15-30": {
+   "samples": 9000,
+   "share_pct": 50.0,
+   "width_m": 39.3,
+   "length_m": 30.0,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 64.4,
+     "samples": 3133
+    },
+    "1": {
+     "share_pct": 37.9,
+     "samples": 3857
+    },
+    "2": {
+     "share_pct": 50.8,
+     "samples": 2010
+    }
+   },
+   "share_range_by_match": [
+    35.7,
+    60.6
+   ]
+  },
+  "30-45": {
+   "samples": 9000,
+   "share_pct": 49.2,
+   "width_m": 39.4,
+   "length_m": 30.2,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 62.4,
+     "samples": 3428
+    },
+    "1": {
+     "share_pct": 35.7,
+     "samples": 3757
+    },
+    "2": {
+     "share_pct": 52.1,
+     "samples": 1815
+    }
+   },
+   "share_range_by_match": [
+    36.9,
+    59.0
+   ]
+  },
+  "45-60": {
+   "samples": 10570,
+   "share_pct": 52.9,
+   "width_m": 40.0,
+   "length_m": 30.2,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 66.8,
+     "samples": 3361
+    },
+    "1": {
+     "share_pct": 43.0,
+     "samples": 4452
+    },
+    "2": {
+     "share_pct": 51.9,
+     "samples": 2757
+    }
+   },
+   "share_range_by_match": [
+    45.5,
+    62.6
+   ]
+  },
+  "60-75": {
+   "samples": 9000,
+   "share_pct": 55.0,
+   "width_m": 41.0,
+   "length_m": 31.6,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 66.6,
+     "samples": 3694
+    },
+    "1": {
+     "share_pct": 43.0,
+     "samples": 3499
+    },
+    "2": {
+     "share_pct": 54.4,
+     "samples": 1807
+    }
+   },
+   "share_range_by_match": [
+    45.2,
+    63.8
+   ]
+  },
+  "75-90": {
+   "samples": 9000,
+   "share_pct": 51.9,
+   "width_m": 39.8,
+   "length_m": 31.4,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 63.0,
+     "samples": 2940
+    },
+    "1": {
+     "share_pct": 43.4,
+     "samples": 4231
+    },
+    "2": {
+     "share_pct": 53.9,
+     "samples": 1829
+    }
+   },
+   "share_range_by_match": [
+    39.6,
+    59.2
+   ]
+  },
+  "90+": {
+   "samples": 2661,
+   "share_pct": 50.8,
+   "width_m": 40.3,
+   "length_m": 30.9,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 59.3,
+     "samples": 1091
+    },
+    "1": {
+     "share_pct": 41.5,
+     "samples": 1008
+    },
+    "2": {
+     "share_pct": 50.6,
+     "samples": 562
+    }
+   },
+   "share_range_by_match": [
+    34.5,
+    63.0
+   ]
+  }
+ },
+ "player_bands_pooled": {
+  "Barreiros": {
+   "0-15": {
+    "mean_area_m2": 130.2,
+    "samples": 9000
+   },
+   "15-30": {
+    "mean_area_m2": 186.9,
+    "samples": 9000
+   },
+   "30-45": {
+    "mean_area_m2": 201.4,
+    "samples": 9000
+   },
+   "45-60": {
+    "mean_area_m2": 211.0,
+    "samples": 9584
+   },
+   "60-75": {
+    "mean_area_m2": 156.3,
+    "samples": 4914
+   },
+   "75-90": {
+    "mean_area_m2": 128.0,
+    "samples": 2934
+   },
+   "90+": {
+    "mean_area_m2": 98.5,
+    "samples": 743
+   }
+  },
+  "Hamada": {
+   "0-15": {
+    "mean_area_m2": 249.4,
+    "samples": 1647
+   },
+   "15-30": {
+    "mean_area_m2": 224.1,
+    "samples": 1800
+   },
+   "30-45": {
+    "mean_area_m2": 207.5,
+    "samples": 1800
+   },
+   "45-60": {
+    "mean_area_m2": 215.2,
+    "samples": 3116
+   },
+   "60-75": {
+    "mean_area_m2": 232.3,
+    "samples": 5018
+   },
+   "75-90": {
+    "mean_area_m2": 267.2,
+    "samples": 6802
+   },
+   "90+": {
+    "mean_area_m2": 268.3,
+    "samples": 2176
+   }
+  },
+  "Hazekawa": {
+   "0-15": {
+    "mean_area_m2": 106.0,
+    "samples": 9000
+   },
+   "15-30": {
+    "mean_area_m2": 115.1,
+    "samples": 9000
+   },
+   "30-45": {
+    "mean_area_m2": 111.1,
+    "samples": 9000
+   },
+   "45-60": {
+    "mean_area_m2": 117.9,
+    "samples": 10535
+   },
+   "60-75": {
+    "mean_area_m2": 98.2,
+    "samples": 4398
+   },
+   "75-90": {
+    "mean_area_m2": 89.9,
+    "samples": 2700
+   },
+   "90+": {
+    "mean_area_m2": 199.7,
+    "samples": 887
+   }
+  },
+  "Ikeda": {
+   "0-15": {
+    "mean_area_m2": 1178.2,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 929.3,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 1010.5,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 1021.8,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 1179.0,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 1154.2,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 1123.4,
+    "samples": 243
+   }
+  },
+  "Iwasaki": {
+   "0-15": {
+    "mean_area_m2": 1123.9,
+    "samples": 8100
+   },
+   "15-30": {
+    "mean_area_m2": 1014.6,
+    "samples": 8100
+   },
+   "30-45": {
+    "mean_area_m2": 994.5,
+    "samples": 8100
+   },
+   "45-60": {
+    "mean_area_m2": 1135.6,
+    "samples": 9469
+   },
+   "60-75": {
+    "mean_area_m2": 1184.5,
+    "samples": 8100
+   },
+   "75-90": {
+    "mean_area_m2": 1096.9,
+    "samples": 8100
+   },
+   "90+": {
+    "mean_area_m2": 1079.9,
+    "samples": 2418
+   }
+  },
+  "Kamogawa": {
+   "45-60": {
+    "mean_area_m2": 150.7,
+    "samples": 915
+   },
+   "60-75": {
+    "mean_area_m2": 135.4,
+    "samples": 3626
+   },
+   "75-90": {
+    "mean_area_m2": 107.3,
+    "samples": 5400
+   },
+   "90+": {
+    "mean_area_m2": 130.0,
+    "samples": 1691
+   }
+  },
+  "Kiryu": {
+   "60-75": {
+    "mean_area_m2": 324.3,
+    "samples": 2296
+   },
+   "75-90": {
+    "mean_area_m2": 295.1,
+    "samples": 5920
+   },
+   "90+": {
+    "mean_area_m2": 349.9,
+    "samples": 2020
+   }
+  },
+  "Kitahara": {
+   "0-15": {
+    "mean_area_m2": 410.2,
+    "samples": 9000
+   },
+   "15-30": {
+    "mean_area_m2": 376.1,
+    "samples": 9000
+   },
+   "30-45": {
+    "mean_area_m2": 335.9,
+    "samples": 8431
+   },
+   "45-60": {
+    "mean_area_m2": 393.6,
+    "samples": 9374
+   },
+   "60-75": {
+    "mean_area_m2": 386.1,
+    "samples": 5926
+   },
+   "75-90": {
+    "mean_area_m2": 453.9,
+    "samples": 1470
+   }
+  },
+  "Nagao": {
+   "30-45": {
+    "mean_area_m2": 484.4,
+    "samples": 569
+   },
+   "45-60": {
+    "mean_area_m2": 339.5,
+    "samples": 1196
+   },
+   "60-75": {
+    "mean_area_m2": 451.7,
+    "samples": 3074
+   },
+   "75-90": {
+    "mean_area_m2": 365.4,
+    "samples": 7530
+   },
+   "90+": {
+    "mean_area_m2": 339.8,
+    "samples": 2661
+   }
+  },
+  "Nakao": {
+   "45-60": {
+    "mean_area_m2": 117.8,
+    "samples": 1021
+   },
+   "60-75": {
+    "mean_area_m2": 190.1,
+    "samples": 6475
+   },
+   "75-90": {
+    "mean_area_m2": 152.7,
+    "samples": 8766
+   },
+   "90+": {
+    "mean_area_m2": 165.6,
+    "samples": 2661
+   }
+  },
+  "Ohashi": {
+   "0-15": {
+    "mean_area_m2": 377.9,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 415.1,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 274.3,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 342.8,
+    "samples": 3077
+   },
+   "60-75": {
+    "mean_area_m2": 521.7,
+    "samples": 3600
+   },
+   "75-90": {
+    "mean_area_m2": 435.7,
+    "samples": 4558
+   },
+   "90+": {
+    "mean_area_m2": 395.0,
+    "samples": 1631
+   }
+  },
+  "Otake": {
+   "0-15": {
+    "mean_area_m2": 83.7,
+    "samples": 9000
+   },
+   "15-30": {
+    "mean_area_m2": 82.6,
+    "samples": 9000
+   },
+   "30-45": {
+    "mean_area_m2": 84.8,
+    "samples": 9000
+   },
+   "45-60": {
+    "mean_area_m2": 86.2,
+    "samples": 10570
+   },
+   "60-75": {
+    "mean_area_m2": 92.5,
+    "samples": 7579
+   },
+   "75-90": {
+    "mean_area_m2": 87.5,
+    "samples": 5741
+   },
+   "90+": {
+    "mean_area_m2": 103.5,
+    "samples": 1692
+   }
+  },
+  "Sasai": {
+   "0-15": {
+    "mean_area_m2": 88.2,
+    "samples": 9000
+   },
+   "15-30": {
+    "mean_area_m2": 85.3,
+    "samples": 9000
+   },
+   "30-45": {
+    "mean_area_m2": 93.1,
+    "samples": 9000
+   },
+   "45-60": {
+    "mean_area_m2": 92.2,
+    "samples": 9655
+   },
+   "60-75": {
+    "mean_area_m2": 94.5,
+    "samples": 7587
+   },
+   "75-90": {
+    "mean_area_m2": 92.2,
+    "samples": 7200
+   },
+   "90+": {
+    "mean_area_m2": 91.6,
+    "samples": 2001
+   }
+  },
+  "Shimabukuro": {
+   "0-15": {
+    "mean_area_m2": 383.3,
+    "samples": 9000
+   },
+   "15-30": {
+    "mean_area_m2": 364.2,
+    "samples": 9000
+   },
+   "30-45": {
+    "mean_area_m2": 387.3,
+    "samples": 9000
+   },
+   "45-60": {
+    "mean_area_m2": 407.3,
+    "samples": 10570
+   },
+   "60-75": {
+    "mean_area_m2": 342.2,
+    "samples": 7453
+   },
+   "75-90": {
+    "mean_area_m2": 388.4,
+    "samples": 6339
+   },
+   "90+": {
+    "mean_area_m2": 339.2,
+    "samples": 1614
+   }
+  },
+  "Shinbori": {
+   "60-75": {
+    "mean_area_m2": 266.2,
+    "samples": 1276
+   },
+   "75-90": {
+    "mean_area_m2": 218.8,
+    "samples": 1800
+   },
+   "90+": {
+    "mean_area_m2": 294.5,
+    "samples": 482
+   }
+  },
+  "Sokołowska": {
+   "0-15": {
+    "mean_area_m2": 427.0,
+    "samples": 8100
+   },
+   "15-30": {
+    "mean_area_m2": 362.3,
+    "samples": 8100
+   },
+   "30-45": {
+    "mean_area_m2": 356.8,
+    "samples": 8100
+   },
+   "45-60": {
+    "mean_area_m2": 376.5,
+    "samples": 8674
+   },
+   "60-75": {
+    "mean_area_m2": 401.9,
+    "samples": 7200
+   },
+   "75-90": {
+    "mean_area_m2": 369.7,
+    "samples": 7200
+   },
+   "90+": {
+    "mean_area_m2": 310.5,
+    "samples": 2001
+   }
+  },
+  "Tomoe": {
+   "0-15": {
+    "mean_area_m2": 259.6,
+    "samples": 8100
+   },
+   "15-30": {
+    "mean_area_m2": 265.4,
+    "samples": 8100
+   },
+   "30-45": {
+    "mean_area_m2": 258.2,
+    "samples": 8100
+   },
+   "45-60": {
+    "mean_area_m2": 276.5,
+    "samples": 8555
+   },
+   "60-75": {
+    "mean_area_m2": 235.9,
+    "samples": 6802
+   },
+   "75-90": {
+    "mean_area_m2": 191.8,
+    "samples": 4898
+   },
+   "90+": {
+    "mean_area_m2": 177.9,
+    "samples": 1274
+   }
+  },
+  "Tsutsui": {
+   "0-15": {
+    "mean_area_m2": 459.8,
+    "samples": 9000
+   },
+   "15-30": {
+    "mean_area_m2": 389.0,
+    "samples": 9000
+   },
+   "30-45": {
+    "mean_area_m2": 378.2,
+    "samples": 9000
+   },
+   "45-60": {
+    "mean_area_m2": 383.7,
+    "samples": 9389
+   },
+   "60-75": {
+    "mean_area_m2": 417.0,
+    "samples": 7200
+   },
+   "75-90": {
+    "mean_area_m2": 374.7,
+    "samples": 6242
+   },
+   "90+": {
+    "mean_area_m2": 333.9,
+    "samples": 1690
+   }
+  },
+  "Viklund": {
+   "0-15": {
+    "mean_area_m2": 241.5,
+    "samples": 8253
+   },
+   "15-30": {
+    "mean_area_m2": 220.4,
+    "samples": 8100
+   },
+   "30-45": {
+    "mean_area_m2": 199.0,
+    "samples": 8100
+   },
+   "45-60": {
+    "mean_area_m2": 217.4,
+    "samples": 9469
+   },
+   "60-75": {
+    "mean_area_m2": 238.2,
+    "samples": 5576
+   },
+   "75-90": {
+    "mean_area_m2": 200.0,
+    "samples": 4500
+   },
+   "90+": {
+    "mean_area_m2": 169.8,
+    "samples": 1386
+   }
+  }
+ },
+ "sub_events_count": 33,
+ "sub_team_pre_pooled": {
+  "events": 33,
+  "samples": 19353,
+  "share_pct": 51.4,
+  "width_m": 40.2,
+  "length_m": 30.1,
+  "share_by_phase": {
+   "0": {
+    "share_pct": 64.3,
+    "samples": 6912
+   },
+   "1": {
+    "share_pct": 40.4,
+    "samples": 8303
+   },
+   "2": {
+    "share_pct": 52.2,
+    "samples": 4138
+   }
+  }
+ },
+ "sub_team_post_pooled": {
+  "events": 33,
+  "samples": 19675,
+  "share_pct": 53.5,
+  "width_m": 41.6,
+  "length_m": 31.8,
+  "share_by_phase": {
+   "0": {
+    "share_pct": 65.0,
+    "samples": 7706
+   },
+   "1": {
+    "share_pct": 42.6,
+    "samples": 8050
+   },
+   "2": {
+    "share_pct": 53.1,
+    "samples": 3919
+   }
+  }
+ },
+ "sub_pairs": [
+  {
+   "date": "2029-08-26",
+   "minute": 67.1,
+   "out": "Barreiros",
+   "in": "Nakao",
+   "out_pos": "DM",
+   "in_pos": "MC",
+   "out_area": 157.3,
+   "out_samples": 600,
+   "in_area": 100.3,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-08-26",
+   "minute": 67.1,
+   "out": "Tomoe",
+   "in": "Shinbori",
+   "out_pos": "ST",
+   "in_pos": "ST",
+   "out_area": 199.2,
+   "out_samples": 600,
+   "in_area": 261.6,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-08-26",
+   "minute": 76.5,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 432.7,
+   "out_samples": 600,
+   "in_area": 364.9,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-08-26",
+   "minute": 76.5,
+   "out": "Otake",
+   "in": "Kiryu",
+   "out_pos": "GK",
+   "in_pos": "WBR",
+   "out_area": 78.6,
+   "out_samples": 600,
+   "in_area": 229.4,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-08-26",
+   "minute": 85.6,
+   "out": "Tsutsui",
+   "in": "Ohashi",
+   "out_pos": "DC",
+   "in_pos": "DC",
+   "out_area": 360.0,
+   "out_samples": 600,
+   "in_area": 425.4,
+   "in_samples": 505
+  },
+  {
+   "date": "2029-09-01",
+   "minute": 61.7,
+   "out": "Hazekawa",
+   "in": "Nakao",
+   "out_pos": "MC",
+   "in_pos": "MC",
+   "out_area": 82.6,
+   "out_samples": 600,
+   "in_area": 295.5,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-01",
+   "minute": 61.7,
+   "out": "Viklund",
+   "in": "Shinbori",
+   "out_pos": "AML",
+   "in_pos": "ST",
+   "out_area": 242.6,
+   "out_samples": 600,
+   "in_area": 267.1,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-01",
+   "minute": 81.6,
+   "out": "Tomoe",
+   "in": "Hamada",
+   "out_pos": "ST",
+   "in_pos": "AMR",
+   "out_area": 214.3,
+   "out_samples": 600,
+   "in_area": 366.1,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-01",
+   "minute": 84.5,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 392.7,
+   "out_samples": 600,
+   "in_area": 350.2,
+   "in_samples": 570
+  },
+  {
+   "date": "2029-09-01",
+   "minute": 84.5,
+   "out": "Shimabukuro",
+   "in": "Kiryu",
+   "out_pos": "WBR",
+   "in_pos": "WBR",
+   "out_area": 310.7,
+   "out_samples": 600,
+   "in_area": 308.9,
+   "in_samples": 570
+  },
+  {
+   "date": "2029-09-16",
+   "minute": 48.0,
+   "out": "Tsutsui",
+   "in": "Ohashi",
+   "out_pos": "DC",
+   "in_pos": "DC",
+   "out_area": 443.3,
+   "out_samples": 600,
+   "in_area": 395.1,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-16",
+   "minute": 59.4,
+   "out": "Hazekawa",
+   "in": "Nakao",
+   "out_pos": "MC",
+   "in_pos": "MC",
+   "out_area": 109.1,
+   "out_samples": 600,
+   "in_area": 121.6,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-16",
+   "minute": 59.4,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 359.9,
+   "out_samples": 600,
+   "in_area": 464.9,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-16",
+   "minute": 61.1,
+   "out": "Hamada",
+   "in": "Tomoe",
+   "out_pos": "AMR",
+   "in_pos": "ST",
+   "out_area": 285.8,
+   "out_samples": 600,
+   "in_area": 162.3,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-16",
+   "minute": 79.2,
+   "out": "Otake",
+   "in": "Kiryu",
+   "out_pos": "GK",
+   "in_pos": "WBR",
+   "out_area": 96.7,
+   "out_samples": 600,
+   "in_area": 311.7,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 61.7,
+   "out": "Viklund",
+   "in": "Hamada",
+   "out_pos": "AML",
+   "in_pos": "AMR",
+   "out_area": 208.6,
+   "out_samples": 600,
+   "in_area": 141.3,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 63.7,
+   "out": "Barreiros",
+   "in": "Nakao",
+   "out_pos": "DM",
+   "in_pos": "MC",
+   "out_area": 85.0,
+   "out_samples": 600,
+   "in_area": 226.7,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 63.7,
+   "out": "Shimabukuro",
+   "in": "Kiryu",
+   "out_pos": "WBR",
+   "in_pos": "WBR",
+   "out_area": 379.0,
+   "out_samples": 600,
+   "in_area": 418.2,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 71.1,
+   "out": "Hazekawa",
+   "in": "Kamogawa",
+   "out_pos": "MC",
+   "in_pos": "AMC",
+   "out_area": 82.6,
+   "out_samples": 600,
+   "in_area": 120.2,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-22",
+   "minute": 71.1,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 249.2,
+   "out_samples": 600,
+   "in_area": 401.8,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-26",
+   "minute": 47.5,
+   "out": "Barreiros",
+   "in": "Nakao",
+   "out_pos": "DM",
+   "in_pos": "MC",
+   "out_area": 231.4,
+   "out_samples": 600,
+   "in_area": 139.8,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-26",
+   "minute": 47.5,
+   "out": "Tomoe",
+   "in": "Hamada",
+   "out_pos": "ST",
+   "in_pos": "AMR",
+   "out_area": 254.1,
+   "out_samples": 600,
+   "in_area": 252.7,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-26",
+   "minute": 55.6,
+   "out": "Tsutsui",
+   "in": "Ohashi",
+   "out_pos": "DC",
+   "in_pos": "DC",
+   "out_area": 280.2,
+   "out_samples": 600,
+   "in_area": 441.6,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-26",
+   "minute": 64.4,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 311.1,
+   "out_samples": 600,
+   "in_area": 479.8,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-09-26",
+   "minute": 74.0,
+   "out": "Viklund",
+   "in": "Kiryu",
+   "out_pos": "AML",
+   "in_pos": "WBR",
+   "out_area": 211.5,
+   "out_samples": 600,
+   "in_area": 245.9,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-07",
+   "minute": 60.9,
+   "out": "Hazekawa",
+   "in": "Kamogawa",
+   "out_pos": "MC",
+   "in_pos": "AMC",
+   "out_area": 145.1,
+   "out_samples": 600,
+   "in_area": 149.2,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-07",
+   "minute": 66.5,
+   "out": "Sasai",
+   "in": "Nakao",
+   "out_pos": "MC",
+   "in_pos": "MC",
+   "out_area": 81.5,
+   "out_samples": 600,
+   "in_area": 97.2,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-07",
+   "minute": 66.5,
+   "out": "Tomoe",
+   "in": "Hamada",
+   "out_pos": "ST",
+   "in_pos": "AMR",
+   "out_area": 258.8,
+   "out_samples": 600,
+   "in_area": 300.3,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-07",
+   "minute": 81.2,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 368.4,
+   "out_samples": 600,
+   "in_area": 403.0,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-07",
+   "minute": 81.2,
+   "out": "Shimabukuro",
+   "in": "Kiryu",
+   "out_pos": "WBR",
+   "in_pos": "WBR",
+   "out_area": 489.0,
+   "out_samples": 600,
+   "in_area": 386.2,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-13",
+   "minute": 2.5,
+   "out": "Viklund",
+   "in": "Hamada",
+   "out_pos": "AML",
+   "in_pos": "AMR",
+   "out_area": 224.7,
+   "out_samples": 153,
+   "in_area": 253.4,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-13",
+   "minute": 63.5,
+   "out": "Hazekawa",
+   "in": "Kamogawa",
+   "out_pos": "MC",
+   "in_pos": "AMC",
+   "out_area": 99.5,
+   "out_samples": 600,
+   "in_area": 152.3,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-13",
+   "minute": 63.5,
+   "out": "Otake",
+   "in": "Kiryu",
+   "out_pos": "GK",
+   "in_pos": "WBR",
+   "out_area": 71.7,
+   "out_samples": 600,
+   "in_area": 221.0,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-13",
+   "minute": 78.9,
+   "out": "Barreiros",
+   "in": "Nakao",
+   "out_pos": "DM",
+   "in_pos": "MC",
+   "out_area": 160.8,
+   "out_samples": 600,
+   "in_area": 253.3,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-13",
+   "minute": 78.9,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 653.1,
+   "out_samples": 600,
+   "in_area": 284.4,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-20",
+   "minute": 60.6,
+   "out": "Shimabukuro",
+   "in": "Kiryu",
+   "out_pos": "WBR",
+   "in_pos": "WBR",
+   "out_area": 259.0,
+   "out_samples": 600,
+   "in_area": 361.3,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-20",
+   "minute": 60.6,
+   "out": "Viklund",
+   "in": "Hamada",
+   "out_pos": "AML",
+   "in_pos": "AMR",
+   "out_area": 150.1,
+   "out_samples": 600,
+   "in_area": 218.0,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-20",
+   "minute": 68.2,
+   "out": "Hazekawa",
+   "in": "Nakao",
+   "out_pos": "MC",
+   "in_pos": "MC",
+   "out_area": 106.5,
+   "out_samples": 600,
+   "in_area": 238.5,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-20",
+   "minute": 68.2,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 334.9,
+   "out_samples": 600,
+   "in_area": 294.5,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-20",
+   "minute": 71.2,
+   "out": "Barreiros",
+   "in": "Kamogawa",
+   "out_pos": "DM",
+   "in_pos": "AMC",
+   "out_area": 95.5,
+   "out_samples": 600,
+   "in_area": 106.6,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-24",
+   "minute": 59.1,
+   "out": "Barreiros",
+   "in": "Nakao",
+   "out_pos": "DM",
+   "in_pos": "MC",
+   "out_area": 329.3,
+   "out_samples": 600,
+   "in_area": 107.9,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-24",
+   "minute": 62.8,
+   "out": "Hazekawa",
+   "in": "Kamogawa",
+   "out_pos": "MC",
+   "in_pos": "AMC",
+   "out_area": 172.4,
+   "out_samples": 600,
+   "in_area": 158.0,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-24",
+   "minute": 62.8,
+   "out": "Otake",
+   "in": "Hamada",
+   "out_pos": "GK",
+   "in_pos": "AMR",
+   "out_area": 96.4,
+   "out_samples": 600,
+   "in_area": 275.2,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-24",
+   "minute": 78.4,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 234.1,
+   "out_samples": 600,
+   "in_area": 307.4,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-24",
+   "minute": 78.4,
+   "out": "Tsutsui",
+   "in": "Ohashi",
+   "out_pos": "DC",
+   "in_pos": "DC",
+   "out_area": 510.3,
+   "out_samples": 600,
+   "in_area": 415.9,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-27",
+   "minute": 35.5,
+   "out": "Kitahara",
+   "in": "Nagao",
+   "out_pos": "WBL",
+   "in_pos": "DL",
+   "out_area": 302.1,
+   "out_samples": 600,
+   "in_area": 489.0,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-27",
+   "minute": 49.0,
+   "out": "Sasai",
+   "in": "Kamogawa",
+   "out_pos": "MC",
+   "in_pos": "AMC",
+   "out_area": 73.3,
+   "out_samples": 600,
+   "in_area": 126.0,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-27",
+   "minute": 49.0,
+   "out": "Sokołowska",
+   "in": "Ohashi",
+   "out_pos": "DC",
+   "in_pos": "DC",
+   "out_area": 375.5,
+   "out_samples": 600,
+   "in_area": 144.8,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-27",
+   "minute": 59.7,
+   "out": "Barreiros",
+   "in": "Nakao",
+   "out_pos": "DM",
+   "in_pos": "MC",
+   "out_area": 204.4,
+   "out_samples": 600,
+   "in_area": 173.8,
+   "in_samples": 600
+  },
+  {
+   "date": "2029-10-27",
+   "minute": 71.0,
+   "out": "Tomoe",
+   "in": "Hamada",
+   "out_pos": "ST",
+   "in_pos": "AMR",
+   "out_area": 243.9,
+   "out_samples": 600,
+   "in_area": 296.4,
+   "in_samples": 600
+  }
+ ],
+ "sub_pair_pooled": {
+  "out_area_m2": 242.2,
+  "in_area_m2": 269.5,
+  "pairs": 50,
+  "out_samples": 29553,
+  "in_samples": 29845
+ },
+ "continuing_pooled": {
+  "Hazekawa": {
+   "pre_m2": 113.8,
+   "pre_samples": 9753,
+   "post_m2": 94.0,
+   "post_samples": 9401,
+   "delta_m2": -19.8,
+   "events": 17
+  },
+  "Iwasaki": {
+   "pre_m2": 1073.7,
+   "pre_samples": 16953,
+   "post_m2": 1134.5,
+   "post_samples": 17275,
+   "delta_m2": 60.8,
+   "events": 29
+  },
+  "Kitahara": {
+   "pre_m2": 350.4,
+   "pre_samples": 8553,
+   "post_m2": 382.0,
+   "post_samples": 8146,
+   "delta_m2": 31.6,
+   "events": 15
+  },
+  "Otake": {
+   "pre_m2": 86.9,
+   "pre_samples": 15153,
+   "post_m2": 95.1,
+   "post_samples": 15160,
+   "delta_m2": 8.2,
+   "events": 26
+  },
+  "Sasai": {
+   "pre_m2": 90.5,
+   "pre_samples": 16353,
+   "post_m2": 98.1,
+   "post_samples": 16406,
+   "delta_m2": 7.6,
+   "events": 28
+  },
+  "Shimabukuro": {
+   "pre_m2": 395.1,
+   "pre_samples": 15153,
+   "post_m2": 381.4,
+   "post_samples": 14595,
+   "delta_m2": -13.7,
+   "events": 26
+  },
+  "Sokołowska": {
+   "pre_m2": 374.8,
+   "pre_samples": 15753,
+   "post_m2": 392.7,
+   "post_samples": 16075,
+   "delta_m2": 17.9,
+   "events": 27
+  },
+  "Tsutsui": {
+   "pre_m2": 382.3,
+   "pre_samples": 13953,
+   "post_m2": 393.2,
+   "post_samples": 14315,
+   "delta_m2": 10.9,
+   "events": 24
+  },
+  "Viklund": {
+   "pre_m2": 211.9,
+   "pre_samples": 12000,
+   "post_m2": 206.4,
+   "post_samples": 11881,
+   "delta_m2": -5.5,
+   "events": 20
+  },
+  "Nakao": {
+   "pre_m2": 163.6,
+   "pre_samples": 7517,
+   "post_m2": 193.8,
+   "post_samples": 8875,
+   "delta_m2": 30.2,
+   "events": 15
+  },
+  "Shinbori": {
+   "pre_m2": 229.6,
+   "pre_samples": 2369,
+   "post_m2": 240.2,
+   "post_samples": 2275,
+   "delta_m2": 10.6,
+   "events": 4
+  },
+  "Kiryu": {
+   "pre_m2": 319.3,
+   "pre_samples": 2654,
+   "post_m2": 281.8,
+   "post_samples": 2905,
+   "delta_m2": -37.5,
+   "events": 5
+  },
+  "Nagao": {
+   "pre_m2": 408.2,
+   "pre_samples": 3800,
+   "post_m2": 386.5,
+   "post_samples": 4705,
+   "delta_m2": -21.7,
+   "events": 8
+  },
+  "Barreiros": {
+   "pre_m2": 159.8,
+   "pre_samples": 9753,
+   "post_m2": 147.7,
+   "post_samples": 9265,
+   "delta_m2": -12.1,
+   "events": 17
+  },
+  "Tomoe": {
+   "pre_m2": 266.8,
+   "pre_samples": 10353,
+   "post_m2": 232.3,
+   "post_samples": 10531,
+   "delta_m2": -34.5,
+   "events": 18
+  },
+  "Hamada": {
+   "pre_m2": 236.3,
+   "pre_samples": 7317,
+   "post_m2": 225.8,
+   "post_samples": 7872,
+   "delta_m2": -10.5,
+   "events": 14
+  },
+  "Ikeda": {
+   "pre_m2": 1095.3,
+   "pre_samples": 2400,
+   "post_m2": 1137.8,
+   "post_samples": 2400,
+   "delta_m2": 42.5,
+   "events": 4
+  },
+  "Ohashi": {
+   "pre_m2": 417.0,
+   "pre_samples": 5930,
+   "post_m2": 505.4,
+   "post_samples": 6000,
+   "delta_m2": 88.4,
+   "events": 10
+  },
+  "Kamogawa": {
+   "pre_m2": 112.7,
+   "pre_samples": 3331,
+   "post_m2": 119.7,
+   "post_samples": 3600,
+   "delta_m2": 7.0,
+   "events": 6
+  }
+ },
+ "sub_events": [
+  {
+   "date": "2029-08-26",
+   "match": "Nojima Stella Sagamihara 3-0 AC Nagano Parceiro",
+   "sample_index": 4164,
+   "minute": 67.1,
+   "out": [
+    "Barreiros",
+    "Tomoe"
+   ],
+   "in": [
+    "Nakao",
+    "Shinbori"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 39.9,
+    "width_m": 38.9,
+    "length_m": 27.3,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 57.7,
+      "samples": 183
+     },
+     "1": {
+      "share_pct": 29.2,
+      "samples": 324
+     },
+     "2": {
+      "share_pct": 42.2,
+      "samples": 93
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 56.0,
+    "width_m": 45.6,
+    "length_m": 30.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 62.7,
+      "samples": 186
+     },
+     "1": {
+      "share_pct": 50.7,
+      "samples": 266
+     },
+     "2": {
+      "share_pct": 56.8,
+      "samples": 148
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Barreiros",
+     "in": "Nakao",
+     "out_pos": "DM",
+     "in_pos": "MC",
+     "pair_dist_m": 16.3,
+     "out_area_pre": {
+      "all": [
+       157.3,
+       600
+      ],
+      "0": [
+       352.4,
+       183
+      ],
+      "1": [
+       71.1,
+       324
+      ],
+      "2": [
+       73.7,
+       93
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       100.3,
+       600
+      ],
+      "0": [
+       89.1,
+       186
+      ],
+      "1": [
+       106.7,
+       266
+      ],
+      "2": [
+       102.9,
+       148
+      ]
+     }
+    },
+    {
+     "out": "Tomoe",
+     "in": "Shinbori",
+     "out_pos": "ST",
+     "in_pos": "ST",
+     "pair_dist_m": 37.0,
+     "out_area_pre": {
+      "all": [
+       199.2,
+       600
+      ],
+      "0": [
+       287.8,
+       183
+      ],
+      "1": [
+       137.9,
+       324
+      ],
+      "2": [
+       238.5,
+       93
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       261.6,
+       600
+      ],
+      "0": [
+       487.0,
+       186
+      ],
+      "1": [
+       144.4,
+       266
+      ],
+      "2": [
+       188.9,
+       148
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hazekawa": {
+     "pre_m2": 121.5,
+     "pre_samples": 600,
+     "post_m2": 95.2,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 726.8,
+     "pre_samples": 600,
+     "post_m2": 1216.5,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 356.9,
+     "pre_samples": 600,
+     "post_m2": 448.0,
+     "post_samples": 569
+    },
+    "Otake": {
+     "pre_m2": 68.3,
+     "pre_samples": 600,
+     "post_m2": 81.3,
+     "post_samples": 569
+    },
+    "Sasai": {
+     "pre_m2": 71.2,
+     "pre_samples": 600,
+     "post_m2": 96.7,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 259.5,
+     "pre_samples": 600,
+     "post_m2": 427.3,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 255.3,
+     "pre_samples": 600,
+     "post_m2": 442.1,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 286.5,
+     "pre_samples": 600,
+     "post_m2": 496.1,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 252.8,
+     "pre_samples": 600,
+     "post_m2": 208.6,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-08-26",
+   "match": "Nojima Stella Sagamihara 3-0 AC Nagano Parceiro",
+   "sample_index": 4733,
+   "minute": 76.5,
+   "out": [
+    "Kitahara",
+    "Otake"
+   ],
+   "in": [
+    "Kiryu",
+    "Nagao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 56.9,
+    "width_m": 44.3,
+    "length_m": 30.9,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 63.8,
+      "samples": 201
+     },
+     "1": {
+      "share_pct": 50.6,
+      "samples": 245
+     },
+     "2": {
+      "share_pct": 57.7,
+      "samples": 154
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 54.2,
+    "width_m": 40.9,
+    "length_m": 33.3,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 64.7,
+      "samples": 279
+     },
+     "1": {
+      "share_pct": 41.0,
+      "samples": 233
+     },
+     "2": {
+      "share_pct": 56.0,
+      "samples": 88
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 3.4,
+     "out_area_pre": {
+      "all": [
+       432.7,
+       600
+      ],
+      "0": [
+       474.2,
+       201
+      ],
+      "1": [
+       403.6,
+       245
+      ],
+      "2": [
+       424.7,
+       154
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       364.9,
+       600
+      ],
+      "0": [
+       436.1,
+       279
+      ],
+      "1": [
+       311.4,
+       233
+      ],
+      "2": [
+       280.8,
+       88
+      ]
+     }
+    },
+    {
+     "out": "Otake",
+     "in": "Kiryu",
+     "out_pos": "GK",
+     "in_pos": "WBR",
+     "pair_dist_m": 10.0,
+     "out_area_pre": {
+      "all": [
+       78.6,
+       600
+      ],
+      "0": [
+       63.1,
+       201
+      ],
+      "1": [
+       96.5,
+       245
+      ],
+      "2": [
+       70.3,
+       154
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       229.4,
+       600
+      ],
+      "0": [
+       245.2,
+       279
+      ],
+      "1": [
+       195.7,
+       233
+      ],
+      "2": [
+       268.6,
+       88
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hazekawa": {
+     "pre_m2": 94.5,
+     "pre_samples": 600,
+     "post_m2": 92.7,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1212.8,
+     "pre_samples": 600,
+     "post_m2": 1180.7,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 103.6,
+     "pre_samples": 569,
+     "post_m2": 336.1,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 94.5,
+     "pre_samples": 600,
+     "post_m2": 155.4,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 420.1,
+     "pre_samples": 600,
+     "post_m2": 342.5,
+     "post_samples": 600
+    },
+    "Shinbori": {
+     "pre_m2": 267.2,
+     "pre_samples": 569,
+     "post_m2": 184.1,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 482.2,
+     "pre_samples": 600,
+     "post_m2": 418.3,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 534.2,
+     "pre_samples": 600,
+     "post_m2": 310.0,
+     "post_samples": 545
+    },
+    "Viklund": {
+     "pre_m2": 206.3,
+     "pre_samples": 600,
+     "post_m2": 97.1,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-08-26",
+   "match": "Nojima Stella Sagamihara 3-0 AC Nagano Parceiro",
+   "sample_index": 5278,
+   "minute": 85.6,
+   "out": [
+    "Tsutsui"
+   ],
+   "in": [
+    "Ohashi"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 53.2,
+    "width_m": 41.0,
+    "length_m": 32.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 62.5,
+      "samples": 264
+     },
+     "1": {
+      "share_pct": 40.9,
+      "samples": 235
+     },
+     "2": {
+      "share_pct": 57.3,
+      "samples": 101
+     }
+    }
+   },
+   "team_post": {
+    "samples": 505,
+    "share_pct": 50.5,
+    "width_m": 40.5,
+    "length_m": 31.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 68.9,
+      "samples": 118
+     },
+     "1": {
+      "share_pct": 40.0,
+      "samples": 283
+     },
+     "2": {
+      "share_pct": 58.0,
+      "samples": 104
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Tsutsui",
+     "in": "Ohashi",
+     "out_pos": "DC",
+     "in_pos": "DC",
+     "pair_dist_m": 5.2,
+     "out_area_pre": {
+      "all": [
+       360.0,
+       600
+      ],
+      "0": [
+       450.1,
+       264
+      ],
+      "1": [
+       202.7,
+       235
+      ],
+      "2": [
+       490.5,
+       101
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       425.4,
+       505
+      ],
+      "0": [
+       743.5,
+       118
+      ],
+      "1": [
+       245.9,
+       283
+      ],
+      "2": [
+       552.9,
+       104
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hazekawa": {
+     "pre_m2": 100.3,
+     "pre_samples": 600,
+     "post_m2": 95.6,
+     "post_samples": 505
+    },
+    "Iwasaki": {
+     "pre_m2": 1136.6,
+     "pre_samples": 600,
+     "post_m2": 1147.9,
+     "post_samples": 505
+    },
+    "Kiryu": {
+     "pre_m2": 200.6,
+     "pre_samples": 545,
+     "post_m2": 200.5,
+     "post_samples": 505
+    },
+    "Nagao": {
+     "pre_m2": 382.7,
+     "pre_samples": 545,
+     "post_m2": 397.8,
+     "post_samples": 505
+    },
+    "Nakao": {
+     "pre_m2": 328.4,
+     "pre_samples": 600,
+     "post_m2": 116.6,
+     "post_samples": 505
+    },
+    "Sasai": {
+     "pre_m2": 161.6,
+     "pre_samples": 600,
+     "post_m2": 72.7,
+     "post_samples": 505
+    },
+    "Shimabukuro": {
+     "pre_m2": 328.6,
+     "pre_samples": 600,
+     "post_m2": 285.8,
+     "post_samples": 505
+    },
+    "Shinbori": {
+     "pre_m2": 190.6,
+     "pre_samples": 600,
+     "post_m2": 216.9,
+     "post_samples": 505
+    },
+    "Sokołowska": {
+     "pre_m2": 378.2,
+     "pre_samples": 600,
+     "post_m2": 443.0,
+     "post_samples": 505
+    },
+    "Viklund": {
+     "pre_m2": 105.3,
+     "pre_samples": 600,
+     "post_m2": 84.1,
+     "post_samples": 505
+    }
+   }
+  },
+  {
+   "date": "2029-09-01",
+   "match": "Albirex Niigata 0-2 Nojima Stella Sagamihara",
+   "sample_index": 3837,
+   "minute": 61.7,
+   "out": [
+    "Hazekawa",
+    "Viklund"
+   ],
+   "in": [
+    "Nakao",
+    "Shinbori"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 54.0,
+    "width_m": 39.1,
+    "length_m": 29.4,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 63.6,
+      "samples": 151
+     },
+     "1": {
+      "share_pct": 47.0,
+      "samples": 304
+     },
+     "2": {
+      "share_pct": 58.5,
+      "samples": 145
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 62.0,
+    "width_m": 37.2,
+    "length_m": 33.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 78.1,
+      "samples": 285
+     },
+     "1": {
+      "share_pct": 42.8,
+      "samples": 207
+     },
+     "2": {
+      "share_pct": 56.2,
+      "samples": 108
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hazekawa",
+     "in": "Nakao",
+     "out_pos": "MC",
+     "in_pos": "MC",
+     "pair_dist_m": 4.8,
+     "out_area_pre": {
+      "all": [
+       82.6,
+       600
+      ],
+      "0": [
+       91.6,
+       151
+      ],
+      "1": [
+       77.3,
+       304
+      ],
+      "2": [
+       84.1,
+       145
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       295.5,
+       600
+      ],
+      "0": [
+       464.8,
+       285
+      ],
+      "1": [
+       112.2,
+       207
+      ],
+      "2": [
+       200.1,
+       108
+      ]
+     }
+    },
+    {
+     "out": "Viklund",
+     "in": "Shinbori",
+     "out_pos": "AML",
+     "in_pos": "ST",
+     "pair_dist_m": 6.2,
+     "out_area_pre": {
+      "all": [
+       242.6,
+       600
+      ],
+      "0": [
+       147.0,
+       151
+      ],
+      "1": [
+       282.3,
+       304
+      ],
+      "2": [
+       259.0,
+       145
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       267.1,
+       600
+      ],
+      "0": [
+       326.9,
+       285
+      ],
+      "1": [
+       170.9,
+       207
+      ],
+      "2": [
+       293.3,
+       108
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 92.8,
+     "pre_samples": 600,
+     "post_m2": 219.5,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1168.5,
+     "pre_samples": 600,
+     "post_m2": 1491.3,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 481.5,
+     "pre_samples": 600,
+     "post_m2": 480.8,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 65.0,
+     "pre_samples": 600,
+     "post_m2": 74.7,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 93.5,
+     "pre_samples": 600,
+     "post_m2": 76.4,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 389.9,
+     "pre_samples": 600,
+     "post_m2": 277.6,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 414.4,
+     "pre_samples": 600,
+     "post_m2": 386.8,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 245.5,
+     "pre_samples": 600,
+     "post_m2": 319.7,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 450.4,
+     "pre_samples": 600,
+     "post_m2": 392.3,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-01",
+   "match": "Albirex Niigata 0-2 Nojima Stella Sagamihara",
+   "sample_index": 5034,
+   "minute": 81.6,
+   "out": [
+    "Tomoe"
+   ],
+   "in": [
+    "Hamada"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 29.8,
+    "width_m": 36.4,
+    "length_m": 22.2,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 40.9,
+      "samples": 158
+     },
+     "1": {
+      "share_pct": 22.2,
+      "samples": 334
+     },
+     "2": {
+      "share_pct": 36.8,
+      "samples": 108
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 46.0,
+    "width_m": 39.3,
+    "length_m": 29.2,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 53.1,
+      "samples": 112
+     },
+     "1": {
+      "share_pct": 43.9,
+      "samples": 358
+     },
+     "2": {
+      "share_pct": 45.7,
+      "samples": 130
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Tomoe",
+     "in": "Hamada",
+     "out_pos": "ST",
+     "in_pos": "AMR",
+     "pair_dist_m": 20.2,
+     "out_area_pre": {
+      "all": [
+       214.3,
+       600
+      ],
+      "0": [
+       357.3,
+       158
+      ],
+      "1": [
+       144.6,
+       334
+      ],
+      "2": [
+       220.6,
+       108
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       366.1,
+       600
+      ],
+      "0": [
+       340.5,
+       112
+      ],
+      "1": [
+       361.2,
+       358
+      ],
+      "2": [
+       401.7,
+       130
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 60.3,
+     "pre_samples": 600,
+     "post_m2": 67.3,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 347.9,
+     "pre_samples": 600,
+     "post_m2": 868.5,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 380.0,
+     "pre_samples": 600,
+     "post_m2": 405.8,
+     "post_samples": 172
+    },
+    "Nakao": {
+     "pre_m2": 65.2,
+     "pre_samples": 600,
+     "post_m2": 72.8,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 62.7,
+     "pre_samples": 600,
+     "post_m2": 81.8,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 83.1,
+     "pre_samples": 600,
+     "post_m2": 78.4,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 272.2,
+     "pre_samples": 600,
+     "post_m2": 448.9,
+     "post_samples": 172
+    },
+    "Shinbori": {
+     "pre_m2": 213.4,
+     "pre_samples": 600,
+     "post_m2": 266.7,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 176.0,
+     "pre_samples": 600,
+     "post_m2": 333.2,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 179.7,
+     "pre_samples": 600,
+     "post_m2": 313.7,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-01",
+   "match": "Albirex Niigata 0-2 Nojima Stella Sagamihara",
+   "sample_index": 5206,
+   "minute": 84.5,
+   "out": [
+    "Kitahara",
+    "Shimabukuro"
+   ],
+   "in": [
+    "Kiryu",
+    "Nagao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 35.7,
+    "width_m": 37.2,
+    "length_m": 25.1,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 45.8,
+      "samples": 155
+     },
+     "1": {
+      "share_pct": 29.1,
+      "samples": 335
+     },
+     "2": {
+      "share_pct": 41.8,
+      "samples": 110
+     }
+    }
+   },
+   "team_post": {
+    "samples": 570,
+    "share_pct": 40.4,
+    "width_m": 38.6,
+    "length_m": 26.8,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 50.1,
+      "samples": 85
+     },
+     "1": {
+      "share_pct": 38.3,
+      "samples": 370
+     },
+     "2": {
+      "share_pct": 40.0,
+      "samples": 115
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 5.6,
+     "out_area_pre": {
+      "all": [
+       392.7,
+       600
+      ],
+      "0": [
+       493.8,
+       155
+      ],
+      "1": [
+       327.3,
+       335
+      ],
+      "2": [
+       449.7,
+       110
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       350.2,
+       570
+      ],
+      "0": [
+       382.2,
+       85
+      ],
+      "1": [
+       358.4,
+       370
+      ],
+      "2": [
+       300.2,
+       115
+      ]
+     }
+    },
+    {
+     "out": "Shimabukuro",
+     "in": "Kiryu",
+     "out_pos": "WBR",
+     "in_pos": "WBR",
+     "pair_dist_m": 4.6,
+     "out_area_pre": {
+      "all": [
+       310.7,
+       600
+      ],
+      "0": [
+       263.6,
+       155
+      ],
+      "1": [
+       309.9,
+       335
+      ],
+      "2": [
+       379.5,
+       110
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       308.9,
+       570
+      ],
+      "0": [
+       302.5,
+       85
+      ],
+      "1": [
+       294.5,
+       370
+      ],
+      "2": [
+       359.8,
+       115
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 56.5,
+     "pre_samples": 600,
+     "post_m2": 66.6,
+     "post_samples": 570
+    },
+    "Hamada": {
+     "pre_m2": 343.4,
+     "pre_samples": 172,
+     "post_m2": 335.7,
+     "post_samples": 570
+    },
+    "Iwasaki": {
+     "pre_m2": 509.3,
+     "pre_samples": 600,
+     "post_m2": 719.5,
+     "post_samples": 570
+    },
+    "Nakao": {
+     "pre_m2": 68.6,
+     "pre_samples": 600,
+     "post_m2": 76.2,
+     "post_samples": 570
+    },
+    "Otake": {
+     "pre_m2": 68.6,
+     "pre_samples": 600,
+     "post_m2": 85.1,
+     "post_samples": 570
+    },
+    "Sasai": {
+     "pre_m2": 77.5,
+     "pre_samples": 600,
+     "post_m2": 77.0,
+     "post_samples": 570
+    },
+    "Shinbori": {
+     "pre_m2": 249.2,
+     "pre_samples": 600,
+     "post_m2": 292.0,
+     "post_samples": 570
+    },
+    "Sokołowska": {
+     "pre_m2": 247.4,
+     "pre_samples": 600,
+     "post_m2": 240.6,
+     "post_samples": 570
+    },
+    "Tsutsui": {
+     "pre_m2": 228.6,
+     "pre_samples": 600,
+     "post_m2": 242.3,
+     "post_samples": 570
+    }
+   }
+  },
+  {
+   "date": "2029-09-16",
+   "match": "Nojima Stella Sagamihara 0-0 Nippon TV Tokyo Beleza",
+   "sample_index": 2886,
+   "minute": 48.0,
+   "out": [
+    "Tsutsui"
+   ],
+   "in": [
+    "Ohashi"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 46.5,
+    "width_m": 39.7,
+    "length_m": 30.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 58.5,
+      "samples": 237
+     },
+     "1": {
+      "share_pct": 30.8,
+      "samples": 209
+     },
+     "2": {
+      "share_pct": 49.3,
+      "samples": 154
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 48.5,
+    "width_m": 41.2,
+    "length_m": 28.9,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 72.2,
+      "samples": 120
+     },
+     "1": {
+      "share_pct": 39.4,
+      "samples": 257
+     },
+     "2": {
+      "share_pct": 46.2,
+      "samples": 223
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Tsutsui",
+     "in": "Ohashi",
+     "out_pos": "DC",
+     "in_pos": "DC",
+     "pair_dist_m": 1.8,
+     "out_area_pre": {
+      "all": [
+       443.3,
+       600
+      ],
+      "0": [
+       649.9,
+       237
+      ],
+      "1": [
+       191.9,
+       209
+      ],
+      "2": [
+       466.6,
+       154
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       395.1,
+       600
+      ],
+      "0": [
+       847.3,
+       120
+      ],
+      "1": [
+       209.4,
+       257
+      ],
+      "2": [
+       365.9,
+       223
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 137.2,
+     "pre_samples": 600,
+     "post_m2": 100.4,
+     "post_samples": 600
+    },
+    "Hamada": {
+     "pre_m2": 219.3,
+     "pre_samples": 600,
+     "post_m2": 210.3,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 117.9,
+     "pre_samples": 600,
+     "post_m2": 108.6,
+     "post_samples": 600
+    },
+    "Ikeda": {
+     "pre_m2": 941.2,
+     "pre_samples": 600,
+     "post_m2": 1020.7,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 294.8,
+     "pre_samples": 600,
+     "post_m2": 385.7,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 77.4,
+     "pre_samples": 600,
+     "post_m2": 77.1,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 76.2,
+     "pre_samples": 600,
+     "post_m2": 87.5,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 332.8,
+     "pre_samples": 600,
+     "post_m2": 442.9,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 397.9,
+     "pre_samples": 600,
+     "post_m2": 360.3,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 173.6,
+     "pre_samples": 600,
+     "post_m2": 162.2,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-16",
+   "match": "Nojima Stella Sagamihara 0-0 Nippon TV Tokyo Beleza",
+   "sample_index": 3766,
+   "minute": 59.4,
+   "out": [
+    "Hazekawa",
+    "Kitahara"
+   ],
+   "in": [
+    "Nagao",
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 51.0,
+    "width_m": 40.4,
+    "length_m": 30.7,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 65.3,
+      "samples": 173
+     },
+     "1": {
+      "share_pct": 43.3,
+      "samples": 301
+     },
+     "2": {
+      "share_pct": 49.7,
+      "samples": 126
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 55.1,
+    "width_m": 44.6,
+    "length_m": 31.7,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 63.7,
+      "samples": 254
+     },
+     "1": {
+      "share_pct": 46.2,
+      "samples": 239
+     },
+     "2": {
+      "share_pct": 54.5,
+      "samples": 107
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hazekawa",
+     "in": "Nakao",
+     "out_pos": "MC",
+     "in_pos": "MC",
+     "pair_dist_m": 19.6,
+     "out_area_pre": {
+      "all": [
+       109.1,
+       600
+      ],
+      "0": [
+       122.8,
+       173
+      ],
+      "1": [
+       107.4,
+       301
+      ],
+      "2": [
+       94.5,
+       126
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       121.6,
+       600
+      ],
+      "0": [
+       121.8,
+       254
+      ],
+      "1": [
+       132.0,
+       239
+      ],
+      "2": [
+       97.6,
+       107
+      ]
+     }
+    },
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 9.2,
+     "out_area_pre": {
+      "all": [
+       359.9,
+       600
+      ],
+      "0": [
+       352.3,
+       173
+      ],
+      "1": [
+       359.5,
+       301
+      ],
+      "2": [
+       371.2,
+       126
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       464.9,
+       600
+      ],
+      "0": [
+       538.5,
+       254
+      ],
+      "1": [
+       364.9,
+       239
+      ],
+      "2": [
+       513.4,
+       107
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 97.2,
+     "pre_samples": 600,
+     "post_m2": 100.5,
+     "post_samples": 600
+    },
+    "Hamada": {
+     "pre_m2": 236.8,
+     "pre_samples": 600,
+     "post_m2": 444.8,
+     "post_samples": 102
+    },
+    "Ikeda": {
+     "pre_m2": 1099.4,
+     "pre_samples": 600,
+     "post_m2": 1200.0,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 439.6,
+     "pre_samples": 600,
+     "post_m2": 518.4,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 84.9,
+     "pre_samples": 600,
+     "post_m2": 80.2,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 82.7,
+     "pre_samples": 600,
+     "post_m2": 86.4,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 429.1,
+     "pre_samples": 600,
+     "post_m2": 315.0,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 417.6,
+     "pre_samples": 600,
+     "post_m2": 456.3,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 166.9,
+     "pre_samples": 600,
+     "post_m2": 251.7,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-16",
+   "match": "Nojima Stella Sagamihara 0-0 Nippon TV Tokyo Beleza",
+   "sample_index": 3868,
+   "minute": 61.1,
+   "out": [
+    "Hamada"
+   ],
+   "in": [
+    "Tomoe"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 56.1,
+    "width_m": 43.7,
+    "length_m": 32.4,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 65.3,
+      "samples": 173
+     },
+     "1": {
+      "share_pct": 53.0,
+      "samples": 302
+     },
+     "2": {
+      "share_pct": 51.0,
+      "samples": 125
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 54.5,
+    "width_m": 44.4,
+    "length_m": 32.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 61.3,
+      "samples": 311
+     },
+     "1": {
+      "share_pct": 41.9,
+      "samples": 177
+     },
+     "2": {
+      "share_pct": 55.4,
+      "samples": 112
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hamada",
+     "in": "Tomoe",
+     "out_pos": "AMR",
+     "in_pos": "ST",
+     "pair_dist_m": 8.9,
+     "out_area_pre": {
+      "all": [
+       285.8,
+       600
+      ],
+      "0": [
+       306.1,
+       173
+      ],
+      "1": [
+       277.1,
+       302
+      ],
+      "2": [
+       278.6,
+       125
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       162.3,
+       600
+      ],
+      "0": [
+       166.0,
+       311
+      ],
+      "1": [
+       169.4,
+       177
+      ],
+      "2": [
+       140.8,
+       112
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 97.5,
+     "pre_samples": 600,
+     "post_m2": 110.0,
+     "post_samples": 600
+    },
+    "Ikeda": {
+     "pre_m2": 1247.2,
+     "pre_samples": 600,
+     "post_m2": 1148.6,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 276.2,
+     "pre_samples": 102,
+     "post_m2": 503.0,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 155.3,
+     "pre_samples": 102,
+     "post_m2": 116.6,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 480.3,
+     "pre_samples": 600,
+     "post_m2": 547.7,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 91.1,
+     "pre_samples": 600,
+     "post_m2": 82.0,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 92.9,
+     "pre_samples": 600,
+     "post_m2": 81.8,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 462.8,
+     "pre_samples": 600,
+     "post_m2": 262.9,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 450.3,
+     "pre_samples": 600,
+     "post_m2": 473.8,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 173.1,
+     "pre_samples": 600,
+     "post_m2": 272.7,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-16",
+   "match": "Nojima Stella Sagamihara 0-0 Nippon TV Tokyo Beleza",
+   "sample_index": 4950,
+   "minute": 79.2,
+   "out": [
+    "Otake"
+   ],
+   "in": [
+    "Kiryu"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 51.2,
+    "width_m": 41.0,
+    "length_m": 33.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 58.8,
+      "samples": 230
+     },
+     "1": {
+      "share_pct": 45.3,
+      "samples": 248
+     },
+     "2": {
+      "share_pct": 48.7,
+      "samples": 122
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 53.9,
+    "width_m": 41.0,
+    "length_m": 32.8,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 75.2,
+      "samples": 196
+     },
+     "1": {
+      "share_pct": 40.1,
+      "samples": 318
+     },
+     "2": {
+      "share_pct": 56.4,
+      "samples": 86
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Otake",
+     "in": "Kiryu",
+     "out_pos": "GK",
+     "in_pos": "WBR",
+     "pair_dist_m": 15.4,
+     "out_area_pre": {
+      "all": [
+       96.7,
+       600
+      ],
+      "0": [
+       118.2,
+       230
+      ],
+      "1": [
+       75.9,
+       248
+      ],
+      "2": [
+       98.5,
+       122
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       311.7,
+       600
+      ],
+      "0": [
+       369.3,
+       196
+      ],
+      "1": [
+       289.4,
+       318
+      ],
+      "2": [
+       262.8,
+       86
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 108.8,
+     "pre_samples": 600,
+     "post_m2": 136.4,
+     "post_samples": 600
+    },
+    "Ikeda": {
+     "pre_m2": 1093.4,
+     "pre_samples": 600,
+     "post_m2": 1182.1,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 459.2,
+     "pre_samples": 600,
+     "post_m2": 516.8,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 101.3,
+     "pre_samples": 600,
+     "post_m2": 128.3,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 446.4,
+     "pre_samples": 600,
+     "post_m2": 367.9,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 98.9,
+     "pre_samples": 600,
+     "post_m2": 80.6,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 322.3,
+     "pre_samples": 600,
+     "post_m2": 383.0,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 391.2,
+     "pre_samples": 600,
+     "post_m2": 354.7,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 206.7,
+     "pre_samples": 600,
+     "post_m2": 69.4,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 208.7,
+     "pre_samples": 600,
+     "post_m2": 192.4,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-22",
+   "match": "Nojima Stella Sagamihara 0-0 RB Omiya Ardija",
+   "sample_index": 3801,
+   "minute": 61.7,
+   "out": [
+    "Viklund"
+   ],
+   "in": [
+    "Hamada"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 55.6,
+    "width_m": 41.0,
+    "length_m": 30.8,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 62.2,
+      "samples": 194
+     },
+     "1": {
+      "share_pct": 50.3,
+      "samples": 264
+     },
+     "2": {
+      "share_pct": 56.4,
+      "samples": 142
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 49.0,
+    "width_m": 42.6,
+    "length_m": 32.4,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 63.4,
+      "samples": 290
+     },
+     "1": {
+      "share_pct": 30.4,
+      "samples": 204
+     },
+     "2": {
+      "share_pct": 45.3,
+      "samples": 106
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Viklund",
+     "in": "Hamada",
+     "out_pos": "AML",
+     "in_pos": "AMR",
+     "pair_dist_m": 8.9,
+     "out_area_pre": {
+      "all": [
+       208.6,
+       600
+      ],
+      "0": [
+       264.7,
+       194
+      ],
+      "1": [
+       159.3,
+       264
+      ],
+      "2": [
+       223.7,
+       142
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       141.3,
+       600
+      ],
+      "0": [
+       139.1,
+       290
+      ],
+      "1": [
+       153.4,
+       204
+      ],
+      "2": [
+       123.9,
+       106
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 91.0,
+     "pre_samples": 600,
+     "post_m2": 48.7,
+     "post_samples": 118
+    },
+    "Hazekawa": {
+     "pre_m2": 95.3,
+     "pre_samples": 600,
+     "post_m2": 81.1,
+     "post_samples": 566
+    },
+    "Iwasaki": {
+     "pre_m2": 1279.0,
+     "pre_samples": 600,
+     "post_m2": 1002.2,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 384.3,
+     "pre_samples": 600,
+     "post_m2": 253.3,
+     "post_samples": 566
+    },
+    "Otake": {
+     "pre_m2": 94.7,
+     "pre_samples": 600,
+     "post_m2": 107.2,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 86.3,
+     "pre_samples": 600,
+     "post_m2": 122.9,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 445.9,
+     "pre_samples": 600,
+     "post_m2": 154.1,
+     "post_samples": 118
+    },
+    "Sokołowska": {
+     "pre_m2": 445.9,
+     "pre_samples": 600,
+     "post_m2": 367.1,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 228.1,
+     "pre_samples": 600,
+     "post_m2": 301.5,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 481.1,
+     "pre_samples": 600,
+     "post_m2": 398.4,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-22",
+   "match": "Nojima Stella Sagamihara 0-0 RB Omiya Ardija",
+   "sample_index": 3919,
+   "minute": 63.7,
+   "out": [
+    "Barreiros",
+    "Shimabukuro"
+   ],
+   "in": [
+    "Kiryu",
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 50.5,
+    "width_m": 40.2,
+    "length_m": 31.3,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 62.7,
+      "samples": 207
+     },
+     "1": {
+      "share_pct": 39.7,
+      "samples": 242
+     },
+     "2": {
+      "share_pct": 51.0,
+      "samples": 151
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 55.8,
+    "width_m": 44.9,
+    "length_m": 34.9,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 61.1,
+      "samples": 321
+     },
+     "1": {
+      "share_pct": 46.5,
+      "samples": 184
+     },
+     "2": {
+      "share_pct": 55.8,
+      "samples": 95
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Barreiros",
+     "in": "Nakao",
+     "out_pos": "DM",
+     "in_pos": "MC",
+     "pair_dist_m": 1.2,
+     "out_area_pre": {
+      "all": [
+       85.0,
+       600
+      ],
+      "0": [
+       91.5,
+       207
+      ],
+      "1": [
+       73.0,
+       242
+      ],
+      "2": [
+       95.4,
+       151
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       226.7,
+       600
+      ],
+      "0": [
+       352.8,
+       321
+      ],
+      "1": [
+       70.5,
+       184
+      ],
+      "2": [
+       103.7,
+       95
+      ]
+     }
+    },
+    {
+     "out": "Shimabukuro",
+     "in": "Kiryu",
+     "out_pos": "WBR",
+     "in_pos": "WBR",
+     "pair_dist_m": 3.8,
+     "out_area_pre": {
+      "all": [
+       379.0,
+       600
+      ],
+      "0": [
+       458.2,
+       207
+      ],
+      "1": [
+       336.0,
+       242
+      ],
+      "2": [
+       339.2,
+       151
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       418.2,
+       600
+      ],
+      "0": [
+       439.5,
+       321
+      ],
+      "1": [
+       312.0,
+       184
+      ],
+      "2": [
+       552.2,
+       95
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hamada": {
+     "pre_m2": 206.0,
+     "pre_samples": 118,
+     "post_m2": 151.5,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 90.8,
+     "pre_samples": 600,
+     "post_m2": 80.4,
+     "post_samples": 448
+    },
+    "Iwasaki": {
+     "pre_m2": 1106.7,
+     "pre_samples": 600,
+     "post_m2": 1175.8,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 329.5,
+     "pre_samples": 600,
+     "post_m2": 265.6,
+     "post_samples": 448
+    },
+    "Otake": {
+     "pre_m2": 84.5,
+     "pre_samples": 600,
+     "post_m2": 117.7,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 82.7,
+     "pre_samples": 600,
+     "post_m2": 132.9,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 436.7,
+     "pre_samples": 600,
+     "post_m2": 430.6,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 223.0,
+     "pre_samples": 600,
+     "post_m2": 307.4,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 452.9,
+     "pre_samples": 600,
+     "post_m2": 480.0,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-22",
+   "match": "Nojima Stella Sagamihara 0-0 RB Omiya Ardija",
+   "sample_index": 4367,
+   "minute": 71.1,
+   "out": [
+    "Hazekawa",
+    "Kitahara"
+   ],
+   "in": [
+    "Kamogawa",
+    "Nagao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 49.1,
+    "width_m": 40.8,
+    "length_m": 30.9,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 67.2,
+      "samples": 257
+     },
+     "1": {
+      "share_pct": 31.2,
+      "samples": 238
+     },
+     "2": {
+      "share_pct": 45.4,
+      "samples": 105
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 53.4,
+    "width_m": 41.7,
+    "length_m": 33.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 61.3,
+      "samples": 224
+     },
+     "1": {
+      "share_pct": 43.9,
+      "samples": 276
+     },
+     "2": {
+      "share_pct": 61.6,
+      "samples": 100
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hazekawa",
+     "in": "Kamogawa",
+     "out_pos": "MC",
+     "in_pos": "AMC",
+     "pair_dist_m": 9.3,
+     "out_area_pre": {
+      "all": [
+       82.6,
+       600
+      ],
+      "0": [
+       88.0,
+       257
+      ],
+      "1": [
+       81.9,
+       238
+      ],
+      "2": [
+       71.0,
+       105
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       120.2,
+       600
+      ],
+      "0": [
+       146.7,
+       224
+      ],
+      "1": [
+       96.4,
+       276
+      ],
+      "2": [
+       126.2,
+       100
+      ]
+     }
+    },
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 4.6,
+     "out_area_pre": {
+      "all": [
+       249.2,
+       600
+      ],
+      "0": [
+       235.9,
+       257
+      ],
+      "1": [
+       274.6,
+       238
+      ],
+      "2": [
+       224.0,
+       105
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       401.8,
+       600
+      ],
+      "0": [
+       350.4,
+       224
+      ],
+      "1": [
+       398.6,
+       276
+      ],
+      "2": [
+       525.6,
+       100
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hamada": {
+     "pre_m2": 139.7,
+     "pre_samples": 566,
+     "post_m2": 186.3,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1033.5,
+     "pre_samples": 600,
+     "post_m2": 1140.1,
+     "post_samples": 600
+    },
+    "Kiryu": {
+     "pre_m2": 459.7,
+     "pre_samples": 448,
+     "post_m2": 334.1,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 264.6,
+     "pre_samples": 448,
+     "post_m2": 222.6,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 105.6,
+     "pre_samples": 600,
+     "post_m2": 101.3,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 121.3,
+     "pre_samples": 600,
+     "post_m2": 102.2,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 362.3,
+     "pre_samples": 600,
+     "post_m2": 415.7,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 307.9,
+     "pre_samples": 600,
+     "post_m2": 198.6,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 385.4,
+     "pre_samples": 600,
+     "post_m2": 464.3,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-26",
+   "match": "Cerezo Osaka Yanmar 1-4 Nojima Stella Sagamihara",
+   "sample_index": 2854,
+   "minute": 47.5,
+   "out": [
+    "Barreiros",
+    "Tomoe"
+   ],
+   "in": [
+    "Hamada",
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 52.8,
+    "width_m": 40.0,
+    "length_m": 29.7,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 67.9,
+      "samples": 308
+     },
+     "1": {
+      "share_pct": 30.2,
+      "samples": 191
+     },
+     "2": {
+      "share_pct": 49.8,
+      "samples": 101
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 45.0,
+    "width_m": 39.3,
+    "length_m": 26.4,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 58.8,
+      "samples": 151
+     },
+     "1": {
+      "share_pct": 36.5,
+      "samples": 321
+     },
+     "2": {
+      "share_pct": 50.0,
+      "samples": 128
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Barreiros",
+     "in": "Nakao",
+     "out_pos": "DM",
+     "in_pos": "MC",
+     "pair_dist_m": 6.3,
+     "out_area_pre": {
+      "all": [
+       231.4,
+       600
+      ],
+      "0": [
+       391.7,
+       308
+      ],
+      "1": [
+       50.5,
+       191
+      ],
+      "2": [
+       84.7,
+       101
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       139.8,
+       600
+      ],
+      "0": [
+       104.2,
+       151
+      ],
+      "1": [
+       171.9,
+       321
+      ],
+      "2": [
+       101.4,
+       128
+      ]
+     }
+    },
+    {
+     "out": "Tomoe",
+     "in": "Hamada",
+     "out_pos": "ST",
+     "in_pos": "AMR",
+     "pair_dist_m": 7.5,
+     "out_area_pre": {
+      "all": [
+       254.1,
+       600
+      ],
+      "0": [
+       256.2,
+       308
+      ],
+      "1": [
+       250.6,
+       191
+      ],
+      "2": [
+       254.5,
+       101
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       252.7,
+       600
+      ],
+      "0": [
+       452.8,
+       151
+      ],
+      "1": [
+       156.3,
+       321
+      ],
+      "2": [
+       258.2,
+       128
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hazekawa": {
+     "pre_m2": 131.4,
+     "pre_samples": 600,
+     "post_m2": 83.0,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1139.6,
+     "pre_samples": 600,
+     "post_m2": 900.7,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 327.7,
+     "pre_samples": 600,
+     "post_m2": 338.4,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 86.4,
+     "pre_samples": 600,
+     "post_m2": 77.2,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 82.0,
+     "pre_samples": 600,
+     "post_m2": 69.8,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 345.2,
+     "pre_samples": 600,
+     "post_m2": 465.3,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 424.0,
+     "pre_samples": 600,
+     "post_m2": 303.3,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 408.0,
+     "pre_samples": 600,
+     "post_m2": 287.3,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 220.7,
+     "pre_samples": 600,
+     "post_m2": 191.7,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-26",
+   "match": "Cerezo Osaka Yanmar 1-4 Nojima Stella Sagamihara",
+   "sample_index": 3502,
+   "minute": 55.6,
+   "out": [
+    "Tsutsui"
+   ],
+   "in": [
+    "Ohashi"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 44.0,
+    "width_m": 38.0,
+    "length_m": 26.4,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 58.8,
+      "samples": 153
+     },
+     "1": {
+      "share_pct": 34.9,
+      "samples": 354
+     },
+     "2": {
+      "share_pct": 54.6,
+      "samples": 93
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 52.3,
+    "width_m": 43.0,
+    "length_m": 30.3,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 67.8,
+      "samples": 187
+     },
+     "1": {
+      "share_pct": 41.3,
+      "samples": 271
+     },
+     "2": {
+      "share_pct": 52.9,
+      "samples": 142
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Tsutsui",
+     "in": "Ohashi",
+     "out_pos": "DC",
+     "in_pos": "DC",
+     "pair_dist_m": 8.5,
+     "out_area_pre": {
+      "all": [
+       280.2,
+       600
+      ],
+      "0": [
+       544.8,
+       153
+      ],
+      "1": [
+       127.1,
+       354
+      ],
+      "2": [
+       427.5,
+       93
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       441.6,
+       600
+      ],
+      "0": [
+       638.0,
+       187
+      ],
+      "1": [
+       289.1,
+       271
+      ],
+      "2": [
+       474.3,
+       142
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hamada": {
+     "pre_m2": 290.5,
+     "pre_samples": 600,
+     "post_m2": 211.7,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 81.2,
+     "pre_samples": 600,
+     "post_m2": 104.5,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 868.6,
+     "pre_samples": 600,
+     "post_m2": 1065.5,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 305.7,
+     "pre_samples": 600,
+     "post_m2": 343.5,
+     "post_samples": 530
+    },
+    "Nakao": {
+     "pre_m2": 142.0,
+     "pre_samples": 600,
+     "post_m2": 253.7,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 73.8,
+     "pre_samples": 600,
+     "post_m2": 92.3,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 68.8,
+     "pre_samples": 600,
+     "post_m2": 116.3,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 463.9,
+     "pre_samples": 600,
+     "post_m2": 391.9,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 288.0,
+     "pre_samples": 600,
+     "post_m2": 359.7,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 179.4,
+     "pre_samples": 600,
+     "post_m2": 202.0,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-09-26",
+   "match": "Cerezo Osaka Yanmar 1-4 Nojima Stella Sagamihara",
+   "sample_index": 4032,
+   "minute": 64.4,
+   "out": [
+    "Kitahara"
+   ],
+   "in": [
+    "Nagao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 45.2,
+    "width_m": 40.6,
+    "length_m": 27.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 60.3,
+      "samples": 148
+     },
+     "1": {
+      "share_pct": 35.4,
+      "samples": 304
+     },
+     "2": {
+      "share_pct": 50.1,
+      "samples": 148
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 51.6,
+    "width_m": 39.2,
+    "length_m": 29.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 65.0,
+      "samples": 205
+     },
+     "1": {
+      "share_pct": 42.3,
+      "samples": 295
+     },
+     "2": {
+      "share_pct": 51.7,
+      "samples": 100
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 6.6,
+     "out_area_pre": {
+      "all": [
+       311.1,
+       600
+      ],
+      "0": [
+       344.4,
+       148
+      ],
+      "1": [
+       296.7,
+       304
+      ],
+      "2": [
+       307.4,
+       148
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       479.8,
+       600
+      ],
+      "0": [
+       486.2,
+       205
+      ],
+      "1": [
+       482.7,
+       295
+      ],
+      "2": [
+       458.3,
+       100
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hamada": {
+     "pre_m2": 255.3,
+     "pre_samples": 600,
+     "post_m2": 194.1,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 70.7,
+     "pre_samples": 600,
+     "post_m2": 123.3,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 891.2,
+     "pre_samples": 600,
+     "post_m2": 1056.0,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 87.2,
+     "pre_samples": 600,
+     "post_m2": 254.0,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 426.5,
+     "pre_samples": 530,
+     "post_m2": 358.7,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 71.7,
+     "pre_samples": 600,
+     "post_m2": 83.2,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 110.2,
+     "pre_samples": 600,
+     "post_m2": 98.1,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 403.6,
+     "pre_samples": 600,
+     "post_m2": 334.6,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 348.7,
+     "pre_samples": 600,
+     "post_m2": 375.1,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 182.6,
+     "pre_samples": 600,
+     "post_m2": 208.2,
+     "post_samples": 576
+    }
+   }
+  },
+  {
+   "date": "2029-09-26",
+   "match": "Cerezo Osaka Yanmar 1-4 Nojima Stella Sagamihara",
+   "sample_index": 4608,
+   "minute": 74.0,
+   "out": [
+    "Viklund"
+   ],
+   "in": [
+    "Kiryu"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 51.3,
+    "width_m": 39.3,
+    "length_m": 29.2,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 65.5,
+      "samples": 219
+     },
+     "1": {
+      "share_pct": 40.2,
+      "samples": 272
+     },
+     "2": {
+      "share_pct": 50.9,
+      "samples": 109
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 47.7,
+    "width_m": 35.6,
+    "length_m": 31.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 67.4,
+      "samples": 212
+     },
+     "1": {
+      "share_pct": 33.5,
+      "samples": 304
+     },
+     "2": {
+      "share_pct": 49.7,
+      "samples": 84
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Viklund",
+     "in": "Kiryu",
+     "out_pos": "AML",
+     "in_pos": "WBR",
+     "pair_dist_m": 24.4,
+     "out_area_pre": {
+      "all": [
+       211.5,
+       600
+      ],
+      "0": [
+       282.1,
+       219
+      ],
+      "1": [
+       144.0,
+       272
+      ],
+      "2": [
+       238.1,
+       109
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       245.9,
+       600
+      ],
+      "0": [
+       404.4,
+       212
+      ],
+      "1": [
+       145.7,
+       304
+      ],
+      "2": [
+       208.7,
+       84
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hamada": {
+     "pre_m2": 202.2,
+     "pre_samples": 600,
+     "post_m2": 158.7,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 122.4,
+     "pre_samples": 600,
+     "post_m2": 95.9,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1037.5,
+     "pre_samples": 600,
+     "post_m2": 1004.6,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 481.6,
+     "pre_samples": 576,
+     "post_m2": 296.3,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 252.3,
+     "pre_samples": 600,
+     "post_m2": 156.2,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 365.5,
+     "pre_samples": 600,
+     "post_m2": 441.2,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 84.9,
+     "pre_samples": 600,
+     "post_m2": 97.3,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 97.6,
+     "pre_samples": 600,
+     "post_m2": 92.5,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 348.3,
+     "pre_samples": 600,
+     "post_m2": 320.7,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 349.6,
+     "pre_samples": 600,
+     "post_m2": 387.1,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-07",
+   "match": "Nojima Stella Sagamihara 1-0 Chifure AS Elfen Saitama",
+   "sample_index": 3737,
+   "minute": 60.9,
+   "out": [
+    "Hazekawa"
+   ],
+   "in": [
+    "Kamogawa"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 61.4,
+    "width_m": 40.1,
+    "length_m": 32.3,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 74.5,
+      "samples": 173
+     },
+     "1": {
+      "share_pct": 53.9,
+      "samples": 276
+     },
+     "2": {
+      "share_pct": 60.2,
+      "samples": 151
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 64.4,
+    "width_m": 42.8,
+    "length_m": 37.2,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 72.4,
+      "samples": 332
+     },
+     "1": {
+      "share_pct": 50.8,
+      "samples": 166
+     },
+     "2": {
+      "share_pct": 60.4,
+      "samples": 102
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hazekawa",
+     "in": "Kamogawa",
+     "out_pos": "MC",
+     "in_pos": "AMC",
+     "pair_dist_m": 3.1,
+     "out_area_pre": {
+      "all": [
+       145.1,
+       600
+      ],
+      "0": [
+       299.1,
+       173
+      ],
+      "1": [
+       86.4,
+       276
+      ],
+      "2": [
+       75.9,
+       151
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       149.2,
+       600
+      ],
+      "0": [
+       195.7,
+       332
+      ],
+      "1": [
+       76.6,
+       166
+      ],
+      "2": [
+       115.8,
+       102
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 251.8,
+     "pre_samples": 600,
+     "post_m2": 282.3,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1346.3,
+     "pre_samples": 600,
+     "post_m2": 1315.7,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 406.5,
+     "pre_samples": 600,
+     "post_m2": 462.3,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 455.2,
+     "pre_samples": 600,
+     "post_m2": 731.9,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 76.5,
+     "pre_samples": 600,
+     "post_m2": 91.0,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 81.2,
+     "pre_samples": 600,
+     "post_m2": 93.7,
+     "post_samples": 331
+    },
+    "Shimabukuro": {
+     "pre_m2": 546.1,
+     "pre_samples": 600,
+     "post_m2": 330.2,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 349.5,
+     "pre_samples": 600,
+     "post_m2": 177.5,
+     "post_samples": 331
+    },
+    "Tsutsui": {
+     "pre_m2": 384.0,
+     "pre_samples": 600,
+     "post_m2": 413.7,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 201.3,
+     "pre_samples": 600,
+     "post_m2": 302.0,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-07",
+   "match": "Nojima Stella Sagamihara 1-0 Chifure AS Elfen Saitama",
+   "sample_index": 4068,
+   "minute": 66.5,
+   "out": [
+    "Sasai",
+    "Tomoe"
+   ],
+   "in": [
+    "Hamada",
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 59.0,
+    "width_m": 42.3,
+    "length_m": 33.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 68.1,
+      "samples": 260
+     },
+     "1": {
+      "share_pct": 47.9,
+      "samples": 204
+     },
+     "2": {
+      "share_pct": 58.3,
+      "samples": 136
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 61.1,
+    "width_m": 40.7,
+    "length_m": 33.9,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 74.7,
+      "samples": 320
+     },
+     "1": {
+      "share_pct": 40.3,
+      "samples": 170
+     },
+     "2": {
+      "share_pct": 53.7,
+      "samples": 110
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Sasai",
+     "in": "Nakao",
+     "out_pos": "MC",
+     "in_pos": "MC",
+     "pair_dist_m": 4.2,
+     "out_area_pre": {
+      "all": [
+       81.5,
+       600
+      ],
+      "0": [
+       97.5,
+       260
+      ],
+      "1": [
+       61.3,
+       204
+      ],
+      "2": [
+       81.1,
+       136
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       97.2,
+       600
+      ],
+      "0": [
+       118.5,
+       320
+      ],
+      "1": [
+       76.4,
+       170
+      ],
+      "2": [
+       67.3,
+       110
+      ]
+     }
+    },
+    {
+     "out": "Tomoe",
+     "in": "Hamada",
+     "out_pos": "ST",
+     "in_pos": "AMR",
+     "pair_dist_m": 4.7,
+     "out_area_pre": {
+      "all": [
+       258.8,
+       600
+      ],
+      "0": [
+       222.9,
+       260
+      ],
+      "1": [
+       266.8,
+       204
+      ],
+      "2": [
+       315.7,
+       136
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       300.3,
+       600
+      ],
+      "0": [
+       278.7,
+       320
+      ],
+      "1": [
+       343.1,
+       170
+      ],
+      "2": [
+       297.0,
+       110
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 342.9,
+     "pre_samples": 600,
+     "post_m2": 203.3,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1256.7,
+     "pre_samples": 600,
+     "post_m2": 1270.1,
+     "post_samples": 600
+    },
+    "Kamogawa": {
+     "pre_m2": 136.0,
+     "pre_samples": 331,
+     "post_m2": 116.8,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 401.2,
+     "pre_samples": 600,
+     "post_m2": 397.8,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 455.8,
+     "pre_samples": 600,
+     "post_m2": 713.3,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 91.6,
+     "pre_samples": 600,
+     "post_m2": 70.2,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 333.9,
+     "pre_samples": 600,
+     "post_m2": 399.4,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 383.6,
+     "pre_samples": 600,
+     "post_m2": 424.2,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 304.8,
+     "pre_samples": 600,
+     "post_m2": 230.2,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-07",
+   "match": "Nojima Stella Sagamihara 1-0 Chifure AS Elfen Saitama",
+   "sample_index": 4950,
+   "minute": 81.2,
+   "out": [
+    "Kitahara",
+    "Shimabukuro"
+   ],
+   "in": [
+    "Kiryu",
+    "Nagao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 57.0,
+    "width_m": 41.5,
+    "length_m": 30.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 67.5,
+      "samples": 280
+     },
+     "1": {
+      "share_pct": 42.8,
+      "samples": 172
+     },
+     "2": {
+      "share_pct": 53.6,
+      "samples": 148
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 57.5,
+    "width_m": 43.0,
+    "length_m": 37.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 61.3,
+      "samples": 283
+     },
+     "1": {
+      "share_pct": 53.6,
+      "samples": 191
+     },
+     "2": {
+      "share_pct": 55.1,
+      "samples": 126
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 2.5,
+     "out_area_pre": {
+      "all": [
+       368.4,
+       600
+      ],
+      "0": [
+       388.0,
+       280
+      ],
+      "1": [
+       285.1,
+       172
+      ],
+      "2": [
+       428.2,
+       148
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       403.0,
+       600
+      ],
+      "0": [
+       438.6,
+       283
+      ],
+      "1": [
+       379.7,
+       191
+      ],
+      "2": [
+       358.3,
+       126
+      ]
+     }
+    },
+    {
+     "out": "Shimabukuro",
+     "in": "Kiryu",
+     "out_pos": "WBR",
+     "in_pos": "WBR",
+     "pair_dist_m": 4.2,
+     "out_area_pre": {
+      "all": [
+       489.0,
+       600
+      ],
+      "0": [
+       515.2,
+       280
+      ],
+      "1": [
+       407.0,
+       172
+      ],
+      "2": [
+       534.8,
+       148
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       386.2,
+       600
+      ],
+      "0": [
+       376.7,
+       283
+      ],
+      "1": [
+       352.8,
+       191
+      ],
+      "2": [
+       458.0,
+       126
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 104.6,
+     "pre_samples": 600,
+     "post_m2": 191.6,
+     "post_samples": 600
+    },
+    "Hamada": {
+     "pre_m2": 263.5,
+     "pre_samples": 600,
+     "post_m2": 223.0,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1220.5,
+     "pre_samples": 600,
+     "post_m2": 1230.2,
+     "post_samples": 600
+    },
+    "Kamogawa": {
+     "pre_m2": 75.2,
+     "pre_samples": 600,
+     "post_m2": 149.2,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 80.2,
+     "pre_samples": 600,
+     "post_m2": 240.4,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 487.9,
+     "pre_samples": 600,
+     "post_m2": 429.9,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 78.3,
+     "pre_samples": 600,
+     "post_m2": 77.9,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 470.9,
+     "pre_samples": 600,
+     "post_m2": 300.0,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 300.9,
+     "pre_samples": 600,
+     "post_m2": 343.1,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-13",
+   "match": "Nojima Stella Sagamihara 1-1 JEF United Chiba",
+   "sample_index": 153,
+   "minute": 2.5,
+   "out": [
+    "Viklund"
+   ],
+   "in": [
+    "Hamada"
+   ],
+   "team_pre": {
+    "samples": 153,
+    "share_pct": 58.6,
+    "width_m": 48.4,
+    "length_m": 41.4,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 60.0,
+      "samples": 114
+     },
+     "1": {
+      "share_pct": 51.9,
+      "samples": 10
+     },
+     "2": {
+      "share_pct": 55.5,
+      "samples": 29
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 57.9,
+    "width_m": 45.3,
+    "length_m": 31.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 69.0,
+      "samples": 270
+     },
+     "1": {
+      "share_pct": 47.0,
+      "samples": 206
+     },
+     "2": {
+      "share_pct": 51.7,
+      "samples": 124
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Viklund",
+     "in": "Hamada",
+     "out_pos": "AML",
+     "in_pos": "AMR",
+     "pair_dist_m": 17.5,
+     "out_area_pre": {
+      "all": [
+       224.7,
+       153
+      ],
+      "0": [
+       228.2,
+       114
+      ],
+      "1": [
+       311.2,
+       10
+      ],
+      "2": [
+       181.1,
+       29
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       253.4,
+       600
+      ],
+      "0": [
+       417.7,
+       270
+      ],
+      "1": [
+       104.1,
+       206
+      ],
+      "2": [
+       143.7,
+       124
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 117.8,
+     "pre_samples": 153,
+     "post_m2": 189.7,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 94.9,
+     "pre_samples": 153,
+     "post_m2": 93.7,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1168.7,
+     "pre_samples": 153,
+     "post_m2": 1255.5,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 263.1,
+     "pre_samples": 153,
+     "post_m2": 359.7,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 87.7,
+     "pre_samples": 153,
+     "post_m2": 126.0,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 106.5,
+     "pre_samples": 153,
+     "post_m2": 107.4,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 603.1,
+     "pre_samples": 153,
+     "post_m2": 462.6,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 541.9,
+     "pre_samples": 153,
+     "post_m2": 406.3,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 289.5,
+     "pre_samples": 153,
+     "post_m2": 263.9,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 548.7,
+     "pre_samples": 153,
+     "post_m2": 481.2,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-13",
+   "match": "Nojima Stella Sagamihara 1-1 JEF United Chiba",
+   "sample_index": 4012,
+   "minute": 63.5,
+   "out": [
+    "Hazekawa",
+    "Otake"
+   ],
+   "in": [
+    "Kamogawa",
+    "Kiryu"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 62.2,
+    "width_m": 37.6,
+    "length_m": 31.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 82.6,
+      "samples": 211
+     },
+     "1": {
+      "share_pct": 49.8,
+      "samples": 289
+     },
+     "2": {
+      "share_pct": 55.0,
+      "samples": 100
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 57.7,
+    "width_m": 40.3,
+    "length_m": 33.2,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 70.1,
+      "samples": 266
+     },
+     "1": {
+      "share_pct": 44.9,
+      "samples": 244
+     },
+     "2": {
+      "share_pct": 56.0,
+      "samples": 90
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hazekawa",
+     "in": "Kamogawa",
+     "out_pos": "MC",
+     "in_pos": "AMC",
+     "pair_dist_m": 11.1,
+     "out_area_pre": {
+      "all": [
+       99.5,
+       600
+      ],
+      "0": [
+       136.8,
+       211
+      ],
+      "1": [
+       81.6,
+       289
+      ],
+      "2": [
+       72.2,
+       100
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       152.3,
+       600
+      ],
+      "0": [
+       237.8,
+       266
+      ],
+      "1": [
+       77.9,
+       244
+      ],
+      "2": [
+       101.4,
+       90
+      ]
+     }
+    },
+    {
+     "out": "Otake",
+     "in": "Kiryu",
+     "out_pos": "GK",
+     "in_pos": "WBR",
+     "pair_dist_m": 22.6,
+     "out_area_pre": {
+      "all": [
+       71.7,
+       600
+      ],
+      "0": [
+       19.2,
+       211
+      ],
+      "1": [
+       106.4,
+       289
+      ],
+      "2": [
+       82.4,
+       100
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       221.0,
+       600
+      ],
+      "0": [
+       200.0,
+       266
+      ],
+      "1": [
+       200.5,
+       244
+      ],
+      "2": [
+       338.7,
+       90
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 531.6,
+     "pre_samples": 600,
+     "post_m2": 263.2,
+     "post_samples": 600
+    },
+    "Hamada": {
+     "pre_m2": 131.3,
+     "pre_samples": 600,
+     "post_m2": 296.0,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1444.6,
+     "pre_samples": 600,
+     "post_m2": 1257.8,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 454.1,
+     "pre_samples": 600,
+     "post_m2": 556.7,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 116.6,
+     "pre_samples": 600,
+     "post_m2": 109.8,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 323.2,
+     "pre_samples": 600,
+     "post_m2": 291.1,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 354.5,
+     "pre_samples": 600,
+     "post_m2": 355.7,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 412.8,
+     "pre_samples": 600,
+     "post_m2": 122.8,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 358.8,
+     "pre_samples": 600,
+     "post_m2": 361.9,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-13",
+   "match": "Nojima Stella Sagamihara 1-1 JEF United Chiba",
+   "sample_index": 4935,
+   "minute": 78.9,
+   "out": [
+    "Barreiros",
+    "Kitahara"
+   ],
+   "in": [
+    "Nagao",
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 57.8,
+    "width_m": 41.4,
+    "length_m": 32.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 68.2,
+      "samples": 220
+     },
+     "1": {
+      "share_pct": 51.5,
+      "samples": 238
+     },
+     "2": {
+      "share_pct": 52.2,
+      "samples": 142
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 50.4,
+    "width_m": 43.4,
+    "length_m": 30.1,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 57.2,
+      "samples": 321
+     },
+     "1": {
+      "share_pct": 36.5,
+      "samples": 183
+     },
+     "2": {
+      "share_pct": 53.8,
+      "samples": 96
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Barreiros",
+     "in": "Nakao",
+     "out_pos": "DM",
+     "in_pos": "MC",
+     "pair_dist_m": 9.1,
+     "out_area_pre": {
+      "all": [
+       160.8,
+       600
+      ],
+      "0": [
+       242.1,
+       220
+      ],
+      "1": [
+       88.8,
+       238
+      ],
+      "2": [
+       155.5,
+       142
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       253.3,
+       600
+      ],
+      "0": [
+       364.7,
+       321
+      ],
+      "1": [
+       90.9,
+       183
+      ],
+      "2": [
+       190.0,
+       96
+      ]
+     }
+    },
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 2.0,
+     "out_area_pre": {
+      "all": [
+       653.1,
+       600
+      ],
+      "0": [
+       871.8,
+       220
+      ],
+      "1": [
+       500.8,
+       238
+      ],
+      "2": [
+       569.4,
+       142
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       284.4,
+       600
+      ],
+      "0": [
+       272.8,
+       321
+      ],
+      "1": [
+       276.2,
+       183
+      ],
+      "2": [
+       338.7,
+       96
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hamada": {
+     "pre_m2": 350.3,
+     "pre_samples": 600,
+     "post_m2": 366.1,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1269.5,
+     "pre_samples": 600,
+     "post_m2": 950.4,
+     "post_samples": 600
+    },
+    "Kamogawa": {
+     "pre_m2": 111.0,
+     "pre_samples": 600,
+     "post_m2": 122.5,
+     "post_samples": 600
+    },
+    "Kiryu": {
+     "pre_m2": 222.3,
+     "pre_samples": 600,
+     "post_m2": 196.8,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 83.7,
+     "pre_samples": 600,
+     "post_m2": 92.3,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 319.6,
+     "pre_samples": 600,
+     "post_m2": 235.3,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 330.7,
+     "pre_samples": 600,
+     "post_m2": 396.2,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 115.5,
+     "pre_samples": 600,
+     "post_m2": 143.2,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 373.5,
+     "pre_samples": 600,
+     "post_m2": 439.1,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-20",
+   "match": "日テレ・東京ヴェルディベレーザ 3-1 ノジマステラ神奈川相模原",
+   "sample_index": 3774,
+   "minute": 60.6,
+   "out": [
+    "Shimabukuro",
+    "Viklund"
+   ],
+   "in": [
+    "Hamada",
+    "Kiryu"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 44.1,
+    "width_m": 36.3,
+    "length_m": 26.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 76.7,
+      "samples": 143
+     },
+     "1": {
+      "share_pct": 31.4,
+      "samples": 361
+     },
+     "2": {
+      "share_pct": 43.3,
+      "samples": 96
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 53.9,
+    "width_m": 42.5,
+    "length_m": 32.1,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 59.0,
+      "samples": 232
+     },
+     "1": {
+      "share_pct": 48.1,
+      "samples": 212
+     },
+     "2": {
+      "share_pct": 54.3,
+      "samples": 156
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Shimabukuro",
+     "in": "Kiryu",
+     "out_pos": "WBR",
+     "in_pos": "WBR",
+     "pair_dist_m": 9.8,
+     "out_area_pre": {
+      "all": [
+       259.0,
+       600
+      ],
+      "0": [
+       210.5,
+       143
+      ],
+      "1": [
+       256.1,
+       361
+      ],
+      "2": [
+       341.8,
+       96
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       361.3,
+       600
+      ],
+      "0": [
+       395.0,
+       232
+      ],
+      "1": [
+       306.2,
+       212
+      ],
+      "2": [
+       386.0,
+       156
+      ]
+     }
+    },
+    {
+     "out": "Viklund",
+     "in": "Hamada",
+     "out_pos": "AML",
+     "in_pos": "AMR",
+     "pair_dist_m": 13.4,
+     "out_area_pre": {
+      "all": [
+       150.1,
+       600
+      ],
+      "0": [
+       160.8,
+       143
+      ],
+      "1": [
+       153.0,
+       361
+      ],
+      "2": [
+       123.2,
+       96
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       218.0,
+       600
+      ],
+      "0": [
+       299.4,
+       232
+      ],
+      "1": [
+       158.4,
+       212
+      ],
+      "2": [
+       177.9,
+       156
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 307.0,
+     "pre_samples": 600,
+     "post_m2": 92.9,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 183.6,
+     "pre_samples": 600,
+     "post_m2": 111.5,
+     "post_samples": 461
+    },
+    "Iwasaki": {
+     "pre_m2": 909.9,
+     "pre_samples": 600,
+     "post_m2": 1208.5,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 272.5,
+     "pre_samples": 600,
+     "post_m2": 407.8,
+     "post_samples": 461
+    },
+    "Otake": {
+     "pre_m2": 73.9,
+     "pre_samples": 600,
+     "post_m2": 118.2,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 73.7,
+     "pre_samples": 600,
+     "post_m2": 83.2,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 257.1,
+     "pre_samples": 600,
+     "post_m2": 446.1,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 318.6,
+     "pre_samples": 600,
+     "post_m2": 220.5,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 240.5,
+     "pre_samples": 600,
+     "post_m2": 472.7,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-20",
+   "match": "日テレ・東京ヴェルディベレーザ 3-1 ノジマステラ神奈川相模原",
+   "sample_index": 4235,
+   "minute": 68.2,
+   "out": [
+    "Hazekawa",
+    "Kitahara"
+   ],
+   "in": [
+    "Nagao",
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 45.7,
+    "width_m": 38.8,
+    "length_m": 28.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 57.8,
+      "samples": 165
+     },
+     "1": {
+      "share_pct": 36.2,
+      "samples": 297
+     },
+     "2": {
+      "share_pct": 51.5,
+      "samples": 138
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 53.2,
+    "width_m": 41.2,
+    "length_m": 30.8,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 64.5,
+      "samples": 192
+     },
+     "1": {
+      "share_pct": 44.6,
+      "samples": 258
+     },
+     "2": {
+      "share_pct": 53.3,
+      "samples": 150
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hazekawa",
+     "in": "Nakao",
+     "out_pos": "MC",
+     "in_pos": "MC",
+     "pair_dist_m": 8.8,
+     "out_area_pre": {
+      "all": [
+       106.5,
+       600
+      ],
+      "0": [
+       94.9,
+       165
+      ],
+      "1": [
+       119.6,
+       297
+      ],
+      "2": [
+       92.1,
+       138
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       238.5,
+       600
+      ],
+      "0": [
+       510.6,
+       192
+      ],
+      "1": [
+       109.6,
+       258
+      ],
+      "2": [
+       111.9,
+       150
+      ]
+     }
+    },
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 10.2,
+     "out_area_pre": {
+      "all": [
+       334.9,
+       600
+      ],
+      "0": [
+       357.6,
+       165
+      ],
+      "1": [
+       291.8,
+       297
+      ],
+      "2": [
+       400.5,
+       138
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       294.5,
+       600
+      ],
+      "0": [
+       277.0,
+       192
+      ],
+      "1": [
+       274.6,
+       258
+      ],
+      "2": [
+       351.1,
+       150
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 83.2,
+     "pre_samples": 600,
+     "post_m2": 86.7,
+     "post_samples": 177
+    },
+    "Hamada": {
+     "pre_m2": 196.3,
+     "pre_samples": 461,
+     "post_m2": 214.3,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 961.3,
+     "pre_samples": 600,
+     "post_m2": 1197.3,
+     "post_samples": 600
+    },
+    "Kiryu": {
+     "pre_m2": 401.0,
+     "pre_samples": 461,
+     "post_m2": 314.4,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 97.7,
+     "pre_samples": 600,
+     "post_m2": 94.0,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 80.7,
+     "pre_samples": 600,
+     "post_m2": 104.4,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 348.9,
+     "pre_samples": 600,
+     "post_m2": 400.9,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 233.8,
+     "pre_samples": 600,
+     "post_m2": 274.6,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 371.9,
+     "pre_samples": 600,
+     "post_m2": 443.8,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-20",
+   "match": "日テレ・東京ヴェルディベレーザ 3-1 ノジマステラ神奈川相模原",
+   "sample_index": 4412,
+   "minute": 71.2,
+   "out": [
+    "Barreiros"
+   ],
+   "in": [
+    "Kamogawa"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 54.7,
+    "width_m": 42.6,
+    "length_m": 32.3,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 59.6,
+      "samples": 219
+     },
+     "1": {
+      "share_pct": 48.1,
+      "samples": 212
+     },
+     "2": {
+      "share_pct": 56.5,
+      "samples": 169
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 54.5,
+    "width_m": 38.9,
+    "length_m": 32.8,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 72.7,
+      "samples": 176
+     },
+     "1": {
+      "share_pct": 44.4,
+      "samples": 285
+     },
+     "2": {
+      "share_pct": 52.1,
+      "samples": 139
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Barreiros",
+     "in": "Kamogawa",
+     "out_pos": "DM",
+     "in_pos": "AMC",
+     "pair_dist_m": 2.2,
+     "out_area_pre": {
+      "all": [
+       95.5,
+       600
+      ],
+      "0": [
+       103.5,
+       219
+      ],
+      "1": [
+       92.5,
+       212
+      ],
+      "2": [
+       89.0,
+       169
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       106.6,
+       600
+      ],
+      "0": [
+       173.8,
+       176
+      ],
+      "1": [
+       72.0,
+       285
+      ],
+      "2": [
+       92.6,
+       139
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hamada": {
+     "pre_m2": 231.3,
+     "pre_samples": 600,
+     "post_m2": 174.8,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1229.5,
+     "pre_samples": 600,
+     "post_m2": 1212.3,
+     "post_samples": 600
+    },
+    "Kiryu": {
+     "pre_m2": 356.3,
+     "pre_samples": 600,
+     "post_m2": 350.5,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 338.9,
+     "pre_samples": 177,
+     "post_m2": 276.2,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 146.2,
+     "pre_samples": 177,
+     "post_m2": 347.5,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 116.1,
+     "pre_samples": 600,
+     "post_m2": 89.9,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 83.0,
+     "pre_samples": 600,
+     "post_m2": 116.8,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 452.6,
+     "pre_samples": 600,
+     "post_m2": 368.3,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 216.9,
+     "pre_samples": 600,
+     "post_m2": 322.4,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 489.3,
+     "pre_samples": 600,
+     "post_m2": 397.0,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-24",
+   "match": "ノジマステラ神奈川相模原 1-0 三菱重工浦和レッズレディース",
+   "sample_index": 3688,
+   "minute": 59.1,
+   "out": [
+    "Barreiros"
+   ],
+   "in": [
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 57.5,
+    "width_m": 43.5,
+    "length_m": 33.2,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 74.7,
+      "samples": 196
+     },
+     "1": {
+      "share_pct": 47.3,
+      "samples": 249
+     },
+     "2": {
+      "share_pct": 52.2,
+      "samples": 155
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 60.4,
+    "width_m": 46.0,
+    "length_m": 33.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 66.1,
+      "samples": 306
+     },
+     "1": {
+      "share_pct": 52.3,
+      "samples": 184
+     },
+     "2": {
+      "share_pct": 58.2,
+      "samples": 110
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Barreiros",
+     "in": "Nakao",
+     "out_pos": "DM",
+     "in_pos": "MC",
+     "pair_dist_m": 9.8,
+     "out_area_pre": {
+      "all": [
+       329.3,
+       600
+      ],
+      "0": [
+       733.1,
+       196
+      ],
+      "1": [
+       121.0,
+       249
+      ],
+      "2": [
+       153.2,
+       155
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       107.9,
+       600
+      ],
+      "0": [
+       108.1,
+       306
+      ],
+      "1": [
+       110.3,
+       184
+      ],
+      "2": [
+       103.2,
+       110
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hazekawa": {
+     "pre_m2": 176.1,
+     "pre_samples": 600,
+     "post_m2": 76.3,
+     "post_samples": 221
+    },
+    "Iwasaki": {
+     "pre_m2": 1232.4,
+     "pre_samples": 600,
+     "post_m2": 1304.2,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 272.5,
+     "pre_samples": 600,
+     "post_m2": 311.3,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 98.9,
+     "pre_samples": 600,
+     "post_m2": 79.9,
+     "post_samples": 221
+    },
+    "Sasai": {
+     "pre_m2": 86.7,
+     "pre_samples": 600,
+     "post_m2": 97.9,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 444.8,
+     "pre_samples": 600,
+     "post_m2": 418.5,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 437.7,
+     "pre_samples": 600,
+     "post_m2": 517.8,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 286.2,
+     "pre_samples": 600,
+     "post_m2": 240.2,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 411.5,
+     "pre_samples": 600,
+     "post_m2": 598.8,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 197.9,
+     "pre_samples": 600,
+     "post_m2": 222.4,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-24",
+   "match": "ノジマステラ神奈川相模原 1-0 三菱重工浦和レッズレディース",
+   "sample_index": 3909,
+   "minute": 62.8,
+   "out": [
+    "Hazekawa",
+    "Otake"
+   ],
+   "in": [
+    "Hamada",
+    "Kamogawa"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 58.3,
+    "width_m": 44.7,
+    "length_m": 33.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 67.9,
+      "samples": 298
+     },
+     "1": {
+      "share_pct": 45.7,
+      "samples": 187
+     },
+     "2": {
+      "share_pct": 53.9,
+      "samples": 115
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 64.0,
+    "width_m": 44.2,
+    "length_m": 34.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 80.2,
+      "samples": 258
+     },
+     "1": {
+      "share_pct": 44.9,
+      "samples": 205
+     },
+     "2": {
+      "share_pct": 61.9,
+      "samples": 137
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hazekawa",
+     "in": "Kamogawa",
+     "out_pos": "MC",
+     "in_pos": "AMC",
+     "pair_dist_m": 5.9,
+     "out_area_pre": {
+      "all": [
+       172.4,
+       600
+      ],
+      "0": [
+       247.3,
+       298
+      ],
+      "1": [
+       91.8,
+       187
+      ],
+      "2": [
+       109.2,
+       115
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       158.0,
+       600
+      ],
+      "0": [
+       231.3,
+       258
+      ],
+      "1": [
+       99.2,
+       205
+      ],
+      "2": [
+       107.9,
+       137
+      ]
+     }
+    },
+    {
+     "out": "Otake",
+     "in": "Hamada",
+     "out_pos": "GK",
+     "in_pos": "AMR",
+     "pair_dist_m": 15.2,
+     "out_area_pre": {
+      "all": [
+       96.4,
+       600
+      ],
+      "0": [
+       104.2,
+       298
+      ],
+      "1": [
+       91.8,
+       187
+      ],
+      "2": [
+       83.5,
+       115
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       275.2,
+       600
+      ],
+      "0": [
+       346.0,
+       258
+      ],
+      "1": [
+       205.8,
+       205
+      ],
+      "2": [
+       246.0,
+       137
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Iwasaki": {
+     "pre_m2": 1187.5,
+     "pre_samples": 600,
+     "post_m2": 1456.0,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 260.9,
+     "pre_samples": 600,
+     "post_m2": 297.9,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 93.1,
+     "pre_samples": 221,
+     "post_m2": 362.2,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 77.1,
+     "pre_samples": 600,
+     "post_m2": 97.2,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 396.5,
+     "pre_samples": 600,
+     "post_m2": 424.9,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 449.2,
+     "pre_samples": 600,
+     "post_m2": 446.9,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 315.3,
+     "pre_samples": 600,
+     "post_m2": 279.7,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 479.7,
+     "pre_samples": 600,
+     "post_m2": 496.2,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 283.7,
+     "pre_samples": 600,
+     "post_m2": 124.8,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-24",
+   "match": "ノジマステラ神奈川相模原 1-0 三菱重工浦和レッズレディース",
+   "sample_index": 4846,
+   "minute": 78.4,
+   "out": [
+    "Kitahara",
+    "Tsutsui"
+   ],
+   "in": [
+    "Nagao",
+    "Ohashi"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 59.8,
+    "width_m": 43.0,
+    "length_m": 31.9,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 72.7,
+      "samples": 272
+     },
+     "1": {
+      "share_pct": 39.3,
+      "samples": 165
+     },
+     "2": {
+      "share_pct": 59.1,
+      "samples": 163
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 48.0,
+    "width_m": 41.9,
+    "length_m": 29.4,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 62.0,
+      "samples": 214
+     },
+     "1": {
+      "share_pct": 36.7,
+      "samples": 284
+     },
+     "2": {
+      "share_pct": 50.1,
+      "samples": 102
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 14.1,
+     "out_area_pre": {
+      "all": [
+       234.1,
+       600
+      ],
+      "0": [
+       157.1,
+       272
+      ],
+      "1": [
+       324.3,
+       165
+      ],
+      "2": [
+       271.3,
+       163
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       307.4,
+       600
+      ],
+      "0": [
+       441.3,
+       214
+      ],
+      "1": [
+       219.0,
+       284
+      ],
+      "2": [
+       272.5,
+       102
+      ]
+     }
+    },
+    {
+     "out": "Tsutsui",
+     "in": "Ohashi",
+     "out_pos": "DC",
+     "in_pos": "DC",
+     "pair_dist_m": 11.1,
+     "out_area_pre": {
+      "all": [
+       510.3,
+       600
+      ],
+      "0": [
+       612.9,
+       272
+      ],
+      "1": [
+       294.2,
+       165
+      ],
+      "2": [
+       557.8,
+       163
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       415.9,
+       600
+      ],
+      "0": [
+       610.0,
+       214
+      ],
+      "1": [
+       250.3,
+       284
+      ],
+      "2": [
+       469.5,
+       102
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hamada": {
+     "pre_m2": 280.1,
+     "pre_samples": 600,
+     "post_m2": 180.9,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1260.2,
+     "pre_samples": 600,
+     "post_m2": 985.1,
+     "post_samples": 600
+    },
+    "Kamogawa": {
+     "pre_m2": 117.7,
+     "pre_samples": 600,
+     "post_m2": 87.3,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 362.4,
+     "pre_samples": 600,
+     "post_m2": 91.5,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 85.1,
+     "pre_samples": 600,
+     "post_m2": 85.5,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 398.3,
+     "pre_samples": 600,
+     "post_m2": 392.2,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 445.1,
+     "pre_samples": 600,
+     "post_m2": 434.2,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 314.5,
+     "pre_samples": 600,
+     "post_m2": 226.9,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 122.4,
+     "pre_samples": 600,
+     "post_m2": 108.4,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-27",
+   "match": "マイナビ仙台レディース 1-2 ノジマステラ神奈川相模原",
+   "sample_index": 2131,
+   "minute": 35.5,
+   "out": [
+    "Kitahara"
+   ],
+   "in": [
+    "Nagao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 48.6,
+    "width_m": 39.7,
+    "length_m": 27.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 50.7,
+      "samples": 165
+     },
+     "1": {
+      "share_pct": 45.3,
+      "samples": 306
+     },
+     "2": {
+      "share_pct": 53.5,
+      "samples": 129
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 44.3,
+    "width_m": 52.1,
+    "length_m": 37.5,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 46.4,
+      "samples": 352
+     },
+     "1": {
+      "share_pct": 33.1,
+      "samples": 129
+     },
+     "2": {
+      "share_pct": 49.9,
+      "samples": 119
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 28.9,
+     "out_area_pre": {
+      "all": [
+       302.1,
+       600
+      ],
+      "0": [
+       263.3,
+       165
+      ],
+      "1": [
+       316.2,
+       306
+      ],
+      "2": [
+       318.4,
+       129
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       489.0,
+       600
+      ],
+      "0": [
+       620.8,
+       352
+      ],
+      "1": [
+       301.1,
+       129
+      ],
+      "2": [
+       302.5,
+       119
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 94.0,
+     "pre_samples": 600,
+     "post_m2": 67.8,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 83.5,
+     "pre_samples": 600,
+     "post_m2": 65.6,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 984.8,
+     "pre_samples": 600,
+     "post_m2": 746.3,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 88.6,
+     "pre_samples": 600,
+     "post_m2": 92.5,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 91.0,
+     "pre_samples": 600,
+     "post_m2": 125.1,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 486.6,
+     "pre_samples": 600,
+     "post_m2": 588.6,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 359.7,
+     "pre_samples": 600,
+     "post_m2": 284.3,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 315.9,
+     "pre_samples": 600,
+     "post_m2": 156.1,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 380.4,
+     "pre_samples": 600,
+     "post_m2": 279.9,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 167.3,
+     "pre_samples": 600,
+     "post_m2": 161.3,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-27",
+   "match": "マイナビ仙台レディース 1-2 ノジマステラ神奈川相模原",
+   "sample_index": 2946,
+   "minute": 49.0,
+   "out": [
+    "Sasai",
+    "Sokołowska"
+   ],
+   "in": [
+    "Kamogawa",
+    "Ohashi"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 45.7,
+    "width_m": 40.7,
+    "length_m": 28.9,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 56.1,
+      "samples": 215
+     },
+     "1": {
+      "share_pct": 31.9,
+      "samples": 197
+     },
+     "2": {
+      "share_pct": 48.5,
+      "samples": 188
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 36.6,
+    "width_m": 33.2,
+    "length_m": 23.7,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 56.5,
+      "samples": 131
+     },
+     "1": {
+      "share_pct": 26.4,
+      "samples": 335
+     },
+     "2": {
+      "share_pct": 42.7,
+      "samples": 134
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Sasai",
+     "in": "Kamogawa",
+     "out_pos": "MC",
+     "in_pos": "AMC",
+     "pair_dist_m": 16.1,
+     "out_area_pre": {
+      "all": [
+       73.3,
+       600
+      ],
+      "0": [
+       80.3,
+       215
+      ],
+      "1": [
+       66.5,
+       197
+      ],
+      "2": [
+       72.6,
+       188
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       126.0,
+       600
+      ],
+      "0": [
+       158.0,
+       131
+      ],
+      "1": [
+       128.9,
+       335
+      ],
+      "2": [
+       87.7,
+       134
+      ]
+     }
+    },
+    {
+     "out": "Sokołowska",
+     "in": "Ohashi",
+     "out_pos": "DC",
+     "in_pos": "DC",
+     "pair_dist_m": 5.6,
+     "out_area_pre": {
+      "all": [
+       375.5,
+       600
+      ],
+      "0": [
+       531.4,
+       215
+      ],
+      "1": [
+       175.0,
+       197
+      ],
+      "2": [
+       407.3,
+       188
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       144.8,
+       600
+      ],
+      "0": [
+       170.3,
+       131
+      ],
+      "1": [
+       126.6,
+       335
+      ],
+      "2": [
+       165.4,
+       134
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 111.3,
+     "pre_samples": 600,
+     "post_m2": 156.9,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 110.5,
+     "pre_samples": 600,
+     "post_m2": 74.5,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 840.2,
+     "pre_samples": 600,
+     "post_m2": 637.0,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 357.7,
+     "pre_samples": 600,
+     "post_m2": 316.6,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 79.1,
+     "pre_samples": 600,
+     "post_m2": 127.5,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 361.7,
+     "pre_samples": 600,
+     "post_m2": 355.2,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 197.0,
+     "pre_samples": 600,
+     "post_m2": 254.1,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 434.0,
+     "pre_samples": 600,
+     "post_m2": 175.3,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 218.3,
+     "pre_samples": 600,
+     "post_m2": 163.4,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-27",
+   "match": "マイナビ仙台レディース 1-2 ノジマステラ神奈川相模原",
+   "sample_index": 3842,
+   "minute": 59.7,
+   "out": [
+    "Barreiros"
+   ],
+   "in": [
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 46.3,
+    "width_m": 36.1,
+    "length_m": 29.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 66.7,
+      "samples": 260
+     },
+     "1": {
+      "share_pct": 26.6,
+      "samples": 254
+     },
+     "2": {
+      "share_pct": 42.6,
+      "samples": 86
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 66.4,
+    "width_m": 36.8,
+    "length_m": 30.7,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 68.9,
+      "samples": 323
+     },
+     "1": {
+      "share_pct": 64.2,
+      "samples": 170
+     },
+     "2": {
+      "share_pct": 62.4,
+      "samples": 107
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Barreiros",
+     "in": "Nakao",
+     "out_pos": "DM",
+     "in_pos": "MC",
+     "pair_dist_m": 22.1,
+     "out_area_pre": {
+      "all": [
+       204.4,
+       600
+      ],
+      "0": [
+       359.3,
+       260
+      ],
+      "1": [
+       65.2,
+       254
+      ],
+      "2": [
+       147.2,
+       86
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       173.8,
+       600
+      ],
+      "0": [
+       251.6,
+       323
+      ],
+      "1": [
+       82.1,
+       170
+      ],
+      "2": [
+       84.8,
+       107
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hazekawa": {
+     "pre_m2": 119.1,
+     "pre_samples": 600,
+     "post_m2": 125.2,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 879.8,
+     "pre_samples": 600,
+     "post_m2": 1604.8,
+     "post_samples": 600
+    },
+    "Kamogawa": {
+     "pre_m2": 130.0,
+     "pre_samples": 600,
+     "post_m2": 139.0,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 320.9,
+     "pre_samples": 600,
+     "post_m2": 474.2,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 173.3,
+     "pre_samples": 600,
+     "post_m2": 464.4,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 89.3,
+     "pre_samples": 600,
+     "post_m2": 168.1,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 572.1,
+     "pre_samples": 600,
+     "post_m2": 458.2,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 242.9,
+     "pre_samples": 600,
+     "post_m2": 279.0,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 210.1,
+     "pre_samples": 600,
+     "post_m2": 360.9,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 253.5,
+     "pre_samples": 600,
+     "post_m2": 340.8,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "date": "2029-10-27",
+   "match": "マイナビ仙台レディース 1-2 ノジマステラ神奈川相模原",
+   "sample_index": 4520,
+   "minute": 71.0,
+   "out": [
+    "Tomoe"
+   ],
+   "in": [
+    "Hamada"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 63.6,
+    "width_m": 36.0,
+    "length_m": 30.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 67.9,
+      "samples": 310
+     },
+     "1": {
+      "share_pct": 57.2,
+      "samples": 184
+     },
+     "2": {
+      "share_pct": 61.9,
+      "samples": 106
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 57.1,
+    "width_m": 40.7,
+    "length_m": 32.1,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 57.9,
+      "samples": 194
+     },
+     "1": {
+      "share_pct": 57.5,
+      "samples": 265
+     },
+     "2": {
+      "share_pct": 55.4,
+      "samples": 141
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Tomoe",
+     "in": "Hamada",
+     "out_pos": "ST",
+     "in_pos": "AMR",
+     "pair_dist_m": 7.6,
+     "out_area_pre": {
+      "all": [
+       243.9,
+       600
+      ],
+      "0": [
+       171.4,
+       310
+      ],
+      "1": [
+       361.8,
+       184
+      ],
+      "2": [
+       251.1,
+       106
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       296.4,
+       600
+      ],
+      "0": [
+       321.6,
+       194
+      ],
+      "1": [
+       255.7,
+       265
+      ],
+      "2": [
+       338.3,
+       141
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Hazekawa": {
+     "pre_m2": 126.2,
+     "pre_samples": 600,
+     "post_m2": 79.5,
+     "post_samples": 600
+    },
+    "Iwasaki": {
+     "pre_m2": 1558.3,
+     "pre_samples": 600,
+     "post_m2": 1280.3,
+     "post_samples": 600
+    },
+    "Kamogawa": {
+     "pre_m2": 116.9,
+     "pre_samples": 600,
+     "post_m2": 103.6,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 490.8,
+     "pre_samples": 600,
+     "post_m2": 313.0,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 162.0,
+     "pre_samples": 600,
+     "post_m2": 114.7,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 440.4,
+     "pre_samples": 600,
+     "post_m2": 480.4,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 162.0,
+     "pre_samples": 600,
+     "post_m2": 87.0,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 417.9,
+     "pre_samples": 600,
+     "post_m2": 558.7,
+     "post_samples": 600
+    },
+    "Tsutsui": {
+     "pre_m2": 354.6,
+     "pre_samples": 600,
+     "post_m2": 391.5,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 318.1,
+     "pre_samples": 600,
+     "post_m2": 240.9,
+     "post_samples": 600
+    }
+   }
+  }
+ ]
+}

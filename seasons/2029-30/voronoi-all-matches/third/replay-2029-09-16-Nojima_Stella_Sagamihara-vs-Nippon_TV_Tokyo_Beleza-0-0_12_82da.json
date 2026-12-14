@@ -1,0 +1,1180 @@
+{
+ "file": "2029-09-16-Nojima_Stella_Sagamihara-vs-Nippon_TV_Tokyo_Beleza-0-0_12_82da.fmlens",
+ "date": "2029-09-16",
+ "match": "Nojima Stella Sagamihara 0-0 Nippon TV Tokyo Beleza",
+ "samples_total": 5844,
+ "window_samples": 600,
+ "time_bands": {
+  "0-15": {
+   "samples": 900,
+   "share_pct": 53.5,
+   "width_m": 43.3,
+   "length_m": 33.6,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 52.2,
+     "samples": 315
+    },
+    "1": {
+     "share_pct": 53.5,
+     "samples": 374
+    },
+    "2": {
+     "share_pct": 55.3,
+     "samples": 211
+    }
+   }
+  },
+  "15-30": {
+   "samples": 900,
+   "share_pct": 47.0,
+   "width_m": 39.4,
+   "length_m": 29.9,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 61.6,
+     "samples": 377
+    },
+    "1": {
+     "share_pct": 33.6,
+     "samples": 341
+    },
+    "2": {
+     "share_pct": 42.1,
+     "samples": 182
+    }
+   }
+  },
+  "30-45": {
+   "samples": 900,
+   "share_pct": 48.7,
+   "width_m": 38.6,
+   "length_m": 28.4,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 62.1,
+     "samples": 400
+    },
+    "1": {
+     "share_pct": 30.0,
+     "samples": 286
+    },
+    "2": {
+     "share_pct": 48.6,
+     "samples": 214
+    }
+   }
+  },
+  "45-60": {
+   "samples": 1101,
+   "share_pct": 49.1,
+   "width_m": 42.5,
+   "length_m": 30.5,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 63.6,
+     "samples": 263
+    },
+    "1": {
+     "share_pct": 43.0,
+     "samples": 490
+    },
+    "2": {
+     "share_pct": 46.6,
+     "samples": 348
+    }
+   }
+  },
+  "60-75": {
+   "samples": 900,
+   "share_pct": 54.8,
+   "width_m": 43.1,
+   "length_m": 32.5,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 62.9,
+     "samples": 442
+    },
+    "1": {
+     "share_pct": 43.9,
+     "samples": 288
+    },
+    "2": {
+     "share_pct": 52.0,
+     "samples": 170
+    }
+   }
+  },
+  "75-90": {
+   "samples": 900,
+   "share_pct": 51.9,
+   "width_m": 40.3,
+   "length_m": 32.0,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 69.8,
+     "samples": 238
+    },
+    "1": {
+     "share_pct": 43.2,
+     "samples": 515
+    },
+    "2": {
+     "share_pct": 53.2,
+     "samples": 147
+    }
+   }
+  },
+  "90+": {
+   "samples": 243,
+   "share_pct": 50.2,
+   "width_m": 37.0,
+   "length_m": 30.4,
+   "share_by_phase": {
+    "0": {
+     "share_pct": 83.3,
+     "samples": 71
+    },
+    "1": {
+     "share_pct": 25.9,
+     "samples": 130
+    },
+    "2": {
+     "share_pct": 69.4,
+     "samples": 42
+    }
+   }
+  }
+ },
+ "player_bands": {
+  "Barreiros": {
+   "0-15": {
+    "mean_area_m2": 112.9,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 168.5,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 245.8,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 100.6,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 107.4,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 124.6,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 141.0,
+    "samples": 243
+   }
+  },
+  "Hamada": {
+   "0-15": {
+    "mean_area_m2": 245.5,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 223.6,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 243.8,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 239.9,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 260.5,
+    "samples": 67
+   }
+  },
+  "Hazekawa": {
+   "0-15": {
+    "mean_area_m2": 115.6,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 129.6,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 124.8,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 111.2,
+    "samples": 1066
+   }
+  },
+  "Ikeda": {
+   "0-15": {
+    "mean_area_m2": 1178.2,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 929.3,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 1010.5,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 1021.8,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 1179.0,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 1154.2,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 1123.4,
+    "samples": 243
+   }
+  },
+  "Kiryu": {
+   "75-90": {
+    "mean_area_m2": 303.0,
+    "samples": 651
+   },
+   "90+": {
+    "mean_area_m2": 408.2,
+    "samples": 243
+   }
+  },
+  "Kitahara": {
+   "0-15": {
+    "mean_area_m2": 458.2,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 417.1,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 298.0,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 364.7,
+    "samples": 1066
+   }
+  },
+  "Nagao": {
+   "45-60": {
+    "mean_area_m2": 25.3,
+    "samples": 35
+   },
+   "60-75": {
+    "mean_area_m2": 509.3,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 463.1,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 143.8,
+    "samples": 243
+   }
+  },
+  "Nakao": {
+   "45-60": {
+    "mean_area_m2": 252.6,
+    "samples": 35
+   },
+   "60-75": {
+    "mean_area_m2": 109.8,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 116.3,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 420.1,
+    "samples": 243
+   }
+  },
+  "Ohashi": {
+   "45-60": {
+    "mean_area_m2": 407.6,
+    "samples": 915
+   },
+   "60-75": {
+    "mean_area_m2": 530.4,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 349.4,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 250.1,
+    "samples": 243
+   }
+  },
+  "Otake": {
+   "0-15": {
+    "mean_area_m2": 98.4,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 77.1,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 90.8,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 86.4,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 90.6,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 81.0,
+    "samples": 249
+   }
+  },
+  "Sasai": {
+   "0-15": {
+    "mean_area_m2": 92.3,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 90.6,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 132.4,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 89.3,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 88.8,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 85.1,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 129.6,
+    "samples": 243
+   }
+  },
+  "Shimabukuro": {
+   "0-15": {
+    "mean_area_m2": 328.8,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 383.8,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 316.6,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 414.8,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 274.8,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 405.0,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 396.4,
+    "samples": 243
+   }
+  },
+  "Sokołowska": {
+   "0-15": {
+    "mean_area_m2": 381.0,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 338.3,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 354.7,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 385.2,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 459.5,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 340.0,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 281.2,
+    "samples": 243
+   }
+  },
+  "Tomoe": {
+   "60-75": {
+    "mean_area_m2": 180.1,
+    "samples": 833
+   },
+   "75-90": {
+    "mean_area_m2": 111.2,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 59.1,
+    "samples": 243
+   }
+  },
+  "Tsutsui": {
+   "0-15": {
+    "mean_area_m2": 452.8,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 329.4,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 389.3,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 441.7,
+    "samples": 186
+   }
+  },
+  "Viklund": {
+   "0-15": {
+    "mean_area_m2": 230.4,
+    "samples": 900
+   },
+   "15-30": {
+    "mean_area_m2": 161.0,
+    "samples": 900
+   },
+   "30-45": {
+    "mean_area_m2": 158.3,
+    "samples": 900
+   },
+   "45-60": {
+    "mean_area_m2": 167.7,
+    "samples": 1101
+   },
+   "60-75": {
+    "mean_area_m2": 249.3,
+    "samples": 900
+   },
+   "75-90": {
+    "mean_area_m2": 193.8,
+    "samples": 900
+   },
+   "90+": {
+    "mean_area_m2": 116.2,
+    "samples": 243
+   }
+  }
+ },
+ "sub_events": [
+  {
+   "sample_index": 2886,
+   "minute": 48.0,
+   "out": [
+    "Tsutsui"
+   ],
+   "in": [
+    "Ohashi"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 46.5,
+    "width_m": 39.7,
+    "length_m": 30.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 58.5,
+      "samples": 237
+     },
+     "1": {
+      "share_pct": 30.8,
+      "samples": 209
+     },
+     "2": {
+      "share_pct": 49.3,
+      "samples": 154
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 48.5,
+    "width_m": 41.2,
+    "length_m": 28.9,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 72.2,
+      "samples": 120
+     },
+     "1": {
+      "share_pct": 39.4,
+      "samples": 257
+     },
+     "2": {
+      "share_pct": 46.2,
+      "samples": 223
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Tsutsui",
+     "in": "Ohashi",
+     "out_pos": "DC",
+     "in_pos": "DC",
+     "pair_dist_m": 1.8,
+     "out_area_pre": {
+      "all": [
+       443.3,
+       600
+      ],
+      "0": [
+       649.9,
+       237
+      ],
+      "1": [
+       191.9,
+       209
+      ],
+      "2": [
+       466.6,
+       154
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       395.1,
+       600
+      ],
+      "0": [
+       847.3,
+       120
+      ],
+      "1": [
+       209.4,
+       257
+      ],
+      "2": [
+       365.9,
+       223
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 137.2,
+     "pre_samples": 600,
+     "post_m2": 100.4,
+     "post_samples": 600
+    },
+    "Hamada": {
+     "pre_m2": 219.3,
+     "pre_samples": 600,
+     "post_m2": 210.3,
+     "post_samples": 600
+    },
+    "Hazekawa": {
+     "pre_m2": 117.9,
+     "pre_samples": 600,
+     "post_m2": 108.6,
+     "post_samples": 600
+    },
+    "Ikeda": {
+     "pre_m2": 941.2,
+     "pre_samples": 600,
+     "post_m2": 1020.7,
+     "post_samples": 600
+    },
+    "Kitahara": {
+     "pre_m2": 294.8,
+     "pre_samples": 600,
+     "post_m2": 385.7,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 77.4,
+     "pre_samples": 600,
+     "post_m2": 77.1,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 76.2,
+     "pre_samples": 600,
+     "post_m2": 87.5,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 332.8,
+     "pre_samples": 600,
+     "post_m2": 442.9,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 397.9,
+     "pre_samples": 600,
+     "post_m2": 360.3,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 173.6,
+     "pre_samples": 600,
+     "post_m2": 162.2,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "sample_index": 3766,
+   "minute": 59.4,
+   "out": [
+    "Hazekawa",
+    "Kitahara"
+   ],
+   "in": [
+    "Nagao",
+    "Nakao"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 51.0,
+    "width_m": 40.4,
+    "length_m": 30.7,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 65.3,
+      "samples": 173
+     },
+     "1": {
+      "share_pct": 43.3,
+      "samples": 301
+     },
+     "2": {
+      "share_pct": 49.7,
+      "samples": 126
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 55.1,
+    "width_m": 44.6,
+    "length_m": 31.7,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 63.7,
+      "samples": 254
+     },
+     "1": {
+      "share_pct": 46.2,
+      "samples": 239
+     },
+     "2": {
+      "share_pct": 54.5,
+      "samples": 107
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hazekawa",
+     "in": "Nakao",
+     "out_pos": "MC",
+     "in_pos": "MC",
+     "pair_dist_m": 19.6,
+     "out_area_pre": {
+      "all": [
+       109.1,
+       600
+      ],
+      "0": [
+       122.8,
+       173
+      ],
+      "1": [
+       107.4,
+       301
+      ],
+      "2": [
+       94.5,
+       126
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       121.6,
+       600
+      ],
+      "0": [
+       121.8,
+       254
+      ],
+      "1": [
+       132.0,
+       239
+      ],
+      "2": [
+       97.6,
+       107
+      ]
+     }
+    },
+    {
+     "out": "Kitahara",
+     "in": "Nagao",
+     "out_pos": "WBL",
+     "in_pos": "DL",
+     "pair_dist_m": 9.2,
+     "out_area_pre": {
+      "all": [
+       359.9,
+       600
+      ],
+      "0": [
+       352.3,
+       173
+      ],
+      "1": [
+       359.5,
+       301
+      ],
+      "2": [
+       371.2,
+       126
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       464.9,
+       600
+      ],
+      "0": [
+       538.5,
+       254
+      ],
+      "1": [
+       364.9,
+       239
+      ],
+      "2": [
+       513.4,
+       107
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 97.2,
+     "pre_samples": 600,
+     "post_m2": 100.5,
+     "post_samples": 600
+    },
+    "Hamada": {
+     "pre_m2": 236.8,
+     "pre_samples": 600,
+     "post_m2": 444.8,
+     "post_samples": 102
+    },
+    "Ikeda": {
+     "pre_m2": 1099.4,
+     "pre_samples": 600,
+     "post_m2": 1200.0,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 439.6,
+     "pre_samples": 600,
+     "post_m2": 518.4,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 84.9,
+     "pre_samples": 600,
+     "post_m2": 80.2,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 82.7,
+     "pre_samples": 600,
+     "post_m2": 86.4,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 429.1,
+     "pre_samples": 600,
+     "post_m2": 315.0,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 417.6,
+     "pre_samples": 600,
+     "post_m2": 456.3,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 166.9,
+     "pre_samples": 600,
+     "post_m2": 251.7,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "sample_index": 3868,
+   "minute": 61.1,
+   "out": [
+    "Hamada"
+   ],
+   "in": [
+    "Tomoe"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 56.1,
+    "width_m": 43.7,
+    "length_m": 32.4,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 65.3,
+      "samples": 173
+     },
+     "1": {
+      "share_pct": 53.0,
+      "samples": 302
+     },
+     "2": {
+      "share_pct": 51.0,
+      "samples": 125
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 54.5,
+    "width_m": 44.4,
+    "length_m": 32.6,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 61.3,
+      "samples": 311
+     },
+     "1": {
+      "share_pct": 41.9,
+      "samples": 177
+     },
+     "2": {
+      "share_pct": 55.4,
+      "samples": 112
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Hamada",
+     "in": "Tomoe",
+     "out_pos": "AMR",
+     "in_pos": "ST",
+     "pair_dist_m": 8.9,
+     "out_area_pre": {
+      "all": [
+       285.8,
+       600
+      ],
+      "0": [
+       306.1,
+       173
+      ],
+      "1": [
+       277.1,
+       302
+      ],
+      "2": [
+       278.6,
+       125
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       162.3,
+       600
+      ],
+      "0": [
+       166.0,
+       311
+      ],
+      "1": [
+       169.4,
+       177
+      ],
+      "2": [
+       140.8,
+       112
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 97.5,
+     "pre_samples": 600,
+     "post_m2": 110.0,
+     "post_samples": 600
+    },
+    "Ikeda": {
+     "pre_m2": 1247.2,
+     "pre_samples": 600,
+     "post_m2": 1148.6,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 276.2,
+     "pre_samples": 102,
+     "post_m2": 503.0,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 155.3,
+     "pre_samples": 102,
+     "post_m2": 116.6,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 480.3,
+     "pre_samples": 600,
+     "post_m2": 547.7,
+     "post_samples": 600
+    },
+    "Otake": {
+     "pre_m2": 91.1,
+     "pre_samples": 600,
+     "post_m2": 82.0,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 92.9,
+     "pre_samples": 600,
+     "post_m2": 81.8,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 462.8,
+     "pre_samples": 600,
+     "post_m2": 262.9,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 450.3,
+     "pre_samples": 600,
+     "post_m2": 473.8,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 173.1,
+     "pre_samples": 600,
+     "post_m2": 272.7,
+     "post_samples": 600
+    }
+   }
+  },
+  {
+   "sample_index": 4950,
+   "minute": 79.2,
+   "out": [
+    "Otake"
+   ],
+   "in": [
+    "Kiryu"
+   ],
+   "team_pre": {
+    "samples": 600,
+    "share_pct": 51.2,
+    "width_m": 41.0,
+    "length_m": 33.0,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 58.8,
+      "samples": 230
+     },
+     "1": {
+      "share_pct": 45.3,
+      "samples": 248
+     },
+     "2": {
+      "share_pct": 48.7,
+      "samples": 122
+     }
+    }
+   },
+   "team_post": {
+    "samples": 600,
+    "share_pct": 53.9,
+    "width_m": 41.0,
+    "length_m": 32.8,
+    "share_by_phase": {
+     "0": {
+      "share_pct": 75.2,
+      "samples": 196
+     },
+     "1": {
+      "share_pct": 40.1,
+      "samples": 318
+     },
+     "2": {
+      "share_pct": 56.4,
+      "samples": 86
+     }
+    }
+   },
+   "pairs": [
+    {
+     "out": "Otake",
+     "in": "Kiryu",
+     "out_pos": "GK",
+     "in_pos": "WBR",
+     "pair_dist_m": 15.4,
+     "out_area_pre": {
+      "all": [
+       96.7,
+       600
+      ],
+      "0": [
+       118.2,
+       230
+      ],
+      "1": [
+       75.9,
+       248
+      ],
+      "2": [
+       98.5,
+       122
+      ]
+     },
+     "in_area_post": {
+      "all": [
+       311.7,
+       600
+      ],
+      "0": [
+       369.3,
+       196
+      ],
+      "1": [
+       289.4,
+       318
+      ],
+      "2": [
+       262.8,
+       86
+      ]
+     }
+    }
+   ],
+   "continuing": {
+    "Barreiros": {
+     "pre_m2": 108.8,
+     "pre_samples": 600,
+     "post_m2": 136.4,
+     "post_samples": 600
+    },
+    "Ikeda": {
+     "pre_m2": 1093.4,
+     "pre_samples": 600,
+     "post_m2": 1182.1,
+     "post_samples": 600
+    },
+    "Nagao": {
+     "pre_m2": 459.2,
+     "pre_samples": 600,
+     "post_m2": 516.8,
+     "post_samples": 600
+    },
+    "Nakao": {
+     "pre_m2": 101.3,
+     "pre_samples": 600,
+     "post_m2": 128.3,
+     "post_samples": 600
+    },
+    "Ohashi": {
+     "pre_m2": 446.4,
+     "pre_samples": 600,
+     "post_m2": 367.9,
+     "post_samples": 600
+    },
+    "Sasai": {
+     "pre_m2": 98.9,
+     "pre_samples": 600,
+     "post_m2": 80.6,
+     "post_samples": 600
+    },
+    "Shimabukuro": {
+     "pre_m2": 322.3,
+     "pre_samples": 600,
+     "post_m2": 383.0,
+     "post_samples": 600
+    },
+    "Sokołowska": {
+     "pre_m2": 391.2,
+     "pre_samples": 600,
+     "post_m2": 354.7,
+     "post_samples": 600
+    },
+    "Tomoe": {
+     "pre_m2": 206.7,
+     "pre_samples": 600,
+     "post_m2": 69.4,
+     "post_samples": 600
+    },
+    "Viklund": {
+     "pre_m2": 208.7,
+     "pre_samples": 600,
+     "post_m2": 192.4,
+     "post_samples": 600
+    }
+   }
+  }
+ ]
+}
