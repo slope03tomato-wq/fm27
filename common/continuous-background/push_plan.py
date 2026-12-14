@@ -36,7 +36,7 @@
    football-analysis-perspectives.md、small-tasks-procedures.md、
    token-usage-management.md、work-time-estimates.md、trend-training-*.md
    （既存ミラー common/ 直下9件と一致）
-7. 直下のその他のテキスト → seasons/2029-30/
+7. 直下のその他のテキスト → seasons/2029-30/（2026-12-15の規則14で3層へ再編。以後は規則14が正）
    （既存ミラーで直下246件対 common 9件。分析・報告・台帳はシーズン側、が前例。
      承認束23の旧い未収載4件＝beleza-u06-comparison-2026-12-10.md／
      beleza-u06-comparison.py／beleza-u06-comparison.json／
@@ -64,6 +64,20 @@
 13. q147-logs/ は seasons/2029-30/q147-logs/ へ置く（2026-12-15ユーザー指示で
     配置を確定。Q-147再実行ログ12件は検算証跡として成果物と同じシーズン側に
     収載する。移動案M-1の候補B（保管側への移動）は採らない）。
+14. 2026-12-15リポジトリ整理（ユーザー指示書）: seasons/2029-30/ 直下の平置きを
+    3層へ再編した。files/ 直下のファイル（規則3・7の対象）は次の分類で置く:
+    - KEEP_ROOT（未解決シート等の玄関の正本と共有部品）→ seasons/2029-30/ 直下
+    - 実施記録（接頭辞 night-/daytime-/nightly-/approval-bundle- と RECORD_FILES）
+      → seasons/2029-30/records/
+    - それ以外（項目・テーマ別の測定一式）→ seasons/2029-30/analysis/
+    既存ディレクトリのうち *-visuals/ と angle-recheck-2026-12-10/ は
+    seasons/2029-30/analysis/ 配下へ移した（ANALYSIS_DIRS）。
+    個別規則: work-queue.md は common/work-queue.md のみ（seasons側の完全一致
+    重複は2026-12-15に削除）、own-team-sheet.md は統合済み旧版として
+    archive/own-team-sheet.md、INDEX.md／index.json はリポジトリ直下（AI向け
+    マスター索引。files/ 直下に同名の正本を置く）、
+    repo-reorganization-2026-12-15/ は common/repo-reorganization-2026-12-15/。
+    分類の正本は下の KEEP_ROOT／RECORD_FILES／ANALYSIS_DIRS と classify()。
 
 == 除外規則 ==
 - バイナリ（ローカル正本、ROUTINE.md「PDF・画像・mp4・.fmlens等のバイナリはローカルが正」）:
@@ -162,6 +176,50 @@ SEASON_DIRS = {
     "q147-logs",  # 2026-12-15追加（規則13）
 }
 EXCLUDED_FILES = {"mod-watch-2026-12-08.md"}  # archive側と同一（承認束23）
+# 2026-12-15リポジトリ整理（規則14）: seasons/2029-30/ 直下に据え置く玄関の正本と共有部品
+KEEP_ROOT = {
+    "README.md",
+    "unresolved-items-2026-12-09.md", "on-hold-sheet-2026-12-12.md",
+    "analysis-data-index.md", "analysis-data-index.json",
+    "fixed-observation-backlog-2026-12-11.md", "fixed-observation-candidates-2026-12-11.md",
+    "tactical-instruction-candidates.md",
+    "stats-reliability-table-2026-12-11.md", "stats-reliability-table-2026-12-11.html",
+    "stats-reliability-table-2026-12-11.py",
+    "stats-reliability-2026-12-11.json", "stats-reliability-2026-12-11.py",
+    "experience-stock.json", "experience-stock-table.md",
+    "experience-stock-build.py", "experience-stock-search.py",
+    "fmlens_metrics.py", "fmlens_metadata.py",
+    "match-routine-template.md", "knowledge-index-2026-12-09.md",
+    "unresolved-priority-order-2026-12-12.md", "large-json-transfer-2026-12-12.md",
+}
+RECORD_PREFIXES = ("night-", "daytime-", "nightly-", "approval-bundle-")
+RECORD_FILES = {
+    "approval-bundle-execution-2026-12-15.md", "approved-items-execution-2026-12-15.md",
+    "deferred-items-execution-2026-12-15.md", "bundle-late-absorption-2026-12-11.md",
+    "closing-procedure-2026-12-11.md", "consistency-audit-2026-12-11-night.md",
+    "consistency-audit-sheets-2026-12-11.md", "file-structure-cleanup-2026-12-10.md",
+    "file-structure-inventory-2026-12-12.md", "sendai-jef-intake-2026-12-12.md",
+    "information-collection-2026-12-10-night.md", "meeting-late-materials-2026-12-11.md",
+    "morning-brief-materials-2026-12-11.md", "morning-brief-materials-2026-12-11.py",
+    "next-routine-homework-2026-12-11.md",
+    "talk-prep-2026-12-11-night.json", "talk-prep-2026-12-11-night.md",
+    "talk-prep-2026-12-11-night.py", "trend-discussion-2026-12-11-night.md",
+    "mod-watch-2026-12-09.md", "mod-watch-2026-12-10.md",
+    "multi-agent-chat-frameworks-2026-12-15.md", "jef-acquisition-procedure-2026-12-11.md",
+    "jef-prep-materials-2026-12-11.md", "dictionary-format-fix-drafts-2026-12-11.md",
+    "format-window-rules-draft-2026-12-11.md", "assert-inventory-2026-12-11.md",
+    "assert-rewrite-q132-2026-12-12.md", "unresolved-night-update-2026-12-11.md",
+    "unresolved-multi-means-plan-2026-12-10.md", "data-stock-maintenance-2026-12-11.py",
+    "work-time-materials-2026-12-11.md", "work-time-materials-2026-12-11.py",
+    "sendai-postmatch-addition-template-2026-12-11.md", "sendai-postmatch-blanks-2026-12-11.md",
+    "sendai-postmatch-checklist-2026-12-11.md", "sendai-postmatch-premortem-2026-12-11.md",
+    "league-freshness-2026-12-11.md", "scouting-freshness-2026-12-11.md",
+    "leonessa-hiroshima-gaps-2026-12-11.md", "recruitment-ledger-maintenance-2026-12-11.md",
+    "sheet-update-materials-2026-12-11.md", "player-record-materials-2026-12-11.md",
+    "formation-sheet-materials-2026-12-11.md",
+}
+# seasons配下の既存ディレクトリのうち、analysis/ の下へ移したもの（規則14）
+ANALYSIS_DIRS = {d for d in SEASON_DIRS if d.endswith("-visuals")} | {"angle-recheck-2026-12-10"}
 MEDIA_GENERATION_MIRROR_DELETIONS = [
     # 2026-12-15 掃除済み: 旧対象12件（B-11／C-06、seasons側media-generation-*.json）は
     # 2026-12-15の機械確認で全件ミラーに実在しない（削除実施済み）ことを確認し、
@@ -196,9 +254,19 @@ def classify(rel: pathlib.PurePosixPath):
         return "unclassified", f"未知の拡張子 {rel.suffix or '(なし)'}"
 
     if len(parts) == 1:
+        if name in ("INDEX.md", "index.json"):
+            return "place", name   # 規則14: AI向けマスター索引はリポジトリ直下
+        if name == "work-queue.md":
+            return "place", "common/work-queue.md"   # 規則14: seasons側の重複は削除済み
+        if name == "own-team-sheet.md":
+            return "place", "archive/own-team-sheet.md"   # 規則14: 統合済み旧版
         if name in COMMON_TOP or (name.startswith("trend-training-") and rel.suffix == ".md"):
             return "place", f"common/{name}"
-        return "place", f"{SEASON}/{name}"   # analysis-data-index.* もここ（規則3と同着）
+        if name in KEEP_ROOT:
+            return "place", f"{SEASON}/{name}"   # analysis-data-index.* もここ（規則3と同着）
+        if name.startswith(RECORD_PREFIXES) or name in RECORD_FILES:
+            return "place", f"{SEASON}/records/{name}"   # 規則14
+        return "place", f"{SEASON}/analysis/{name}"   # 規則14: 測定一式は analysis/
     head = parts[0]
     rest = "/".join(parts[1:])
     if head == "data":
@@ -213,7 +281,11 @@ def classify(rel: pathlib.PurePosixPath):
         if len(parts) == 2 and name in SEASON_TEMPLATES:
             return "place", f"{SEASON}/templates/{name}"
         return "unclassified", "templates/ の新しいファイル（common か seasons か未定）"
+    if head == "repo-reorganization-2026-12-15":
+        return "place", f"common/repo-reorganization-2026-12-15/{rest}"   # 規則14
     if head in SEASON_DIRS:
+        if head in ANALYSIS_DIRS:
+            return "place", f"{SEASON}/analysis/{head}/{rest}"   # 規則14
         return "place", f"{SEASON}/{head}/{rest}"
     return "unclassified", f"未知のディレクトリ {head}/"
 
