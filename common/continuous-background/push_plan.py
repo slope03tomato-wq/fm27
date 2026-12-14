@@ -156,6 +156,8 @@ COMMON_TEMPLATES = {  # 2026-12-12一本化: テンプレート類は全て comm
     "template-gates.md", "unresolved-item-template.md", "work-loop-7steps.md",
     # 2026-12-15新設: 推論ライフサイクルフロー正本
     "inference-flow.md",
+    # 2026-12-15新設: 推論精度の正本（判定表・支持度語彙・較正）
+    "inference-accuracy.md",
 }
 SEASON_TEMPLATES = {  # 例外: テンプレートでなく今季のゲームモデル文書（当面残置）
     "game-model.md", "game-model-analysis.md", "game-model-verification.md",
@@ -194,6 +196,7 @@ KEEP_ROOT = {
     "match-routine-template.md", "knowledge-index-2026-12-09.md",
     "unresolved-priority-order-2026-12-12.md", "large-json-transfer-2026-12-12.md",
     "inference-candidates.md",  # 2026-12-15新設: 推論候補台帳（フローの段階1の置き場）
+    "inference-calibration.md",  # 2026-12-15新設: 較正台帳（出した判定・予測と結果の記録）
 }
 RECORD_PREFIXES = ("night-", "daytime-", "nightly-", "approval-bundle-")
 RECORD_FILES = {
@@ -209,6 +212,7 @@ RECORD_FILES = {
     "talk-prep-2026-12-11-night.py", "trend-discussion-2026-12-11-night.md",
     "mod-watch-2026-12-09.md", "mod-watch-2026-12-10.md",
     "multi-agent-chat-frameworks-2026-12-15.md", "inference-flow-design-2026-12-15.md",
+    "inference-accuracy-design-2026-12-15.md",
     "jef-acquisition-procedure-2026-12-11.md",
     "jef-prep-materials-2026-12-11.md", "dictionary-format-fix-drafts-2026-12-11.md",
     "format-window-rules-draft-2026-12-11.md", "assert-inventory-2026-12-11.md",

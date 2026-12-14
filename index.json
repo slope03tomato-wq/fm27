@@ -168,8 +168,16 @@
    "path": "common/templates/inference-flow.md"
   },
   {
+   "role": "推論の精度（判定表・代替説明の型・支持度語彙・自己点検5点・較正）",
+   "path": "common/templates/inference-accuracy.md"
+  },
+  {
    "role": "推論候補台帳",
    "path": "seasons/2029-30/inference-candidates.md"
+  },
+  {
+   "role": "較正台帳（出した判定・予測と結果、外れの理由分類）",
+   "path": "seasons/2029-30/inference-calibration.md"
   },
   {
    "role": "成果物の成立条件",
