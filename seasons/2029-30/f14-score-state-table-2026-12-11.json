@@ -1,16 +1,18 @@
 {
- "title": "F-14 スコア状態別表（セットプレー除外後・時間帯併記、2026-12-11）",
- "note": "既存明細からの表の現行化で、新規抽出・新しい判定はない。相手側は F-13C.rows 942局面（相手保持960局面から除外区間方式で18局面が丸ごと外れ60局面がセットプレー直前で切断）、自軍鏡像は T-16.rows の open_exists 931局面（958局面から27局面が丸ごと外れ65局面が局面内コーナー／FKで切断、シュートは open_shots）。xGはシュート単位帰属（FORMAT第9節1）、セットプレー除外は除外区間方式（第9節4）。スコア状態はノジマ基準で局面開始時点、時間帯は局面開始の15分帯。継続時間は保持表示基準で第9節12の併記が無いため本表には入れていない。ビハインド局面は相手側・自軍側ともベレーザ戦（2029-10-20）だけという交絡は除外後もそのままで、判定は他の相手でビハインドになった母数が溜まるまで保留（表だけ先に現行化した）。除外前の値は nightly-2d-recheck-2026-12-10.json の F-14_opp_by_score（現行xGは xg_*_new）を before_exclusion_opponent に併記。",
+ "title": "F-14 スコア状態別表（セットプレー除外後・時間帯併記、2026-12-11。2026-12-15仙台分反映）",
+ "note": "既存明細からの表の現行化で、新規抽出・新しい判定はない。2026-12-15の承認で仙台戦（2029-10-27）分を反映した。土台は f14-rows-forwardness-2026-12-11.json の明細（相手保持オープンプレー1,051局面・自軍鏡像1,041局面。同明細の既存9試合分が従来の公式表（相手942局面・自軍931局面）を再現することは Q-189 で検算済み）。xGはシュート単位帰属（FORMAT第9節1）、セットプレー除外は除外区間方式（第9節4）。スコア状態はノジマ基準で局面開始時点、時間帯は局面開始の15分帯。継続時間は保持表示基準で第9節12の併記が無いため本表には入れていない。ビハインド局面はベレーザ戦（2029-10-20）と仙台戦（2029-10-27）の2試合分になり、独立な観測は2試合になったが、交絡（相手の強さとの分離不可）は解けておらず、判定は他の相手でビハインドになった母数が溜まるまで保留のまま。卒業条件（ビハインド区間の相手局面200回超で再集計）までの進捗は 99/200局面。除外前の値は既存9試合分のみで、nightly-2d-recheck-2026-12-10.json の F-14_opp_by_score（現行xGは xg_*_new）を before_exclusion_opponent に併記。",
  "denominators": {
-  "opponent_open": 942,
+  "opponent_open": 1051,
   "opponent_before": 960,
-  "own_open": 931,
-  "own_before": 958,
+  "own_open": 1041,
+  "own_before": 1041,
   "behind_dates_opponent": [
-   "2029-10-20"
+   "2029-10-20",
+   "2029-10-27"
   ],
   "behind_dates_own": [
-   "2029-10-20"
+   "2029-10-20",
+   "2029-10-27"
   ]
  },
  "before_exclusion_opponent": {
@@ -50,72 +52,72 @@
  },
  "checks": {
   "opponent_shots_before": 62,
-  "opponent_shots_open": 48,
+  "opponent_shots_open": 52,
   "opponent_xg_before": 7.252,
-  "opponent_xg_open": 4.717
+  "opponent_xg_open": 4.8786
  },
  "opponent": {
   "by_score": {
    "ビハインド": {
-    "n": 86,
-    "shot_seqs": 7,
-    "shots": 8,
-    "shot_seq_rate_pct": 8.1,
-    "xg_total": 1.0887,
-    "xg_per_seq": 0.0127,
-    "xg_per_shot": 0.1361,
+    "n": 99,
+    "shot_seqs": 9,
+    "shots": 10,
+    "shot_seq_rate_pct": 9.1,
+    "xg_total": 1.2218,
+    "xg_per_seq": 0.0123,
+    "xg_per_shot": 0.1222,
     "goals": 1
    },
    "同点": {
-    "n": 529,
+    "n": 562,
     "shot_seqs": 22,
     "shots": 22,
-    "shot_seq_rate_pct": 4.2,
+    "shot_seq_rate_pct": 3.9,
     "xg_total": 2.1501,
-    "xg_per_seq": 0.0041,
+    "xg_per_seq": 0.0038,
     "xg_per_shot": 0.0977,
     "goals": 0
    },
    "リード": {
-    "n": 327,
-    "shot_seqs": 18,
-    "shots": 18,
-    "shot_seq_rate_pct": 5.5,
-    "xg_total": 1.4782,
-    "xg_per_seq": 0.0045,
-    "xg_per_shot": 0.0821,
+    "n": 390,
+    "shot_seqs": 20,
+    "shots": 20,
+    "shot_seq_rate_pct": 5.1,
+    "xg_total": 1.5067,
+    "xg_per_seq": 0.0039,
+    "xg_per_shot": 0.0753,
     "goals": 1
    }
   },
   "by_score_no_beleza": {
    "ビハインド": {
-    "n": 0,
-    "shot_seqs": 0,
-    "shots": 0,
-    "shot_seq_rate_pct": null,
-    "xg_total": 0,
-    "xg_per_seq": null,
-    "xg_per_shot": null,
+    "n": 13,
+    "shot_seqs": 2,
+    "shots": 2,
+    "shot_seq_rate_pct": 15.4,
+    "xg_total": 0.1331,
+    "xg_per_seq": 0.0102,
+    "xg_per_shot": 0.0665,
     "goals": 0
    },
    "同点": {
-    "n": 413,
+    "n": 446,
     "shot_seqs": 18,
     "shots": 18,
-    "shot_seq_rate_pct": 4.4,
+    "shot_seq_rate_pct": 4.0,
     "xg_total": 1.372,
-    "xg_per_seq": 0.0033,
+    "xg_per_seq": 0.0031,
     "xg_per_shot": 0.0762,
     "goals": 0
    },
    "リード": {
-    "n": 327,
-    "shot_seqs": 18,
-    "shots": 18,
-    "shot_seq_rate_pct": 5.5,
-    "xg_total": 1.4782,
-    "xg_per_seq": 0.0045,
-    "xg_per_shot": 0.0821,
+    "n": 390,
+    "shot_seqs": 20,
+    "shots": 20,
+    "shot_seq_rate_pct": 5.1,
+    "xg_total": 1.5067,
+    "xg_per_seq": 0.0039,
+    "xg_per_shot": 0.0753,
     "goals": 1
    }
   },
@@ -164,23 +166,23 @@
      "goals": 0
     },
     "15-30分": {
-     "n": 12,
-     "shot_seqs": 2,
-     "shots": 2,
-     "shot_seq_rate_pct": 16.7,
-     "xg_total": 0.424,
-     "xg_per_seq": 0.0353,
-     "xg_per_shot": 0.212,
+     "n": 21,
+     "shot_seqs": 3,
+     "shots": 3,
+     "shot_seq_rate_pct": 14.3,
+     "xg_total": 0.4581,
+     "xg_per_seq": 0.0218,
+     "xg_per_shot": 0.1527,
      "goals": 0
     },
     "30-45分": {
-     "n": 16,
-     "shot_seqs": 1,
-     "shots": 1,
-     "shot_seq_rate_pct": 6.2,
-     "xg_total": 0.3576,
-     "xg_per_seq": 0.0223,
-     "xg_per_shot": 0.3576,
+     "n": 20,
+     "shot_seqs": 2,
+     "shots": 2,
+     "shot_seq_rate_pct": 10.0,
+     "xg_total": 0.4566,
+     "xg_per_seq": 0.0228,
+     "xg_per_shot": 0.2283,
      "goals": 1
     },
     "45-60分": {
@@ -216,32 +218,32 @@
    },
    "同点": {
     "0-15分": {
-     "n": 136,
+     "n": 151,
      "shot_seqs": 7,
      "shots": 7,
-     "shot_seq_rate_pct": 5.1,
+     "shot_seq_rate_pct": 4.6,
      "xg_total": 0.8356,
-     "xg_per_seq": 0.0061,
+     "xg_per_seq": 0.0055,
      "xg_per_shot": 0.1194,
      "goals": 0
     },
     "15-30分": {
-     "n": 116,
+     "n": 129,
      "shot_seqs": 4,
      "shots": 4,
-     "shot_seq_rate_pct": 3.4,
+     "shot_seq_rate_pct": 3.1,
      "xg_total": 0.1608,
-     "xg_per_seq": 0.0014,
+     "xg_per_seq": 0.0012,
      "xg_per_shot": 0.0402,
      "goals": 0
     },
     "30-45分": {
-     "n": 96,
+     "n": 101,
      "shot_seqs": 3,
      "shots": 3,
-     "shot_seq_rate_pct": 3.1,
+     "shot_seq_rate_pct": 3.0,
      "xg_total": 0.3598,
-     "xg_per_seq": 0.0037,
+     "xg_per_seq": 0.0036,
      "xg_per_shot": 0.1199,
      "goals": 0
     },
@@ -298,7 +300,7 @@
      "goals": 0
     },
     "30-45分": {
-     "n": 35,
+     "n": 41,
      "shot_seqs": 0,
      "shots": 0,
      "shot_seq_rate_pct": 0.0,
@@ -308,33 +310,33 @@
      "goals": 0
     },
     "45-60分": {
-     "n": 74,
-     "shot_seqs": 4,
-     "shots": 4,
+     "n": 93,
+     "shot_seqs": 5,
+     "shots": 5,
      "shot_seq_rate_pct": 5.4,
-     "xg_total": 0.6595,
-     "xg_per_seq": 0.0089,
-     "xg_per_shot": 0.1649,
+     "xg_total": 0.6755,
+     "xg_per_seq": 0.0073,
+     "xg_per_shot": 0.1351,
      "goals": 0
     },
     "60-75分": {
-     "n": 73,
+     "n": 87,
      "shot_seqs": 2,
      "shots": 2,
-     "shot_seq_rate_pct": 2.7,
+     "shot_seq_rate_pct": 2.3,
      "xg_total": 0.142,
-     "xg_per_seq": 0.0019,
+     "xg_per_seq": 0.0016,
      "xg_per_shot": 0.071,
      "goals": 0
     },
     "75-90+分": {
-     "n": 104,
-     "shot_seqs": 10,
-     "shots": 10,
-     "shot_seq_rate_pct": 9.6,
-     "xg_total": 0.6269,
-     "xg_per_seq": 0.006,
-     "xg_per_shot": 0.0627,
+     "n": 128,
+     "shot_seqs": 11,
+     "shots": 11,
+     "shot_seq_rate_pct": 8.6,
+     "xg_total": 0.6394,
+     "xg_per_seq": 0.005,
+     "xg_per_shot": 0.0581,
      "goals": 1
     }
    }
@@ -627,71 +629,103 @@
      "xg_per_shot": 0.0317,
      "goals": 0
     }
+   },
+   "2029-10-27": {
+    "ビハインド": {
+     "n": 13,
+     "shot_seqs": 2,
+     "shots": 2,
+     "shot_seq_rate_pct": 15.4,
+     "xg_total": 0.1331,
+     "xg_per_seq": 0.0102,
+     "xg_per_shot": 0.0665,
+     "goals": 0
+    },
+    "同点": {
+     "n": 33,
+     "shot_seqs": 0,
+     "shots": 0,
+     "shot_seq_rate_pct": 0.0,
+     "xg_total": 0,
+     "xg_per_seq": 0.0,
+     "xg_per_shot": null,
+     "goals": 0
+    },
+    "リード": {
+     "n": 63,
+     "shot_seqs": 2,
+     "shots": 2,
+     "shot_seq_rate_pct": 3.2,
+     "xg_total": 0.0285,
+     "xg_per_seq": 0.0005,
+     "xg_per_shot": 0.0143,
+     "goals": 0
+    }
    }
   }
  },
  "own_mirror": {
   "by_score": {
    "ビハインド": {
-    "n": 81,
-    "shot_seqs": 3,
-    "shots": 3,
-    "shot_seq_rate_pct": 3.7,
-    "xg_total": 0.6857,
-    "xg_per_seq": 0.0085,
-    "xg_per_shot": 0.2286,
-    "goals": 1
+    "n": 93,
+    "shot_seqs": 5,
+    "shots": 5,
+    "shot_seq_rate_pct": 5.4,
+    "xg_total": 0.8368,
+    "xg_per_seq": 0.009,
+    "xg_per_shot": 0.1674,
+    "goals": 2
    },
    "同点": {
-    "n": 530,
-    "shot_seqs": 39,
-    "shots": 39,
-    "shot_seq_rate_pct": 7.4,
-    "xg_total": 5.9591,
-    "xg_per_seq": 0.0112,
-    "xg_per_shot": 0.1528,
-    "goals": 5
+    "n": 564,
+    "shot_seqs": 40,
+    "shots": 40,
+    "shot_seq_rate_pct": 7.1,
+    "xg_total": 6.1916,
+    "xg_per_seq": 0.011,
+    "xg_per_shot": 0.1548,
+    "goals": 6
    },
    "リード": {
-    "n": 320,
-    "shot_seqs": 29,
-    "shots": 29,
+    "n": 384,
+    "shot_seqs": 35,
+    "shots": 35,
     "shot_seq_rate_pct": 9.1,
-    "xg_total": 4.7462,
-    "xg_per_seq": 0.0148,
-    "xg_per_shot": 0.1637,
+    "xg_total": 5.506,
+    "xg_per_seq": 0.0143,
+    "xg_per_shot": 0.1573,
     "goals": 3
    }
   },
   "by_score_no_beleza": {
    "ビハインド": {
-    "n": 0,
-    "shot_seqs": 0,
-    "shots": 0,
-    "shot_seq_rate_pct": null,
-    "xg_total": 0,
-    "xg_per_seq": null,
-    "xg_per_shot": null,
-    "goals": 0
+    "n": 12,
+    "shot_seqs": 2,
+    "shots": 2,
+    "shot_seq_rate_pct": 16.7,
+    "xg_total": 0.1511,
+    "xg_per_seq": 0.0126,
+    "xg_per_shot": 0.0756,
+    "goals": 1
    },
    "同点": {
-    "n": 416,
-    "shot_seqs": 32,
-    "shots": 32,
-    "shot_seq_rate_pct": 7.7,
-    "xg_total": 5.5864,
-    "xg_per_seq": 0.0134,
-    "xg_per_shot": 0.1746,
-    "goals": 5
+    "n": 450,
+    "shot_seqs": 33,
+    "shots": 33,
+    "shot_seq_rate_pct": 7.3,
+    "xg_total": 5.8189,
+    "xg_per_seq": 0.0129,
+    "xg_per_shot": 0.1763,
+    "goals": 6
    },
    "リード": {
-    "n": 320,
-    "shot_seqs": 29,
-    "shots": 29,
+    "n": 384,
+    "shot_seqs": 35,
+    "shots": 35,
     "shot_seq_rate_pct": 9.1,
-    "xg_total": 4.7462,
-    "xg_per_seq": 0.0148,
-    "xg_per_shot": 0.1637,
+    "xg_total": 5.506,
+    "xg_per_seq": 0.0143,
+    "xg_per_shot": 0.1573,
     "goals": 3
    }
   },
@@ -740,24 +774,24 @@
      "goals": 0
     },
     "15-30分": {
-     "n": 10,
-     "shot_seqs": 1,
-     "shots": 1,
-     "shot_seq_rate_pct": 10.0,
-     "xg_total": 0.3097,
-     "xg_per_seq": 0.031,
-     "xg_per_shot": 0.3097,
+     "n": 18,
+     "shot_seqs": 2,
+     "shots": 2,
+     "shot_seq_rate_pct": 11.1,
+     "xg_total": 0.4033,
+     "xg_per_seq": 0.0224,
+     "xg_per_shot": 0.2016,
      "goals": 0
     },
     "30-45分": {
-     "n": 12,
-     "shot_seqs": 2,
-     "shots": 2,
-     "shot_seq_rate_pct": 16.7,
-     "xg_total": 0.376,
-     "xg_per_seq": 0.0313,
-     "xg_per_shot": 0.188,
-     "goals": 1
+     "n": 16,
+     "shot_seqs": 3,
+     "shots": 3,
+     "shot_seq_rate_pct": 18.8,
+     "xg_total": 0.4335,
+     "xg_per_seq": 0.0271,
+     "xg_per_shot": 0.1445,
+     "goals": 2
     },
     "45-60分": {
      "n": 18,
@@ -792,34 +826,34 @@
    },
    "同点": {
     "0-15分": {
-     "n": 135,
+     "n": 151,
      "shot_seqs": 8,
      "shots": 8,
-     "shot_seq_rate_pct": 5.9,
+     "shot_seq_rate_pct": 5.3,
      "xg_total": 0.9674,
-     "xg_per_seq": 0.0072,
+     "xg_per_seq": 0.0064,
      "xg_per_shot": 0.1209,
      "goals": 1
     },
     "15-30分": {
-     "n": 119,
+     "n": 132,
      "shot_seqs": 6,
      "shots": 6,
-     "shot_seq_rate_pct": 5.0,
+     "shot_seq_rate_pct": 4.5,
      "xg_total": 1.3787,
-     "xg_per_seq": 0.0116,
+     "xg_per_seq": 0.0104,
      "xg_per_shot": 0.2298,
      "goals": 1
     },
     "30-45分": {
-     "n": 97,
-     "shot_seqs": 5,
-     "shots": 5,
-     "shot_seq_rate_pct": 5.2,
-     "xg_total": 0.5453,
-     "xg_per_seq": 0.0056,
-     "xg_per_shot": 0.1091,
-     "goals": 0
+     "n": 102,
+     "shot_seqs": 6,
+     "shots": 6,
+     "shot_seq_rate_pct": 5.9,
+     "xg_total": 0.7778,
+     "xg_per_seq": 0.0076,
+     "xg_per_shot": 0.1296,
+     "goals": 1
     },
     "45-60分": {
      "n": 82,
@@ -874,43 +908,43 @@
      "goals": 0
     },
     "30-45分": {
-     "n": 36,
-     "shot_seqs": 4,
-     "shots": 4,
-     "shot_seq_rate_pct": 11.1,
-     "xg_total": 1.0305,
-     "xg_per_seq": 0.0286,
-     "xg_per_shot": 0.2576,
+     "n": 41,
+     "shot_seqs": 5,
+     "shots": 5,
+     "shot_seq_rate_pct": 12.2,
+     "xg_total": 1.0607,
+     "xg_per_seq": 0.0259,
+     "xg_per_shot": 0.2121,
      "goals": 0
     },
     "45-60分": {
-     "n": 71,
+     "n": 89,
      "shot_seqs": 9,
      "shots": 9,
-     "shot_seq_rate_pct": 12.7,
+     "shot_seq_rate_pct": 10.1,
      "xg_total": 0.7366,
-     "xg_per_seq": 0.0104,
+     "xg_per_seq": 0.0083,
      "xg_per_shot": 0.0818,
      "goals": 0
     },
     "60-75分": {
-     "n": 76,
-     "shot_seqs": 6,
-     "shots": 6,
-     "shot_seq_rate_pct": 7.9,
-     "xg_total": 1.3559,
-     "xg_per_seq": 0.0178,
-     "xg_per_shot": 0.226,
+     "n": 91,
+     "shot_seqs": 9,
+     "shots": 9,
+     "shot_seq_rate_pct": 9.9,
+     "xg_total": 1.4001,
+     "xg_per_seq": 0.0154,
+     "xg_per_shot": 0.1556,
      "goals": 2
     },
     "75-90+分": {
-     "n": 101,
-     "shot_seqs": 8,
-     "shots": 8,
+     "n": 127,
+     "shot_seqs": 10,
+     "shots": 10,
      "shot_seq_rate_pct": 7.9,
-     "xg_total": 0.9105,
-     "xg_per_seq": 0.009,
-     "xg_per_shot": 0.1138,
+     "xg_total": 1.5959,
+     "xg_per_seq": 0.0126,
+     "xg_per_shot": 0.1596,
      "goals": 0
     }
    }
@@ -1201,6 +1235,38 @@
      "xg_total": 0.0653,
      "xg_per_seq": 0.0041,
      "xg_per_shot": 0.0653,
+     "goals": 0
+    }
+   },
+   "2029-10-27": {
+    "ビハインド": {
+     "n": 12,
+     "shot_seqs": 2,
+     "shots": 2,
+     "shot_seq_rate_pct": 16.7,
+     "xg_total": 0.1511,
+     "xg_per_seq": 0.0126,
+     "xg_per_shot": 0.0756,
+     "goals": 1
+    },
+    "同点": {
+     "n": 34,
+     "shot_seqs": 1,
+     "shots": 1,
+     "shot_seq_rate_pct": 2.9,
+     "xg_total": 0.2325,
+     "xg_per_seq": 0.0068,
+     "xg_per_shot": 0.2325,
+     "goals": 1
+    },
+    "リード": {
+     "n": 64,
+     "shot_seqs": 6,
+     "shots": 6,
+     "shot_seq_rate_pct": 9.4,
+     "xg_total": 0.7598,
+     "xg_per_seq": 0.0119,
+     "xg_per_shot": 0.1266,
      "goals": 0
     }
    }

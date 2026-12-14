@@ -98,3 +98,16 @@ press 4／phenomena 3／zone 3／t02 3／oi 2／right-sb 2 ＝ 計17チャンク
 | minute-bins-canonical | minute-bins-canonical-2026-12-11.json | 3,800,422 | 1cd548adc98f4944e69e484efbaee24bdce664e775597dd459413923744eb7a0 | 107,317 | 144,975 |
 
 Q-141で62列に再生成された共通基盤の明細JSON。単体でコミット分割目安（3.4MB）を超過するため、D-8の推奨どおり規則10（gzip→base64）で `minute-bins-canonical-2026-12-11.json.gz.b64` として収載する。作成時に復元→SHA-256完全一致を確認済み。原典 .json はローカル正本のまま。
+
+## 追加・更新収載（2026-12-15、承認束の実行・大きな単体ファイルの扱い）
+
+2026-12-15の承認（推奨案）で、上限超過の明細JSONは原典をローカル正本のまま、圧縮版（gzip→base64）のみをGitHubへ載せる扱いを継続・確定した。対象6件の圧縮版を新規作成／現行化し、いずれも復元→SHA-256完全一致を確認済み。仙台戦リプレイJSON（10,653,007バイト）等のリプレイJSONは規則12どおりGitHubへ載せない（ローカル正本のみ）。
+
+| ファイル | 原典バイト | SHA-256 | gzip+base64 |
+|---|---:|---|---:|
+| night-phenomena-scan-2026-12-11.json | 9,332,272 | f0cede12262107ee82b5a415845092367d280e73ee331e1a564b0b7261fa4d12 | 651,185 |
+| minute-bins-canonical-2026-12-11.json | 4,226,813 | 6a4f77af945c69aa39d76fda148507ab7f9d2c05683bc7331ebf533c07aa09c5 | 160,781 |
+| f14-rows-forwardness-2026-12-11.json | 5,099,645 | 91e84218c7aeb444774e751c86a9a2ca5b3bf61264a7fe2ea24de1739f487f2e | 462,612 |
+| sequence-start-and-duration-2026-12-11.json | 3,841,178 | 84d87d060657218cea04c10c6d0b17a3557184a843612cb5af58986a32a89576 | 309,042 |
+| t20-opponent-contrast-2026-12-11.json | 3,503,672 | 6d0bb7177c398cccfb8e5e3b3350a5c5eea8b00f64f76ea612920bdde69bb02b | 302,910 |
+| fixedobs-sendai-bundle-2026-12-13.json | 3,523,554 | 53d78c2cc8efeaaadc6f242593ed4c6e966d2e13f221e0e64aef232eea6e506a | 260,025 |
