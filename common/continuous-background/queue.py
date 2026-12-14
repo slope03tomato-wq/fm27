@@ -2,7 +2,7 @@
 """fm27常時バックグラウンド: 予算確認・ルーティン別記録・作業キューの排他管理。
 使い方:
   queue.py check                 時刻ゲート・予算・予測・次候補を表示(JSON)
-  queue.py claim [n]             優先順に最大n件を running にして表示(排他)
+  queue.py claim                 優先順の先頭1件だけを running にして表示(排他・逐次実行)
   queue.py complete <id> <要約>  完了にする
   queue.py release <id> [理由]   pendingへ戻す
   queue.py add <priority> <title> [detail]
@@ -44,7 +44,11 @@
 予測: 閉じた昼・夜ルーティンの実績から 1件あたり / 1時間あたりの消費を出す
 (その種類が2件以上貯まれば種類別、なければ昼夜合算、実績がなければ初期値)。
 残りポイント ÷ 1件あたり = このルーティンで使い切るのに要る件数とし、
-残り時間で割って今の並行件数を決める(最大4件)。序盤に食い潰さないよう、
+items_needed_to_use_up として出す。claim は常に1件ずつで、その1件が完了
+してから次を取る(2026-12-15ユーザー指示「マルチタスクしたら時間の予測が
+ずれるから、常に順番に作業する」で逐次実行へ変更。従来の「残り時間で割って
+今の並行件数を決める(最大4件)」は廃止し、items_this_run は claim してよい
+件数として 1 か 0 のみを返す)。序盤に食い潰さないよう、
 経過時間に比例するペース上限(直線+2ポイントの先行まで)も併せて掛け、
 ペース上限に届いたらルーティンは待機して後で再確認する。
 消費には会議・報告・昼のトークも含まれるので「キュー1件の純コスト」ではなく
@@ -288,10 +292,10 @@ def budget(now=None, used=None, record=True):
     pace_ceiling = cur["start_pct"] + min(total, math.floor(total * elapsed / span) + 2) if total > 0 else ceiling
     remaining_now = pace_ceiling - used
     items_needed = math.ceil(remaining / p["points_per_item"]) if remaining > 0 else 0
-    n = 0
-    if can_claim_at(now, seg) and remaining >= 1 and remaining_now >= 1:
-        per_hour = math.ceil(items_needed / max(1, math.ceil(hours_left)))
-        n = max(1, min(4, per_hour, math.ceil(remaining_now / p["points_per_item"])))
+    # 逐次実行(2026-12-15ユーザー指示): claimは常に1件ずつ。items_this_run は
+    # 「いま claim してよい件数」として 1 か 0 のみを返す(従来の並行件数・
+    # 最大4件は廃止)。使い切るのに要る件数の予測は items_needed_to_use_up。
+    n = 1 if (can_claim_at(now, seg) and remaining >= 1 and remaining_now >= 1) else 0
     return {"now_jst": now.strftime("%Y-%m-%d %H:%M"), "used_pct": used,
             "segment": seg["label"], "segment_key": seg["key"],
             "window": f"{seg['scheduled_start']:%H:%M}-{seg['scheduled_end']:%H:%M}",
@@ -354,8 +358,8 @@ def main():
     elif cmd == "claim":
         with Locked():
             b = budget(now)
-            n = min(int(sys.argv[2]) if len(sys.argv) > 2 else b["items_this_run"],
-                    b["items_this_run"])
+            # 逐次実行: 引数で複数件を指定しても1件だけ取る(2026-12-15変更)
+            n = min(1, b["items_this_run"])
             if not b["can_claim"] or n <= 0:
                 print(json.dumps({"claimed": [], "budget": b}, ensure_ascii=False)); return
             q = load(); picked = pending_sorted(q, now)[:n]
