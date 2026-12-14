@@ -155,11 +155,13 @@ for r in src["rows"]:
         events_after=r["events_after"], after5=r["after5"], after10=r["after10"],
         df_free5_at_kick=r["df_free5_at_kick"], halfL=r["halfL"],
     ))
-assert len(rows) == 288
+BASELINE_DATES = {"2029-08-26","2029-09-01","2029-09-16","2029-09-22","2029-09-26","2029-10-07","2029-10-13","2029-10-20","2029-10-24"}  # Q-147当日分: 門は既存9試合分の部分集合で再現（Q-132と同形）
+rows_b = [r for r in rows if r["date"] in BASELINE_DATES]
+assert len(rows_b) == 288
 for side in SIDES:
     for b in BANDS:
-        assert sum(r["side"] == side and r["band"] == b for r in rows) == EXPECTED[side][b], (side, b)
-assert sum(r["side"] == "ノジマ" and r["defended"] for r in rows) == 65
+        assert sum(r["side"] == side and r["band"] == b for r in rows_b) == EXPECTED[side][b], (side, b)
+assert sum(r["side"] == "ノジマ" and r["defended"] for r in rows_b) == 65
 
 # ------------------------------------------------- 元フレームから追加列（蹴った瞬間）
 by_date = collections.defaultdict(list)
@@ -247,8 +249,8 @@ for m in B.collect_matches():
         r["period"] = per
 
 # 既存値の再現（母数確認。合わなければ止める）
-dl = [r for r in rows if r["side"] == "ノジマ" and r["defended"] and r["dist"] >= 30]
-ds_ = [r for r in rows if r["side"] == "ノジマ" and r["defended"] and r["dist"] < 30]
+dl = [r for r in rows_b if r["side"] == "ノジマ" and r["defended"] and r["dist"] >= 30]
+ds_ = [r for r in rows_b if r["side"] == "ノジマ" and r["defended"] and r["dist"] < 30]
 repro = dict(defended_long=rate(sum(r["outlet_forward90_10m"] for r in dl), len(dl)),
              defended_short=rate(sum(r["outlet_forward90_10m"] for r in ds_), len(ds_)))
 assert (repro["defended_long"]["k"], repro["defended_long"]["n"]) == (6, 38), repro

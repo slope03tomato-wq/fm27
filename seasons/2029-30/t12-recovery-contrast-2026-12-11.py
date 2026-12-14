@@ -252,7 +252,10 @@ for m in B.collect_matches():
 old_rows = {(r["date"], r["tick"]): r for r in OLD["T-12（旧U-12）"]["rows"]}
 new_rows = {(r["date"], r["tick"]): r for r in rows_by_side["ノジマ"]}
 mismatch = []
+BASELINE_DATES = {"2029-08-26","2029-09-01","2029-09-16","2029-09-22","2029-09-26","2029-10-07","2029-10-13","2029-10-20","2029-10-24"}  # Q-147当日分: 門は既存9試合分の部分集合で再現（Q-132と同形）
 for k in sorted(set(old_rows) | set(new_rows)):
+    if k[0] not in BASELINE_DATES:
+        continue
     o, w = old_rows.get(k), new_rows.get(k)
     if o is None or w is None:
         mismatch.append([str(k), "局面の有無"]); continue
@@ -266,8 +269,8 @@ for k in sorted(set(old_rows) | set(new_rows)):
                             w["next_ball"]))
     mismatch += [[str(k), f, v] for f, v in pairs.items() if v[0] != v[1]]
 assert not mismatch, mismatch[:10]
-known = dict(n=len(new_rows),
-             long30=agg([r for r in rows_by_side["ノジマ"] if r["dist"] >= 30]))
+known = dict(n=len([k for k in new_rows if k[0] in BASELINE_DATES]),
+             long30=agg([r for r in rows_by_side["ノジマ"] if r["dist"] >= 30 and r["date"] in BASELINE_DATES]))
 assert known["n"] == 128 and known["long30"]["n"] == 73
 assert known["long30"]["next_ball"] == {"自チーム": 32, "相手側": 40, "なし": 1}
 assert known["long30"]["incomplete"] == 41

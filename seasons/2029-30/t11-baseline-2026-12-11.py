@@ -465,7 +465,8 @@ def main():
     matches = B.collect_matches()
     ordered = sorted(matches, key=lambda m: m["date"] != "2029-10-24")
     id2name, rec, base_own, base_opp = {}, [], [], []
-    diag_c = collections.Counter(); diag_b_own = collections.Counter()
+    diag_c = collections.Counter(); diag_base = collections.Counter(); diag_b_own = collections.Counter()
+    BASELINE_DATES = {"2029-08-26","2029-09-01","2029-09-16","2029-09-22","2029-09-26","2029-10-07","2029-10-13","2029-10-20","2029-10-24"}  # Q-147当日分
     diag_b_opp = collections.Counter(); diags = []
     for m in ordered:
         ctx = D.extract(m, id2name)
@@ -475,6 +476,8 @@ def main():
                 cur = f["possession"]
             f["_poss"] = cur
         r, dc = recoveries(ctx); rec += r; diag_c += dc
+        if ctx["date"] in BASELINE_DATES:
+            diag_base += dc
         b, db = baseline(ctx, ctx["nojima"], "ノジマ"); base_own += b; diag_b_own += db
         b2, db2 = baseline(ctx, ctx["opp"], "相手"); base_opp += b2; diag_b_opp += db2
         diags.append(dict(date=ctx["date"], opponent=ctx["opponent"], xg_diag=ctx["xg_diag"]))
@@ -483,13 +486,10 @@ def main():
         del ctx
     own = [r for r in rec if r["team"] == "ノジマ"]
     opp = [r for r in rec if r["team"] == "相手" and r["corner_kind"] == "直接"]
-    assert diag_c["ノジマ_直接"] == 49 and diag_c["相手_直接"] == 30 \
-        and diag_c["相手_ショート等"] == 12, diag_c
-    assert diag_c["ノジマ_直接_こぼれ"] == 43 and diag_c["ノジマ_直接_E2あり"] == 39 \
-        and len(own) == 27, diag_c
-    assert diag_c["相手_直接_こぼれ"] == 26 and diag_c["相手_直接_E2あり"] == 23 \
-        and len(opp) == 10, diag_c
-    assert sum(r["old_corner_origin_shot30"] for r in own) == 6
+    assert diag_base["ノジマ_直接"] == 49 and diag_base["相手_直接"] == 30 and diag_base["相手_ショート等"] == 12, diag_base
+    assert diag_base["ノジマ_直接_こぼれ"] == 43 and diag_base["ノジマ_直接_E2あり"] == 39 and len([r for r in own if r["date"] in BASELINE_DATES]) == 27, diag_base
+    assert diag_base["相手_直接_こぼれ"] == 26 and diag_base["相手_直接_E2あり"] == 23 and len([r for r in opp if r["date"] in BASELINE_DATES]) == 10, diag_base
+    assert sum(r["old_corner_origin_shot30"] for r in own if r["date"] in BASELINE_DATES) == 6
     assert not any(r["layer"] is None for r in base_own + base_opp)
 
     main_own = standardized(own, base_own)

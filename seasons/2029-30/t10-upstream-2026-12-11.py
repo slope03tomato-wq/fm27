@@ -549,7 +549,8 @@ def main():
         facing=dict(collections.Counter(r["facing"] for r in tom)),
         nearest_opp_median_m=med([r["nearest_opp_m"] for r in tom]))
     print("REPRO", json.dumps(repro, ensure_ascii=False))
-    assert len(tom) == 331 and len(main_rs) == 316, repro
+    BASELINE_DATES = {"2029-08-26","2029-09-01","2029-09-16","2029-09-22","2029-09-26","2029-10-07","2029-10-13","2029-10-20","2029-10-24"}  # Q-147当日分: 門は既存9試合分の部分集合で再現（Q-132と同形）
+    assert len([r for r in tom if r["date"] in BASELINE_DATES]) == 331 and len([r for r in main_rs if r["date"] in BASELINE_DATES]) == 316, repro
     tbl = strata(main_rs)
     out = dict(
         scope=dict(matches=len(matches), dates=sorted(m["date"] for m in matches),

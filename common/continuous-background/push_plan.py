@@ -130,6 +130,13 @@ COMMON_TEMPLATES = {  # 2026-12-12一本化: テンプレート類は全て comm
     # 2026-12-13新設: エージェント別やり方シート（規則11）
     "noel-sheet.md", "claude-sheet.md", "miel-sheet.md", "rutil-sheet.md",
     "lili-sheet.md",
+    # 2026-12-15新設: ナレッジシート正本（旧・経験値ストック、ECC Instincts再現＋スキルストック）
+    "knowledge-sheet.md",
+    "experience-stock.md",  # 改名後は移行案内として残置
+    # 2026-12-15新設: コンテキスト読み分け表（ECC流の読み込み分類）
+    "context-loading-map.md",
+    # 2026-12-15承認で配置確定: テンプレートゲート／未解決項目テンプレート／7段階ループ
+    "template-gates.md", "unresolved-item-template.md", "work-loop-7steps.md",
 }
 SEASON_TEMPLATES = {  # 例外: テンプレートでなく今季のゲームモデル文書（当面残置）
     "game-model.md", "game-model-analysis.md", "game-model-verification.md",

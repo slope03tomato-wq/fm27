@@ -313,8 +313,10 @@ def main():
         if m["date"] in M.BELEZA_DATES:
             beleza += extract(d, d["opp"], "ベレーザ")
         print(m["date"], m["opponent"], len(nojima), len(beleza), flush=True)
-    wf = [r for r in nojima if r["first_dir"]]
-    check = dict(regains=len(nojima), with_first=len(wf), no_first=len(nojima) - len(wf),
+    BASELINE_DATES = {"2029-08-26","2029-09-01","2029-09-16","2029-09-22","2029-09-26","2029-10-07","2029-10-13","2029-10-20","2029-10-24"}  # Q-147当日分: 門は既存9試合分の部分集合で再現（Q-132と同形）
+    noj_b = [r for r in nojima if r["date"] in BASELINE_DATES]
+    wf = [r for r in noj_b if r["first_dir"]]
+    check = dict(regains=len(noj_b), with_first=len(wf), no_first=len(noj_b) - len(wf),
                  by_dir=dict(collections.Counter(r["first_dir"] for r in wf)))
     assert check == dict(regains=854, with_first=713, no_first=141,
                          by_dir={"後ろ": 181, "横": 102, "前": 430}) or \

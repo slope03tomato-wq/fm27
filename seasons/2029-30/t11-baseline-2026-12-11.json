@@ -10,7 +10,8 @@
    "2029-10-07",
    "2029-10-13",
    "2029-10-20",
-   "2029-10-24"
+   "2029-10-24",
+   "2029-10-27"
   ],
   "beleza_dates": [
    "2029-09-16",
@@ -196,45 +197,68 @@
       "unmatched_steps": 0
      }
     }
+   },
+   {
+    "date": "2029-10-27",
+    "opponent": "マイナビ仙台レディース",
+    "xg_diag": {
+     "home": {
+      "shots": 5,
+      "xg_steps": 5,
+      "matched": 5,
+      "step_before_shot": 0,
+      "unmatched_steps": 0
+     },
+     "away": {
+      "shots": 16,
+      "xg_steps": 16,
+      "matched": 16,
+      "step_before_shot": 0,
+      "unmatched_steps": 0
+     }
+    }
    }
   ],
   "definition": "本スクリプト冒頭（結果を見る前に固定）。正本はU-11.md §1（2026-12-11ユーザー確定）＋FORMAT.md第9節"
  },
  "reproduction": {
   "corner_chain": {
-   "相手_直接": 30,
-   "相手_直接_こぼれ": 26,
-   "相手_直接_E2あり": 23,
-   "ノジマ_直接": 49,
-   "ノジマ_直接_こぼれ": 43,
-   "ノジマ_直接_E2あり": 39,
-   "ノジマ_直接_回収": 27,
-   "相手_ショート等": 12,
-   "相手_直接_回収": 10
+   "相手_直接": 33,
+   "相手_直接_こぼれ": 29,
+   "相手_直接_E2あり": 25,
+   "ノジマ_直接": 55,
+   "ノジマ_直接_こぼれ": 47,
+   "ノジマ_直接_E2あり": 43,
+   "ノジマ_直接_回収": 29,
+   "相手_ショート等": 15,
+   "相手_直接_回収": 12,
+   "相手_ショート等_こぼれ": 2,
+   "相手_ショート等_E2あり": 2,
+   "相手_ショート等_回収": 1
   },
-  "own_recovery_n": 27,
-  "opp_direct_recovery_n": 10,
-  "old_corner_origin_shot30_of_27": 6,
+  "own_recovery_n": 29,
+  "opp_direct_recovery_n": 12,
+  "old_corner_origin_shot30_of_27": 7,
   "expected": "自軍49（直接）こぼれ43・E2あり39・回収27、相手直接30 こぼれ26・E2あり23・回収10、相手ショート等12、旧窓（コーナー起点30秒）で回収27本中6本"
  },
  "baseline_diagnostics": {
   "own": {
-   "当該チーム保持局面": 863,
-   "除外_起点がファイナルサード外": 684,
-   "起点ファイナルサード": 70,
+   "当該チーム保持局面": 969,
+   "除外_起点がファイナルサード外": 770,
+   "起点ファイナルサード": 74,
    "除外_スローイン起点": 8,
-   "基準線に採用": 59,
-   "除外_局面内に当該チームのボールイベントなし": 100,
-   "除外_直前が相手保持でない": 9,
+   "基準線に採用": 63,
+   "除外_局面内に当該チームのボールイベントなし": 115,
+   "除外_直前が相手保持でない": 10,
    "除外_セットプレー除外区間の中": 3
   },
   "opp": {
-   "当該チーム保持局面": 859,
-   "除外_直前が相手保持でない": 9,
-   "除外_起点がファイナルサード外": 713,
-   "除外_局面内に当該チームのボールイベントなし": 93,
-   "起点ファイナルサード": 44,
-   "基準線に採用": 31,
+   "当該チーム保持局面": 964,
+   "除外_直前が相手保持でない": 10,
+   "除外_起点がファイナルサード外": 800,
+   "除外_局面内に当該チームのボールイベントなし": 106,
+   "起点ファイナルサード": 48,
+   "基準線に採用": 35,
    "除外_スローイン起点": 9,
    "除外_セットプレー除外区間の中": 4
   }
@@ -242,12 +266,12 @@
  "own_main": {
   "window": "main30",
   "layer_key": "layer",
-  "recovery_total": 27,
-  "recovery_in_main": 15,
+  "recovery_total": 29,
+  "recovery_in_main": 16,
   "recovery_outside_final_third": 9,
-  "recovery_layer_without_baseline": 3,
-  "baseline_total": 59,
-  "baseline_in_used_layers": 55,
+  "recovery_layer_without_baseline": 4,
+  "baseline_total": 63,
+  "baseline_in_used_layers": 57,
   "layers": {
    "16.5m以内×ハーフスペース": {
     "recovery_n": 1,
@@ -333,7 +357,7 @@
    },
    "16.5m以内×ワイド": {
     "recovery_n": 1,
-    "baseline_n": 9,
+    "baseline_n": 10,
     "recovery": {
      "n": 1,
      "shot_any": {
@@ -374,42 +398,42 @@
      }
     },
     "baseline": {
-     "n": 9,
+     "n": 10,
      "shot_any": {
-      "k": 1,
-      "n": 9,
-      "pct": 11.1,
+      "k": 2,
+      "n": 10,
+      "pct": 20.0,
       "wilson95_pct": [
-       2.0,
-       43.5
+       5.7,
+       51.0
       ]
      },
-     "shots_total": 1,
-     "shots_per": 0.111,
-     "xg_total": 0.2834,
-     "xg_per": 0.0315,
+     "shots_total": 2,
+     "shots_per": 0.2,
+     "xg_total": 0.2864,
+     "xg_per": 0.0286,
      "box_arrival": {
       "k": 9,
-      "n": 9,
-      "pct": 100.0,
+      "n": 10,
+      "pct": 90.0,
       "wilson95_pct": [
-       70.1,
-       100
+       59.6,
+       98.2
       ]
      },
-     "opponents_goal_side_median": 3,
-     "opponents_goal_side_mean": 3.67,
-     "box_def_median": 6,
-     "box_atk_median": 3,
-     "nearest_opp_median_m": 3.72,
-     "origin_depth_median_m": 7.3,
+     "opponents_goal_side_median": 2.5,
+     "opponents_goal_side_mean": 3.5,
+     "box_def_median": 6.5,
+     "box_atk_median": 3.5,
+     "nearest_opp_median_m": 3.51,
+     "origin_depth_median_m": 5.95,
      "possession_change_median_sec": 4.5,
      "no_change_n": 1,
      "shots_after_change30": 0,
      "new_setpiece_in_window_n": 0,
-     "first_shot_sec_median": 1.5,
+     "first_shot_sec_median": 1.62,
      "origin_type_class": {
-      "パス": 5,
+      "パス": 6,
       "クロス": 4
      }
     }
@@ -498,45 +522,45 @@
     }
    },
    "16.5m超26.5m以内×ワイド": {
-    "recovery_n": 1,
+    "recovery_n": 2,
     "baseline_n": 10,
     "recovery": {
-     "n": 1,
+     "n": 2,
      "shot_any": {
-      "k": 0,
-      "n": 1,
-      "pct": 0.0,
+      "k": 1,
+      "n": 2,
+      "pct": 50.0,
       "wilson95_pct": [
-       0,
-       79.3
+       9.5,
+       90.5
       ]
      },
-     "shots_total": 0,
-     "shots_per": 0.0,
-     "xg_total": 0,
-     "xg_per": 0.0,
+     "shots_total": 1,
+     "shots_per": 0.5,
+     "xg_total": 0.0164,
+     "xg_per": 0.0082,
      "box_arrival": {
-      "k": 0,
-      "n": 1,
-      "pct": 0.0,
+      "k": 1,
+      "n": 2,
+      "pct": 50.0,
       "wilson95_pct": [
-       0,
-       79.3
+       9.5,
+       90.5
       ]
      },
-     "opponents_goal_side_median": 10,
-     "opponents_goal_side_mean": 10,
-     "box_def_median": 3,
-     "box_atk_median": 2,
-     "nearest_opp_median_m": 7.55,
-     "origin_depth_median_m": 26.4,
-     "possession_change_median_sec": 7.25,
+     "opponents_goal_side_median": 9.0,
+     "opponents_goal_side_mean": 9,
+     "box_def_median": 3.0,
+     "box_atk_median": 1.5,
+     "nearest_opp_median_m": 9.2,
+     "origin_depth_median_m": 24.8,
+     "possession_change_median_sec": 12.25,
      "no_change_n": 0,
      "shots_after_change30": 0,
      "new_setpiece_in_window_n": 0,
-     "first_shot_sec_median": null,
+     "first_shot_sec_median": 15.5,
      "origin_type_class": {
-      "パス": 1
+      "パス": 2
      }
     },
     "baseline": {
@@ -747,7 +771,7 @@
    },
    "26.5m超（ファイナルサード内）×ワイド": {
     "recovery_n": 2,
-    "baseline_n": 13,
+    "baseline_n": 14,
     "recovery": {
      "n": 2,
      "shot_any": {
@@ -788,93 +812,93 @@
      }
     },
     "baseline": {
-     "n": 13,
+     "n": 14,
      "shot_any": {
       "k": 3,
-      "n": 13,
-      "pct": 23.1,
+      "n": 14,
+      "pct": 21.4,
       "wilson95_pct": [
-       8.2,
-       50.3
+       7.6,
+       47.6
       ]
      },
      "shots_total": 3,
-     "shots_per": 0.231,
+     "shots_per": 0.214,
      "xg_total": 0.1296,
-     "xg_per": 0.01,
+     "xg_per": 0.0093,
      "box_arrival": {
       "k": 8,
-      "n": 13,
-      "pct": 61.5,
+      "n": 14,
+      "pct": 57.1,
       "wilson95_pct": [
-       35.5,
-       82.3
+       32.6,
+       78.6
       ]
      },
-     "opponents_goal_side_median": 7,
-     "opponents_goal_side_mean": 7.23,
-     "box_def_median": 1,
-     "box_atk_median": 0,
-     "nearest_opp_median_m": 4.11,
-     "origin_depth_median_m": 29.4,
-     "possession_change_median_sec": 7.75,
+     "opponents_goal_side_median": 7.0,
+     "opponents_goal_side_mean": 7.29,
+     "box_def_median": 1.0,
+     "box_atk_median": 0.0,
+     "nearest_opp_median_m": 3.94,
+     "origin_depth_median_m": 30.35,
+     "possession_change_median_sec": 7.25,
      "no_change_n": 0,
      "shots_after_change30": 0,
      "new_setpiece_in_window_n": 0,
      "first_shot_sec_median": 8.0,
      "origin_type_class": {
-      "パス": 13
+      "パス": 14
      }
     }
    }
   },
   "all_layers_baseline_n": {
    "16.5m以内×ハーフスペース": 1,
-   "16.5m以内×ワイド": 9,
+   "16.5m以内×ワイド": 10,
    "16.5m超26.5m以内×ハーフスペース": 6,
    "16.5m超26.5m以内×ワイド": 10,
    "16.5m超26.5m以内×中央": 5,
    "26.5m超（ファイナルサード内）×ハーフスペース": 11,
-   "26.5m超（ファイナルサード内）×ワイド": 13,
-   "26.5m超（ファイナルサード内）×中央": 4
+   "26.5m超（ファイナルサード内）×ワイド": 14,
+   "26.5m超（ファイナルサード内）×中央": 6
   },
   "recovery_main": {
-   "n": 15,
+   "n": 16,
    "shot_any": {
-    "k": 3,
-    "n": 15,
-    "pct": 20.0,
+    "k": 4,
+    "n": 16,
+    "pct": 25.0,
     "wilson95_pct": [
-     7.0,
-     45.2
+     10.2,
+     49.5
     ]
    },
-   "shots_total": 3,
-   "shots_per": 0.2,
-   "xg_total": 0.2383,
+   "shots_total": 4,
+   "shots_per": 0.25,
+   "xg_total": 0.2547,
    "xg_per": 0.0159,
    "box_arrival": {
-    "k": 13,
-    "n": 15,
-    "pct": 86.7,
+    "k": 14,
+    "n": 16,
+    "pct": 87.5,
     "wilson95_pct": [
-     62.1,
-     96.3
+     64.0,
+     96.5
     ]
    },
-   "opponents_goal_side_median": 11,
-   "opponents_goal_side_mean": 10.07,
-   "box_def_median": 10,
-   "box_atk_median": 6,
-   "nearest_opp_median_m": 7.55,
-   "origin_depth_median_m": 26.4,
-   "possession_change_median_sec": 11.0,
+   "opponents_goal_side_median": 11.0,
+   "opponents_goal_side_mean": 9.94,
+   "box_def_median": 9.5,
+   "box_atk_median": 5.5,
+   "nearest_opp_median_m": 8.12,
+   "origin_depth_median_m": 26.35,
+   "possession_change_median_sec": 11.12,
    "no_change_n": 4,
    "shots_after_change30": 0,
    "new_setpiece_in_window_n": 0,
-   "first_shot_sec_median": 8.5,
+   "first_shot_sec_median": 8.88,
    "origin_type_class": {
-    "パス": 15
+    "パス": 16
    }
   },
   "recovery_outside_final_third_block": {
@@ -917,68 +941,68 @@
    }
   },
   "baseline_general_unadjusted": {
-   "n": 59,
+   "n": 63,
    "shot_any": {
-    "k": 10,
-    "n": 59,
-    "pct": 16.9,
+    "k": 11,
+    "n": 63,
+    "pct": 17.5,
     "wilson95_pct": [
-     9.5,
-     28.5
+     10.0,
+     28.6
     ]
    },
-   "shots_total": 10,
-   "shots_per": 0.169,
-   "xg_total": 1.5147,
-   "xg_per": 0.0257,
+   "shots_total": 11,
+   "shots_per": 0.175,
+   "xg_total": 1.5177,
+   "xg_per": 0.0241,
    "box_arrival": {
-    "k": 37,
-    "n": 59,
-    "pct": 62.7,
+    "k": 38,
+    "n": 63,
+    "pct": 60.3,
     "wilson95_pct": [
-     50.0,
-     73.9
+     48.0,
+     71.5
     ]
    },
    "opponents_goal_side_median": 7,
-   "opponents_goal_side_mean": 6.25,
+   "opponents_goal_side_mean": 6.24,
    "box_def_median": 2,
    "box_atk_median": 0,
-   "nearest_opp_median_m": 3.77,
-   "origin_depth_median_m": 26.0,
-   "possession_change_median_sec": 6.5,
+   "nearest_opp_median_m": 3.72,
+   "origin_depth_median_m": 26.2,
+   "possession_change_median_sec": 6.12,
    "no_change_n": 7,
    "shots_after_change30": 0,
    "new_setpiece_in_window_n": 1,
-   "first_shot_sec_median": 3.62,
+   "first_shot_sec_median": 2.5,
    "origin_type_class": {
-    "パス": 52,
+    "パス": 56,
     "クロス": 5,
     "シュート": 2
    }
   },
   "standardized": {
    "shot_any_pct": {
-    "recovery": 20.0,
-    "baseline": 18.4,
-    "diff_pt": 1.6,
+    "recovery": 25.0,
+    "baseline": 18.9,
+    "diff_pt": 6.1,
     "baseline_ci95_pct": [
-     5.4,
-     35.0
+     6.6,
+     34.3
     ],
     "diff_ci95_pt": [
-     -22.5,
-     26.9
+     -17.7,
+     32.0
     ],
-    "diff_le_zero_share": 0.465
+    "diff_le_zero_share": 0.303
    },
    "shots_per": {
-    "recovery": 0.2,
-    "baseline": 0.184,
-    "diff": 0.016,
+    "recovery": 0.25,
+    "baseline": 0.189,
+    "diff": 0.061,
     "diff_ci95": [
-     -0.225,
-     0.269
+     -0.177,
+     0.32
     ]
    },
    "xg_per": {
@@ -986,17 +1010,17 @@
     "baseline": 0.0334,
     "diff": -0.0175,
     "baseline_ci95": [
-     0.0035,
-     0.0918
+     0.0043,
+     0.0876
     ],
     "diff_ci95": [
-     -0.075,
-     0.0228
+     -0.0713,
+     0.0212
     ]
    },
-   "expected_shot_corners_under_baseline": 2.76,
-   "expected_xg_under_baseline": 0.5008,
-   "one_corner_pt": 6.7,
+   "expected_shot_corners_under_baseline": 3.02,
+   "expected_xg_under_baseline": 0.535,
+   "one_corner_pt": 6.2,
    "bootstrap_n": 4000,
    "seed": 20261211
   }
@@ -1004,16 +1028,99 @@
  "opp_contrast": {
   "window": "main30",
   "layer_key": "layer",
-  "recovery_total": 10,
-  "recovery_in_main": 8,
-  "recovery_outside_final_third": 2,
+  "recovery_total": 12,
+  "recovery_in_main": 9,
+  "recovery_outside_final_third": 3,
   "recovery_layer_without_baseline": 0,
-  "baseline_total": 31,
-  "baseline_in_used_layers": 19,
+  "baseline_total": 35,
+  "baseline_in_used_layers": 27,
   "layers": {
-   "16.5m以内×ワイド": {
+   "16.5m以内×ハーフスペース": {
     "recovery_n": 1,
     "baseline_n": 5,
+    "recovery": {
+     "n": 1,
+     "shot_any": {
+      "k": 0,
+      "n": 1,
+      "pct": 0.0,
+      "wilson95_pct": [
+       0,
+       79.3
+      ]
+     },
+     "shots_total": 0,
+     "shots_per": 0.0,
+     "xg_total": 0,
+     "xg_per": 0.0,
+     "box_arrival": {
+      "k": 1,
+      "n": 1,
+      "pct": 100.0,
+      "wilson95_pct": [
+       20.7,
+       100
+      ]
+     },
+     "opponents_goal_side_median": 10,
+     "opponents_goal_side_mean": 10,
+     "box_def_median": 11,
+     "box_atk_median": 7,
+     "nearest_opp_median_m": 4.34,
+     "origin_depth_median_m": 14.8,
+     "possession_change_median_sec": 8.75,
+     "no_change_n": 0,
+     "shots_after_change30": 0,
+     "new_setpiece_in_window_n": 0,
+     "first_shot_sec_median": null,
+     "origin_type_class": {
+      "パス": 1
+     }
+    },
+    "baseline": {
+     "n": 5,
+     "shot_any": {
+      "k": 0,
+      "n": 5,
+      "pct": 0.0,
+      "wilson95_pct": [
+       0,
+       43.4
+      ]
+     },
+     "shots_total": 0,
+     "shots_per": 0.0,
+     "xg_total": 0,
+     "xg_per": 0.0,
+     "box_arrival": {
+      "k": 5,
+      "n": 5,
+      "pct": 100.0,
+      "wilson95_pct": [
+       56.6,
+       100
+      ]
+     },
+     "opponents_goal_side_median": 5,
+     "opponents_goal_side_mean": 4.6,
+     "box_def_median": 9,
+     "box_atk_median": 4,
+     "nearest_opp_median_m": 3.42,
+     "origin_depth_median_m": 9.8,
+     "possession_change_median_sec": 2.5,
+     "no_change_n": 0,
+     "shots_after_change30": 0,
+     "new_setpiece_in_window_n": 0,
+     "first_shot_sec_median": null,
+     "origin_type_class": {
+      "クロス": 2,
+      "パス": 3
+     }
+    }
+   },
+   "16.5m以内×ワイド": {
+    "recovery_n": 1,
+    "baseline_n": 6,
     "recovery": {
      "n": 1,
      "shot_any": {
@@ -1054,43 +1161,43 @@
      }
     },
     "baseline": {
-     "n": 5,
+     "n": 6,
      "shot_any": {
       "k": 1,
-      "n": 5,
-      "pct": 20.0,
+      "n": 6,
+      "pct": 16.7,
       "wilson95_pct": [
-       3.6,
-       62.4
+       3.0,
+       56.4
       ]
      },
      "shots_total": 1,
-     "shots_per": 0.2,
+     "shots_per": 0.167,
      "xg_total": 0.1414,
-     "xg_per": 0.0283,
+     "xg_per": 0.0236,
      "box_arrival": {
       "k": 5,
-      "n": 5,
-      "pct": 100.0,
+      "n": 6,
+      "pct": 83.3,
       "wilson95_pct": [
-       56.6,
-       100
+       43.6,
+       97.0
       ]
      },
-     "opponents_goal_side_median": 2,
-     "opponents_goal_side_mean": 3.4,
-     "box_def_median": 5,
-     "box_atk_median": 3,
-     "nearest_opp_median_m": 2.89,
-     "origin_depth_median_m": 14.6,
-     "possession_change_median_sec": 3.75,
+     "opponents_goal_side_median": 2.5,
+     "opponents_goal_side_mean": 3.33,
+     "box_def_median": 4.5,
+     "box_atk_median": 3.0,
+     "nearest_opp_median_m": 2.9,
+     "origin_depth_median_m": 10.6,
+     "possession_change_median_sec": 3.25,
      "no_change_n": 1,
      "shots_after_change30": 0,
      "new_setpiece_in_window_n": 0,
      "first_shot_sec_median": 1.75,
      "origin_type_class": {
       "クロス": 4,
-      "パス": 1
+      "パス": 2
      }
     }
    },
@@ -1343,7 +1450,7 @@
    },
    "26.5m超（ファイナルサード内）×ワイド": {
     "recovery_n": 1,
-    "baseline_n": 7,
+    "baseline_n": 9,
     "recovery": {
      "n": 1,
      "shot_any": {
@@ -1384,14 +1491,14 @@
      }
     },
     "baseline": {
-     "n": 7,
+     "n": 9,
      "shot_any": {
       "k": 0,
-      "n": 7,
+      "n": 9,
       "pct": 0.0,
       "wilson95_pct": [
        0,
-       35.4
+       29.9
       ]
      },
      "shots_total": 0,
@@ -1400,91 +1507,91 @@
      "xg_per": 0.0,
      "box_arrival": {
       "k": 2,
-      "n": 7,
-      "pct": 28.6,
+      "n": 9,
+      "pct": 22.2,
       "wilson95_pct": [
-       8.2,
-       64.1
+       6.3,
+       54.7
       ]
      },
-     "opponents_goal_side_median": 7,
-     "opponents_goal_side_mean": 7.29,
-     "box_def_median": 1,
+     "opponents_goal_side_median": 9,
+     "opponents_goal_side_mean": 7.67,
+     "box_def_median": 3,
      "box_atk_median": 0,
-     "nearest_opp_median_m": 3.76,
-     "origin_depth_median_m": 29.7,
-     "possession_change_median_sec": 20.25,
+     "nearest_opp_median_m": 3.3,
+     "origin_depth_median_m": 30.1,
+     "possession_change_median_sec": 13.75,
      "no_change_n": 2,
      "shots_after_change30": 0,
      "new_setpiece_in_window_n": 0,
      "first_shot_sec_median": null,
      "origin_type_class": {
-      "パス": 7
+      "パス": 9
      }
     }
    }
   },
   "all_layers_baseline_n": {
-   "16.5m以内×ハーフスペース": 4,
-   "16.5m以内×ワイド": 5,
+   "16.5m以内×ハーフスペース": 5,
+   "16.5m以内×ワイド": 6,
    "16.5m以内×中央": 1,
    "16.5m超26.5m以内×ハーフスペース": 3,
    "16.5m超26.5m以内×ワイド": 1,
    "16.5m超26.5m以内×中央": 2,
    "26.5m超（ファイナルサード内）×ハーフスペース": 3,
-   "26.5m超（ファイナルサード内）×ワイド": 7,
+   "26.5m超（ファイナルサード内）×ワイド": 9,
    "26.5m超（ファイナルサード内）×中央": 5
   },
   "recovery_main": {
-   "n": 8,
+   "n": 9,
    "shot_any": {
     "k": 4,
-    "n": 8,
-    "pct": 50.0,
+    "n": 9,
+    "pct": 44.4,
     "wilson95_pct": [
-     21.5,
-     78.5
+     18.9,
+     73.3
     ]
    },
    "shots_total": 5,
-   "shots_per": 0.625,
+   "shots_per": 0.556,
    "xg_total": 1.3218,
-   "xg_per": 0.1652,
+   "xg_per": 0.1469,
    "box_arrival": {
-    "k": 8,
-    "n": 8,
+    "k": 9,
+    "n": 9,
     "pct": 100.0,
     "wilson95_pct": [
-     67.6,
+     70.1,
      100
     ]
    },
-   "opponents_goal_side_median": 10.0,
-   "opponents_goal_side_mean": 10.12,
-   "box_def_median": 11.0,
-   "box_atk_median": 6.0,
-   "nearest_opp_median_m": 6.22,
-   "origin_depth_median_m": 10.2,
-   "possession_change_median_sec": 4.62,
+   "opponents_goal_side_median": 10,
+   "opponents_goal_side_mean": 10.11,
+   "box_def_median": 11,
+   "box_atk_median": 6,
+   "nearest_opp_median_m": 4.88,
+   "origin_depth_median_m": 10.7,
+   "possession_change_median_sec": 5.75,
    "no_change_n": 4,
    "shots_after_change30": 0,
    "new_setpiece_in_window_n": 0,
    "first_shot_sec_median": 2.38,
    "origin_type_class": {
-    "パス": 6,
+    "パス": 7,
     "クロス": 1,
     "シュート": 1
    }
   },
   "recovery_outside_final_third_block": {
-   "n": 2,
+   "n": 3,
    "shot_any": {
     "k": 0,
-    "n": 2,
+    "n": 3,
     "pct": 0.0,
     "wilson95_pct": [
      0,
-     65.8
+     56.2
     ]
    },
    "shots_total": 0,
@@ -1493,54 +1600,54 @@
    "xg_per": 0.0,
    "box_arrival": {
     "k": 1,
-    "n": 2,
-    "pct": 50.0,
+    "n": 3,
+    "pct": 33.3,
     "wilson95_pct": [
-     9.5,
-     90.5
+     6.1,
+     79.2
     ]
    },
-   "opponents_goal_side_median": 11.0,
+   "opponents_goal_side_median": 11,
    "opponents_goal_side_mean": 11,
-   "box_def_median": 7.0,
-   "box_atk_median": 2.0,
-   "nearest_opp_median_m": 11.04,
-   "origin_depth_median_m": 40.4,
-   "possession_change_median_sec": 22.12,
+   "box_def_median": 4,
+   "box_atk_median": 1,
+   "nearest_opp_median_m": 10.55,
+   "origin_depth_median_m": 43.7,
+   "possession_change_median_sec": 22.0,
    "no_change_n": 0,
    "shots_after_change30": 0,
    "new_setpiece_in_window_n": 0,
    "first_shot_sec_median": null,
    "origin_type_class": {
-    "パス": 2
+    "パス": 3
    }
   },
   "baseline_general_unadjusted": {
-   "n": 31,
+   "n": 35,
    "shot_any": {
     "k": 6,
-    "n": 31,
-    "pct": 19.4,
+    "n": 35,
+    "pct": 17.1,
     "wilson95_pct": [
-     9.2,
-     36.3
+     8.1,
+     32.7
     ]
    },
    "shots_total": 6,
-   "shots_per": 0.194,
+   "shots_per": 0.171,
    "xg_total": 0.7532,
-   "xg_per": 0.0243,
+   "xg_per": 0.0215,
    "box_arrival": {
-    "k": 22,
-    "n": 31,
-    "pct": 71.0,
+    "k": 23,
+    "n": 35,
+    "pct": 65.7,
     "wilson95_pct": [
-     53.4,
-     83.9
+     49.2,
+     79.2
     ]
    },
    "opponents_goal_side_median": 5,
-   "opponents_goal_side_mean": 5.71,
+   "opponents_goal_side_mean": 5.83,
    "box_def_median": 4,
    "box_atk_median": 2,
    "nearest_opp_median_m": 3.1,
@@ -1551,51 +1658,51 @@
    "new_setpiece_in_window_n": 0,
    "first_shot_sec_median": 3.25,
    "origin_type_class": {
-    "パス": 23,
+    "パス": 27,
     "クロス": 6,
     "シュート": 2
    }
   },
   "standardized": {
    "shot_any_pct": {
-    "recovery": 50.0,
-    "baseline": 60.8,
-    "diff_pt": -10.8,
+    "recovery": 44.4,
+    "baseline": 53.7,
+    "diff_pt": -9.3,
     "baseline_ci95_pct": [
-     25.0,
-     90.0
+     22.2,
+     85.2
     ],
     "diff_ci95_pt": [
-     -50.0,
-     32.5
+     -44.4,
+     25.9
     ],
-    "diff_le_zero_share": 0.723
+    "diff_le_zero_share": 0.739
    },
    "shots_per": {
-    "recovery": 0.625,
-    "baseline": 0.608,
-    "diff": 0.017,
+    "recovery": 0.556,
+    "baseline": 0.537,
+    "diff": 0.019,
     "diff_ci95": [
-     -0.5,
-     0.5
+     -0.444,
+     0.444
     ]
    },
    "xg_per": {
-    "recovery": 0.1652,
-    "baseline": 0.1552,
-    "diff": 0.01,
+    "recovery": 0.1469,
+    "baseline": 0.1374,
+    "diff": 0.0094,
     "baseline_ci95": [
-     0.0585,
-     0.2483
+     0.0479,
+     0.2258
     ],
     "diff_ci95": [
-     -0.142,
-     0.1703
+     -0.1289,
+     0.1481
     ]
    },
-   "expected_shot_corners_under_baseline": 4.87,
-   "expected_xg_under_baseline": 1.2415,
-   "one_corner_pt": 12.5,
+   "expected_shot_corners_under_baseline": 4.83,
+   "expected_xg_under_baseline": 1.2368,
+   "one_corner_pt": 11.1,
    "bootstrap_n": 4000,
    "seed": 20261211
   }
@@ -1604,12 +1711,12 @@
   "window15": {
    "window": "main15",
    "layer_key": "layer",
-   "recovery_total": 27,
-   "recovery_in_main": 15,
+   "recovery_total": 29,
+   "recovery_in_main": 16,
    "recovery_outside_final_third": 9,
-   "recovery_layer_without_baseline": 3,
-   "baseline_total": 59,
-   "baseline_in_used_layers": 55,
+   "recovery_layer_without_baseline": 4,
+   "baseline_total": 63,
+   "baseline_in_used_layers": 57,
    "layers": {
     "16.5m以内×ハーフスペース": {
      "recovery_n": 1,
@@ -1695,7 +1802,7 @@
     },
     "16.5m以内×ワイド": {
      "recovery_n": 1,
-     "baseline_n": 9,
+     "baseline_n": 10,
      "recovery": {
       "n": 1,
       "shot_any": {
@@ -1736,42 +1843,42 @@
       }
      },
      "baseline": {
-      "n": 9,
+      "n": 10,
       "shot_any": {
-       "k": 1,
-       "n": 9,
-       "pct": 11.1,
+       "k": 2,
+       "n": 10,
+       "pct": 20.0,
        "wilson95_pct": [
-        2.0,
-        43.5
+        5.7,
+        51.0
        ]
       },
-      "shots_total": 1,
-      "shots_per": 0.111,
-      "xg_total": 0.2834,
-      "xg_per": 0.0315,
+      "shots_total": 2,
+      "shots_per": 0.2,
+      "xg_total": 0.2864,
+      "xg_per": 0.0286,
       "box_arrival": {
        "k": 9,
-       "n": 9,
-       "pct": 100.0,
+       "n": 10,
+       "pct": 90.0,
        "wilson95_pct": [
-        70.1,
-        100
+        59.6,
+        98.2
        ]
       },
-      "opponents_goal_side_median": 3,
-      "opponents_goal_side_mean": 3.67,
-      "box_def_median": 6,
-      "box_atk_median": 3,
-      "nearest_opp_median_m": 3.72,
-      "origin_depth_median_m": 7.3,
+      "opponents_goal_side_median": 2.5,
+      "opponents_goal_side_mean": 3.5,
+      "box_def_median": 6.5,
+      "box_atk_median": 3.5,
+      "nearest_opp_median_m": 3.51,
+      "origin_depth_median_m": 5.95,
       "possession_change_median_sec": 4.5,
       "no_change_n": 1,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": 1.5,
+      "first_shot_sec_median": 1.62,
       "origin_type_class": {
-       "パス": 5,
+       "パス": 6,
        "クロス": 4
       }
      }
@@ -1860,17 +1967,17 @@
      }
     },
     "16.5m超26.5m以内×ワイド": {
-     "recovery_n": 1,
+     "recovery_n": 2,
      "baseline_n": 10,
      "recovery": {
-      "n": 1,
+      "n": 2,
       "shot_any": {
        "k": 0,
-       "n": 1,
+       "n": 2,
        "pct": 0.0,
        "wilson95_pct": [
         0,
-        79.3
+        65.8
        ]
       },
       "shots_total": 0,
@@ -1878,27 +1985,27 @@
       "xg_total": 0,
       "xg_per": 0.0,
       "box_arrival": {
-       "k": 0,
-       "n": 1,
-       "pct": 0.0,
+       "k": 1,
+       "n": 2,
+       "pct": 50.0,
        "wilson95_pct": [
-        0,
-        79.3
+        9.5,
+        90.5
        ]
       },
-      "opponents_goal_side_median": 10,
-      "opponents_goal_side_mean": 10,
-      "box_def_median": 3,
-      "box_atk_median": 2,
-      "nearest_opp_median_m": 7.55,
-      "origin_depth_median_m": 26.4,
-      "possession_change_median_sec": 7.25,
+      "opponents_goal_side_median": 9.0,
+      "opponents_goal_side_mean": 9,
+      "box_def_median": 3.0,
+      "box_atk_median": 1.5,
+      "nearest_opp_median_m": 9.2,
+      "origin_depth_median_m": 24.8,
+      "possession_change_median_sec": 12.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": null,
+      "first_shot_sec_median": 15.5,
       "origin_type_class": {
-       "パス": 1
+       "パス": 2
       }
      },
      "baseline": {
@@ -2109,7 +2216,7 @@
     },
     "26.5m超（ファイナルサード内）×ワイド": {
      "recovery_n": 2,
-     "baseline_n": 13,
+     "baseline_n": 14,
      "recovery": {
       "n": 2,
       "shot_any": {
@@ -2150,93 +2257,93 @@
       }
      },
      "baseline": {
-      "n": 13,
+      "n": 14,
       "shot_any": {
        "k": 3,
-       "n": 13,
-       "pct": 23.1,
+       "n": 14,
+       "pct": 21.4,
        "wilson95_pct": [
-        8.2,
-        50.3
+        7.6,
+        47.6
        ]
       },
       "shots_total": 3,
-      "shots_per": 0.231,
+      "shots_per": 0.214,
       "xg_total": 0.1296,
-      "xg_per": 0.01,
+      "xg_per": 0.0093,
       "box_arrival": {
        "k": 8,
-       "n": 13,
-       "pct": 61.5,
+       "n": 14,
+       "pct": 57.1,
        "wilson95_pct": [
-        35.5,
-        82.3
+        32.6,
+        78.6
        ]
       },
-      "opponents_goal_side_median": 7,
-      "opponents_goal_side_mean": 7.23,
-      "box_def_median": 1,
-      "box_atk_median": 0,
-      "nearest_opp_median_m": 4.11,
-      "origin_depth_median_m": 29.4,
-      "possession_change_median_sec": 7.75,
+      "opponents_goal_side_median": 7.0,
+      "opponents_goal_side_mean": 7.29,
+      "box_def_median": 1.0,
+      "box_atk_median": 0.0,
+      "nearest_opp_median_m": 3.94,
+      "origin_depth_median_m": 30.35,
+      "possession_change_median_sec": 7.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
       "first_shot_sec_median": 8.0,
       "origin_type_class": {
-       "パス": 13
+       "パス": 14
       }
      }
     }
    },
    "all_layers_baseline_n": {
     "16.5m以内×ハーフスペース": 1,
-    "16.5m以内×ワイド": 9,
+    "16.5m以内×ワイド": 10,
     "16.5m超26.5m以内×ハーフスペース": 6,
     "16.5m超26.5m以内×ワイド": 10,
     "16.5m超26.5m以内×中央": 5,
     "26.5m超（ファイナルサード内）×ハーフスペース": 11,
-    "26.5m超（ファイナルサード内）×ワイド": 13,
-    "26.5m超（ファイナルサード内）×中央": 4
+    "26.5m超（ファイナルサード内）×ワイド": 14,
+    "26.5m超（ファイナルサード内）×中央": 6
    },
    "recovery_main": {
-    "n": 15,
+    "n": 16,
     "shot_any": {
      "k": 3,
-     "n": 15,
-     "pct": 20.0,
+     "n": 16,
+     "pct": 18.8,
      "wilson95_pct": [
-      7.0,
-      45.2
+      6.6,
+      43.0
      ]
     },
     "shots_total": 3,
-    "shots_per": 0.2,
+    "shots_per": 0.188,
     "xg_total": 0.2383,
-    "xg_per": 0.0159,
+    "xg_per": 0.0149,
     "box_arrival": {
-     "k": 13,
-     "n": 15,
-     "pct": 86.7,
+     "k": 14,
+     "n": 16,
+     "pct": 87.5,
      "wilson95_pct": [
-      62.1,
-      96.3
+      64.0,
+      96.5
      ]
     },
-    "opponents_goal_side_median": 11,
-    "opponents_goal_side_mean": 10.07,
-    "box_def_median": 10,
-    "box_atk_median": 6,
-    "nearest_opp_median_m": 7.55,
-    "origin_depth_median_m": 26.4,
-    "possession_change_median_sec": 11.0,
+    "opponents_goal_side_median": 11.0,
+    "opponents_goal_side_mean": 9.94,
+    "box_def_median": 9.5,
+    "box_atk_median": 5.5,
+    "nearest_opp_median_m": 8.12,
+    "origin_depth_median_m": 26.35,
+    "possession_change_median_sec": 11.12,
     "no_change_n": 4,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 0,
-    "first_shot_sec_median": 8.5,
+    "first_shot_sec_median": 8.88,
     "origin_type_class": {
-     "パス": 15
+     "パス": 16
     }
    },
    "recovery_outside_final_third_block": {
@@ -2279,86 +2386,86 @@
     }
    },
    "baseline_general_unadjusted": {
-    "n": 59,
+    "n": 63,
     "shot_any": {
-     "k": 9,
-     "n": 59,
-     "pct": 15.3,
+     "k": 10,
+     "n": 63,
+     "pct": 15.9,
      "wilson95_pct": [
-      8.2,
-      26.5
+      8.9,
+      26.8
      ]
     },
-    "shots_total": 9,
-    "shots_per": 0.153,
-    "xg_total": 1.367,
-    "xg_per": 0.0232,
+    "shots_total": 10,
+    "shots_per": 0.159,
+    "xg_total": 1.37,
+    "xg_per": 0.0217,
     "box_arrival": {
-     "k": 37,
-     "n": 59,
-     "pct": 62.7,
+     "k": 38,
+     "n": 63,
+     "pct": 60.3,
      "wilson95_pct": [
-      50.0,
-      73.9
+      48.0,
+      71.5
      ]
     },
     "opponents_goal_side_median": 7,
-    "opponents_goal_side_mean": 6.25,
+    "opponents_goal_side_mean": 6.24,
     "box_def_median": 2,
     "box_atk_median": 0,
-    "nearest_opp_median_m": 3.77,
-    "origin_depth_median_m": 26.0,
-    "possession_change_median_sec": 6.5,
+    "nearest_opp_median_m": 3.72,
+    "origin_depth_median_m": 26.2,
+    "possession_change_median_sec": 6.12,
     "no_change_n": 7,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 1,
-    "first_shot_sec_median": 3.62,
+    "first_shot_sec_median": 2.5,
     "origin_type_class": {
-     "パス": 52,
+     "パス": 56,
      "クロス": 5,
      "シュート": 2
     }
    },
    "standardized": {
     "shot_any_pct": {
-     "recovery": 20.0,
-     "baseline": 15.4,
-     "diff_pt": 4.6,
+     "recovery": 18.8,
+     "baseline": 16.0,
+     "diff_pt": 2.7,
      "baseline_ci95_pct": [
-      4.1,
-      31.7
+      4.4,
+      31.2
      ],
      "diff_ci95_pt": [
-      -18.9,
-      30.3
+      -19.5,
+      26.7
      ],
-     "diff_le_zero_share": 0.37
+     "diff_le_zero_share": 0.398
     },
     "shots_per": {
-     "recovery": 0.2,
-     "baseline": 0.154,
-     "diff": 0.046,
+     "recovery": 0.188,
+     "baseline": 0.16,
+     "diff": 0.027,
      "diff_ci95": [
-      -0.189,
-      0.303
+      -0.195,
+      0.267
      ]
     },
     "xg_per": {
-     "recovery": 0.0159,
-     "baseline": 0.0289,
-     "diff": -0.013,
+     "recovery": 0.0149,
+     "baseline": 0.0292,
+     "diff": -0.0143,
      "baseline_ci95": [
-      0.002,
-      0.0895
+      0.0024,
+      0.0833
      ],
      "diff_ci95": [
-      -0.0717,
-      0.0251
+      -0.0668,
+      0.023
      ]
     },
-    "expected_shot_corners_under_baseline": 2.31,
-    "expected_xg_under_baseline": 0.4337,
-    "one_corner_pt": 6.7,
+    "expected_shot_corners_under_baseline": 2.56,
+    "expected_xg_under_baseline": 0.4678,
+    "one_corner_pt": 6.2,
     "bootstrap_n": 2000,
     "seed": 20261211
    }
@@ -2366,12 +2473,12 @@
   "event_cut30": {
    "window": "event_cut30",
    "layer_key": "layer",
-   "recovery_total": 27,
-   "recovery_in_main": 15,
+   "recovery_total": 29,
+   "recovery_in_main": 16,
    "recovery_outside_final_third": 9,
-   "recovery_layer_without_baseline": 3,
-   "baseline_total": 59,
-   "baseline_in_used_layers": 55,
+   "recovery_layer_without_baseline": 4,
+   "baseline_total": 63,
+   "baseline_in_used_layers": 57,
    "layers": {
     "16.5m以内×ハーフスペース": {
      "recovery_n": 1,
@@ -2457,7 +2564,7 @@
     },
     "16.5m以内×ワイド": {
      "recovery_n": 1,
-     "baseline_n": 9,
+     "baseline_n": 10,
      "recovery": {
       "n": 1,
       "shot_any": {
@@ -2498,42 +2605,42 @@
       }
      },
      "baseline": {
-      "n": 9,
+      "n": 10,
       "shot_any": {
-       "k": 1,
-       "n": 9,
-       "pct": 11.1,
+       "k": 2,
+       "n": 10,
+       "pct": 20.0,
        "wilson95_pct": [
-        2.0,
-        43.5
+        5.7,
+        51.0
        ]
       },
-      "shots_total": 1,
-      "shots_per": 0.111,
-      "xg_total": 0.2834,
-      "xg_per": 0.0315,
+      "shots_total": 2,
+      "shots_per": 0.2,
+      "xg_total": 0.2864,
+      "xg_per": 0.0286,
       "box_arrival": {
        "k": 9,
-       "n": 9,
-       "pct": 100.0,
+       "n": 10,
+       "pct": 90.0,
        "wilson95_pct": [
-        70.1,
-        100
+        59.6,
+        98.2
        ]
       },
-      "opponents_goal_side_median": 3,
-      "opponents_goal_side_mean": 3.67,
-      "box_def_median": 6,
-      "box_atk_median": 3,
-      "nearest_opp_median_m": 3.72,
-      "origin_depth_median_m": 7.3,
+      "opponents_goal_side_median": 2.5,
+      "opponents_goal_side_mean": 3.5,
+      "box_def_median": 6.5,
+      "box_atk_median": 3.5,
+      "nearest_opp_median_m": 3.51,
+      "origin_depth_median_m": 5.95,
       "possession_change_median_sec": 4.5,
       "no_change_n": 1,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": 1.5,
+      "first_shot_sec_median": 1.62,
       "origin_type_class": {
-       "パス": 5,
+       "パス": 6,
        "クロス": 4
       }
      }
@@ -2622,17 +2729,17 @@
      }
     },
     "16.5m超26.5m以内×ワイド": {
-     "recovery_n": 1,
+     "recovery_n": 2,
      "baseline_n": 10,
      "recovery": {
-      "n": 1,
+      "n": 2,
       "shot_any": {
        "k": 0,
-       "n": 1,
+       "n": 2,
        "pct": 0.0,
        "wilson95_pct": [
         0,
-        79.3
+        65.8
        ]
       },
       "shots_total": 0,
@@ -2640,27 +2747,27 @@
       "xg_total": 0,
       "xg_per": 0.0,
       "box_arrival": {
-       "k": 0,
-       "n": 1,
-       "pct": 0.0,
+       "k": 1,
+       "n": 2,
+       "pct": 50.0,
        "wilson95_pct": [
-        0,
-        79.3
+        9.5,
+        90.5
        ]
       },
-      "opponents_goal_side_median": 10,
-      "opponents_goal_side_mean": 10,
-      "box_def_median": 3,
-      "box_atk_median": 2,
-      "nearest_opp_median_m": 7.55,
-      "origin_depth_median_m": 26.4,
-      "possession_change_median_sec": 7.25,
+      "opponents_goal_side_median": 9.0,
+      "opponents_goal_side_mean": 9,
+      "box_def_median": 3.0,
+      "box_atk_median": 1.5,
+      "nearest_opp_median_m": 9.2,
+      "origin_depth_median_m": 24.8,
+      "possession_change_median_sec": 12.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": null,
+      "first_shot_sec_median": 15.5,
       "origin_type_class": {
-       "パス": 1
+       "パス": 2
       }
      },
      "baseline": {
@@ -2871,7 +2978,7 @@
     },
     "26.5m超（ファイナルサード内）×ワイド": {
      "recovery_n": 2,
-     "baseline_n": 13,
+     "baseline_n": 14,
      "recovery": {
       "n": 2,
       "shot_any": {
@@ -2912,93 +3019,93 @@
       }
      },
      "baseline": {
-      "n": 13,
+      "n": 14,
       "shot_any": {
        "k": 3,
-       "n": 13,
-       "pct": 23.1,
+       "n": 14,
+       "pct": 21.4,
        "wilson95_pct": [
-        8.2,
-        50.3
+        7.6,
+        47.6
        ]
       },
       "shots_total": 3,
-      "shots_per": 0.231,
+      "shots_per": 0.214,
       "xg_total": 0.1296,
-      "xg_per": 0.01,
+      "xg_per": 0.0093,
       "box_arrival": {
        "k": 8,
-       "n": 13,
-       "pct": 61.5,
+       "n": 14,
+       "pct": 57.1,
        "wilson95_pct": [
-        35.5,
-        82.3
+        32.6,
+        78.6
        ]
       },
-      "opponents_goal_side_median": 7,
-      "opponents_goal_side_mean": 7.23,
-      "box_def_median": 1,
-      "box_atk_median": 0,
-      "nearest_opp_median_m": 4.11,
-      "origin_depth_median_m": 29.4,
-      "possession_change_median_sec": 7.75,
+      "opponents_goal_side_median": 7.0,
+      "opponents_goal_side_mean": 7.29,
+      "box_def_median": 1.0,
+      "box_atk_median": 0.0,
+      "nearest_opp_median_m": 3.94,
+      "origin_depth_median_m": 30.35,
+      "possession_change_median_sec": 7.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
       "first_shot_sec_median": 8.0,
       "origin_type_class": {
-       "パス": 13
+       "パス": 14
       }
      }
     }
    },
    "all_layers_baseline_n": {
     "16.5m以内×ハーフスペース": 1,
-    "16.5m以内×ワイド": 9,
+    "16.5m以内×ワイド": 10,
     "16.5m超26.5m以内×ハーフスペース": 6,
     "16.5m超26.5m以内×ワイド": 10,
     "16.5m超26.5m以内×中央": 5,
     "26.5m超（ファイナルサード内）×ハーフスペース": 11,
-    "26.5m超（ファイナルサード内）×ワイド": 13,
-    "26.5m超（ファイナルサード内）×中央": 4
+    "26.5m超（ファイナルサード内）×ワイド": 14,
+    "26.5m超（ファイナルサード内）×中央": 6
    },
    "recovery_main": {
-    "n": 15,
+    "n": 16,
     "shot_any": {
      "k": 3,
-     "n": 15,
-     "pct": 20.0,
+     "n": 16,
+     "pct": 18.8,
      "wilson95_pct": [
-      7.0,
-      45.2
+      6.6,
+      43.0
      ]
     },
     "shots_total": 3,
-    "shots_per": 0.2,
+    "shots_per": 0.188,
     "xg_total": 0.2383,
-    "xg_per": 0.0159,
+    "xg_per": 0.0149,
     "box_arrival": {
-     "k": 13,
-     "n": 15,
-     "pct": 86.7,
+     "k": 14,
+     "n": 16,
+     "pct": 87.5,
      "wilson95_pct": [
-      62.1,
-      96.3
+      64.0,
+      96.5
      ]
     },
-    "opponents_goal_side_median": 11,
-    "opponents_goal_side_mean": 10.07,
-    "box_def_median": 10,
-    "box_atk_median": 6,
-    "nearest_opp_median_m": 7.55,
-    "origin_depth_median_m": 26.4,
-    "possession_change_median_sec": 11.0,
+    "opponents_goal_side_median": 11.0,
+    "opponents_goal_side_mean": 9.94,
+    "box_def_median": 9.5,
+    "box_atk_median": 5.5,
+    "nearest_opp_median_m": 8.12,
+    "origin_depth_median_m": 26.35,
+    "possession_change_median_sec": 11.12,
     "no_change_n": 4,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 0,
-    "first_shot_sec_median": 8.5,
+    "first_shot_sec_median": 8.88,
     "origin_type_class": {
-     "パス": 15
+     "パス": 16
     }
    },
    "recovery_outside_final_third_block": {
@@ -3041,86 +3148,86 @@
     }
    },
    "baseline_general_unadjusted": {
-    "n": 59,
+    "n": 63,
     "shot_any": {
-     "k": 10,
-     "n": 59,
-     "pct": 16.9,
+     "k": 11,
+     "n": 63,
+     "pct": 17.5,
      "wilson95_pct": [
-      9.5,
-      28.5
+      10.0,
+      28.6
      ]
     },
-    "shots_total": 10,
-    "shots_per": 0.169,
-    "xg_total": 1.5147,
-    "xg_per": 0.0257,
+    "shots_total": 11,
+    "shots_per": 0.175,
+    "xg_total": 1.5177,
+    "xg_per": 0.0241,
     "box_arrival": {
-     "k": 37,
-     "n": 59,
-     "pct": 62.7,
+     "k": 38,
+     "n": 63,
+     "pct": 60.3,
      "wilson95_pct": [
-      50.0,
-      73.9
+      48.0,
+      71.5
      ]
     },
     "opponents_goal_side_median": 7,
-    "opponents_goal_side_mean": 6.25,
+    "opponents_goal_side_mean": 6.24,
     "box_def_median": 2,
     "box_atk_median": 0,
-    "nearest_opp_median_m": 3.77,
-    "origin_depth_median_m": 26.0,
-    "possession_change_median_sec": 6.5,
+    "nearest_opp_median_m": 3.72,
+    "origin_depth_median_m": 26.2,
+    "possession_change_median_sec": 6.12,
     "no_change_n": 7,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 1,
-    "first_shot_sec_median": 3.62,
+    "first_shot_sec_median": 2.5,
     "origin_type_class": {
-     "パス": 52,
+     "パス": 56,
      "クロス": 5,
      "シュート": 2
     }
    },
    "standardized": {
     "shot_any_pct": {
-     "recovery": 20.0,
-     "baseline": 18.4,
-     "diff_pt": 1.6,
+     "recovery": 18.8,
+     "baseline": 18.9,
+     "diff_pt": -0.1,
      "baseline_ci95_pct": [
-      6.0,
-      35.0
+      6.3,
+      34.3
      ],
      "diff_ci95_pt": [
-      -22.5,
-      27.8
+      -22.3,
+      25.1
      ],
-     "diff_le_zero_share": 0.467
+     "diff_le_zero_share": 0.501
     },
     "shots_per": {
-     "recovery": 0.2,
-     "baseline": 0.184,
-     "diff": 0.016,
+     "recovery": 0.188,
+     "baseline": 0.189,
+     "diff": -0.001,
      "diff_ci95": [
-      -0.225,
-      0.278
+      -0.223,
+      0.251
      ]
     },
     "xg_per": {
-     "recovery": 0.0159,
+     "recovery": 0.0149,
      "baseline": 0.0334,
-     "diff": -0.0175,
+     "diff": -0.0185,
      "baseline_ci95": [
-      0.0039,
-      0.0933
+      0.004,
+      0.0879
      ],
      "diff_ci95": [
-      -0.075,
-      0.0217
+      -0.0713,
+      0.0198
      ]
     },
-    "expected_shot_corners_under_baseline": 2.76,
-    "expected_xg_under_baseline": 0.5008,
-    "one_corner_pt": 6.7,
+    "expected_shot_corners_under_baseline": 3.02,
+    "expected_xg_under_baseline": 0.535,
+    "one_corner_pt": 6.2,
     "bootstrap_n": 2000,
     "seed": 20261211
    }
@@ -3128,12 +3235,12 @@
   "before_new_setpiece30": {
    "window": "before_setpiece30",
    "layer_key": "layer",
-   "recovery_total": 27,
-   "recovery_in_main": 15,
+   "recovery_total": 29,
+   "recovery_in_main": 16,
    "recovery_outside_final_third": 9,
-   "recovery_layer_without_baseline": 3,
-   "baseline_total": 59,
-   "baseline_in_used_layers": 55,
+   "recovery_layer_without_baseline": 4,
+   "baseline_total": 63,
+   "baseline_in_used_layers": 57,
    "layers": {
     "16.5m以内×ハーフスペース": {
      "recovery_n": 1,
@@ -3219,7 +3326,7 @@
     },
     "16.5m以内×ワイド": {
      "recovery_n": 1,
-     "baseline_n": 9,
+     "baseline_n": 10,
      "recovery": {
       "n": 1,
       "shot_any": {
@@ -3260,42 +3367,42 @@
       }
      },
      "baseline": {
-      "n": 9,
+      "n": 10,
       "shot_any": {
-       "k": 1,
-       "n": 9,
-       "pct": 11.1,
+       "k": 2,
+       "n": 10,
+       "pct": 20.0,
        "wilson95_pct": [
-        2.0,
-        43.5
+        5.7,
+        51.0
        ]
       },
-      "shots_total": 1,
-      "shots_per": 0.111,
-      "xg_total": 0.2834,
-      "xg_per": 0.0315,
+      "shots_total": 2,
+      "shots_per": 0.2,
+      "xg_total": 0.2864,
+      "xg_per": 0.0286,
       "box_arrival": {
        "k": 9,
-       "n": 9,
-       "pct": 100.0,
+       "n": 10,
+       "pct": 90.0,
        "wilson95_pct": [
-        70.1,
-        100
+        59.6,
+        98.2
        ]
       },
-      "opponents_goal_side_median": 3,
-      "opponents_goal_side_mean": 3.67,
-      "box_def_median": 6,
-      "box_atk_median": 3,
-      "nearest_opp_median_m": 3.72,
-      "origin_depth_median_m": 7.3,
+      "opponents_goal_side_median": 2.5,
+      "opponents_goal_side_mean": 3.5,
+      "box_def_median": 6.5,
+      "box_atk_median": 3.5,
+      "nearest_opp_median_m": 3.51,
+      "origin_depth_median_m": 5.95,
       "possession_change_median_sec": 4.5,
       "no_change_n": 1,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": 1.5,
+      "first_shot_sec_median": 1.62,
       "origin_type_class": {
-       "パス": 5,
+       "パス": 6,
        "クロス": 4
       }
      }
@@ -3384,45 +3491,45 @@
      }
     },
     "16.5m超26.5m以内×ワイド": {
-     "recovery_n": 1,
+     "recovery_n": 2,
      "baseline_n": 10,
      "recovery": {
-      "n": 1,
+      "n": 2,
       "shot_any": {
-       "k": 0,
-       "n": 1,
-       "pct": 0.0,
+       "k": 1,
+       "n": 2,
+       "pct": 50.0,
        "wilson95_pct": [
-        0,
-        79.3
+        9.5,
+        90.5
        ]
       },
-      "shots_total": 0,
-      "shots_per": 0.0,
-      "xg_total": 0,
-      "xg_per": 0.0,
+      "shots_total": 1,
+      "shots_per": 0.5,
+      "xg_total": 0.0164,
+      "xg_per": 0.0082,
       "box_arrival": {
-       "k": 0,
-       "n": 1,
-       "pct": 0.0,
+       "k": 1,
+       "n": 2,
+       "pct": 50.0,
        "wilson95_pct": [
-        0,
-        79.3
+        9.5,
+        90.5
        ]
       },
-      "opponents_goal_side_median": 10,
-      "opponents_goal_side_mean": 10,
-      "box_def_median": 3,
-      "box_atk_median": 2,
-      "nearest_opp_median_m": 7.55,
-      "origin_depth_median_m": 26.4,
-      "possession_change_median_sec": 7.25,
+      "opponents_goal_side_median": 9.0,
+      "opponents_goal_side_mean": 9,
+      "box_def_median": 3.0,
+      "box_atk_median": 1.5,
+      "nearest_opp_median_m": 9.2,
+      "origin_depth_median_m": 24.8,
+      "possession_change_median_sec": 12.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": null,
+      "first_shot_sec_median": 15.5,
       "origin_type_class": {
-       "パス": 1
+       "パス": 2
       }
      },
      "baseline": {
@@ -3633,7 +3740,7 @@
     },
     "26.5m超（ファイナルサード内）×ワイド": {
      "recovery_n": 2,
-     "baseline_n": 13,
+     "baseline_n": 14,
      "recovery": {
       "n": 2,
       "shot_any": {
@@ -3674,93 +3781,93 @@
       }
      },
      "baseline": {
-      "n": 13,
+      "n": 14,
       "shot_any": {
        "k": 3,
-       "n": 13,
-       "pct": 23.1,
+       "n": 14,
+       "pct": 21.4,
        "wilson95_pct": [
-        8.2,
-        50.3
+        7.6,
+        47.6
        ]
       },
       "shots_total": 3,
-      "shots_per": 0.231,
+      "shots_per": 0.214,
       "xg_total": 0.1296,
-      "xg_per": 0.01,
+      "xg_per": 0.0093,
       "box_arrival": {
        "k": 8,
-       "n": 13,
-       "pct": 61.5,
+       "n": 14,
+       "pct": 57.1,
        "wilson95_pct": [
-        35.5,
-        82.3
+        32.6,
+        78.6
        ]
       },
-      "opponents_goal_side_median": 7,
-      "opponents_goal_side_mean": 7.23,
-      "box_def_median": 1,
-      "box_atk_median": 0,
-      "nearest_opp_median_m": 4.11,
-      "origin_depth_median_m": 29.4,
-      "possession_change_median_sec": 7.75,
+      "opponents_goal_side_median": 7.0,
+      "opponents_goal_side_mean": 7.29,
+      "box_def_median": 1.0,
+      "box_atk_median": 0.0,
+      "nearest_opp_median_m": 3.94,
+      "origin_depth_median_m": 30.35,
+      "possession_change_median_sec": 7.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
       "first_shot_sec_median": 8.0,
       "origin_type_class": {
-       "パス": 13
+       "パス": 14
       }
      }
     }
    },
    "all_layers_baseline_n": {
     "16.5m以内×ハーフスペース": 1,
-    "16.5m以内×ワイド": 9,
+    "16.5m以内×ワイド": 10,
     "16.5m超26.5m以内×ハーフスペース": 6,
     "16.5m超26.5m以内×ワイド": 10,
     "16.5m超26.5m以内×中央": 5,
     "26.5m超（ファイナルサード内）×ハーフスペース": 11,
-    "26.5m超（ファイナルサード内）×ワイド": 13,
-    "26.5m超（ファイナルサード内）×中央": 4
+    "26.5m超（ファイナルサード内）×ワイド": 14,
+    "26.5m超（ファイナルサード内）×中央": 6
    },
    "recovery_main": {
-    "n": 15,
+    "n": 16,
     "shot_any": {
-     "k": 3,
-     "n": 15,
-     "pct": 20.0,
+     "k": 4,
+     "n": 16,
+     "pct": 25.0,
      "wilson95_pct": [
-      7.0,
-      45.2
+      10.2,
+      49.5
      ]
     },
-    "shots_total": 3,
-    "shots_per": 0.2,
-    "xg_total": 0.2383,
+    "shots_total": 4,
+    "shots_per": 0.25,
+    "xg_total": 0.2547,
     "xg_per": 0.0159,
     "box_arrival": {
-     "k": 13,
-     "n": 15,
-     "pct": 86.7,
+     "k": 14,
+     "n": 16,
+     "pct": 87.5,
      "wilson95_pct": [
-      62.1,
-      96.3
+      64.0,
+      96.5
      ]
     },
-    "opponents_goal_side_median": 11,
-    "opponents_goal_side_mean": 10.07,
-    "box_def_median": 10,
-    "box_atk_median": 6,
-    "nearest_opp_median_m": 7.55,
-    "origin_depth_median_m": 26.4,
-    "possession_change_median_sec": 11.0,
+    "opponents_goal_side_median": 11.0,
+    "opponents_goal_side_mean": 9.94,
+    "box_def_median": 9.5,
+    "box_atk_median": 5.5,
+    "nearest_opp_median_m": 8.12,
+    "origin_depth_median_m": 26.35,
+    "possession_change_median_sec": 11.12,
     "no_change_n": 4,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 0,
-    "first_shot_sec_median": 8.5,
+    "first_shot_sec_median": 8.88,
     "origin_type_class": {
-     "パス": 15
+     "パス": 16
     }
    },
    "recovery_outside_final_third_block": {
@@ -3803,68 +3910,68 @@
     }
    },
    "baseline_general_unadjusted": {
-    "n": 59,
+    "n": 63,
     "shot_any": {
-     "k": 10,
-     "n": 59,
-     "pct": 16.9,
+     "k": 11,
+     "n": 63,
+     "pct": 17.5,
      "wilson95_pct": [
-      9.5,
-      28.5
+      10.0,
+      28.6
      ]
     },
-    "shots_total": 10,
-    "shots_per": 0.169,
-    "xg_total": 1.5147,
-    "xg_per": 0.0257,
+    "shots_total": 11,
+    "shots_per": 0.175,
+    "xg_total": 1.5177,
+    "xg_per": 0.0241,
     "box_arrival": {
-     "k": 37,
-     "n": 59,
-     "pct": 62.7,
+     "k": 38,
+     "n": 63,
+     "pct": 60.3,
      "wilson95_pct": [
-      50.0,
-      73.9
+      48.0,
+      71.5
      ]
     },
     "opponents_goal_side_median": 7,
-    "opponents_goal_side_mean": 6.25,
+    "opponents_goal_side_mean": 6.24,
     "box_def_median": 2,
     "box_atk_median": 0,
-    "nearest_opp_median_m": 3.77,
-    "origin_depth_median_m": 26.0,
-    "possession_change_median_sec": 6.5,
+    "nearest_opp_median_m": 3.72,
+    "origin_depth_median_m": 26.2,
+    "possession_change_median_sec": 6.12,
     "no_change_n": 7,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 1,
-    "first_shot_sec_median": 3.62,
+    "first_shot_sec_median": 2.5,
     "origin_type_class": {
-     "パス": 52,
+     "パス": 56,
      "クロス": 5,
      "シュート": 2
     }
    },
    "standardized": {
     "shot_any_pct": {
-     "recovery": 20.0,
-     "baseline": 18.4,
-     "diff_pt": 1.6,
+     "recovery": 25.0,
+     "baseline": 18.9,
+     "diff_pt": 6.1,
      "baseline_ci95_pct": [
-      6.0,
-      35.0
+      6.3,
+      34.3
      ],
      "diff_ci95_pt": [
-      -22.5,
-      27.8
+      -17.9,
+      32.6
      ],
-     "diff_le_zero_share": 0.467
+     "diff_le_zero_share": 0.302
     },
     "shots_per": {
-     "recovery": 0.2,
-     "baseline": 0.184,
-     "diff": 0.016,
+     "recovery": 0.25,
+     "baseline": 0.189,
+     "diff": 0.061,
      "diff_ci95": [
-      -0.225,
-      0.278
+      -0.179,
+      0.326
      ]
     },
     "xg_per": {
@@ -3872,17 +3979,17 @@
      "baseline": 0.0334,
      "diff": -0.0175,
      "baseline_ci95": [
-      0.0039,
-      0.0933
+      0.004,
+      0.0879
      ],
      "diff_ci95": [
-      -0.075,
-      0.0217
+      -0.07,
+      0.0214
      ]
     },
-    "expected_shot_corners_under_baseline": 2.76,
-    "expected_xg_under_baseline": 0.5008,
-    "one_corner_pt": 6.7,
+    "expected_shot_corners_under_baseline": 3.02,
+    "expected_xg_under_baseline": 0.535,
+    "one_corner_pt": 6.2,
     "bootstrap_n": 2000,
     "seed": 20261211
    }
@@ -3890,12 +3997,12 @@
   "no_cut30": {
    "window": "no_cut30",
    "layer_key": "layer",
-   "recovery_total": 27,
-   "recovery_in_main": 15,
+   "recovery_total": 29,
+   "recovery_in_main": 16,
    "recovery_outside_final_third": 9,
-   "recovery_layer_without_baseline": 3,
-   "baseline_total": 59,
-   "baseline_in_used_layers": 55,
+   "recovery_layer_without_baseline": 4,
+   "baseline_total": 63,
+   "baseline_in_used_layers": 57,
    "layers": {
     "16.5m以内×ハーフスペース": {
      "recovery_n": 1,
@@ -3981,7 +4088,7 @@
     },
     "16.5m以内×ワイド": {
      "recovery_n": 1,
-     "baseline_n": 9,
+     "baseline_n": 10,
      "recovery": {
       "n": 1,
       "shot_any": {
@@ -4022,42 +4129,42 @@
       }
      },
      "baseline": {
-      "n": 9,
+      "n": 10,
       "shot_any": {
-       "k": 1,
-       "n": 9,
-       "pct": 11.1,
+       "k": 2,
+       "n": 10,
+       "pct": 20.0,
        "wilson95_pct": [
-        2.0,
-        43.5
+        5.7,
+        51.0
        ]
       },
-      "shots_total": 1,
-      "shots_per": 0.111,
-      "xg_total": 0.2834,
-      "xg_per": 0.0315,
+      "shots_total": 2,
+      "shots_per": 0.2,
+      "xg_total": 0.2864,
+      "xg_per": 0.0286,
       "box_arrival": {
        "k": 9,
-       "n": 9,
-       "pct": 100.0,
+       "n": 10,
+       "pct": 90.0,
        "wilson95_pct": [
-        70.1,
-        100
+        59.6,
+        98.2
        ]
       },
-      "opponents_goal_side_median": 3,
-      "opponents_goal_side_mean": 3.67,
-      "box_def_median": 6,
-      "box_atk_median": 3,
-      "nearest_opp_median_m": 3.72,
-      "origin_depth_median_m": 7.3,
+      "opponents_goal_side_median": 2.5,
+      "opponents_goal_side_mean": 3.5,
+      "box_def_median": 6.5,
+      "box_atk_median": 3.5,
+      "nearest_opp_median_m": 3.51,
+      "origin_depth_median_m": 5.95,
       "possession_change_median_sec": 4.5,
       "no_change_n": 1,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": 1.5,
+      "first_shot_sec_median": 1.62,
       "origin_type_class": {
-       "パス": 5,
+       "パス": 6,
        "クロス": 4
       }
      }
@@ -4146,45 +4253,45 @@
      }
     },
     "16.5m超26.5m以内×ワイド": {
-     "recovery_n": 1,
+     "recovery_n": 2,
      "baseline_n": 10,
      "recovery": {
-      "n": 1,
+      "n": 2,
       "shot_any": {
-       "k": 0,
-       "n": 1,
-       "pct": 0.0,
+       "k": 1,
+       "n": 2,
+       "pct": 50.0,
        "wilson95_pct": [
-        0,
-        79.3
+        9.5,
+        90.5
        ]
       },
-      "shots_total": 0,
-      "shots_per": 0.0,
-      "xg_total": 0,
-      "xg_per": 0.0,
+      "shots_total": 1,
+      "shots_per": 0.5,
+      "xg_total": 0.0164,
+      "xg_per": 0.0082,
       "box_arrival": {
-       "k": 0,
-       "n": 1,
-       "pct": 0.0,
+       "k": 1,
+       "n": 2,
+       "pct": 50.0,
        "wilson95_pct": [
-        0,
-        79.3
+        9.5,
+        90.5
        ]
       },
-      "opponents_goal_side_median": 10,
-      "opponents_goal_side_mean": 10,
-      "box_def_median": 3,
-      "box_atk_median": 2,
-      "nearest_opp_median_m": 7.55,
-      "origin_depth_median_m": 26.4,
-      "possession_change_median_sec": 7.25,
+      "opponents_goal_side_median": 9.0,
+      "opponents_goal_side_mean": 9,
+      "box_def_median": 3.0,
+      "box_atk_median": 1.5,
+      "nearest_opp_median_m": 9.2,
+      "origin_depth_median_m": 24.8,
+      "possession_change_median_sec": 12.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": null,
+      "first_shot_sec_median": 15.5,
       "origin_type_class": {
-       "パス": 1
+       "パス": 2
       }
      },
      "baseline": {
@@ -4395,7 +4502,7 @@
     },
     "26.5m超（ファイナルサード内）×ワイド": {
      "recovery_n": 2,
-     "baseline_n": 13,
+     "baseline_n": 14,
      "recovery": {
       "n": 2,
       "shot_any": {
@@ -4436,93 +4543,93 @@
       }
      },
      "baseline": {
-      "n": 13,
+      "n": 14,
       "shot_any": {
        "k": 3,
-       "n": 13,
-       "pct": 23.1,
+       "n": 14,
+       "pct": 21.4,
        "wilson95_pct": [
-        8.2,
-        50.3
+        7.6,
+        47.6
        ]
       },
       "shots_total": 3,
-      "shots_per": 0.231,
+      "shots_per": 0.214,
       "xg_total": 0.1296,
-      "xg_per": 0.01,
+      "xg_per": 0.0093,
       "box_arrival": {
        "k": 8,
-       "n": 13,
-       "pct": 61.5,
+       "n": 14,
+       "pct": 57.1,
        "wilson95_pct": [
-        35.5,
-        82.3
+        32.6,
+        78.6
        ]
       },
-      "opponents_goal_side_median": 7,
-      "opponents_goal_side_mean": 7.23,
-      "box_def_median": 1,
-      "box_atk_median": 0,
-      "nearest_opp_median_m": 4.11,
-      "origin_depth_median_m": 29.4,
-      "possession_change_median_sec": 7.75,
+      "opponents_goal_side_median": 7.0,
+      "opponents_goal_side_mean": 7.29,
+      "box_def_median": 1.0,
+      "box_atk_median": 0.0,
+      "nearest_opp_median_m": 3.94,
+      "origin_depth_median_m": 30.35,
+      "possession_change_median_sec": 7.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
       "first_shot_sec_median": 8.0,
       "origin_type_class": {
-       "パス": 13
+       "パス": 14
       }
      }
     }
    },
    "all_layers_baseline_n": {
     "16.5m以内×ハーフスペース": 1,
-    "16.5m以内×ワイド": 9,
+    "16.5m以内×ワイド": 10,
     "16.5m超26.5m以内×ハーフスペース": 6,
     "16.5m超26.5m以内×ワイド": 10,
     "16.5m超26.5m以内×中央": 5,
     "26.5m超（ファイナルサード内）×ハーフスペース": 11,
-    "26.5m超（ファイナルサード内）×ワイド": 13,
-    "26.5m超（ファイナルサード内）×中央": 4
+    "26.5m超（ファイナルサード内）×ワイド": 14,
+    "26.5m超（ファイナルサード内）×中央": 6
    },
    "recovery_main": {
-    "n": 15,
+    "n": 16,
     "shot_any": {
-     "k": 3,
-     "n": 15,
-     "pct": 20.0,
+     "k": 4,
+     "n": 16,
+     "pct": 25.0,
      "wilson95_pct": [
-      7.0,
-      45.2
+      10.2,
+      49.5
      ]
     },
-    "shots_total": 3,
-    "shots_per": 0.2,
-    "xg_total": 0.2383,
+    "shots_total": 4,
+    "shots_per": 0.25,
+    "xg_total": 0.2547,
     "xg_per": 0.0159,
     "box_arrival": {
-     "k": 13,
-     "n": 15,
-     "pct": 86.7,
+     "k": 14,
+     "n": 16,
+     "pct": 87.5,
      "wilson95_pct": [
-      62.1,
-      96.3
+      64.0,
+      96.5
      ]
     },
-    "opponents_goal_side_median": 11,
-    "opponents_goal_side_mean": 10.07,
-    "box_def_median": 10,
-    "box_atk_median": 6,
-    "nearest_opp_median_m": 7.55,
-    "origin_depth_median_m": 26.4,
-    "possession_change_median_sec": 11.0,
+    "opponents_goal_side_median": 11.0,
+    "opponents_goal_side_mean": 9.94,
+    "box_def_median": 9.5,
+    "box_atk_median": 5.5,
+    "nearest_opp_median_m": 8.12,
+    "origin_depth_median_m": 26.35,
+    "possession_change_median_sec": 11.12,
     "no_change_n": 4,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 0,
-    "first_shot_sec_median": 8.5,
+    "first_shot_sec_median": 8.88,
     "origin_type_class": {
-     "パス": 15
+     "パス": 16
     }
    },
    "recovery_outside_final_third_block": {
@@ -4565,68 +4672,68 @@
     }
    },
    "baseline_general_unadjusted": {
-    "n": 59,
+    "n": 63,
     "shot_any": {
-     "k": 10,
-     "n": 59,
-     "pct": 16.9,
+     "k": 11,
+     "n": 63,
+     "pct": 17.5,
      "wilson95_pct": [
-      9.5,
-      28.5
+      10.0,
+      28.6
      ]
     },
-    "shots_total": 10,
-    "shots_per": 0.169,
-    "xg_total": 1.5147,
-    "xg_per": 0.0257,
+    "shots_total": 11,
+    "shots_per": 0.175,
+    "xg_total": 1.5177,
+    "xg_per": 0.0241,
     "box_arrival": {
-     "k": 37,
-     "n": 59,
-     "pct": 62.7,
+     "k": 38,
+     "n": 63,
+     "pct": 60.3,
      "wilson95_pct": [
-      50.0,
-      73.9
+      48.0,
+      71.5
      ]
     },
     "opponents_goal_side_median": 7,
-    "opponents_goal_side_mean": 6.25,
+    "opponents_goal_side_mean": 6.24,
     "box_def_median": 2,
     "box_atk_median": 0,
-    "nearest_opp_median_m": 3.77,
-    "origin_depth_median_m": 26.0,
-    "possession_change_median_sec": 6.5,
+    "nearest_opp_median_m": 3.72,
+    "origin_depth_median_m": 26.2,
+    "possession_change_median_sec": 6.12,
     "no_change_n": 7,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 1,
-    "first_shot_sec_median": 3.62,
+    "first_shot_sec_median": 2.5,
     "origin_type_class": {
-     "パス": 52,
+     "パス": 56,
      "クロス": 5,
      "シュート": 2
     }
    },
    "standardized": {
     "shot_any_pct": {
-     "recovery": 20.0,
-     "baseline": 18.4,
-     "diff_pt": 1.6,
+     "recovery": 25.0,
+     "baseline": 18.9,
+     "diff_pt": 6.1,
      "baseline_ci95_pct": [
-      6.0,
-      35.0
+      6.3,
+      34.3
      ],
      "diff_ci95_pt": [
-      -22.5,
-      27.8
+      -17.9,
+      32.6
      ],
-     "diff_le_zero_share": 0.467
+     "diff_le_zero_share": 0.302
     },
     "shots_per": {
-     "recovery": 0.2,
-     "baseline": 0.184,
-     "diff": 0.016,
+     "recovery": 0.25,
+     "baseline": 0.189,
+     "diff": 0.061,
      "diff_ci95": [
-      -0.225,
-      0.278
+      -0.179,
+      0.326
      ]
     },
     "xg_per": {
@@ -4634,17 +4741,17 @@
      "baseline": 0.0334,
      "diff": -0.0175,
      "baseline_ci95": [
-      0.0039,
-      0.0933
+      0.004,
+      0.0879
      ],
      "diff_ci95": [
-      -0.075,
-      0.0217
+      -0.07,
+      0.0214
      ]
     },
-    "expected_shot_corners_under_baseline": 2.76,
-    "expected_xg_under_baseline": 0.5008,
-    "one_corner_pt": 6.7,
+    "expected_shot_corners_under_baseline": 3.02,
+    "expected_xg_under_baseline": 0.535,
+    "one_corner_pt": 6.2,
     "bootstrap_n": 2000,
     "seed": 20261211
    }
@@ -4652,137 +4759,137 @@
   "distance_band_only": {
    "window": "main30",
    "layer_key": "distance_band",
-   "recovery_total": 27,
-   "recovery_in_main": 18,
+   "recovery_total": 29,
+   "recovery_in_main": 20,
    "recovery_outside_final_third": 9,
    "recovery_layer_without_baseline": 0,
-   "baseline_total": 59,
-   "baseline_in_used_layers": 59,
+   "baseline_total": 63,
+   "baseline_in_used_layers": 63,
    "layers": {
     "16.5m以内": {
-     "recovery_n": 5,
-     "baseline_n": 10,
+     "recovery_n": 6,
+     "baseline_n": 11,
      "recovery": {
-      "n": 5,
+      "n": 6,
       "shot_any": {
-       "k": 2,
-       "n": 5,
-       "pct": 40.0,
+       "k": 3,
+       "n": 6,
+       "pct": 50.0,
        "wilson95_pct": [
-        11.8,
-        76.9
+        18.8,
+        81.2
        ]
       },
-      "shots_total": 2,
-      "shots_per": 0.4,
-      "xg_total": 0.3432,
-      "xg_per": 0.0686,
+      "shots_total": 4,
+      "shots_per": 0.667,
+      "xg_total": 0.4559,
+      "xg_per": 0.076,
       "box_arrival": {
-       "k": 5,
-       "n": 5,
+       "k": 6,
+       "n": 6,
        "pct": 100.0,
        "wilson95_pct": [
-        56.6,
-        100
+        61.0,
+        100.0
        ]
       },
-      "opponents_goal_side_median": 11,
-      "opponents_goal_side_mean": 8.8,
-      "box_def_median": 11,
-      "box_atk_median": 6,
-      "nearest_opp_median_m": 2.37,
+      "opponents_goal_side_median": 10.5,
+      "opponents_goal_side_mean": 9,
+      "box_def_median": 11.0,
+      "box_atk_median": 6.0,
+      "nearest_opp_median_m": 2.83,
       "origin_depth_median_m": 10.2,
-      "possession_change_median_sec": 9.0,
+      "possession_change_median_sec": 8.5,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": 0.5,
+      "first_shot_sec_median": 1.0,
       "origin_type_class": {
-       "パス": 4,
+       "パス": 5,
        "シュート": 1
       }
      },
      "baseline": {
-      "n": 10,
+      "n": 11,
       "shot_any": {
-       "k": 1,
-       "n": 10,
-       "pct": 10.0,
+       "k": 2,
+       "n": 11,
+       "pct": 18.2,
        "wilson95_pct": [
-        1.8,
-        40.4
+        5.1,
+        47.7
        ]
       },
-      "shots_total": 1,
-      "shots_per": 0.1,
-      "xg_total": 0.2834,
-      "xg_per": 0.0283,
+      "shots_total": 2,
+      "shots_per": 0.182,
+      "xg_total": 0.2864,
+      "xg_per": 0.026,
       "box_arrival": {
        "k": 10,
-       "n": 10,
-       "pct": 100.0,
+       "n": 11,
+       "pct": 90.9,
        "wilson95_pct": [
-        72.2,
-        100
+        62.3,
+        98.4
        ]
       },
-      "opponents_goal_side_median": 2.5,
-      "opponents_goal_side_mean": 3.4,
-      "box_def_median": 6.0,
-      "box_atk_median": 3.5,
-      "nearest_opp_median_m": 4.42,
-      "origin_depth_median_m": 8.5,
+      "opponents_goal_side_median": 2,
+      "opponents_goal_side_mean": 3.27,
+      "box_def_median": 6,
+      "box_atk_median": 4,
+      "nearest_opp_median_m": 3.72,
+      "origin_depth_median_m": 7.3,
       "possession_change_median_sec": 4.5,
       "no_change_n": 1,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": 1.5,
+      "first_shot_sec_median": 1.62,
       "origin_type_class": {
-       "パス": 6,
+       "パス": 7,
        "クロス": 4
       }
      }
     },
     "16.5m超26.5m以内": {
-     "recovery_n": 6,
+     "recovery_n": 7,
      "baseline_n": 21,
      "recovery": {
-      "n": 6,
+      "n": 7,
       "shot_any": {
-       "k": 2,
-       "n": 6,
-       "pct": 33.3,
+       "k": 3,
+       "n": 7,
+       "pct": 42.9,
        "wilson95_pct": [
-        9.7,
-        70.0
+        15.8,
+        75.0
        ]
       },
-      "shots_total": 2,
-      "shots_per": 0.333,
-      "xg_total": 0.2267,
-      "xg_per": 0.0378,
+      "shots_total": 3,
+      "shots_per": 0.429,
+      "xg_total": 0.2431,
+      "xg_per": 0.0347,
       "box_arrival": {
-       "k": 5,
-       "n": 6,
-       "pct": 83.3,
+       "k": 6,
+       "n": 7,
+       "pct": 85.7,
        "wilson95_pct": [
-        43.6,
-        97.0
+        48.7,
+        97.4
        ]
       },
-      "opponents_goal_side_median": 11.0,
-      "opponents_goal_side_mean": 10.67,
-      "box_def_median": 10.0,
-      "box_atk_median": 6.0,
-      "nearest_opp_median_m": 8.12,
-      "origin_depth_median_m": 24.7,
-      "possession_change_median_sec": 7.5,
+      "opponents_goal_side_median": 11,
+      "opponents_goal_side_mean": 10.29,
+      "box_def_median": 10,
+      "box_atk_median": 6,
+      "nearest_opp_median_m": 8.7,
+      "origin_depth_median_m": 24.3,
+      "possession_change_median_sec": 8.25,
       "no_change_n": 1,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": 8.25,
+      "first_shot_sec_median": 8.5,
       "origin_type_class": {
-       "パス": 6
+       "パス": 7
       }
      },
      "baseline": {
@@ -4829,7 +4936,7 @@
     },
     "26.5m超（ファイナルサード内）": {
      "recovery_n": 7,
-     "baseline_n": 28,
+     "baseline_n": 31,
      "recovery": {
       "n": 7,
       "shot_any": {
@@ -4870,88 +4977,88 @@
       }
      },
      "baseline": {
-      "n": 28,
+      "n": 31,
       "shot_any": {
        "k": 4,
-       "n": 28,
-       "pct": 14.3,
+       "n": 31,
+       "pct": 12.9,
        "wilson95_pct": [
-        5.7,
-        31.5
+        5.1,
+        28.9
        ]
       },
       "shots_total": 4,
-      "shots_per": 0.143,
+      "shots_per": 0.129,
       "xg_total": 0.2773,
-      "xg_per": 0.0099,
+      "xg_per": 0.0089,
       "box_arrival": {
-       "k": 15,
-       "n": 28,
-       "pct": 53.6,
+       "k": 16,
+       "n": 31,
+       "pct": 51.6,
        "wilson95_pct": [
-        35.8,
-        70.5
+        34.8,
+        68.0
        ]
       },
-      "opponents_goal_side_median": 7.5,
+      "opponents_goal_side_median": 8,
       "opponents_goal_side_mean": 7.39,
-      "box_def_median": 1.0,
-      "box_atk_median": 0.0,
-      "nearest_opp_median_m": 4.0,
-      "origin_depth_median_m": 30.2,
-      "possession_change_median_sec": 7.25,
+      "box_def_median": 1,
+      "box_atk_median": 0,
+      "nearest_opp_median_m": 3.92,
+      "origin_depth_median_m": 31.0,
+      "possession_change_median_sec": 6.75,
       "no_change_n": 2,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
       "first_shot_sec_median": 11.38,
       "origin_type_class": {
-       "パス": 28
+       "パス": 31
       }
      }
     }
    },
    "all_layers_baseline_n": {
-    "16.5m以内": 10,
+    "16.5m以内": 11,
     "16.5m超26.5m以内": 21,
-    "26.5m超（ファイナルサード内）": 28
+    "26.5m超（ファイナルサード内）": 31
    },
    "recovery_main": {
-    "n": 18,
+    "n": 20,
     "shot_any": {
-     "k": 5,
-     "n": 18,
-     "pct": 27.8,
+     "k": 7,
+     "n": 20,
+     "pct": 35.0,
      "wilson95_pct": [
-      12.5,
-      50.9
+      18.1,
+      56.7
      ]
     },
-    "shots_total": 5,
-    "shots_per": 0.278,
-    "xg_total": 0.5815,
-    "xg_per": 0.0323,
+    "shots_total": 8,
+    "shots_per": 0.4,
+    "xg_total": 0.7106,
+    "xg_per": 0.0355,
     "box_arrival": {
-     "k": 16,
-     "n": 18,
-     "pct": 88.9,
+     "k": 18,
+     "n": 20,
+     "pct": 90.0,
      "wilson95_pct": [
-      67.2,
-      96.9
+      69.9,
+      97.2
      ]
     },
     "opponents_goal_side_median": 11.0,
-    "opponents_goal_side_mean": 10.17,
+    "opponents_goal_side_mean": 10.05,
     "box_def_median": 10.0,
     "box_atk_median": 6.0,
     "nearest_opp_median_m": 5.71,
-    "origin_depth_median_m": 25.7,
+    "origin_depth_median_m": 24.7,
     "possession_change_median_sec": 10.0,
     "no_change_n": 4,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 0,
     "first_shot_sec_median": 8.0,
     "origin_type_class": {
-     "パス": 17,
+     "パス": 19,
      "シュート": 1
     }
    },
@@ -4995,86 +5102,86 @@
     }
    },
    "baseline_general_unadjusted": {
-    "n": 59,
+    "n": 63,
     "shot_any": {
-     "k": 10,
-     "n": 59,
-     "pct": 16.9,
+     "k": 11,
+     "n": 63,
+     "pct": 17.5,
      "wilson95_pct": [
-      9.5,
-      28.5
+      10.0,
+      28.6
      ]
     },
-    "shots_total": 10,
-    "shots_per": 0.169,
-    "xg_total": 1.5147,
-    "xg_per": 0.0257,
+    "shots_total": 11,
+    "shots_per": 0.175,
+    "xg_total": 1.5177,
+    "xg_per": 0.0241,
     "box_arrival": {
-     "k": 37,
-     "n": 59,
-     "pct": 62.7,
+     "k": 38,
+     "n": 63,
+     "pct": 60.3,
      "wilson95_pct": [
-      50.0,
-      73.9
+      48.0,
+      71.5
      ]
     },
     "opponents_goal_side_median": 7,
-    "opponents_goal_side_mean": 6.25,
+    "opponents_goal_side_mean": 6.24,
     "box_def_median": 2,
     "box_atk_median": 0,
-    "nearest_opp_median_m": 3.77,
-    "origin_depth_median_m": 26.0,
-    "possession_change_median_sec": 6.5,
+    "nearest_opp_median_m": 3.72,
+    "origin_depth_median_m": 26.2,
+    "possession_change_median_sec": 6.12,
     "no_change_n": 7,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 1,
-    "first_shot_sec_median": 3.62,
+    "first_shot_sec_median": 2.5,
     "origin_type_class": {
-     "パス": 52,
+     "パス": 56,
      "クロス": 5,
      "シュート": 2
     }
    },
    "standardized": {
     "shot_any_pct": {
-     "recovery": 27.8,
-     "baseline": 16.3,
-     "diff_pt": 11.5,
+     "recovery": 35.0,
+     "baseline": 18.3,
+     "diff_pt": 16.7,
      "baseline_ci95_pct": [
-      6.7,
-      27.6
+      8.0,
+      30.7
      ],
      "diff_ci95_pt": [
-      -12.0,
-      35.9
+      -6.0,
+      41.2
      ],
-     "diff_le_zero_share": 0.172
+     "diff_le_zero_share": 0.079
     },
     "shots_per": {
-     "recovery": 0.278,
-     "baseline": 0.163,
-     "diff": 0.115,
+     "recovery": 0.4,
+     "baseline": 0.183,
+     "diff": 0.217,
      "diff_ci95": [
-      -0.12,
-      0.359
+      -0.051,
+      0.523
      ]
     },
     "xg_per": {
-     "recovery": 0.0323,
-     "baseline": 0.0269,
-     "diff": 0.0054,
+     "recovery": 0.0355,
+     "baseline": 0.0268,
+     "diff": 0.0087,
      "baseline_ci95": [
-      0.0072,
-      0.0556
+      0.0064,
+      0.0568
      ],
      "diff_ci95": [
-      -0.0354,
-      0.0523
+      -0.0331,
+      0.0509
      ]
     },
-    "expected_shot_corners_under_baseline": 2.93,
-    "expected_xg_under_baseline": 0.4836,
-    "one_corner_pt": 5.6,
+    "expected_shot_corners_under_baseline": 3.66,
+    "expected_xg_under_baseline": 0.5368,
+    "one_corner_pt": 5.0,
     "bootstrap_n": 2000,
     "seed": 20261211
    }
@@ -5082,12 +5189,12 @@
   "excl_beleza": {
    "window": "main30",
    "layer_key": "layer",
-   "recovery_total": 22,
-   "recovery_in_main": 13,
+   "recovery_total": 24,
+   "recovery_in_main": 14,
    "recovery_outside_final_third": 7,
-   "recovery_layer_without_baseline": 2,
-   "baseline_total": 54,
-   "baseline_in_used_layers": 50,
+   "recovery_layer_without_baseline": 3,
+   "baseline_total": 58,
+   "baseline_in_used_layers": 52,
    "layers": {
     "16.5m以内×ハーフスペース": {
      "recovery_n": 1,
@@ -5173,7 +5280,7 @@
     },
     "16.5m以内×ワイド": {
      "recovery_n": 1,
-     "baseline_n": 7,
+     "baseline_n": 8,
      "recovery": {
       "n": 1,
       "shot_any": {
@@ -5214,42 +5321,42 @@
       }
      },
      "baseline": {
-      "n": 7,
+      "n": 8,
       "shot_any": {
-       "k": 1,
-       "n": 7,
-       "pct": 14.3,
+       "k": 2,
+       "n": 8,
+       "pct": 25.0,
        "wilson95_pct": [
-        2.6,
-        51.3
+        7.1,
+        59.1
        ]
       },
-      "shots_total": 1,
-      "shots_per": 0.143,
-      "xg_total": 0.2834,
-      "xg_per": 0.0405,
+      "shots_total": 2,
+      "shots_per": 0.25,
+      "xg_total": 0.2864,
+      "xg_per": 0.0358,
       "box_arrival": {
        "k": 7,
-       "n": 7,
-       "pct": 100.0,
+       "n": 8,
+       "pct": 87.5,
        "wilson95_pct": [
-        64.6,
-        100
+        52.9,
+        97.8
        ]
       },
-      "opponents_goal_side_median": 3,
-      "opponents_goal_side_mean": 3.57,
-      "box_def_median": 7,
-      "box_atk_median": 4,
-      "nearest_opp_median_m": 3.3,
-      "origin_depth_median_m": 4.6,
+      "opponents_goal_side_median": 2.5,
+      "opponents_goal_side_mean": 3.38,
+      "box_def_median": 7.0,
+      "box_atk_median": 4.0,
+      "nearest_opp_median_m": 3.21,
+      "origin_depth_median_m": 3.8,
       "possession_change_median_sec": 4.5,
       "no_change_n": 1,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": 1.5,
+      "first_shot_sec_median": 1.62,
       "origin_type_class": {
-       "パス": 4,
+       "パス": 5,
        "クロス": 3
       }
      }
@@ -5338,45 +5445,45 @@
      }
     },
     "16.5m超26.5m以内×ワイド": {
-     "recovery_n": 1,
+     "recovery_n": 2,
      "baseline_n": 10,
      "recovery": {
-      "n": 1,
+      "n": 2,
       "shot_any": {
-       "k": 0,
-       "n": 1,
-       "pct": 0.0,
+       "k": 1,
+       "n": 2,
+       "pct": 50.0,
        "wilson95_pct": [
-        0,
-        79.3
+        9.5,
+        90.5
        ]
       },
-      "shots_total": 0,
-      "shots_per": 0.0,
-      "xg_total": 0,
-      "xg_per": 0.0,
+      "shots_total": 1,
+      "shots_per": 0.5,
+      "xg_total": 0.0164,
+      "xg_per": 0.0082,
       "box_arrival": {
-       "k": 0,
-       "n": 1,
-       "pct": 0.0,
+       "k": 1,
+       "n": 2,
+       "pct": 50.0,
        "wilson95_pct": [
-        0,
-        79.3
+        9.5,
+        90.5
        ]
       },
-      "opponents_goal_side_median": 10,
-      "opponents_goal_side_mean": 10,
-      "box_def_median": 3,
-      "box_atk_median": 2,
-      "nearest_opp_median_m": 7.55,
-      "origin_depth_median_m": 26.4,
-      "possession_change_median_sec": 7.25,
+      "opponents_goal_side_median": 9.0,
+      "opponents_goal_side_mean": 9,
+      "box_def_median": 3.0,
+      "box_atk_median": 1.5,
+      "nearest_opp_median_m": 9.2,
+      "origin_depth_median_m": 24.8,
+      "possession_change_median_sec": 12.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
-      "first_shot_sec_median": null,
+      "first_shot_sec_median": 15.5,
       "origin_type_class": {
-       "パス": 1
+       "パス": 2
       }
      },
      "baseline": {
@@ -5587,7 +5694,7 @@
     },
     "26.5m超（ファイナルサード内）×ワイド": {
      "recovery_n": 2,
-     "baseline_n": 13,
+     "baseline_n": 14,
      "recovery": {
       "n": 2,
       "shot_any": {
@@ -5628,93 +5735,93 @@
       }
      },
      "baseline": {
-      "n": 13,
+      "n": 14,
       "shot_any": {
        "k": 3,
-       "n": 13,
-       "pct": 23.1,
+       "n": 14,
+       "pct": 21.4,
        "wilson95_pct": [
-        8.2,
-        50.3
+        7.6,
+        47.6
        ]
       },
       "shots_total": 3,
-      "shots_per": 0.231,
+      "shots_per": 0.214,
       "xg_total": 0.1296,
-      "xg_per": 0.01,
+      "xg_per": 0.0093,
       "box_arrival": {
        "k": 8,
-       "n": 13,
-       "pct": 61.5,
+       "n": 14,
+       "pct": 57.1,
        "wilson95_pct": [
-        35.5,
-        82.3
+        32.6,
+        78.6
        ]
       },
-      "opponents_goal_side_median": 7,
-      "opponents_goal_side_mean": 7.23,
-      "box_def_median": 1,
-      "box_atk_median": 0,
-      "nearest_opp_median_m": 4.11,
-      "origin_depth_median_m": 29.4,
-      "possession_change_median_sec": 7.75,
+      "opponents_goal_side_median": 7.0,
+      "opponents_goal_side_mean": 7.29,
+      "box_def_median": 1.0,
+      "box_atk_median": 0.0,
+      "nearest_opp_median_m": 3.94,
+      "origin_depth_median_m": 30.35,
+      "possession_change_median_sec": 7.25,
       "no_change_n": 0,
       "shots_after_change30": 0,
       "new_setpiece_in_window_n": 0,
       "first_shot_sec_median": 8.0,
       "origin_type_class": {
-       "パス": 13
+       "パス": 14
       }
      }
     }
    },
    "all_layers_baseline_n": {
     "16.5m以内×ハーフスペース": 1,
-    "16.5m以内×ワイド": 7,
+    "16.5m以内×ワイド": 8,
     "16.5m超26.5m以内×ハーフスペース": 4,
     "16.5m超26.5m以内×ワイド": 10,
     "16.5m超26.5m以内×中央": 5,
     "26.5m超（ファイナルサード内）×ハーフスペース": 10,
-    "26.5m超（ファイナルサード内）×ワイド": 13,
-    "26.5m超（ファイナルサード内）×中央": 4
+    "26.5m超（ファイナルサード内）×ワイド": 14,
+    "26.5m超（ファイナルサード内）×中央": 6
    },
    "recovery_main": {
-    "n": 13,
+    "n": 14,
     "shot_any": {
-     "k": 3,
-     "n": 13,
-     "pct": 23.1,
+     "k": 4,
+     "n": 14,
+     "pct": 28.6,
      "wilson95_pct": [
-      8.2,
-      50.3
+      11.7,
+      54.6
      ]
     },
-    "shots_total": 3,
-    "shots_per": 0.231,
-    "xg_total": 0.2383,
-    "xg_per": 0.0183,
+    "shots_total": 4,
+    "shots_per": 0.286,
+    "xg_total": 0.2547,
+    "xg_per": 0.0182,
     "box_arrival": {
-     "k": 11,
-     "n": 13,
-     "pct": 84.6,
+     "k": 12,
+     "n": 14,
+     "pct": 85.7,
      "wilson95_pct": [
-      57.8,
-      95.7
+      60.1,
+      96.0
      ]
     },
-    "opponents_goal_side_median": 11,
-    "opponents_goal_side_mean": 9.92,
-    "box_def_median": 9,
-    "box_atk_median": 5,
-    "nearest_opp_median_m": 5.83,
-    "origin_depth_median_m": 26.4,
-    "possession_change_median_sec": 11.12,
+    "opponents_goal_side_median": 11.0,
+    "opponents_goal_side_mean": 9.79,
+    "box_def_median": 9.0,
+    "box_atk_median": 5.0,
+    "nearest_opp_median_m": 6.69,
+    "origin_depth_median_m": 26.35,
+    "possession_change_median_sec": 11.25,
     "no_change_n": 3,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 0,
-    "first_shot_sec_median": 8.5,
+    "first_shot_sec_median": 8.88,
     "origin_type_class": {
-     "パス": 13
+     "パス": 14
     }
    },
    "recovery_outside_final_third_block": {
@@ -5757,170 +5864,170 @@
     }
    },
    "baseline_general_unadjusted": {
-    "n": 54,
+    "n": 58,
     "shot_any": {
-     "k": 10,
-     "n": 54,
-     "pct": 18.5,
+     "k": 11,
+     "n": 58,
+     "pct": 19.0,
      "wilson95_pct": [
-      10.4,
-      30.8
+      10.9,
+      30.9
      ]
     },
-    "shots_total": 10,
-    "shots_per": 0.185,
-    "xg_total": 1.5147,
-    "xg_per": 0.028,
+    "shots_total": 11,
+    "shots_per": 0.19,
+    "xg_total": 1.5177,
+    "xg_per": 0.0262,
     "box_arrival": {
-     "k": 32,
-     "n": 54,
-     "pct": 59.3,
+     "k": 33,
+     "n": 58,
+     "pct": 56.9,
      "wilson95_pct": [
-      46.0,
-      71.3
+      44.1,
+      68.8
      ]
     },
     "opponents_goal_side_median": 7.0,
-    "opponents_goal_side_mean": 6.35,
+    "opponents_goal_side_mean": 6.33,
     "box_def_median": 2.0,
     "box_atk_median": 0.0,
-    "nearest_opp_median_m": 3.79,
-    "origin_depth_median_m": 26.75,
-    "possession_change_median_sec": 6.75,
+    "nearest_opp_median_m": 3.63,
+    "origin_depth_median_m": 27.55,
+    "possession_change_median_sec": 6.5,
     "no_change_n": 6,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 1,
-    "first_shot_sec_median": 3.62,
+    "first_shot_sec_median": 2.5,
     "origin_type_class": {
-     "パス": 48,
+     "パス": 52,
      "クロス": 4,
      "シュート": 2
     }
    },
    "standardized": {
     "shot_any_pct": {
-     "recovery": 23.1,
-     "baseline": 22.3,
-     "diff_pt": 0.7,
+     "recovery": 28.6,
+     "baseline": 22.7,
+     "diff_pt": 5.9,
      "baseline_ci95_pct": [
-      7.4,
+      8.1,
       42.8
      ],
      "diff_ci95_pt": [
-      -28.6,
-      28.6
+      -22.8,
+      34.9
      ],
-     "diff_le_zero_share": 0.501
+     "diff_le_zero_share": 0.365
     },
     "shots_per": {
-     "recovery": 0.231,
-     "baseline": 0.223,
-     "diff": 0.007,
+     "recovery": 0.286,
+     "baseline": 0.227,
+     "diff": 0.059,
      "diff_ci95": [
-      -0.286,
-      0.286
+      -0.228,
+      0.349
      ]
     },
     "xg_per": {
-     "recovery": 0.0183,
-     "baseline": 0.0418,
-     "diff": -0.0234,
+     "recovery": 0.0182,
+     "baseline": 0.0411,
+     "diff": -0.0229,
      "baseline_ci95": [
-      0.0054,
-      0.1184
+      0.0059,
+      0.1149
      ],
      "diff_ci95": [
-      -0.0971,
-      0.0255
+      -0.092,
+      0.0211
      ]
     },
-    "expected_shot_corners_under_baseline": 2.9,
-    "expected_xg_under_baseline": 0.5428,
-    "one_corner_pt": 7.7,
+    "expected_shot_corners_under_baseline": 3.18,
+    "expected_xg_under_baseline": 0.5751,
+    "one_corner_pt": 7.1,
     "bootstrap_n": 2000,
     "seed": 20261211
    }
   },
-  "restart_e2_n": 0,
+  "restart_e2_n": 1,
   "restart_e2_note": "再開E2が0本なら感度(4)は主値と同一",
   "recovery_all_27_raw": {
-   "n": 27,
+   "n": 29,
    "shot_any": {
-    "k": 6,
-    "n": 27,
-    "pct": 22.2,
+    "k": 8,
+    "n": 29,
+    "pct": 27.6,
     "wilson95_pct": [
-     10.6,
-     40.8
+     14.7,
+     45.7
     ]
    },
-   "shots_total": 6,
-   "shots_per": 0.222,
-   "xg_total": 0.6011,
-   "xg_per": 0.0223,
+   "shots_total": 9,
+   "shots_per": 0.31,
+   "xg_total": 0.7302,
+   "xg_per": 0.0252,
    "box_arrival": {
-    "k": 22,
-    "n": 27,
-    "pct": 81.5,
+    "k": 24,
+    "n": 29,
+    "pct": 82.8,
     "wilson95_pct": [
-     63.3,
-     91.8
+     65.5,
+     92.4
     ]
    },
    "opponents_goal_side_median": 11,
-   "opponents_goal_side_mean": 10.44,
+   "opponents_goal_side_mean": 10.34,
    "box_def_median": 8,
    "box_atk_median": 4,
    "nearest_opp_median_m": 5.83,
-   "origin_depth_median_m": 29.3,
+   "origin_depth_median_m": 28.1,
    "possession_change_median_sec": 8.5,
    "no_change_n": 6,
    "shots_after_change30": 0,
    "new_setpiece_in_window_n": 0,
    "first_shot_sec_median": 8.25,
    "origin_type_class": {
-    "パス": 26,
+    "パス": 28,
     "シュート": 1
    }
   },
   "recovery_all_27_by_third": {
    "ファイナルサード": {
-    "n": 18,
+    "n": 20,
     "shot_any": {
-     "k": 5,
-     "n": 18,
-     "pct": 27.8,
+     "k": 7,
+     "n": 20,
+     "pct": 35.0,
      "wilson95_pct": [
-      12.5,
-      50.9
+      18.1,
+      56.7
      ]
     },
-    "shots_total": 5,
-    "shots_per": 0.278,
-    "xg_total": 0.5815,
-    "xg_per": 0.0323,
+    "shots_total": 8,
+    "shots_per": 0.4,
+    "xg_total": 0.7106,
+    "xg_per": 0.0355,
     "box_arrival": {
-     "k": 16,
-     "n": 18,
-     "pct": 88.9,
+     "k": 18,
+     "n": 20,
+     "pct": 90.0,
      "wilson95_pct": [
-      67.2,
-      96.9
+      69.9,
+      97.2
      ]
     },
     "opponents_goal_side_median": 11.0,
-    "opponents_goal_side_mean": 10.17,
+    "opponents_goal_side_mean": 10.05,
     "box_def_median": 10.0,
     "box_atk_median": 6.0,
     "nearest_opp_median_m": 5.71,
-    "origin_depth_median_m": 25.7,
+    "origin_depth_median_m": 24.7,
     "possession_change_median_sec": 10.0,
     "no_change_n": 4,
     "shots_after_change30": 0,
     "new_setpiece_in_window_n": 0,
     "first_shot_sec_median": 8.0,
     "origin_type_class": {
-     "パス": 17,
+     "パス": 19,
      "シュート": 1
     }
    },
@@ -5966,10 +6073,10 @@
   }
  },
  "power": {
-  "recovery_per_match": 3.0,
-  "main_recovery_per_match": 1.67,
-  "one_corner_pt_main": 6.7,
-  "wilson_width_pt_now": 38.2,
+  "recovery_per_match": 3.22,
+  "main_recovery_per_match": 1.78,
+  "one_corner_pt_main": 6.2,
+  "wilson_width_pt_now": 39.3,
   "note": "同じ発生率で約9試合で主判定の母数が2倍になるが、区間幅は約1/√2にしか縮まない"
  },
  "own_recovery_detail": [
@@ -8138,6 +8245,191 @@
      "at_or_after_new_setpiece": false
     }
    ]
+  },
+  {
+   "kind_row": "コーナーのこぼれ回収",
+   "team": "ノジマ",
+   "corner_kind": "直接",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 59.5,
+   "period": 2,
+   "corner_minute": 59.4,
+   "e1_type_class": "クリア等（種別24）",
+   "e1_sec_from_corner": 1.25,
+   "e2_sec_from_e1": 2.0,
+   "e2_sec_from_corner": 3.25,
+   "e2_restart": false,
+   "spill_land_zone": "エリア手前10m帯",
+   "old_corner_origin_shot30": true,
+   "old_corner_origin_shots30": 2,
+   "old_corner_origin_xg30": 0.1127,
+   "origin_lx": 6.0,
+   "origin_ay": 40.1,
+   "origin_depth_m": 10.2,
+   "origin_lane": "中央",
+   "origin_side": "中央",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "ペナルティエリア内",
+   "distance_band": "16.5m以内",
+   "layer": "16.5m以内×中央",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 259,
+   "origin_player": "Mayu Otake",
+   "opponents_goal_side": 10,
+   "opponents_goal_side_ex_gk": 9,
+   "box_atk_at_origin": 6,
+   "box_def_at_origin": 10,
+   "nearest_opp_m": 3.29,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 8.0,
+   "opp_first_ball_event_sec": null,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": true,
+    "shots": 2,
+    "xg": 0.1127
+   },
+   "main15": {
+    "shot_any": true,
+    "shots": 2,
+    "xg": 0.1127
+   },
+   "event_cut30": {
+    "shot_any": true,
+    "shots": 2,
+    "xg": 0.1127
+   },
+   "before_setpiece30": {
+    "shot_any": true,
+    "shots": 2,
+    "xg": 0.1127
+   },
+   "no_cut30": {
+    "shot_any": true,
+    "shots": 2,
+    "xg": 0.1127
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": 5.5,
+   "first_shot_lx": 12.7,
+   "first_shot_depth_m": 10.2,
+   "first_shot_lane": "ハーフスペース",
+   "first_shot_in_box": true,
+   "first_shot_xg": 0.0217,
+   "box_arrival_in_window": true,
+   "shots_detail": [
+    {
+     "sec": 5.5,
+     "xg": 0.0217,
+     "lx": 12.7,
+     "depth_m": 10.2,
+     "flags": 257,
+     "after_change": false,
+     "at_or_after_new_setpiece": false
+    },
+    {
+     "sec": 6.75,
+     "xg": 0.091,
+     "lx": 0.8,
+     "depth_m": 13.1,
+     "flags": 257,
+     "after_change": false,
+     "at_or_after_new_setpiece": false
+    }
+   ]
+  },
+  {
+   "kind_row": "コーナーのこぼれ回収",
+   "team": "ノジマ",
+   "corner_kind": "直接",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 61.6,
+   "period": 2,
+   "corner_minute": 61.1,
+   "e1_type_class": "クリア等（種別24）",
+   "e1_sec_from_corner": 1.25,
+   "e2_sec_from_e1": 28.5,
+   "e2_sec_from_corner": 29.75,
+   "e2_restart": true,
+   "spill_land_zone": "ピッチ外（サイド／自陣ゴール側）",
+   "old_corner_origin_shot30": false,
+   "old_corner_origin_shots30": 0,
+   "old_corner_origin_xg30": 0,
+   "origin_lx": -34.4,
+   "origin_ay": 27.1,
+   "origin_depth_m": 23.2,
+   "origin_lane": "ワイド",
+   "origin_side": "右",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "ピッチ外（サイド／自陣ゴール側）",
+   "distance_band": "16.5m超26.5m以内",
+   "layer": "16.5m超26.5m以内×ワイド",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 265,
+   "origin_player": "Namie Shimabukuro",
+   "opponents_goal_side": 8,
+   "opponents_goal_side_ex_gk": 7,
+   "box_atk_at_origin": 1,
+   "box_def_at_origin": 3,
+   "nearest_opp_m": 10.84,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 17.25,
+   "opp_first_ball_event_sec": 9.5,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": true,
+    "shots": 1,
+    "xg": 0.0164
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": true,
+    "shots": 1,
+    "xg": 0.0164
+   },
+   "no_cut30": {
+    "shot_any": true,
+    "shots": 1,
+    "xg": 0.0164
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": 15.5,
+   "first_shot_lx": -3.6,
+   "first_shot_depth_m": 19.7,
+   "first_shot_lane": "中央",
+   "first_shot_in_box": false,
+   "first_shot_xg": 0.0164,
+   "box_arrival_in_window": true,
+   "shots_detail": [
+    {
+     "sec": 15.5,
+     "xg": 0.0164,
+     "lx": -3.6,
+     "depth_m": 19.7,
+     "flags": 257,
+     "after_change": false,
+     "at_or_after_new_setpiece": false
+    }
+   ]
   }
  ],
  "opp_direct_recovery_detail": [
@@ -8969,6 +9261,162 @@
      "at_or_after_new_setpiece": false
     }
    ]
+  },
+  {
+   "kind_row": "コーナーのこぼれ回収",
+   "team": "相手",
+   "corner_kind": "直接",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 11.9,
+   "period": 1,
+   "corner_minute": 11.8,
+   "e1_type_class": "クリア等（種別24）",
+   "e1_sec_from_corner": 1.5,
+   "e2_sec_from_e1": 2.75,
+   "e2_sec_from_corner": 4.25,
+   "e2_restart": false,
+   "spill_land_zone": "エリア手前10m帯",
+   "old_corner_origin_shot30": false,
+   "old_corner_origin_shots30": 0,
+   "old_corner_origin_xg30": 0,
+   "origin_lx": 12.0,
+   "origin_ay": 35.5,
+   "origin_depth_m": 14.8,
+   "origin_lane": "ハーフスペース",
+   "origin_side": "左",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "ペナルティエリア内",
+   "distance_band": "16.5m以内",
+   "layer": "16.5m以内×ハーフスペース",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 257,
+   "origin_player": null,
+   "opponents_goal_side": 10,
+   "opponents_goal_side_ex_gk": 9,
+   "box_atk_at_origin": 7,
+   "box_def_at_origin": 11,
+   "nearest_opp_m": 4.34,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 8.75,
+   "opp_first_ball_event_sec": null,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": true,
+   "shots_detail": []
+  },
+  {
+   "kind_row": "コーナーのこぼれ回収",
+   "team": "相手",
+   "corner_kind": "直接",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 15.5,
+   "period": 1,
+   "corner_minute": 15.2,
+   "e1_type_class": "パス",
+   "e1_sec_from_corner": 12.25,
+   "e2_sec_from_e1": 3.5,
+   "e2_sec_from_corner": 15.75,
+   "e2_restart": false,
+   "spill_land_zone": "ミドルサード以遠",
+   "old_corner_origin_shot30": false,
+   "old_corner_origin_shots30": 0,
+   "old_corner_origin_xg30": 0,
+   "origin_lx": -9.8,
+   "origin_ay": -12.4,
+   "origin_depth_m": 62.7,
+   "origin_lane": "ハーフスペース",
+   "origin_side": "右",
+   "origin_third": "ミドルサード",
+   "origin_zone": "ミドルサード以遠",
+   "distance_band": null,
+   "layer": null,
+   "origin_type": 10,
+   "origin_type_class": "パス",
+   "origin_flags": 257,
+   "origin_player": null,
+   "opponents_goal_side": 11,
+   "opponents_goal_side_ex_gk": 10,
+   "box_atk_at_origin": 0,
+   "box_def_at_origin": 2,
+   "nearest_opp_m": 2.58,
+   "origin_possession_display": "相手",
+   "own_display_seen": true,
+   "possession_change_sec": 1.5,
+   "opp_first_ball_event_sec": 4.5,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": false,
+   "shots_detail": []
   }
  ],
  "own_baseline_detail": [
@@ -13319,6 +13767,304 @@
    "first_shot_xg": null,
    "box_arrival_in_window": true,
    "shots_detail": []
+  },
+  {
+   "kind_row": "基準線（ファイナルサードで保持し直した局面）",
+   "team": "ノジマ",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 45.2,
+   "period": 1,
+   "segment_start_minute": 45.1,
+   "segment_duration_display_sec": 4.75,
+   "wait_to_first_ball_event_sec": 2.25,
+   "opp_ball_event_before_origin": false,
+   "score_diff": 1,
+   "origin_lx": -22.0,
+   "origin_ay": 18.5,
+   "origin_depth_m": 31.8,
+   "origin_lane": "ワイド",
+   "origin_side": "右",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "それ以外のファイナルサード",
+   "distance_band": "26.5m超（ファイナルサード内）",
+   "layer": "26.5m超（ファイナルサード内）×ワイド",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 1,
+   "origin_player": "Moe Tomoe",
+   "opponents_goal_side": 8,
+   "opponents_goal_side_ex_gk": 7,
+   "box_atk_at_origin": 0,
+   "box_def_at_origin": 1,
+   "nearest_opp_m": 2.91,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 2.75,
+   "opp_first_ball_event_sec": 2.5,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": false,
+   "shots_detail": []
+  },
+  {
+   "kind_row": "基準線（ファイナルサードで保持し直した局面）",
+   "team": "ノジマ",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 65.9,
+   "period": 2,
+   "segment_start_minute": 65.9,
+   "segment_duration_display_sec": 4.75,
+   "wait_to_first_ball_event_sec": 2.0,
+   "opp_ball_event_before_origin": false,
+   "score_diff": 1,
+   "origin_lx": -29.8,
+   "origin_ay": 50.9,
+   "origin_depth_m": -0.6,
+   "origin_lane": "ワイド",
+   "origin_side": "右",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "ピッチ外（ゴールライン外・エリア幅の外）",
+   "distance_band": "16.5m以内",
+   "layer": "16.5m以内×ワイド",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 259,
+   "origin_player": "Moe Tomoe",
+   "opponents_goal_side": 2,
+   "opponents_goal_side_ex_gk": 1,
+   "box_atk_at_origin": 6,
+   "box_def_at_origin": 9,
+   "nearest_opp_m": 1.84,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 3.0,
+   "opp_first_ball_event_sec": 10.25,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": true,
+    "shots": 1,
+    "xg": 0.003
+   },
+   "main15": {
+    "shot_any": true,
+    "shots": 1,
+    "xg": 0.003
+   },
+   "event_cut30": {
+    "shot_any": true,
+    "shots": 1,
+    "xg": 0.003
+   },
+   "before_setpiece30": {
+    "shot_any": true,
+    "shots": 1,
+    "xg": 0.003
+   },
+   "no_cut30": {
+    "shot_any": true,
+    "shots": 1,
+    "xg": 0.003
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": 1.75,
+   "first_shot_lx": -20.6,
+   "first_shot_depth_m": 12.7,
+   "first_shot_lane": "ワイド",
+   "first_shot_in_box": false,
+   "first_shot_xg": 0.003,
+   "box_arrival_in_window": false,
+   "shots_detail": [
+    {
+     "sec": 1.75,
+     "xg": 0.003,
+     "lx": -20.6,
+     "depth_m": 12.7,
+     "flags": 257,
+     "after_change": false,
+     "at_or_after_new_setpiece": false
+    }
+   ]
+  },
+  {
+   "kind_row": "基準線（ファイナルサードで保持し直した局面）",
+   "team": "ノジマ",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 82.3,
+   "period": 2,
+   "segment_start_minute": 82.3,
+   "segment_duration_display_sec": 4.5,
+   "wait_to_first_ball_event_sec": 1.75,
+   "opp_ball_event_before_origin": false,
+   "score_diff": 1,
+   "origin_lx": 5.0,
+   "origin_ay": 16.9,
+   "origin_depth_m": 33.4,
+   "origin_lane": "中央",
+   "origin_side": "中央",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "それ以外のファイナルサード",
+   "distance_band": "26.5m超（ファイナルサード内）",
+   "layer": "26.5m超（ファイナルサード内）×中央",
+   "origin_type": 10,
+   "origin_type_class": "パス",
+   "origin_flags": 257,
+   "origin_player": "Miho Kamogawa",
+   "opponents_goal_side": 6,
+   "opponents_goal_side_ex_gk": 5,
+   "box_atk_at_origin": 0,
+   "box_def_at_origin": 1,
+   "nearest_opp_m": 3.27,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 3.0,
+   "opp_first_ball_event_sec": 13.0,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": true,
+   "shots_detail": []
+  },
+  {
+   "kind_row": "基準線（ファイナルサードで保持し直した局面）",
+   "team": "ノジマ",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 84.5,
+   "period": 2,
+   "segment_start_minute": 84.4,
+   "segment_duration_display_sec": 17.75,
+   "wait_to_first_ball_event_sec": 1.25,
+   "opp_ball_event_before_origin": false,
+   "score_diff": 1,
+   "origin_lx": 8.4,
+   "origin_ay": 18.2,
+   "origin_depth_m": 32.2,
+   "origin_lane": "中央",
+   "origin_side": "中央",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "それ以外のファイナルサード",
+   "distance_band": "26.5m超（ファイナルサード内）",
+   "layer": "26.5m超（ファイナルサード内）×中央",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 257,
+   "origin_player": "Momo Nakao",
+   "opponents_goal_side": 8,
+   "opponents_goal_side_ex_gk": 7,
+   "box_atk_at_origin": 4,
+   "box_def_at_origin": 6,
+   "nearest_opp_m": 4.43,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 16.75,
+   "opp_first_ball_event_sec": null,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": false,
+   "shots_detail": []
   }
  ],
  "opp_baseline_detail": [
@@ -15623,6 +16369,294 @@
      "at_or_after_new_setpiece": false
     }
    ]
+  },
+  {
+   "kind_row": "基準線（ファイナルサードで保持し直した局面）",
+   "team": "相手",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 0.7,
+   "period": 1,
+   "segment_start_minute": 0.7,
+   "segment_duration_display_sec": 17.0,
+   "wait_to_first_ball_event_sec": 3.5,
+   "opp_ball_event_before_origin": false,
+   "score_diff": 0,
+   "origin_lx": -31.2,
+   "origin_ay": 19.6,
+   "origin_depth_m": 30.8,
+   "origin_lane": "ワイド",
+   "origin_side": "右",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "それ以外のファイナルサード",
+   "distance_band": "26.5m超（ファイナルサード内）",
+   "layer": "26.5m超（ファイナルサード内）×ワイド",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 257,
+   "origin_player": null,
+   "opponents_goal_side": 9,
+   "opponents_goal_side_ex_gk": 8,
+   "box_atk_at_origin": 1,
+   "box_def_at_origin": 4,
+   "nearest_opp_m": 3.3,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 13.75,
+   "opp_first_ball_event_sec": 15.5,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": false,
+   "shots_detail": []
+  },
+  {
+   "kind_row": "基準線（ファイナルサードで保持し直した局面）",
+   "team": "相手",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 41.7,
+   "period": 1,
+   "segment_start_minute": 41.7,
+   "segment_duration_display_sec": 6.0,
+   "wait_to_first_ball_event_sec": 0.5,
+   "opp_ball_event_before_origin": false,
+   "score_diff": -1,
+   "origin_lx": 31.3,
+   "origin_ay": 17.3,
+   "origin_depth_m": 33.0,
+   "origin_lane": "ワイド",
+   "origin_side": "左",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "それ以外のファイナルサード",
+   "distance_band": "26.5m超（ファイナルサード内）",
+   "layer": "26.5m超（ファイナルサード内）×ワイド",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 257,
+   "origin_player": null,
+   "opponents_goal_side": 9,
+   "opponents_goal_side_ex_gk": 8,
+   "box_atk_at_origin": 0,
+   "box_def_at_origin": 3,
+   "nearest_opp_m": 2.86,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 5.75,
+   "opp_first_ball_event_sec": 5.5,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": false,
+   "shots_detail": []
+  },
+  {
+   "kind_row": "基準線（ファイナルサードで保持し直した局面）",
+   "team": "相手",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 46.2,
+   "period": 1,
+   "segment_start_minute": 46.1,
+   "segment_duration_display_sec": 10.75,
+   "wait_to_first_ball_event_sec": 10.5,
+   "opp_ball_event_before_origin": false,
+   "score_diff": -1,
+   "origin_lx": 28.5,
+   "origin_ay": 44.4,
+   "origin_depth_m": 5.9,
+   "origin_lane": "ワイド",
+   "origin_side": "左",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "それ以外のファイナルサード",
+   "distance_band": "16.5m以内",
+   "layer": "16.5m以内×ワイド",
+   "origin_type": 10,
+   "origin_type_class": "パス",
+   "origin_flags": 257,
+   "origin_player": null,
+   "opponents_goal_side": 3,
+   "opponents_goal_side_ex_gk": 2,
+   "box_atk_at_origin": 2,
+   "box_def_at_origin": 2,
+   "nearest_opp_m": 3.66,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 0.5,
+   "opp_first_ball_event_sec": 5.5,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": false,
+   "shots_detail": []
+  },
+  {
+   "kind_row": "基準線（ファイナルサードで保持し直した局面）",
+   "team": "相手",
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "beleza": false,
+   "minute": 46.3,
+   "period": 1,
+   "segment_start_minute": 46.3,
+   "segment_duration_display_sec": 4.0,
+   "wait_to_first_ball_event_sec": 2.0,
+   "opp_ball_event_before_origin": false,
+   "score_diff": -1,
+   "origin_lx": 19.4,
+   "origin_ay": 35.5,
+   "origin_depth_m": 14.8,
+   "origin_lane": "ハーフスペース",
+   "origin_side": "左",
+   "origin_third": "ファイナルサード",
+   "origin_zone": "ペナルティエリア内",
+   "distance_band": "16.5m以内",
+   "layer": "16.5m以内×ハーフスペース",
+   "origin_type": 7,
+   "origin_type_class": "パス",
+   "origin_flags": 257,
+   "origin_player": null,
+   "opponents_goal_side": 6,
+   "opponents_goal_side_ex_gk": 5,
+   "box_atk_at_origin": 2,
+   "box_def_at_origin": 6,
+   "nearest_opp_m": 1.59,
+   "origin_possession_display": "当該チーム",
+   "own_display_seen": true,
+   "possession_change_sec": 2.25,
+   "opp_first_ball_event_sec": 2.0,
+   "new_setpiece_in_window": false,
+   "main30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "main15": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "event_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "before_setpiece30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "no_cut30": {
+    "shot_any": false,
+    "shots": 0,
+    "xg": 0
+   },
+   "shots_after_change30": 0,
+   "xg_after_change30": 0,
+   "first_shot_sec": null,
+   "first_shot_lx": null,
+   "first_shot_depth_m": null,
+   "first_shot_lane": null,
+   "first_shot_in_box": null,
+   "first_shot_xg": null,
+   "box_arrival_in_window": true,
+   "shots_detail": []
   }
  ]
 }

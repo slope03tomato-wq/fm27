@@ -152,286 +152,312 @@
     "step_before_shot": 0,
     "unmatched_steps": 0
    }
+  },
+  {
+   "date": "2029-10-27",
+   "opp": {
+    "shots": 5,
+    "xg_steps": 5,
+    "matched": 5,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   },
+   "nojima": {
+    "shots": 16,
+    "xg_steps": 16,
+    "matched": 16,
+    "step_before_shot": 0,
+    "unmatched_steps": 0
+   }
   }
  ],
  "completion_tick_by_type": {
   "1": {
-   "n": 18,
+   "n": 21,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 0,
    "comp_missing": 0,
-   "usable": 18,
-   "d_median": 3.0
+   "usable": 21,
+   "d_median": 3
   },
   "2": {
-   "n": 32,
+   "n": 36,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 0,
    "comp_missing": 0,
-   "usable": 32,
+   "usable": 36,
    "d_median": 5.0
   },
   "3": {
-   "n": 11,
+   "n": 12,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 0,
    "comp_missing": 0,
-   "usable": 11,
-   "d_median": 10
+   "usable": 12,
+   "d_median": 10.0
   },
   "4": {
-   "n": 52,
+   "n": 63,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
-   "comp_over_32": 26,
+   "comp_over_32": 32,
    "comp_missing": 0,
-   "usable": 26,
-   "d_median": 29.5
+   "usable": 31,
+   "d_median": 33
   },
   "5": {
-   "n": 36,
+   "n": 38,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 3,
    "comp_missing": 0,
-   "usable": 33,
+   "usable": 35,
    "d_median": 7.5
   },
   "7": {
-   "n": 9447,
+   "n": 10440,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
-   "comp_over_32": 20,
+   "comp_over_32": 21,
    "comp_missing": 0,
-   "usable": 9427,
-   "d_median": 5
+   "usable": 10419,
+   "d_median": 5.0
   },
   "8": {
-   "n": 420,
+   "n": 468,
    "comp_eq_tick": 4,
    "comp_le_tick": 4,
    "comp_over_32": 0,
    "comp_missing": 0,
-   "usable": 416,
+   "usable": 464,
    "d_median": 6.0
   },
   "9": {
-   "n": 79,
+   "n": 87,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 3,
    "comp_missing": 0,
-   "usable": 76,
+   "usable": 84,
    "d_median": 8
   },
   "10": {
-   "n": 485,
+   "n": 535,
    "comp_eq_tick": 1,
    "comp_le_tick": 1,
    "comp_over_32": 6,
    "comp_missing": 0,
-   "usable": 478,
+   "usable": 528,
    "d_median": 8
   },
   "11": {
-   "n": 234,
+   "n": 254,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
-   "comp_over_32": 24,
+   "comp_over_32": 25,
    "comp_missing": 0,
-   "usable": 210,
+   "usable": 229,
    "d_median": 13.0
   },
   "12": {
+   "n": 68,
+   "comp_eq_tick": 0,
+   "comp_le_tick": 0,
+   "comp_over_32": 0,
+   "comp_missing": 0,
+   "usable": 68,
+   "d_median": 6.0
+  },
+  "13": {
    "n": 63,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 0,
    "comp_missing": 0,
    "usable": 63,
-   "d_median": 6
-  },
-  "13": {
-   "n": 57,
-   "comp_eq_tick": 0,
-   "comp_le_tick": 0,
-   "comp_over_32": 0,
-   "comp_missing": 0,
-   "usable": 57,
    "d_median": 5
   },
   "14": {
-   "n": 23,
-   "comp_eq_tick": 0,
-   "comp_le_tick": 0,
-   "comp_over_32": 2,
-   "comp_missing": 0,
-   "usable": 21,
-   "d_median": 6
-  },
-  "15": {
-   "n": 256,
-   "comp_eq_tick": 0,
-   "comp_le_tick": 0,
-   "comp_over_32": 7,
-   "comp_missing": 0,
-   "usable": 249,
-   "d_median": 6.0
-  },
-  "16": {
-   "n": 31,
+   "n": 28,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 4,
    "comp_missing": 0,
-   "usable": 27,
+   "usable": 24,
+   "d_median": 6.0
+  },
+  "15": {
+   "n": 277,
+   "comp_eq_tick": 0,
+   "comp_le_tick": 0,
+   "comp_over_32": 8,
+   "comp_missing": 0,
+   "usable": 269,
+   "d_median": 6
+  },
+  "16": {
+   "n": 33,
+   "comp_eq_tick": 0,
+   "comp_le_tick": 0,
+   "comp_over_32": 4,
+   "comp_missing": 0,
+   "usable": 29,
    "d_median": 12
   },
   "18": {
-   "n": 71,
-   "comp_eq_tick": 23,
-   "comp_le_tick": 23,
-   "comp_over_32": 24,
+   "n": 81,
+   "comp_eq_tick": 24,
+   "comp_le_tick": 24,
+   "comp_over_32": 28,
    "comp_missing": 0,
-   "usable": 24,
-   "d_median": 14
+   "usable": 29,
+   "d_median": 16
   },
   "19": {
-   "n": 49,
-   "comp_eq_tick": 23,
-   "comp_le_tick": 23,
-   "comp_over_32": 18,
+   "n": 51,
+   "comp_eq_tick": 24,
+   "comp_le_tick": 24,
+   "comp_over_32": 19,
    "comp_missing": 0,
    "usable": 8,
    "d_median": 1
   },
   "20": {
-   "n": 22,
+   "n": 29,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
-   "comp_over_32": 6,
+   "comp_over_32": 9,
    "comp_missing": 0,
-   "usable": 16,
-   "d_median": 24.5
+   "usable": 20,
+   "d_median": 24
+  },
+  "21": {
+   "n": 1,
+   "comp_eq_tick": 0,
+   "comp_le_tick": 0,
+   "comp_over_32": 0,
+   "comp_missing": 0,
+   "usable": 1,
+   "d_median": 24
   },
   "23": {
-   "n": 30,
-   "comp_eq_tick": 22,
-   "comp_le_tick": 22,
-   "comp_over_32": 7,
+   "n": 40,
+   "comp_eq_tick": 29,
+   "comp_le_tick": 29,
+   "comp_over_32": 10,
    "comp_missing": 0,
    "usable": 1,
    "d_median": 0.0
   },
   "24": {
-   "n": 393,
-   "comp_eq_tick": 318,
-   "comp_le_tick": 318,
+   "n": 440,
+   "comp_eq_tick": 359,
+   "comp_le_tick": 359,
    "comp_over_32": 10,
    "comp_missing": 0,
-   "usable": 65,
-   "d_median": 0
+   "usable": 71,
+   "d_median": 0.0
   },
   "25": {
-   "n": 138,
+   "n": 153,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
-   "comp_over_32": 14,
+   "comp_over_32": 16,
    "comp_missing": 0,
-   "usable": 124,
-   "d_median": 8.0
+   "usable": 137,
+   "d_median": 8
   },
   "26": {
-   "n": 214,
+   "n": 241,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
-   "comp_over_32": 13,
+   "comp_over_32": 16,
    "comp_missing": 0,
-   "usable": 201,
-   "d_median": 5.0
+   "usable": 225,
+   "d_median": 5
   },
   "27": {
-   "n": 57,
+   "n": 65,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 0,
    "comp_missing": 0,
-   "usable": 57,
+   "usable": 65,
    "d_median": 7
   },
   "28": {
-   "n": 233,
-   "comp_eq_tick": 226,
-   "comp_le_tick": 226,
+   "n": 260,
+   "comp_eq_tick": 252,
+   "comp_le_tick": 252,
+   "comp_over_32": 0,
+   "comp_missing": 0,
+   "usable": 8,
+   "d_median": 0.0
+  },
+  "29": {
+   "n": 269,
+   "comp_eq_tick": 262,
+   "comp_le_tick": 262,
    "comp_over_32": 0,
    "comp_missing": 0,
    "usable": 7,
    "d_median": 0
   },
-  "29": {
-   "n": 241,
-   "comp_eq_tick": 235,
-   "comp_le_tick": 235,
-   "comp_over_32": 0,
-   "comp_missing": 0,
-   "usable": 6,
-   "d_median": 0
-  },
   "31": {
-   "n": 477,
+   "n": 531,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 4,
    "comp_missing": 0,
-   "usable": 473,
-   "d_median": 5
-  },
-  "34": {
-   "n": 191,
-   "comp_eq_tick": 0,
-   "comp_le_tick": 0,
-   "comp_over_32": 8,
-   "comp_missing": 0,
-   "usable": 183,
+   "usable": 527,
    "d_median": 4
   },
+  "34": {
+   "n": 206,
+   "comp_eq_tick": 0,
+   "comp_le_tick": 0,
+   "comp_over_32": 9,
+   "comp_missing": 0,
+   "usable": 197,
+   "d_median": 4.0
+  },
   "35": {
-   "n": 24,
+   "n": 25,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 2,
    "comp_missing": 0,
-   "usable": 22,
-   "d_median": 3.5
+   "usable": 23,
+   "d_median": 4
   },
   "36": {
-   "n": 32,
+   "n": 33,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 1,
    "comp_missing": 0,
-   "usable": 31,
-   "d_median": 4.0
+   "usable": 32,
+   "d_median": 4
   },
   "37": {
-   "n": 29,
+   "n": 36,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
-   "comp_over_32": 22,
+   "comp_over_32": 25,
    "comp_missing": 0,
-   "usable": 7,
-   "d_median": 48
+   "usable": 11,
+   "d_median": 48.0
   },
   "38": {
-   "n": 15,
+   "n": 19,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 0,
    "comp_missing": 0,
-   "usable": 15,
+   "usable": 19,
    "d_median": 3
   },
   "39": {
@@ -444,69 +470,69 @@
    "d_median": 3
   },
   "45": {
-   "n": 8,
+   "n": 9,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
    "comp_over_32": 0,
    "comp_missing": 0,
-   "usable": 8,
-   "d_median": 3.0
+   "usable": 9,
+   "d_median": 3
   },
   "47": {
-   "n": 51,
-   "comp_eq_tick": 47,
-   "comp_le_tick": 47,
+   "n": 53,
+   "comp_eq_tick": 48,
+   "comp_le_tick": 48,
    "comp_over_32": 0,
    "comp_missing": 0,
-   "usable": 4,
+   "usable": 5,
    "d_median": 0
   },
   "52": {
-   "n": 1333,
+   "n": 1485,
    "comp_eq_tick": 1,
    "comp_le_tick": 1,
    "comp_over_32": 12,
    "comp_missing": 0,
-   "usable": 1320,
+   "usable": 1472,
    "d_median": 5
   },
   "53": {
-   "n": 1612,
+   "n": 1795,
    "comp_eq_tick": 0,
    "comp_le_tick": 0,
-   "comp_over_32": 411,
+   "comp_over_32": 458,
    "comp_missing": 0,
-   "usable": 1201,
-   "d_median": 9.0
+   "usable": 1337,
+   "d_median": 9
   },
   "54": {
-   "n": 563,
+   "n": 626,
    "comp_eq_tick": 12,
    "comp_le_tick": 12,
-   "comp_over_32": 31,
+   "comp_over_32": 33,
    "comp_missing": 0,
-   "usable": 520,
-   "d_median": 5
+   "usable": 581,
+   "d_median": 5.0
   }
  },
  "T-01": {
-  "n_opp_crosses": 128,
-  "n_nojima_crosses": 200,
+  "n_opp_crosses": 135,
+  "n_nojima_crosses": 218,
   "sides": {
    "左": {
-    "n": 67,
+    "n": 70,
     "old_total": 1.612,
     "new_total": 1.718,
-    "old_per": 0.0241,
-    "new_per": 0.0256,
+    "old_per": 0.023,
+    "new_per": 0.0245,
     "changed": 2
    },
    "右": {
-    "n": 61,
-    "old_total": 0.533,
-    "new_total": 0.564,
-    "old_per": 0.0087,
-    "new_per": 0.0092,
+    "n": 65,
+    "old_total": 0.545,
+    "new_total": 0.576,
+    "old_per": 0.0084,
+    "new_per": 0.0089,
     "changed": 2
    },
    "中央": {
@@ -520,33 +546,33 @@
   },
   "xg20": {
    "左": {
-    "n": 67,
+    "n": 70,
     "old_total": 0.78,
     "new_total": 1.718,
-    "old_per": 0.0116,
-    "new_per": 0.0256,
+    "old_per": 0.0111,
+    "new_per": 0.0245,
     "changed": 5
    },
    "右": {
-    "n": 61,
+    "n": 65,
     "old_total": 0.268,
     "new_total": 0.483,
-    "old_per": 0.0044,
-    "new_per": 0.0079,
+    "old_per": 0.0041,
+    "new_per": 0.0074,
     "changed": 1
    }
   },
   "shots15": {
    "左": 9,
-   "右": 6
+   "右": 7
   },
   "shot_crosses15": {
    "左": 9,
-   "右": 6
+   "右": 7
   },
   "goals15": {
    "左": 2,
-   "右": 0
+   "右": 1
   },
   "completed_split": {
    "左/完了": {
@@ -558,11 +584,11 @@
     "changed": 1
    },
    "左/未完了": {
-    "n": 56,
+    "n": 59,
     "old_total": 0.0,
     "new_total": 0.031,
     "old_per": 0.0,
-    "new_per": 0.0006,
+    "new_per": 0.0005,
     "changed": 1
    },
    "右/完了": {
@@ -574,29 +600,29 @@
     "changed": 1
    },
    "右/未完了": {
-    "n": 53,
-    "old_total": 0.031,
-    "new_total": 0.03,
-    "old_per": 0.0006,
-    "new_per": 0.0006,
+    "n": 57,
+    "old_total": 0.043,
+    "new_total": 0.043,
+    "old_per": 0.0008,
+    "new_per": 0.0008,
     "changed": 1
    }
   },
   "beleza_excl": {
    "左": {
-    "n": 47,
+    "n": 50,
     "old_total": 0.715,
     "new_total": 0.716,
-    "old_per": 0.0152,
-    "new_per": 0.0152,
+    "old_per": 0.0143,
+    "new_per": 0.0143,
     "changed": 0
    },
    "右": {
-    "n": 41,
-    "old_total": 0.437,
-    "new_total": 0.436,
-    "old_per": 0.0107,
-    "new_per": 0.0106,
+    "n": 45,
+    "old_total": 0.449,
+    "new_total": 0.449,
+    "old_per": 0.01,
+    "new_per": 0.01,
     "changed": 1
    }
   },
@@ -604,19 +630,19 @@
   "height_changed_nojima": 1,
   "mirror_nojima": {
    "左": {
-    "n": 65,
+    "n": 73,
     "old_total": 1.505,
-    "new_total": 1.692,
-    "old_per": 0.0232,
-    "new_per": 0.026,
-    "changed": 6
+    "new_total": 1.925,
+    "old_per": 0.0206,
+    "new_per": 0.0264,
+    "changed": 7
    },
    "右": {
-    "n": 135,
-    "old_total": 4.093,
-    "new_total": 5.018,
-    "old_per": 0.0303,
-    "new_per": 0.0372,
+    "n": 145,
+    "old_total": 4.662,
+    "new_total": 5.588,
+    "old_per": 0.0322,
+    "new_per": 0.0385,
     "changed": 8
    },
    "中央": {
@@ -629,39 +655,40 @@
    }
   },
   "welch_old": {
-   "diff": 0.0153,
+   "diff": 0.0146,
    "p": 0.171,
    "ci95": [
-    -0.0067,
-    0.0374
+    -0.0064,
+    0.0357
    ]
   },
   "welch_new": {
-   "diff": 0.0164,
+   "diff": 0.0157,
    "p": 0.144,
    "ci95": [
-    -0.0057,
-    0.0385
+    -0.0054,
+    0.0368
    ]
   },
   "welch_new_beleza_excl": {
-   "diff": 0.0046,
-   "p": 0.693,
+   "diff": 0.0043,
+   "p": 0.688,
    "ci95": [
-    -0.0184,
-    0.0276
+    -0.017,
+    0.0257
    ]
   },
   "loo_new": {
-   "2029-08-26": 0.0196,
-   "2029-09-01": 0.0175,
-   "2029-09-16": 0.0126,
-   "2029-09-22": 0.0179,
-   "2029-09-26": 0.0169,
-   "2029-10-07": 0.018,
-   "2029-10-13": 0.0161,
-   "2029-10-20": 0.0106,
-   "2029-10-24": 0.0181
+   "2029-08-26": 0.0186,
+   "2029-09-01": 0.0167,
+   "2029-09-16": 0.0119,
+   "2029-09-22": 0.017,
+   "2029-09-26": 0.016,
+   "2029-10-07": 0.0171,
+   "2029-10-13": 0.0154,
+   "2029-10-20": 0.01,
+   "2029-10-24": 0.0172,
+   "2029-10-27": 0.0164
   },
   "changed_detail": [
    {
@@ -733,26 +760,26 @@
  "clears": {
   "ノジマ": {
    "own": {
-    "n": 154,
+    "n": 173,
     "old_total": 0.0,
     "new_total": 0.104,
     "old_per": 0.0,
-    "new_per": 0.0007,
+    "new_per": 0.0006,
     "changed": 1
    },
    "opp15": {
-    "n": 154,
+    "n": 173,
     "old_total": 1.534,
     "new_total": 1.202,
-    "old_per": 0.01,
-    "new_per": 0.0078,
+    "old_per": 0.0089,
+    "new_per": 0.0069,
     "changed": 3
    },
    "opp_shots15": 6
   },
   "相手": {
    "own": {
-    "n": 239,
+    "n": 267,
     "old_total": 0.052,
     "new_total": 0.052,
     "old_per": 0.0002,
@@ -760,52 +787,52 @@
     "changed": 0
    },
    "opp15": {
-    "n": 239,
-    "old_total": 1.115,
-    "new_total": 1.119,
-    "old_per": 0.0047,
-    "new_per": 0.0047,
-    "changed": 2
+    "n": 267,
+    "old_total": 1.572,
+    "new_total": 1.464,
+    "old_per": 0.0059,
+    "new_per": 0.0055,
+    "changed": 4
    },
-   "opp_shots15": 9
+   "opp_shots15": 12
   }
  },
  "F-05_regains": {
   "total": {
-   "n": 854,
-   "old_total": 12.388,
-   "new_total": 13.763,
-   "old_per": 0.0145,
-   "new_per": 0.0161,
-   "changed": 25
+   "n": 959,
+   "old_total": 13.604,
+   "new_total": 15.134,
+   "old_per": 0.0142,
+   "new_per": 0.0158,
+   "changed": 33
   },
   "by_first_dir": {
    "後ろ": {
-    "n": 181,
-    "old_total": 4.603,
-    "new_total": 5.015,
-    "old_per": 0.0254,
-    "new_per": 0.0277,
-    "changed": 9
+    "n": 204,
+    "old_total": 4.908,
+    "new_total": 5.222,
+    "old_per": 0.0241,
+    "new_per": 0.0256,
+    "changed": 13
    },
    "横": {
-    "n": 102,
-    "old_total": 3.052,
-    "new_total": 3.354,
-    "old_per": 0.0299,
-    "new_per": 0.0329,
+    "n": 113,
+    "old_total": 3.082,
+    "new_total": 3.384,
+    "old_per": 0.0273,
+    "new_per": 0.0299,
     "changed": 4
    },
    "前": {
-    "n": 430,
-    "old_total": 4.656,
-    "new_total": 5.303,
-    "old_per": 0.0108,
-    "new_per": 0.0123,
-    "changed": 11
+    "n": 480,
+    "old_total": 5.537,
+    "new_total": 6.437,
+    "old_per": 0.0115,
+    "new_per": 0.0134,
+    "changed": 15
    },
    "null": {
-    "n": 141,
+    "n": 162,
     "old_total": 0.077,
     "new_total": 0.092,
     "old_per": 0.0005,
@@ -815,302 +842,304 @@
   },
   "by_third_x_dir": {
    "自陣サード/後ろ": {
-    "n": 73,
+    "n": 78,
     "old_total": 1.474,
     "new_total": 1.612,
-    "old_per": 0.0202,
-    "new_per": 0.0221,
+    "old_per": 0.0189,
+    "new_per": 0.0207,
     "changed": 7
    },
    "自陣サード/前": {
-    "n": 258,
+    "n": 279,
     "old_total": 1.955,
     "new_total": 2.428,
-    "old_per": 0.0076,
-    "new_per": 0.0094,
+    "old_per": 0.007,
+    "new_per": 0.0087,
     "changed": 5
    },
    "ミドルサード/後ろ": {
-    "n": 92,
-    "old_total": 3.104,
-    "new_total": 3.378,
-    "old_per": 0.0337,
-    "new_per": 0.0367,
-    "changed": 2
-   },
-   "ミドルサード/前": {
-    "n": 155,
-    "old_total": 2.601,
-    "new_total": 2.775,
-    "old_per": 0.0168,
-    "new_per": 0.0179,
+    "n": 109,
+    "old_total": 3.409,
+    "new_total": 3.582,
+    "old_per": 0.0313,
+    "new_per": 0.0329,
     "changed": 5
    },
+   "ミドルサード/前": {
+    "n": 183,
+    "old_total": 3.482,
+    "new_total": 3.909,
+    "old_per": 0.019,
+    "new_per": 0.0214,
+    "changed": 9
+   },
    "ファイナルサード/後ろ": {
-    "n": 16,
+    "n": 17,
     "old_total": 0.025,
-    "new_total": 0.025,
-    "old_per": 0.0016,
-    "new_per": 0.0016,
-    "changed": 0
+    "new_total": 0.028,
+    "old_per": 0.0015,
+    "new_per": 0.0017,
+    "changed": 1
    },
    "ファイナルサード/前": {
-    "n": 17,
+    "n": 18,
     "old_total": 0.1,
     "new_total": 0.101,
-    "old_per": 0.0059,
-    "new_per": 0.0059,
+    "old_per": 0.0056,
+    "new_per": 0.0056,
     "changed": 1
    }
   },
-  "shot_seqs": 77
+  "shot_seqs": 90
  },
  "item6_entries": {
   "total": {
-   "n": 569,
-   "old_total": 12.664,
-   "new_total": 14.039,
-   "old_per": 0.0223,
-   "new_per": 0.0247,
-   "changed": 26
+   "n": 635,
+   "old_total": 13.88,
+   "new_total": 15.409,
+   "old_per": 0.0219,
+   "new_per": 0.0243,
+   "changed": 34
   },
   "by_lane": {
    "中央": {
-    "n": 84,
-    "old_total": 3.472,
-    "new_total": 3.665,
-    "old_per": 0.0413,
-    "new_per": 0.0436,
-    "changed": 2
+    "n": 103,
+    "old_total": 3.529,
+    "new_total": 3.867,
+    "old_per": 0.0343,
+    "new_per": 0.0375,
+    "changed": 4
    },
    "ハーフスペース": {
-    "n": 128,
-    "old_total": 1.746,
-    "new_total": 2.249,
-    "old_per": 0.0136,
-    "new_per": 0.0176,
-    "changed": 6
+    "n": 147,
+    "old_total": 2.019,
+    "new_total": 2.523,
+    "old_per": 0.0137,
+    "new_per": 0.0172,
+    "changed": 7
    },
    "ワイド": {
-    "n": 357,
-    "old_total": 7.446,
-    "new_total": 8.125,
-    "old_per": 0.0209,
-    "new_per": 0.0228,
-    "changed": 18
+    "n": 385,
+    "old_total": 8.332,
+    "new_total": 9.02,
+    "old_per": 0.0216,
+    "new_per": 0.0234,
+    "changed": 23
    }
   }
  },
  "gk_distribution": {
   "total": {
-   "n": 513,
+   "n": 586,
    "types": {
-    "7": 375,
-    "24": 50,
-    "8": 32,
-    "10": 52,
+    "7": 425,
+    "24": 57,
+    "8": 40,
+    "10": 60,
     "11": 4
    },
-   "completed": 375,
+   "completed": 425,
    "recovery_old": {
-    "相手": 303,
-    "ノジマ": 183,
-    "不明": 27
+    "相手": 340,
+    "ノジマ": 216,
+    "不明": 30
    },
    "first_event": {
-    "相手": 288,
-    "ノジマ": 215,
+    "相手": 326,
+    "ノジマ": 250,
     "30秒内なし": 10
    },
-   "old_ne_first": 79
+   "old_ne_first": 89
   },
   "by_team": {
    "ノジマ": {
-    "n": 193,
+    "n": 220,
     "types": {
-     "7": 142,
-     "8": 19,
-     "24": 7,
-     "10": 23,
+     "7": 161,
+     "8": 22,
+     "24": 10,
+     "10": 25,
      "11": 2
     },
-    "completed": 142,
+    "completed": 161,
     "recovery_old": {
-     "ノジマ": 157,
-     "相手": 28,
-     "不明": 8
+     "ノジマ": 179,
+     "相手": 32,
+     "不明": 9
     },
     "first_event": {
-     "ノジマ": 143,
-     "相手": 47,
+     "ノジマ": 163,
+     "相手": 54,
      "30秒内なし": 3
     },
-    "old_ne_first": 23
+    "old_ne_first": 27
    },
    "相手": {
-    "n": 320,
+    "n": 366,
     "types": {
-     "7": 233,
-     "24": 43,
-     "8": 13,
-     "10": 29,
+     "7": 264,
+     "24": 47,
+     "8": 18,
+     "10": 35,
      "11": 2
     },
-    "completed": 233,
+    "completed": 264,
     "recovery_old": {
-     "相手": 275,
-     "不明": 19,
-     "ノジマ": 26
+     "相手": 308,
+     "不明": 21,
+     "ノジマ": 37
     },
     "first_event": {
-     "相手": 241,
-     "ノジマ": 72,
+     "相手": 272,
+     "ノジマ": 87,
      "30秒内なし": 7
     },
-    "old_ne_first": 56
+    "old_ne_first": 62
    }
   },
   "uncompleted": {
    "ノジマ": {
-    "n": 51,
+    "n": 59,
     "types": {
-     "8": 19,
-     "24": 7,
-     "10": 23,
+     "8": 22,
+     "24": 10,
+     "10": 25,
      "11": 2
     },
     "completed": 0,
     "recovery_old": {
-     "相手": 28,
-     "不明": 8,
-     "ノジマ": 15
+     "相手": 32,
+     "不明": 9,
+     "ノジマ": 18
     },
     "first_event": {
-     "相手": 47,
-     "ノジマ": 1,
+     "相手": 54,
+     "ノジマ": 2,
      "30秒内なし": 3
     },
-    "old_ne_first": 23
+    "old_ne_first": 27
    },
    "相手": {
-    "n": 87,
+    "n": 102,
     "types": {
-     "24": 43,
-     "8": 13,
-     "10": 29,
+     "24": 47,
+     "8": 18,
+     "10": 35,
      "11": 2
     },
     "completed": 0,
     "recovery_old": {
-     "不明": 19,
-     "相手": 42,
-     "ノジマ": 26
+     "不明": 21,
+     "相手": 44,
+     "ノジマ": 37
     },
     "first_event": {
-     "ノジマ": 72,
+     "ノジマ": 86,
      "30秒内なし": 6,
-     "相手": 9
+     "相手": 10
     },
-    "old_ne_first": 55
+    "old_ne_first": 60
    }
   },
   "uncompleted_type24": {
-   "n": 50,
+   "n": 57,
    "types": {
-    "24": 50
+    "24": 57
    },
    "completed": 0,
    "recovery_old": {
-    "不明": 21,
-    "相手": 22,
-    "ノジマ": 7
+    "不明": 24,
+    "相手": 23,
+    "ノジマ": 10
    },
    "first_event": {
-    "ノジマ": 31,
+    "ノジマ": 35,
     "30秒内なし": 6,
-    "相手": 13
+    "相手": 16
    },
-   "old_ne_first": 39
+   "old_ne_first": 46
   },
   "uncompleted_not24": {
-   "n": 88,
+   "n": 104,
    "types": {
-    "8": 32,
-    "10": 52,
+    "8": 40,
+    "10": 60,
     "11": 4
    },
    "completed": 0,
    "recovery_old": {
-    "相手": 48,
-    "ノジマ": 34,
+    "相手": 53,
+    "ノジマ": 45,
     "不明": 6
    },
    "first_event": {
-    "相手": 43,
-    "ノジマ": 42,
+    "相手": 48,
+    "ノジマ": 53,
     "30秒内なし": 3
    },
-   "old_ne_first": 39
+   "old_ne_first": 41
   },
   "long_uncompleted_in_pitch": {
    "ノジマ": {
-    "n": 47,
+    "n": 55,
     "types": {
-     "8": 18,
-     "24": 7,
-     "10": 22
+     "8": 21,
+     "24": 10,
+     "10": 24
     },
     "completed": 0,
     "recovery_old": {
-     "相手": 24,
-     "不明": 8,
-     "ノジマ": 15
+     "相手": 28,
+     "不明": 9,
+     "ノジマ": 18
     },
     "first_event": {
-     "相手": 44,
-     "ノジマ": 1,
+     "相手": 51,
+     "ノジマ": 2,
      "30秒内なし": 2
     },
-    "old_ne_first": 22
+    "old_ne_first": 26
    },
    "相手": {
-    "n": 83,
+    "n": 98,
     "types": {
-     "24": 41,
-     "8": 13,
-     "10": 29
+     "24": 45,
+     "8": 18,
+     "10": 35
     },
     "completed": 0,
     "recovery_old": {
-     "相手": 42,
-     "不明": 17,
-     "ノジマ": 24
+     "相手": 44,
+     "不明": 19,
+     "ノジマ": 35
     },
     "first_event": {
-     "ノジマ": 68,
+     "ノジマ": 82,
      "30秒内なし": 6,
-     "相手": 9
+     "相手": 10
     },
-    "old_ne_first": 53
+    "old_ne_first": 58
    }
   },
   "flight_sec_median_type24": 4.0
  },
  "corners": {
-  "n": 91,
+  "n": 103,
   "types": {
-   "15": 68,
-   "7": 12,
-   "12": 9,
-   "13": 2
+   "15": 75,
+   "7": 13,
+   "12": 11,
+   "13": 2,
+   "8": 1,
+   "10": 1
   },
   "height_old": {
-   "ハイボール": 72,
+   "ハイボール": 84,
    "ローボール": 12,
    "ミドルボール": 7
   },
   "height_new": {
-   "ハイボール": 72,
+   "ハイボール": 84,
    "ローボール": 12,
    "ミドルボール": 7
   },
@@ -6366,6 +6395,406 @@
     "xg20_new": 0.0653,
     "height_old": "ハイボール",
     "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ミドルボール",
+    "height_new": "ミドルボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ハーフスペース",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ローボール",
+    "height_new": "ローボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "origin_side": "右",
+    "origin_lane": "ハーフスペース",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 1,
+    "goal15": 1,
+    "xg_old": 0.012,
+    "xg_new": 0.0123,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 1,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0.2325,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ミドルボール",
+    "height_new": "ミドルボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": true,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": true,
+    "shots15": 1,
+    "goal15": 0,
+    "xg_old": 0.012,
+    "xg_new": 0.0117,
+    "xg20_old": 0.012,
+    "xg20_new": 0.0117,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ハーフスペース",
+    "completed": false,
+    "shots15": 1,
+    "goal15": 0,
+    "xg_old": 0.016,
+    "xg_new": 0.0164,
+    "xg20_old": 0.0,
+    "xg20_new": 0.0164,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ローボール",
+    "height_new": "ローボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ローボール",
+    "height_new": "ローボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ローボール",
+    "height_new": "ローボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": true,
+    "shots15": 1,
+    "goal15": 0,
+    "xg_old": 0.541,
+    "xg_new": 0.5414,
+    "xg20_old": 0.541,
+    "xg20_new": 0.5414,
+    "height_old": "ミドルボール",
+    "height_new": "ミドルボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "左",
+    "origin_lane": "ハーフスペース",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ローボール",
+    "height_new": "ローボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "左",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ミドルボール",
+    "height_new": "ミドルボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ミドルボール",
+    "height_new": "ミドルボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "origin_side": "右",
+    "origin_lane": "ワイド",
+    "completed": false,
+    "shots15": 0,
+    "goal15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "xg20_old": 0.0,
+    "xg20_new": 0,
+    "height_old": "ハイボール",
+    "height_new": "ハイボール"
    }
   ],
   "clears": [
@@ -11078,6 +11507,570 @@
     "beleze": false,
     "team": "相手",
     "start_ay": -34.3,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -32.8,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -46.0,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -45.9,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -47.4,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -13.0,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -38.8,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -50.1,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -20.9,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -30.2,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -29.6,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": 7.6,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -42.9,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -47.3,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -50.2,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -49.7,
+    "shots15": 0,
+    "opp_shots15": 1,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.232,
+    "opp_xg_new": 0.2325
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -35.3,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -46.9,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -39.2,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -33.4,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -27.9,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -34.7,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -47.3,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -46.7,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -16.0,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -45.6,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -51.0,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -45.7,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": 39.0,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -47.0,
+    "shots15": 0,
+    "opp_shots15": 2,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.225,
+    "opp_xg_new": 0.1127
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -46.7,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -28.1,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -46.8,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -48.4,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -45.2,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -23.3,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -28.9,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -36.8,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": 13.6,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -43.2,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -25.5,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": 6.4,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -33.5,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -42.0,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -48.8,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": 20.3,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "start_ay": -49.0,
+    "shots15": 0,
+    "opp_shots15": 0,
+    "xg_old": 0.0,
+    "xg_new": 0,
+    "opp_xg_old": 0.0,
+    "opp_xg_new": 0
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "start_ay": -46.3,
     "shots15": 0,
     "opp_shots15": 0,
     "xg_old": 0.0,
@@ -18267,6 +19260,1028 @@
     "first_event": "ノジマ",
     "land_in_pitch": true,
     "flight_sec": 2.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 10,
+    "dist": 30.4,
+    "long": true,
+    "completed": false,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 2.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 12.3,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 12.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 0.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 10.2,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 0.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 14.9,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 14.0,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 18.2,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 10,
+    "dist": 58.8,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 14.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 8.5,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 14.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 10,
+    "dist": 60.9,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 3.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 12.5,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 42.1,
+    "long": true,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 2.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 24,
+    "dist": 68.2,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 4.5,
+    "landing_source": "軌跡終点への最初の最接近"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 14.9,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 12.3,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 8.6,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 0.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 10,
+    "dist": 37.6,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 2.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 40.3,
+    "long": true,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 2.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 10.1,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 0.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 16.8,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 13.3,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 10,
+    "dist": 61.3,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 22.8,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 13.5,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 0.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 11.0,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 24.6,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 24,
+    "dist": 39.6,
+    "long": true,
+    "completed": false,
+    "recovery_old": "不明",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.75,
+    "landing_source": "軌跡終点への最初の最接近"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 24,
+    "dist": 44.2,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 3.75,
+    "landing_source": "軌跡終点への最初の最接近"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 9.7,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 0.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 41.7,
+    "long": true,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 2.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 7.7,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 0.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 23.6,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 2.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 52.5,
+    "long": true,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 13.6,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 18.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 8,
+    "dist": 40.0,
+    "long": true,
+    "completed": false,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 2.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 19.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 24,
+    "dist": 62.7,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 3.75,
+    "landing_source": "軌跡終点への最初の最接近"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 8,
+    "dist": 60.2,
+    "long": true,
+    "completed": false,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 4.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 8,
+    "dist": 67.3,
+    "long": true,
+    "completed": false,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 5.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 14.6,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 8,
+    "dist": 50.1,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 2.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 8,
+    "dist": 56.7,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 8,
+    "dist": 46.8,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 2.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 8,
+    "dist": 56.0,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 44.7,
+    "long": true,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 2.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 8.9,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 24,
+    "dist": 52.6,
+    "long": true,
+    "completed": false,
+    "recovery_old": "不明",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.25,
+    "landing_source": "軌跡終点への最初の最接近"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 19.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 45.4,
+    "long": true,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 2.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 14.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 53.0,
+    "long": true,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 3.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 7.8,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 20.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 12.8,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 24,
+    "dist": 59.0,
+    "long": true,
+    "completed": false,
+    "recovery_old": "相手",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.5,
+    "landing_source": "軌跡終点への最初の最接近"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 12.5,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 48.8,
+    "long": true,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 2.75,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 52.2,
+    "long": true,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 3.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 12.3,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 13.4,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 25.1,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 9.7,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 10,
+    "dist": 53.0,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 2.5,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 33.3,
+    "long": true,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 2.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 10,
+    "dist": 57.1,
+    "long": true,
+    "completed": false,
+    "recovery_old": "相手",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.25,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 7,
+    "dist": 9.7,
+    "long": false,
+    "completed": true,
+    "recovery_old": "相手",
+    "first_event": "相手",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 24,
+    "dist": 37.8,
+    "long": true,
+    "completed": false,
+    "recovery_old": "不明",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 2.75,
+    "landing_source": "軌跡終点への最初の最接近"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 10,
+    "dist": 54.7,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 4.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "ノジマ",
+    "type": 7,
+    "dist": 10.7,
+    "long": false,
+    "completed": true,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 1.0,
+    "landing_source": "completionTick"
+   },
+   {
+    "date": "2029-10-27",
+    "beleze": false,
+    "team": "相手",
+    "type": 8,
+    "dist": 51.1,
+    "long": true,
+    "completed": false,
+    "recovery_old": "ノジマ",
+    "first_event": "ノジマ",
+    "land_in_pitch": true,
+    "flight_sec": 3.0,
     "landing_source": "completionTick"
    }
   ]

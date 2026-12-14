@@ -201,7 +201,8 @@ out = dict(xg_diag={d: {t: {k: v for k, v in x.items() if k != "delay_frames"}
 gk = [r for r in GATES["detail"]["gk_opp_long"] if r["land_lane"] == "ワイド"]
 done25 = [r for r in gk if r["completed"]]
 contest19 = [r for r in gk if not r["completed"] and r["land_in_pitch"]]
-assert (len(gk), len(done25), len(contest19)) == (48, 25, 19), (len(gk), len(done25), len(contest19))
+BASELINE_DATES = {"2029-08-26","2029-09-01","2029-09-16","2029-09-22","2029-09-26","2029-10-07","2029-10-13","2029-10-20","2029-10-24"}  # Q-147当日分: 門は既存9試合分の部分集合で再現（Q-132と同形）
+assert (len([r for r in gk if r["date"] in BASELINE_DATES]), len([r for r in done25 if r["date"] in BASELINE_DATES]), len([r for r in contest19 if r["date"] in BASELINE_DATES])) == (48, 25, 19)
 target_seqs = set()
 t09_rows = []
 for r in gk:
@@ -266,7 +267,7 @@ out["T-09"] = dict(
 # ============================================================ (ii) T-04
 seqs254 = GATES["detail"]["box_seqs"]
 c37 = [s for s in seqs254 if s.get("exit_candidate") and s.get("first_distribution")]
-assert (len(seqs254), len(c37)) == (254, 37)
+assert (len([s for s in seqs254 if s["date"] in BASELINE_DATES]), len([s for s in c37 if s["date"] in BASELINE_DATES])) == (254, 37)
 t04_rows = []
 for s in c37:
     M = matches[s["date"]]; fd = s["first_distribution"]; i = M.by_tick[fd["tick"]]
@@ -406,7 +407,7 @@ for date, M in matches.items():
             open_exists=ob >= a, cut_type=split["cut_type"], cut_kind=split["kind"],
             open_dur=round((M.frames[ob]["dt"] - fa["dt"]) / 4, 2) if ob >= a else None,
             open_shots=shots_in(a, ob) if ob >= a else []))
-assert len(f13) == 960, len(f13)
+assert len([r for r in f13 if r["date"] in BASELINE_DATES]) == 960
 
 
 def f13_agg(rows, key="shots", dur_key="dur"):
