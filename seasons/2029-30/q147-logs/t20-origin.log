@@ -1,0 +1,2136 @@
+2029-08-26 AC長野パルセイロ・レディース entries 60 supplies 1016
+2029-09-01 アルビレックス新潟レディース entries 115 supplies 1977
+2029-09-16 日テレ・東京ヴェルディベレーザ（カップ） entries 188 supplies 2945
+2029-09-22 RB大宮アルディージャWOMEN entries 249 supplies 3832
+2029-09-26 セレッソ大阪ヤンマーレディース entries 320 supplies 4787
+2029-10-07 ちふれASエルフェン埼玉 entries 391 supplies 5674
+2029-10-13 ジェフユナイテッド市原・千葉レディース entries 444 supplies 6715
+2029-10-20 日テレ・東京ヴェルディベレーザ entries 517 supplies 7685
+2029-10-24 三菱重工浦和レッズレディース entries 585 supplies 8745
+2029-10-27 マイナビ仙台レディース entries 640 supplies 9682
+REPRO OK 585局面・進入者261・進入角度261件・進入供給426本・通った160本・走って前向き32本
+{
+ "reproduction": {
+  "entries": 585,
+  "entrant": 261,
+  "entry_supplies_426": 463,
+  "completed_160": 160,
+  "ff_32": 32,
+  "coverage_of_426": {
+   "主分母に入った": 363,
+   "深さ40m超": 44,
+   "在庫の供給として同定できず（打ち切り・スローイン等の外）": 14,
+   "直線がエリアに当たらない": 19,
+   "蹴った場所がエリア内": 23
+  },
+  "direct_xg_426_total": 11.7283
+ },
+ "diagnostics": {
+  "スローイン除外": 281,
+  "完了フレーム異常（8秒までで代用）": 59,
+  "at_risk_supplies": 9682,
+  "kick_in_box": 25,
+  "direction_unknown_D0": 0,
+  "frame_direction_unknown_D0": 10,
+  "traj_end_in_box_D1": 361,
+  "traj_end_in_box_D0": 368,
+  "direction_lag_D0": {
+   "2": 2081,
+   "3": 411,
+   "4": 18,
+   "None": 10
+  },
+  "ray_misses_D0": 1695,
+  "reached_only_beyond_goalline_D1": 8,
+  "crosses_D0_not_aimed": 4,
+  "crosses_D0": 173
+ },
+ "denominators": {
+  "対照_起点のみ": {
+   "n": 2520,
+   "outcomes": {
+    "エリア到達・受け手あり": 176,
+    "エリア到達・受け手なし": 251,
+    "手前で味方に通った": 1831,
+    "手前未完了": 262
+   },
+   "reached": 427,
+   "reached_ff": 40,
+   "reached_angle20": 48,
+   "first_entry_supply": 382,
+   "direct_xg_total": 10.0163,
+   "direct_xg_per": 0.004,
+   "downstream_xg_per": 0.0147,
+   "kick_depth_median": 29.5
+  },
+  "主_狙い代理": {
+   "n": 825,
+   "outcomes": {
+    "エリア到達・受け手あり": 141,
+    "エリア到達・受け手なし": 244,
+    "手前で味方に通った": 326,
+    "手前未完了": 114
+   },
+   "reached": 385,
+   "reached_ff": 32,
+   "reached_angle20": 47,
+   "first_entry_supply": 363,
+   "direct_xg_total": 9.6545,
+   "direct_xg_per": 0.0117,
+   "downstream_xg_per": 0.022,
+   "kick_depth_median": 25.8
+  },
+  "主_種類別": {
+   "パス": {
+    "n": 656,
+    "outcomes": {
+     "エリア到達・受け手あり": 115,
+     "エリア到達・受け手なし": 102,
+     "手前で味方に通った": 326,
+     "手前未完了": 113
+    },
+    "reached": 217,
+    "reached_ff": 22,
+    "reached_angle20": 28,
+    "first_entry_supply": 197,
+    "direct_xg_total": 6.2599,
+    "direct_xg_per": 0.0095,
+    "downstream_xg_per": 0.0225,
+    "kick_depth_median": 29.3
+   },
+   "クロス": {
+    "n": 169,
+    "outcomes": {
+     "エリア到達・受け手あり": 26,
+     "エリア到達・受け手なし": 142,
+     "手前で味方に通った": 0,
+     "手前未完了": 1
+    },
+    "reached": 168,
+    "reached_ff": 10,
+    "reached_angle20": 19,
+    "first_entry_supply": 166,
+    "direct_xg_total": 3.3946,
+    "direct_xg_per": 0.0201,
+    "downstream_xg_per": 0.0201,
+    "kick_depth_median": 7.8
+   }
+  },
+  "対照_種類別": {
+   "パス": {
+    "n": 2347,
+    "outcomes": {
+     "エリア到達・受け手あり": 150,
+     "エリア到達・受け手なし": 107,
+     "手前で味方に通った": 1831,
+     "手前未完了": 259
+    },
+    "reached": 257,
+    "reached_ff": 30,
+    "reached_angle20": 29,
+    "first_entry_supply": 214,
+    "direct_xg_total": 6.6217,
+    "direct_xg_per": 0.0028,
+    "downstream_xg_per": 0.0144,
+    "kick_depth_median": 30.3
+   },
+   "クロス": {
+    "n": 173,
+    "outcomes": {
+     "エリア到達・受け手あり": 26,
+     "エリア到達・受け手なし": 144,
+     "手前で味方に通った": 0,
+     "手前未完了": 3
+    },
+    "reached": 170,
+    "reached_ff": 10,
+    "reached_angle20": 19,
+    "first_entry_supply": 168,
+    "direct_xg_total": 3.3946,
+    "direct_xg_per": 0.0196,
+    "downstream_xg_per": 0.0196,
+    "kick_depth_median": 7.5
+   }
+  },
+  "主_チーム別": {
+   "ノジマ": {
+    "n": 495,
+    "outcomes": {
+     "エリア到達・受け手あり": 94,
+     "エリア到達・受け手なし": 140,
+     "手前で味方に通った": 198,
+     "手前未完了": 63
+    },
+    "reached": 234,
+    "reached_ff": 21,
+    "reached_angle20": 33,
+    "first_entry_supply": 222,
+    "direct_xg_total": 7.8089,
+    "direct_xg_per": 0.0158,
+    "downstream_xg_per": 0.029,
+    "kick_depth_median": 24.5
+   },
+   "相手": {
+    "n": 330,
+    "outcomes": {
+     "エリア到達・受け手あり": 47,
+     "エリア到達・受け手なし": 104,
+     "手前で味方に通った": 128,
+     "手前未完了": 51
+    },
+    "reached": 151,
+    "reached_ff": 11,
+    "reached_angle20": 14,
+    "first_entry_supply": 141,
+    "direct_xg_total": 1.8456,
+    "direct_xg_per": 0.0056,
+    "downstream_xg_per": 0.0114,
+    "kick_depth_median": 27.1
+   }
+  },
+  "対照_チーム別": {
+   "ノジマ": {
+    "n": 1414,
+    "outcomes": {
+     "エリア到達・受け手あり": 117,
+     "エリア到達・受け手なし": 145,
+     "手前で味方に通った": 1011,
+     "手前未完了": 141
+    },
+    "reached": 262,
+    "reached_ff": 26,
+    "reached_angle20": 33,
+    "first_entry_supply": 237,
+    "direct_xg_total": 7.84,
+    "direct_xg_per": 0.0055,
+    "downstream_xg_per": 0.0197,
+    "kick_depth_median": 28.5
+   },
+   "相手": {
+    "n": 1106,
+    "outcomes": {
+     "エリア到達・受け手あり": 59,
+     "エリア到達・受け手なし": 106,
+     "手前で味方に通った": 820,
+     "手前未完了": 121
+    },
+    "reached": 165,
+    "reached_ff": 14,
+    "reached_angle20": 15,
+    "first_entry_supply": 145,
+    "direct_xg_total": 2.1763,
+    "direct_xg_per": 0.002,
+    "downstream_xg_per": 0.0084,
+    "kick_depth_median": 30.5
+   }
+  },
+  "主_試合チーム別": {
+   "2029-08-26・ノジマ": {
+    "n": 54,
+    "outcomes": {
+     "エリア到達・受け手あり": 13,
+     "エリア到達・受け手なし": 11,
+     "手前で味方に通った": 21,
+     "手前未完了": 9
+    },
+    "reached": 24,
+    "reached_ff": 2,
+    "reached_angle20": 4,
+    "first_entry_supply": 22,
+    "direct_xg_total": 0.3992,
+    "direct_xg_per": 0.0074,
+    "downstream_xg_per": 0.0162,
+    "kick_depth_median": 24.4
+   },
+   "2029-08-26・相手": {
+    "n": 24,
+    "outcomes": {
+     "エリア到達・受け手あり": 3,
+     "エリア到達・受け手なし": 9,
+     "手前で味方に通った": 8,
+     "手前未完了": 4
+    },
+    "reached": 12,
+    "reached_ff": 1,
+    "reached_angle20": 1,
+    "first_entry_supply": 11,
+    "direct_xg_total": 0.1101,
+    "direct_xg_per": 0.0046,
+    "downstream_xg_per": 0.0046,
+    "kick_depth_median": 28.6
+   },
+   "2029-09-01・ノジマ": {
+    "n": 28,
+    "outcomes": {
+     "エリア到達・受け手あり": 8,
+     "エリア到達・受け手なし": 9,
+     "手前で味方に通った": 10,
+     "手前未完了": 1
+    },
+    "reached": 17,
+    "reached_ff": 1,
+    "reached_angle20": 3,
+    "first_entry_supply": 16,
+    "direct_xg_total": 0.5258,
+    "direct_xg_per": 0.0188,
+    "downstream_xg_per": 0.0232,
+    "kick_depth_median": 25.2
+   },
+   "2029-09-01・相手": {
+    "n": 38,
+    "outcomes": {
+     "エリア到達・受け手あり": 7,
+     "エリア到達・受け手なし": 8,
+     "手前で味方に通った": 16,
+     "手前未完了": 7
+    },
+    "reached": 15,
+    "reached_ff": 1,
+    "reached_angle20": 1,
+    "first_entry_supply": 13,
+    "direct_xg_total": 0.0674,
+    "direct_xg_per": 0.0018,
+    "downstream_xg_per": 0.0081,
+    "kick_depth_median": 29.6
+   },
+   "2029-09-16・ノジマ": {
+    "n": 54,
+    "outcomes": {
+     "エリア到達・受け手あり": 10,
+     "エリア到達・受け手なし": 20,
+     "手前で味方に通った": 20,
+     "手前未完了": 4
+    },
+    "reached": 30,
+    "reached_ff": 1,
+    "reached_angle20": 4,
+    "first_entry_supply": 30,
+    "direct_xg_total": 0.2352,
+    "direct_xg_per": 0.0044,
+    "downstream_xg_per": 0.0091,
+    "kick_depth_median": 21.5
+   },
+   "2029-09-16・相手": {
+    "n": 37,
+    "outcomes": {
+     "エリア到達・受け手あり": 6,
+     "エリア到達・受け手なし": 12,
+     "手前で味方に通った": 13,
+     "手前未完了": 6
+    },
+    "reached": 18,
+    "reached_ff": 2,
+    "reached_angle20": 3,
+    "first_entry_supply": 17,
+    "direct_xg_total": 0.3955,
+    "direct_xg_per": 0.0107,
+    "downstream_xg_per": 0.0155,
+    "kick_depth_median": 24.1
+   },
+   "2029-09-22・ノジマ": {
+    "n": 61,
+    "outcomes": {
+     "エリア到達・受け手あり": 11,
+     "エリア到達・受け手なし": 15,
+     "手前で味方に通った": 27,
+     "手前未完了": 8
+    },
+    "reached": 26,
+    "reached_ff": 2,
+    "reached_angle20": 3,
+    "first_entry_supply": 25,
+    "direct_xg_total": 0.6728,
+    "direct_xg_per": 0.011,
+    "downstream_xg_per": 0.0227,
+    "kick_depth_median": 21.5
+   },
+   "2029-09-22・相手": {
+    "n": 23,
+    "outcomes": {
+     "エリア到達・受け手あり": 3,
+     "エリア到達・受け手なし": 5,
+     "手前で味方に通った": 12,
+     "手前未完了": 3
+    },
+    "reached": 8,
+    "reached_ff": 1,
+    "reached_angle20": 1,
+    "first_entry_supply": 8,
+    "direct_xg_total": 0.0545,
+    "direct_xg_per": 0.0024,
+    "downstream_xg_per": 0.0057,
+    "kick_depth_median": 27.5
+   },
+   "2029-09-26・ノジマ": {
+    "n": 58,
+    "outcomes": {
+     "エリア到達・受け手あり": 10,
+     "エリア到達・受け手なし": 10,
+     "手前で味方に通った": 32,
+     "手前未完了": 6
+    },
+    "reached": 20,
+    "reached_ff": 4,
+    "reached_angle20": 3,
+    "first_entry_supply": 19,
+    "direct_xg_total": 1.8662,
+    "direct_xg_per": 0.0322,
+    "downstream_xg_per": 0.0572,
+    "kick_depth_median": 26.9
+   },
+   "2029-09-26・相手": {
+    "n": 42,
+    "outcomes": {
+     "エリア到達・受け手あり": 10,
+     "エリア到達・受け手なし": 17,
+     "手前で味方に通った": 9,
+     "手前未完了": 6
+    },
+    "reached": 27,
+    "reached_ff": 3,
+    "reached_angle20": 2,
+    "first_entry_supply": 26,
+    "direct_xg_total": 0.6099,
+    "direct_xg_per": 0.0145,
+    "downstream_xg_per": 0.0145,
+    "kick_depth_median": 29.3
+   },
+   "2029-10-07・ノジマ": {
+    "n": 39,
+    "outcomes": {
+     "エリア到達・受け手あり": 7,
+     "エリア到達・受け手なし": 15,
+     "手前で味方に通った": 11,
+     "手前未完了": 6
+    },
+    "reached": 22,
+    "reached_ff": 4,
+    "reached_angle20": 2,
+    "first_entry_supply": 22,
+    "direct_xg_total": 1.6837,
+    "direct_xg_per": 0.0432,
+    "downstream_xg_per": 0.0552,
+    "kick_depth_median": 18.7
+   },
+   "2029-10-07・相手": {
+    "n": 41,
+    "outcomes": {
+     "エリア到達・受け手あり": 2,
+     "エリア到達・受け手なし": 13,
+     "手前で味方に通った": 20,
+     "手前未完了": 6
+    },
+    "reached": 15,
+    "reached_ff": 1,
+    "reached_angle20": 0,
+    "first_entry_supply": 14,
+    "direct_xg_total": 0.0845,
+    "direct_xg_per": 0.0021,
+    "downstream_xg_per": 0.0093,
+    "kick_depth_median": 27.5
+   },
+   "2029-10-13・ノジマ": {
+    "n": 40,
+    "outcomes": {
+     "エリア到達・受け手あり": 10,
+     "エリア到達・受け手なし": 8,
+     "手前で味方に通った": 16,
+     "手前未完了": 6
+    },
+    "reached": 18,
+    "reached_ff": 3,
+    "reached_angle20": 3,
+    "first_entry_supply": 16,
+    "direct_xg_total": 0.635,
+    "direct_xg_per": 0.0159,
+    "downstream_xg_per": 0.0437,
+    "kick_depth_median": 27.6
+   },
+   "2029-10-13・相手": {
+    "n": 34,
+    "outcomes": {
+     "エリア到達・受け手あり": 5,
+     "エリア到達・受け手なし": 8,
+     "手前で味方に通った": 17,
+     "手前未完了": 4
+    },
+    "reached": 13,
+    "reached_ff": 0,
+    "reached_angle20": 2,
+    "first_entry_supply": 11,
+    "direct_xg_total": 0.1414,
+    "direct_xg_per": 0.0042,
+    "downstream_xg_per": 0.0172,
+    "kick_depth_median": 26.4
+   },
+   "2029-10-20・ノジマ": {
+    "n": 47,
+    "outcomes": {
+     "エリア到達・受け手あり": 13,
+     "エリア到達・受け手なし": 19,
+     "手前で味方に通った": 11,
+     "手前未完了": 4
+    },
+    "reached": 32,
+    "reached_ff": 1,
+    "reached_angle20": 3,
+    "first_entry_supply": 27,
+    "direct_xg_total": 0.3949,
+    "direct_xg_per": 0.0084,
+    "downstream_xg_per": 0.0258,
+    "kick_depth_median": 24.5
+   },
+   "2029-10-20・相手": {
+    "n": 42,
+    "outcomes": {
+     "エリア到達・受け手あり": 8,
+     "エリア到達・受け手なし": 10,
+     "手前で味方に通った": 19,
+     "手前未完了": 5
+    },
+    "reached": 18,
+    "reached_ff": 2,
+    "reached_angle20": 3,
+    "first_entry_supply": 16,
+    "direct_xg_total": 0.3823,
+    "direct_xg_per": 0.0091,
+    "downstream_xg_per": 0.0223,
+    "kick_depth_median": 26.5
+   },
+   "2029-10-24・ノジマ": {
+    "n": 57,
+    "outcomes": {
+     "エリア到達・受け手あり": 5,
+     "エリア到達・受け手なし": 22,
+     "手前で味方に通った": 21,
+     "手前未完了": 9
+    },
+    "reached": 27,
+    "reached_ff": 0,
+    "reached_angle20": 3,
+    "first_entry_supply": 27,
+    "direct_xg_total": 0.3846,
+    "direct_xg_per": 0.0067,
+    "downstream_xg_per": 0.0074,
+    "kick_depth_median": 22.1
+   },
+   "2029-10-24・相手": {
+    "n": 24,
+    "outcomes": {
+     "エリア到達・受け手あり": 3,
+     "エリア到達・受け手なし": 13,
+     "手前で味方に通った": 3,
+     "手前未完了": 5
+    },
+    "reached": 16,
+    "reached_ff": 0,
+    "reached_angle20": 1,
+    "first_entry_supply": 16,
+    "direct_xg_total": 0.0,
+    "direct_xg_per": 0.0,
+    "downstream_xg_per": 0,
+    "kick_depth_median": 20.7
+   },
+   "2029-10-27・ノジマ": {
+    "n": 57,
+    "outcomes": {
+     "エリア到達・受け手あり": 7,
+     "エリア到達・受け手なし": 11,
+     "手前で味方に通った": 29,
+     "手前未完了": 10
+    },
+    "reached": 18,
+    "reached_ff": 3,
+    "reached_angle20": 5,
+    "first_entry_supply": 18,
+    "direct_xg_total": 1.0115,
+    "direct_xg_per": 0.0177,
+    "downstream_xg_per": 0.0373,
+    "kick_depth_median": 30.0
+   },
+   "2029-10-27・相手": {
+    "n": 25,
+    "outcomes": {
+     "エリア到達・受け手あり": 0,
+     "エリア到達・受け手なし": 9,
+     "手前で味方に通った": 11,
+     "手前未完了": 5
+    },
+    "reached": 9,
+    "reached_ff": 0,
+    "reached_angle20": 0,
+    "first_entry_supply": 9,
+    "direct_xg_total": 0.0,
+    "direct_xg_per": 0.0,
+    "downstream_xg_per": 0.0045,
+    "kick_depth_median": 22.8
+   }
+  }
+ },
+ "strata": {
+  "kind_lane": {
+   "パス・中央": {
+    "n": 157,
+    "outcomes": {
+     "エリア到達・受け手あり": 23,
+     "エリア到達・受け手なし": 14,
+     "手前で味方に通った": 91,
+     "手前未完了": 29
+    },
+    "reached": 37,
+    "reached_ff": 4,
+    "reached_angle20": 9,
+    "first_entry_supply": 32,
+    "direct_xg_total": 1.9474,
+    "direct_xg_per": 0.0124,
+    "downstream_xg_per": 0.0283,
+    "kick_depth_median": 31.2
+   },
+   "パス・ハーフスペース": {
+    "n": 159,
+    "outcomes": {
+     "エリア到達・受け手あり": 34,
+     "エリア到達・受け手なし": 29,
+     "手前で味方に通った": 74,
+     "手前未完了": 22
+    },
+    "reached": 63,
+    "reached_ff": 12,
+    "reached_angle20": 8,
+    "first_entry_supply": 58,
+    "direct_xg_total": 3.1544,
+    "direct_xg_per": 0.0198,
+    "downstream_xg_per": 0.0421,
+    "kick_depth_median": 30.6
+   },
+   "パス・ワイド": {
+    "n": 340,
+    "outcomes": {
+     "エリア到達・受け手あり": 58,
+     "エリア到達・受け手なし": 59,
+     "手前で味方に通った": 161,
+     "手前未完了": 62
+    },
+    "reached": 117,
+    "reached_ff": 6,
+    "reached_angle20": 11,
+    "first_entry_supply": 107,
+    "direct_xg_total": 1.1581,
+    "direct_xg_per": 0.0034,
+    "downstream_xg_per": 0.0106,
+    "kick_depth_median": 26.9
+   },
+   "クロス・ワイド": {
+    "n": 169,
+    "outcomes": {
+     "エリア到達・受け手あり": 26,
+     "エリア到達・受け手なし": 142,
+     "手前で味方に通った": 0,
+     "手前未完了": 1
+    },
+    "reached": 168,
+    "reached_ff": 10,
+    "reached_angle20": 19,
+    "first_entry_supply": 166,
+    "direct_xg_total": 3.3946,
+    "direct_xg_per": 0.0201,
+    "downstream_xg_per": 0.0201,
+    "kick_depth_median": 7.8
+   }
+  },
+  "depth_bands": {
+   "16.5m以内": {
+    "n": 225,
+    "outcomes": {
+     "エリア到達・受け手あり": 46,
+     "エリア到達・受け手なし": 125,
+     "手前で味方に通った": 41,
+     "手前未完了": 13
+    },
+    "reached": 171,
+    "reached_ff": 8,
+    "reached_angle20": 20,
+    "first_entry_supply": 167,
+    "direct_xg_total": 3.5069,
+    "direct_xg_per": 0.0156,
+    "downstream_xg_per": 0.0193,
+    "kick_depth_median": 6.7
+   },
+   "16.5〜25m": {
+    "n": 173,
+    "outcomes": {
+     "エリア到達・受け手あり": 44,
+     "エリア到達・受け手なし": 55,
+     "手前で味方に通った": 48,
+     "手前未完了": 26
+    },
+    "reached": 99,
+    "reached_ff": 15,
+    "reached_angle20": 19,
+    "first_entry_supply": 94,
+    "direct_xg_total": 3.6444,
+    "direct_xg_per": 0.0211,
+    "downstream_xg_per": 0.0376,
+    "kick_depth_median": 21.4
+   },
+   "25〜35m": {
+    "n": 281,
+    "outcomes": {
+     "エリア到達・受け手あり": 36,
+     "エリア到達・受け手なし": 48,
+     "手前で味方に通った": 149,
+     "手前未完了": 48
+    },
+    "reached": 84,
+    "reached_ff": 8,
+    "reached_angle20": 6,
+    "first_entry_supply": 73,
+    "direct_xg_total": 1.4515,
+    "direct_xg_per": 0.0052,
+    "downstream_xg_per": 0.0173,
+    "kick_depth_median": 30.7
+   },
+   "35〜40m": {
+    "n": 146,
+    "outcomes": {
+     "エリア到達・受け手あり": 15,
+     "エリア到達・受け手なし": 16,
+     "手前で味方に通った": 88,
+     "手前未完了": 27
+    },
+    "reached": 31,
+    "reached_ff": 1,
+    "reached_angle20": 2,
+    "first_entry_supply": 29,
+    "direct_xg_total": 1.0517,
+    "direct_xg_per": 0.0072,
+    "downstream_xg_per": 0.0166,
+    "kick_depth_median": 37.3
+   }
+  },
+  "ray_entry_region": {
+   "中央": {
+    "n": 188,
+    "outcomes": {
+     "エリア到達・受け手あり": 19,
+     "エリア到達・受け手なし": 14,
+     "手前で味方に通った": 112,
+     "手前未完了": 43
+    },
+    "reached": 33,
+    "reached_ff": 7,
+    "reached_angle20": 12,
+    "first_entry_supply": 28,
+    "direct_xg_total": 2.2368,
+    "direct_xg_per": 0.0119,
+    "downstream_xg_per": 0.0305,
+    "kick_depth_median": 30.7
+   },
+   "ポケット": {
+    "n": 637,
+    "outcomes": {
+     "エリア到達・受け手あり": 122,
+     "エリア到達・受け手なし": 230,
+     "手前で味方に通った": 214,
+     "手前未完了": 71
+    },
+    "reached": 352,
+    "reached_ff": 25,
+    "reached_angle20": 35,
+    "first_entry_supply": 335,
+    "direct_xg_total": 7.4177,
+    "direct_xg_per": 0.0116,
+    "downstream_xg_per": 0.0194,
+    "kick_depth_median": 22.8
+   }
+  },
+  "n_candidates": {
+   "0人": {
+    "n": 250,
+    "outcomes": {
+     "エリア到達・受け手あり": 46,
+     "エリア到達・受け手なし": 113,
+     "手前で味方に通った": 50,
+     "手前未完了": 41
+    },
+    "reached": 159,
+    "reached_ff": 15,
+    "reached_angle20": 12,
+    "first_entry_supply": 153,
+    "direct_xg_total": 3.2037,
+    "direct_xg_per": 0.0128,
+    "downstream_xg_per": 0.0162,
+    "kick_depth_median": 25.3
+   },
+   "1人": {
+    "n": 313,
+    "outcomes": {
+     "エリア到達・受け手あり": 53,
+     "エリア到達・受け手なし": 70,
+     "手前で味方に通った": 144,
+     "手前未完了": 46
+    },
+    "reached": 123,
+    "reached_ff": 11,
+    "reached_angle20": 12,
+    "first_entry_supply": 112,
+    "direct_xg_total": 4.0082,
+    "direct_xg_per": 0.0128,
+    "downstream_xg_per": 0.0264,
+    "kick_depth_median": 28.7
+   },
+   "2人以上": {
+    "n": 262,
+    "outcomes": {
+     "エリア到達・受け手あり": 42,
+     "エリア到達・受け手なし": 61,
+     "手前で味方に通った": 132,
+     "手前未完了": 27
+    },
+    "reached": 103,
+    "reached_ff": 6,
+    "reached_angle20": 23,
+    "first_entry_supply": 98,
+    "direct_xg_total": 2.4426,
+    "direct_xg_per": 0.0093,
+    "downstream_xg_per": 0.0221,
+    "kick_depth_median": 23.0
+   }
+  },
+  "cand_any_ff": {
+   "走って前向きの候補あり": {
+    "n": 128,
+    "outcomes": {
+     "エリア到達・受け手あり": 27,
+     "エリア到達・受け手なし": 40,
+     "手前で味方に通った": 44,
+     "手前未完了": 17
+    },
+    "reached": 67,
+    "reached_ff": 7,
+    "reached_angle20": 12,
+    "first_entry_supply": 62,
+    "direct_xg_total": 1.6743,
+    "direct_xg_per": 0.0131,
+    "downstream_xg_per": 0.0377,
+    "kick_depth_median": 20.8
+   },
+   "走って前向きの候補なし": {
+    "n": 697,
+    "outcomes": {
+     "エリア到達・受け手あり": 114,
+     "エリア到達・受け手なし": 204,
+     "手前で味方に通った": 282,
+     "手前未完了": 97
+    },
+    "reached": 318,
+    "reached_ff": 25,
+    "reached_angle20": 35,
+    "first_entry_supply": 301,
+    "direct_xg_total": 7.9802,
+    "direct_xg_per": 0.0114,
+    "downstream_xg_per": 0.0191,
+    "kick_depth_median": 26.6
+   }
+  },
+  "cand_max_angle_bands": {
+   "10度未満": {
+    "n": 320,
+    "outcomes": {
+     "エリア到達・受け手あり": 53,
+     "エリア到達・受け手なし": 121,
+     "手前で味方に通った": 92,
+     "手前未完了": 54
+    },
+    "reached": 174,
+    "reached_ff": 16,
+    "reached_angle20": 13,
+    "first_entry_supply": 167,
+    "direct_xg_total": 3.3896,
+    "direct_xg_per": 0.0106,
+    "downstream_xg_per": 0.0161,
+    "kick_depth_median": 25.9,
+    "cand_min_goal_dist_median": 32.0
+   },
+   "10度以上20度未満": {
+    "n": 263,
+    "outcomes": {
+     "エリア到達・受け手あり": 40,
+     "エリア到達・受け手なし": 29,
+     "手前で味方に通った": 154,
+     "手前未完了": 40
+    },
+    "reached": 69,
+    "reached_ff": 6,
+    "reached_angle20": 5,
+    "first_entry_supply": 60,
+    "direct_xg_total": 3.0572,
+    "direct_xg_per": 0.0116,
+    "downstream_xg_per": 0.0269,
+    "kick_depth_median": 31.8,
+    "cand_min_goal_dist_median": 24.2
+   },
+   "20度以上": {
+    "n": 242,
+    "outcomes": {
+     "エリア到達・受け手あり": 48,
+     "エリア到達・受け手なし": 94,
+     "手前で味方に通った": 80,
+     "手前未完了": 20
+    },
+    "reached": 142,
+    "reached_ff": 10,
+    "reached_angle20": 29,
+    "first_entry_supply": 136,
+    "direct_xg_total": 3.2077,
+    "direct_xg_per": 0.0133,
+    "downstream_xg_per": 0.0244,
+    "kick_depth_median": 16.4,
+    "cand_min_goal_dist_median": 12.5
+   }
+  },
+  "n_def_on_ray": {
+   "0人": {
+    "n": 383,
+    "outcomes": {
+     "エリア到達・受け手あり": 72,
+     "エリア到達・受け手なし": 145,
+     "手前で味方に通った": 121,
+     "手前未完了": 45
+    },
+    "reached": 217,
+    "reached_ff": 20,
+    "reached_angle20": 32,
+    "first_entry_supply": 209,
+    "direct_xg_total": 5.4227,
+    "direct_xg_per": 0.0142,
+    "downstream_xg_per": 0.0261,
+    "kick_depth_median": 22.3
+   },
+   "1人": {
+    "n": 305,
+    "outcomes": {
+     "エリア到達・受け手あり": 48,
+     "エリア到達・受け手なし": 87,
+     "手前で味方に通った": 129,
+     "手前未完了": 41
+    },
+    "reached": 135,
+    "reached_ff": 10,
+    "reached_angle20": 10,
+    "first_entry_supply": 123,
+    "direct_xg_total": 3.6578,
+    "direct_xg_per": 0.012,
+    "downstream_xg_per": 0.0209,
+    "kick_depth_median": 27.3
+   },
+   "2人以上": {
+    "n": 137,
+    "outcomes": {
+     "エリア到達・受け手あり": 21,
+     "エリア到達・受け手なし": 12,
+     "手前で味方に通った": 76,
+     "手前未完了": 28
+    },
+    "reached": 33,
+    "reached_ff": 2,
+    "reached_angle20": 5,
+    "first_entry_supply": 31,
+    "direct_xg_total": 0.574,
+    "direct_xg_per": 0.0042,
+    "downstream_xg_per": 0.0127,
+    "kick_depth_median": 30.2
+   }
+  },
+  "initial_ball_speed": {
+   "10m/s未満": {
+    "n": 119,
+    "outcomes": {
+     "エリア到達・受け手あり": 12,
+     "エリア到達・受け手なし": 2,
+     "手前で味方に通った": 72,
+     "手前未完了": 33
+    },
+    "reached": 14,
+    "reached_ff": 2,
+    "reached_angle20": 3,
+    "first_entry_supply": 10,
+    "direct_xg_total": 0.931,
+    "direct_xg_per": 0.0078,
+    "downstream_xg_per": 0.0299,
+    "kick_depth_median": 27.3
+   },
+   "10〜16m/s": {
+    "n": 391,
+    "outcomes": {
+     "エリア到達・受け手あり": 58,
+     "エリア到達・受け手なし": 41,
+     "手前で味方に通った": 223,
+     "手前未完了": 69
+    },
+    "reached": 99,
+    "reached_ff": 13,
+    "reached_angle20": 16,
+    "first_entry_supply": 88,
+    "direct_xg_total": 2.4809,
+    "direct_xg_per": 0.0063,
+    "downstream_xg_per": 0.0187,
+    "kick_depth_median": 27.8
+   },
+   "16m/s以上": {
+    "n": 315,
+    "outcomes": {
+     "エリア到達・受け手あり": 71,
+     "エリア到達・受け手なし": 201,
+     "手前で味方に通った": 31,
+     "手前未完了": 12
+    },
+    "reached": 272,
+    "reached_ff": 17,
+    "reached_angle20": 28,
+    "first_entry_supply": 265,
+    "direct_xg_total": 6.2426,
+    "direct_xg_per": 0.0198,
+    "downstream_xg_per": 0.023,
+    "kick_depth_median": 18.7
+   }
+  },
+  "kind_x_def_on_ray": {
+   "パス・直線上守備者0人": {
+    "n": 274,
+    "outcomes": {
+     "エリア到達・受け手あり": 57,
+     "エリア到達・受け手なし": 51,
+     "手前で味方に通った": 121,
+     "手前未完了": 45
+    },
+    "reached": 108,
+    "reached_ff": 15,
+    "reached_angle20": 20,
+    "first_entry_supply": 101,
+    "direct_xg_total": 3.4065,
+    "direct_xg_per": 0.0124,
+    "downstream_xg_per": 0.0292,
+    "kick_depth_median": 27.6
+   },
+   "パス・直線上守備者1人": {
+    "n": 250,
+    "outcomes": {
+     "エリア到達・受け手あり": 39,
+     "エリア到達・受け手なし": 42,
+     "手前で味方に通った": 129,
+     "手前未完了": 40
+    },
+    "reached": 81,
+    "reached_ff": 5,
+    "reached_angle20": 4,
+    "first_entry_supply": 70,
+    "direct_xg_total": 2.4079,
+    "direct_xg_per": 0.0096,
+    "downstream_xg_per": 0.0205,
+    "kick_depth_median": 30.1
+   },
+   "パス・直線上守備者2人以上": {
+    "n": 132,
+    "outcomes": {
+     "エリア到達・受け手あり": 19,
+     "エリア到達・受け手なし": 9,
+     "手前で味方に通った": 76,
+     "手前未完了": 28
+    },
+    "reached": 28,
+    "reached_ff": 2,
+    "reached_angle20": 4,
+    "first_entry_supply": 26,
+    "direct_xg_total": 0.4455,
+    "direct_xg_per": 0.0034,
+    "downstream_xg_per": 0.0122,
+    "kick_depth_median": 30.7
+   },
+   "クロス・直線上守備者0人": {
+    "n": 109,
+    "outcomes": {
+     "エリア到達・受け手あり": 15,
+     "エリア到達・受け手なし": 94,
+     "手前で味方に通った": 0,
+     "手前未完了": 0
+    },
+    "reached": 109,
+    "reached_ff": 5,
+    "reached_angle20": 12,
+    "first_entry_supply": 108,
+    "direct_xg_total": 2.0162,
+    "direct_xg_per": 0.0185,
+    "downstream_xg_per": 0.0185,
+    "kick_depth_median": 7.3
+   },
+   "クロス・直線上守備者1人": {
+    "n": 55,
+    "outcomes": {
+     "エリア到達・受け手あり": 9,
+     "エリア到達・受け手なし": 45,
+     "手前で味方に通った": 0,
+     "手前未完了": 1
+    },
+    "reached": 54,
+    "reached_ff": 5,
+    "reached_angle20": 6,
+    "first_entry_supply": 53,
+    "direct_xg_total": 1.2499,
+    "direct_xg_per": 0.0227,
+    "downstream_xg_per": 0.0227,
+    "kick_depth_median": 8.2
+   },
+   "クロス・直線上守備者2人以上": {
+    "n": 5,
+    "outcomes": {
+     "エリア到達・受け手あり": 2,
+     "エリア到達・受け手なし": 3,
+     "手前で味方に通った": 0,
+     "手前未完了": 0
+    },
+    "reached": 5,
+    "reached_ff": 0,
+    "reached_angle20": 1,
+    "first_entry_supply": 5,
+    "direct_xg_total": 0.1285,
+    "direct_xg_per": 0.0257,
+    "downstream_xg_per": 0.0257,
+    "kick_depth_median": 16.9
+   }
+  },
+  "entry_state_medians": {
+   "reached_completed_n": 141,
+   "entry_angle_median": 13.9,
+   "entry_goal_dist_median": 19.6,
+   "kick_to_entry_s_median": 1.25
+  }
+ },
+ "models_cv": {
+  "エリア到達／配置のみ": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 31.0,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle"
+   ],
+   "events": 385,
+   "rate": 0.467,
+   "auc": 0.781,
+   "brier": 0.1727,
+   "brier_base": 0.2502
+  },
+  "エリア到達／配置+狙い代理": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 41.1,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped"
+   ],
+   "events": 385,
+   "rate": 0.467,
+   "auc": 0.858,
+   "brier": 0.1474,
+   "brier_base": 0.2502
+  },
+  "エリア到達／配置+狙い代理+蹴り方": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 61.9,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped",
+    "initial_ball_speed_ms"
+   ],
+   "events": 385,
+   "rate": 0.467,
+   "auc": 0.943,
+   "brier": 0.0952,
+   "brier_base": 0.2502
+  },
+  "到達・受け手あり／配置のみ": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 1.8,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle"
+   ],
+   "events": 141,
+   "rate": 0.171,
+   "auc": 0.606,
+   "brier": 0.1397,
+   "brier_base": 0.1422
+  },
+  "到達・受け手あり／配置+狙い代理": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 3.7,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped"
+   ],
+   "events": 141,
+   "rate": 0.171,
+   "auc": 0.646,
+   "brier": 0.1369,
+   "brier_base": 0.1422
+  },
+  "到達・受け手あり／配置+狙い代理+蹴り方": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 7.9,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped",
+    "initial_ball_speed_ms"
+   ],
+   "events": 141,
+   "rate": 0.171,
+   "auc": 0.73,
+   "brier": 0.131,
+   "brier_base": 0.1422
+  },
+  "手前未完了／配置のみ": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 3.7,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle"
+   ],
+   "events": 114,
+   "rate": 0.138,
+   "auc": 0.651,
+   "brier": 0.1148,
+   "brier_base": 0.1192
+  },
+  "手前未完了／配置+狙い代理": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 2.3,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped"
+   ],
+   "events": 114,
+   "rate": 0.138,
+   "auc": 0.633,
+   "brier": 0.1165,
+   "brier_base": 0.1192
+  },
+  "手前未完了／配置+狙い代理+蹴り方": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 6.2,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped",
+    "initial_ball_speed_ms"
+   ],
+   "events": 114,
+   "rate": 0.138,
+   "auc": 0.698,
+   "brier": 0.1119,
+   "brier_base": 0.1192
+  },
+  "到達して走って前向き／配置のみ": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 2.4,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle"
+   ],
+   "events": 32,
+   "rate": 0.039,
+   "auc": 0.725,
+   "brier": 0.0365,
+   "brier_base": 0.0374
+  },
+  "到達して走って前向き／配置+狙い代理": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 3.4,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped"
+   ],
+   "events": 32,
+   "rate": 0.039,
+   "auc": 0.728,
+   "brier": 0.0361,
+   "brier_base": 0.0374
+  },
+  "到達して走って前向き／配置+狙い代理+蹴り方": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 2.0,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped",
+    "initial_ball_speed_ms"
+   ],
+   "events": 32,
+   "rate": 0.039,
+   "auc": 0.746,
+   "brier": 0.0366,
+   "brier_base": 0.0374
+  },
+  "到達して角度20度以上／配置のみ": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 0.8,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle"
+   ],
+   "events": 47,
+   "rate": 0.057,
+   "auc": 0.671,
+   "brier": 0.0533,
+   "brier_base": 0.0538
+  },
+  "到達して角度20度以上／配置+狙い代理": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 5.9,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped"
+   ],
+   "events": 47,
+   "rate": 0.057,
+   "auc": 0.76,
+   "brier": 0.0506,
+   "brier_base": 0.0538
+  },
+  "到達して角度20度以上／配置+狙い代理+蹴り方": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 5.4,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped",
+    "initial_ball_speed_ms"
+   ],
+   "events": 47,
+   "rate": 0.057,
+   "auc": 0.792,
+   "brier": 0.0509,
+   "brier_base": 0.0538
+  },
+  "直接のxG／配置のみ": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 0.4,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle"
+   ],
+   "mean": 0.0117,
+   "nonzero": 52,
+   "mae": 0.0221,
+   "mae_base": 0.022,
+   "corr": 0.072
+  },
+  "直接のxG／配置+狙い代理": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": -1.0,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped"
+   ],
+   "mean": 0.0117,
+   "nonzero": 52,
+   "mae": 0.0225,
+   "mae_base": 0.022,
+   "corr": 0.037
+  },
+  "直接のxG／配置+狙い代理+蹴り方": {
+   "n": 825,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 0.1,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle",
+    "ray_dist_to_box_m",
+    "ray_entry_abs_lx",
+    "n_candidates",
+    "cand_max_angle",
+    "cand_any_ff",
+    "n_def_on_ray",
+    "def_min_perp_capped",
+    "initial_ball_speed_ms"
+   ],
+   "mean": 0.0117,
+   "nonzero": 52,
+   "mae": 0.0237,
+   "mae_base": 0.022,
+   "corr": 0.095
+  },
+  "対照分母・エリア到達／配置のみ": {
+   "n": 2520,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 36.4,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle"
+   ],
+   "events": 427,
+   "rate": 0.169,
+   "auc": 0.778,
+   "brier": 0.0897,
+   "brier_base": 0.141
+  },
+  "対照分母・到達して走って前向き／配置のみ": {
+   "n": 2520,
+   "dropped_missing": 0,
+   "groups": 20,
+   "mse_reduction_pct": 1.6,
+   "features": [
+    "kick_cross",
+    "kick_abs_lx",
+    "kick_depth_m",
+    "kick_n_ff_mates",
+    "kick_n_own_box",
+    "kick_n_def_box",
+    "kick_line_depth_m",
+    "kick_max_mate_angle"
+   ],
+   "events": 40,
+   "rate": 0.016,
+   "auc": 0.742,
+   "brier": 0.0154,
+   "brier_base": 0.0156
+  }
+ },
+ "who": {
+  "all_D1": {
+   "completed": 467,
+   "proxy_exists": 371,
+   "proxy_match": 260,
+   "proxy_match_rate_of_proxy": 0.701,
+   "receiver_in_candidates": 328,
+   "median_candidates": 1
+  },
+  "reached_completed": {
+   "completed": 141,
+   "proxy_exists": 95,
+   "proxy_match": 40,
+   "proxy_match_rate_of_proxy": 0.421,
+   "receiver_in_candidates": 63,
+   "median_candidates": 1
+  },
+  "completed_before_box": {
+   "completed": 326,
+   "proxy_exists": 276,
+   "proxy_match": 220,
+   "proxy_match_rate_of_proxy": 0.797,
+   "receiver_in_candidates": 265,
+   "median_candidates": 1.0
+  },
+  "width_3m": {
+   "completed": 467,
+   "proxy_exists": 276,
+   "proxy_match": 189,
+   "proxy_match_rate_of_proxy": 0.685,
+   "receiver_in_candidates": 222,
+   "median_candidates": 1
+  },
+  "width_10m": {
+   "completed": 467,
+   "proxy_exists": 444,
+   "proxy_match": 319,
+   "proxy_match_rate_of_proxy": 0.718,
+   "receiver_in_candidates": 411,
+   "median_candidates": 2
+  },
+  "receiver_role_reached": {
+   "中盤寄り": 71,
+   "前線寄り": 55,
+   "後方寄り": 15
+  },
+  "receiver_role_before": {
+   "後方寄り": 52,
+   "中盤寄り": 148,
+   "前線寄り": 126
+  },
+  "proxy_ff": {
+   "代理1人が走って前向き": {
+    "n": 107,
+    "outcomes": {
+     "エリア到達・受け手あり": 23,
+     "エリア到達・受け手なし": 36,
+     "手前で味方に通った": 32,
+     "手前未完了": 16
+    },
+    "reached": 59,
+    "reached_ff": 5,
+    "reached_angle20": 9,
+    "first_entry_supply": 54,
+    "direct_xg_total": 0.9622,
+    "direct_xg_per": 0.009,
+    "downstream_xg_per": 0.0334,
+    "kick_depth_median": 21.1
+   },
+   "代理1人が走って前向きでない": {
+    "n": 468,
+    "outcomes": {
+     "エリア到達・受け手あり": 72,
+     "エリア到達・受け手なし": 95,
+     "手前で味方に通った": 244,
+     "手前未完了": 57
+    },
+    "reached": 167,
+    "reached_ff": 12,
+    "reached_angle20": 26,
+    "first_entry_supply": 156,
+    "direct_xg_total": 5.4886,
+    "direct_xg_per": 0.0117,
+    "downstream_xg_per": 0.0224,
+    "kick_depth_median": 26.9
+   },
+   "代理なし（候補0人）": {
+    "n": 250,
+    "outcomes": {
+     "エリア到達・受け手あり": 46,
+     "エリア到達・受け手なし": 113,
+     "手前で味方に通った": 50,
+     "手前未完了": 41
+    },
+    "reached": 159,
+    "reached_ff": 15,
+    "reached_angle20": 12,
+    "first_entry_supply": 153,
+    "direct_xg_total": 3.2037,
+    "direct_xg_per": 0.0128,
+    "downstream_xg_per": 0.0162,
+    "kick_depth_median": 25.3
+   }
+  },
+  "proxy_angle_bands": {
+   "10度未満": {
+    "n": 94,
+    "outcomes": {
+     "エリア到達・受け手あり": 9,
+     "エリア到達・受け手なし": 11,
+     "手前で味方に通った": 60,
+     "手前未完了": 14
+    },
+    "reached": 20,
+    "reached_ff": 1,
+    "reached_angle20": 2,
+    "first_entry_supply": 19,
+    "direct_xg_total": 0.5705,
+    "direct_xg_per": 0.0061,
+    "downstream_xg_per": 0.0167,
+    "kick_depth_median": 27.9,
+    "proxy_goal_dist_median": 32.0
+   },
+   "10度以上20度未満": {
+    "n": 296,
+    "outcomes": {
+     "エリア到達・受け手あり": 48,
+     "エリア到達・受け手なし": 39,
+     "手前で味方に通った": 165,
+     "手前未完了": 44
+    },
+    "reached": 87,
+    "reached_ff": 8,
+    "reached_angle20": 10,
+    "first_entry_supply": 78,
+    "direct_xg_total": 3.9956,
+    "direct_xg_per": 0.0135,
+    "downstream_xg_per": 0.03,
+    "kick_depth_median": 30.7,
+    "proxy_goal_dist_median": 24.7
+   },
+   "20度以上": {
+    "n": 185,
+    "outcomes": {
+     "エリア到達・受け手あり": 38,
+     "エリア到達・受け手なし": 81,
+     "手前で味方に通った": 51,
+     "手前未完了": 15
+    },
+    "reached": 119,
+    "reached_ff": 8,
+    "reached_angle20": 23,
+    "first_entry_supply": 113,
+    "direct_xg_total": 1.8847,
+    "direct_xg_per": 0.0102,
+    "downstream_xg_per": 0.0196,
+    "kick_depth_median": 15.3,
+    "proxy_goal_dist_median": 12.9
+   }
+  }
+ },
+ "sensitivity": {
+  "v1フレーム向き版（故障診断）": {
+   "n": 821,
+   "outcomes": {
+    "エリア到達・受け手あり": 118,
+    "エリア到達・受け手なし": 172,
+    "手前で味方に通った": 422,
+    "手前未完了": 109
+   },
+   "reached": 290,
+   "reached_ff": 29,
+   "reached_angle20": 38,
+   "first_entry_supply": 271,
+   "direct_xg_total": 7.5333,
+   "direct_xg_per": 0.0092,
+   "downstream_xg_per": 0.0214,
+   "kick_depth_median": 26.4
+  },
+  "深さ無制限版": {
+   "n": 1883,
+   "outcomes": {
+    "エリア到達・受け手あり": 148,
+    "エリア到達・受け手なし": 279,
+    "手前で味方に通った": 1151,
+    "手前未完了": 305
+   },
+   "reached": 427,
+   "reached_ff": 34,
+   "reached_angle20": 48,
+   "first_entry_supply": 402,
+   "direct_xg_total": 9.6674,
+   "direct_xg_per": 0.0051,
+   "downstream_xg_per": 0.015,
+   "kick_depth_median": 44.8
+  },
+  "ファイナルサードのみ版": {
+   "n": 632,
+   "outcomes": {
+    "エリア到達・受け手あり": 125,
+    "エリア到達・受け手なし": 220,
+    "手前で味方に通った": 207,
+    "手前未完了": 80
+   },
+   "reached": 345,
+   "reached_ff": 31,
+   "reached_angle20": 45,
+   "first_entry_supply": 326,
+   "direct_xg_total": 8.6028,
+   "direct_xg_per": 0.0136,
+   "downstream_xg_per": 0.0241,
+   "kick_depth_median": 21.7
+  }
+ }
+}
+MATE {
+ "denominators": {
+  "ff": 68,
+  "fnf": 91,
+  "mate_ff": 10,
+  "mate_fnf": 11,
+  "xg_per_ff": 0.1044,
+  "xg_per_fnf": 0.0199,
+  "gap_total": 0.0845,
+  "mate_gap": 0.0249,
+  "mate_share_pct": 29.5
+ },
+ "by_prev_supplier": {
+  "進入者本人": {
+   "ff_n": 6,
+   "ff_xg_total": 1.9711,
+   "ff_xg_per_case": 0.3285,
+   "fnf_n": 5,
+   "fnf_xg_total": 0.47,
+   "fnf_xg_per_case": 0.094,
+   "contribution_to_gap": 0.0283,
+   "shot_dist_median_ff": 7.3,
+   "shot_dist_median_fnf": 11.9
+  },
+  "第三者": {
+   "ff_n": 4,
+   "ff_xg_total": 0.411,
+   "ff_xg_per_case": 0.1027,
+   "fnf_n": 6,
+   "fnf_xg_total": 0.8698,
+   "fnf_xg_per_case": 0.145,
+   "contribution_to_gap": -0.0034,
+   "shot_dist_median_ff": 17.2,
+   "shot_dist_median_fnf": 16.7
+  }
+ },
+ "by_prev_supply_kind": {
+  "パス": {
+   "ff_n": 6,
+   "ff_xg_total": 0.9331,
+   "ff_xg_per_case": 0.1555,
+   "fnf_n": 7,
+   "fnf_xg_total": 0.9439,
+   "fnf_xg_per_case": 0.1348,
+   "contribution_to_gap": 0.0047,
+   "shot_dist_median_ff": 17.2,
+   "shot_dist_median_fnf": 17.2
+  },
+  "クロス": {
+   "ff_n": 4,
+   "ff_xg_total": 1.449,
+   "ff_xg_per_case": 0.3623,
+   "fnf_n": 4,
+   "fnf_xg_total": 0.3959,
+   "fnf_xg_per_case": 0.099,
+   "contribution_to_gap": 0.0202,
+   "shot_dist_median_ff": 7.3,
+   "shot_dist_median_fnf": 11.7
+  }
+ },
+ "by_time": {
+  "2秒以内": {
+   "ff_n": 2,
+   "ff_xg_total": 0.849,
+   "ff_xg_per_case": 0.4245,
+   "fnf_n": 2,
+   "fnf_xg_total": 0.1093,
+   "fnf_xg_per_case": 0.0547,
+   "contribution_to_gap": 0.0133,
+   "shot_dist_median_ff": 5.1,
+   "shot_dist_median_fnf": 18.2
+  },
+  "2秒超": {
+   "ff_n": 8,
+   "ff_xg_total": 1.5331,
+   "ff_xg_per_case": 0.1916,
+   "fnf_n": 9,
+   "fnf_xg_total": 1.2305,
+   "fnf_xg_per_case": 0.1367,
+   "contribution_to_gap": 0.0116,
+   "shot_dist_median_ff": 12.8,
+   "shot_dist_median_fnf": 13.6
+  }
+ },
+ "by_shot_angle_band": {
+  "10度以上20度未満": {
+   "ff_n": 2,
+   "ff_xg_total": 0.0243,
+   "ff_xg_per_case": 0.0122,
+   "fnf_n": 3,
+   "fnf_xg_total": 0.1539,
+   "fnf_xg_per_case": 0.0513,
+   "contribution_to_gap": -0.0014,
+   "shot_dist_median_ff": 23.2,
+   "shot_dist_median_fnf": 19.6
+  },
+  "20度以上": {
+   "ff_n": 8,
+   "ff_xg_total": 2.3578,
+   "ff_xg_per_case": 0.2947,
+   "fnf_n": 8,
+   "fnf_xg_total": 1.1859,
+   "fnf_xg_per_case": 0.1482,
+   "contribution_to_gap": 0.0264,
+   "shot_dist_median_ff": 8.3,
+   "shot_dist_median_fnf": 12.7
+  }
+ },
+ "by_entry_kind": {
+  "運び": {
+   "ff_n": 3,
+   "ff_xg_total": 0.769,
+   "ff_xg_per_case": 0.2563,
+   "fnf_n": 7,
+   "fnf_xg_total": 0.5692,
+   "fnf_xg_per_case": 0.0813,
+   "contribution_to_gap": 0.0064,
+   "shot_dist_median_ff": 8.1,
+   "shot_dist_median_fnf": 17.9
+  },
+  "パス": {
+   "ff_n": 4,
+   "ff_xg_total": 1.3316,
+   "ff_xg_per_case": 0.3329,
+   "fnf_n": 4,
+   "fnf_xg_total": 0.7706,
+   "fnf_xg_per_case": 0.1927,
+   "contribution_to_gap": 0.0137,
+   "shot_dist_median_ff": 9.2,
+   "shot_dist_median_fnf": 13.8
+  },
+  "クロス": {
+   "ff_n": 3,
+   "ff_xg_total": 0.2815,
+   "ff_xg_per_case": 0.0938,
+   "fnf_n": 0,
+   "fnf_xg_total": 0,
+   "fnf_xg_per_case": null,
+   "contribution_to_gap": 0.0049,
+   "shot_dist_median_ff": 19.6,
+   "shot_dist_median_fnf": null
+  }
+ },
+ "by_team": {
+  "ノジマ": {
+   "ff_n": 7,
+   "ff_xg_total": 2.2435,
+   "ff_xg_per_case": 0.3205,
+   "fnf_n": 9,
+   "fnf_xg_total": 1.025,
+   "fnf_xg_per_case": 0.1139,
+   "contribution_to_gap": 0.0263,
+   "shot_dist_median_ff": 8.5,
+   "shot_dist_median_fnf": 17.2
+  },
+  "相手": {
+   "ff_n": 3,
+   "ff_xg_total": 0.1386,
+   "ff_xg_per_case": 0.0462,
+   "fnf_n": 2,
+   "fnf_xg_total": 0.3148,
+   "fnf_xg_per_case": 0.1574,
+   "contribution_to_gap": -0.0014,
+   "shot_dist_median_ff": 20.0,
+   "shot_dist_median_fnf": 12.7
+  }
+ },
+ "prev_receiver_is_shooter": {
+  "ff": "10/10",
+  "fnf": "11/11"
+ },
+ "leave_one_out": [
+  {
+   "seq_id": "2029-10-07-ノジマ-62",
+   "group": "走って前向き",
+   "segment_xg": 0.68,
+   "mate_gap_without": 0.0132
+  },
+  {
+   "seq_id": "2029-10-13-ノジマ-94",
+   "group": "走って前向き",
+   "segment_xg": 0.5027,
+   "mate_gap_without": 0.0163
+  },
+  {
+   "seq_id": "2029-09-01-ノジマ-50",
+   "group": "走って前向き",
+   "segment_xg": 0.3463,
+   "mate_gap_without": 0.019
+  },
+  {
+   "seq_id": "2029-10-07-ノジマ-100",
+   "group": "走って前向き",
+   "segment_xg": 0.3084,
+   "mate_gap_without": 0.0196
+  },
+  {
+   "seq_id": "2029-09-26-ノジマ-72",
+   "group": "走って前向き",
+   "segment_xg": 0.2432,
+   "mate_gap_without": 0.0207
+  },
+  {
+   "seq_id": "2029-10-27-ノジマ-98",
+   "group": "走って前向き",
+   "segment_xg": 0.144,
+   "mate_gap_without": 0.0224
+  },
+  {
+   "seq_id": "2029-10-13-相手-9",
+   "group": "走って前向き",
+   "segment_xg": 0.1143,
+   "mate_gap_without": 0.023
+  },
+  {
+   "seq_id": "2029-09-26-相手-8",
+   "group": "走って前向き",
+   "segment_xg": 0.0194,
+   "mate_gap_without": 0.0246
+  },
+  {
+   "seq_id": "2029-10-20-ノジマ-5",
+   "group": "走って前向き",
+   "segment_xg": 0.0189,
+   "mate_gap_without": 0.0246
+  },
+  {
+   "seq_id": "2029-09-22-相手-39",
+   "group": "走って前向き",
+   "segment_xg": 0.0049,
+   "mate_gap_without": 0.0248
+  },
+  {
+   "seq_id": "2029-09-26-ノジマ-102",
+   "group": "走って前向きでない",
+   "segment_xg": 0.0158,
+   "mate_gap_without": 0.0251
+  },
+  {
+   "seq_id": "2029-09-16-ノジマ-69",
+   "group": "走って前向きでない",
+   "segment_xg": 0.0329,
+   "mate_gap_without": 0.0253
+  },
+  {
+   "seq_id": "2029-09-01-ノジマ-10",
+   "group": "走って前向きでない",
+   "segment_xg": 0.0352,
+   "mate_gap_without": 0.0254
+  },
+  {
+   "seq_id": "2029-09-16-ノジマ-81",
+   "group": "走って前向きでない",
+   "segment_xg": 0.0652,
+   "mate_gap_without": 0.0257
+  },
+  {
+   "seq_id": "2029-09-26-ノジマ-106",
+   "group": "走って前向きでない",
+   "segment_xg": 0.064,
+   "mate_gap_without": 0.0257
+  },
+  {
+   "seq_id": "2029-10-24-ノジマ-107",
+   "group": "走って前向きでない",
+   "segment_xg": 0.0653,
+   "mate_gap_without": 0.0257
+  },
+  {
+   "seq_id": "2029-08-26-ノジマ-61",
+   "group": "走って前向きでない",
+   "segment_xg": 0.0741,
+   "mate_gap_without": 0.0258
+  },
+  {
+   "seq_id": "2029-08-26-ノジマ-6",
+   "group": "走って前向きでない",
+   "segment_xg": 0.1235,
+   "mate_gap_without": 0.0264
+  },
+  {
+   "seq_id": "2029-08-26-相手-56",
+   "group": "走って前向きでない",
+   "segment_xg": 0.1429,
+   "mate_gap_without": 0.0267
+  },
+  {
+   "seq_id": "2029-10-13-相手-93",
+   "group": "走って前向きでない",
+   "segment_xg": 0.1719,
+   "mate_gap_without": 0.027
+  },
+  {
+   "seq_id": "2029-09-26-ノジマ-47",
+   "group": "走って前向きでない",
+   "segment_xg": 0.549,
+   "mate_gap_without": 0.0315
+  }
+ ]
+}
+figures done

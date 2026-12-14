@@ -1,0 +1,1995 @@
+2029-08-26 AC長野パルセイロ・レディース 91 0
+2029-09-01 アルビレックス新潟レディース 178 0
+2029-09-16 日テレ・東京ヴェルディベレーザ（カップ） 273 95
+2029-09-22 RB大宮アルディージャWOMEN 371 95
+2029-09-26 セレッソ大阪ヤンマーレディース 469 95
+2029-10-07 ちふれASエルフェン埼玉 567 95
+2029-10-13 ジェフユナイテッド市原・千葉レディース 658 95
+2029-10-20 日テレ・東京ヴェルディベレーザ 741 177
+2029-10-24 三菱重工浦和レッズレディース 854 177
+2029-10-27 マイナビ仙台レディース 959 177
+{
+ "reproduction_check": {
+  "regains": 854,
+  "with_first": 713,
+  "no_first": 141,
+  "by_dir": {
+   "横": 102,
+   "前": 430,
+   "後ろ": 181
+  }
+ },
+ "nojima": {
+  "label": "ノジマ9試合",
+  "regains": 959,
+  "with_first": 797,
+  "no_first": 162,
+  "by_dir": {
+   "横": 113,
+   "前": 480,
+   "後ろ": 204
+  },
+  "facing_unknown_with_first": 0,
+  "main_ay_le_0": {
+   "n": 645,
+   "bundles": {
+    "確保（後ろ・横）": 238,
+    "前": 407
+   },
+   "raw": {
+    "15秒": {
+     "確保（後ろ・横）": {
+      "n": 238,
+      "shot_segments": 2,
+      "shot_pct": 0.8,
+      "shots_n": 2,
+      "xg_sum": 0.343,
+      "xg_per_segment": 0.0014
+     },
+     "前": {
+      "n": 407,
+      "shot_segments": 6,
+      "shot_pct": 1.5,
+      "shots_n": 6,
+      "xg_sum": 1.454,
+      "xg_per_segment": 0.0036
+     }
+    },
+    "30秒": {
+     "確保（後ろ・横）": {
+      "n": 238,
+      "shot_segments": 10,
+      "shot_pct": 4.2,
+      "shots_n": 10,
+      "xg_sum": 1.23,
+      "xg_per_segment": 0.0052
+     },
+     "前": {
+      "n": 407,
+      "shot_segments": 20,
+      "shot_pct": 4.9,
+      "shots_n": 20,
+      "xg_sum": 3.078,
+      "xg_per_segment": 0.0076
+     }
+    },
+    "60秒": {
+     "確保（後ろ・横）": {
+      "n": 238,
+      "shot_segments": 22,
+      "shot_pct": 9.2,
+      "shots_n": 22,
+      "xg_sum": 3.581,
+      "xg_per_segment": 0.015
+     },
+     "前": {
+      "n": 407,
+      "shot_segments": 29,
+      "shot_pct": 7.1,
+      "shots_n": 29,
+      "xg_sum": 3.962,
+      "xg_per_segment": 0.0097
+     }
+    },
+    "局面全体": {
+     "確保（後ろ・横）": {
+      "n": 238,
+      "shot_segments": 35,
+      "shot_pct": 14.7,
+      "shots_n": 39,
+      "xg_sum": 6.605,
+      "xg_per_segment": 0.0278
+     },
+     "前": {
+      "n": 407,
+      "shot_segments": 35,
+      "shot_pct": 8.6,
+      "shots_n": 38,
+      "xg_sum": 5.005,
+      "xg_per_segment": 0.0123
+     }
+    }
+   },
+   "standardized": {
+    "15秒": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 645,
+     "covered_n": 645,
+     "coverage_pct": 100.0,
+     "layers_total": 18,
+     "layers_covered": 18,
+     "確保（後ろ・横）": {
+      "shot_pct": 0.7,
+      "xg_per_segment": 0.0011,
+      "n": 238
+     },
+     "前": {
+      "shot_pct": 1.4,
+      "xg_per_segment": 0.0034,
+      "n": 407
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": -0.7,
+      "xg_per_segment": -0.0023
+     }
+    },
+    "30秒": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 645,
+     "covered_n": 645,
+     "coverage_pct": 100.0,
+     "layers_total": 18,
+     "layers_covered": 18,
+     "確保（後ろ・横）": {
+      "shot_pct": 3.5,
+      "xg_per_segment": 0.0047,
+      "n": 238
+     },
+     "前": {
+      "shot_pct": 5.1,
+      "xg_per_segment": 0.0075,
+      "n": 407
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": -1.6,
+      "xg_per_segment": -0.0028
+     }
+    },
+    "60秒": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 645,
+     "covered_n": 645,
+     "coverage_pct": 100.0,
+     "layers_total": 18,
+     "layers_covered": 18,
+     "確保（後ろ・横）": {
+      "shot_pct": 8.0,
+      "xg_per_segment": 0.0138,
+      "n": 238
+     },
+     "前": {
+      "shot_pct": 7.5,
+      "xg_per_segment": 0.0099,
+      "n": 407
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 0.5,
+      "xg_per_segment": 0.0039
+     }
+    },
+    "局面全体": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 645,
+     "covered_n": 645,
+     "coverage_pct": 100.0,
+     "layers_total": 18,
+     "layers_covered": 18,
+     "確保（後ろ・横）": {
+      "shot_pct": 13.2,
+      "xg_per_segment": 0.0271,
+      "n": 238
+     },
+     "前": {
+      "shot_pct": 9.3,
+      "xg_per_segment": 0.0129,
+      "n": 407
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 3.9,
+      "xg_per_segment": 0.0142
+     }
+    }
+   },
+   "standardized_open_play_sensitivity": {
+    "30秒": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 645,
+     "covered_n": 645,
+     "coverage_pct": 100.0,
+     "layers_total": 18,
+     "layers_covered": 18,
+     "確保（後ろ・横）": {
+      "shot_pct": 3.5,
+      "xg_per_segment": 0.0047,
+      "n": 238
+     },
+     "前": {
+      "shot_pct": 5.1,
+      "xg_per_segment": 0.0075,
+      "n": 407
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": -1.6,
+      "xg_per_segment": -0.0028
+     }
+    },
+    "局面全体": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 645,
+     "covered_n": 645,
+     "coverage_pct": 100.0,
+     "layers_total": 18,
+     "layers_covered": 18,
+     "確保（後ろ・横）": {
+      "shot_pct": 10.6,
+      "xg_per_segment": 0.0185,
+      "n": 238
+     },
+     "前": {
+      "shot_pct": 8.1,
+      "xg_per_segment": 0.0116,
+      "n": 407
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 2.5,
+      "xg_per_segment": 0.0069
+     }
+    }
+   },
+   "layers_30s": [
+    {
+     "layer": [
+      "-17以上0以下",
+      "前向き",
+      "それ以外"
+     ],
+     "n": 65,
+     "確保（後ろ・横）": {
+      "n": 25,
+      "shot_segments": 1,
+      "shot_pct": 4.0,
+      "shots_n": 1,
+      "xg_sum": 0.011,
+      "xg_per_segment": 0.0004
+     },
+     "前": {
+      "n": 40,
+      "shot_segments": 3,
+      "shot_pct": 7.5,
+      "shots_n": 3,
+      "xg_sum": 0.618,
+      "xg_per_segment": 0.0154
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "前向き",
+      "相手のパスに起因"
+     ],
+     "n": 38,
+     "確保（後ろ・横）": {
+      "n": 12,
+      "shot_segments": 1,
+      "shot_pct": 8.3,
+      "shots_n": 1,
+      "xg_sum": 0.295,
+      "xg_per_segment": 0.0246
+     },
+     "前": {
+      "n": 26,
+      "shot_segments": 4,
+      "shot_pct": 15.4,
+      "shots_n": 4,
+      "xg_sum": 0.63,
+      "xg_per_segment": 0.0242
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "後ろ向き",
+      "それ以外"
+     ],
+     "n": 22,
+     "確保（後ろ・横）": {
+      "n": 11,
+      "shot_segments": 1,
+      "shot_pct": 9.1,
+      "shots_n": 1,
+      "xg_sum": 0.239,
+      "xg_per_segment": 0.0217
+     },
+     "前": {
+      "n": 11,
+      "shot_segments": 2,
+      "shot_pct": 18.2,
+      "shots_n": 2,
+      "xg_sum": 0.18,
+      "xg_per_segment": 0.0163
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "後ろ向き",
+      "相手のパスに起因"
+     ],
+     "n": 24,
+     "確保（後ろ・横）": {
+      "n": 14,
+      "shot_segments": 1,
+      "shot_pct": 7.1,
+      "shots_n": 1,
+      "xg_sum": 0.007,
+      "xg_per_segment": 0.0005
+     },
+     "前": {
+      "n": 10,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "横向き",
+      "それ以外"
+     ],
+     "n": 29,
+     "確保（後ろ・横）": {
+      "n": 11,
+      "shot_segments": 1,
+      "shot_pct": 9.1,
+      "shots_n": 1,
+      "xg_sum": 0.217,
+      "xg_per_segment": 0.0197
+     },
+     "前": {
+      "n": 18,
+      "shot_segments": 2,
+      "shot_pct": 11.1,
+      "shots_n": 2,
+      "xg_sum": 0.266,
+      "xg_per_segment": 0.0148
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "横向き",
+      "相手のパスに起因"
+     ],
+     "n": 46,
+     "確保（後ろ・横）": {
+      "n": 19,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 27,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "前向き",
+      "それ以外"
+     ],
+     "n": 31,
+     "確保（後ろ・横）": {
+      "n": 13,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 18,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "前向き",
+      "相手のパスに起因"
+     ],
+     "n": 28,
+     "確保（後ろ・横）": {
+      "n": 10,
+      "shot_segments": 1,
+      "shot_pct": 10.0,
+      "shots_n": 1,
+      "xg_sum": 0.107,
+      "xg_per_segment": 0.0107
+     },
+     "前": {
+      "n": 18,
+      "shot_segments": 1,
+      "shot_pct": 5.6,
+      "shots_n": 1,
+      "xg_sum": 0.561,
+      "xg_per_segment": 0.0312
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "後ろ向き",
+      "それ以外"
+     ],
+     "n": 28,
+     "確保（後ろ・横）": {
+      "n": 10,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 18,
+      "shot_segments": 1,
+      "shot_pct": 5.6,
+      "shots_n": 1,
+      "xg_sum": 0.019,
+      "xg_per_segment": 0.001
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "後ろ向き",
+      "相手のパスに起因"
+     ],
+     "n": 38,
+     "確保（後ろ・横）": {
+      "n": 24,
+      "shot_segments": 2,
+      "shot_pct": 8.3,
+      "shots_n": 2,
+      "xg_sum": 0.126,
+      "xg_per_segment": 0.0053
+     },
+     "前": {
+      "n": 14,
+      "shot_segments": 1,
+      "shot_pct": 7.1,
+      "shots_n": 1,
+      "xg_sum": 0.018,
+      "xg_per_segment": 0.0013
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "横向き",
+      "それ以外"
+     ],
+     "n": 52,
+     "確保（後ろ・横）": {
+      "n": 16,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 36,
+      "shot_segments": 3,
+      "shot_pct": 8.3,
+      "shots_n": 3,
+      "xg_sum": 0.548,
+      "xg_per_segment": 0.0152
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "横向き",
+      "相手のパスに起因"
+     ],
+     "n": 60,
+     "確保（後ろ・横）": {
+      "n": 27,
+      "shot_segments": 2,
+      "shot_pct": 7.4,
+      "shots_n": 2,
+      "xg_sum": 0.228,
+      "xg_per_segment": 0.0084
+     },
+     "前": {
+      "n": 33,
+      "shot_segments": 1,
+      "shot_pct": 3.0,
+      "shots_n": 1,
+      "xg_sum": 0.051,
+      "xg_per_segment": 0.0015
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "前向き",
+      "それ以外"
+     ],
+     "n": 30,
+     "確保（後ろ・横）": {
+      "n": 11,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 19,
+      "shot_segments": 1,
+      "shot_pct": 5.3,
+      "shots_n": 1,
+      "xg_sum": 0.18,
+      "xg_per_segment": 0.0095
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "前向き",
+      "相手のパスに起因"
+     ],
+     "n": 32,
+     "確保（後ろ・横）": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 28,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "後ろ向き",
+      "それ以外"
+     ],
+     "n": 10,
+     "確保（後ろ・横）": {
+      "n": 3,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 7,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "後ろ向き",
+      "相手のパスに起因"
+     ],
+     "n": 31,
+     "確保（後ろ・横）": {
+      "n": 10,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 21,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "横向き",
+      "それ以外"
+     ],
+     "n": 53,
+     "確保（後ろ・横）": {
+      "n": 9,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 44,
+      "shot_segments": 1,
+      "shot_pct": 2.3,
+      "shots_n": 1,
+      "xg_sum": 0.008,
+      "xg_per_segment": 0.0002
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "横向き",
+      "相手のパスに起因"
+     ],
+     "n": 28,
+     "確保（後ろ・横）": {
+      "n": 9,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 19,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    }
+   ],
+   "sensitivity_30s_from_first_ball": {
+    "raw": {
+     "確保（後ろ・横）": {
+      "n": 238,
+      "shot_segments": 15,
+      "shot_pct": 6.3,
+      "shots_n": 15,
+      "xg_sum": 2.592,
+      "xg_per_segment": 0.0109
+     },
+     "前": {
+      "n": 407,
+      "shot_segments": 24,
+      "shot_pct": 5.9,
+      "shots_n": 24,
+      "xg_sum": 3.86,
+      "xg_per_segment": 0.0095
+     }
+    },
+    "standardized": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 645,
+     "covered_n": 645,
+     "coverage_pct": 100.0,
+     "layers_total": 18,
+     "layers_covered": 18,
+     "確保（後ろ・横）": {
+      "shot_pct": 5.5,
+      "xg_per_segment": 0.0101,
+      "n": 238
+     },
+     "前": {
+      "shot_pct": 6.5,
+      "xg_per_segment": 0.0101,
+      "n": 407
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": -1.0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "note": "事後の定義点検感度。主指標（保持表示開始から30秒、既存15秒窓と同起点）は置き換えない"
+   },
+   "dir_inner_30s": {
+    "後ろ": {
+     "n": 149,
+     "shot_segments": 7,
+     "shot_pct": 4.7,
+     "shots_n": 7,
+     "xg_sum": 0.978,
+     "xg_per_segment": 0.0066
+    },
+    "横": {
+     "n": 89,
+     "shot_segments": 3,
+     "shot_pct": 3.4,
+     "shots_n": 3,
+     "xg_sum": 0.252,
+     "xg_per_segment": 0.0028
+    },
+    "前": {
+     "n": 407,
+     "shot_segments": 20,
+     "shot_pct": 4.9,
+     "shots_n": 20,
+     "xg_sum": 3.078,
+     "xg_per_segment": 0.0076
+    }
+   },
+   "duration": {
+    "確保（後ろ・横）": {
+     "n": 238,
+     "poss_median_s": 33.62,
+     "from_first_ball_median_s": 21.38,
+     "sec_to_first_median": 2.75
+    },
+    "前": {
+     "n": 407,
+     "poss_median_s": 22.25,
+     "from_first_ball_median_s": 14.75,
+     "sec_to_first_median": 2.5
+    }
+   },
+   "receiver_space": {
+    "確保（後ろ・横）": {
+     "n_with_receiver": 233,
+     "median_m": 9.78,
+     "lt3m_30s": {
+      "n": 6,
+      "shot_segments": 1,
+      "shot_pct": 16.7,
+      "shots_n": 1,
+      "xg_sum": 0.104,
+      "xg_per_segment": 0.0174
+     },
+     "ge3m_30s": {
+      "n": 227,
+      "shot_segments": 9,
+      "shot_pct": 4.0,
+      "shots_n": 9,
+      "xg_sum": 1.125,
+      "xg_per_segment": 0.005
+     }
+    },
+    "前": {
+     "n_with_receiver": 329,
+     "median_m": 7.29,
+     "lt3m_30s": {
+      "n": 33,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "ge3m_30s": {
+      "n": 296,
+      "shot_segments": 20,
+      "shot_pct": 6.8,
+      "shots_n": 20,
+      "xg_sum": 3.078,
+      "xg_per_segment": 0.0104
+     }
+    }
+   },
+   "bootstrap_30s_diff": {
+    "n_boot": 2000,
+    "shot_pct_pt_95ci": [
+     -4.6,
+     1.4
+    ],
+    "xg_per_segment_95ci": [
+     -0.0092,
+     0.0034
+    ],
+    "note": "局面ブートストラップ（層固定・seed 20261211）。試合内相関未調整"
+   }
+  },
+  "ay_gt_0": {
+   "n": 152,
+   "raw": {
+    "15秒": {
+     "確保（後ろ・横）": {
+      "n": 79,
+      "shot_segments": 6,
+      "shot_pct": 7.6,
+      "shots_n": 6,
+      "xg_sum": 1.361,
+      "xg_per_segment": 0.0172
+     },
+     "前": {
+      "n": 73,
+      "shot_segments": 7,
+      "shot_pct": 9.6,
+      "shots_n": 7,
+      "xg_sum": 1.367,
+      "xg_per_segment": 0.0187
+     }
+    },
+    "30秒": {
+     "確保（後ろ・横）": {
+      "n": 79,
+      "shot_segments": 9,
+      "shot_pct": 11.4,
+      "shots_n": 10,
+      "xg_sum": 1.757,
+      "xg_per_segment": 0.0222
+     },
+     "前": {
+      "n": 73,
+      "shot_segments": 7,
+      "shot_pct": 9.6,
+      "shots_n": 7,
+      "xg_sum": 1.367,
+      "xg_per_segment": 0.0187
+     }
+    },
+    "60秒": {
+     "確保（後ろ・横）": {
+      "n": 79,
+      "shot_segments": 9,
+      "shot_pct": 11.4,
+      "shots_n": 11,
+      "xg_sum": 1.821,
+      "xg_per_segment": 0.0231
+     },
+     "前": {
+      "n": 73,
+      "shot_segments": 8,
+      "shot_pct": 11.0,
+      "shots_n": 8,
+      "xg_sum": 1.432,
+      "xg_per_segment": 0.0196
+     }
+    },
+    "局面全体": {
+     "確保（後ろ・横）": {
+      "n": 79,
+      "shot_segments": 10,
+      "shot_pct": 12.7,
+      "shots_n": 13,
+      "xg_sum": 2.0,
+      "xg_per_segment": 0.0253
+     },
+     "前": {
+      "n": 73,
+      "shot_segments": 8,
+      "shot_pct": 11.0,
+      "shots_n": 8,
+      "xg_sum": 1.432,
+      "xg_per_segment": 0.0196
+     }
+    }
+   }
+  },
+  "four_groups_all_ay_30s": {
+   "後ろ": {
+    "n": 204,
+    "shot_segments": 13,
+    "shot_pct": 6.4,
+    "shots_n": 14,
+    "xg_sum": 1.781,
+    "xg_per_segment": 0.0087
+   },
+   "横": {
+    "n": 113,
+    "shot_segments": 6,
+    "shot_pct": 5.3,
+    "shots_n": 6,
+    "xg_sum": 1.206,
+    "xg_per_segment": 0.0107
+   },
+   "前": {
+    "n": 480,
+    "shot_segments": 27,
+    "shot_pct": 5.6,
+    "shots_n": 27,
+    "xg_sum": 4.444,
+    "xg_per_segment": 0.0093
+   },
+   "なし": {
+    "n": 162,
+    "shot_segments": 2,
+    "shot_pct": 1.2,
+    "shots_n": 2,
+    "xg_sum": 0.092,
+    "xg_per_segment": 0.0006
+   }
+  },
+  "four_groups_all_ay_full": {
+   "後ろ": {
+    "n": 204,
+    "shot_segments": 32,
+    "shot_pct": 15.7,
+    "shots_n": 39,
+    "xg_sum": 5.222,
+    "xg_per_segment": 0.0256
+   },
+   "横": {
+    "n": 113,
+    "shot_segments": 13,
+    "shot_pct": 11.5,
+    "shots_n": 13,
+    "xg_sum": 3.384,
+    "xg_per_segment": 0.0299
+   },
+   "前": {
+    "n": 480,
+    "shot_segments": 43,
+    "shot_pct": 9.0,
+    "shots_n": 46,
+    "xg_sum": 6.437,
+    "xg_per_segment": 0.0134
+   },
+   "なし": {
+    "n": 162,
+    "shot_segments": 2,
+    "shot_pct": 1.2,
+    "shots_n": 2,
+    "xg_sum": 0.092,
+    "xg_per_segment": 0.0006
+   }
+  },
+  "setpiece_audit": {
+   "segments_cut": 73,
+   "cut_types": {
+    "局面内のセットプレーで切断": 73
+   },
+   "first_is_setpiece": 6,
+   "shots_total": 100,
+   "shots_after_setpiece_cut": 21,
+   "xg_after_setpiece_cut": 2.768,
+   "main_shots_30s_after_cut": 0
+  },
+  "holder_fallback": 425,
+  "definition_audit": {
+   "main_holder_fallback": 291,
+   "main_n": 645,
+   "main_wait_median_s": 2.5,
+   "main_wait_gt10s": 200,
+   "main_sec_to_first_gt10s": 207,
+   "main_first_setpiece": 1,
+   "main_first_cross": 3,
+   "alive": {
+    "確保（後ろ・横）": {
+     "n": 238,
+     "ge30s": 131,
+     "ge60s": 43,
+     "shot_segments_after60s": 13,
+     "xg_after60s": 3.024
+    },
+    "前": {
+     "n": 407,
+     "ge30s": 167,
+     "ge60s": 58,
+     "shot_segments_after60s": 9,
+     "xg_after60s": 1.043
+    }
+   },
+   "note": "窓の起点は既存15秒窓と同じ保持表示の局面開始。待ち時間が長い局面では実プレー時間より窓が短く出る"
+  }
+ },
+ "nojima_excl_beleza_main_raw_30s": {
+  "n": 516,
+  "確保（後ろ・横）": {
+   "n": 196,
+   "shot_segments": 8,
+   "shot_pct": 4.1,
+   "shots_n": 8,
+   "xg_sum": 1.04,
+   "xg_per_segment": 0.0053
+  },
+  "前": {
+   "n": 320,
+   "shot_segments": 16,
+   "shot_pct": 5.0,
+   "shots_n": 16,
+   "xg_sum": 2.813,
+   "xg_per_segment": 0.0088
+  }
+ },
+ "beleza": {
+  "label": "ベレーザ2試合（相手側、同一定義）",
+  "regains": 177,
+  "with_first": 152,
+  "no_first": 25,
+  "by_dir": {
+   "前": 76,
+   "横": 35,
+   "後ろ": 41
+  },
+  "facing_unknown_with_first": 0,
+  "main_ay_le_0": {
+   "n": 131,
+   "bundles": {
+    "前": 68,
+    "確保（後ろ・横）": 63
+   },
+   "raw": {
+    "15秒": {
+     "確保（後ろ・横）": {
+      "n": 63,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 68,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "30秒": {
+     "確保（後ろ・横）": {
+      "n": 63,
+      "shot_segments": 1,
+      "shot_pct": 1.6,
+      "shots_n": 1,
+      "xg_sum": 0.286,
+      "xg_per_segment": 0.0045
+     },
+     "前": {
+      "n": 68,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "60秒": {
+     "確保（後ろ・横）": {
+      "n": 63,
+      "shot_segments": 2,
+      "shot_pct": 3.2,
+      "shots_n": 4,
+      "xg_sum": 0.938,
+      "xg_per_segment": 0.0149
+     },
+     "前": {
+      "n": 68,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "局面全体": {
+     "確保（後ろ・横）": {
+      "n": 63,
+      "shot_segments": 5,
+      "shot_pct": 7.9,
+      "shots_n": 7,
+      "xg_sum": 1.357,
+      "xg_per_segment": 0.0215
+     },
+     "前": {
+      "n": 68,
+      "shot_segments": 3,
+      "shot_pct": 4.4,
+      "shots_n": 3,
+      "xg_sum": 0.818,
+      "xg_per_segment": 0.012
+     }
+    }
+   },
+   "standardized": {
+    "15秒": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 131,
+     "covered_n": 127,
+     "coverage_pct": 96.9,
+     "layers_total": 18,
+     "layers_covered": 15,
+     "確保（後ろ・横）": {
+      "shot_pct": 0.0,
+      "xg_per_segment": 0.0,
+      "n": 59
+     },
+     "前": {
+      "shot_pct": 0.0,
+      "xg_per_segment": 0.0,
+      "n": 68
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 0.0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "30秒": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 131,
+     "covered_n": 127,
+     "coverage_pct": 96.9,
+     "layers_total": 18,
+     "layers_covered": 15,
+     "確保（後ろ・横）": {
+      "shot_pct": 1.5,
+      "xg_per_segment": 0.0043,
+      "n": 59
+     },
+     "前": {
+      "shot_pct": 0.0,
+      "xg_per_segment": 0.0,
+      "n": 68
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 1.5,
+      "xg_per_segment": 0.0043
+     }
+    },
+    "60秒": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 131,
+     "covered_n": 127,
+     "coverage_pct": 96.9,
+     "layers_total": 18,
+     "layers_covered": 15,
+     "確保（後ろ・横）": {
+      "shot_pct": 4.6,
+      "xg_per_segment": 0.0152,
+      "n": 59
+     },
+     "前": {
+      "shot_pct": 0.0,
+      "xg_per_segment": 0.0,
+      "n": 68
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 4.6,
+      "xg_per_segment": 0.0152
+     }
+    },
+    "局面全体": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 131,
+     "covered_n": 127,
+     "coverage_pct": 96.9,
+     "layers_total": 18,
+     "layers_covered": 15,
+     "確保（後ろ・横）": {
+      "shot_pct": 8.1,
+      "xg_per_segment": 0.0196,
+      "n": 59
+     },
+     "前": {
+      "shot_pct": 4.0,
+      "xg_per_segment": 0.0114,
+      "n": 68
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 4.1,
+      "xg_per_segment": 0.0082
+     }
+    }
+   },
+   "standardized_open_play_sensitivity": {
+    "30秒": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 131,
+     "covered_n": 127,
+     "coverage_pct": 96.9,
+     "layers_total": 18,
+     "layers_covered": 15,
+     "確保（後ろ・横）": {
+      "shot_pct": 1.5,
+      "xg_per_segment": 0.0043,
+      "n": 59
+     },
+     "前": {
+      "shot_pct": 0.0,
+      "xg_per_segment": 0.0,
+      "n": 68
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 1.5,
+      "xg_per_segment": 0.0043
+     }
+    },
+    "局面全体": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 131,
+     "covered_n": 127,
+     "coverage_pct": 96.9,
+     "layers_total": 18,
+     "layers_covered": 15,
+     "確保（後ろ・横）": {
+      "shot_pct": 7.1,
+      "xg_per_segment": 0.0106,
+      "n": 59
+     },
+     "前": {
+      "shot_pct": 1.6,
+      "xg_per_segment": 0.0052,
+      "n": 68
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 5.5,
+      "xg_per_segment": 0.0054
+     }
+    }
+   },
+   "layers_30s": [
+    {
+     "layer": [
+      "-17以上0以下",
+      "前向き",
+      "それ以外"
+     ],
+     "n": 10,
+     "確保（後ろ・横）": {
+      "n": 6,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "前向き",
+      "相手のパスに起因"
+     ],
+     "n": 5,
+     "確保（後ろ・横）": {
+      "n": 2,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 3,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "後ろ向き",
+      "それ以外"
+     ],
+     "n": 1,
+     "確保（後ろ・横）": {
+      "n": 1,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 0,
+      "shot_segments": 0,
+      "shot_pct": null,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": null
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "後ろ向き",
+      "相手のパスに起因"
+     ],
+     "n": 1,
+     "確保（後ろ・横）": {
+      "n": 1,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 0,
+      "shot_segments": 0,
+      "shot_pct": null,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": null
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "横向き",
+      "それ以外"
+     ],
+     "n": 9,
+     "確保（後ろ・横）": {
+      "n": 7,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 2,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-17以上0以下",
+      "横向き",
+      "相手のパスに起因"
+     ],
+     "n": 5,
+     "確保（後ろ・横）": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 1,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "前向き",
+      "それ以外"
+     ],
+     "n": 8,
+     "確保（後ろ・横）": {
+      "n": 6,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 2,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "前向き",
+      "相手のパスに起因"
+     ],
+     "n": 8,
+     "確保（後ろ・横）": {
+      "n": 2,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 6,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "後ろ向き",
+      "それ以外"
+     ],
+     "n": 6,
+     "確保（後ろ・横）": {
+      "n": 1,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 5,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "後ろ向き",
+      "相手のパスに起因"
+     ],
+     "n": 8,
+     "確保（後ろ・横）": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "横向き",
+      "それ以外"
+     ],
+     "n": 2,
+     "確保（後ろ・横）": {
+      "n": 2,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 0,
+      "shot_segments": 0,
+      "shot_pct": null,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": null
+     }
+    },
+    {
+     "layer": [
+      "-42以上-17未満",
+      "横向き",
+      "相手のパスに起因"
+     ],
+     "n": 17,
+     "確保（後ろ・横）": {
+      "n": 9,
+      "shot_segments": 1,
+      "shot_pct": 11.1,
+      "shots_n": 1,
+      "xg_sum": 0.286,
+      "xg_per_segment": 0.0318
+     },
+     "前": {
+      "n": 8,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "前向き",
+      "それ以外"
+     ],
+     "n": 9,
+     "確保（後ろ・横）": {
+      "n": 1,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 8,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "前向き",
+      "相手のパスに起因"
+     ],
+     "n": 5,
+     "確保（後ろ・横）": {
+      "n": 1,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "後ろ向き",
+      "それ以外"
+     ],
+     "n": 3,
+     "確保（後ろ・横）": {
+      "n": 1,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 2,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "後ろ向き",
+      "相手のパスに起因"
+     ],
+     "n": 8,
+     "確保（後ろ・横）": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "横向き",
+      "それ以外"
+     ],
+     "n": 16,
+     "確保（後ろ・横）": {
+      "n": 5,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 11,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    {
+     "layer": [
+      "ay<-42",
+      "横向き",
+      "相手のパスに起因"
+     ],
+     "n": 10,
+     "確保（後ろ・横）": {
+      "n": 6,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "前": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    }
+   ],
+   "sensitivity_30s_from_first_ball": {
+    "raw": {
+     "確保（後ろ・横）": {
+      "n": 63,
+      "shot_segments": 1,
+      "shot_pct": 1.6,
+      "shots_n": 1,
+      "xg_sum": 0.286,
+      "xg_per_segment": 0.0045
+     },
+     "前": {
+      "n": 68,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "standardized": {
+     "mode": "位置3×向き3×奪い方2",
+     "target_n": 131,
+     "covered_n": 127,
+     "coverage_pct": 96.9,
+     "layers_total": 18,
+     "layers_covered": 15,
+     "確保（後ろ・横）": {
+      "shot_pct": 1.5,
+      "xg_per_segment": 0.0043,
+      "n": 59
+     },
+     "前": {
+      "shot_pct": 0.0,
+      "xg_per_segment": 0.0,
+      "n": 68
+     },
+     "diff_確保−前": {
+      "shot_pct_pt": 1.5,
+      "xg_per_segment": 0.0043
+     }
+    },
+    "note": "事後の定義点検感度。主指標（保持表示開始から30秒、既存15秒窓と同起点）は置き換えない"
+   },
+   "dir_inner_30s": {
+    "後ろ": {
+     "n": 32,
+     "shot_segments": 0,
+     "shot_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_segment": 0.0
+    },
+    "横": {
+     "n": 31,
+     "shot_segments": 1,
+     "shot_pct": 3.2,
+     "shots_n": 1,
+     "xg_sum": 0.286,
+     "xg_per_segment": 0.0092
+    },
+    "前": {
+     "n": 68,
+     "shot_segments": 0,
+     "shot_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_segment": 0.0
+    }
+   },
+   "duration": {
+    "確保（後ろ・横）": {
+     "n": 63,
+     "poss_median_s": 36.5,
+     "from_first_ball_median_s": 17.0,
+     "sec_to_first_median": 3.25
+    },
+    "前": {
+     "n": 68,
+     "poss_median_s": 26.25,
+     "from_first_ball_median_s": 15.75,
+     "sec_to_first_median": 7.0
+    }
+   },
+   "receiver_space": {
+    "確保（後ろ・横）": {
+     "n_with_receiver": 60,
+     "median_m": 9.74,
+     "lt3m_30s": {
+      "n": 5,
+      "shot_segments": 1,
+      "shot_pct": 20.0,
+      "shots_n": 1,
+      "xg_sum": 0.286,
+      "xg_per_segment": 0.0572
+     },
+     "ge3m_30s": {
+      "n": 55,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "前": {
+     "n_with_receiver": 58,
+     "median_m": 7.5,
+     "lt3m_30s": {
+      "n": 4,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     },
+     "ge3m_30s": {
+      "n": 54,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    }
+   }
+  },
+  "ay_gt_0": {
+   "n": 21,
+   "raw": {
+    "15秒": {
+     "確保（後ろ・横）": {
+      "n": 13,
+      "shot_segments": 2,
+      "shot_pct": 15.4,
+      "shots_n": 3,
+      "xg_sum": 0.249,
+      "xg_per_segment": 0.0192
+     },
+     "前": {
+      "n": 8,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "30秒": {
+     "確保（後ろ・横）": {
+      "n": 13,
+      "shot_segments": 3,
+      "shot_pct": 23.1,
+      "shots_n": 4,
+      "xg_sum": 0.345,
+      "xg_per_segment": 0.0266
+     },
+     "前": {
+      "n": 8,
+      "shot_segments": 0,
+      "shot_pct": 0.0,
+      "shots_n": 0,
+      "xg_sum": 0,
+      "xg_per_segment": 0.0
+     }
+    },
+    "60秒": {
+     "確保（後ろ・横）": {
+      "n": 13,
+      "shot_segments": 5,
+      "shot_pct": 38.5,
+      "shots_n": 7,
+      "xg_sum": 0.619,
+      "xg_per_segment": 0.0476
+     },
+     "前": {
+      "n": 8,
+      "shot_segments": 1,
+      "shot_pct": 12.5,
+      "shots_n": 1,
+      "xg_sum": 0.322,
+      "xg_per_segment": 0.0403
+     }
+    },
+    "局面全体": {
+     "確保（後ろ・横）": {
+      "n": 13,
+      "shot_segments": 5,
+      "shot_pct": 38.5,
+      "shots_n": 8,
+      "xg_sum": 0.825,
+      "xg_per_segment": 0.0635
+     },
+     "前": {
+      "n": 8,
+      "shot_segments": 1,
+      "shot_pct": 12.5,
+      "shots_n": 1,
+      "xg_sum": 0.322,
+      "xg_per_segment": 0.0403
+     }
+    }
+   }
+  },
+  "four_groups_all_ay_30s": {
+   "後ろ": {
+    "n": 41,
+    "shot_segments": 3,
+    "shot_pct": 7.3,
+    "shots_n": 4,
+    "xg_sum": 0.345,
+    "xg_per_segment": 0.0084
+   },
+   "横": {
+    "n": 35,
+    "shot_segments": 1,
+    "shot_pct": 2.9,
+    "shots_n": 1,
+    "xg_sum": 0.286,
+    "xg_per_segment": 0.0082
+   },
+   "前": {
+    "n": 76,
+    "shot_segments": 0,
+    "shot_pct": 0.0,
+    "shots_n": 0,
+    "xg_sum": 0,
+    "xg_per_segment": 0.0
+   },
+   "なし": {
+    "n": 25,
+    "shot_segments": 0,
+    "shot_pct": 0.0,
+    "shots_n": 0,
+    "xg_sum": 0,
+    "xg_per_segment": 0.0
+   }
+  },
+  "four_groups_all_ay_full": {
+   "後ろ": {
+    "n": 41,
+    "shot_segments": 7,
+    "shot_pct": 17.1,
+    "shots_n": 10,
+    "xg_sum": 0.907,
+    "xg_per_segment": 0.0221
+   },
+   "横": {
+    "n": 35,
+    "shot_segments": 3,
+    "shot_pct": 8.6,
+    "shots_n": 5,
+    "xg_sum": 1.274,
+    "xg_per_segment": 0.0364
+   },
+   "前": {
+    "n": 76,
+    "shot_segments": 4,
+    "shot_pct": 5.3,
+    "shots_n": 4,
+    "xg_sum": 1.14,
+    "xg_per_segment": 0.015
+   },
+   "なし": {
+    "n": 25,
+    "shot_segments": 1,
+    "shot_pct": 4.0,
+    "shots_n": 1,
+    "xg_sum": 0.067,
+    "xg_per_segment": 0.0027
+   }
+  },
+  "setpiece_audit": {
+   "segments_cut": 18,
+   "cut_types": {
+    "局面内のセットプレーで切断": 18
+   },
+   "first_is_setpiece": 3,
+   "shots_total": 20,
+   "shots_after_setpiece_cut": 8,
+   "xg_after_setpiece_cut": 1.522,
+   "main_shots_30s_after_cut": 0
+  },
+  "holder_fallback": 95,
+  "definition_audit": {
+   "main_holder_fallback": 70,
+   "main_n": 131,
+   "main_wait_median_s": 5.0,
+   "main_wait_gt10s": 57,
+   "main_sec_to_first_gt10s": 57,
+   "main_first_setpiece": 1,
+   "main_first_cross": 0,
+   "alive": {
+    "確保（後ろ・横）": {
+     "n": 63,
+     "ge30s": 37,
+     "ge60s": 14,
+     "shot_segments_after60s": 3,
+     "xg_after60s": 0.419
+    },
+    "前": {
+     "n": 68,
+     "ge30s": 31,
+     "ge60s": 14,
+     "shot_segments_after60s": 3,
+     "xg_after60s": 0.818
+    }
+   },
+   "note": "窓の起点は既存15秒窓と同じ保持表示の局面開始。待ち時間が長い局面では実プレー時間より窓が短く出る"
+  }
+ }
+}

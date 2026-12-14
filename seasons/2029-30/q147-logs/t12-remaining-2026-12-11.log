@@ -1,0 +1,67 @@
+{
+ "reproduction": {
+  "defended_long": {
+   "k": 6,
+   "n": 38,
+   "pct": 15.8,
+   "wilson95": [
+    7.4,
+    30.4
+   ]
+  },
+  "defended_short": {
+   "k": 13,
+   "n": 27,
+   "pct": 48.1,
+   "wilson95": [
+    30.7,
+    66.0
+   ]
+  }
+ },
+ "diff": {
+  "long30_pp": 20.1,
+  "by_band_pp": {
+   "30〜40m": 6.7,
+   "40〜50m": 3.8,
+   "50m以上": 9.7
+  },
+  "by_long30_lane_pp": {
+   "中央": 14.2,
+   "ハーフスペース": 4.2,
+   "ワイド": 1.7
+  }
+ },
+ "diagnostics": {
+  "rows": 288,
+  "angle_missing_candidates": 0,
+  "candidates_total": 1265,
+  "no_event_30s": 2,
+  "opponent_matches": [
+   "2029-08-26",
+   "2029-09-01",
+   "2029-09-16",
+   "2029-09-22",
+   "2029-09-26",
+   "2029-10-07",
+   "2029-10-13",
+   "2029-10-20",
+   "2029-10-24"
+  ],
+  "note": "相手は9試合合算でリーグ平均ではない。27.2.0境界・相手GK利き足は未確認のため層にしていない"
+ }
+}
+ノジマ outlet {'k': 26, 'n': 128, 'pct': 20.3, 'wilson95': [14.3, 28.1]} long30 {'all': {'k': 73, 'n': 128, 'pct': 57.0, 'wilson95': [48.4, 65.3]}, 'outlet_yes': {'k': 10, 'n': 26, 'pct': 38.5, 'wilson95': [22.4, 57.5]}, 'outlet_no': {'k': 63, 'n': 102, 'pct': 61.8, 'wilson95': [52.1, 70.6]}}
+相手 outlet {'k': 19, 'n': 160, 'pct': 11.9, 'wilson95': [7.7, 17.8]} long30 {'all': {'k': 59, 'n': 160, 'pct': 36.9, 'wilson95': [29.8, 44.6]}, 'outlet_yes': {'k': 13, 'n': 19, 'pct': 68.4, 'wilson95': [46.0, 84.6]}, 'outlet_no': {'k': 46, 'n': 141, 'pct': 32.6, 'wilson95': [25.4, 40.7]}}
+std {"long30": {"ノジマ_at_相手_outlet_share_pct": 59.0, "相手_at_ノジマ_outlet_share_pct": 39.9, "observed_pct": {"ノジマ": 57.0, "相手": 36.9}, "observed_diff_pp": 20.1, "diff_after_standardizing_nojima_pp": 22.1}, "long40": {"ノジマ_at_相手_outlet_share_pct": 46.4, "相手_at_ノジマ_outlet_share_pct": 34.9, "observed_pct": {"ノジマ": 45.3, "相手": 31.9}, "observed_diff_pp": 13.4, "diff_after_standardizing_nojima_pp": 14.5}, "central50": {"ノジマ_at_相手_outlet_share_pct": 23.4, "相手_at_ノジマ_outlet_share_pct": 17.7, "observed_pct": {"ノジマ": 22.7, "相手": 16.2}, "observed_diff_pp": 6.5, "diff_after_standardizing_nojima_pp": 7.2}}
+ノジマ a_long30_all {"n": 73, "first_event_own": {"k": 32, "n": 73, "pct": 43.8, "wilson95": [33.0, 55.2]}, "first_event_opp": {"k": 40, "n": 73, "pct": 54.8, "wilson95": [43.4, 65.7]}, "no_event_30s": 1, "established10": {"own": {"k": 35, "n": 73, "pct": 47.9, "wilson95": [36.9, 59.2]}, "opp": {"k": 31, "n": 73, "pct": 42.5, "wilson95": [31.8, 53.9]}, "neither": {"k": 7, "n": 73, "pct": 9.6, "wilson95": [4.7, 18.5]}}, "established5": {"own": {"k": 25, "n": 73, "pct": 34.2, "wilson95": [24.4, 45.7]}, "opp": {"k": 27, "n": 73, "pct": 37.0, "wilson95": [26.8, 48.5]}, "neither": {"k": 21, "n": 73, "pct": 28.8, "wilson95": [19.7, 40.0]}}, "own_event_within10": {"k": 56, "n": 73, "pct": 76.7, "wilson95": [65.8, 84.9]}, "own_event_within5": {"k": 50, "n": 73, "pct": 68.5, "wilson95": [57.1, 78.0]}, "completed": {"k": 32, "n": 73, "pct": 43.8, "wilson95": [33.0, 55.2]}}
+ノジマ c_contest_loose {"n": 56, "first_event_own": {"k": 16, "n": 56, "pct": 28.6, "wilson95": [18.4, 41.5]}, "first_event_opp": {"k": 40, "n": 56, "pct": 71.4, "wilson95": [58.5, 81.6]}, "no_event_30s": 0, "established10": {"own": {"k": 22, "n": 56, "pct": 39.3, "wilson95": [27.6, 52.4]}, "opp": {"k": 30, "n": 56, "pct": 53.6, "wilson95": [40.7, 66.0]}, "neither": {"k": 4, "n": 56, "pct": 7.1, "wilson95": [2.8, 17.0]}}, "established5": {"own": {"k": 16, "n": 56, "pct": 28.6, "wilson95": [18.4, 41.5]}, "opp": {"k": 27, "n": 56, "pct": 48.2, "wilson95": [35.7, 61.0]}, "neither": {"k": 13, "n": 56, "pct": 23.2, "wilson95": [14.1, 35.8]}}, "own_event_within10": {"k": 40, "n": 56, "pct": 71.4, "wilson95": [58.5, 81.6]}, "own_event_within5": {"k": 34, "n": 56, "pct": 60.7, "wilson95": [47.6, 72.4]}, "completed": {"k": 16, "n": 56, "pct": 28.6, "wilson95": [18.4, 41.5]}}
+ノジマ d_incomplete30 {"n": 41, "first_event_own": {"k": 0, "n": 41, "pct": 0.0, "wilson95": [0.0, 8.6]}, "first_event_opp": {"k": 40, "n": 41, "pct": 97.6, "wilson95": [87.4, 99.6]}, "no_event_30s": 1, "established10": {"own": {"k": 12, "n": 41, "pct": 29.3, "wilson95": [17.6, 44.5]}, "opp": {"k": 24, "n": 41, "pct": 58.5, "wilson95": [43.4, 72.2]}, "neither": {"k": 5, "n": 41, "pct": 12.2, "wilson95": [5.3, 25.5]}}, "established5": {"own": {"k": 8, "n": 41, "pct": 19.5, "wilson95": [10.2, 34.0]}, "opp": {"k": 22, "n": 41, "pct": 53.7, "wilson95": [38.7, 67.9]}, "neither": {"k": 11, "n": 41, "pct": 26.8, "wilson95": [15.7, 41.9]}}, "own_event_within10": {"k": 24, "n": 41, "pct": 58.5, "wilson95": [43.4, 72.2]}, "own_event_within5": {"k": 18, "n": 41, "pct": 43.9, "wilson95": [29.9, 59.0]}, "completed": {"k": 0, "n": 41, "pct": 0.0, "wilson95": [0.0, 8.6]}}
+ノジマ e_central50 {"n": 29, "first_event_own": {"k": 5, "n": 29, "pct": 17.2, "wilson95": [7.6, 34.5]}, "first_event_opp": {"k": 24, "n": 29, "pct": 82.8, "wilson95": [65.5, 92.4]}, "no_event_30s": 0, "established10": {"own": {"k": 10, "n": 29, "pct": 34.5, "wilson95": [19.9, 52.7]}, "opp": {"k": 18, "n": 29, "pct": 62.1, "wilson95": [44.0, 77.3]}, "neither": {"k": 1, "n": 29, "pct": 3.4, "wilson95": [0.6, 17.2]}}, "established5": {"own": {"k": 8, "n": 29, "pct": 27.6, "wilson95": [14.7, 45.7]}, "opp": {"k": 16, "n": 29, "pct": 55.2, "wilson95": [37.5, 71.6]}, "neither": {"k": 5, "n": 29, "pct": 17.2, "wilson95": [7.6, 34.5]}}, "own_event_within10": {"k": 18, "n": 29, "pct": 62.1, "wilson95": [44.0, 77.3]}, "own_event_within5": {"k": 14, "n": 29, "pct": 48.3, "wilson95": [31.4, 65.6]}, "completed": {"k": 5, "n": 29, "pct": 17.2, "wilson95": [7.6, 34.5]}}
+ノジマ f_opp_first30 {"n": 40, "first_event_own": {"k": 0, "n": 40, "pct": 0.0, "wilson95": [0.0, 8.8]}, "first_event_opp": {"k": 40, "n": 40, "pct": 100.0, "wilson95": [91.2, 100.0]}, "no_event_30s": 0, "established10": {"own": {"k": 12, "n": 40, "pct": 30.0, "wilson95": [18.1, 45.4]}, "opp": {"k": 24, "n": 40, "pct": 60.0, "wilson95": [44.6, 73.7]}, "neither": {"k": 4, "n": 40, "pct": 10.0, "wilson95": [4.0, 23.1]}}, "established5": {"own": {"k": 8, "n": 40, "pct": 20.0, "wilson95": [10.5, 34.8]}, "opp": {"k": 22, "n": 40, "pct": 55.0, "wilson95": [39.8, 69.3]}, "neither": {"k": 10, "n": 40, "pct": 25.0, "wilson95": [14.2, 40.2]}}, "own_event_within10": {"k": 24, "n": 40, "pct": 60.0, "wilson95": [44.6, 73.7]}, "own_event_within5": {"k": 18, "n": 40, "pct": 45.0, "wilson95": [30.7, 60.2]}, "completed": {"k": 0, "n": 40, "pct": 0.0, "wilson95": [0.0, 8.8]}}
+相手 a_long30_all {"n": 59, "first_event_own": {"k": 26, "n": 59, "pct": 44.1, "wilson95": [32.2, 56.7]}, "first_event_opp": {"k": 32, "n": 59, "pct": 54.2, "wilson95": [41.7, 66.3]}, "no_event_30s": 1, "established10": {"own": {"k": 32, "n": 59, "pct": 54.2, "wilson95": [41.7, 66.3]}, "opp": {"k": 20, "n": 59, "pct": 33.9, "wilson95": [23.1, 46.6]}, "neither": {"k": 7, "n": 59, "pct": 11.9, "wilson95": [5.9, 22.5]}}, "established5": {"own": {"k": 22, "n": 59, "pct": 37.3, "wilson95": [26.1, 50.0]}, "opp": {"k": 15, "n": 59, "pct": 25.4, "wilson95": [16.1, 37.8]}, "neither": {"k": 22, "n": 59, "pct": 37.3, "wilson95": [26.1, 50.0]}}, "own_event_within10": {"k": 44, "n": 59, "pct": 74.6, "wilson95": [62.2, 83.9]}, "own_event_within5": {"k": 43, "n": 59, "pct": 72.9, "wilson95": [60.4, 82.6]}, "completed": {"k": 25, "n": 59, "pct": 42.4, "wilson95": [30.6, 55.1]}}
+相手 c_contest_loose {"n": 46, "first_event_own": {"k": 13, "n": 46, "pct": 28.3, "wilson95": [17.3, 42.5]}, "first_event_opp": {"k": 32, "n": 46, "pct": 69.6, "wilson95": [55.2, 80.9]}, "no_event_30s": 1, "established10": {"own": {"k": 22, "n": 46, "pct": 47.8, "wilson95": [34.1, 61.9]}, "opp": {"k": 18, "n": 46, "pct": 39.1, "wilson95": [26.4, 53.5]}, "neither": {"k": 6, "n": 46, "pct": 13.0, "wilson95": [6.1, 25.7]}}, "established5": {"own": {"k": 16, "n": 46, "pct": 34.8, "wilson95": [22.7, 49.2]}, "opp": {"k": 15, "n": 46, "pct": 32.6, "wilson95": [20.9, 47.0]}, "neither": {"k": 15, "n": 46, "pct": 32.6, "wilson95": [20.9, 47.0]}}, "own_event_within10": {"k": 31, "n": 46, "pct": 67.4, "wilson95": [53.0, 79.1]}, "own_event_within5": {"k": 30, "n": 46, "pct": 65.2, "wilson95": [50.8, 77.3]}, "completed": {"k": 12, "n": 46, "pct": 26.1, "wilson95": [15.6, 40.3]}}
+相手 d_incomplete30 {"n": 34, "first_event_own": {"k": 1, "n": 34, "pct": 2.9, "wilson95": [0.5, 14.9]}, "first_event_opp": {"k": 32, "n": 34, "pct": 94.1, "wilson95": [80.9, 98.4]}, "no_event_30s": 1, "established10": {"own": {"k": 14, "n": 34, "pct": 41.2, "wilson95": [26.4, 57.8]}, "opp": {"k": 15, "n": 34, "pct": 44.1, "wilson95": [28.9, 60.5]}, "neither": {"k": 5, "n": 34, "pct": 14.7, "wilson95": [6.4, 30.1]}}, "established5": {"own": {"k": 8, "n": 34, "pct": 23.5, "wilson95": [12.4, 40.0]}, "opp": {"k": 14, "n": 34, "pct": 41.2, "wilson95": [26.4, 57.8]}, "neither": {"k": 12, "n": 34, "pct": 35.3, "wilson95": [21.5, 52.1]}}, "own_event_within10": {"k": 19, "n": 34, "pct": 55.9, "wilson95": [39.5, 71.1]}, "own_event_within5": {"k": 18, "n": 34, "pct": 52.9, "wilson95": [36.7, 68.5]}, "completed": {"k": 0, "n": 34, "pct": 0.0, "wilson95": [0.0, 10.2]}}
+相手 e_central50 {"n": 26, "first_event_own": {"k": 6, "n": 26, "pct": 23.1, "wilson95": [11.0, 42.1]}, "first_event_opp": {"k": 19, "n": 26, "pct": 73.1, "wilson95": [53.9, 86.3]}, "no_event_30s": 1, "established10": {"own": {"k": 11, "n": 26, "pct": 42.3, "wilson95": [25.5, 61.1]}, "opp": {"k": 12, "n": 26, "pct": 46.2, "wilson95": [28.8, 64.5]}, "neither": {"k": 3, "n": 26, "pct": 11.5, "wilson95": [4.0, 29.0]}}, "established5": {"own": {"k": 8, "n": 26, "pct": 30.8, "wilson95": [16.5, 50.0]}, "opp": {"k": 10, "n": 26, "pct": 38.5, "wilson95": [22.4, 57.5]}, "neither": {"k": 8, "n": 26, "pct": 30.8, "wilson95": [16.5, 50.0]}}, "own_event_within10": {"k": 15, "n": 26, "pct": 57.7, "wilson95": [38.9, 74.5]}, "own_event_within5": {"k": 14, "n": 26, "pct": 53.8, "wilson95": [35.5, 71.2]}, "completed": {"k": 5, "n": 26, "pct": 19.2, "wilson95": [8.5, 37.9]}}
+相手 f_opp_first30 {"n": 32, "first_event_own": {"k": 0, "n": 32, "pct": 0.0, "wilson95": [0.0, 10.7]}, "first_event_opp": {"k": 32, "n": 32, "pct": 100.0, "wilson95": [89.3, 100.0]}, "no_event_30s": 0, "established10": {"own": {"k": 14, "n": 32, "pct": 43.8, "wilson95": [28.2, 60.7]}, "opp": {"k": 15, "n": 32, "pct": 46.9, "wilson95": [30.9, 63.6]}, "neither": {"k": 3, "n": 32, "pct": 9.4, "wilson95": [3.2, 24.2]}}, "established5": {"own": {"k": 8, "n": 32, "pct": 25.0, "wilson95": [13.3, 42.1]}, "opp": {"k": 14, "n": 32, "pct": 43.8, "wilson95": [28.2, 60.7]}, "neither": {"k": 10, "n": 32, "pct": 31.2, "wilson95": [18.0, 48.6]}}, "own_event_within10": {"k": 19, "n": 32, "pct": 59.4, "wilson95": [42.3, 74.5]}, "own_event_within5": {"k": 18, "n": 32, "pct": 56.2, "wilson95": [39.3, 71.8]}, "completed": {"k": 0, "n": 32, "pct": 0.0, "wilson95": [0.0, 10.7]}}
+wrote t12-remaining-2026-12-11.json t12-remaining-2026-12-11-fig1.png

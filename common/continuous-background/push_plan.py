@@ -61,6 +61,9 @@
     従来扱い（2026-12-13承認束・件2）と同じくローカル正本のまま保持し、
     GitHubへ載せない（.fmlensから再生成可能）。stats/・deep/ の集計JSON、
     分析md、集計スクリプト、ログ類は通常どおり収載する。
+13. q147-logs/ は seasons/2029-30/q147-logs/ へ置く（2026-12-15ユーザー指示で
+    配置を確定。Q-147再実行ログ12件は検算証跡として成果物と同じシーズン側に
+    収載する。移動案M-1の候補B（保管側への移動）は採らない）。
 
 == 除外規則 ==
 - バイナリ（ローカル正本、ROUTINE.md「PDF・画像・mp4・.fmlens等のバイナリはローカルが正」）:
@@ -156,6 +159,7 @@ SEASON_DIRS = {
     "unresolved-reports-2026-12-10", "wide-to-central-and-regain-distribution-visuals",
     "winger-brake-sb-acceleration-visuals",
     "voronoi-all-matches",  # 2026-12-13追加（規則12）
+    "q147-logs",  # 2026-12-15追加（規則13）
 }
 EXCLUDED_FILES = {"mod-watch-2026-12-08.md"}  # archive側と同一（承認束23）
 MEDIA_GENERATION_MIRROR_DELETIONS = [  # B-11（C-06）削除対象。seasons側12件のみ（各631〜632B、計7,573B）。archive側12件は残置

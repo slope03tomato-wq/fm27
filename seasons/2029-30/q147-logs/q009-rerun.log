@@ -1,0 +1,194 @@
+{
+ "bins": {
+  "bin_minutes_total": 856,
+  "t17_absent_minutes": 189,
+  "t17_both_minutes": 638,
+  "t17_absent_passes": 745,
+  "t17_both_passes": 3423,
+  "t17_absent_shots": 15,
+  "t17_both_shots": 68,
+  "t17_absent_xg": 2.006,
+  "t17_both_xg": 11.176,
+  "t17_absent_opp_shots": 17,
+  "t17_both_opp_xg": 6.225,
+  "t19_kiryu_bin_minutes": 177,
+  "t19_kiryu_receptions": 97,
+  "t19_kiryu_progressive": 26,
+  "t19_kiryu_ft_receptions": 32,
+  "t19_kiryu_with_hazekawa": 53,
+  "t19_kiryu_with_sasai": 163,
+  "t02_sasai_absent_bin_minutes": 29,
+  "t02_sasai_on_bin_minutes": 827,
+  "sasai_frame_dt_minutes": 838.4,
+  "kiryu_frame_dt_minutes": 170.6,
+  "hazekawa_frame_dt_minutes": 654.5
+ },
+ "bins_mismatches": {},
+ "reception_grid": {
+  "checks": {
+   "nojima_grid_total_eq_passes_completed": true,
+   "nojima_grid_ft_eq_final_third_receptions": true,
+   "opp_grid_total_eq_passes_completed": true,
+   "opp_grid_ft_eq_final_third_receptions": true
+  },
+  "baseline_values": {
+   "nojima_grid_total": 4293,
+   "nojima_passes_completed": 4293,
+   "nojima_grid_ft": 1284,
+   "nojima_final_third_receptions": 1284,
+   "opp_grid_total": 4911,
+   "opp_passes_completed": 4911,
+   "opp_grid_ft": 914,
+   "opp_final_third_receptions": 914
+  },
+  "totals_all_rows": {
+   "nojima": {
+    "自陣サード": {
+     "左": 356,
+     "中央": 331,
+     "右": 326
+    },
+    "ミドルサード": {
+     "左": 862,
+     "中央": 605,
+     "右": 852
+    },
+    "ファイナルサード": {
+     "左": 540,
+     "中央": 328,
+     "右": 568
+    }
+   },
+   "opp": {
+    "自陣サード": {
+     "左": 545,
+     "中央": 685,
+     "右": 433
+    },
+    "ミドルサード": {
+     "左": 979,
+     "中央": 826,
+     "右": 984
+    },
+    "ファイナルサード": {
+     "左": 375,
+     "中央": 184,
+     "右": 400
+    }
+   }
+  }
+ },
+ "t09": {
+  "n": 153,
+  "unmatched": [],
+  "land_lane": {
+   "ワイド": 54,
+   "中央": 58,
+   "ハーフスペース": 41
+  },
+  "s16_dest_lane": {
+   "ワイド": 54,
+   "中央": 58,
+   "ハーフスペース": 41
+  },
+  "lane_mismatches": 0,
+  "wide_n": 54,
+  "wide_completed": 29,
+  "wide_completed_dist_med_legacy_rounded": 39.5,
+  "wide_uncompleted_dist_med_legacy_rounded": 58.0,
+  "dist_over_30_all": true,
+  "max_abs_dist_diff_vs_legacy_rounded": 0.05,
+  "expected": {
+   "n": 131,
+   "wide": 48,
+   "wide_completed": 25,
+   "central": 53,
+   "halfspace": 30,
+   "wide_completed_dist_med": 38.7,
+   "wide_uncompleted_dist_med": 58.9
+  }
+ },
+ "t09_band": {
+  "30m未満": {
+   "n": 0,
+   "completed": 0,
+   "dist_med": null,
+   "fwd_med": null,
+   "lat_med": null,
+   "end_lane": {},
+   "end_third": {}
+  },
+  "30〜40m": {
+   "n": 29,
+   "completed": 18,
+   "dist_med": 36.11,
+   "fwd_med": 26.86,
+   "lat_med": 20.97,
+   "end_lane": {
+    "ワイド": 20,
+    "中央": 4,
+    "ハーフスペース": 5
+   },
+   "end_third": {
+    "ミドルサード": 17,
+    "自陣サード": 12
+   }
+  },
+  "40〜50m": {
+   "n": 33,
+   "completed": 18,
+   "dist_med": 44.22,
+   "fwd_med": 37.67,
+   "lat_med": 20.98,
+   "end_lane": {
+    "ワイド": 17,
+    "中央": 7,
+    "ハーフスペース": 9
+   },
+   "end_third": {
+    "ミドルサード": 32,
+    "自陣サード": 1
+   }
+  },
+  "50m以上": {
+   "n": 91,
+   "completed": 15,
+   "dist_med": 59.03,
+   "fwd_med": 56.87,
+   "lat_med": 10.09,
+   "end_lane": {
+    "中央": 47,
+    "ワイド": 17,
+    "ハーフスペース": 27
+   },
+   "end_third": {
+    "ミドルサード": 64,
+    "ファイナルサード": 27
+   }
+  }
+ },
+ "t16": {
+  "n_rows": 1072,
+  "open_exists": 1041,
+  "join_problems": [],
+  "canonical_entries": 93,
+  "canonical_named": 51,
+  "canonical_unidentified": 42,
+  "unidentified_by_team": {
+   "ノジマ": 2,
+   "相手": 40
+  },
+  "entries_by_team": {
+   "ノジマ": 50,
+   "相手": 43
+  },
+  "rows_with_own_sub": 474,
+  "rows_with_opp_sub": 408,
+  "expected": {
+   "n_rows": 958,
+   "open_exists": 931,
+   "canonical_entries": 84,
+   "canonical_named": 46
+  }
+ }
+}
