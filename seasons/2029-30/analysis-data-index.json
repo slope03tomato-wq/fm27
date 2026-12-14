@@ -1182,7 +1182,7 @@
   "approved": "2026-12-12 D-1",
   "method": "gzip level 9 -> base64 (76-char wrap); restore via continuous-background/large-json-restore.py (decode -> gunzip -> SHA-256 check)",
   "rule": "push_plan.py rule 10: detail JSON over ~5MB is stored on GitHub only in this form; original .json stays local canonical",
-  "stored_in": "seasons/2029-30/",
+  "stored_in": "seasons/2029-30/analysis/",
   "total_b64_bytes": 2969083,
   "files": [
    {

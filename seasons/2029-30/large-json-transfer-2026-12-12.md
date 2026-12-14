@@ -48,7 +48,7 @@ SHA-256 が原典と完全一致することを確認済み。
 
 最小の right-sb-downstream の .json.gz.b64（296,767文字）を実際に
 GitHubへ1件だけ先行収載した: コミット `e3e41d79`、
-パス `seasons/2029-30/right-sb-downstream-2026-12-11.json.gz.b64`。
+パス `seasons/2029-30/analysis/right-sb-downstream-2026-12-11.json.gz.b64`。
 その後 `get_file_contents` で読み戻し → base64復号 → gzip展開した結果、
 **5,017,721バイト・SHA-256 が原典と完全一致**。方式Bの往復を実地で証明済み。
 ローカルミラーにも同一ファイルを置いてある（ミラー≠リモートの解消分）。

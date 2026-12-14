@@ -589,7 +589,7 @@ https://www.johnjaysoccer.org/news/2024-news/news-04062024
 前進するために最良と選んだ相手がその受け手である」。
 
 これを受けた反映案を
-[game-model-pass-priority-split-proposal-2026-12-10.md](../game-model-pass-priority-split-proposal-2026-12-10.md)
+[game-model-pass-priority-split-proposal-2026-12-10.md](../analysis/game-model-pass-priority-split-proposal-2026-12-10.md)
 に作成した。要点は次の4点である。
 **2026-12-10にユーザーが「ゲームモデルを書き換えて」と明示指示して承認したため、
 シーズン固定の例外改訂としてゲームモデル本文へ反映済みである**

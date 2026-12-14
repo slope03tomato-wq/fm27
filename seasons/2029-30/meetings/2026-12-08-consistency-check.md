@@ -51,7 +51,7 @@
 - data/2029-30/external-ai-discussions.md（整合メモ）
 - data/2029-30/captures-ledger.md（件数の照合）
 - meetings/2026-12-08-consistency-check.md（本ファイル）
-- GitHubミラーの対応ファイル（seasons/2029-30/ 配下。プッシュは承認待ち）
+- GitHubミラーの対応ファイル（seasons/2029-30/analysis/ 配下。プッシュは承認待ち）
 
 ## ユーザーへの確認事項
 
