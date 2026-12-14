@@ -1,0 +1,151 @@
+{
+ "file": "2029-10-31-Nojima_Stella_Sagamihara-vs-JEF_United_Chiba-1-2.fmlens",
+ "date": "2029-10-31",
+ "match": "ノジマステラ神奈川相模原 1-2 ジェフ千葉レディース",
+ "share_by_category": {
+  "trans_regain": {
+   "focus_share_pct": 43.8,
+   "samples": 603
+  },
+  "trans_loss": {
+   "focus_share_pct": 58.3,
+   "samples": 686
+  },
+  "poss_7_15": {
+   "focus_share_pct": 56.9,
+   "samples": 520
+  },
+  "poss_15_30": {
+   "focus_share_pct": 63.9,
+   "samples": 625
+  },
+  "poss_30plus": {
+   "focus_share_pct": 74.8,
+   "samples": 741
+  },
+  "opp_7_15": {
+   "focus_share_pct": 51.1,
+   "samples": 611
+  },
+  "opp_15_30": {
+   "focus_share_pct": 46.0,
+   "samples": 809
+  },
+  "opp_30plus": {
+   "focus_share_pct": 35.9,
+   "samples": 1127
+  }
+ },
+ "spread_by_category": {
+  "trans_regain": {
+   "width": 43.1,
+   "length": 28.7,
+   "samples": 603
+  },
+  "trans_loss": {
+   "width": 39.0,
+   "length": 32.3,
+   "samples": 686
+  },
+  "poss_7_15": {
+   "width": 49.7,
+   "length": 35.2,
+   "samples": 520
+  },
+  "poss_15_30": {
+   "width": 47.6,
+   "length": 34.4,
+   "samples": 625
+  },
+  "poss_30plus": {
+   "width": 45.5,
+   "length": 37.3,
+   "samples": 741
+  },
+  "opp_7_15": {
+   "width": 38.3,
+   "length": 30.4,
+   "samples": 611
+  },
+  "opp_15_30": {
+   "width": 37.2,
+   "length": 28.0,
+   "samples": 809
+  },
+  "opp_30plus": {
+   "width": 37.8,
+   "length": 25.3,
+   "samples": 1127
+  }
+ },
+ "score_state_share": {
+  "lead_opp": {
+   "focus_share_pct": 50.9,
+   "samples": 712
+  },
+  "lead_poss": {
+   "focus_share_pct": 66.6,
+   "samples": 490
+  },
+  "lead_trans": {
+   "focus_share_pct": 53.2,
+   "samples": 369
+  },
+  "tied_opp": {
+   "focus_share_pct": 39.3,
+   "samples": 1479
+  },
+  "tied_poss": {
+   "focus_share_pct": 64.7,
+   "samples": 1102
+  },
+  "tied_trans": {
+   "focus_share_pct": 49.2,
+   "samples": 754
+  },
+  "trail_opp": {
+   "focus_share_pct": 40.8,
+   "samples": 356
+  },
+  "trail_poss": {
+   "focus_share_pct": 71.6,
+   "samples": 294
+  },
+  "trail_trans": {
+   "focus_share_pct": 58.1,
+   "samples": 166
+  }
+ },
+ "watch_players": {
+  "Sasai": {
+   "poss_30plus": 131.1,
+   "trans_loss": 82.9,
+   "opp_7_15": 94.9,
+   "opp_15_30": 94.6,
+   "opp_30plus": 78.0,
+   "trans_regain": 86.1,
+   "poss_7_15": 89.8,
+   "poss_15_30": 123.7
+  },
+  "Barreiros": {
+   "poss_30plus": 235.0,
+   "trans_loss": 117.2,
+   "opp_7_15": 94.9,
+   "opp_15_30": 73.7,
+   "opp_30plus": 74.2,
+   "trans_regain": 80.2,
+   "poss_7_15": 98.5,
+   "poss_15_30": 141.7
+  },
+  "Hazekawa": {
+   "poss_30plus": 278.6,
+   "trans_loss": 105.8,
+   "opp_7_15": 126.1,
+   "opp_15_30": 110.8,
+   "opp_30plus": 103.7,
+   "trans_regain": 104.9,
+   "poss_7_15": 121.1,
+   "poss_15_30": 180.6
+  }
+ }
+}
