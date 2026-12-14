@@ -154,6 +154,8 @@ COMMON_TEMPLATES = {  # 2026-12-12一本化: テンプレート類は全て comm
     "context-loading-map.md",
     # 2026-12-15承認で配置確定: テンプレートゲート／未解決項目テンプレート／7段階ループ
     "template-gates.md", "unresolved-item-template.md", "work-loop-7steps.md",
+    # 2026-12-15新設: 推論ライフサイクルフロー正本
+    "inference-flow.md",
 }
 SEASON_TEMPLATES = {  # 例外: テンプレートでなく今季のゲームモデル文書（当面残置）
     "game-model.md", "game-model-analysis.md", "game-model-verification.md",
@@ -191,6 +193,7 @@ KEEP_ROOT = {
     "fmlens_metrics.py", "fmlens_metadata.py",
     "match-routine-template.md", "knowledge-index-2026-12-09.md",
     "unresolved-priority-order-2026-12-12.md", "large-json-transfer-2026-12-12.md",
+    "inference-candidates.md",  # 2026-12-15新設: 推論候補台帳（フローの段階1の置き場）
 }
 RECORD_PREFIXES = ("night-", "daytime-", "nightly-", "approval-bundle-")
 RECORD_FILES = {
@@ -205,7 +208,8 @@ RECORD_FILES = {
     "talk-prep-2026-12-11-night.json", "talk-prep-2026-12-11-night.md",
     "talk-prep-2026-12-11-night.py", "trend-discussion-2026-12-11-night.md",
     "mod-watch-2026-12-09.md", "mod-watch-2026-12-10.md",
-    "multi-agent-chat-frameworks-2026-12-15.md", "jef-acquisition-procedure-2026-12-11.md",
+    "multi-agent-chat-frameworks-2026-12-15.md", "inference-flow-design-2026-12-15.md",
+    "jef-acquisition-procedure-2026-12-11.md",
     "jef-prep-materials-2026-12-11.md", "dictionary-format-fix-drafts-2026-12-11.md",
     "format-window-rules-draft-2026-12-11.md", "assert-inventory-2026-12-11.md",
     "assert-rewrite-q132-2026-12-12.md", "unresolved-night-update-2026-12-11.md",

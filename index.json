@@ -164,6 +164,14 @@
    "path": "common/templates/work-loop-7steps.md"
   },
   {
+   "role": "推論ライフサイクルフロー（候補→本体→解決→ナレッジ保管→想起）",
+   "path": "common/templates/inference-flow.md"
+  },
+  {
+   "role": "推論候補台帳",
+   "path": "seasons/2029-30/inference-candidates.md"
+  },
+  {
    "role": "成果物の成立条件",
    "path": "common/templates/template-gates.md"
   },

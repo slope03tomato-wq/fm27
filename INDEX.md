@@ -45,6 +45,7 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 | 経験値とスキル（ナレッジ） | `common/templates/knowledge-sheet.md`、機械可読版 `seasons/2029-30/experience-stock.json` |
 | 読み込み分類（誰が何を読むか） | `common/templates/context-loading-map.md` |
 | 作業の進め方（7段階ループ） | `common/templates/work-loop-7steps.md` |
+| 推論の流れ（候補→本体→解決→保管→想起） | `common/templates/inference-flow.md`、候補の置き場 `seasons/2029-30/inference-candidates.md` |
 | 成果物の成立条件（ゲート） | `common/templates/template-gates.md` |
 | 戦術指示の候補 | `seasons/2029-30/tactical-instruction-candidates.md` |
 | 定点観測の台帳 | `seasons/2029-30/fixed-observation-backlog-2026-12-11.md` |
