@@ -285,6 +285,25 @@
       "last_observed_at": "2026-12-15T04:24:47.756284+09:00",
       "closed_at": "2026-12-14T22:22:51.935015+09:00",
       "note": "予定より早く終了"
+    },
+    {
+      "key": "2026-12-15/standby_morning",
+      "kind": "standby_morning",
+      "label": "スタンバイ(朝)",
+      "date": "2026-12-15",
+      "scheduled_start": "2026-12-15T06:00:00+09:00",
+      "scheduled_end": "2026-12-15T09:00:00+09:00",
+      "scheduled_hours": 3.0,
+      "allocation_points": 1,
+      "line_start": 78,
+      "line_end": 79,
+      "start_pct": 46,
+      "start_observed_at": "2026-12-15T08:39:25.825582+09:00",
+      "end_pct": null,
+      "consumed_points": null,
+      "items_done": null,
+      "last_pct": 60,
+      "last_observed_at": "2026-12-15T08:39:25.825582+09:00"
     }
   ]
 }

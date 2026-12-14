@@ -5,7 +5,8 @@
   queue.py claim                 優先順の先頭1件だけを running にして表示(排他・逐次実行)
   queue.py complete <id> <要約>  完了にする
   queue.py release <id> [理由]   pendingへ戻す
-  queue.py add <priority> <title> [detail]
+  queue.py add [--warmup] <priority> <title> [detail]
+  queue.py warmup-claim          スタンバイ区間専用: ウォーミングアップ枠の先頭1件だけを取る
   queue.py reprioritize <id> <priority> [理由]  未完了作業の優先順位を変える
   queue.py list
   queue.py ledger                ルーティン別記録(機械正本)と予測の材料を表示
@@ -53,6 +54,16 @@ items_needed_to_use_up として出す。claim は常に1件ずつで、その1�
 ペース上限に届いたらルーティンは待機して後で再確認する。
 消費には会議・報告・昼のトークも含まれるので「キュー1件の純コスト」ではなく
 「ルーティン全体をキュー件数で割った実効値」である。
+
+ウォーミングアップ枠 (2026-12-15ユーザー指示): スタンバイ区間
+(06:00-09:00 / 17:00-22:00) では通常作業の新規 claim は従来どおり不可
+(can_claim=false) だが、ユーザーのトーク指示が無いときに限り、軽作業専用の
+ウォーミングアップ枠 (項目の "warmup": true) だけを warmup-claim で
+1件ずつ取れる。条件: スタンバイ区間内であること、ウォーミングアップの
+running が他に無いこと、使用量がその区間の終了境界の線 (line_end) 未満で
+あること。ルーティン側の claim / check の候補にはウォーミングアップ枠を
+混ぜない (枠の補充はルーティンが add --warmup で行う)。正本は
+files/ROUTINE.md「スタンバイ時間帯のウォーミングアップ作業」節。
 """
 import fcntl, json, math, re, subprocess, sys
 from datetime import datetime, timedelta, time as dtime
@@ -75,7 +86,10 @@ QUEUE_NOTE = ("fm27常時バックグラウンド作業キュー。優先順位(
     "5 各資料の整合確認 6 補強分析(期間外少なめ) "
     "7 トレンド・議論・mod収集(modは公式更新直後と週1回・月曜のみ)。"
     "トークの依頼はキュー外で最優先。管理は queue.py 経由のみ"
-    "(完了分は当時の順位のまま履歴)")
+    "(完了分は当時の順位のまま履歴)。"
+    "ウォーミングアップ枠(warmup=true)はスタンバイ区間専用の軽作業で、"
+    "warmup-claim でのみ取り、ルーティンの claim 候補には混ぜない"
+    "(2026-12-15ユーザー指示)")
 ALLOC = {"standby_morning": 1, "day": 5, "standby_evening": 3, "night": 5}  # 1ルーティン5が目安、残り4はトーク分
 LABELS = {"standby_morning": "スタンバイ(朝)", "day": "昼ルーティン",
           "standby_evening": "スタンバイ(夕)", "night": "夜ルーティン"}
@@ -332,7 +346,7 @@ class Locked:
     def __exit__(self, *a):
         fcntl.flock(self.f, fcntl.LOCK_UN); self.f.close()
 
-def pending_sorted(q, now):
+def pending_sorted(q, now, frame="routine"):
     # 3時間以上 running のままのものは落ちた作業として pending へ戻す
     for it in q["items"]:
         if it["status"] == "running" and it.get("claimed_at"):
@@ -340,8 +354,13 @@ def pending_sorted(q, now):
             if now - t > timedelta(hours=STALE_HOURS):
                 it["status"] = "pending"; it["claimed_at"] = None
                 it.setdefault("notes", []).append("stale running を自動で戻した")
-    return sorted([i for i in q["items"] if i["status"] == "pending"],
-                  key=lambda i: (i["priority"], i["seq"]))
+    # 枠の分離(2026-12-15): ルーティンの候補は通常項目だけ、ウォーミング
+    # アップ枠の候補は warmup=true の項目だけ。混ぜない。
+    if frame == "warmup":
+        pool = [i for i in q["items"] if i["status"] == "pending" and i.get("warmup")]
+    else:
+        pool = [i for i in q["items"] if i["status"] == "pending" and not i.get("warmup")]
+    return sorted(pool, key=lambda i: (i["priority"], i["seq"]))
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else "check"
@@ -349,11 +368,19 @@ def main():
     if cmd == "check":
         with Locked():
             b = budget(now)
-            q = load(); nxt = pending_sorted(q, now); save(q)
+            q = load(); nxt = pending_sorted(q, now); wu = pending_sorted(q, now, "warmup"); save(q)
         b["pending"] = len(nxt)
         b["next"] = [{"id": i["id"], "priority": i["priority"], "title": i["title"]}
                      for i in nxt[:5]]
         b["go"] = bool(b["can_claim"] and b["items_this_run"] and nxt)
+        # ウォーミングアップ枠(2026-12-15): スタンバイ区間でのみ warmup_go が立つ
+        seg_kind = segment_of(now)["kind"]
+        wu_running = any(i["status"] == "running" and i.get("warmup") for i in q["items"])
+        b["warmup_pending"] = len(wu)
+        b["warmup_next"] = [{"id": i["id"], "priority": i["priority"], "title": i["title"]}
+                            for i in wu[:3]]
+        b["warmup_go"] = bool(seg_kind in ("standby_morning", "standby_evening")
+                              and wu and not wu_running and b["used_pct"] < b["line_end"])
         print(json.dumps(b, ensure_ascii=False, indent=2))
     elif cmd == "claim":
         with Locked():
@@ -402,14 +429,52 @@ def main():
         log(f"{cmd} {iid} {note}")
         print(f"{cmd} {iid}")
     elif cmd == "add":
+        args = sys.argv[2:]
+        warmup = "--warmup" in args
+        if warmup:
+            args.remove("--warmup")
         with Locked():
             q = load(); seq = max([i["seq"] for i in q["items"]], default=0) + 1
-            it = {"id": f"Q-{seq:03d}", "seq": seq, "priority": int(sys.argv[2]),
-                  "title": sys.argv[3], "detail": " ".join(sys.argv[4:]),
+            it = {"id": f"Q-{seq:03d}", "seq": seq, "priority": int(args[0]),
+                  "title": args[1], "detail": " ".join(args[2:]),
                   "status": "pending", "claimed_at": None, "added": now.isoformat()}
+            if warmup:
+                it["warmup"] = True
             q["items"].append(it); save(q)
-        log(f"add {it['id']} P{it['priority']} {it['title']}")
+        log(f"add {it['id']} P{it['priority']} {it['title']}" + (" [ウォーミングアップ枠]" if warmup else ""))
         print(it["id"])
+    elif cmd == "warmup-claim":
+        # スタンバイ区間専用(2026-12-15ユーザー指示): ウォーミングアップ枠の
+        # 軽作業を1件だけ取る。通常 claim の can_claim ゲートとは別で、条件は
+        # スタンバイ区間内・枠の running が他に無い・使用量が区間の終了境界
+        # の線未満。ユーザーのトーク指示が来たら即座に譲るのが前提で、取る
+        # 側は1件を短く区切れる大きさに限る(正本は ROUTINE.md)。
+        with Locked():
+            b = budget(now)
+            seg = segment_of(now)
+            q = load()
+            wu_running = [i for i in q["items"] if i["status"] == "running" and i.get("warmup")]
+            picked = []
+            reason = None
+            if seg["kind"] not in ("standby_morning", "standby_evening"):
+                reason = "スタンバイ区間ではない"
+            elif wu_running:
+                reason = f"ウォーミングアップ枠で {wu_running[0]['id']} が実施中(逐次実行のため次は取らない)"
+            elif b["used_pct"] >= b["line_end"]:
+                reason = "使用量が区間の終了境界の線に達している"
+            else:
+                cand = pending_sorted(q, now, "warmup")
+                if cand:
+                    picked = cand[:1]
+                    for it in picked:
+                        it["status"] = "running"; it["claimed_at"] = now.isoformat()
+                else:
+                    reason = "ウォーミングアップ枠に pending が無い"
+            save(q)
+        for it in picked:
+            log(f"warmup-claim {it['id']} P{it['priority']} {it['title']} ({b['segment']} 使用量{b['used_pct']}%)")
+        print(json.dumps({"claimed": picked, "reason": reason, "budget": b},
+                         ensure_ascii=False, indent=2))
     elif cmd == "reprioritize":
         iid, pri, note = sys.argv[2], int(sys.argv[3]), " ".join(sys.argv[4:])
         with Locked():
@@ -424,7 +489,8 @@ def main():
     elif cmd == "list":
         q = load()
         for i in sorted(q["items"], key=lambda i: (i["status"], i["priority"], i["seq"])):
-            print(f"{i['id']} P{i['priority']} {i['status']:8} {i['title']}")
+            mark = " [WU]" if i.get("warmup") else ""
+            print(f"{i['id']} P{i['priority']} {i['status']:8} {i['title']}{mark}")
 
 if __name__ == "__main__":
     main()
