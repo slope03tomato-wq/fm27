@@ -1,0 +1,229 @@
+{
+ "name": "fm27",
+ "updated": "2026-12-15",
+ "purpose": "Football Manager 27でノジマステラ神奈川相模原（WEリーグ）を率いるための分析・資料・データの集約先。正本はローカルMuse ワークスペースの files/、GitHubは集約と閲覧用。",
+ "read_first": [
+  "INDEX.md",
+  "index.json"
+ ],
+ "tracked_files_total": 1169,
+ "folders": [
+  {
+   "path": "common/",
+   "role": "シーズンをまたぐ共通資料（運用ルール、テンプレート、技術マップ、ツール、台帳）",
+   "files": 91
+  },
+  {
+   "path": "common/templates/",
+   "role": "テンプレートと参謀シートの唯一の置き場"
+  },
+  {
+   "path": "common/tools/",
+   "role": "fmlensリプレイ等の共通ツール"
+  },
+  {
+   "path": "common/continuous-background/",
+   "role": "バックグラウンド運用の台帳と道具（キュー、配置規則、大きなJSON復元）"
+  },
+  {
+   "path": "seasons/2029-30/",
+   "role": "2029-30シーズンの全資料",
+   "files": 986
+  },
+  {
+   "path": "seasons/2029-30/analysis/",
+   "role": "項目・テーマ別の測定一式と図フォルダ",
+   "files": 483
+  },
+  {
+   "path": "seasons/2029-30/records/",
+   "role": "ルーティンと運用の実施記録",
+   "files": 181
+  },
+  {
+   "path": "seasons/2029-30/teams/",
+   "role": "WEリーグ12チームのシート",
+   "files": 13
+  },
+  {
+   "path": "seasons/2029-30/matches/",
+   "role": "試合ごとのフォルダ",
+   "files": 59
+  },
+  {
+   "path": "seasons/2029-30/data/",
+   "role": "元データ（CSV、画像、マニフェスト）",
+   "files": 56
+  },
+  {
+   "path": "seasons/2029-30/meetings/",
+   "role": "参謀会議の議事録",
+   "files": 17
+  },
+  {
+   "path": "seasons/2029-30/templates/",
+   "role": "今季のゲームモデル文書と移転案内スタブ",
+   "files": 4
+  },
+  {
+   "path": "seasons/2029-30/unresolved-reports-2026-12-10/",
+   "role": "未解決項目ごとの検証レポート",
+   "files": 44
+  },
+  {
+   "path": "seasons/2029-30/voronoi-all-matches/",
+   "role": "ボロノイ集計一式",
+   "files": 57
+  },
+  {
+   "path": "seasons/2029-30/q147-logs/",
+   "role": "Q-147再実行ログ（検算証跡）",
+   "files": 12
+  },
+  {
+   "path": "archive/",
+   "role": "削除・統合済みファイルの保管",
+   "files": 88
+  }
+ ],
+ "canonical_files": [
+  {
+   "role": "マスター索引（AIが最初に読む）",
+   "path": "INDEX.md"
+  },
+  {
+   "role": "マスター索引の機械可読版",
+   "path": "index.json"
+  },
+  {
+   "role": "人間向け入口",
+   "path": "README.md"
+  },
+  {
+   "role": "未解決項目の一覧",
+   "path": "seasons/2029-30/unresolved-items-2026-12-09.md"
+  },
+  {
+   "role": "保留項目の一覧",
+   "path": "seasons/2029-30/on-hold-sheet-2026-12-12.md"
+  },
+  {
+   "role": "項目別検証レポート",
+   "path": "seasons/2029-30/unresolved-reports-2026-12-10/"
+  },
+  {
+   "role": "項目から明細への索引",
+   "path": "seasons/2029-30/analysis-data-index.md"
+  },
+  {
+   "role": "ゲームモデル",
+   "path": "seasons/2029-30/templates/game-model.md"
+  },
+  {
+   "role": "共通サッカー言語",
+   "path": "common/templates/football-language.md"
+  },
+  {
+   "role": "用語集（AI正本はjson）",
+   "path": "common/templates/football-language-terms.md"
+  },
+  {
+   "role": "サッカー技術マップ",
+   "path": "common/football-technique-map/"
+  },
+  {
+   "role": "集計の定義（FORMAT第9節）",
+   "path": "common/FORMAT.md"
+  },
+  {
+   "role": "集計の共有実装",
+   "path": "seasons/2029-30/fmlens_metrics.py"
+  },
+  {
+   "role": "運用ルーティン",
+   "path": "common/ROUTINE.md"
+  },
+  {
+   "role": "参謀編成表",
+   "path": "common/templates/agent-roster.md"
+  },
+  {
+   "role": "ナレッジシート（経験値とスキル）",
+   "path": "common/templates/knowledge-sheet.md"
+  },
+  {
+   "role": "経験値の機械可読版",
+   "path": "seasons/2029-30/experience-stock.json"
+  },
+  {
+   "role": "読み込み分類表",
+   "path": "common/templates/context-loading-map.md"
+  },
+  {
+   "role": "作業の7段階ループ",
+   "path": "common/templates/work-loop-7steps.md"
+  },
+  {
+   "role": "成果物の成立条件",
+   "path": "common/templates/template-gates.md"
+  },
+  {
+   "role": "戦術指示の候補",
+   "path": "seasons/2029-30/tactical-instruction-candidates.md"
+  },
+  {
+   "role": "定点観測の台帳",
+   "path": "seasons/2029-30/fixed-observation-backlog-2026-12-11.md"
+  },
+  {
+   "role": "スタッツ信頼度の表",
+   "path": "seasons/2029-30/stats-reliability-table-2026-12-11.md"
+  },
+  {
+   "role": "配置規則の機械判定",
+   "path": "common/continuous-background/push_plan.py"
+  },
+  {
+   "role": "作業キュー",
+   "path": "common/continuous-background/queue.json"
+  },
+  {
+   "role": "大きなJSONの台帳",
+   "path": "seasons/2029-30/large-json-transfer-2026-12-12.md"
+  },
+  {
+   "role": "チームシートの索引",
+   "path": "seasons/2029-30/teams/INDEX.md"
+  },
+  {
+   "role": "リポジトリ整理の報告",
+   "path": "common/repo-reorganization-2026-12-15/report.md"
+  }
+ ],
+ "index_roles": {
+  "INDEX.md/index.json": "リポジトリ全体の入口。構造と正本の所在だけ",
+  "analysis-data-index": "未解決項目の番号から明細データへ引く索引",
+  "knowledge-sheet": "経験値（未検証の記憶）と再利用できるスキルの蓄積。ルールではない",
+  "context-loading-map": "作業ごとに誰がどの文書を読むかの分類（A/B/C/D）",
+  "folder READMEs": "各フォルダの中だけの歩き方"
+ },
+ "naming_rules": [
+  "測定・記録は テーマ-YYYY-MM-DD.拡張子 が基本。同名で md/py/json/html がセット",
+  "未解決項目は F=サッカー一般、T=ノジマ固有。旧U番号は併記",
+  "実施記録の接頭辞: night-=夜ルーティン、daytime-=昼ルーティン、nightly-=夜の再検証"
+ ],
+ "placement_rules": [
+  "テンプレートは common/templates/ のみ。シーズン側に複製を作らない",
+  "シーズンの測定一式は seasons/<season>/analysis/、実施記録は records/",
+  "玄関の据え置きリストは push_plan.py の KEEP_ROOT が正本",
+  "大きな明細JSONは .json.gz.b64 で収載、原典はローカル正本。バイナリもローカル正本",
+  "統合済み・旧版は archive/ へ。削除は理由が1件ずつ書ける場合だけ",
+  "機械判定の正本は common/continuous-background/push_plan.py"
+ ],
+ "update_procedure": [
+  "新規ファイルは push_plan.py の分類で置き場を決める（推測で置かず、迷ったら未分類として承認束で決める）",
+  "玄関の正本・フォルダ構成・命名規則に触る変更では INDEX.md と index.json も同じ変更で更新する",
+  "項目の明細が増えたら analysis-data-index へ登録する（INDEXには登録しない）",
+  "移動・整理ではリンク機械修正と検証（リンク切れ・件数・ハッシュ照合）をセットで行い記録を残す"
+ ]
+}
