@@ -25,7 +25,7 @@
 | ファイル | 登録先 | 処理 |
 |---|---|---|
 | セレッソ戦 `.fmlens` | `data/2029-30/fmlens/2029-11-03-ノジマステラ神奈川相模原-vs-セレッソ大阪ヤンマーレディース-2-0.fmlens` ＋ MANIFEST-fmlens.csv（12件目、2,136,308 bytes、SHA256 `383e91a771ea99eed958bcdd67fe6b987dc1adcabd38fcbb217c8c09a3f152c5`） | 登録済み |
-| replay JSON | `data/2029-30/fmlens/replay-2029-11-03-cerezo.json`（10,264,144 bytes、23,159フレーム） | 変換済み（取り込み完了のルールどおり変換まで実施）。GitHubへは `replay-2029-11-03-cerezo.json.gz.b64`（gzip→base64）をバックアップ |
+| replay JSON | `data/2029-30/fmlens/replay-2029-11-03-cerezo.json`（10,264,144 bytes、23,159フレーム） | 変換済み（取り込み完了のルールどおり変換まで実施）。GitHubへは `replay-2029-11-03-cerezo.json.gz.b64`（gzip→base64）でバックアップする分を用意し、ローカルコミット（ea5b532）まで完了。プッシュは接続リセットで失敗し未完了（再試行待ち） |
 | 試合後画面 1件 | `data/2029-30/images/2029-11-03-cerezo-postmatch/01-standings/01-we-league-table-2029-11-18.png` ＋フォルダ内 MANIFEST.csv | WEリーグ順位表（ゲーム内2029/11/18時点の画面。ノジマ4位・勝点18、セレッソ8位・勝点9）として分類・登録 |
 
 - 試合結果の分析・検証は本作業に含めない（次工程）。
