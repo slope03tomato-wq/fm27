@@ -1,0 +1,3318 @@
+{
+ "v1": {
+  "this_takawa": {
+   "spells_all": 34,
+   "denominator": 31,
+   "inside": 1,
+   "inside_rate": 3.2,
+   "box_seq": 18,
+   "rows": [
+    {
+     "period": 1,
+     "clock": "1P 01:55",
+     "lx": 32.6,
+     "prog": -18.2,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 03:13",
+     "lx": 31.2,
+     "prog": -2.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 04:52",
+     "lx": 25.9,
+     "prog": 22.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 04:57",
+     "lx": 15.5,
+     "prog": 46.9,
+     "third": "FT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 09:26",
+     "lx": 25.3,
+     "prog": 10.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 13:31",
+     "lx": 31.9,
+     "prog": -8.1,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 16:38",
+     "lx": 18.1,
+     "prog": -40.2,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 18:58",
+     "lx": 34.6,
+     "prog": -10.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 22:55",
+     "lx": 29.3,
+     "prog": -3.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 25:24",
+     "lx": 19.8,
+     "prog": -24.5,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 25:34",
+     "lx": 25.4,
+     "prog": 0.5,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 25:38",
+     "lx": 22.6,
+     "prog": 10.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 27:49",
+     "lx": 24.7,
+     "prog": -1.7,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 31:26",
+     "lx": 21.5,
+     "prog": -32.9,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 31:45",
+     "lx": 13.2,
+     "prog": -12.2,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 36:07",
+     "lx": 29.6,
+     "prog": 2.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 37:03",
+     "lx": 35.4,
+     "prog": -42.6,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 38:07",
+     "lx": 21.4,
+     "prog": -3.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 39:11",
+     "lx": 28.4,
+     "prog": 24.5,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 39:44",
+     "lx": 31.5,
+     "prog": 43.0,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 39:46",
+     "lx": 23.4,
+     "prog": 43.8,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 42:03",
+     "lx": 29.5,
+     "prog": -3.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 43:57",
+     "lx": 21.4,
+     "prog": -44.3,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 45:19",
+     "lx": 19.0,
+     "prog": 42.0,
+     "third": "FT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 02:08",
+     "lx": 13.2,
+     "prog": -40.5,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 03:02",
+     "lx": 13.6,
+     "prog": -18.0,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 03:42",
+     "lx": 18.7,
+     "prog": -11.9,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 03:48",
+     "lx": 24.1,
+     "prog": 15.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 03:51",
+     "lx": 23.1,
+     "prog": 25.5,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 03:56",
+     "lx": 26.0,
+     "prog": 43.0,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 16:00",
+     "lx": 28.9,
+     "prog": -26.5,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    }
+   ]
+  },
+  "this_hurtre": {
+   "spells_all": 52,
+   "denominator": 47,
+   "inside": 1,
+   "inside_rate": 2.1,
+   "box_seq": 23,
+   "rows": [
+    {
+     "period": 1,
+     "clock": "1P 00:38",
+     "lx": -21.8,
+     "prog": -0.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 02:11",
+     "lx": -15.3,
+     "prog": 27.6,
+     "third": "FT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 04:40",
+     "lx": -17.1,
+     "prog": -25.3,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 06:39",
+     "lx": -29.4,
+     "prog": -37.5,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 07:52",
+     "lx": -33.5,
+     "prog": -14.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 09:09",
+     "lx": -23.2,
+     "prog": -37.1,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 09:17",
+     "lx": -23.2,
+     "prog": -24.7,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 09:33",
+     "lx": -26.0,
+     "prog": 22.4,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 09:43",
+     "lx": -21.7,
+     "prog": 35.8,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 10:06",
+     "lx": -20.2,
+     "prog": 13.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 13:52",
+     "lx": -30.9,
+     "prog": 10.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 15:38",
+     "lx": -32.5,
+     "prog": -1.1,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 22:47",
+     "lx": -16.8,
+     "prog": -11.5,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 25:58",
+     "lx": -23.8,
+     "prog": 9.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 28:33",
+     "lx": -30.3,
+     "prog": 6.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 28:39",
+     "lx": -32.2,
+     "prog": 19.6,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 32:54",
+     "lx": -30.6,
+     "prog": -12.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 33:43",
+     "lx": -30.5,
+     "prog": 48.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 34:11",
+     "lx": -31.9,
+     "prog": 44.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 34:13",
+     "lx": -29.2,
+     "prog": 46.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 34:52",
+     "lx": -31.6,
+     "prog": -16.9,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 35:28",
+     "lx": -32.4,
+     "prog": 5.6,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 36:23",
+     "lx": -18.8,
+     "prog": 29.3,
+     "third": "FT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 37:15",
+     "lx": -23.6,
+     "prog": -12.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 45:11",
+     "lx": -33.4,
+     "prog": 19.3,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 01:04",
+     "lx": -31.6,
+     "prog": -25.6,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 04:54",
+     "lx": -19.9,
+     "prog": -6.3,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 05:57",
+     "lx": -33.8,
+     "prog": 14.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 06:07",
+     "lx": -32.6,
+     "prog": 36.9,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 07:38",
+     "lx": -29.8,
+     "prog": -4.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 07:46",
+     "lx": -32.7,
+     "prog": 7.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 08:05",
+     "lx": -32.6,
+     "prog": 8.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 08:10",
+     "lx": -34.0,
+     "prog": 8.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 09:37",
+     "lx": -18.6,
+     "prog": 21.4,
+     "third": "FT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 12:36",
+     "lx": -13.6,
+     "prog": -13.3,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 12:41",
+     "lx": -19.3,
+     "prog": -8.2,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 13:07",
+     "lx": -21.5,
+     "prog": 14.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 14:32",
+     "lx": -18.0,
+     "prog": -26.2,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 14:43",
+     "lx": -32.3,
+     "prog": 12.5,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 19:55",
+     "lx": -25.4,
+     "prog": 8.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 20:03",
+     "lx": -22.2,
+     "prog": 23.5,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 20:47",
+     "lx": -31.8,
+     "prog": -2.7,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 21:43",
+     "lx": -32.4,
+     "prog": -16.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 21:51",
+     "lx": -32.8,
+     "prog": 7.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 29:46",
+     "lx": -28.1,
+     "prog": -38.6,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 33:53",
+     "lx": -20.3,
+     "prog": -6.6,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 40:51",
+     "lx": -16.4,
+     "prog": 23.4,
+     "third": "FT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    }
+   ]
+  },
+  "prev_takawa": {
+   "spells_all": 46,
+   "denominator": 46,
+   "inside": 4,
+   "inside_rate": 8.7,
+   "box_seq": 20,
+   "rows": [
+    {
+     "period": 1,
+     "clock": "1P 02:23",
+     "lx": 14.7,
+     "prog": -29.9,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 02:31",
+     "lx": 32.5,
+     "prog": -2.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 03:10",
+     "lx": 26.6,
+     "prog": -31.1,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 04:31",
+     "lx": 31.5,
+     "prog": 11.1,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 05:25",
+     "lx": 26.1,
+     "prog": -16.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 06:12",
+     "lx": 21.7,
+     "prog": 33.5,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 07:48",
+     "lx": 32.3,
+     "prog": 8.6,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 08:19",
+     "lx": 26.9,
+     "prog": 23.6,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 10:29",
+     "lx": 28.2,
+     "prog": 8.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 14:24",
+     "lx": 22.4,
+     "prog": -10.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 16:05",
+     "lx": 20.2,
+     "prog": -6.5,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 19:21",
+     "lx": 28.3,
+     "prog": 13.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 19:27",
+     "lx": 20.2,
+     "prog": 40.0,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 20:57",
+     "lx": 29.8,
+     "prog": 5.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 21:21",
+     "lx": 30.3,
+     "prog": -5.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 21:45",
+     "lx": 25.3,
+     "prog": 12.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 23:53",
+     "lx": 31.3,
+     "prog": -27.2,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 24:01",
+     "lx": 30.9,
+     "prog": 10.7,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 24:41",
+     "lx": 12.5,
+     "prog": -24.5,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 24:47",
+     "lx": 17.0,
+     "prog": 5.5,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 25:23",
+     "lx": 29.8,
+     "prog": -4.6,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 26:49",
+     "lx": 20.9,
+     "prog": 31.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 28:13",
+     "lx": 20.9,
+     "prog": 15.7,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 29:40",
+     "lx": 17.9,
+     "prog": 11.4,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 34:00",
+     "lx": 20.6,
+     "prog": -19.7,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 34:06",
+     "lx": 24.4,
+     "prog": -9.5,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 34:11",
+     "lx": 26.1,
+     "prog": 2.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 35:06",
+     "lx": 28.8,
+     "prog": 25.5,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 39:24",
+     "lx": 26.7,
+     "prog": 42.4,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 44:57",
+     "lx": 24.1,
+     "prog": 37.7,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 47:00",
+     "lx": 28.0,
+     "prog": 17.7,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 47:07",
+     "lx": 22.4,
+     "prog": 42.1,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 00:28",
+     "lx": 29.3,
+     "prog": -2.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 00:32",
+     "lx": 30.8,
+     "prog": 8.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 01:37",
+     "lx": 28.8,
+     "prog": -3.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 01:53",
+     "lx": 31.3,
+     "prog": 15.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 03:42",
+     "lx": 23.7,
+     "prog": -20.1,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 03:49",
+     "lx": 27.6,
+     "prog": -18.9,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 03:55",
+     "lx": 30.5,
+     "prog": 6.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 04:24",
+     "lx": 29.6,
+     "prog": 31.3,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 04:33",
+     "lx": 31.6,
+     "prog": 26.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 05:51",
+     "lx": 23.3,
+     "prog": -34.5,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 09:30",
+     "lx": 25.1,
+     "prog": 23.9,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 12:03",
+     "lx": 29.0,
+     "prog": 12.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 15:15",
+     "lx": 11.8,
+     "prog": -28.8,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 15:22",
+     "lx": 26.1,
+     "prog": 0.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    }
+   ]
+  },
+  "prev_hurtre": {
+   "spells_all": 61,
+   "denominator": 53,
+   "inside": 4,
+   "inside_rate": 7.5,
+   "box_seq": 24,
+   "rows": [
+    {
+     "period": 1,
+     "clock": "1P 01:59",
+     "lx": -11.8,
+     "prog": -1.6,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": true,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 02:02",
+     "lx": -11.7,
+     "prog": 6.3,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 04:00",
+     "lx": -22.2,
+     "prog": 18.1,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 04:05",
+     "lx": -32.7,
+     "prog": 25.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 04:09",
+     "lx": -21.0,
+     "prog": 25.8,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 05:54",
+     "lx": -29.3,
+     "prog": -42.0,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 08:57",
+     "lx": -32.8,
+     "prog": 3.2,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 13:15",
+     "lx": -17.7,
+     "prog": 10.0,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 13:24",
+     "lx": -25.5,
+     "prog": 34.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 14:08",
+     "lx": -29.0,
+     "prog": -13.7,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 14:10",
+     "lx": -32.1,
+     "prog": -12.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 18:12",
+     "lx": -21.6,
+     "prog": 30.1,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 18:51",
+     "lx": -33.2,
+     "prog": 8.6,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 21:33",
+     "lx": -23.9,
+     "prog": 15.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 22:12",
+     "lx": -26.5,
+     "prog": 18.8,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 24:58",
+     "lx": -26.2,
+     "prog": 40.7,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 26:03",
+     "lx": -33.6,
+     "prog": -35.3,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 27:11",
+     "lx": -32.8,
+     "prog": -9.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 27:18",
+     "lx": -29.8,
+     "prog": 3.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 29:20",
+     "lx": -26.5,
+     "prog": 38.9,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 31:06",
+     "lx": -32.1,
+     "prog": 47.9,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 31:55",
+     "lx": -27.3,
+     "prog": 2.5,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 1,
+     "clock": "1P 32:30",
+     "lx": -28.8,
+     "prog": 12.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 36:20",
+     "lx": -13.4,
+     "prog": -46.5,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 37:25",
+     "lx": -30.4,
+     "prog": -1.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 37:33",
+     "lx": -29.8,
+     "prog": 1.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 37:37",
+     "lx": -28.9,
+     "prog": 10.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 37:43",
+     "lx": -24.4,
+     "prog": 10.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 43:14",
+     "lx": -19.2,
+     "prog": -8.9,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 1,
+     "clock": "1P 43:46",
+     "lx": -18.5,
+     "prog": 9.0,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 00:49",
+     "lx": -22.4,
+     "prog": 21.1,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 09:13",
+     "lx": -26.2,
+     "prog": 7.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 14:34",
+     "lx": -28.2,
+     "prog": 8.9,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 18:28",
+     "lx": -15.5,
+     "prog": -24.0,
+     "third": "DT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 18:36",
+     "lx": -28.3,
+     "prog": 15.5,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 24:10",
+     "lx": -13.7,
+     "prog": 6.3,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 24:14",
+     "lx": -18.7,
+     "prog": 6.2,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 26:10",
+     "lx": -31.8,
+     "prog": -15.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 26:35",
+     "lx": -15.9,
+     "prog": 13.7,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 27:37",
+     "lx": -18.1,
+     "prog": -1.6,
+     "third": "MT",
+     "lane_rank": 1,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 27:42",
+     "lx": -27.6,
+     "prog": 13.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 29:56",
+     "lx": -32.8,
+     "prog": -21.1,
+     "third": "DT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 30:49",
+     "lx": -25.5,
+     "prog": 21.1,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 32:07",
+     "lx": -27.8,
+     "prog": -11.0,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 36:15",
+     "lx": -33.4,
+     "prog": -15.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 36:19",
+     "lx": -31.8,
+     "prog": -6.4,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 37:04",
+     "lx": -24.2,
+     "prog": 6.3,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 37:37",
+     "lx": -34.5,
+     "prog": 42.2,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 37:39",
+     "lx": -31.9,
+     "prog": 42.9,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 37:42",
+     "lx": -32.9,
+     "prog": 35.4,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": true,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 37:46",
+     "lx": -32.5,
+     "prog": 24.5,
+     "third": "FT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    },
+    {
+     "period": 2,
+     "clock": "2P 45:12",
+     "lx": -23.6,
+     "prog": -9.8,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": true,
+     "box_in_spell": false,
+     "box_in_seq": false
+    },
+    {
+     "period": 2,
+     "clock": "2P 45:17",
+     "lx": -22.4,
+     "prog": 0.5,
+     "third": "MT",
+     "lane_rank": 2,
+     "inside": false,
+     "box_in_spell": false,
+     "box_in_seq": true
+    }
+   ]
+  },
+  "this_takawa_minutes": 63.8,
+  "prev_takawa_minutes": 63.8
+ },
+ "v2": {
+  "denominator_spells": 9,
+  "den_rows": [
+   {
+    "period": 1,
+    "clock": "1P 09:33",
+    "lx": -26.0,
+    "prog": 22.4,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": false,
+    "box_in_seq": false
+   },
+   {
+    "period": 1,
+    "clock": "1P 09:43",
+    "lx": -21.7,
+    "prog": 35.8,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": true,
+    "box_in_seq": true
+   },
+   {
+    "period": 1,
+    "clock": "1P 28:39",
+    "lx": -32.2,
+    "prog": 19.6,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": false,
+    "box_in_seq": false
+   },
+   {
+    "period": 1,
+    "clock": "1P 33:43",
+    "lx": -30.5,
+    "prog": 48.2,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": true,
+    "box_in_seq": true
+   },
+   {
+    "period": 1,
+    "clock": "1P 34:11",
+    "lx": -31.9,
+    "prog": 44.2,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": true,
+    "box_in_seq": true
+   },
+   {
+    "period": 1,
+    "clock": "1P 34:13",
+    "lx": -29.2,
+    "prog": 46.2,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": true,
+    "box_in_seq": true
+   },
+   {
+    "period": 1,
+    "clock": "1P 45:11",
+    "lx": -33.4,
+    "prog": 19.3,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": false,
+    "box_in_seq": true
+   },
+   {
+    "period": 2,
+    "clock": "2P 06:07",
+    "lx": -32.6,
+    "prog": 36.9,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": true,
+    "box_in_seq": true
+   },
+   {
+    "period": 2,
+    "clock": "2P 20:03",
+    "lx": -22.2,
+    "prog": 23.5,
+    "third": "FT",
+    "lane_rank": 2,
+    "inside": false,
+    "box_in_spell": false,
+    "box_in_seq": false
+   }
+  ],
+  "crosses_all_open": 2,
+  "crosses": [
+   {
+    "period": 1,
+    "clock": "1P 33:44",
+    "lx": -29.7,
+    "prog": 51.2,
+    "zone": "FT左ワイド",
+    "end_prog": 50.7,
+    "end_lx": -3.7,
+    "area": true,
+    "type": 15
+   },
+   {
+    "period": 2,
+    "clock": "2P 38:22",
+    "lx": -18.7,
+    "prog": 47.3,
+    "zone": "FT左HS",
+    "end_prog": 47.2,
+    "end_lx": -2.7,
+    "area": true,
+    "type": 12
+   }
+  ],
+  "crosses_ft_leftwide": 1,
+  "area_ft_leftwide": 1,
+  "hurtre_minutes": 96.5,
+  "shimabukuro_minutes": 96.5,
+  "shimabukuro_firsthalf_exit": null
+ },
+ "v3": {
+  "prev_tool": {
+   "total": 76,
+   "zones": {
+    "ディフェンシブサード": 24,
+    "ミドルサード": 31,
+    "ファイナルサード": 21
+   },
+   "ft": 21,
+   "ft_box": 17,
+   "ft_box_rate": 81.0
+  },
+  "this_tool": {
+   "total": 84,
+   "zones": {
+    "ミドルサード": 25,
+    "ファイナルサード": 27,
+    "ディフェンシブサード": 32
+   },
+   "ft": 27,
+   "ft_box": 20,
+   "ft_box_rate": 74.1
+  },
+  "this_phys": {
+   "total": 84,
+   "zones": {
+    "MT": 25,
+    "DT": 56,
+    "FT": 3
+   },
+   "ft": 3,
+   "ft_box": 3,
+   "ft_rows": [
+    {
+     "period": 1,
+     "clock": "02:09",
+     "start_zone": "FT",
+     "box": true,
+     "mid_plus": true,
+     "end_reason": "ロスト"
+    },
+    {
+     "period": 1,
+     "clock": "09:38",
+     "start_zone": "FT",
+     "box": true,
+     "mid_plus": true,
+     "end_reason": "保持"
+    },
+    {
+     "period": 1,
+     "clock": "36:36",
+     "start_zone": "FT",
+     "box": true,
+     "mid_plus": true,
+     "end_reason": "ロスト"
+    }
+   ]
+  },
+  "this_phys_nojima": {
+   "total": 74,
+   "zones": {
+    "DT": 36,
+    "MT": 33,
+    "FT": 5
+   },
+   "ft": 5,
+   "ft_box": 2
+  },
+  "this_tool_nojima": {
+   "total": 74,
+   "ft": 22,
+   "ft_box": 13,
+   "ft_box_rate": 59.1
+  }
+ },
+ "v4": {
+  "denominator": 74,
+  "mid_plus": 58,
+  "mid_plus_rate": 78.4,
+  "relost": 15,
+  "relost_rate": 20.3,
+  "to_nonposs": 0,
+  "to_nonposs_rate": 0.0,
+  "next_counter": {
+   "守備トランジション": 15,
+   "保持": 42,
+   "セットプレー": 15,
+   "攻撃トランジション": 2
+  },
+  "rows": [
+   {
+    "period": 1,
+    "clock": "00:14",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 1,
+    "clock": "00:25",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "00:41",
+    "mid_plus": true,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "02:05",
+    "mid_plus": false,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 1,
+    "clock": "02:17",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 1,
+    "clock": "03:20",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "04:35",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 1,
+    "clock": "06:08",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "06:53",
+    "mid_plus": false,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "07:57",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "09:36",
+    "mid_plus": false,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 1,
+    "clock": "09:48",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "10:10",
+    "mid_plus": false,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "14:03",
+    "mid_plus": false,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "15:43",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "20:23",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "21:20",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "23:04",
+    "mid_plus": false,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "24:14",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "25:01",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "26:06",
+    "mid_plus": false,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "28:40",
+    "mid_plus": false,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "30:47",
+    "mid_plus": true,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "31:37",
+    "mid_plus": true,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "34:17",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "36:16",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 1,
+    "clock": "36:30",
+    "mid_plus": false,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 1,
+    "clock": "36:38",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "37:16",
+    "mid_plus": true,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "38:08",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "39:49",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 1,
+    "clock": "40:23",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "40:48",
+    "mid_plus": false,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "42:15",
+    "mid_plus": true,
+    "next_phase": "攻撃トランジション",
+    "end_reason": "攻撃トランジション"
+   },
+   {
+    "period": 1,
+    "clock": "42:19",
+    "mid_plus": true,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 1,
+    "clock": "43:02",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 1,
+    "clock": "43:47",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "00:00",
+    "mid_plus": true,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 2,
+    "clock": "01:15",
+    "mid_plus": true,
+    "next_phase": "攻撃トランジション",
+    "end_reason": "攻撃トランジション"
+   },
+   {
+    "period": 2,
+    "clock": "01:19",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "01:48",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "02:16",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "03:09",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "03:58",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "04:48",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 2,
+    "clock": "04:59",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "08:22",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 2,
+    "clock": "10:20",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "10:37",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "12:55",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 2,
+    "clock": "13:06",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "14:54",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "16:09",
+    "mid_plus": false,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "17:10",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "19:02",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "20:10",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "20:52",
+    "mid_plus": false,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 2,
+    "clock": "23:05",
+    "mid_plus": false,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "24:24",
+    "mid_plus": true,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 2,
+    "clock": "25:29",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "26:48",
+    "mid_plus": false,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 2,
+    "clock": "29:49",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "30:53",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "32:53",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "34:19",
+    "mid_plus": false,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 2,
+    "clock": "36:39",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "38:56",
+    "mid_plus": false,
+    "next_phase": "セットプレー",
+    "end_reason": "セットプレーへ"
+   },
+   {
+    "period": 2,
+    "clock": "39:57",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "42:54",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 2,
+    "clock": "43:55",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 2,
+    "clock": "44:02",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "44:28",
+    "mid_plus": true,
+    "next_phase": "保持",
+    "end_reason": "保持"
+   },
+   {
+    "period": 2,
+    "clock": "49:01",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   },
+   {
+    "period": 2,
+    "clock": "49:10",
+    "mid_plus": true,
+    "next_phase": "守備トランジション",
+    "end_reason": "ロスト"
+   }
+  ]
+ },
+ "facts": {
+  "seg_home": {
+   "守備トランジション": {
+    "n": 84,
+    "dur": 491.3,
+    "start": {
+     "ミドルサード": 25,
+     "ディフェンシブサード": 27,
+     "ファイナルサード": 32
+    },
+    "max": {
+     "ミドルサードまで": 30,
+     "自陣内": 18,
+     "ボックス到達": 21,
+     "ファイナルサード到達": 15
+    },
+    "end": {
+     "非保持": 43,
+     "奪回": 18,
+     "セットプレーへ": 20,
+     "守備トランジション": 2,
+     "ハーフ終了": 1
+    }
+   },
+   "非保持": {
+    "n": 65,
+    "dur": 928.6,
+    "start": {
+     "ミドルサード": 33,
+     "ディフェンシブサード": 16,
+     "ファイナルサード": 16
+    },
+    "max": {
+     "ファイナルサード到達": 13,
+     "ボックス到達": 24,
+     "ミドルサードまで": 24,
+     "自陣内": 4
+    },
+    "end": {
+     "奪回": 38,
+     "セットプレーへ": 27
+    }
+   },
+   "攻撃トランジション": {
+    "n": 74,
+    "dur": 452.3,
+    "start": {
+     "ファイナルサード": 22,
+     "ミドルサード": 33,
+     "ディフェンシブサード": 19
+    },
+    "max": {
+     "ファイナルサード到達": 22,
+     "ミドルサードまで": 28,
+     "ボックス到達": 15,
+     "自陣内": 9
+    },
+    "end": {
+     "ロスト": 15,
+     "保持": 42,
+     "セットプレーへ": 15,
+     "攻撃トランジション": 2
+    }
+   },
+   "保持": {
+    "n": 77,
+    "dur": 1323.4,
+    "start": {
+     "ミドルサード": 32,
+     "ディフェンシブサード": 16,
+     "ファイナルサード": 29
+    },
+    "max": {
+     "ミドルサードまで": 24,
+     "ボックス到達": 38,
+     "ファイナルサード到達": 10,
+     "自陣内": 5
+    },
+    "end": {
+     "ロスト": 52,
+     "セットプレーへ": 25
+    }
+   },
+   "セットプレー": {
+    "n": 101,
+    "dur": 2589.8,
+    "start": {
+     "ミドルサード": 17,
+     "ディフェンシブサード": 35,
+     "ファイナルサード": 49
+    },
+    "max": {
+     "ミドルサードまで": 30,
+     "自陣内": 16,
+     "ボックス到達": 47,
+     "ファイナルサード到達": 8
+    },
+    "end": {
+     "プレー再開": 101
+    }
+   }
+  },
+  "possession": {
+   "nojima": 12380,
+   "cerezo": 10779,
+   "none": 0,
+   "nojima_rate": 53.5
+  },
+  "shots": {
+   "home": {
+    "n": 14,
+    "rows": [
+     {
+      "tick": 4225,
+      "type": 5,
+      "player": "Mayu Otake",
+      "x": -0.7,
+      "y": -47.7
+     },
+     {
+      "tick": 5405,
+      "type": 4,
+      "player": "Moe Tomoe",
+      "x": 6.1,
+      "y": -25.3
+     },
+     {
+      "tick": 5831,
+      "type": 4,
+      "player": "Yua Sasai",
+      "x": -13.4,
+      "y": -41.3
+     },
+     {
+      "tick": 7736,
+      "type": 2,
+      "player": "Yuna Hazekawa",
+      "x": -7.4,
+      "y": -39.1
+     },
+     {
+      "tick": 11030,
+      "type": 4,
+      "player": "Mayu Otake",
+      "x": -6.5,
+      "y": -41.9
+     },
+     {
+      "tick": 12334,
+      "type": 5,
+      "player": "Mayu Otake",
+      "x": -6.4,
+      "y": 30.0
+     },
+     {
+      "tick": 12386,
+      "type": 4,
+      "player": "Yuna Hazekawa",
+      "x": 0.0,
+      "y": 35.3
+     },
+     {
+      "tick": 12573,
+      "type": 1,
+      "player": "Momo Nakao",
+      "x": 10.1,
+      "y": 37.7
+     },
+     {
+      "tick": 13093,
+      "type": 5,
+      "player": "Yuna Hazekawa",
+      "x": -1.3,
+      "y": 41.4
+     },
+     {
+      "tick": 14514,
+      "type": 4,
+      "player": "Moe Tomoe",
+      "x": 9.5,
+      "y": 42.4
+     },
+     {
+      "tick": 15981,
+      "type": 1,
+      "player": "Miho Kamogawa",
+      "x": -2.7,
+      "y": 36.7
+     },
+     {
+      "tick": 18160,
+      "type": 4,
+      "player": "Miho Kamogawa",
+      "x": -3.4,
+      "y": 33.3
+     },
+     {
+      "tick": 18335,
+      "type": 5,
+      "player": "Emma Viklund",
+      "x": 8.5,
+      "y": 46.9
+     },
+     {
+      "tick": 18837,
+      "type": 4,
+      "player": "Miho Kamogawa",
+      "x": -5.4,
+      "y": 24.2
+     }
+    ]
+   },
+   "away": {
+    "n": 10,
+    "rows": [
+     {
+      "tick": 1201,
+      "type": 4,
+      "player": "Serika Takawa",
+      "x": 12.5,
+      "y": 49.4
+     },
+     {
+      "tick": 1346,
+      "type": 4,
+      "player": "Serika Takawa",
+      "x": 7.4,
+      "y": 36.9
+     },
+     {
+      "tick": 3085,
+      "type": 4,
+      "player": "Serika Takawa",
+      "x": 9.6,
+      "y": 44.8
+     },
+     {
+      "tick": 17531,
+      "type": 5,
+      "player": "Natsumi Tago",
+      "x": -11.4,
+      "y": -31.0
+     },
+     {
+      "tick": 17571,
+      "type": 5,
+      "player": "Kurumi Tamura",
+      "x": -2.6,
+      "y": -32.2
+     },
+     {
+      "tick": 17740,
+      "type": 2,
+      "player": "Hiromi Yoneda",
+      "x": 9.3,
+      "y": -45.1
+     },
+     {
+      "tick": 20528,
+      "type": 5,
+      "player": "Kurumi Tamura",
+      "x": 2.7,
+      "y": -47.2
+     },
+     {
+      "tick": 21143,
+      "type": 5,
+      "player": "Natsumi Tago",
+      "x": 6.1,
+      "y": -34.6
+     },
+     {
+      "tick": 21153,
+      "type": 4,
+      "player": "Asaki Wada",
+      "x": -11.3,
+      "y": -42.8
+     },
+     {
+      "tick": 21519,
+      "type": 4,
+      "player": "Carol Firmino",
+      "x": 10.5,
+      "y": -27.9
+     }
+    ]
+   }
+  },
+  "goals": [
+   {
+    "frame": 12577,
+    "dt": 11981,
+    "period": 2,
+    "home": 1,
+    "away": 0
+   },
+   {
+    "frame": 15986,
+    "dt": 15390,
+    "period": 2,
+    "home": 2,
+    "away": 0
+   }
+  ],
+  "starting_xi": {
+   "home": [
+    "Uruha Iwasaki",
+    "Namie Shimabukuro",
+    "Daria Sokołowska",
+    "Riko Tsutsui",
+    "Nonoka Nagao",
+    "Yuna Hazekawa",
+    "Yua Sasai",
+    "Patrícia Barreiros",
+    "Moe Tomoe",
+    "Emma Viklund",
+    "Mayu Otake"
+   ],
+   "away": [
+    "Kemelli",
+    "Rina Nakatani",
+    "Lisa Ebert",
+    "Hiromi Yoneda",
+    "Yumi Hayashi",
+    "Seira Ishitani",
+    "Reina Wakisaka",
+    "Serika Takawa",
+    "Océane Hurtré",
+    "Yuzuha Ikeda",
+    "Wakana Fukuzawa"
+   ]
+  },
+  "substitutes_entered": [
+   {
+    "name": "Aki Kiryu",
+    "team": "home",
+    "clock": "2P 00:05"
+   },
+   {
+    "name": "Sakurako Ohashi",
+    "team": "home",
+    "clock": "2P 36:57"
+   },
+   {
+    "name": "Momo Nakao",
+    "team": "home",
+    "clock": "2P 00:05"
+   },
+   {
+    "name": "Miho Kamogawa",
+    "team": "home",
+    "clock": "2P 15:26"
+   },
+   {
+    "name": "Kanami Shinbori",
+    "team": "home",
+    "clock": "2P 08:34"
+   },
+   {
+    "name": "Asaki Wada",
+    "team": "away",
+    "clock": "2P 16:37"
+   },
+   {
+    "name": "Kurumi Tamura",
+    "team": "away",
+    "clock": "2P 11:07"
+   },
+   {
+    "name": "Carol Firmino",
+    "team": "away",
+    "clock": "2P 41:00"
+   },
+   {
+    "name": "Natsumi Tago",
+    "team": "away",
+    "clock": "2P 11:07"
+   }
+  ],
+  "minutes": {
+   "Uruha Iwasaki": 96.5,
+   "Namie Shimabukuro": 96.5,
+   "Daria Sokołowska": 96.5,
+   "Riko Tsutsui": 96.5,
+   "Nonoka Nagao": 47.2,
+   "Yuna Hazekawa": 62.6,
+   "Yua Sasai": 47.2,
+   "Patrícia Barreiros": 84.1,
+   "Moe Tomoe": 96.5,
+   "Emma Viklund": 96.5,
+   "Mayu Otake": 55.7,
+   "Aki Kiryu": 49.3,
+   "Sakurako Ohashi": 12.4,
+   "Momo Nakao": 49.3,
+   "Miho Kamogawa": 33.9,
+   "Kanami Shinbori": 40.8,
+   "Kemelli": 96.5,
+   "Rina Nakatani": 96.5,
+   "Lisa Ebert": 96.5,
+   "Hiromi Yoneda": 96.5,
+   "Yumi Hayashi": 96.5,
+   "Seira Ishitani": 88.2,
+   "Reina Wakisaka": 96.5,
+   "Serika Takawa": 63.8,
+   "Océane Hurtré": 96.5,
+   "Yuzuha Ikeda": 58.3,
+   "Wakana Fukuzawa": 58.3,
+   "Asaki Wada": 32.7,
+   "Kurumi Tamura": 38.2,
+   "Carol Firmino": 8.3,
+   "Natsumi Tago": 38.2
+  }
+ },
+ "kemelli": {
+  "total": 23,
+  "long": 13,
+  "long_rate": 56.5,
+  "long_recovered_cerezo": 3,
+  "long_recovered_nojima": 0,
+  "long_no_receiver": 10,
+  "rows": [
+   {
+    "period": 1,
+    "dist": 8.8,
+    "long": false,
+    "receiver": "Hiromi Yoneda",
+    "receiver_team": "away"
+   },
+   {
+    "period": 1,
+    "dist": 10.2,
+    "long": false,
+    "receiver": "Lisa Ebert",
+    "receiver_team": "away"
+   },
+   {
+    "period": 1,
+    "dist": 59.3,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 1,
+    "dist": 32.4,
+    "long": false,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 1,
+    "dist": 39.2,
+    "long": false,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 1,
+    "dist": 26.0,
+    "long": false,
+    "receiver": "Hiromi Yoneda",
+    "receiver_team": "away"
+   },
+   {
+    "period": 1,
+    "dist": 18.5,
+    "long": false,
+    "receiver": "Hiromi Yoneda",
+    "receiver_team": "away"
+   },
+   {
+    "period": 1,
+    "dist": 40.8,
+    "long": true,
+    "receiver": "Océane Hurtré",
+    "receiver_team": "away"
+   },
+   {
+    "period": 1,
+    "dist": 57.9,
+    "long": true,
+    "receiver": "Wakana Fukuzawa",
+    "receiver_team": "away"
+   },
+   {
+    "period": 1,
+    "dist": 16.3,
+    "long": false,
+    "receiver": "Lisa Ebert",
+    "receiver_team": "away"
+   },
+   {
+    "period": 2,
+    "dist": 39.7,
+    "long": false,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 54.0,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 6.9,
+    "long": false,
+    "receiver": "Seira Ishitani",
+    "receiver_team": "away"
+   },
+   {
+    "period": 2,
+    "dist": 62.2,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 51.7,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 44.8,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 64.9,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 55.4,
+    "long": true,
+    "receiver": "Natsumi Tago",
+    "receiver_team": "away"
+   },
+   {
+    "period": 2,
+    "dist": 54.6,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 44.7,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 53.5,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   },
+   {
+    "period": 2,
+    "dist": 22.2,
+    "long": false,
+    "receiver": "Lisa Ebert",
+    "receiver_team": "away"
+   },
+   {
+    "period": 2,
+    "dist": 53.5,
+    "long": true,
+    "receiver": null,
+    "receiver_team": null
+   }
+  ]
+ }
+}
