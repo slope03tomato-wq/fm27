@@ -1,0 +1,1872 @@
+{
+  "title": "C-03測定: 相手の交代直後5分の窓（全11試合）",
+  "date": "2026-12-15",
+  "definition": "局面=オープンプレー保持局面（セットプレー除外区間方式）。窓=相手選手のフレーム初出を±0.6分でまとめた交代機会。post=窓開始から5分以内に始まる相手局面、pre=直前5分、baseline=どの窓の直後5分にも入らない相手局面。",
+  "pooled": {
+    "post": {
+      "phases": 179,
+      "ft": 85,
+      "ft_rate": 0.475,
+      "shots": 6,
+      "xg": 0.1889,
+      "xg_per_phase": 0.0011
+    },
+    "pre": {
+      "phases": 185,
+      "ft": 97,
+      "ft_rate": 0.524,
+      "shots": 8,
+      "xg": 1.0314,
+      "xg_per_phase": 0.0056
+    },
+    "baseline": {
+      "phases": 980,
+      "ft": 540,
+      "ft_rate": 0.551,
+      "shots": 55,
+      "xg": 5.7447,
+      "xg_per_phase": 0.0059
+    },
+    "post_excl_halftime": {
+      "phases": 179,
+      "ft": 85,
+      "ft_rate": 0.475,
+      "shots": 6,
+      "xg": 0.1889,
+      "xg_per_phase": 0.0011
+    },
+    "pre_excl_halftime": {
+      "phases": 185,
+      "ft": 97,
+      "ft_rate": 0.524,
+      "shots": 8,
+      "xg": 1.0314,
+      "xg_per_phase": 0.0056
+    },
+    "windows_total": 34,
+    "windows_halftime": 0
+  },
+  "windows": [
+    {
+      "date": "2029-08-26",
+      "opponent": "AC長野パルセイロ・レディース",
+      "clock": "51:18",
+      "minute": 51.3,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 0,
+        "ft_rate": 0.0,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 10,
+        "ft": 4,
+        "ft_rate": 0.4,
+        "shots": 1,
+        "xg": 0.1429,
+        "xg_per_phase": 0.0143
+      }
+    },
+    {
+      "date": "2029-08-26",
+      "opponent": "AC長野パルセイロ・レディース",
+      "clock": "61:42",
+      "minute": 61.7,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 2,
+        "ft": 1,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 6,
+        "ft": 4,
+        "ft_rate": 0.667,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-08-26",
+      "opponent": "AC長野パルセイロ・レディース",
+      "clock": "89:25",
+      "minute": 89.4,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 8,
+        "ft": 3,
+        "ft_rate": 0.375,
+        "shots": 1,
+        "xg": 0.0405,
+        "xg_per_phase": 0.0051
+      },
+      "pre": {
+        "phases": 3,
+        "ft": 1,
+        "ft_rate": 0.333,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-01",
+      "opponent": "アルビレックス新潟レディース",
+      "clock": "46:55",
+      "minute": 46.9,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 6,
+        "ft": 3,
+        "ft_rate": 0.5,
+        "shots": 1,
+        "xg": 0.0674,
+        "xg_per_phase": 0.0112
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 2,
+        "ft_rate": 0.4,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-01",
+      "opponent": "アルビレックス新潟レディース",
+      "clock": "59:13",
+      "minute": 59.2,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 3,
+        "ft_rate": 0.75,
+        "shots": 1,
+        "xg": 0.0323,
+        "xg_per_phase": 0.0081
+      },
+      "pre": {
+        "phases": 7,
+        "ft": 3,
+        "ft_rate": 0.429,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-01",
+      "opponent": "アルビレックス新潟レディース",
+      "clock": "70:38",
+      "minute": 70.6,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 5,
+        "ft": 5,
+        "ft_rate": 1.0,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 6,
+        "ft": 3,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-01",
+      "opponent": "アルビレックス新潟レディース",
+      "clock": "89:14",
+      "minute": 89.2,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 5,
+        "ft": 5,
+        "ft_rate": 1.0,
+        "shots": 1,
+        "xg": 0.0238,
+        "xg_per_phase": 0.0048
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 4,
+        "ft_rate": 0.8,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "clock": "52:20",
+      "minute": 52.3,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 6,
+        "ft": 3,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 8,
+        "ft": 5,
+        "ft_rate": 0.625,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "clock": "59:20",
+      "minute": 59.3,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 5,
+        "ft": 1,
+        "ft_rate": 0.2,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 4,
+        "ft_rate": 0.8,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "clock": "84:21",
+      "minute": 84.3,
+      "n_players": 3,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 3,
+        "ft_rate": 0.75,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 3,
+        "ft": 3,
+        "ft_rate": 1.0,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-22",
+      "opponent": "RB大宮アルディージャWOMEN",
+      "clock": "61:35",
+      "minute": 61.6,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 6,
+        "ft": 4,
+        "ft_rate": 0.667,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 7,
+        "ft": 3,
+        "ft_rate": 0.429,
+        "shots": 1,
+        "xg": 0.0496,
+        "xg_per_phase": 0.0071
+      }
+    },
+    {
+      "date": "2029-09-22",
+      "opponent": "RB大宮アルディージャWOMEN",
+      "clock": "67:52",
+      "minute": 67.9,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 5,
+        "ft": 1,
+        "ft_rate": 0.2,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 6,
+        "ft": 3,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-22",
+      "opponent": "RB大宮アルディージャWOMEN",
+      "clock": "87:24",
+      "minute": 87.4,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 2,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 9,
+        "ft": 0,
+        "ft_rate": 0.0,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-26",
+      "opponent": "セレッソ大阪ヤンマーレディース",
+      "clock": "61:00",
+      "minute": 61.0,
+      "n_players": 3,
+      "halftime": false,
+      "post": {
+        "phases": 8,
+        "ft": 5,
+        "ft_rate": 0.625,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 4,
+        "ft": 1,
+        "ft_rate": 0.25,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-26",
+      "opponent": "セレッソ大阪ヤンマーレディース",
+      "clock": "65:17",
+      "minute": 65.3,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 5,
+        "ft": 2,
+        "ft_rate": 0.4,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 9,
+        "ft": 6,
+        "ft_rate": 0.667,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-09-26",
+      "opponent": "セレッソ大阪ヤンマーレディース",
+      "clock": "85:13",
+      "minute": 85.2,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 6,
+        "ft": 4,
+        "ft_rate": 0.667,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 4,
+        "ft": 2,
+        "ft_rate": 0.5,
+        "shots": 1,
+        "xg": 0.0129,
+        "xg_per_phase": 0.0032
+      }
+    },
+    {
+      "date": "2029-10-07",
+      "opponent": "ちふれASエルフェン埼玉",
+      "clock": "52:08",
+      "minute": 52.1,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 1,
+        "ft_rate": 0.25,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 3,
+        "ft_rate": 0.6,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-07",
+      "opponent": "ちふれASエルフェン埼玉",
+      "clock": "60:50",
+      "minute": 60.8,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 3,
+        "ft_rate": 0.75,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 6,
+        "ft": 3,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-07",
+      "opponent": "ちふれASエルフェン埼玉",
+      "clock": "85:32",
+      "minute": 85.5,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 6,
+        "ft": 2,
+        "ft_rate": 0.333,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 4,
+        "ft_rate": 0.8,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-13",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "clock": "56:36",
+      "minute": 56.6,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 5,
+        "ft": 2,
+        "ft_rate": 0.4,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 0,
+        "ft_rate": 0.0,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-13",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "clock": "63:25",
+      "minute": 63.4,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 2,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 4,
+        "ft": 3,
+        "ft_rate": 0.75,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-13",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "clock": "88:58",
+      "minute": 89.0,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 3,
+        "ft_rate": 0.75,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 4,
+        "ft": 3,
+        "ft_rate": 0.75,
+        "shots": 1,
+        "xg": 0.1719,
+        "xg_per_phase": 0.043
+      }
+    },
+    {
+      "date": "2029-10-20",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "clock": "60:33",
+      "minute": 60.6,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 8,
+        "ft": 1,
+        "ft_rate": 0.125,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 2,
+        "ft": 2,
+        "ft_rate": 1.0,
+        "shots": 1,
+        "xg": 0.0962,
+        "xg_per_phase": 0.0481
+      }
+    },
+    {
+      "date": "2029-10-20",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "clock": "68:09",
+      "minute": 68.1,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 8,
+        "ft": 4,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 3,
+        "ft_rate": 0.6,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-20",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "clock": "85:36",
+      "minute": 85.6,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 3,
+        "ft": 2,
+        "ft_rate": 0.667,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 8,
+        "ft": 5,
+        "ft_rate": 0.625,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-24",
+      "opponent": "三菱重工浦和レッズレディース",
+      "clock": "52:42",
+      "minute": 52.7,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 6,
+        "ft": 3,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 7,
+        "ft": 3,
+        "ft_rate": 0.429,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-24",
+      "opponent": "三菱重工浦和レッズレディース",
+      "clock": "63:54",
+      "minute": 63.9,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 6,
+        "ft": 3,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 3,
+        "ft": 1,
+        "ft_rate": 0.333,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-24",
+      "opponent": "三菱重工浦和レッズレディース",
+      "clock": "85:51",
+      "minute": 85.8,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 3,
+        "ft_rate": 0.75,
+        "shots": 1,
+        "xg": 0.0068,
+        "xg_per_phase": 0.0017
+      },
+      "pre": {
+        "phases": 6,
+        "ft": 4,
+        "ft_rate": 0.667,
+        "shots": 1,
+        "xg": 0.0566,
+        "xg_per_phase": 0.0094
+      }
+    },
+    {
+      "date": "2029-10-27",
+      "opponent": "マイナビ仙台レディース",
+      "clock": "64:49",
+      "minute": 64.8,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 6,
+        "ft": 2,
+        "ft_rate": 0.333,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 3,
+        "ft": 2,
+        "ft_rate": 0.667,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-27",
+      "opponent": "マイナビ仙台レディース",
+      "clock": "79:40",
+      "minute": 79.7,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 9,
+        "ft": 1,
+        "ft_rate": 0.111,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 3,
+        "ft_rate": 0.6,
+        "shots": 1,
+        "xg": 0.0125,
+        "xg_per_phase": 0.0025
+      }
+    },
+    {
+      "date": "2029-10-27",
+      "opponent": "マイナビ仙台レディース",
+      "clock": "91:24",
+      "minute": 91.4,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 4,
+        "ft": 1,
+        "ft_rate": 0.25,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 6,
+        "ft": 2,
+        "ft_rate": 0.333,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-31",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "clock": "62:14",
+      "minute": 62.2,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 8,
+        "ft": 6,
+        "ft_rate": 0.75,
+        "shots": 1,
+        "xg": 0.0181,
+        "xg_per_phase": 0.0023
+      },
+      "pre": {
+        "phases": 6,
+        "ft": 3,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-31",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "clock": "74:05",
+      "minute": 74.1,
+      "n_players": 2,
+      "halftime": false,
+      "post": {
+        "phases": 2,
+        "ft": 1,
+        "ft_rate": 0.5,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 5,
+        "ft": 3,
+        "ft_rate": 0.6,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      }
+    },
+    {
+      "date": "2029-10-31",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "clock": "84:30",
+      "minute": 84.5,
+      "n_players": 1,
+      "halftime": false,
+      "post": {
+        "phases": 5,
+        "ft": 0,
+        "ft_rate": 0.0,
+        "shots": 0,
+        "xg": 0,
+        "xg_per_phase": 0.0
+      },
+      "pre": {
+        "phases": 3,
+        "ft": 2,
+        "ft_rate": 0.667,
+        "shots": 1,
+        "xg": 0.4888,
+        "xg_per_phase": 0.1629
+      }
+    }
+  ],
+  "per_match": [
+    {
+      "date": "2029-08-26",
+      "opponent": "AC長野パルセイロ・レディース",
+      "opp_phases": 101,
+      "windows": [
+        {
+          "date": "2029-08-26",
+          "opponent": "AC長野パルセイロ・レディース",
+          "clock": "51:18",
+          "minute": 51.3,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 0,
+            "ft_rate": 0.0,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 10,
+            "ft": 4,
+            "ft_rate": 0.4,
+            "shots": 1,
+            "xg": 0.1429,
+            "xg_per_phase": 0.0143
+          }
+        },
+        {
+          "date": "2029-08-26",
+          "opponent": "AC長野パルセイロ・レディース",
+          "clock": "61:42",
+          "minute": 61.7,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 2,
+            "ft": 1,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 6,
+            "ft": 4,
+            "ft_rate": 0.667,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-08-26",
+          "opponent": "AC長野パルセイロ・レディース",
+          "clock": "89:25",
+          "minute": 89.4,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 8,
+            "ft": 3,
+            "ft_rate": 0.375,
+            "shots": 1,
+            "xg": 0.0405,
+            "xg_per_phase": 0.0051
+          },
+          "pre": {
+            "phases": 3,
+            "ft": 1,
+            "ft_rate": 0.333,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 87,
+        "ft": 40,
+        "ft_rate": 0.46,
+        "shots": 3,
+        "xg": 0.285,
+        "xg_per_phase": 0.0033
+      }
+    },
+    {
+      "date": "2029-09-01",
+      "opponent": "アルビレックス新潟レディース",
+      "opp_phases": 93,
+      "windows": [
+        {
+          "date": "2029-09-01",
+          "opponent": "アルビレックス新潟レディース",
+          "clock": "46:55",
+          "minute": 46.9,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 6,
+            "ft": 3,
+            "ft_rate": 0.5,
+            "shots": 1,
+            "xg": 0.0674,
+            "xg_per_phase": 0.0112
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 2,
+            "ft_rate": 0.4,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-09-01",
+          "opponent": "アルビレックス新潟レディース",
+          "clock": "59:13",
+          "minute": 59.2,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 3,
+            "ft_rate": 0.75,
+            "shots": 1,
+            "xg": 0.0323,
+            "xg_per_phase": 0.0081
+          },
+          "pre": {
+            "phases": 7,
+            "ft": 3,
+            "ft_rate": 0.429,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-09-01",
+          "opponent": "アルビレックス新潟レディース",
+          "clock": "70:38",
+          "minute": 70.6,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 5,
+            "ft": 5,
+            "ft_rate": 1.0,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 6,
+            "ft": 3,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-09-01",
+          "opponent": "アルビレックス新潟レディース",
+          "clock": "89:14",
+          "minute": 89.2,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 5,
+            "ft": 5,
+            "ft_rate": 1.0,
+            "shots": 1,
+            "xg": 0.0238,
+            "xg_per_phase": 0.0048
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 4,
+            "ft_rate": 0.8,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        }
+      ],
+      "windows_detected": 4,
+      "windows_canonical": 4,
+      "baseline": {
+        "phases": 73,
+        "ft": 46,
+        "ft_rate": 0.63,
+        "shots": 2,
+        "xg": 0.1386,
+        "xg_per_phase": 0.0019
+      }
+    },
+    {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "opp_phases": 104,
+      "windows": [
+        {
+          "date": "2029-09-16",
+          "opponent": "日テレ・東京ヴェルディベレーザ",
+          "clock": "52:20",
+          "minute": 52.3,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 6,
+            "ft": 3,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 8,
+            "ft": 5,
+            "ft_rate": 0.625,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-09-16",
+          "opponent": "日テレ・東京ヴェルディベレーザ",
+          "clock": "59:20",
+          "minute": 59.3,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 5,
+            "ft": 1,
+            "ft_rate": 0.2,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 4,
+            "ft_rate": 0.8,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-09-16",
+          "opponent": "日テレ・東京ヴェルディベレーザ",
+          "clock": "84:21",
+          "minute": 84.3,
+          "n_players": 3,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 3,
+            "ft_rate": 0.75,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 3,
+            "ft": 3,
+            "ft_rate": 1.0,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 89,
+        "ft": 55,
+        "ft_rate": 0.618,
+        "shots": 4,
+        "xg": 0.7781,
+        "xg_per_phase": 0.0087
+      }
+    },
+    {
+      "date": "2029-09-22",
+      "opponent": "RB大宮アルディージャWOMEN",
+      "opp_phases": 113,
+      "windows": [
+        {
+          "date": "2029-09-22",
+          "opponent": "RB大宮アルディージャWOMEN",
+          "clock": "61:35",
+          "minute": 61.6,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 6,
+            "ft": 4,
+            "ft_rate": 0.667,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 7,
+            "ft": 3,
+            "ft_rate": 0.429,
+            "shots": 1,
+            "xg": 0.0496,
+            "xg_per_phase": 0.0071
+          }
+        },
+        {
+          "date": "2029-09-22",
+          "opponent": "RB大宮アルディージャWOMEN",
+          "clock": "67:52",
+          "minute": 67.9,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 5,
+            "ft": 1,
+            "ft_rate": 0.2,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 6,
+            "ft": 3,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-09-22",
+          "opponent": "RB大宮アルディージャWOMEN",
+          "clock": "87:24",
+          "minute": 87.4,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 2,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 9,
+            "ft": 0,
+            "ft_rate": 0.0,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 98,
+        "ft": 40,
+        "ft_rate": 0.408,
+        "shots": 7,
+        "xg": 0.1929,
+        "xg_per_phase": 0.002
+      }
+    },
+    {
+      "date": "2029-09-26",
+      "opponent": "セレッソ大阪ヤンマーレディース",
+      "opp_phases": 109,
+      "windows": [
+        {
+          "date": "2029-09-26",
+          "opponent": "セレッソ大阪ヤンマーレディース",
+          "clock": "61:00",
+          "minute": 61.0,
+          "n_players": 3,
+          "halftime": false,
+          "post": {
+            "phases": 8,
+            "ft": 5,
+            "ft_rate": 0.625,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 4,
+            "ft": 1,
+            "ft_rate": 0.25,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-09-26",
+          "opponent": "セレッソ大阪ヤンマーレディース",
+          "clock": "65:17",
+          "minute": 65.3,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 5,
+            "ft": 2,
+            "ft_rate": 0.4,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 9,
+            "ft": 6,
+            "ft_rate": 0.667,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-09-26",
+          "opponent": "セレッソ大阪ヤンマーレディース",
+          "clock": "85:13",
+          "minute": 85.2,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 6,
+            "ft": 4,
+            "ft_rate": 0.667,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 4,
+            "ft": 2,
+            "ft_rate": 0.5,
+            "shots": 1,
+            "xg": 0.0129,
+            "xg_per_phase": 0.0032
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 90,
+        "ft": 55,
+        "ft_rate": 0.611,
+        "shots": 6,
+        "xg": 0.6532,
+        "xg_per_phase": 0.0073
+      }
+    },
+    {
+      "date": "2029-10-07",
+      "opponent": "ちふれASエルフェン埼玉",
+      "opp_phases": 104,
+      "windows": [
+        {
+          "date": "2029-10-07",
+          "opponent": "ちふれASエルフェン埼玉",
+          "clock": "52:08",
+          "minute": 52.1,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 1,
+            "ft_rate": 0.25,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 3,
+            "ft_rate": 0.6,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-07",
+          "opponent": "ちふれASエルフェン埼玉",
+          "clock": "60:50",
+          "minute": 60.8,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 3,
+            "ft_rate": 0.75,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 6,
+            "ft": 3,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-07",
+          "opponent": "ちふれASエルフェン埼玉",
+          "clock": "85:32",
+          "minute": 85.5,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 6,
+            "ft": 2,
+            "ft_rate": 0.333,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 4,
+            "ft_rate": 0.8,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 90,
+        "ft": 56,
+        "ft_rate": 0.622,
+        "shots": 4,
+        "xg": 0.3013,
+        "xg_per_phase": 0.0033
+      }
+    },
+    {
+      "date": "2029-10-13",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "opp_phases": 99,
+      "windows": [
+        {
+          "date": "2029-10-13",
+          "opponent": "ジェフユナイテッド市原・千葉レディース",
+          "clock": "56:36",
+          "minute": 56.6,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 5,
+            "ft": 2,
+            "ft_rate": 0.4,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 0,
+            "ft_rate": 0.0,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-13",
+          "opponent": "ジェフユナイテッド市原・千葉レディース",
+          "clock": "63:25",
+          "minute": 63.4,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 2,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 4,
+            "ft": 3,
+            "ft_rate": 0.75,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-13",
+          "opponent": "ジェフユナイテッド市原・千葉レディース",
+          "clock": "88:58",
+          "minute": 89.0,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 3,
+            "ft_rate": 0.75,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 4,
+            "ft": 3,
+            "ft_rate": 0.75,
+            "shots": 1,
+            "xg": 0.1719,
+            "xg_per_phase": 0.043
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 86,
+        "ft": 44,
+        "ft_rate": 0.512,
+        "shots": 8,
+        "xg": 1.0518,
+        "xg_per_phase": 0.0122
+      }
+    },
+    {
+      "date": "2029-10-20",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "opp_phases": 98,
+      "windows": [
+        {
+          "date": "2029-10-20",
+          "opponent": "日テレ・東京ヴェルディベレーザ",
+          "clock": "60:33",
+          "minute": 60.6,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 8,
+            "ft": 1,
+            "ft_rate": 0.125,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 2,
+            "ft": 2,
+            "ft_rate": 1.0,
+            "shots": 1,
+            "xg": 0.0962,
+            "xg_per_phase": 0.0481
+          }
+        },
+        {
+          "date": "2029-10-20",
+          "opponent": "日テレ・東京ヴェルディベレーザ",
+          "clock": "68:09",
+          "minute": 68.1,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 8,
+            "ft": 4,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 3,
+            "ft_rate": 0.6,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-20",
+          "opponent": "日テレ・東京ヴェルディベレーザ",
+          "clock": "85:36",
+          "minute": 85.6,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 3,
+            "ft": 2,
+            "ft_rate": 0.667,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 8,
+            "ft": 5,
+            "ft_rate": 0.625,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 79,
+        "ft": 59,
+        "ft_rate": 0.747,
+        "shots": 8,
+        "xg": 1.0887,
+        "xg_per_phase": 0.0138
+      }
+    },
+    {
+      "date": "2029-10-24",
+      "opponent": "三菱重工浦和レッズレディース",
+      "opp_phases": 121,
+      "windows": [
+        {
+          "date": "2029-10-24",
+          "opponent": "三菱重工浦和レッズレディース",
+          "clock": "52:42",
+          "minute": 52.7,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 6,
+            "ft": 3,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 7,
+            "ft": 3,
+            "ft_rate": 0.429,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-24",
+          "opponent": "三菱重工浦和レッズレディース",
+          "clock": "63:54",
+          "minute": 63.9,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 6,
+            "ft": 3,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 3,
+            "ft": 1,
+            "ft_rate": 0.333,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-24",
+          "opponent": "三菱重工浦和レッズレディース",
+          "clock": "85:51",
+          "minute": 85.8,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 3,
+            "ft_rate": 0.75,
+            "shots": 1,
+            "xg": 0.0068,
+            "xg_per_phase": 0.0017
+          },
+          "pre": {
+            "phases": 6,
+            "ft": 4,
+            "ft_rate": 0.667,
+            "shots": 1,
+            "xg": 0.0566,
+            "xg_per_phase": 0.0094
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 105,
+        "ft": 49,
+        "ft_rate": 0.467,
+        "shots": 1,
+        "xg": 0.0566,
+        "xg_per_phase": 0.0005
+      }
+    },
+    {
+      "date": "2029-10-27",
+      "opponent": "マイナビ仙台レディース",
+      "opp_phases": 109,
+      "windows": [
+        {
+          "date": "2029-10-27",
+          "opponent": "マイナビ仙台レディース",
+          "clock": "64:49",
+          "minute": 64.8,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 6,
+            "ft": 2,
+            "ft_rate": 0.333,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 3,
+            "ft": 2,
+            "ft_rate": 0.667,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-27",
+          "opponent": "マイナビ仙台レディース",
+          "clock": "79:40",
+          "minute": 79.7,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 9,
+            "ft": 1,
+            "ft_rate": 0.111,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 3,
+            "ft_rate": 0.6,
+            "shots": 1,
+            "xg": 0.0125,
+            "xg_per_phase": 0.0025
+          }
+        },
+        {
+          "date": "2029-10-27",
+          "opponent": "マイナビ仙台レディース",
+          "clock": "91:24",
+          "minute": 91.4,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 4,
+            "ft": 1,
+            "ft_rate": 0.25,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 6,
+            "ft": 2,
+            "ft_rate": 0.333,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": 3,
+      "baseline": {
+        "phases": 90,
+        "ft": 45,
+        "ft_rate": 0.5,
+        "shots": 4,
+        "xg": 0.1616,
+        "xg_per_phase": 0.0018
+      }
+    },
+    {
+      "date": "2029-10-31",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "opp_phases": 108,
+      "windows": [
+        {
+          "date": "2029-10-31",
+          "opponent": "ジェフユナイテッド市原・千葉レディース",
+          "clock": "62:14",
+          "minute": 62.2,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 8,
+            "ft": 6,
+            "ft_rate": 0.75,
+            "shots": 1,
+            "xg": 0.0181,
+            "xg_per_phase": 0.0023
+          },
+          "pre": {
+            "phases": 6,
+            "ft": 3,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-31",
+          "opponent": "ジェフユナイテッド市原・千葉レディース",
+          "clock": "74:05",
+          "minute": 74.1,
+          "n_players": 2,
+          "halftime": false,
+          "post": {
+            "phases": 2,
+            "ft": 1,
+            "ft_rate": 0.5,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 5,
+            "ft": 3,
+            "ft_rate": 0.6,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          }
+        },
+        {
+          "date": "2029-10-31",
+          "opponent": "ジェフユナイテッド市原・千葉レディース",
+          "clock": "84:30",
+          "minute": 84.5,
+          "n_players": 1,
+          "halftime": false,
+          "post": {
+            "phases": 5,
+            "ft": 0,
+            "ft_rate": 0.0,
+            "shots": 0,
+            "xg": 0,
+            "xg_per_phase": 0.0
+          },
+          "pre": {
+            "phases": 3,
+            "ft": 2,
+            "ft_rate": 0.667,
+            "shots": 1,
+            "xg": 0.4888,
+            "xg_per_phase": 0.1629
+          }
+        }
+      ],
+      "windows_detected": 3,
+      "windows_canonical": null,
+      "baseline": {
+        "phases": 93,
+        "ft": 51,
+        "ft_rate": 0.548,
+        "shots": 8,
+        "xg": 1.0369,
+        "xg_per_phase": 0.0111
+      }
+    }
+  ]
+}

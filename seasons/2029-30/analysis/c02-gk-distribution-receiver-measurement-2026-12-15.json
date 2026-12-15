@@ -1,0 +1,466 @@
+{
+  "title": "C-02測定: GK配球の帯と左SB斜め配球（全11試合）",
+  "date": "2026-12-15",
+  "definition": "母数 = t12-jef-stage3 の all_rows のうち side=ノジマ かつ in_population（保持局面の最初のイベントがGKパス、軌跡あり）。斜め配球 = 30〜40m帯 かつ lat>=20m（操作化は本ファイル冒頭）。",
+  "population": 157,
+  "matches": [
+    {
+      "date": "2029-08-26",
+      "opponent": "AC長野パルセイロ・レディース",
+      "n": 16,
+      "bands": {
+        "30m未満": 6,
+        "40〜50m": 3,
+        "30〜40m": 1,
+        "50m以上": 6
+      },
+      "diag_left_sb": 1,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-09-01",
+      "opponent": "アルビレックス新潟レディース",
+      "n": 13,
+      "bands": {
+        "50m以上": 7,
+        "40〜50m": 1,
+        "30m未満": 4,
+        "30〜40m": 1
+      },
+      "diag_left_sb": 0,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-09-16",
+      "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+      "n": 20,
+      "bands": {
+        "30m未満": 10,
+        "50m以上": 7,
+        "40〜50m": 2,
+        "30〜40m": 1
+      },
+      "diag_left_sb": 0,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-09-22",
+      "opponent": "RB大宮アルディージャWOMEN",
+      "n": 8,
+      "bands": {
+        "30m未満": 4,
+        "50m以上": 2,
+        "40〜50m": 2
+      },
+      "diag_left_sb": 0,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-09-26",
+      "opponent": "セレッソ大阪ヤンマーレディース",
+      "n": 19,
+      "bands": {
+        "40〜50m": 2,
+        "30〜40m": 3,
+        "50m以上": 10,
+        "30m未満": 4
+      },
+      "diag_left_sb": 3,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-10-07",
+      "opponent": "ちふれASエルフェン埼玉",
+      "n": 16,
+      "bands": {
+        "50m以上": 3,
+        "30〜40m": 5,
+        "30m未満": 7,
+        "40〜50m": 1
+      },
+      "diag_left_sb": 5,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-10-13",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "n": 10,
+      "bands": {
+        "30m未満": 8,
+        "30〜40m": 1,
+        "50m以上": 1
+      },
+      "diag_left_sb": 1,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-10-20",
+      "opponent": "日テレ・東京ヴェルディベレーザ",
+      "n": 16,
+      "bands": {
+        "40〜50m": 1,
+        "30m未満": 10,
+        "50m以上": 5
+      },
+      "diag_left_sb": 0,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-10-24",
+      "opponent": "三菱重工浦和レッズレディース",
+      "n": 10,
+      "bands": {
+        "30〜40m": 3,
+        "30m未満": 2,
+        "40〜50m": 4,
+        "50m以上": 1
+      },
+      "diag_left_sb": 1,
+      "diag_right": 1,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-10-27",
+      "opponent": "マイナビ仙台レディース",
+      "n": 17,
+      "bands": {
+        "30〜40m": 2,
+        "30m未満": 9,
+        "50m以上": 4,
+        "40〜50m": 2
+      },
+      "diag_left_sb": 0,
+      "diag_right": 0,
+      "diag_other": 0
+    },
+    {
+      "date": "2029-10-31",
+      "opponent": "ジェフユナイテッド市原・千葉レディース",
+      "n": 12,
+      "bands": {
+        "30m未満": 8,
+        "50m以上": 3,
+        "40〜50m": 1
+      },
+      "diag_left_sb": 0,
+      "diag_right": 0,
+      "diag_other": 0
+    }
+  ],
+  "kitahara_present": {
+    "matches": 10,
+    "distributions": 145,
+    "band_30_40": 17,
+    "diag_to_kitahara": 11,
+    "zero_band_matches": [
+      "2029-09-22",
+      "2029-10-20"
+    ]
+  },
+  "jef_kitahara_absent": {
+    "distributions": 12,
+    "bands": {
+      "30m未満": 8,
+      "50m以上": 3,
+      "40〜50m": 1
+    },
+    "diag_to_kitahara": 0
+  },
+  "gk_receptions": {
+    "kitahara": 15,
+    "nagao": 0
+  },
+  "diag_rows": [
+    {
+      "date": "2029-08-26",
+      "minute": 16.1,
+      "receiver": "Shuka Kitahara",
+      "dist": 35.17,
+      "lat": 22.62,
+      "end_lx": 18.71,
+      "end_lane": "ハーフスペース"
+    },
+    {
+      "date": "2029-09-26",
+      "minute": 6.8,
+      "receiver": "Shuka Kitahara",
+      "dist": 39.21,
+      "lat": 32.89,
+      "end_lx": 34.06,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-09-26",
+      "minute": 28.7,
+      "receiver": "Shuka Kitahara",
+      "dist": 38.0,
+      "lat": 31.77,
+      "end_lx": 32.94,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-09-26",
+      "minute": 57.9,
+      "receiver": "Shuka Kitahara",
+      "dist": 36.67,
+      "lat": 29.68,
+      "end_lx": 30.83,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 8.6,
+      "receiver": "Shuka Kitahara",
+      "dist": 37.26,
+      "lat": 31.42,
+      "end_lx": 30.57,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 19.4,
+      "receiver": "Shuka Kitahara",
+      "dist": 32.16,
+      "lat": 26.61,
+      "end_lx": 22.19,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 34.1,
+      "receiver": "Shuka Kitahara",
+      "dist": 33.37,
+      "lat": 26.65,
+      "end_lx": 25.33,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 53.3,
+      "receiver": "Shuka Kitahara",
+      "dist": 35.2,
+      "lat": 30.03,
+      "end_lx": 28.11,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 54.5,
+      "receiver": "Shuka Kitahara",
+      "dist": 36.46,
+      "lat": 34.73,
+      "end_lx": 32.66,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-13",
+      "minute": 10.7,
+      "receiver": "Shuka Kitahara",
+      "dist": 32.88,
+      "lat": 27.77,
+      "end_lx": 26.93,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-24",
+      "minute": 22.4,
+      "receiver": "Namie Shimabukuro",
+      "dist": 33.67,
+      "lat": 28.9,
+      "end_lx": -30.06,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-24",
+      "minute": 44.0,
+      "receiver": "Shuka Kitahara",
+      "dist": 33.74,
+      "lat": 24.48,
+      "end_lx": 26.64,
+      "end_lane": "ワイド"
+    }
+  ],
+  "band_30_40_rows": [
+    {
+      "date": "2029-08-26",
+      "minute": 16.1,
+      "receiver": "Shuka Kitahara",
+      "dist": 35.17,
+      "lat": 22.62,
+      "end_lx": 18.71,
+      "end_lane": "ハーフスペース"
+    },
+    {
+      "date": "2029-09-01",
+      "minute": 84.1,
+      "receiver": null,
+      "dist": 39.2,
+      "lat": 18.75,
+      "end_lx": 13.56,
+      "end_lane": "ハーフスペース"
+    },
+    {
+      "date": "2029-09-16",
+      "minute": 24.8,
+      "receiver": "Daria Sokołowska",
+      "dist": 37.91,
+      "lat": 4.0,
+      "end_lx": -2.65,
+      "end_lane": "中央"
+    },
+    {
+      "date": "2029-09-26",
+      "minute": 6.8,
+      "receiver": "Shuka Kitahara",
+      "dist": 39.21,
+      "lat": 32.89,
+      "end_lx": 34.06,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-09-26",
+      "minute": 28.7,
+      "receiver": "Shuka Kitahara",
+      "dist": 38.0,
+      "lat": 31.77,
+      "end_lx": 32.94,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-09-26",
+      "minute": 57.9,
+      "receiver": "Shuka Kitahara",
+      "dist": 36.67,
+      "lat": 29.68,
+      "end_lx": 30.83,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 8.6,
+      "receiver": "Shuka Kitahara",
+      "dist": 37.26,
+      "lat": 31.42,
+      "end_lx": 30.57,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 19.4,
+      "receiver": "Shuka Kitahara",
+      "dist": 32.16,
+      "lat": 26.61,
+      "end_lx": 22.19,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 34.1,
+      "receiver": "Shuka Kitahara",
+      "dist": 33.37,
+      "lat": 26.65,
+      "end_lx": 25.33,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 53.3,
+      "receiver": "Shuka Kitahara",
+      "dist": 35.2,
+      "lat": 30.03,
+      "end_lx": 28.11,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-07",
+      "minute": 54.5,
+      "receiver": "Shuka Kitahara",
+      "dist": 36.46,
+      "lat": 34.73,
+      "end_lx": 32.66,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-13",
+      "minute": 10.7,
+      "receiver": "Shuka Kitahara",
+      "dist": 32.88,
+      "lat": 27.77,
+      "end_lx": 26.93,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-24",
+      "minute": 22.4,
+      "receiver": "Namie Shimabukuro",
+      "dist": 33.67,
+      "lat": 28.9,
+      "end_lx": -30.06,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-24",
+      "minute": 28.4,
+      "receiver": "Moe Tomoe",
+      "dist": 34.1,
+      "lat": 18.76,
+      "end_lx": -21.21,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-24",
+      "minute": 44.0,
+      "receiver": "Shuka Kitahara",
+      "dist": 33.74,
+      "lat": 24.48,
+      "end_lx": 26.64,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-27",
+      "minute": 0.7,
+      "receiver": null,
+      "dist": 30.36,
+      "lat": 3.3,
+      "end_lx": 25.02,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-27",
+      "minute": 52.4,
+      "receiver": null,
+      "dist": 39.99,
+      "lat": 6.23,
+      "end_lx": -11.38,
+      "end_lane": "ハーフスペース"
+    }
+  ],
+  "sendai_band_30_40": [
+    {
+      "date": "2029-10-27",
+      "minute": 0.7,
+      "receiver": null,
+      "dist": 30.36,
+      "lat": 3.3,
+      "end_lx": 25.02,
+      "end_lane": "ワイド"
+    },
+    {
+      "date": "2029-10-27",
+      "minute": 52.4,
+      "receiver": null,
+      "dist": 39.99,
+      "lat": 6.23,
+      "end_lx": -11.38,
+      "end_lane": "ハーフスペース"
+    }
+  ]
+}
