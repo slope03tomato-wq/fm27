@@ -1,0 +1,140 @@
+{
+ "title": "C-10訂正: Nagaoの攻撃参加・運びの測定（Kitaharaを同一定義の基準に併記）",
+ "date": "2026-12-15",
+ "definition": "オープンプレーのみ（セットプレー除外区間方式）。受領=パス/クロスのreceiverIdが本人。前向き受け=完了フレームの身体の向きとゴール方向の角45度以内。前進パス=終点が起点より5m以上前。運び=同一保持区間でボールの最大変位5m以上（xVD試行定義・推定）。出場時間=_on フレーム数/240。",
+ "results": {
+  "Nagao": {
+   "matches": [
+    "2029-08-26",
+    "2029-09-01",
+    "2029-09-16",
+    "2029-09-22",
+    "2029-09-26",
+    "2029-10-07",
+    "2029-10-13",
+    "2029-10-20",
+    "2029-10-24",
+    "2029-10-27",
+    "2029-10-31"
+   ],
+   "minutes": 345.8,
+   "receptions": 114,
+   "receptions_by_third": {
+    "ディフェンシブ": 32,
+    "ファイナル": 42,
+    "ミドル": 40
+   },
+   "recv_fwd": 55,
+   "recv_fwd_judgeable": 114,
+   "recv_final": 42,
+   "passes": 145,
+   "passes_fwd5": 68,
+   "passes_to_final": 56,
+   "crosses": 3,
+   "crosses_into_box": 3,
+   "carries": 13,
+   "carries_dist_sum": 132.5,
+   "carries_fwd5": 10,
+   "carries_to_final": 9,
+   "recv_fwd_rate": 0.482,
+   "per90": {
+    "receptions": 29.67,
+    "recv_fwd": 14.31,
+    "recv_final": 10.93,
+    "passes": 37.74,
+    "passes_fwd5": 17.7,
+    "passes_to_final": 14.57,
+    "crosses": 0.78,
+    "crosses_into_box": 0.78,
+    "carries": 3.38,
+    "carries_fwd5": 2.6,
+    "carries_to_final": 2.34
+   }
+  },
+  "Kitahara": {
+   "matches": [
+    "2029-08-26",
+    "2029-09-01",
+    "2029-09-16",
+    "2029-09-22",
+    "2029-09-26",
+    "2029-10-07",
+    "2029-10-13",
+    "2029-10-20",
+    "2029-10-24",
+    "2029-10-27"
+   ],
+   "minutes": 720.0,
+   "receptions": 389,
+   "receptions_by_third": {
+    "ディフェンシブ": 83,
+    "ミドル": 174,
+    "ファイナル": 132
+   },
+   "recv_fwd": 158,
+   "recv_fwd_judgeable": 389,
+   "recv_final": 132,
+   "passes": 477,
+   "passes_fwd5": 211,
+   "passes_to_final": 186,
+   "crosses": 17,
+   "crosses_into_box": 17,
+   "carries": 63,
+   "carries_dist_sum": 822.1,
+   "carries_fwd5": 54,
+   "carries_to_final": 30,
+   "recv_fwd_rate": 0.406,
+   "per90": {
+    "receptions": 48.63,
+    "recv_fwd": 19.75,
+    "recv_final": 16.5,
+    "passes": 59.63,
+    "passes_fwd5": 26.38,
+    "passes_to_final": 23.25,
+    "crosses": 2.13,
+    "crosses_into_box": 2.13,
+    "carries": 7.88,
+    "carries_fwd5": 6.75,
+    "carries_to_final": 3.75
+   }
+  },
+  "Nagao_千葉戦のみ": {
+   "matches": [
+    "2029-10-31"
+   ],
+   "minutes": 95.3,
+   "receptions": 31,
+   "receptions_by_third": {
+    "ファイナル": 11,
+    "ミドル": 11,
+    "ディフェンシブ": 9
+   },
+   "recv_fwd": 15,
+   "recv_fwd_judgeable": 31,
+   "recv_final": 11,
+   "passes": 38,
+   "passes_fwd5": 18,
+   "passes_to_final": 12,
+   "crosses": 2,
+   "crosses_into_box": 2,
+   "carries": 3,
+   "carries_dist_sum": 32.7,
+   "carries_fwd5": 2,
+   "carries_to_final": 2,
+   "recv_fwd_rate": 0.484,
+   "per90": {
+    "receptions": 29.26,
+    "recv_fwd": 14.16,
+    "recv_final": 10.38,
+    "passes": 35.87,
+    "passes_fwd5": 16.99,
+    "passes_to_final": 11.33,
+    "crosses": 1.89,
+    "crosses_into_box": 1.89,
+    "carries": 2.83,
+    "carries_fwd5": 1.89,
+    "carries_to_final": 1.89
+   }
+  }
+ }
+}
