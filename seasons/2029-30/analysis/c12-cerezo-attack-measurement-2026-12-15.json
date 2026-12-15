@@ -1,0 +1,44 @@
+{
+ "title": "C-12訂正: セレッソの攻撃の測定（2029-09-26カップ対ノジマ戦）",
+ "date": "2026-12-15",
+ "match": "2029-09-26",
+ "cerezo_team": "home",
+ "cerezo_shots": 8,
+ "cerezo_xg": 1.278,
+ "cerezo_goals": 1,
+ "by_player": {
+  "Yuzuha Ikeda": {
+   "shots": 1,
+   "xg": 0.41,
+   "goals": 1
+  },
+  "Wakana Fukuzawa": {
+   "shots": 1,
+   "xg": 0.307,
+   "goals": 0
+  },
+  "Natsumi Tago": {
+   "shots": 2,
+   "xg": 0.283,
+   "goals": 0
+  },
+  "Yumi Hayashi": {
+   "shots": 1,
+   "xg": 0.215,
+   "goals": 0
+  },
+  "Asaki Wada": {
+   "shots": 2,
+   "xg": 0.043,
+   "goals": 0
+  },
+  "Reina Wakisaka": {
+   "shots": 1,
+   "xg": 0.019,
+   "goals": 0
+  }
+ },
+ "ademiluyi_in_match_roster": false,
+ "ademiluyi_on_frames": 0,
+ "roster_count": 32
+}
