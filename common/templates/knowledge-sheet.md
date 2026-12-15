@@ -604,7 +604,7 @@ T-12の3エントリが上位を占め、ビルドアップ一般の経験（受
 
 - **できること**: 選手とチームのパス先・方向・前進量を集計し、パスマップ図と「戻しは方向で数える」型の読みを作る。
 - **使うタイミング**: 特定選手の配球や戻しの多さを問われたとき。
-- **正本**: `passmap-tomoe-team-2026-12-12.py`／`passmap-tomoe-team-2026-12-12-figures.py`（成果物: `passmap-tomoe-team-2026-12-12.md`）
+- **正本**: `passmap-tomoe-team-2026-12-12.py`／`passmap-tomoe-team-figures-2026-12-12.py`（成果物: `passmap-tomoe-team-2026-12-12.md`）
 - **状態**: 育成中（Tomoe実例のスクリプトが実体。選手を差し替える汎用化は未実施）
 
 ### SK-07 OneDrive取り込み手順

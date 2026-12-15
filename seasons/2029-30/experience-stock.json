@@ -1564,7 +1564,7 @@
    "name": "パスマップ作成",
    "does": "選手とチームのパス先・方向・前進量を集計しパスマップ図と読みを作る",
    "trigger": "特定選手の配球や戻しの多さを問われたとき",
-   "source": "passmap-tomoe-team-2026-12-12.py／passmap-tomoe-team-2026-12-12-figures.py",
+   "source": "passmap-tomoe-team-2026-12-12.py／passmap-tomoe-team-figures-2026-12-12.py",
    "status": "育成中"
   },
   {
