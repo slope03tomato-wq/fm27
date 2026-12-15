@@ -1,0 +1,26 @@
+# クリップ生成の対象ハーフ（この順に24時間ドライバが回す）。
+# 新しいハーフは segment_match.py で index.csv を作ってから1行追加する。
+2029-10-27-sendai/half1
+2029-10-27-sendai/half2
+2029-08-26-nagano/half1
+2029-08-26-nagano/half2
+2029-09-01-niigata/half1
+2029-09-01-niigata/half2
+2029-09-16-beleza/half1
+2029-09-16-beleza/half2
+2029-09-22-omiya/half1
+2029-09-22-omiya/half2
+2029-09-26-cerezo/half1
+2029-09-26-cerezo/half2
+2029-10-07-elfen/half1
+2029-10-07-elfen/half2
+2029-10-13-jef/half1
+2029-10-13-jef/half2
+2029-10-20-beleza/half1
+2029-10-20-beleza/half2
+2029-10-24-urawa/half1
+2029-10-24-urawa/half2
+2029-10-31-jef/half1
+2029-10-31-jef/half2
+2029-11-03-cerezo/half1
+2029-11-03-cerezo/half2

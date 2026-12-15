@@ -1,0 +1,14 @@
+[Unit]
+Description=FM27 clips library generation (24h continuous, resumable)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatch/workspace/goals/fm27-tactics-and-recruitment/files/clips-library
+Environment=HOME=/home/hatch
+ExecStart=/bin/bash /home/hatch/workspace/goals/fm27-tactics-and-recruitment/files/clips-library/run_generation.sh
+Restart=always
+RestartSec=15
+
+[Install]
+WantedBy=multi-user.target
