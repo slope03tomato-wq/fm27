@@ -14,7 +14,9 @@
 
 時間帯 (2026-12-11 20:56 JSTユーザー指示): 昼ルーティン 09:00-17:00 (8時間、
 17:00報告・承認束)、夜ルーティン 22:00-翌06:00 (8時間)、スタンバイ
-06:00-09:00 と 17:00-22:00。新規 claim はまとめ工程の前まで(昼16:00・夜05:00)。
+06:00-09:00 と 17:00-22:00。新規 claim は最後の10分まで(昼16:50・夜05:50。
+2026-12-15ユーザー指示で変更し、2026-12-15 22:00開始の夜ルーティンから適用。
+それ以前の区間は従来どおりまとめ工程の前まで=昼16:00・夜05:00)。
 
 予算: files/token-usage-management.md が正本。2026-12-11 21:01 JSTユーザー指示
 「トークンの区分けは、1ルーティンで5ポイントを目安にして」により、1日14
@@ -154,11 +156,19 @@ def segment_of(now):
             "line_start": line[0], "line_end": min(line[1], 100),
             "cumulative_target_2200": t}
 
+# 承認束マージンの変更の適用開始(2026-12-15ユーザー指示): この時刻に始まる
+# 区間から、新規 claim の打ち切りは終了10分前。それ以前の区間は従来どおり
+# 終了60分前(まとめ工程の開始)で打ち切る。
+CLAIM_MARGIN_CHANGE = datetime(2026, 12, 15, 22, 0, tzinfo=TZ)
+
 def can_claim_at(now, seg=None):
     seg = seg or segment_of(now)
     if seg["kind"] in ("day", "night"):
-        # 最後の1時間はまとめ工程(2026-12-11ユーザー指示、昼16:00・夜05:00で新規打ち切り)
-        return now < seg["scheduled_end"] - timedelta(minutes=60)
+        # 最後の10分だけがまとめ工程(承認束マージン10分、2026-12-15ユーザー指示)。
+        # 目標トークンを使い切るまで最終1時間もループを回す。適用は
+        # 2026-12-15 22:00開始の夜ルーティンから(今日の昼ルーティンには適用しない)。
+        margin = 10 if seg["scheduled_start"] >= CLAIM_MARGIN_CHANGE else 60
+        return now < seg["scheduled_end"] - timedelta(minutes=margin)
     return False
 
 # ---- ルーティン別記録 (routine-ledger.json が機械正本) ----
