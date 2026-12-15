@@ -17,6 +17,23 @@
 - 較正台帳: inference-calibration.md の台帳表のデータ行数。
 - サッカー知識リポジトリ: ~/workspace/git-work/slope03tomato-wq-dash の
   .git を除く全ファイルの総容量（バイト）と件数。
+
+副軸「ライフサイクルが前進した件数」の定義（2026-12-15ユーザー採用）:
+前回集計時点の保存値（representative-values-state.json）との差分で数える。
+  前進 = 候補の新規登録（候補台帳の総数の増分。行は消えないため正確）
+       + 進級（候補の状態が「進級」の件数の増分）
+       + 判定の記録（較正台帳の増分。再判定・独立判定・進級判定の結論は
+         較正へ記録される決まりのため、ここに現れる）
+       + 解決・卒業（結論記録ファイルの増分）
+       + 保管の登録（EXP の増分 + スキルの増分）
+機械で数えられない前進が2つあり、前進件数には含めない:
+  - 型Bの測定完了そのもの（候補の書き換え・閉じは、台帳の総数にも
+    状態別件数にも現れない変化のため）。議事録と報告の実績行で別に示す。
+  - 保管判定のうち「登録しない」判定（結論記録の欄には残るが、
+    EXP・スキルの件数に現れない）。
+実行のたびに今回値を状態ファイルへ保存し、次回の増分の基準にする。
+そのため実行は、まとめ工程での報告用集計に限る（途中で実行すると
+増分の区切りがずれる）。
 """
 import json
 import re
@@ -24,6 +41,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 KNOWLEDGE = Path.home() / "workspace/git-work/slope03tomato-wq-dash"
+STATE = BASE / "representative-values-state.json"
 
 
 def uniq_ids(text):
@@ -44,7 +62,12 @@ def main():
     for r in cand_rows:
         cells = [x.strip() for x in r.strip().strip("|").split("|")]
         state = cells[6] if len(cells) > 6 else "?"
-        key = "見送り" if state.startswith("見送り") else state
+        if state.startswith("見送り"):
+            key = "見送り"
+        elif state.startswith("進級"):
+            key = "進級"
+        else:
+            key = state
         cand_states[key] = cand_states.get(key, 0) + 1
 
     resolved = sorted(BASE.glob("resolved-*-conclusion-*.md"))
@@ -72,6 +95,35 @@ def main():
     print(
         f"サッカー知識リポジトリ: {kbytes:,}バイト（約{kib:.1f} KiB）／{len(kfiles)}ファイル"
     )
+
+    # 副軸: ライフサイクルが前進した件数（前回集計との差分。定義は冒頭）
+    current = {
+        "candidates": len(cand_rows),
+        "promoted": cand_states.get("進級", 0),
+        "calibration": len(cal_rows),
+        "resolved": len(resolved),
+        "exp": len(entries),
+        "skills": len(skills),
+    }
+    if STATE.exists():
+        prev = json.loads(STATE.read_text())
+        d_cand = current["candidates"] - prev.get("candidates", 0)
+        d_prom = current["promoted"] - prev.get("promoted", 0)
+        d_cal = current["calibration"] - prev.get("calibration", 0)
+        d_res = current["resolved"] - prev.get("resolved", 0)
+        d_store = (current["exp"] - prev.get("exp", 0)) + (
+            current["skills"] - prev.get("skills", 0)
+        )
+        total = d_cand + d_prom + d_cal + d_res + d_store
+        print(
+            f"推論の前進（前回集計比）: 合計{total}件"
+            f"（候補+{d_cand}・進級+{d_prom}・判定記録+{d_cal}"
+            f"・解決+{d_res}・保管+{d_store}）"
+            "※測定完了（型B）は機械集計の対象外（定義は冒頭）"
+        )
+    else:
+        print("推論の前進（前回集計比）: 基準なし（初回集計。増分は次回から）")
+    STATE.write_text(json.dumps(current, ensure_ascii=False, indent=1) + "\n")
 
 
 if __name__ == "__main__":
