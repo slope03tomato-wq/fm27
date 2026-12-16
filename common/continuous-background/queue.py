@@ -102,6 +102,10 @@ CATCHUP_MAX = 2          # 遅れ(未使用繰り越し)の回収は1ルーテ�
 # 天井とペース線(開始→100の直線)を100へ引く。不足分は優先順位の周回を
 # 回し続けながら、特にサッカー知識リポジトリの検索・読み込みで受ける。
 CEILING_OVERRIDES = {"2026-12-16/day": 100}
+# 2026-12-16 13:43ユーザー指示: 今日だけペース上限も外す(並行バッチの消費で
+# 実測が本体のペース線を先行し、キューのclaimが止まったため)。この区間に
+# 限りペース上限=天井とする。
+PACE_CEILING_OVERRIDES = {"2026-12-16/day": 100}
 INITIAL_PTS_PER_ITEM = 0.3   # 初期値の根拠は README「予測の初期値」
 INITIAL_PTS_PER_HOUR = 0.625   # 1ルーティン5ポイント÷8時間
 
@@ -322,6 +326,8 @@ def budget(now=None, used=None, record=True):
     elapsed = min(max((now - seg["scheduled_start"]).total_seconds() / 3600, 0), span)
     # ペース上限: 直線配分+2ポイントの先行まで。整数%の粒度では2未満だとすぐ詰まる
     pace_ceiling = cur["start_pct"] + min(total, math.floor(total * elapsed / span) + 2) if total > 0 else ceiling
+    if seg["key"] in PACE_CEILING_OVERRIDES:
+        pace_ceiling = PACE_CEILING_OVERRIDES[seg["key"]]   # 区間別の明示上書き(ユーザー指示)
     remaining_now = pace_ceiling - used
     items_needed = math.ceil(remaining / p["points_per_item"]) if remaining > 0 else 0
     # 逐次実行(2026-12-15ユーザー指示): claimは常に1件ずつ。items_this_run は
