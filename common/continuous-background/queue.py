@@ -333,7 +333,12 @@ def budget(now=None, used=None, record=True):
     # 逐次実行(2026-12-15ユーザー指示): claimは常に1件ずつ。items_this_run は
     # 「いま claim してよい件数」として 1 か 0 のみを返す(従来の並行件数・
     # 最大4件は廃止)。使い切るのに要る件数の予測は items_needed_to_use_up。
-    n = 1 if (can_claim_at(now, seg) and remaining >= 1 and remaining_now >= 1) else 0
+    # ペース上限は目安の線として報告するだけで、claimの門にはしない
+    # (2026-12-16ユーザー指示「外す前提で組んでるから、上限に触れたら
+    # すぐ外してほしい」)。claimを止めるのは区間の天井(ceiling)だけ。
+    # 天井自体に届いた場合は止まり、承認へ回る。
+    pace_lifted = bool(remaining >= 1 and remaining_now < 1)
+    n = 1 if (can_claim_at(now, seg) and remaining >= 1) else 0
     return {"now_jst": now.strftime("%Y-%m-%d %H:%M"), "used_pct": used,
             "segment": seg["label"], "segment_key": seg["key"],
             "window": f"{seg['scheduled_start']:%H:%M}-{seg['scheduled_end']:%H:%M}",
@@ -347,7 +352,8 @@ def budget(now=None, used=None, record=True):
                            "hours_to_claim_cutoff": round(hours_left, 2),
                            "pace_ceiling_now": pace_ceiling,
                            "remaining_at_pace": remaining_now,
-                           "wait_if_zero": "ペース上限に届いている。30〜60分待機して再check" if remaining >= 1 and remaining_now < 1 else None,
+                           "pace_ceiling_lifted": pace_lifted,
+                           "wait_if_zero": None,
                            "note": "整数%実測のため消費には最大±1ポイントの丸めが乗る。天井到達で停止"},
             "items_this_run": n,
             "in_window": seg["kind"] in ("day", "night"),
