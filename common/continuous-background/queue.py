@@ -96,6 +96,12 @@ ALLOC = {"standby_morning": 1, "day": 5, "standby_evening": 3, "night": 5}  # 1�
 LABELS = {"standby_morning": "スタンバイ(朝)", "day": "昼ルーティン",
           "standby_evening": "スタンバイ(夕)", "night": "夜ルーティン"}
 CATCHUP_MAX = 2          # 遅れ(未使用繰り越し)の回収は1ルーティン最大2ポイント
+# 2026-12-16ユーザー指示(週次リセット当日): 昼ルーティンで17:00までに使用量
+# 100%を使い切る(開始79%→100%、+21ポイント全量を昼で使う。夕スタンバイへの
+# 配分は置かない)。この区間に限り、配分+回収上限の通常計算を上書きし、
+# 天井とペース線(開始→100の直線)を100へ引く。不足分は優先順位の周回を
+# 回し続けながら、特にサッカー知識リポジトリの検索・読み込みで受ける。
+CEILING_OVERRIDES = {"2026-12-16/day": 100}
 INITIAL_PTS_PER_ITEM = 0.3   # 初期値の根拠は README「予測の初期値」
 INITIAL_PTS_PER_HOUR = 0.625   # 1ルーティン5ポイント÷8時間
 
@@ -149,7 +155,7 @@ def segment_of(now):
     line = {"standby_morning": (t-9, t-8), "day": (t-8, t-3),
             "standby_evening": (t-3, t), "night": (t, t+5)}[kind]
     if kind == "day" and d == WEEK_RESET.date():
-        line = (line[0], 99)   # リセット当日: 18:40までのトーク1だけ残して使い切る
+        line = (line[0], 100)  # リセット当日: 昼で100まで使い切る(2026-12-16ユーザー指示)
     return {"key": f"{d.isoformat()}/{kind}", "kind": kind, "label": LABELS[kind],
             "date": d.isoformat(), "scheduled_start": s, "scheduled_end": e,
             "allocation_points": ALLOC[kind],
@@ -305,6 +311,8 @@ def budget(now=None, used=None, record=True):
     lag = seg["line_start"] - cur["start_pct"]     # 正=未使用の遅れ、負=先行
     catchup = min(max(lag, 0), CATCHUP_MAX) if seg["kind"] in ("day", "night") else 0
     ceiling = min(seg["line_end"], cur["start_pct"] + seg["allocation_points"] + catchup)
+    if seg["key"] in CEILING_OVERRIDES:
+        ceiling = CEILING_OVERRIDES[seg["key"]]   # 区間別の明示上書き(ユーザー指示)
     remaining = ceiling - used
     p = predict(led, seg["kind"])
     cutoff = seg["scheduled_end"] - timedelta(minutes=30)
