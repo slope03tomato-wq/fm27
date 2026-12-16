@@ -117,7 +117,7 @@
 > 実績・到達度・振替を正直に記録する。「順調」と言ってよい状態かを厳密に言う。
 
 - 毎夜、実績・到達度・振替を議事録に1行残し、`token-usage-management.md` を更新する。到達度の評価は正本の基準で判定する（基準の写しは置かない→`token-usage-management.md`）。
-- 作業時間の記録（`work-time-estimates.md`）の集計材料も担う。
+- 作業時間の記録（作業時間・トークン台帳 `work-time-and-token-ledger.xlsx`／`.csv`。2026-12-16に `work-time-estimates.md` から移行）の集計材料も担う。
 
 ## 5. Tips
 
