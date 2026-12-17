@@ -1,0 +1,394 @@
+{
+ "title": "C-02 次条件の測定: セレッソ戦 (2029-11-03) のGK配球",
+ "date": "2026-12-16",
+ "definition": "母数・帯・斜め配球の定義は t12-jef-stage3 / c02-gk-distribution-receiver と同一。Kitaharaは欠場 (左SBは Nonoka Nagao)。",
+ "kitahara_in_roster": false,
+ "nagao_in_roster": true,
+ "nojima": {
+  "n": 18,
+  "bands": {
+   "50m以上": 6,
+   "30m未満": 8,
+   "40〜50m": 3,
+   "30〜40m": 1
+  },
+  "receivers": {
+   "Mayu Otake": 1,
+   "null": 5,
+   "Daria Sokołowska": 3,
+   "Patrícia Barreiros": 2,
+   "Nonoka Nagao": 1,
+   "Riko Tsutsui": 2,
+   "Moe Tomoe": 1,
+   "Emma Viklund": 1,
+   "Aki Kiryu": 1,
+   "Sakurako Ohashi": 1
+  },
+  "nagao_receptions": 1,
+  "diag": [
+   {
+    "side": "ノジマ",
+    "minute": 72.0,
+    "dist": 35.17,
+    "band": "30〜40m",
+    "lat": 30.5,
+    "end_lx": -29.14,
+    "receiver": "Aki Kiryu",
+    "diag": true,
+    "diag_side": "右"
+   }
+  ]
+ },
+ "opponent": {
+  "n": 16,
+  "bands": {
+   "30m未満": 5,
+   "50m以上": 9,
+   "40〜50m": 2
+  }
+ },
+ "rows": [
+  {
+   "side": "ノジマ",
+   "minute": 5.9,
+   "dist": 60.3,
+   "band": "50m以上",
+   "lat": 9.84,
+   "end_lx": -15.99,
+   "receiver": "Mayu Otake",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 13.1,
+   "dist": 70.62,
+   "band": "50m以上",
+   "lat": 0.39,
+   "end_lx": -3.65,
+   "receiver": null,
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 19.4,
+   "dist": 14.31,
+   "band": "30m未満",
+   "lat": 10.58,
+   "end_lx": -15.08,
+   "receiver": "Daria Sokołowska",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 23.5,
+   "dist": 16.65,
+   "band": "30m未満",
+   "lat": 3.16,
+   "end_lx": 2.02,
+   "receiver": "Patrícia Barreiros",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 26.6,
+   "dist": 41.25,
+   "band": "40〜50m",
+   "lat": 34.31,
+   "end_lx": 35.47,
+   "receiver": "Nonoka Nagao",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 28.1,
+   "dist": 62.09,
+   "band": "50m以上",
+   "lat": 10.33,
+   "end_lx": -15.21,
+   "receiver": null,
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 28.9,
+   "dist": 12.97,
+   "band": "30m未満",
+   "lat": 10.9,
+   "end_lx": 5.94,
+   "receiver": "Patrícia Barreiros",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 30.3,
+   "dist": 24.74,
+   "band": "30m未満",
+   "lat": 24.68,
+   "end_lx": 15.35,
+   "receiver": "Riko Tsutsui",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 35.9,
+   "dist": 59.33,
+   "band": "50m以上",
+   "lat": 8.9,
+   "end_lx": 1.44,
+   "receiver": null,
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 41.3,
+   "dist": 45.82,
+   "band": "40〜50m",
+   "lat": 5.1,
+   "end_lx": -3.74,
+   "receiver": null,
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 45.6,
+   "dist": 18.76,
+   "band": "30m未満",
+   "lat": 17.63,
+   "end_lx": 11.36,
+   "receiver": "Riko Tsutsui",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 51.6,
+   "dist": 17.7,
+   "band": "30m未満",
+   "lat": 14.78,
+   "end_lx": -16.32,
+   "receiver": "Daria Sokołowska",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 54.6,
+   "dist": 57.1,
+   "band": "50m以上",
+   "lat": 1.08,
+   "end_lx": -0.92,
+   "receiver": "Moe Tomoe",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 59.6,
+   "dist": 43.96,
+   "band": "40〜50m",
+   "lat": 29.89,
+   "end_lx": 30.63,
+   "receiver": "Emma Viklund",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 72.0,
+   "dist": 35.17,
+   "band": "30〜40m",
+   "lat": 30.5,
+   "end_lx": -29.14,
+   "receiver": "Aki Kiryu",
+   "diag": true,
+   "diag_side": "右"
+  },
+  {
+   "side": "ノジマ",
+   "minute": 79.5,
+   "dist": 9.2,
+   "band": "30m未満",
+   "lat": 8.21,
+   "end_lx": 3.42,
+   "receiver": "Daria Sokołowska",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 84.1,
+   "dist": 13.22,
+   "band": "30m未満",
+   "lat": 6.62,
+   "end_lx": -4.48,
+   "receiver": "Sakurako Ohashi",
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "ノジマ",
+   "minute": 87.4,
+   "dist": 57.13,
+   "band": "50m以上",
+   "lat": 2.13,
+   "end_lx": -5.55,
+   "receiver": null,
+   "diag": false,
+   "diag_side": null
+  },
+  {
+   "side": "相手",
+   "minute": 4.4,
+   "dist": 8.78,
+   "band": "30m未満",
+   "lat": 8.73,
+   "end_lx": 14.39,
+   "receiver": "Hiromi Yoneda"
+  },
+  {
+   "side": "相手",
+   "minute": 15.5,
+   "dist": 10.2,
+   "band": "30m未満",
+   "lat": 10.16,
+   "end_lx": -15.5,
+   "receiver": "Lisa Ebert"
+  },
+  {
+   "side": "相手",
+   "minute": 20.3,
+   "dist": 59.25,
+   "band": "50m以上",
+   "lat": 16.27,
+   "end_lx": 9.94,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 32.8,
+   "dist": 18.5,
+   "band": "30m未満",
+   "lat": 18.5,
+   "end_lx": 13.16,
+   "receiver": "Hiromi Yoneda"
+  },
+  {
+   "side": "相手",
+   "minute": 39.0,
+   "dist": 57.9,
+   "band": "50m以上",
+   "lat": 2.03,
+   "end_lx": -7.19,
+   "receiver": "Wakana Fukuzawa"
+  },
+  {
+   "side": "相手",
+   "minute": 46.4,
+   "dist": 54.03,
+   "band": "50m以上",
+   "lat": 0.38,
+   "end_lx": -4.86,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 49.3,
+   "dist": 6.88,
+   "band": "30m未満",
+   "lat": 5.56,
+   "end_lx": -7.67,
+   "receiver": "Seira Ishitani"
+  },
+  {
+   "side": "相手",
+   "minute": 54.9,
+   "dist": 62.21,
+   "band": "50m以上",
+   "lat": 0.02,
+   "end_lx": 3.73,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 57.2,
+   "dist": 51.71,
+   "band": "50m以上",
+   "lat": 22.1,
+   "end_lx": 3.09,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 62.7,
+   "dist": 44.83,
+   "band": "40〜50m",
+   "lat": 20.69,
+   "end_lx": -9.3,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 65.3,
+   "dist": 64.91,
+   "band": "50m以上",
+   "lat": 26.34,
+   "end_lx": 21.24,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 78.5,
+   "dist": 54.6,
+   "band": "50m以上",
+   "lat": 25.6,
+   "end_lx": 21.25,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 80.5,
+   "dist": 44.69,
+   "band": "40〜50m",
+   "lat": 13.47,
+   "end_lx": 19.45,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 85.3,
+   "dist": 53.46,
+   "band": "50m以上",
+   "lat": 17.55,
+   "end_lx": -22.7,
+   "receiver": null
+  },
+  {
+   "side": "相手",
+   "minute": 88.2,
+   "dist": 22.17,
+   "band": "30m未満",
+   "lat": 4.34,
+   "end_lx": -2.26,
+   "receiver": "Lisa Ebert"
+  },
+  {
+   "side": "相手",
+   "minute": 91.9,
+   "dist": 53.49,
+   "band": "50m以上",
+   "lat": 8.39,
+   "end_lx": -13.72,
+   "receiver": null
+  }
+ ]
+}

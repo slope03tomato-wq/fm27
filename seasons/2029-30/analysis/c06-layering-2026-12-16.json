@@ -1,0 +1,224 @@
+{
+ "title": "C-06 層別: ロスト位置 (レーン帯・サード) とロスト前の保持の長さで下流を分ける",
+ "date": "2026-12-16",
+ "population": {
+  "nojima_losses": 880,
+  "opponent_losses": 891
+ },
+ "seg_tercile_cuts": {
+  "q1": 10.25,
+  "q2": 29.75
+ },
+ "by_lane": {
+  "nojima": {
+   "ハーフスペース": {
+    "n": 252,
+    "reached_pct": 37.3,
+    "shot_pct": 2.0,
+    "xg_per_loss": 0.0013
+   },
+   "ワイド": {
+    "n": 339,
+    "reached_pct": 25.4,
+    "shot_pct": 1.2,
+    "xg_per_loss": 0.0009
+   },
+   "中央": {
+    "n": 289,
+    "reached_pct": 37.4,
+    "shot_pct": 2.1,
+    "xg_per_loss": 0.0028
+   }
+  },
+  "opponent": {
+   "ハーフスペース": {
+    "n": 260,
+    "reached_pct": 48.8,
+    "shot_pct": 2.7,
+    "xg_per_loss": 0.0065
+   },
+   "ワイド": {
+    "n": 377,
+    "reached_pct": 44.6,
+    "shot_pct": 2.7,
+    "xg_per_loss": 0.0045
+   },
+   "中央": {
+    "n": 254,
+    "reached_pct": 48.4,
+    "shot_pct": 2.0,
+    "xg_per_loss": 0.0036
+   }
+  }
+ },
+ "by_third_lane": {
+  "nojima": {
+   "ファイナルサード×ハーフスペース": {
+    "n": 151,
+    "reached_pct": 20.5,
+    "shot_pct": 0.7,
+    "xg_per_loss": 0.0003
+   },
+   "ファイナルサード×ワイド": {
+    "n": 206,
+    "reached_pct": 14.6,
+    "shot_pct": 0.0,
+    "xg_per_loss": 0.0
+   },
+   "ファイナルサード×中央": {
+    "n": 177,
+    "reached_pct": 20.9,
+    "shot_pct": 0.6,
+    "xg_per_loss": 0.0003
+   },
+   "ミドルサード×ハーフスペース": {
+    "n": 89,
+    "reached_pct": 57.3,
+    "shot_pct": 4.5,
+    "xg_per_loss": 0.0031
+   },
+   "ミドルサード×ワイド": {
+    "n": 111,
+    "reached_pct": 30.6,
+    "shot_pct": 3.6,
+    "xg_per_loss": 0.0028
+   },
+   "ミドルサード×中央": {
+    "n": 104,
+    "reached_pct": 60.6,
+    "shot_pct": 3.8,
+    "xg_per_loss": 0.0046
+   },
+   "自陣サード×ハーフスペース": {
+    "n": 12,
+    "reached_pct": 100.0,
+    "shot_pct": 0.0,
+    "xg_per_loss": 0.0
+   },
+   "自陣サード×ワイド": {
+    "n": 22,
+    "reached_pct": 100.0,
+    "shot_pct": 0.0,
+    "xg_per_loss": 0.0
+   },
+   "自陣サード×中央": {
+    "n": 8,
+    "reached_pct": 100.0,
+    "shot_pct": 12.5,
+    "xg_per_loss": 0.0355
+   }
+  },
+  "opponent": {
+   "ファイナルサード×ハーフスペース": {
+    "n": 131,
+    "reached_pct": 28.2,
+    "shot_pct": 0.0,
+    "xg_per_loss": 0.0
+   },
+   "ファイナルサード×ワイド": {
+    "n": 173,
+    "reached_pct": 20.8,
+    "shot_pct": 0.6,
+    "xg_per_loss": 0.0006
+   },
+   "ファイナルサード×中央": {
+    "n": 118,
+    "reached_pct": 28.0,
+    "shot_pct": 0.8,
+    "xg_per_loss": 0.0026
+   },
+   "ミドルサード×ハーフスペース": {
+    "n": 114,
+    "reached_pct": 65.8,
+    "shot_pct": 3.5,
+    "xg_per_loss": 0.0096
+   },
+   "ミドルサード×ワイド": {
+    "n": 173,
+    "reached_pct": 58.4,
+    "shot_pct": 3.5,
+    "xg_per_loss": 0.0063
+   },
+   "ミドルサード×中央": {
+    "n": 123,
+    "reached_pct": 62.6,
+    "shot_pct": 1.6,
+    "xg_per_loss": 0.0023
+   },
+   "自陣サード×ハーフスペース": {
+    "n": 15,
+    "reached_pct": 100.0,
+    "shot_pct": 20.0,
+    "xg_per_loss": 0.0399
+   },
+   "自陣サード×ワイド": {
+    "n": 31,
+    "reached_pct": 100.0,
+    "shot_pct": 9.7,
+    "xg_per_loss": 0.0154
+   },
+   "自陣サード×中央": {
+    "n": 13,
+    "reached_pct": 100.0,
+    "shot_pct": 15.4,
+    "xg_per_loss": 0.0238
+   }
+  }
+ },
+ "by_seg": {
+  "nojima": {
+   "中": {
+    "n": 306,
+    "reached_pct": 32.4,
+    "shot_pct": 2.0,
+    "xg_per_loss": 0.0017
+   },
+   "短い": {
+    "n": 306,
+    "reached_pct": 42.8,
+    "shot_pct": 2.6,
+    "xg_per_loss": 0.003
+   },
+   "長い": {
+    "n": 268,
+    "reached_pct": 21.6,
+    "shot_pct": 0.4,
+    "xg_per_loss": 0.0
+   }
+  },
+  "opponent": {
+   "中": {
+    "n": 287,
+    "reached_pct": 44.3,
+    "shot_pct": 1.7,
+    "xg_per_loss": 0.0032
+   },
+   "短い": {
+    "n": 285,
+    "reached_pct": 59.3,
+    "shot_pct": 4.2,
+    "xg_per_loss": 0.0066
+   },
+   "長い": {
+    "n": 319,
+    "reached_pct": 38.2,
+    "shot_pct": 1.6,
+    "xg_per_loss": 0.0046
+   }
+  }
+ },
+ "overall": {
+  "nojima": {
+   "n": 880,
+   "reached_pct": 32.7,
+   "shot_pct": 1.7,
+   "xg_per_loss": 0.0016
+  },
+  "opponent": {
+   "n": 891,
+   "reached_pct": 46.9,
+   "shot_pct": 2.5,
+   "xg_per_loss": 0.0048
+  }
+ }
+}

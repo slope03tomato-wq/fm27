@@ -1,0 +1,1228 @@
+{
+ "definition": "保持系列の切替を開始とする定義は本ファイル冒頭のとおり。10秒窓・系列内のみ。",
+ "match": "2029-09-22",
+ "opponent": "RB Omiya Ardija",
+ "setpiece_excluded_starts": 0,
+ "attack_transition": {
+  "n": 99,
+  "by_zone": {
+   "自陣サード": 67,
+   "ミドルサード": 27,
+   "ファイナルサード": 5
+  },
+  "ft_rate_by_zone": {
+   "自陣サード": 0.0299,
+   "ミドルサード": 0.2963,
+   "ファイナルサード": 1.0
+  },
+  "shot_rate": 0.0101
+ },
+ "defence_transition": {
+  "n": 99,
+  "by_zone": {
+   "自陣サード": 9,
+   "ミドルサード": 51,
+   "ファイナルサード": 39
+  },
+  "opp_ft_rate_by_zone": {
+   "自陣サード": 1.0,
+   "ミドルサード": 0.5098,
+   "ファイナルサード": 0.0513
+  },
+  "opp_shot_rate": 0.0202
+ },
+ "rows": {
+  "attack": [
+   {
+    "start": 189,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 292,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 851,
+    "zone": "ファイナルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 1052,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 1152,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 1247,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 1462,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 1648,
+    "zone": "ミドルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 1813,
+    "zone": "ファイナルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 1867,
+    "zone": "ファイナルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 2134,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 2463,
+    "zone": "自陣サード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 2667,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 2761,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 2938,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 3234,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 3340,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 3862,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 3882,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 4178,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 4454,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 4930,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 4994,
+    "zone": "ミドルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 5308,
+    "zone": "ミドルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 5611,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 5860,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 5896,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 6058,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 6192,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 6784,
+    "zone": "ファイナルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 7715,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 7767,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 7822,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 8094,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 8489,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 8526,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 8575,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 8731,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 8768,
+    "zone": "ミドルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 8996,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 9093,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 9522,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 9595,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 9767,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 9940,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 10290,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 10572,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 10713,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 11100,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 11624,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 11931,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 11983,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 12033,
+    "zone": "ミドルサード",
+    "ft10": true,
+    "shot10": true
+   },
+   {
+    "start": 12221,
+    "zone": "ファイナルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 12525,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 13093,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 13344,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 13446,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 13597,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 13908,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 14284,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 14317,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 14471,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 14615,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 14730,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 14957,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 15381,
+    "zone": "ミドルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 15489,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 16025,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 16195,
+    "zone": "ミドルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 16658,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 16894,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 16959,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 17127,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 17195,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 17788,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 18056,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 18420,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 18618,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 18896,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 18942,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 19682,
+    "zone": "ミドルサード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 19789,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 20068,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 20242,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 20600,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 20647,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 20677,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 20695,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 20745,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 21040,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 21234,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 21614,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 22160,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 22255,
+    "zone": "ミドルサード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 22446,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 22789,
+    "zone": "自陣サード",
+    "ft10": true,
+    "shot10": false
+   },
+   {
+    "start": 22984,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   },
+   {
+    "start": 23021,
+    "zone": "自陣サード",
+    "ft10": false,
+    "shot10": false
+   }
+  ],
+  "defence": [
+   {
+    "start": 40,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 208,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 747,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 950,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 1110,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 1179,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 1452,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 1625,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 1805,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 1840,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 2019,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 2411,
+    "zone": "ファイナルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 2650,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 2679,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 2790,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 3021,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 3297,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 3573,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 3877,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 4162,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 4420,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 4700,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 4988,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 5267,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 5579,
+    "zone": "ファイナルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 5662,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 5890,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 5901,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 6117,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 6385,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 7479,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 7725,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 7772,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 7834,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 8104,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 8498,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 8542,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 8725,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 8738,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 8829,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 9021,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 9339,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 9543,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": true
+   },
+   {
+    "start": 9656,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 9846,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 10053,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 10490,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 10655,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 10856,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 11115,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 11771,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 11974,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 11997,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 12206,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 12406,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 13061,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 13242,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 13346,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 13523,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 13743,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 14136,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 14290,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 14358,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 14483,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 14668,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 14821,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 15367,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 15401,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 15648,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 16188,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 16217,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 16666,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 16920,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 17121,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 17189,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 17441,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 18029,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 18362,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 18424,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 18640,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 18915,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 19528,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 19721,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 20003,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 20094,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 20551,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 20610,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": true
+   },
+   {
+    "start": 20656,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 20690,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 20710,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 21007,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 21207,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 21372,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 22104,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 22214,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 22261,
+    "zone": "ミドルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 22718,
+    "zone": "ミドルサード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   },
+   {
+    "start": 22880,
+    "zone": "ファイナルサード",
+    "opp_ft10": false,
+    "opp_shot10": false
+   },
+   {
+    "start": 22987,
+    "zone": "自陣サード",
+    "opp_ft10": true,
+    "opp_shot10": false
+   }
+  ]
+ }
+}

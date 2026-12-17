@@ -1,0 +1,7301 @@
+{
+ "gate": {
+  "c_rows_in": 807,
+  "classified": 805,
+  "edge_excluded": 2,
+  "overlap_c0_and_truncated": 0
+ },
+ "summary": {
+  "ノジマ": {
+   "c0_保持なし": {
+    "n": 179,
+    "shot_rate": 0.0,
+    "xg_per_run": 0.0
+   },
+   "c1_即時喪失": {
+    "n": 54,
+    "shot_rate": 0.0556,
+    "xg_per_run": 0.0074
+   },
+   "c2_打ち切り": {
+    "n": 84,
+    "shot_rate": 0.0476,
+    "xg_per_run": 0.0087
+   },
+   "c3_保持継続": {
+    "n": 145,
+    "shot_rate": 0.1448,
+    "xg_per_run": 0.0173
+   }
+  },
+  "相手": {
+   "c0_保持なし": {
+    "n": 72,
+    "shot_rate": 0.0,
+    "xg_per_run": 0.0
+   },
+   "c1_即時喪失": {
+    "n": 34,
+    "shot_rate": 0.0882,
+    "xg_per_run": 0.0012
+   },
+   "c2_打ち切り": {
+    "n": 79,
+    "shot_rate": 0.0633,
+    "xg_per_run": 0.0046
+   },
+   "c3_保持継続": {
+    "n": 158,
+    "shot_rate": 0.1013,
+    "xg_per_run": 0.0128
+   }
+  }
+ },
+ "rows": [
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 50.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 9.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 16.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 52.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 15.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 34.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 8.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 60.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 46.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 14.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 29.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 12.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 25.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 15.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 14.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 29.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 36.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 69.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 11.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 15.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 8.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 8.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 17.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 11.25,
+   "shot_main": true,
+   "xg_main": 0.0862,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 32.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 32.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-08-26",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 40.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 49.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 102.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 102.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 68.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 25.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 33.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 42.5,
+   "shot_main": true,
+   "xg_main": 0.0352,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 4.75,
+   "shot_main": true,
+   "xg_main": 0.0352,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 42.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 8.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 31.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 126.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 22.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 40.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 34.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 25.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 89.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 46.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 26.25,
+   "shot_main": true,
+   "xg_main": 0.1256,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 41.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 39.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 14.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 15.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 7.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 3.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 41.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 23.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 26.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 21.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 49.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 36.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 11.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 10.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 3.5,
+   "shot_main": true,
+   "xg_main": 0.1224,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 135.5,
+   "shot_main": true,
+   "xg_main": 0.0238,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 25.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-01",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 2.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 10.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 26.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 22.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 34.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 6.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 21.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 8.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 6.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 76.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 75.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 73.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 77.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 6.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 30.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 11.25,
+   "shot_main": true,
+   "xg_main": 0.0329,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 12.5,
+   "shot_main": true,
+   "xg_main": 0.0329,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 31.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 31.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": true,
+   "xg_main": 0.0652,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 15.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 41.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 13.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 22.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 89.25,
+   "shot_main": true,
+   "xg_main": 0.322,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 89.25,
+   "shot_main": true,
+   "xg_main": 0.322,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 49.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 50.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 32.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 14.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 20.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 69.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 34.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 36.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 94.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-16",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 94.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 24.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 51.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 3.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 31.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 41.0,
+   "shot_main": true,
+   "xg_main": 0.0304,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 30.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 55.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 8.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 6.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 26.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 47.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 35.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 35.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 29.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 40.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 22.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 26.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 26.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 3.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 16.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 35.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 8.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 26.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 31.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 34.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 51.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 38.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 53.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 46.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 56.75,
+   "shot_main": true,
+   "xg_main": 0.0086,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 71.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 24.5,
+   "shot_main": true,
+   "xg_main": 0.1956,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 109.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 97.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 97.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 97.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 23.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-22",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 22.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 18.25,
+   "shot_main": true,
+   "xg_main": 0.164,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 9.75,
+   "shot_main": true,
+   "xg_main": 0.164,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 6.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 14.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.5,
+   "shot_main": true,
+   "xg_main": 0.0194,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 6.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 11.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 20.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 6.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 57.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 10.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 10.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 19.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 5.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 24.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 2.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 27.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 27.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 35.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 20.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 25.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 25.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 9.75,
+   "shot_main": true,
+   "xg_main": 0.0531,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 7.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 7.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 26.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 24.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 24.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 62.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.75,
+   "shot_main": true,
+   "xg_main": 0.2432,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 32.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 55.5,
+   "shot_main": true,
+   "xg_main": 0.0104,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 44.5,
+   "shot_main": true,
+   "xg_main": 0.0104,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 10.25,
+   "shot_main": true,
+   "xg_main": 0.0104,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 78.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 14.25,
+   "shot_main": true,
+   "xg_main": 0.3073,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-09-26",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-09-26",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 3.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 4.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 3.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 8.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 30.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 24.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 36.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 17.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 63.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 68.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 65.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 64.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 76.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 35.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 35.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 4.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 51.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 14.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 13.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 39.5,
+   "shot_main": true,
+   "xg_main": 0.468,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 33.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 7.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 30.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 58.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 58.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 59.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 55.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 2.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 13.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 55.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 45.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 30.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-07",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 12.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 13.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 20.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 13.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 6.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 34.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 38.75,
+   "shot_main": true,
+   "xg_main": 0.1787,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 6.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 11.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 71.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 71.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 5.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.25,
+   "shot_main": true,
+   "xg_main": 0.2838,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 50.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 19.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.25,
+   "shot_main": true,
+   "xg_main": 0.0253,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 98.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 98.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 81.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 2.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 55.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 34.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 34.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 12.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 42.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 27.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 35.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 37.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 54.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 26.75,
+   "shot_main": true,
+   "xg_main": 0.5027,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 102.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-13",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 2.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 51.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 50.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 22.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 18.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 15.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 9.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 40.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 31.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 85.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 38.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 60.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 13.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 19.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 20.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 6.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 6.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 19.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 43.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 4.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 35.5,
+   "shot_main": true,
+   "xg_main": 0.3576,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 53.0,
+   "shot_main": true,
+   "xg_main": 0.1962,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 20.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 19.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 57.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 39.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 84.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 31.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 49.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 72.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 68.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 68.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 20.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 37.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 24.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 6.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 27.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 25.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 34.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-20",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 7.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 12.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 10.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 36.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 15.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 21.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 24.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 24.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 48.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 13.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 61.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 51.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 43.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 30.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 10.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 29.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 6.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 55.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 27.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 6.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 9.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 21.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 77.25,
+   "shot_main": true,
+   "xg_main": 0.3846,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 2.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 34.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 27.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 25.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-24",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 16.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 27.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 5.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 22.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": true,
+   "xg_main": 0.0936,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 3.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 3.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 35.0,
+   "shot_main": true,
+   "xg_main": 0.0302,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 31.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 31.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 22.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 22.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 22.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 65.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 2.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 28.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 19.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 19.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 19.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 65.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": true,
+   "xg_main": 0.0125,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 40.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 8.25,
+   "shot_main": true,
+   "xg_main": 0.144,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 55.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 45.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-27",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 36.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 14.5,
+   "shot_main": true,
+   "xg_main": 0.1148,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 29.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 36.25,
+   "shot_main": true,
+   "xg_main": 0.002,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": true,
+   "xg_main": 0.002,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 44.75,
+   "shot_main": true,
+   "xg_main": 0.0495,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 26.75,
+   "shot_main": true,
+   "xg_main": 0.0495,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 8.75,
+   "shot_main": true,
+   "xg_main": 0.0495,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 2.5,
+   "shot_main": true,
+   "xg_main": 0.0495,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 24.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 26.75,
+   "shot_main": true,
+   "xg_main": 0.047,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 2.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": true,
+   "xg_main": 0.0082,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 20.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 10.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 23.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 22.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 32.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 47.5,
+   "shot_main": true,
+   "xg_main": 0.0257,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 5.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 69.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 13.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 20.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 18.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 5.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 8.5,
+   "shot_main": true,
+   "xg_main": 0.0181,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 21.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 31.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 48.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 99.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 98.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 98.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 98.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 13.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 11.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 12.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 28.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-10-31",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 32.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 38.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 15.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 5.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 34.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 25.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 18.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 6.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 24.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 16.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 57.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 54.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 26.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 26.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 14.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 2.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 40.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 17.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 13.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 13.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 24.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 50.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 7.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 10.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 1.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c1_即時喪失",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 10.0,
+   "shot_main": true,
+   "xg_main": 0.1495,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 4.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 7.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 50.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 31.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 9.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 45.25,
+   "shot_main": true,
+   "xg_main": 0.1172,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 70.0,
+   "shot_main": true,
+   "xg_main": 0.0436,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 52.25,
+   "shot_main": true,
+   "xg_main": 0.0436,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 23.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 46.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 27.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 22.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c2_打ち切り",
+   "series_sec": 44.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 9.25,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 43.5,
+   "shot_main": true,
+   "xg_main": 0.1022,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 42.5,
+   "shot_main": true,
+   "xg_main": 0.1022,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c2_打ち切り",
+   "series_sec": 35.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": true
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 7.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c3_保持継続",
+   "series_sec": 24.75,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "ノジマ",
+   "cls": "c3_保持継続",
+   "series_sec": 53.5,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  },
+  {
+   "date": "2029-11-03",
+   "side": "相手",
+   "cls": "c0_保持なし",
+   "series_sec": 0.0,
+   "shot_main": false,
+   "xg_main": 0,
+   "truncated": false
+  }
+ ]
+}
