@@ -1,0 +1,53 @@
+{
+ "date": "2029-10-31",
+ "opponent": "ジェフユナイテッド市原・千葉レディース",
+ "xg_diag": {
+  "shots": 12,
+  "xg_steps": 12,
+  "matched": 12,
+  "delay_frames": [
+   3,
+   7,
+   59,
+   52,
+   80,
+   4,
+   13,
+   15,
+   53,
+   14,
+   3,
+   65
+  ],
+  "step_before_shot": 0,
+  "unmatched_steps": 0
+ },
+ "opponent_open_phases_total": 108,
+ "by_score": {
+  "ビハインド": {
+   "phases": 13,
+   "shot_phases": 0,
+   "shots": 0,
+   "xg": 0,
+   "goals": null
+  },
+  "同点": {
+   "phases": 63,
+   "shot_phases": 6,
+   "shots": 6,
+   "xg": 0.6989,
+   "goals": null
+  },
+  "リード": {
+   "phases": 32,
+   "shot_phases": 3,
+   "shots": 3,
+   "xg": 0.3561,
+   "goals": null
+  }
+ },
+ "baseline_behind_phases": 99,
+ "gate": 200,
+ "new_behind_total": 112,
+ "note": "goalsは未集計（LP系イベントにゴールフラグが無いため。0ではない）。シュートとxGはオープン区間内のみで、セットプレー由来は除外区間方式で外れている。ビハインド局面の進捗は 99+13=112/200。"
+}

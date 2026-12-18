@@ -1,0 +1,3490 @@
+{
+ "c02": {
+  "all": {
+   "n": 248,
+   "line_ay_median": 6.62,
+   "lb_dist_median": 33.44,
+   "lb_lx_median": 25.66,
+   "lb_nearest_median": 9.43,
+   "to_lb": 17
+  },
+  "diagonal": {
+   "n": 13,
+   "line_ay_median": 7.25,
+   "lb_dist_median": 32.73,
+   "lb_lx_median": 28.13,
+   "lb_nearest_median": 19.77,
+   "to_lb": 11
+  },
+  "other": {
+   "n": 235,
+   "line_ay_median": 6.6,
+   "lb_dist_median": 33.44,
+   "lb_lx_median": 25.21,
+   "lb_nearest_median": 8.97,
+   "to_lb": 6
+  },
+  "diagonal_by_match": {
+   "2029-08-26": 1,
+   "2029-09-26": 3,
+   "2029-10-07": 5,
+   "2029-10-13": 1,
+   "2029-10-24": 2,
+   "2029-11-03": 1
+  }
+ },
+ "c02_rows": [
+  {
+   "date": "2029-08-26",
+   "dist": 11.13,
+   "lat": 11.12,
+   "diagonal": false,
+   "line_ay": 7.55,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 35.3,
+    "ay": -30.02,
+    "dist_from_gk": 38.66,
+    "nearest_opp_m": 19.53
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 11.66,
+   "lat": 8.87,
+   "diagonal": false,
+   "line_ay": 6.06,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.82,
+    "ay": -32.13,
+    "dist_from_gk": 33.77,
+    "nearest_opp_m": 5.35
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 43.36,
+   "lat": 4.77,
+   "diagonal": false,
+   "line_ay": 7.85,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 10.51,
+    "ay": -13.63,
+    "dist_from_gk": 36.43,
+    "nearest_opp_m": 10.2
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 16.71,
+   "lat": 11.56,
+   "diagonal": false,
+   "line_ay": 4.64,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 14.12,
+    "ay": -27.09,
+    "dist_from_gk": 26.86,
+    "nearest_opp_m": 16.09
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 13.62,
+   "lat": 6.58,
+   "diagonal": false,
+   "line_ay": 15.65,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.6,
+    "ay": -16.11,
+    "dist_from_gk": 35.38,
+    "nearest_opp_m": 21.44
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 19.16,
+   "lat": 13.22,
+   "diagonal": false,
+   "line_ay": 12.21,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.16,
+    "ay": -17.05,
+    "dist_from_gk": 34.74,
+    "nearest_opp_m": 15.23
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 13.48,
+   "lat": 2.51,
+   "diagonal": false,
+   "line_ay": 10.19,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.29,
+    "ay": -17.72,
+    "dist_from_gk": 34.22,
+    "nearest_opp_m": 17.45
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 19.54,
+   "lat": 13.51,
+   "diagonal": false,
+   "line_ay": 0.43,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 13.86,
+    "ay": -34.83,
+    "dist_from_gk": 21.22,
+    "nearest_opp_m": 10.82
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 35.17,
+   "lat": 22.62,
+   "diagonal": true,
+   "line_ay": 7.48,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 22.75,
+    "ay": -19.66,
+    "dist_from_gk": 33.86,
+    "nearest_opp_m": 10.72
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 57.42,
+   "lat": 4.19,
+   "diagonal": false,
+   "line_ay": 7.68,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 22.93,
+    "ay": -21.69,
+    "dist_from_gk": 28.29,
+    "nearest_opp_m": 6.85
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 11.55,
+   "lat": 8.89,
+   "diagonal": false,
+   "line_ay": 4.7,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 19.93,
+    "ay": -32.97,
+    "dist_from_gk": 26.71,
+    "nearest_opp_m": 16.8
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 19.75,
+   "lat": 16.15,
+   "diagonal": false,
+   "line_ay": 8.85,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.2,
+    "ay": -4.28,
+    "dist_from_gk": 39.69,
+    "nearest_opp_m": 4.39
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 63.71,
+   "lat": 10.66,
+   "diagonal": false,
+   "line_ay": 5.31,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 35.5,
+    "ay": -25.95,
+    "dist_from_gk": 30.75,
+    "nearest_opp_m": 5.81
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 50.33,
+   "lat": 4.49,
+   "diagonal": false,
+   "line_ay": 7.85,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 11.49,
+    "ay": -12.71,
+    "dist_from_gk": 37.52,
+    "nearest_opp_m": 10.69
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 48.81,
+   "lat": 19.78,
+   "diagonal": false,
+   "line_ay": 8.11,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 13.01,
+    "ay": -14.33,
+    "dist_from_gk": 35.88,
+    "nearest_opp_m": 7.62
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 12.98,
+   "lat": 3.87,
+   "diagonal": false,
+   "line_ay": 4.58,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 14.06,
+    "ay": -30.92,
+    "dist_from_gk": 27.04,
+    "nearest_opp_m": 4.25
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 45.15,
+   "lat": 8.01,
+   "diagonal": false,
+   "line_ay": 8.85,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 10.41,
+    "ay": -13.81,
+    "dist_from_gk": 36.13,
+    "nearest_opp_m": 10.04
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 56.47,
+   "lat": 10.99,
+   "diagonal": false,
+   "line_ay": 6.61,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.96,
+    "ay": -20.64,
+    "dist_from_gk": 30.36,
+    "nearest_opp_m": 6.46
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 11.47,
+   "lat": 6.15,
+   "diagonal": false,
+   "line_ay": 5.13,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 17.8,
+    "ay": -20.11,
+    "dist_from_gk": 30.09,
+    "nearest_opp_m": 13.68
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 50.05,
+   "lat": 2.31,
+   "diagonal": false,
+   "line_ay": 9.15,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 11.5,
+    "ay": -12.73,
+    "dist_from_gk": 37.66,
+    "nearest_opp_m": 10.19
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 65.37,
+   "lat": 1.51,
+   "diagonal": false,
+   "line_ay": 6.65,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 34.15,
+    "ay": -28.6,
+    "dist_from_gk": 36.18,
+    "nearest_opp_m": 8.78
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 11.36,
+   "lat": 8.4,
+   "diagonal": false,
+   "line_ay": 5.28,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 20.33,
+    "ay": -32.28,
+    "dist_from_gk": 33.41,
+    "nearest_opp_m": 9.83
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 11.63,
+   "lat": 11.61,
+   "diagonal": false,
+   "line_ay": 7.15,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.0,
+    "ay": -37.2,
+    "dist_from_gk": 30.79,
+    "nearest_opp_m": 20.47
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 21.98,
+   "lat": 13.44,
+   "diagonal": false,
+   "line_ay": 19.82,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.82,
+    "ay": -5.77,
+    "dist_from_gk": 46.46,
+    "nearest_opp_m": 7.33
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 16.63,
+   "lat": 5.47,
+   "diagonal": false,
+   "line_ay": 7.58,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 12.03,
+    "ay": -26.02,
+    "dist_from_gk": 17.95,
+    "nearest_opp_m": 14.48
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 11.14,
+   "lat": 11.13,
+   "diagonal": false,
+   "line_ay": 7.85,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 11.87,
+   "lat": 9.07,
+   "diagonal": false,
+   "line_ay": 5.47,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 18.49,
+   "lat": 17.61,
+   "diagonal": false,
+   "line_ay": 4.99,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 21.77,
+   "lat": 19.52,
+   "diagonal": false,
+   "line_ay": 4.25,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-08-26",
+   "dist": 19.23,
+   "lat": 10.81,
+   "diagonal": false,
+   "line_ay": 8.67,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 70.39,
+   "lat": 11.77,
+   "diagonal": false,
+   "line_ay": 9.05,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.0,
+    "ay": -25.16,
+    "dist_from_gk": 31.69,
+    "nearest_opp_m": 12.37
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 48.44,
+   "lat": 1.93,
+   "diagonal": false,
+   "line_ay": 9.56,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 11.55,
+    "ay": -11.99,
+    "dist_from_gk": 37.9,
+    "nearest_opp_m": 9.05
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 63.66,
+   "lat": 10.97,
+   "diagonal": false,
+   "line_ay": 8.06,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.84,
+    "ay": -25.15,
+    "dist_from_gk": 35.85,
+    "nearest_opp_m": 9.93
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 57.03,
+   "lat": 8.85,
+   "diagonal": false,
+   "line_ay": 6.65,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.6,
+    "ay": -24.86,
+    "dist_from_gk": 35.67,
+    "nearest_opp_m": 15.14
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 10.86,
+   "lat": 10.83,
+   "diagonal": false,
+   "line_ay": 6.16,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 33.66,
+    "ay": -29.82,
+    "dist_from_gk": 37.08,
+    "nearest_opp_m": 15.28
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 55.12,
+   "lat": 10.73,
+   "diagonal": false,
+   "line_ay": 8.63,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 9.94,
+    "ay": -13.64,
+    "dist_from_gk": 35.83,
+    "nearest_opp_m": 10.64
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 13.38,
+   "lat": 13.38,
+   "diagonal": false,
+   "line_ay": 6.86,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.28,
+    "ay": -37.16,
+    "dist_from_gk": 28.92,
+    "nearest_opp_m": 18.31
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 8.11,
+   "lat": 6.93,
+   "diagonal": false,
+   "line_ay": 5.21,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 24.45,
+    "ay": -29.04,
+    "dist_from_gk": 19.5,
+    "nearest_opp_m": 16.51
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 11.11,
+   "lat": 5.51,
+   "diagonal": false,
+   "line_ay": 5.17,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.47,
+    "ay": -30.53,
+    "dist_from_gk": 23.25,
+    "nearest_opp_m": 14.38
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 16.53,
+   "lat": 7.95,
+   "diagonal": false,
+   "line_ay": 5.29,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 12.7,
+    "ay": -26.71,
+    "dist_from_gk": 29.67,
+    "nearest_opp_m": 14.49
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 15.63,
+   "lat": 15.43,
+   "diagonal": false,
+   "line_ay": 7.36,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.77,
+    "ay": -30.53,
+    "dist_from_gk": 27.94,
+    "nearest_opp_m": 13.91
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 62.45,
+   "lat": 2.5,
+   "diagonal": false,
+   "line_ay": 8.79,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 12.65,
+    "ay": -14.09,
+    "dist_from_gk": 35.55,
+    "nearest_opp_m": 9.19
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 9.89,
+   "lat": 0.12,
+   "diagonal": false,
+   "line_ay": 5.05,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 16.04,
+    "ay": -31.04,
+    "dist_from_gk": 26.81,
+    "nearest_opp_m": 8.68
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 9.0,
+   "lat": 6.6,
+   "diagonal": false,
+   "line_ay": 11.57,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.2,
+    "ay": -23.6,
+    "dist_from_gk": 33.4,
+    "nearest_opp_m": 19.26
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 39.2,
+   "lat": 18.75,
+   "diagonal": false,
+   "line_ay": 6.76,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.0,
+    "ay": -22.88,
+    "dist_from_gk": 37.08,
+    "nearest_opp_m": 9.67
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 59.37,
+   "lat": 1.04,
+   "diagonal": false,
+   "line_ay": 5.18,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-01",
+   "dist": 54.99,
+   "lat": 7.94,
+   "diagonal": false,
+   "line_ay": 3.69,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 14.12,
+   "lat": 6.06,
+   "diagonal": false,
+   "line_ay": -1.57,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 15.33,
+    "ay": -32.52,
+    "dist_from_gk": 21.14,
+    "nearest_opp_m": 1.77
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 12.97,
+   "lat": 12.94,
+   "diagonal": false,
+   "line_ay": 7.65,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 35.4,
+    "ay": -29.92,
+    "dist_from_gk": 38.82,
+    "nearest_opp_m": 22.3
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 8.32,
+   "lat": 5.76,
+   "diagonal": false,
+   "line_ay": 5.08,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 19.6,
+    "ay": -42.7,
+    "dist_from_gk": 20.38,
+    "nearest_opp_m": 2.85
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 13.43,
+   "lat": 13.42,
+   "diagonal": false,
+   "line_ay": 8.75,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 34.93,
+    "ay": -30.34,
+    "dist_from_gk": 38.19,
+    "nearest_opp_m": 22.26
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 13.79,
+   "lat": 9.75,
+   "diagonal": false,
+   "line_ay": 4.61,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 22.39,
+    "ay": -26.06,
+    "dist_from_gk": 30.6,
+    "nearest_opp_m": 6.49
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 58.8,
+   "lat": 2.24,
+   "diagonal": false,
+   "line_ay": 3.81,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 22.34,
+    "ay": -32.6,
+    "dist_from_gk": 27.95,
+    "nearest_opp_m": 8.71
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 40.1,
+   "lat": 34.82,
+   "diagonal": false,
+   "line_ay": -0.09,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 20.21,
+    "ay": -45.94,
+    "dist_from_gk": 16.9,
+    "nearest_opp_m": 12.84
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 37.91,
+   "lat": 4.0,
+   "diagonal": false,
+   "line_ay": 9.01,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 13.7,
+    "ay": -13.73,
+    "dist_from_gk": 36.73,
+    "nearest_opp_m": 12.45
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 16.35,
+   "lat": 8.92,
+   "diagonal": false,
+   "line_ay": 8.51,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 31.82,
+    "ay": -18.99,
+    "dist_from_gk": 41.06,
+    "nearest_opp_m": 11.42
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 22.36,
+   "lat": 18.26,
+   "diagonal": false,
+   "line_ay": 7.78,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 21.38,
+    "ay": -26.05,
+    "dist_from_gk": 30.69,
+    "nearest_opp_m": 4.9
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 63.03,
+   "lat": 10.88,
+   "diagonal": false,
+   "line_ay": 7.95,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.14,
+    "ay": -26.23,
+    "dist_from_gk": 33.74,
+    "nearest_opp_m": 5.06
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 18.18,
+   "lat": 17.9,
+   "diagonal": false,
+   "line_ay": 8.15,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.85,
+    "ay": -28.87,
+    "dist_from_gk": 30.62,
+    "nearest_opp_m": 11.84
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 62.98,
+   "lat": 15.18,
+   "diagonal": false,
+   "line_ay": 7.58,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.66,
+    "ay": -27.8,
+    "dist_from_gk": 32.78,
+    "nearest_opp_m": 2.62
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 12.17,
+   "lat": 10.93,
+   "diagonal": false,
+   "line_ay": 4.68,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.5,
+    "ay": -24.22,
+    "dist_from_gk": 36.37,
+    "nearest_opp_m": 3.09
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 10.73,
+   "lat": 9.79,
+   "diagonal": false,
+   "line_ay": 5.32,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.24,
+    "ay": -25.32,
+    "dist_from_gk": 34.59,
+    "nearest_opp_m": 4.43
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 9.53,
+   "lat": 9.45,
+   "diagonal": false,
+   "line_ay": 9.35,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.4,
+    "ay": -25.15,
+    "dist_from_gk": 40.34,
+    "nearest_opp_m": 8.15
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 58.56,
+   "lat": 2.36,
+   "diagonal": false,
+   "line_ay": 8.88,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 15.2,
+    "ay": -12.23,
+    "dist_from_gk": 38.53,
+    "nearest_opp_m": 12.86
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 7.03,
+   "lat": 5.62,
+   "diagonal": false,
+   "line_ay": 5.44,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 14.33,
+    "ay": -25.41,
+    "dist_from_gk": 19.68,
+    "nearest_opp_m": 11.89
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 21.69,
+   "lat": 21.19,
+   "diagonal": false,
+   "line_ay": 6.64,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.98,
+    "ay": -32.08,
+    "dist_from_gk": 33.76,
+    "nearest_opp_m": 6.59
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 64.87,
+   "lat": 11.21,
+   "diagonal": false,
+   "line_ay": 7.45,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.34,
+    "ay": -29.54,
+    "dist_from_gk": 28.01,
+    "nearest_opp_m": 7.66
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 64.92,
+   "lat": 11.21,
+   "diagonal": false,
+   "line_ay": 7.05,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 33.57,
+    "ay": -27.09,
+    "dist_from_gk": 33.44,
+    "nearest_opp_m": 4.57
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 18.41,
+   "lat": 8.73,
+   "diagonal": false,
+   "line_ay": 8.45,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 16.78,
+    "ay": -24.91,
+    "dist_from_gk": 28.35,
+    "nearest_opp_m": 7.5
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 68.12,
+   "lat": 0.02,
+   "diagonal": false,
+   "line_ay": 7.05,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 33.07,
+    "ay": -29.61,
+    "dist_from_gk": 27.83,
+    "nearest_opp_m": 4.52
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 11.96,
+   "lat": 8.5,
+   "diagonal": false,
+   "line_ay": 12.4,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 19.0,
+   "lat": 13.96,
+   "diagonal": false,
+   "line_ay": 5.47,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 12.51,
+   "lat": 12.49,
+   "diagonal": false,
+   "line_ay": 7.53,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 46.31,
+   "lat": 0.4,
+   "diagonal": false,
+   "line_ay": 7.95,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-16",
+   "dist": 24.6,
+   "lat": 17.72,
+   "diagonal": false,
+   "line_ay": 8.95,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 40.87,
+   "lat": 31.38,
+   "diagonal": false,
+   "line_ay": -1.26,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 17.65,
+    "ay": -36.48,
+    "dist_from_gk": 24.9,
+    "nearest_opp_m": 4.31
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 22.95,
+   "lat": 2.44,
+   "diagonal": false,
+   "line_ay": 6.67,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.38,
+    "ay": -30.14,
+    "dist_from_gk": 32.3,
+    "nearest_opp_m": 6.79
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 21.91,
+   "lat": 1.79,
+   "diagonal": false,
+   "line_ay": 26.05,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.37,
+    "ay": -0.28,
+    "dist_from_gk": 48.88,
+    "nearest_opp_m": 9.43
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 10.22,
+   "lat": 10.22,
+   "diagonal": false,
+   "line_ay": 7.55,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 35.47,
+    "ay": -29.65,
+    "dist_from_gk": 38.98,
+    "nearest_opp_m": 20.84
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 15.95,
+   "lat": 14.54,
+   "diagonal": false,
+   "line_ay": 5.99,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 21.45,
+    "ay": -22.86,
+    "dist_from_gk": 36.39,
+    "nearest_opp_m": 8.79
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 60.45,
+   "lat": 2.43,
+   "diagonal": false,
+   "line_ay": 9.25,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 13.91,
+    "ay": -13.43,
+    "dist_from_gk": 37.02,
+    "nearest_opp_m": 6.29
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 49.31,
+   "lat": 4.28,
+   "diagonal": false,
+   "line_ay": 10.15,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 13.5,
+    "ay": -13.93,
+    "dist_from_gk": 36.39,
+    "nearest_opp_m": 7.79
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 20.06,
+   "lat": 5.44,
+   "diagonal": false,
+   "line_ay": 3.48,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.56,
+    "ay": -26.85,
+    "dist_from_gk": 19.23,
+    "nearest_opp_m": 10.33
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 13.01,
+   "lat": 12.99,
+   "diagonal": false,
+   "line_ay": 7.64,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 41.89,
+   "lat": 5.6,
+   "diagonal": false,
+   "line_ay": 9.31,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 53.31,
+   "lat": 9.52,
+   "diagonal": false,
+   "line_ay": 0.96,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 22.91,
+   "lat": 8.57,
+   "diagonal": false,
+   "line_ay": 20.73,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-22",
+   "dist": 17.03,
+   "lat": 14.17,
+   "diagonal": false,
+   "line_ay": 9.73,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 10.89,
+   "lat": 10.86,
+   "diagonal": false,
+   "line_ay": 10.23,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 13.37,
+    "ay": -28.36,
+    "dist_from_gk": 15.54,
+    "nearest_opp_m": 9.56
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 41.41,
+   "lat": 32.13,
+   "diagonal": false,
+   "line_ay": 7.89,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 33.7,
+    "ay": -29.8,
+    "dist_from_gk": 36.94,
+    "nearest_opp_m": 23.6
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 39.21,
+   "lat": 32.89,
+   "diagonal": true,
+   "line_ay": 7.46,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 33.8,
+    "ay": -29.7,
+    "dist_from_gk": 37.26,
+    "nearest_opp_m": 22.89
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 14.92,
+   "lat": 7.04,
+   "diagonal": false,
+   "line_ay": 3.66,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.78,
+    "ay": -26.97,
+    "dist_from_gk": 29.38,
+    "nearest_opp_m": 6.26
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 56.95,
+   "lat": 1.1,
+   "diagonal": false,
+   "line_ay": 6.96,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.3,
+    "ay": -24.0,
+    "dist_from_gk": 33.09,
+    "nearest_opp_m": 7.78
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 53.77,
+   "lat": 3.66,
+   "diagonal": false,
+   "line_ay": 8.16,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.7,
+    "ay": -24.58,
+    "dist_from_gk": 33.59,
+    "nearest_opp_m": 8.97
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 58.77,
+   "lat": 9.62,
+   "diagonal": false,
+   "line_ay": 9.06,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 20.03,
+    "ay": -22.27,
+    "dist_from_gk": 30.23,
+    "nearest_opp_m": 8.52
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 56.37,
+   "lat": 2.29,
+   "diagonal": false,
+   "line_ay": 7.36,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 14.21,
+    "ay": -12.68,
+    "dist_from_gk": 37.33,
+    "nearest_opp_m": 7.46
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 16.61,
+   "lat": 12.58,
+   "diagonal": false,
+   "line_ay": 5.41,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.07,
+    "ay": -33.31,
+    "dist_from_gk": 27.28,
+    "nearest_opp_m": 2.77
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 38.0,
+   "lat": 31.77,
+   "diagonal": true,
+   "line_ay": 7.66,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 33.77,
+    "ay": -29.72,
+    "dist_from_gk": 37.22,
+    "nearest_opp_m": 23.71
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 61.11,
+   "lat": 0.01,
+   "diagonal": false,
+   "line_ay": 7.93,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.37,
+    "ay": -24.18,
+    "dist_from_gk": 36.36,
+    "nearest_opp_m": 12.33
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 19.97,
+   "lat": 17.94,
+   "diagonal": false,
+   "line_ay": 8.44,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 16.98,
+    "ay": -21.23,
+    "dist_from_gk": 29.2,
+    "nearest_opp_m": 7.26
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 18.65,
+   "lat": 15.11,
+   "diagonal": false,
+   "line_ay": -0.86,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 24.78,
+    "ay": -32.34,
+    "dist_from_gk": 28.71,
+    "nearest_opp_m": 5.51
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 20.39,
+   "lat": 19.91,
+   "diagonal": false,
+   "line_ay": 5.74,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.81,
+    "ay": -29.84,
+    "dist_from_gk": 31.68,
+    "nearest_opp_m": 11.54
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 19.28,
+   "lat": 16.23,
+   "diagonal": false,
+   "line_ay": 5.75,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 24.71,
+    "ay": -29.84,
+    "dist_from_gk": 32.92,
+    "nearest_opp_m": 6.98
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 36.67,
+   "lat": 29.68,
+   "diagonal": true,
+   "line_ay": 7.4,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 32.9,
+    "ay": -30.6,
+    "dist_from_gk": 36.04,
+    "nearest_opp_m": 23.18
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 21.26,
+   "lat": 18.62,
+   "diagonal": false,
+   "line_ay": 7.32,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.6,
+    "ay": -22.03,
+    "dist_from_gk": 31.8,
+    "nearest_opp_m": 6.67
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 7.59,
+   "lat": 5.57,
+   "diagonal": false,
+   "line_ay": 0.92,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 45.45,
+   "lat": 7.65,
+   "diagonal": false,
+   "line_ay": 8.6,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 13.51,
+   "lat": 13.47,
+   "diagonal": false,
+   "line_ay": 5.38,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 61.74,
+   "lat": 0.0,
+   "diagonal": false,
+   "line_ay": 7.46,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 55.42,
+   "lat": 2.25,
+   "diagonal": false,
+   "line_ay": 7.18,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 53.64,
+   "lat": 31.76,
+   "diagonal": false,
+   "line_ay": 3.25,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 11.08,
+   "lat": 10.95,
+   "diagonal": false,
+   "line_ay": -0.0,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 23.46,
+   "lat": 21.34,
+   "diagonal": false,
+   "line_ay": 5.53,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 19.46,
+   "lat": 17.0,
+   "diagonal": false,
+   "line_ay": 5.74,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 62.96,
+   "lat": 2.51,
+   "diagonal": false,
+   "line_ay": 8.08,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 53.25,
+   "lat": 9.22,
+   "diagonal": false,
+   "line_ay": 1.48,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-09-26",
+   "dist": 20.9,
+   "lat": 16.69,
+   "diagonal": false,
+   "line_ay": 0.39,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 59.56,
+   "lat": 8.66,
+   "diagonal": false,
+   "line_ay": 6.16,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.36,
+    "ay": -22.77,
+    "dist_from_gk": 34.68,
+    "nearest_opp_m": 17.66
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 28.7,
+   "lat": 7.67,
+   "diagonal": false,
+   "line_ay": -8.67,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 15.91,
+    "ay": -44.71,
+    "dist_from_gk": 14.11,
+    "nearest_opp_m": 2.95
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 37.26,
+   "lat": 31.42,
+   "diagonal": true,
+   "line_ay": -0.0,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.5,
+    "ay": -37.7,
+    "dist_from_gk": 30.16,
+    "nearest_opp_m": 26.14
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 17.8,
+   "lat": 17.68,
+   "diagonal": false,
+   "line_ay": 0.55,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.53,
+    "ay": -30.59,
+    "dist_from_gk": 29.46,
+    "nearest_opp_m": 19.32
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 42.55,
+   "lat": 4.54,
+   "diagonal": false,
+   "line_ay": 8.65,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 14.31,
+    "ay": -13.03,
+    "dist_from_gk": 37.6,
+    "nearest_opp_m": 7.31
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 18.1,
+   "lat": 13.87,
+   "diagonal": false,
+   "line_ay": 5.2,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 16.58,
+    "ay": -17.66,
+    "dist_from_gk": 28.39,
+    "nearest_opp_m": 12.53
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 32.16,
+   "lat": 26.61,
+   "diagonal": true,
+   "line_ay": -0.6,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.15,
+    "ay": -30.29,
+    "dist_from_gk": 31.26,
+    "nearest_opp_m": 17.65
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 56.01,
+   "lat": 2.27,
+   "diagonal": false,
+   "line_ay": 8.41,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 15.41,
+    "ay": -11.93,
+    "dist_from_gk": 38.99,
+    "nearest_opp_m": 8.27
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 33.37,
+   "lat": 26.65,
+   "diagonal": true,
+   "line_ay": -5.99,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 20.41,
+    "ay": -29.32,
+    "dist_from_gk": 27.58,
+    "nearest_opp_m": 15.73
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 20.11,
+   "lat": 14.26,
+   "diagonal": false,
+   "line_ay": 5.53,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.44,
+    "ay": -30.96,
+    "dist_from_gk": 34.43,
+    "nearest_opp_m": 10.24
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 16.45,
+   "lat": 16.45,
+   "diagonal": false,
+   "line_ay": 2.52,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 24.76,
+    "ay": -26.49,
+    "dist_from_gk": 31.21,
+    "nearest_opp_m": 15.91
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 35.2,
+   "lat": 30.03,
+   "diagonal": true,
+   "line_ay": 7.38,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.24,
+    "ay": -24.11,
+    "dist_from_gk": 34.51,
+    "nearest_opp_m": 19.3
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 36.46,
+   "lat": 34.73,
+   "diagonal": true,
+   "line_ay": 7.37,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 32.08,
+    "ay": -24.02,
+    "dist_from_gk": 36.67,
+    "nearest_opp_m": 20.25
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 14.27,
+   "lat": 9.61,
+   "diagonal": false,
+   "line_ay": 6.6,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 24.0,
+    "ay": -24.62,
+    "dist_from_gk": 32.38,
+    "nearest_opp_m": 23.54
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 24.75,
+   "lat": 23.21,
+   "diagonal": false,
+   "line_ay": 4.6,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 13.52,
+    "ay": -31.96,
+    "dist_from_gk": 24.31,
+    "nearest_opp_m": 20.73
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 10.81,
+   "lat": 9.31,
+   "diagonal": false,
+   "line_ay": -14.6,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 10.83,
+    "ay": -40.05,
+    "dist_from_gk": 10.08,
+    "nearest_opp_m": 12.45
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 17.99,
+   "lat": 1.32,
+   "diagonal": false,
+   "line_ay": 8.55,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.73,
+    "ay": -22.74,
+    "dist_from_gk": 31.21,
+    "nearest_opp_m": 20.98
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 17.67,
+   "lat": 15.31,
+   "diagonal": false,
+   "line_ay": 1.53,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 20.0,
+   "lat": 3.79,
+   "diagonal": false,
+   "line_ay": 9.53,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-07",
+   "dist": 60.56,
+   "lat": 2.43,
+   "diagonal": false,
+   "line_ay": 8.08,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 19.53,
+   "lat": 17.95,
+   "diagonal": false,
+   "line_ay": 9.21,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.03,
+    "ay": -25.93,
+    "dist_from_gk": 33.07,
+    "nearest_opp_m": 15.85
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 32.88,
+   "lat": 27.77,
+   "diagonal": true,
+   "line_ay": 7.25,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.08,
+    "ay": -37.11,
+    "dist_from_gk": 30.92,
+    "nearest_opp_m": 24.26
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 21.15,
+   "lat": 20.24,
+   "diagonal": false,
+   "line_ay": 1.73,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 14.13,
+    "ay": -37.5,
+    "dist_from_gk": 21.73,
+    "nearest_opp_m": 4.21
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 22.84,
+   "lat": 22.79,
+   "diagonal": false,
+   "line_ay": 7.25,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.9,
+    "ay": -24.0,
+    "dist_from_gk": 35.86,
+    "nearest_opp_m": 6.91
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 9.29,
+   "lat": 5.41,
+   "diagonal": false,
+   "line_ay": 5.94,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.43,
+    "ay": -25.22,
+    "dist_from_gk": 35.85,
+    "nearest_opp_m": 5.97
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 12.44,
+   "lat": 12.43,
+   "diagonal": false,
+   "line_ay": 5.44,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.5,
+    "ay": -37.7,
+    "dist_from_gk": 30.15,
+    "nearest_opp_m": 23.83
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 71.72,
+   "lat": 15.99,
+   "diagonal": false,
+   "line_ay": 5.44,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 30.2,
+    "ay": -24.76,
+    "dist_from_gk": 35.13,
+    "nearest_opp_m": 5.03
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 12.11,
+   "lat": 10.13,
+   "diagonal": false,
+   "line_ay": 4.24,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.1,
+    "ay": -24.94,
+    "dist_from_gk": 33.28,
+    "nearest_opp_m": 8.78
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 11.57,
+   "lat": 11.57,
+   "diagonal": false,
+   "line_ay": 5.02,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 35.4,
+    "ay": -29.92,
+    "dist_from_gk": 38.62,
+    "nearest_opp_m": 24.26
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 16.56,
+   "lat": 16.41,
+   "diagonal": false,
+   "line_ay": 6.24,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 29.61,
+    "ay": -23.86,
+    "dist_from_gk": 36.69,
+    "nearest_opp_m": 5.02
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-13",
+   "dist": 18.08,
+   "lat": 15.47,
+   "diagonal": false,
+   "line_ay": 2.21,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 40.75,
+   "lat": 4.73,
+   "diagonal": false,
+   "line_ay": 8.36,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 10.84,
+    "ay": -12.79,
+    "dist_from_gk": 36.82,
+    "nearest_opp_m": 13.14
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 19.13,
+   "lat": 18.49,
+   "diagonal": false,
+   "line_ay": 5.39,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 21.52,
+    "ay": -20.25,
+    "dist_from_gk": 30.16,
+    "nearest_opp_m": 4.63
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 10.64,
+   "lat": 10.64,
+   "diagonal": false,
+   "line_ay": 6.96,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 33.63,
+    "ay": -29.87,
+    "dist_from_gk": 37.03,
+    "nearest_opp_m": 17.82
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 24.66,
+   "lat": 16.81,
+   "diagonal": false,
+   "line_ay": 7.76,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.0,
+    "ay": -25.42,
+    "dist_from_gk": 50.15,
+    "nearest_opp_m": 17.88
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 59.06,
+   "lat": 0.01,
+   "diagonal": false,
+   "line_ay": 5.92,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.9,
+    "ay": -22.88,
+    "dist_from_gk": 35.67,
+    "nearest_opp_m": 2.45
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 7.94,
+   "lat": 7.82,
+   "diagonal": false,
+   "line_ay": 5.17,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 24.52,
+    "ay": -30.04,
+    "dist_from_gk": 29.87,
+    "nearest_opp_m": 4.73
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 19.0,
+   "lat": 8.83,
+   "diagonal": false,
+   "line_ay": 5.58,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 13.94,
+    "ay": -22.39,
+    "dist_from_gk": 32.35,
+    "nearest_opp_m": 4.89
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 56.82,
+   "lat": 21.51,
+   "diagonal": false,
+   "line_ay": 7.29,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.76,
+    "ay": -24.17,
+    "dist_from_gk": 37.81,
+    "nearest_opp_m": 7.04
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 13.61,
+   "lat": 11.08,
+   "diagonal": false,
+   "line_ay": 7.04,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.21,
+    "ay": -22.71,
+    "dist_from_gk": 33.88,
+    "nearest_opp_m": 4.33
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 20.57,
+   "lat": 10.86,
+   "diagonal": false,
+   "line_ay": 10.59,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.76,
+    "ay": -15.27,
+    "dist_from_gk": 38.73,
+    "nearest_opp_m": 6.08
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 12.72,
+   "lat": 12.72,
+   "diagonal": false,
+   "line_ay": 7.56,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.5,
+    "ay": -36.11,
+    "dist_from_gk": 30.56,
+    "nearest_opp_m": 17.8
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 19.71,
+   "lat": 18.73,
+   "diagonal": false,
+   "line_ay": 7.66,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 24.94,
+    "ay": -25.6,
+    "dist_from_gk": 31.88,
+    "nearest_opp_m": 7.86
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 14.47,
+   "lat": 4.41,
+   "diagonal": false,
+   "line_ay": 5.37,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 24.88,
+    "ay": -25.86,
+    "dist_from_gk": 36.59,
+    "nearest_opp_m": 3.74
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 15.43,
+   "lat": 7.16,
+   "diagonal": false,
+   "line_ay": 5.67,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.97,
+    "ay": -29.15,
+    "dist_from_gk": 38.13,
+    "nearest_opp_m": 8.34
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 22.73,
+   "lat": 8.93,
+   "diagonal": false,
+   "line_ay": 5.48,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.07,
+    "ay": -20.09,
+    "dist_from_gk": 35.74,
+    "nearest_opp_m": 6.1
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 19.08,
+   "lat": 17.25,
+   "diagonal": false,
+   "line_ay": 5.47,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 25.52,
+    "ay": -20.44,
+    "dist_from_gk": 38.33,
+    "nearest_opp_m": 5.06
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 19.99,
+   "lat": 15.55,
+   "diagonal": false,
+   "line_ay": 5.47,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 22.68,
+    "ay": -24.83,
+    "dist_from_gk": 34.64,
+    "nearest_opp_m": 3.44
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 9.49,
+   "lat": 4.16,
+   "diagonal": false,
+   "line_ay": 4.08,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 19.84,
+    "ay": -30.74,
+    "dist_from_gk": 23.15,
+    "nearest_opp_m": 6.86
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 23.7,
+   "lat": 23.66,
+   "diagonal": false,
+   "line_ay": 9.46,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.4,
+    "ay": -23.6,
+    "dist_from_gk": 32.65,
+    "nearest_opp_m": 5.92
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 21.63,
+   "lat": 19.21,
+   "diagonal": false,
+   "line_ay": 9.46,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.51,
+    "ay": -22.14,
+    "dist_from_gk": 30.37,
+    "nearest_opp_m": 5.14
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 11.81,
+   "lat": 11.34,
+   "diagonal": false,
+   "line_ay": 7.89,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 59.85,
+   "lat": 0.64,
+   "diagonal": false,
+   "line_ay": 7.46,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 61.67,
+   "lat": 4.22,
+   "diagonal": false,
+   "line_ay": 5.65,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 10.33,
+   "lat": 4.17,
+   "diagonal": false,
+   "line_ay": 7.22,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-20",
+   "dist": 53.79,
+   "lat": 3.18,
+   "diagonal": false,
+   "line_ay": 8.7,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 33.67,
+   "lat": 28.9,
+   "diagonal": true,
+   "line_ay": 3.97,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.07,
+    "ay": -30.94,
+    "dist_from_gk": 31.61,
+    "nearest_opp_m": 13.19
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 34.1,
+   "lat": 18.76,
+   "diagonal": false,
+   "line_ay": 8.38,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.3,
+    "ay": -23.48,
+    "dist_from_gk": 34.86,
+    "nearest_opp_m": 20.45
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 12.99,
+   "lat": 9.11,
+   "diagonal": false,
+   "line_ay": 3.69,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 23.95,
+    "ay": -34.17,
+    "dist_from_gk": 22.19,
+    "nearest_opp_m": 3.71
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 17.01,
+   "lat": 14.07,
+   "diagonal": false,
+   "line_ay": 6.09,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.01,
+    "ay": -29.96,
+    "dist_from_gk": 27.25,
+    "nearest_opp_m": 15.88
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 46.64,
+   "lat": 4.88,
+   "diagonal": false,
+   "line_ay": 9.31,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 14.52,
+    "ay": -12.88,
+    "dist_from_gk": 37.76,
+    "nearest_opp_m": 6.42
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 61.8,
+   "lat": 0.0,
+   "diagonal": false,
+   "line_ay": 8.55,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 33.76,
+    "ay": -25.43,
+    "dist_from_gk": 34.47,
+    "nearest_opp_m": 21.33
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 33.74,
+   "lat": 24.48,
+   "diagonal": true,
+   "line_ay": 4.84,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.19,
+    "ay": -22.53,
+    "dist_from_gk": 31.6,
+    "nearest_opp_m": 15.7
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 12.47,
+   "lat": 11.49,
+   "diagonal": false,
+   "line_ay": 5.86,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.76,
+    "ay": -33.09,
+    "dist_from_gk": 22.88,
+    "nearest_opp_m": 21.2
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 19.78,
+   "lat": 19.37,
+   "diagonal": false,
+   "line_ay": 1.45,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 16.83,
+    "ay": -32.33,
+    "dist_from_gk": 28.88,
+    "nearest_opp_m": 12.96
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 21.72,
+   "lat": 14.85,
+   "diagonal": false,
+   "line_ay": 0.81,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 49.13,
+   "lat": 0.56,
+   "diagonal": false,
+   "line_ay": -0.82,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 43.8,
+   "lat": 4.82,
+   "diagonal": false,
+   "line_ay": 8.35,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-24",
+   "dist": 44.26,
+   "lat": 4.25,
+   "diagonal": false,
+   "line_ay": 8.55,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 30.36,
+   "lat": 3.3,
+   "diagonal": false,
+   "line_ay": 1.99,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 17.92,
+    "ay": -41.79,
+    "dist_from_gk": 6.85,
+    "nearest_opp_m": 1.31
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 12.32,
+   "lat": 12.32,
+   "diagonal": false,
+   "line_ay": -0.11,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.2,
+    "ay": -37.41,
+    "dist_from_gk": 28.86,
+    "nearest_opp_m": 11.9
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 12.43,
+   "lat": 2.25,
+   "diagonal": false,
+   "line_ay": 4.6,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.45,
+    "ay": -31.27,
+    "dist_from_gk": 30.23,
+    "nearest_opp_m": 2.12
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 10.16,
+   "lat": 3.0,
+   "diagonal": false,
+   "line_ay": 5.15,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 9.07,
+    "ay": -37.29,
+    "dist_from_gk": 26.08,
+    "nearest_opp_m": 10.92
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 14.04,
+   "lat": 3.23,
+   "diagonal": false,
+   "line_ay": 6.23,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.73,
+    "ay": -20.3,
+    "dist_from_gk": 27.85,
+    "nearest_opp_m": 2.49
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 18.23,
+   "lat": 16.88,
+   "diagonal": false,
+   "line_ay": 6.18,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 28.44,
+    "ay": -21.84,
+    "dist_from_gk": 36.99,
+    "nearest_opp_m": 8.6
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 8.49,
+   "lat": 8.36,
+   "diagonal": false,
+   "line_ay": 0.24,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 34.0,
+    "ay": -29.85,
+    "dist_from_gk": 37.92,
+    "nearest_opp_m": 8.31
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 60.9,
+   "lat": 10.49,
+   "diagonal": false,
+   "line_ay": -1.07,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 26.18,
+    "ay": -27.01,
+    "dist_from_gk": 32.32,
+    "nearest_opp_m": 16.08
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 42.06,
+   "lat": 5.69,
+   "diagonal": false,
+   "line_ay": 8.82,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 14.34,
+    "ay": -12.5,
+    "dist_from_gk": 37.61,
+    "nearest_opp_m": 9.0
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 8.63,
+   "lat": 8.63,
+   "diagonal": false,
+   "line_ay": -0.1,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 22.04,
+    "ay": -27.96,
+    "dist_from_gk": 29.28,
+    "nearest_opp_m": 9.43
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 10.06,
+   "lat": 8.0,
+   "diagonal": false,
+   "line_ay": 2.47,
+   "lb": {
+    "name": "Shuka Kitahara",
+    "lx": 27.7,
+    "ay": -22.44,
+    "dist_from_gk": 37.36,
+    "nearest_opp_m": 11.68
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 9.73,
+   "lat": 9.67,
+   "diagonal": false,
+   "line_ay": 2.67,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 7.74,
+   "lat": 7.62,
+   "diagonal": false,
+   "line_ay": 1.6,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 52.46,
+   "lat": 24.27,
+   "diagonal": false,
+   "line_ay": 2.65,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 39.99,
+   "lat": 6.23,
+   "diagonal": false,
+   "line_ay": 8.81,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 19.36,
+   "lat": 17.87,
+   "diagonal": false,
+   "line_ay": 5.5,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 60.24,
+   "lat": 1.47,
+   "diagonal": false,
+   "line_ay": 6.21,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 67.33,
+   "lat": 2.25,
+   "diagonal": false,
+   "line_ay": 0.06,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 14.59,
+   "lat": 9.29,
+   "diagonal": false,
+   "line_ay": 6.0,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 7.8,
+   "lat": 5.14,
+   "diagonal": false,
+   "line_ay": 14.4,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 48.83,
+   "lat": 2.36,
+   "diagonal": false,
+   "line_ay": 9.14,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 12.29,
+   "lat": 11.89,
+   "diagonal": false,
+   "line_ay": 0.8,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 13.41,
+   "lat": 11.8,
+   "diagonal": false,
+   "line_ay": -0.52,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-27",
+   "dist": 10.7,
+   "lat": 10.67,
+   "diagonal": false,
+   "line_ay": -0.98,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 11.53,
+   "lat": 11.53,
+   "diagonal": false,
+   "line_ay": -1.1,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 34.27,
+    "ay": -31.04,
+    "dist_from_gk": 37.25,
+    "nearest_opp_m": 22.82
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 11.95,
+   "lat": 11.95,
+   "diagonal": false,
+   "line_ay": -0.4,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 28.78,
+    "ay": -36.42,
+    "dist_from_gk": 31.8,
+    "nearest_opp_m": 17.08
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 27.65,
+   "lat": 1.65,
+   "diagonal": false,
+   "line_ay": -11.78,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 3.68,
+    "ay": -47.76,
+    "dist_from_gk": 6.22,
+    "nearest_opp_m": 2.73
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 7.42,
+   "lat": 4.81,
+   "diagonal": false,
+   "line_ay": 4.67,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 26.95,
+    "ay": -24.21,
+    "dist_from_gk": 32.05,
+    "nearest_opp_m": 5.91
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 55.15,
+   "lat": 9.51,
+   "diagonal": false,
+   "line_ay": -0.1,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 28.36,
+    "ay": -27.24,
+    "dist_from_gk": 29.49,
+    "nearest_opp_m": 4.15
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 52.11,
+   "lat": 3.07,
+   "diagonal": false,
+   "line_ay": 6.54,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 12.31,
+    "ay": -15.03,
+    "dist_from_gk": 35.06,
+    "nearest_opp_m": 11.68
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 13.75,
+   "lat": 11.67,
+   "diagonal": false,
+   "line_ay": 2.81,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 21.65,
+    "ay": -23.0,
+    "dist_from_gk": 32.68,
+    "nearest_opp_m": 5.92
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 14.15,
+   "lat": 8.04,
+   "diagonal": false,
+   "line_ay": 4.77,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 20.25,
+    "ay": -23.33,
+    "dist_from_gk": 29.88,
+    "nearest_opp_m": 8.76
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 55.89,
+   "lat": 7.85,
+   "diagonal": false,
+   "line_ay": 1.42,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 27.1,
+    "ay": -25.74,
+    "dist_from_gk": 35.06,
+    "nearest_opp_m": 2.56
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 12.68,
+   "lat": 5.8,
+   "diagonal": false,
+   "line_ay": 13.38,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 17.82,
+    "ay": -9.46,
+    "dist_from_gk": 37.0,
+    "nearest_opp_m": 9.19
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 10.79,
+   "lat": 10.7,
+   "diagonal": false,
+   "line_ay": 0.24,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 27.5,
+    "ay": -37.7,
+    "dist_from_gk": 30.15,
+    "nearest_opp_m": 17.28
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 47.62,
+   "lat": 4.9,
+   "diagonal": false,
+   "line_ay": 7.79,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 14.35,
+    "ay": -13.6,
+    "dist_from_gk": 36.98,
+    "nearest_opp_m": 11.98
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 19.11,
+   "lat": 8.28,
+   "diagonal": false,
+   "line_ay": 6.87,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 18.8,
+    "ay": -22.59,
+    "dist_from_gk": 30.75,
+    "nearest_opp_m": 11.3
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 12.75,
+   "lat": 12.47,
+   "diagonal": false,
+   "line_ay": 0.54,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 28.0,
+    "ay": -32.64,
+    "dist_from_gk": 36.1,
+    "nearest_opp_m": 25.98
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 22.94,
+   "lat": 17.86,
+   "diagonal": false,
+   "line_ay": 5.4,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 25.02,
+    "ay": -30.93,
+    "dist_from_gk": 37.12,
+    "nearest_opp_m": 8.03
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 14.14,
+   "lat": 14.02,
+   "diagonal": false,
+   "line_ay": 3.57,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 29.0,
+    "ay": -23.44,
+    "dist_from_gk": 36.1,
+    "nearest_opp_m": 7.56
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-10-31",
+   "dist": 9.34,
+   "lat": 9.24,
+   "diagonal": false,
+   "line_ay": 0.6,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 26.94,
+    "ay": -26.7,
+    "dist_from_gk": 41.37,
+    "nearest_opp_m": 10.34
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 60.3,
+   "lat": 9.84,
+   "diagonal": false,
+   "line_ay": 7.63,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 28.8,
+    "ay": -24.7,
+    "dist_from_gk": 38.01,
+    "nearest_opp_m": 7.07
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 13.15,
+   "lat": 9.95,
+   "diagonal": false,
+   "line_ay": 6.33,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 22.96,
+    "ay": -28.16,
+    "dist_from_gk": 31.55,
+    "nearest_opp_m": 13.69
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 7.22,
+   "lat": 1.93,
+   "diagonal": false,
+   "line_ay": 5.83,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 21.81,
+    "ay": -28.44,
+    "dist_from_gk": 33.83,
+    "nearest_opp_m": 9.16
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 70.62,
+   "lat": 0.39,
+   "diagonal": false,
+   "line_ay": 7.25,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 27.8,
+    "ay": -25.26,
+    "dist_from_gk": 34.28,
+    "nearest_opp_m": 8.21
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 14.31,
+   "lat": 10.58,
+   "diagonal": false,
+   "line_ay": 8.93,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 16.75,
+    "ay": -17.39,
+    "dist_from_gk": 31.03,
+    "nearest_opp_m": 8.5
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 16.65,
+   "lat": 3.16,
+   "diagonal": false,
+   "line_ay": 16.18,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 35.5,
+    "ay": -13.42,
+    "dist_from_gk": 36.57,
+    "nearest_opp_m": 13.09
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 41.25,
+   "lat": 34.31,
+   "diagonal": false,
+   "line_ay": 8.73,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 34.9,
+    "ay": -30.42,
+    "dist_from_gk": 38.13,
+    "nearest_opp_m": 24.01
+   },
+   "receiver_is_lb": true
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 62.09,
+   "lat": 10.33,
+   "diagonal": false,
+   "line_ay": 7.41,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 27.88,
+    "ay": -25.6,
+    "dist_from_gk": 36.35,
+    "nearest_opp_m": 7.68
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 12.97,
+   "lat": 10.9,
+   "diagonal": false,
+   "line_ay": 8.15,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 28.9,
+    "ay": -23.94,
+    "dist_from_gk": 38.47,
+    "nearest_opp_m": 8.53
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 24.74,
+   "lat": 24.68,
+   "diagonal": false,
+   "line_ay": 8.95,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 24.67,
+    "ay": -30.84,
+    "dist_from_gk": 36.74,
+    "nearest_opp_m": 19.09
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 59.33,
+   "lat": 8.9,
+   "diagonal": false,
+   "line_ay": 9.03,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 22.79,
+    "ay": -24.11,
+    "dist_from_gk": 33.51,
+    "nearest_opp_m": 6.5
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 45.82,
+   "lat": 5.1,
+   "diagonal": false,
+   "line_ay": 8.08,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 12.61,
+    "ay": -14.79,
+    "dist_from_gk": 35.26,
+    "nearest_opp_m": 8.54
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 18.76,
+   "lat": 17.63,
+   "diagonal": false,
+   "line_ay": 9.04,
+   "lb": {
+    "name": "Nonoka Nagao",
+    "lx": 16.32,
+    "ay": -25.79,
+    "dist_from_gk": 25.88,
+    "nearest_opp_m": 10.9
+   },
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 17.7,
+   "lat": 14.78,
+   "diagonal": false,
+   "line_ay": 4.77,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 57.1,
+   "lat": 1.08,
+   "diagonal": false,
+   "line_ay": 8.78,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 43.96,
+   "lat": 29.89,
+   "diagonal": false,
+   "line_ay": -8.08,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 20.2,
+   "lat": 18.58,
+   "diagonal": false,
+   "line_ay": 3.02,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 35.17,
+   "lat": 30.5,
+   "diagonal": true,
+   "line_ay": 7.02,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 9.2,
+   "lat": 8.21,
+   "diagonal": false,
+   "line_ay": 12.18,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 13.22,
+   "lat": 6.62,
+   "diagonal": false,
+   "line_ay": 16.69,
+   "lb": null,
+   "receiver_is_lb": false
+  },
+  {
+   "date": "2029-11-03",
+   "dist": 57.13,
+   "lat": 2.13,
+   "diagonal": false,
+   "line_ay": 7.23,
+   "lb": null,
+   "receiver_is_lb": false
+  }
+ ],
+ "c11": {
+  "players_nojima": {
+   "Moe Tomoe": {
+    "n": 187,
+    "xvd_mean": 0.00296,
+    "xvd_sum": 0.553,
+    "success_rate": 0.749
+   },
+   "Emma Viklund": {
+    "n": 108,
+    "xvd_mean": 0.003,
+    "xvd_sum": 0.324,
+    "success_rate": 0.759
+   },
+   "Yurara Hamada": {
+    "n": 97,
+    "xvd_mean": 0.00284,
+    "xvd_sum": 0.276,
+    "success_rate": 0.814
+   },
+   "Yua Sasai": {
+    "n": 77,
+    "xvd_mean": 0.00294,
+    "xvd_sum": 0.227,
+    "success_rate": 0.857
+   },
+   "Shuka Kitahara": {
+    "n": 63,
+    "xvd_mean": 0.00281,
+    "xvd_sum": 0.177,
+    "success_rate": 0.857
+   },
+   "Mayu Otake": {
+    "n": 49,
+    "xvd_mean": 0.00284,
+    "xvd_sum": 0.139,
+    "success_rate": 0.673
+   },
+   "Daria Sokołowska": {
+    "n": 36,
+    "xvd_mean": 0.00228,
+    "xvd_sum": 0.082,
+    "success_rate": 0.917
+   },
+   "Namie Shimabukuro": {
+    "n": 32,
+    "xvd_mean": 0.0029,
+    "xvd_sum": 0.093,
+    "success_rate": 0.781
+   },
+   "Riko Tsutsui": {
+    "n": 30,
+    "xvd_mean": 0.00223,
+    "xvd_sum": 0.067,
+    "success_rate": 1.0
+   }
+  },
+  "by_end_third": {
+   "ノジマ|ファイナルサード": {
+    "n": 364,
+    "xvd_mean": 0.00345,
+    "xvd_sum": 1.256,
+    "success_rate": 0.698
+   },
+   "ノジマ|ミドルサード": {
+    "n": 344,
+    "xvd_mean": 0.00238,
+    "xvd_sum": 0.82,
+    "success_rate": 0.884
+   },
+   "ノジマ|自陣サード": {
+    "n": 100,
+    "xvd_mean": 0.002,
+    "xvd_sum": 0.2,
+    "success_rate": 0.93
+   },
+   "相手|ファイナルサード": {
+    "n": 259,
+    "xvd_mean": 0.00333,
+    "xvd_sum": 0.862,
+    "success_rate": 0.614
+   },
+   "相手|ミドルサード": {
+    "n": 280,
+    "xvd_mean": 0.00232,
+    "xvd_sum": 0.65,
+    "success_rate": 0.839
+   },
+   "相手|自陣サード": {
+    "n": 128,
+    "xvd_mean": 0.00188,
+    "xvd_sum": 0.241,
+    "success_rate": 0.945
+   }
+  },
+  "overall": {
+   "ノジマ": {
+    "n": 808,
+    "xvd_mean": 0.00282,
+    "xvd_sum": 2.276,
+    "success_rate": 0.806
+   },
+   "相手": {
+    "n": 667,
+    "xvd_mean": 0.00263,
+    "xvd_sum": 1.753,
+    "success_rate": 0.772
+   }
+  }
+ }
+}

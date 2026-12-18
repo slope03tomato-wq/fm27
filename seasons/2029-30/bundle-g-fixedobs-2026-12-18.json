@@ -1,0 +1,51 @@
+{
+ "matches": [
+  {
+   "date": "2029-10-27",
+   "opponent": "マイナビ仙台レディース",
+   "total_bins": 97,
+   "hazekawa_absent_min": 0,
+   "kiryu_min": 0,
+   "otake_shots": 0,
+   "t22_receptions": 16,
+   "t22_arrive10": 13
+  },
+  {
+   "date": "2029-10-31",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "total_bins": 95,
+   "hazekawa_absent_min": 42,
+   "kiryu_min": 36,
+   "otake_shots": 3,
+   "t22_receptions": 17,
+   "t22_arrive10": 13
+  },
+  {
+   "date": "2029-11-03",
+   "opponent": "2029-11-03-ノジマステラ神奈川相模原-vs-セレッソ大阪ヤンマーレディース-2-0",
+   "total_bins": 95,
+   "hazekawa_absent_min": 35,
+   "kiryu_min": 48,
+   "otake_shots": 3,
+   "t22_receptions": 20,
+   "t22_arrive10": 15
+  }
+ ],
+ "new3_totals": {
+  "hazekawa_absent_min": 77,
+  "kiryu_min": 84,
+  "otake_shots": 6,
+  "t22_receptions": 53,
+  "t22_arrive10": 41
+ },
+ "cumulative": {
+  "t17_absent_min": 266,
+  "t17_gate": 300,
+  "t19_kiryu_min": 261,
+  "t19_gate": 300,
+  "t18_otake_shots": 21,
+  "t18_gate": 30,
+  "t22_new_receptions": 53,
+  "t22_gate_new_only": 150
+ }
+}

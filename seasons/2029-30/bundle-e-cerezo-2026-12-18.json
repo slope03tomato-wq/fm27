@@ -1,0 +1,248 @@
+{
+ "c08": {
+  "n": 16,
+  "in_box_at_kick": 12,
+  "entered_from_outside": 4,
+  "not_entered": 0,
+  "viklund_shots": 0,
+  "rows": [
+   {
+    "minute": 14.7,
+    "crosser": 2000436715,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 17.6,
+    "crosser": 2000436715,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 1,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 29.2,
+    "crosser": 2000436715,
+    "in_box_at_kick": false,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 36.9,
+    "crosser": 2000436715,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 43.0,
+    "crosser": 2000436715,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 43.6,
+    "crosser": 2000436715,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 43.9,
+    "crosser": 2000436715,
+    "in_box_at_kick": false,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 46.2,
+    "crosser": 2000436715,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 52.0,
+    "crosser": 2000501451,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 1,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 52.0,
+    "crosser": 2000501451,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 1,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 58.0,
+    "crosser": 2000489017,
+    "in_box_at_kick": false,
+    "entered_box_left": true,
+    "shots_in_window": 1,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 59.1,
+    "crosser": 2000489017,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 68.4,
+    "crosser": 2000489017,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 74.6,
+    "crosser": 2000489017,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 77.4,
+    "crosser": 2000489017,
+    "in_box_at_kick": true,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   },
+   {
+    "minute": 79.9,
+    "crosser": 2000489017,
+    "in_box_at_kick": false,
+    "entered_box_left": true,
+    "shots_in_window": 0,
+    "viklund_shot": false,
+    "any_shot_xg": null
+   }
+  ]
+ },
+ "c09": {
+  "by_band_state": {
+   "0-15分|同点": {
+    "frames": 3600,
+    "nojima_possession_pct": 50.1
+   },
+   "15-30分|同点": {
+    "frames": 3600,
+    "nojima_possession_pct": 56.6
+   },
+   "30-45分|同点": {
+    "frames": 3600,
+    "nojima_possession_pct": 52.2
+   },
+   "45-60分|リード": {
+    "frames": 2419,
+    "nojima_possession_pct": 46.4
+   },
+   "45-60分|同点": {
+    "frames": 1777,
+    "nojima_possession_pct": 64.7
+   },
+   "60-75分|リード": {
+    "frames": 3600,
+    "nojima_possession_pct": 50.9
+   },
+   "75分以降|リード": {
+    "frames": 4562,
+    "nojima_possession_pct": 56.0
+   }
+  },
+  "by_band": {
+   "0-15分": 50.1,
+   "15-30分": 56.6,
+   "30-45分": 52.2,
+   "45-60分": 54.1,
+   "60-75分": 50.9,
+   "75分以降": 56.0
+  }
+ },
+ "c14": {
+  "total": 77,
+  "by_group": {
+   "GK": 9,
+   "CB": 40,
+   "SB/WB": 12,
+   "DM": 16
+  },
+  "by_name": {
+   "Asaki Wada": {
+    "group": "SB/WB",
+    "n": 1,
+    "nearest_med": 1.92
+   },
+   "Hiromi Yoneda": {
+    "group": "CB",
+    "n": 20,
+    "nearest_med": 11.36
+   },
+   "Kemelli": {
+    "group": "GK",
+    "n": 9,
+    "nearest_med": 14.68
+   },
+   "Lisa Ebert": {
+    "group": "CB",
+    "n": 20,
+    "nearest_med": 11.82
+   },
+   "Reina Wakisaka": {
+    "group": "DM",
+    "n": 8,
+    "nearest_med": 7.88
+   },
+   "Rina Nakatani": {
+    "group": "SB/WB",
+    "n": 4,
+    "nearest_med": 11.06
+   },
+   "Seira Ishitani": {
+    "group": "DM",
+    "n": 8,
+    "nearest_med": 6.59
+   },
+   "Yumi Hayashi": {
+    "group": "SB/WB",
+    "n": 7,
+    "nearest_med": 7.13
+   }
+  },
+  "cb_share": 51.9,
+  "dm_share": 20.8
+ }
+}
