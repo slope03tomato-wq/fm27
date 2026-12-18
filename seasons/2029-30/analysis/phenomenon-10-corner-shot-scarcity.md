@@ -10,11 +10,11 @@
 
 ここまでは現象の確認であり、理由には踏み込まない。既存の「コーナー地点クロス46本→15秒内シュート4本・0得点」は、本書の統一定義（9試合、flags bit6のイベント全種別、FMチームスタッツのコーナー数と試合別にも完全一致）では再現しない。旧数値の明細は残っておらず、46本と49本の差3本、シュート4本と9本の差5本を、試合数・定義・窓のどれに割り振れるかは分解できない。分かっているのは、旧集計では試合数と定義（相手はショート含む、自軍はクロス種別のみ等）が混ざっていたことだけであり、本書の数値は本書の定義でのみ読む。「シュートが少ない」という相対評価は、比較条件を揃えるまで置かない（仮説D・E）。
 
-![図0 現象→仮説地図](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-10-visuals/fig0-hypothesis-map.png)
+![図0 現象→仮説地図](phenomenon-10-visuals/fig0-hypothesis-map.png)
 
 > **図0の読み方**: 現象は1つ、説明仮説は複数。判定は各仮説の予測と観察の照合による。寄与率への分解は現在の集計ではできていないため、割合では示さない。
 
-![図1 比較](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-10-visuals/fig1-funnel-compare.png)
+![図1 比較](phenomenon-10-visuals/fig1-funnel-compare.png)
 
 > **図1の読み方**: シュート到達率は自軍が相手を上回るが、1本あたりxGは全9試合で相手が上回る。ベレーザ除外で逆転する。比較条件の違いを含む。
 
@@ -57,7 +57,7 @@
 
 **判定**: 局所的に支持。ミドルボール7本の無駄は残るが、母数が小さく、キッカー差は未分離である。
 
-![図2 弾道とキッカー](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-10-visuals/fig2-height-kicker.png)
+![図2 弾道とキッカー](phenomenon-10-visuals/fig2-height-kicker.png)
 
 > **図2の読み方**: 左は弾道別で、ミドルボール7本はシュート0。右はキッカー別で、Viklundは2本のみのため順位付けしない。
 
@@ -85,11 +85,11 @@
 
 **判定**: 未測定。代理指標では二次攻撃の積み上がりは小さいが、回収配置の問題かどうかは切り分けられていない。
 
-![図3 人数と完了](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-10-visuals/fig3-box-completed.png)
+![図3 人数と完了](phenomenon-10-visuals/fig3-box-completed.png)
 
 > **図3の読み方**: 左はエリア内人数別で単調な効果はない。右は完了／未完了で、完了6本は小さい。こぼれ回収そのものは未測定。
 
-![図4 着地点（模式図）](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-10-visuals/fig4-pitch-landing-schematic.png)
+![図4 着地点（模式図）](phenomenon-10-visuals/fig4-pitch-landing-schematic.png)
 
 > **図4の読み方**: 模式図であり、縦位置は模式変換した。全49本がエリア内着地で、中央レーン45本に集中する。
 
@@ -118,7 +118,7 @@
 
 **判定**: 主因に含まれる。「自軍コーナーが相手より弱い」という読みは、比較条件を揃えると支持されない。残るのはベレーザ戦の被コーナーである。
 
-![図5 ベレーザ除外感度](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-10-visuals/fig5-sensitivity.png)
+![図5 ベレーザ除外感度](phenomenon-10-visuals/fig5-sensitivity.png)
 
 > **図5の読み方**: 1本あたりxGはベレーザ除外で自軍と相手が逆転する。除外は事後選択であり、主母数は全9試合。
 

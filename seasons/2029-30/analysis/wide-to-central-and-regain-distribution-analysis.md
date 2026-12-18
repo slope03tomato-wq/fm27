@@ -27,7 +27,7 @@
 
 ### 入口→シュート（同一局面接続）
 
-![図1 入口レーンから同一局面の結末まで](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/wide-to-central-and-regain-distribution-visuals/entry-to-shot.png)
+![図1 入口レーンから同一局面の結末まで](wide-to-central-and-regain-distribution-visuals/entry-to-shot.png)
 
 > **図1の読み方**: 母数はファイナルサード入口569局面（9試合）。ワイドから直接のシュートは0局面で、全シュート86本のうち中央64本・ハーフスペース22本・ワイド0本である。入口の偏りとシュートの偏りを別々に語ると「変換機構が謎」になるが、同一局面ではワイド入口の15.1%がシュートに至り、その大半（37/54局面）が中央シュートである。
 
@@ -39,17 +39,17 @@
 
 左右別ではワイド入口のシュート率は左15.0%（25/167）・右15.3%（29/190）で差はない。中央入口のxGは左3.04・右0.44と差があるが母数が小さく（左47局面・右37局面）、断定しない。
 
-![図2 中央化の手段と一本での横移動](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/wide-to-central-and-regain-distribution-visuals/centralize-means.png)
+![図2 中央化の手段と一本での横移動](wide-to-central-and-regain-distribution-visuals/centralize-means.png)
 
 > **図2の読み方**: 左は中央化48局面の手段。右はファイナルサード発パス1,267本の横移動。最後の中央化パスの横移動量中央値は13.0m、距離中央値は11.9mで、ハーフスペースから中央への短い斜めのパスが中心である。
 
-![図3 入口位置とシュート位置](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/wide-to-central-and-regain-distribution-visuals/pitch-entry-shot.png)
+![図3 入口位置とシュート位置](wide-to-central-and-regain-distribution-visuals/pitch-entry-shot.png)
 
 > **図3の読み方**: 入口は両ワイドのファイナルサード境界付近に散り、シュートはエリア手前の中央に集まる。入口レーンによらずシュート位置は中央に寄る。
 
 ### 奪取後の出し方
 
-![図4 奪取後1本目の方向とシュート率](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/wide-to-central-and-regain-distribution-visuals/regain-direction.png)
+![図4 奪取後1本目の方向とシュート率](wide-to-central-and-regain-distribution-visuals/regain-direction.png)
 
 > **図4の読み方**: 母数は1本目のパス／クロスがある奪取713局面。ファイナルサード奪取の横30.0%は10局面中3局面の小標本であり、候補には回さない。
 
@@ -68,7 +68,7 @@
 
 方法の代理分類では、相手のパスに起因する奪取（未完了・完了の直後）で後ろの優位が大きく、自チームのこぼれ回収では差がない。相手クロスの直後の奪取は58局面でシュート率3.4%（2/58）と最も低く、1本目を前に出しても2.2%（1/45）である。スコア別ではリード時11.1%（33/296）、同点7.9%（38/483）、ビハインド8.0%（6/75）。
 
-![図5 奪取の層別](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/wide-to-central-and-regain-distribution-visuals/regain-strata.png)
+![図5 奪取の層別](wide-to-central-and-regain-distribution-visuals/regain-strata.png)
 
 > **図5の読み方**: 母数は奪取854局面（1本目のパスがない141局面を含む）。方法の代理分類の差は小さく、深さ（サード・ay<-42m）の勾配が主である。
 

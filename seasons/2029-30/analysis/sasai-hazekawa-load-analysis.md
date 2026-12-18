@@ -27,7 +27,7 @@
 
 ## 2. 負荷と機能の集中（漏斗）
 
-![図1 機能の集中](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/sasai-hazekawa-load-visuals/function-share.png)
+![図1 機能の集中](sasai-hazekawa-load-visuals/function-share.png)
 
 > **図1の読み方**: 母数はチーム総数（受け手4,293回、ファイナルサード受け手1,284回、前進10m以上完了パス1,240本、シュート86本、コーナー49本、9試合）。割合は出場分（Sasai 838分、Hazekawa 655分）の差を含む。
 
@@ -44,13 +44,13 @@
 - 受領後15秒以内にチームがシュートした割合は、Sasai受け手441回中40回（9.1%、xG増分合計4.59）、Hazekawa受け手463回中50回（10.8%、xG増分合計6.81）。窓を10秒にすると33回・41回、30秒にすると54回・65回で、順序は変わらない。重複計上があるため、個人の貢献量としては読まない。
 - ベレーザ除外（7試合）でも形は変わらない。Sasai 645分で受け手49.8回/90・コーナー2.37本/90、Hazekawa 522分で受け手61.4回/90・前進パス17.4本/90。
 
-![図5 受け手のゾーン分布](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/sasai-hazekawa-load-visuals/reception-zones.png)
+![図5 受け手のゾーン分布](sasai-hazekawa-load-visuals/reception-zones.png)
 
 > **図5の読み方**: 母数は受け手（Sasai 441回、Hazekawa 463回、9試合）の到達ゾーン。Sasaiは右ハーフスペース（ミドル＋ファイナルで39.0%）と中央、Hazekawaは左ハーフスペースと中央（合わせて76.0%）に寄る。右ハーフスペース固定という決定と受領位置は整合している。
 
 ## 3. 出場有無の層別（スコア×時間帯）
 
-![図2 出場有無とチームのシュート](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/sasai-hazekawa-load-visuals/presence-by-score.png)
+![図2 出場有無とチームのシュート](sasai-hazekawa-load-visuals/presence-by-score.png)
 
 > **図2の読み方**: 母数は1分単位区間（9試合856分）。Sasai不在は29分のみで全てリード時・60分以降。同点・ビハインドでの不在は0分であり、比較自体が成立しない。
 
@@ -93,7 +93,7 @@
 - 不在29分は2029-10-07ちふれ戦66分交代後のみで、全てリード時。チームのシュート9.3本/90・xG2.66/90、完了パス388本/90（出場中454本/90）、ファイナルサード受け手90回/90（出場中137回/90）。保持と到達は細るが、シュートは細っていない。母数29分・1試合のため、判定は保留とする。
 - 両方出場638分で9.6本/90・xG1.58/90、Sasaiのみ189分で7.1本/90・xG0.96/90、両方不在29分で9.3本/90・xG2.66/90（ベレーザ除外では両方出場511分10.2本/90・xG1.76/90、Sasaiのみ126分7.1本/90・xG1.24/90）。Hazekawaのみの時間は0分である。
 
-![図3 時間帯別の負荷と関与](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/sasai-hazekawa-load-visuals/load-by-band.png)
+![図3 時間帯別の負荷と関与](sasai-hazekawa-load-visuals/load-by-band.png)
 
 > **図3の読み方**: 分母は時間帯別の出場分（Sasai 270／289／126／153分、Hazekawa 270／288／58／38分、9試合）。Hazekawaの60分以降は残れた試合だけの数値。
 
@@ -111,7 +111,7 @@
 | 疲労による終盤の出力低下 | 未検証 | Hazekawaの終盤出力は残れた96分のみ。Sasaiの受け手低下（0-30分56.7→75分以降40.5回/90）はスコア・相手と分離できていない |
 | Hazekawaの高さ（前方距離の律速、既存分析） | 戦術の論点として継続 | 本書の受領ゾーンでも左ハーフスペース＋中央76.0%で、ミドルサードが463回中272回（58.8%）。受け手の量は多いが、ファイナルサード受け手は19.7回/90でSasaiと同水準 |
 
-![図4 代替候補の機能の近さ](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/sasai-hazekawa-load-visuals/alternatives.png)
+![図4 代替候補の機能の近さ](sasai-hazekawa-load-visuals/alternatives.png)
 
 > **図4の読み方**: 母数は各選手の出場分（点の大きさ、9試合）。Hazekawa（受け手63.7回/90・前進パス18.2本/90）に量で近いのはNakaoとKiryuだが、Kiryuの受領ゾーンは右ワイド集中で役割が異なる。
 

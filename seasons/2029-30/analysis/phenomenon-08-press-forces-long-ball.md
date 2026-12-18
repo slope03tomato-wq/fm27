@@ -12,11 +12,11 @@
 
 ここまでは現象の確認であり、理由には踏み込まない。なお相手GKロング131本のうち43本は種別24（クリア等とみられる配球）で、全てロング区分に入る。種別24を除くと相手GKロングは88/277本（31.8%）、自GKは74/186本（39.8%）となり、相手の方がロング割合は低くなる。定義の置き方で見かけが変わること自体が、仮説Cの検証材料である。
 
-![図0 現象→仮説地図](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-08-visuals/fig0-hypothesis-map.png)
+![図0 現象→仮説地図](phenomenon-08-visuals/fig0-hypothesis-map.png)
 
 > **図0の読み方**: 現象は1つ、説明仮説は複数。判定は各仮説の予測と観察の照合による。寄与率への分解は現在の集計ではできていないため、割合では示さない。
 
-![図1 相手GK配球の本数とロング割合](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-08-visuals/fig1-gk-distribution.png)
+![図1 相手GK配球の本数とロング割合](phenomenon-08-visuals/fig1-gk-distribution.png)
 
 > **図1の読み方**: 左は本数、右は割合。本数の差は大きく、割合の差はない。種別24（クリア等）を除くと相手のロング割合はさらに下がる。
 
@@ -66,7 +66,7 @@
 
 **判定**: 部分支持。寄せ距離とロング化の勾配はあるが、成果の主因を「寄せて蹴らせること」に置く説明は支持されない。ミエルの切り分けでは、これは戦術設定の強弱ではなく、評価指標の置き方の問題である。
 
-![図2 GKへの最寄り距離とロング割合](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-08-visuals/fig2-press-distance.png)
+![図2 GKへの最寄り距離とロング割合](phenomenon-08-visuals/fig2-press-distance.png)
 
 > **図2の読み方**: 母数は相手GK配球320本。5m未満は3本のみ（赤は母数小の警告）。勾配はあるが、中央値13.2mのため大半の配球は近い寄せの外にある。
 
@@ -83,7 +83,7 @@
 
 **判定**: 支持。プレーモデル第1章（プレスの主目的はゴールを決めること）とN-1に照らすと、戦略は「奪う」より「到達を下げて奪回後の機会を作る」形で実現している。ただし到達率の差がプレスの配置によるものか、相手の編成・スコア文脈によるものかは分離できていない（仮説E）。
 
-![図3 後方開始局面のファイナルサード到達率](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-08-visuals/fig3-back-sequence.png)
+![図3 後方開始局面のファイナルサード到達率](phenomenon-08-visuals/fig3-back-sequence.png)
 
 > **図3の読み方**: 母数は後方開始局面（相手556局面・自462局面）。最初の配球距離は途中で決まる量のため、経路の記述として読む。全体の到達率の差（48.2%対56.9%）が仮説Bの中心である。
 
@@ -112,11 +112,11 @@
 
 **判定**: 支持。ワイド着地の回収は律速である。ただし「回収できない＝成果がない」ではなく、押し返しによる機会が並行して存在するため、候補は配置の観察から始める。
 
-![図4 相手GKロングの着地レーンと回収](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-08-visuals/fig4-long-landing-recovery.png)
+![図4 相手GKロングの着地レーンと回収](phenomenon-08-visuals/fig4-long-landing-recovery.png)
 
 > **図4の読み方**: 母数は相手GKロング131本。不明19本を含む。ワイド着地の回収率8.3%が律速だが、15秒自xGはワイド着地分が最も大きい。
 
-![図5 相手GKロングの着地と回収（模式図）](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-08-visuals/fig5-pitch-press-schematic.png)
+![図5 相手GKロングの着地と回収（模式図）](phenomenon-08-visuals/fig5-pitch-press-schematic.png)
 
 > **図5の読み方**: 模式図であり実配置ではない。矢印と選手位置は模式で、着地回数と回収率だけが集計値（母数131本、9試合）。ワイドは左右合算48本である。
 
@@ -144,7 +144,7 @@
 
 **判定**: 部分支持。被クロスの増加は支持されるが、被xGの増加は自陣サード・ワイドと左側に限られる。消耗は未測定であり、「代償なし」とは読めない。内側封鎖と供給阻止の優先はゲームモデル第9章・確認7が未決のため、観察候補に留める。
 
-![図6 ワイドへ逃がす代償とベレーザ除外感度](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-08-visuals/fig6-wide-escape-sensitivity.png)
+![図6 ワイドへ逃がす代償とベレーザ除外感度](phenomenon-08-visuals/fig6-wide-escape-sensitivity.png)
 
 > **図6の読み方**: 左の母数は相手受領3,437回（9試合）。15秒窓は重複計上があり得る。右は全9試合とベレーザ除外7試合の感度で、到達率の差は除外後も残る。
 

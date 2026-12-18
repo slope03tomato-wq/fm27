@@ -16,11 +16,11 @@
 
 対照として、Hazekawaは655分で受け手463回（63.7回/90、チーム最多）と前進10m以上完了パス132本（18.2本/90）を担い、7試合で59〜71分に交代している。SasaiとHazekawaでは、集まり方も不在の観察可能性も違う。
 
-![図0 現象→仮説地図](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-07-visuals/fig0-hypothesis-map.png)
+![図0 現象→仮説地図](phenomenon-07-visuals/fig0-hypothesis-map.png)
 
 > **図0の読み方**: 現象は1つ、説明仮説は複数。判定は各仮説の予測と観察の照合による。寄与率への分解は現在の集計ではできていないため、割合では示さない。
 
-![図1 Sasaiの機能占有率と順位](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-07-visuals/fig1-function-share.png)
+![図1 Sasaiの機能占有率と順位](phenomenon-07-visuals/fig1-function-share.png)
 
 > **図1の読み方**: 占有率は出場分を含む。コーナーとファイナルサード受け手が束の中心で、前進10m以上完了パスは6.2%（77/1,240本、7位）と集まっていない。運搬まで1人に集まっているわけではない。
 
@@ -68,7 +68,7 @@
 
 **判定**: 部分支持。束を受ける控えがいないことは支持されるが、不在時の影響の大きさは未検証である。ミエルの切り分けでは、コーナーは戦術で分散できる部分、右ハーフスペース受領＋フィニッシュの束は編成の問題である。
 
-![図2 出場有無の層別](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-07-visuals/fig2-presence-stratification.png)
+![図2 出場有無の層別](phenomenon-07-visuals/fig2-presence-stratification.png)
 
 > **図2の読み方**: 左はSasai不在29分のため判定不能（赤は警告）。右のHazekawa対照では、リード時は出場中203分で14.2本/90対不在102分で4.4本/90と差が残るが、同点時は出場中377分で7.2本/90対不在89分で11.1本/90と逆転する。既存数値「交代後シュート16.0→6.0本/90」は交代前後15分・7試合平均で15.4→6.9本/90と概ね再現するが、その窓はリード時・終盤に偏り、7試合中2試合は交代後に増えているため、依存の大きさとしては格下げする。
 
@@ -84,7 +84,7 @@
 
 **判定**: 未分離。ゾーン集中と近い寄せでの受領は観察できるが、設計と個人のどちらが原因かは現在の母数では決められない。ルチルの代替説明として、設計ではなく「受けられる選手に集まる」逆向きの説明も残る。
 
-![図5 Sasaiの受け手ゾーン（模式図）](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-07-visuals/fig5-pitch-reception-zones.png)
+![図5 Sasaiの受け手ゾーン（模式図）](phenomenon-07-visuals/fig5-pitch-reception-zones.png)
 
 > **図5の読み方**: 模式図であり実配置ではない。円はゾーン内の受け手回数（母数441回、9試合）。右ハーフスペース39.0%への集中が見えるが、受け手の向きと次の選択肢は測っていない。
 
@@ -112,7 +112,7 @@
 
 **判定**: 単調な終盤出力低下は不支持。ただし消耗そのもの（寄せ・背負った受領・カウンタープレスの累積、ゲームモデル第7章）は測れておらず、「疲労していない」とは読めない。出力が保たれていることと、代償が蓄積していないことは別である。
 
-![図3 時間帯別の負荷と関与](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-07-visuals/fig3-load-by-band.png)
+![図3 時間帯別の負荷と関与](phenomenon-07-visuals/fig3-load-by-band.png)
 
 > **図3の読み方**: 分母は時間帯別出場分（270／289／126／153分）。受け手も走行距離も単調には下がらない。スコア・相手の偏りを含む。
 
@@ -128,7 +128,7 @@
 
 **判定**: 部分支持。集中を支えているのは単一機能の突出ではなく、持続力と「複数機能を平均以上に担えること」の組み合わせである。合理的であることと、欠場時の束の大きさが許容できることは別の判断である。
 
-![図4 代替候補の機能の近さ](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-07-visuals/fig4-alternatives.png)
+![図4 代替候補の機能の近さ](phenomenon-07-visuals/fig4-alternatives.png)
 
 > **図4の読み方**: 母数は各選手の出場分（9試合）。Hamadaはファイナルサード受け手とシュートの束ではSasaiに近いが346分、NakaoとKiryuは受け手の量で近いが受領ゾーンが異なる。コーナーはこの図に含まれず、別途分散可能である。
 
@@ -144,7 +144,7 @@
 
 **判定**: 同時喪失の束は支持、消耗の蓄積は未測定。「代償なし」とは読めないが、「既に代償が出ている」とも言えない。
 
-![図6 ベレーザ除外感度](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-07-visuals/fig6-sensitivity.png)
+![図6 ベレーザ除外感度](phenomenon-07-visuals/fig6-sensitivity.png)
 
 > **図6の読み方**: 全9試合838分とベレーザ除外7試合645分の90分あたり。受け手47.3→49.8回/90、コーナー2.15→2.37本/90と形は変わらない。除外は感度であり、ベレーザ戦を除くことが正しいという意味ではない。
 

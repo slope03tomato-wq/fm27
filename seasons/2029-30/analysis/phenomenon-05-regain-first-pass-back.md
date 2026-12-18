@@ -24,11 +24,11 @@
 
 ここまでは現象の確認であり、理由には踏み込まない。1本目の方向は選手の意図の記録ではなく、到達点と開始点の座標差である。また1本目のパス／クロスがない141局面はシュート率1.4%（2/141局面）と低く、本書の母数には入っていない。「後ろに出せた局面」と「出せなかった局面」の差も現象の一部として残る。
 
-![図0 現象→仮説マップ](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-05-visuals/fig0-hypothesis-map.png)
+![図0 現象→仮説マップ](phenomenon-05-visuals/fig0-hypothesis-map.png)
 
 > **図0の読み方**: 現象は1つ、説明仮説は複数。判定は各仮説の予測と観察の照合による。寄与率への分解は現在の集計ではできていないため、割合では示さない。
 
-![図1 現象の大きさと感度](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-05-visuals/fig1-phenomenon.png)
+![図1 現象の大きさと感度](phenomenon-05-visuals/fig1-phenomenon.png)
 
 > **図1の読み方**: 左は現象そのもの、右はベレーザ除外と方向定義の感度。どちらでも後ろが前を上回る。
 
@@ -82,15 +82,15 @@
 
 **判定**: 未分離。「後ろに出すこと自体が効く」と「後ろに出せる奪取が良い局面である」は、現在の層別では切り分けられていない。帯の中でも後ろの方が高い位置で奪っている可能性、受け手の向きや寄せの距離を測っていないことが残る。方向を指示に変える前に、この未分離を前提に置く必要がある。
 
-![図2 奪取位置で層別しても残るか](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-05-visuals/fig2-strata-zone.png)
+![図2 奪取位置で層別しても残るか](phenomenon-05-visuals/fig2-strata-zone.png)
 
 > **図2の読み方**: 自陣サード〜中央線手前では後ろが前を上回るが、中央線より前では差が消える。層別は1変数ずつであり、同時統制ではない。
 
-![図3 確保→出直しの形と代償](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-05-visuals/fig3-mechanism-cost.png)
+![図3 確保→出直しの形と代償](phenomenon-05-visuals/fig3-mechanism-cost.png)
 
 > **図3の読み方**: 後ろは到達率と2本目の前進で差がつき、15秒以内のシュートでは逆転する。15秒窓は同一局面内のみの計上で重複計上はなく、打ち切りがあり得る集中場所の指標である。
 
-![図4 模式図](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-05-visuals/fig4-pitch-schematic.png)
+![図4 模式図](phenomenon-05-visuals/fig4-pitch-schematic.png)
 
 > **図4の読み方**: 方向別の奪取位置中央値を置いた模式図であり、実配置ではない。中央値の差そのものが仮説B・Cの交絡を示す。
 
@@ -128,7 +128,7 @@
 
 **判定**: 副因・未確定。文脈で水準は動くが、現象が特定のスコア・相手だけのものとは言えない。713局面は9試合のクラスターであり、独立標本として扱う信頼区間は狭すぎる。
 
-![図5 スコア・相手前方人数](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-05-visuals/fig5-context.png)
+![図5 スコア・相手前方人数](phenomenon-05-visuals/fig5-context.png)
 
 > **図5の読み方**: スコア3区分、相手前方人数の層別でも後ろが前を上回る。小さいセル（ビハインド後ろ13局面等）は判定に使わない。
 

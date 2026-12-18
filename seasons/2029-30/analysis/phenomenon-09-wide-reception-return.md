@@ -10,11 +10,11 @@
 
 ここまでは現象の確認であり、理由には踏み込まない。「後ろへ戻す割合が高い」という相対評価は、対照なしには置かない。左ワイドのViklundは後ろ向き38.7%（74/191回。項目2の52.9%は後ろ向きパス／喪失101/191回で、喪失を含むため本書の後ろ向きのみとは母数が違う。横断精査ラウンド2で明記）、同じ右ワイドのHamadaは33.8%（23/68回）で、Tomoeの31.4%が突出して高いわけではない（図1右）。ただし役割（右W／左IF）と起用場面が違うため、対照は個人差の断定には使わない。
 
-![図0 現象→仮説地図](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-09-visuals/fig0-hypothesis-map.png)
+![図0 現象→仮説地図](phenomenon-09-visuals/fig0-hypothesis-map.png)
 
 > **図0の読み方**: 現象は1つ、説明仮説は複数。判定は各仮説の予測と観察の照合による。寄与率への分解は現在の集計ではできていないため、割合では示さない。
 
-![図1 次行動と対照](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-09-visuals/fig1-next-action.png)
+![図1 次行動と対照](phenomenon-09-visuals/fig1-next-action.png)
 
 > **図1の読み方**: 左は現象そのもの。右は対照で、後ろ向き割合だけではTomoe固有とは言えない。クロス割合はHamadaより低い。
 
@@ -70,7 +70,7 @@
 
 **判定**: 主因に含まれる。内側の分岐が開いているかどうかで前向き割合は大きく変わるが、サードとの交絡と結末の弱さがあるため、条件の効果として断定はしない。
 
-![図2 層別](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-09-visuals/fig2-strata.png)
+![図2 層別](phenomenon-09-visuals/fig2-strata.png)
 
 > **図2の読み方**: Sasaiが受けられる位置では前向きが増え、ファイナルサード受領ではクロスが増える。層は交絡するため因果の証明ではない。
 
@@ -111,11 +111,11 @@
 
 **判定**: 主因に含まれる。H-2（片側で集めて中央と反対側を使う）に対して、中央への到達はあるが反対側への展開が細い。ここが「止まっている」と見える実体である。
 
-![図3 戻した後](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-09-visuals/fig3-after-return.png)
+![図3 戻した後](phenomenon-09-visuals/fig3-after-return.png)
 
 > **図3の読み方**: 左は戻し完了後の展開で、右ワイド再到達が過半、左到達は2割弱。右は次行動別の結末で、後ろ向きは保持喪失が最も低い。
 
-![図4 右サイドの形（模式図）](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-09-visuals/fig4-pitch-schematic.png)
+![図4 右サイドの形（模式図）](phenomenon-09-visuals/fig4-pitch-schematic.png)
 
 > **図4の読み方**: 模式図であり実配置ではない。別々の母数の中央値を注記した配置で、同時に起きた1場面ではない。
 
@@ -131,7 +131,7 @@
 
 **判定**: 一部支持。喪失の代償は不支持だが、反対側へ広がらないことによる時間の消費は仮説Eと表裏で残る。消耗と被シュートは未測定である。
 
-![図5 SBと感度](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-09-visuals/fig5-sb-sensitivity.png)
+![図5 SBと感度](phenomenon-09-visuals/fig5-sb-sensitivity.png)
 
 > **図5の読み方**: 左はSB完了パスの前進で、Shimabukuroはパス前進量とプログレッシブ割合でKitaharaを上回る。右はベレーザ除外感度で、後ろ向き割合はベレーザ戦で高い。
 

@@ -19,11 +19,11 @@
 | 9 | Tomoe右ワイド受領331回のうち後ろ向きパスは104回（31.4%）、戻し完了は122回（36.9%） | Tomoe右ワイド受領331回 | 戻しは作り直しの起点として機能し、弱いのは戻した後の反対側分岐の細さとベレーザ級相手で戻しが実らない点 | B内側の寄せ、C作り直し機能、E反対側分岐 | 反対側分岐の観察（左到達18.0%を上げる）、Sasai受領可能回数の記録、クロス弾道記録、追い越しは優先度を下げる。反証: 左到達が上がってもシュート・xGが下がり喪失が増えれば戻す | 6点 | [HTML](phenomenon-09-wide-reception-return.html) |
 | 10 | 自軍コーナー49本から15秒以内のシュートは9本、xG0.720、得点2 | 自軍コーナー49本、相手42本 | 得点化の弱さ全般は統一定義とベレーザ除外で不支持。残るのはミドルボール7本の無駄とベレーザのショートコーナー対応 | D定義差・結果の偏り、E比較条件 | 委任継続＋ミドルボール7本の意図確認、コーナー記録継続、ショートコーナー対応の個別記載、こぼれ回収の明細追加判断。反証: 除外でもxG/1本が相手を下回り続ければ見直し | 6点 | [HTML](phenomenon-10-corner-shot-scarcity.html) |
 
-![図1 10項目の仮説判定マップ](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-10-items-index-visuals/fig1-hypothesis-judgment-map.png)
+![図1 10項目の仮説判定マップ](phenomenon-10-items-index-visuals/fig1-hypothesis-judgment-map.png)
 
 > **図1の読み方**: 各資料の仮説地図の現判定を4区分へ写したもので、寄与率・効果量ではない。仮説は排他ではなく合成して現象を作りうる。主因に「定義・選択・見かけ」が入るのは項目1・2・6・8・10の5項目である。
 
-![図2 候補の優先度と検証容易さ](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-10-items-index-visuals/fig2-candidate-priority.png)
+![図2 候補の優先度と検証容易さ](phenomenon-10-items-index-visuals/fig2-candidate-priority.png)
 
 > **図2の読み方**: 位置は議論のための順序付けであり、効果量・成功確率・工数の推定値ではない。優先度は「他項目の判定の前提になるか」を基準にした提案で、記録・集計のみの候補（起点フラグ、供給手段別集計、指標差し替え）を先に置いた。設定変更を伴う観察は現行戦術維持方針との兼ね合いで承認時に選ぶ。
 

@@ -16,11 +16,11 @@
 
 ここまでは現象の確認であり、理由には踏み込まない。この割合は**累積割合**である。長く続くほど、その間にシュートが入る機会は機械的に増え、シュートの後も保持が続いた時間が継続時間に含まれる。したがって23.4%対5.8%は「長く持つ効果の大きさ」ではない。
 
-![図0 現象→仮説マップ](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/long-possession-visuals/phenomenon-hypothesis-map.png)
+![図0 現象→仮説マップ](long-possession-visuals/phenomenon-hypothesis-map.png)
 
 > **図0の読み方**: 現象は1つ、説明仮説は複数。判定は各仮説の予測と観察の照合による。寄与率への分解は現在の集計ではできていないため、割合では示さない。
 
-![図1 現象の大きさと分類の見かけ](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/long-possession-visuals/duration-bins.png)
+![図1 現象の大きさと分類の見かけ](long-possession-visuals/duration-bins.png)
 
 > **図1の読み方**: 母数は有効955局面（9試合）。左は現象そのもの（累積割合）。右は仮説Bの感度で、継続時間を初シュート時刻で打ち切ると45秒超19/140局面（13.6%）対45秒以下64/815局面（7.9%）まで差は大きく縮む。
 
@@ -77,7 +77,7 @@
 
 **判定**: 主因に含まれる。現象の見かけの大きさの相当部分はこの仮説で説明できる。起点・デッドボール監査が終わるまで、残りの差の解釈は保留する。
 
-![図2 仮説A・Bの検証](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/long-possession-visuals/hazard-landmark.png)
+![図2 仮説A・Bの検証](long-possession-visuals/hazard-landmark.png)
 
 > **図2の読み方**: 左は露出時間で割った発生率（母数は帯ごとに952→551→314→158→78局面）。右は同じボール位置のサードで比べた次の15秒シュート率で、窓の打ち切りを含む（ファイナルサードは開始108→15秒188→30秒132→45秒91→60秒53局面）。同じサードでは経過秒とともに一貫して上がらない。
 
@@ -106,15 +106,15 @@
 
 **判定**: 主因に含まれる。効いているのは時間そのものより、ミドルサードから運び続けて到達し、ファイナルサードで時間を過ごす過程である可能性が高い。これはH-1第2段（作り直し）→第1段（前へ出す）や崩し第6段（保持継続）と整合的だが、パスの方向・受け手の向き・次の受け手が見えていたかは測っていないため、原則の実現を証明したとは書かない。
 
-![図3 仮説C・Dの検証](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/long-possession-visuals/start-conditions-line.png)
+![図3 仮説C・Dの検証](long-possession-visuals/start-conditions-line.png)
 
 > **図3の読み方**: 左は開始条件の選択（仮説C）、右は前進に伴うライン低下（仮説D）。右の各点は母数が変わる（15秒553局面、30秒318局面、45秒162局面、60秒78局面）ため、同一集団の追跡ではない。図5の開始中央値（52m、自陣側19m）は45秒継続162局面の値で、図3右の開始点とは母集団が違う。
 
-![図4 変換率を変える条件](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/long-possession-visuals/stratification.png)
+![図4 変換率を変える条件](long-possession-visuals/stratification.png)
 
 > **図4の読み方**: 開始ゾーン・スコア・開始時ライン高さはいずれも事前条件。累積割合であり、層別しても差が消えないことは因果の証明ではない。ビハインドの45秒超は13局面、ファイナルサード開始の45秒超は17局面と小さい。
 
-![図5 仮説A・Dの模式図](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/long-possession-visuals/pitch-line-shift.png)
+![図5 仮説A・Dの模式図](long-possession-visuals/pitch-line-shift.png)
 
 > **図5の読み方**: 45秒時点で継続中の162局面の中央値を置いた模式図であり、実配置ではない。ボール横位置は中央に置いた。ライン低下とボール前進は同時に起きており、この図だけではどちらが先か決められない。
 
@@ -138,7 +138,7 @@
 
 **判定**: 終了直後の被シュートについては不支持。消耗は未測定であり、「代償なし」とは読めない。終了位置を揃えた比較と30秒／60秒窓が残課題である。
 
-![図6 付録・仮説F](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/long-possession-visuals/cost-after.png)
+![図6 付録・仮説F](long-possession-visuals/cost-after.png)
 
 > **図6の読み方**: 母数はシュートなしで終わった局面（継続時間帯別に384・220・143・69・56局面、帯は[0,15)秒等の半開区間）。15秒窓は重複計上があり得る集中場所の指標。右の局面あたりxGは累積であり、長保持の利益をそのまま示すものではない。
 

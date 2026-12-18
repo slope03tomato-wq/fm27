@@ -22,11 +22,11 @@
 
 ここまでは現象の確認であり、理由には踏み込まない。入口の構成（母数569局面）とシュートの構成（母数86本）は分母が違うため、差し引きで「変換率」は出ない。同一保持局面で入口とシュートを接続すると、ワイド入口の15.1%（54/357局面）がシュートに至り、その大半（37/54局面）の最初のシュートが中央レーンである（図1・図2）。既存の「大きな横パス3%」については、ファイナルサード発パス1,267本のうちワイドから一本で中央へ届くパスは16本（全ファイナルサード発パス1,267本に対して1.3%、ワイド発606本に対しては2.6%）であり、この一本での到達に近い量である。横移動10m以上のパス自体は409本（32.3%）ある。
 
-![図0 現象→仮説マップ](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-06-visuals/fig0-hypothesis-map.png)
+![図0 現象→仮説マップ](phenomenon-06-visuals/fig0-hypothesis-map.png)
 
 > **図0の読み方**: 現象は1つ、説明仮説は複数。判定は各仮説の予測と観察の照合による。寄与率への分解は現在の集計ではできていないため、割合では示さない。
 
-![図1 分母をそろえると何が残るか](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-06-visuals/fig1-denominator.png)
+![図1 分母をそろえると何が残るか](phenomenon-06-visuals/fig1-denominator.png)
 
 > **図1の読み方**: 62.7%と74.4%は母数が違う。同一局面接続は図2で見る。
 
@@ -88,15 +88,15 @@
 
 **判定**: 主因に含まれる。ただし「クロス到達」と「こぼれ」は分けて読む必要があり、実態はクロスの到達そのものである。H-3の条件充足を判定していないため、クロス到達の多さをそのまま肯定も否定もしない。
 
-![図2 入口レーン別の結末](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-06-visuals/fig2-entry-outcomes.png)
+![図2 入口レーン別の結末](phenomenon-06-visuals/fig2-entry-outcomes.png)
 
 > **図2の読み方**: シュート率はワイド入口と中央入口が同水準で、ハーフスペース入口が低い。xG/入口では中央入口が約2倍である。
 
-![図3 中央化の手段](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-06-visuals/fig3-centralize-means.png)
+![図3 中央化の手段](phenomenon-06-visuals/fig3-centralize-means.png)
 
 > **図3の読み方**: 中央化48局面はパス到達28・クロス到達19・運搬1。最後の中央化パスはハーフスペース／中央発が26/28局面である。
 
-![図4 模式図](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-06-visuals/fig4-pitch-schematic.png)
+![図4 模式図](phenomenon-06-visuals/fig4-pitch-schematic.png)
 
 > **図4の読み方**: 入口位置中央値を置いた模式図であり、実配置ではない。矢印の太さは本数を表さない。
 
@@ -133,7 +133,7 @@
 
 **判定**: 不支持。「ワイド入口は行き止まり」という読みは成り立たない。問題があるとすれば、xG/入口が中央入口の約半分である点と、ハーフスペース入口の低さである。ハーフスペース入口が低い理由（受け手の寄せ、入口直後の喪失、作り直しの回数）は本集計では分けていないため、理由の断定はしない。
 
-![図5 一本の大きな横パス](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/phenomenon-06-visuals/fig5-lateral-passes.png)
+![図5 一本の大きな横パス](phenomenon-06-visuals/fig5-lateral-passes.png)
 
 > **図5の読み方**: 横移動10m以上のパス自体は32.3%あるが、ワイドから一本で中央へ届くのは16本で、全ファイナルサード発パス1,267本に対して1.3%、ワイド発606本に対しては2.6%。母数はパス本数であり局面数ではない。
 

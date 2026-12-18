@@ -1,7 +1,7 @@
 # 深掘り優先順位1「出口のない沈み込み＋左からファーポスト」検証（2026-12-09）
 
 対象は取得済み `.fmlens` 9試合（2029-08-26〜2029-10-24、13得点5失点、xG 14.04-7.42）。
-型は [2d-deepening-applied-to-other-items-2026-12-09.md](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/2d-deepening-applied-to-other-items-2026-12-09.md) の8段
+型は [2d-deepening-applied-to-other-items-2026-12-09.md](2d-deepening-applied-to-other-items-2026-12-09.md) の8段
 （仮説言い換え→役割前提→母数固定→層別→受け手/次行動→幾何vsモデル漏斗→対照/代替説明→モデル参照・反証条件・候補）に従う。
 提出形は結論→定義→漏斗・層別→原因切り分け→反証条件付き候補→承認事項。
 
@@ -117,7 +117,7 @@
 | 相手守備・鏡像（全9試合） | 336 | -15.4m | 198（58.9%） | 56.8% | 23.5% | 0.038 | 13 | 62.0% | 3本 |
 | 相手守備・鏡像（ベレーザ除外） | 261 | -15.9m | 144（55.2%） | 53.3% | 25.3% | 0.044 | 12 | 63.7% | 3本 |
 
-![図3 ボックス守備局面の最前線選手と出口の受け手候補](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/block-exit-and-left-cross-far-post-visuals/box-exit.png)
+![図3 ボックス守備局面の最前線選手と出口の受け手候補](block-exit-and-left-cross-far-post-visuals/box-exit.png)
 
 > 図3：最前線選手の分布と出口候補の割合。母数はノジマ守備254局面・相手守備336局面。
 > 出口候補は幾何条件のみで、実際にその選手へ出せたかは図5と本文で別に数える。
@@ -136,7 +136,7 @@
   xG/局面0.014と下がる。**長く押し込まれる局面ほど出口が消え、危険も上がる**という形で、
   沈み込みを原因と読むか結果と読むかはこの層別だけでは決まらない。
 
-![図5 出口の受け手候補の有無と、その後の結末](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/block-exit-and-left-cross-far-post-visuals/exit-outcome.png)
+![図5 出口の受け手候補の有無と、その後の結末](block-exit-and-left-cross-far-post-visuals/exit-outcome.png)
 
 > 図5：左はボックス守備局面（候補なし205局面・あり49局面）、右は被クロス15秒内xG/1本。
 > 候補の有無と奪回後の前進到達率はほぼ結び付いていない。因果の主張ではない。
@@ -154,7 +154,7 @@
 | 出口候補なしの状態 | 108 | 30.6% | 70.4% | 4.6% |
 | 相手のクリア（対照） | 239 | 49.8% | 79.1% | 3.8% |
 
-![図4 クリアの着地点と、その後の保持](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/block-exit-and-left-cross-far-post-visuals/clear-landing.png)
+![図4 クリアの着地点と、その後の保持](block-exit-and-left-cross-far-post-visuals/clear-landing.png)
 
 > 図4：クリア154本の着地サード×レーンと、着地サード別の保持継続。
 > 種別24はクリアと推定したイベントである（同定の限界は定義節）。
@@ -180,12 +180,12 @@
 | 左起点ローボール | 16 | 15 | 0 | 13 | 2 | 0 | 0.00 | 0.000 | 0 |
 | 右起点ハイボール | 28 | 27 | 1 | 26 | 2 | 2 | 0.13 | 0.005 | 0 |
 
-![図1 被クロスの漏斗](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/block-exit-and-left-cross-far-post-visuals/cross-funnel.png)
+![図1 被クロスの漏斗](block-exit-and-left-cross-far-post-visuals/cross-funnel.png)
 
 > 図1：試行全体を母数にした漏斗。左起点の差は試行数ではなく、完了後のxGと失点に集中する。
 > 15秒xGは重複があり得る。
 
-![図2 被クロスの起点→到達点（実座標）](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/block-exit-and-left-cross-far-post-visuals/cross-pitch.png)
+![図2 被クロスの起点→到達点（実座標）](block-exit-and-left-cross-far-post-visuals/cross-pitch.png)
 
 > 図2：実座標（起点・到達点）。線は直線で実際の軌道ではない。完了クロス（金線）の到達点は
 > 反対側ハーフスペース／ワイドではなく中央レーンに集まっている。選手の向き・マークは描いていない。
@@ -215,7 +215,7 @@
   6m以内15本・8m以内21本、右起点ハイボール28本のうち6m以内11本・8m以内15本で、左右差は小さい。
   完了した左起点ハイボール8本のGK距離は4.6〜12.7mである。
 
-![図6 感度](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/block-exit-and-left-cross-far-post-visuals/sensitivity.png)
+![図6 感度](block-exit-and-left-cross-far-post-visuals/sensitivity.png)
 
 > 図6：ベレーザ除外で左起点のxG/1本は0.024から0.015へ下がり、右起点0.011との差は縮む。
 > 弾道別では左ハイボールと左ミドルボール（9本、失点1件を含む）に危険が集中する。

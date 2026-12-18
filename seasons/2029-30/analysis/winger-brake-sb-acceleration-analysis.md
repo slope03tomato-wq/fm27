@@ -1,6 +1,6 @@
 # ウインガーは前進を止めているのか、SBは前進を生んでいるのか（右Tomoe／Shimabukuro／Sasai、2026-12-09）
 
-深掘り優先順位3。参照元は [2d-fresh-eyes-2026-12-09.md](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/2d-fresh-eyes-2026-12-09.md) の仮説9、[2d-deepening-applied-to-other-items-2026-12-09.md](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/2d-deepening-applied-to-other-items-2026-12-09.md) の型8段と項目9、左側の実施済み [kitahara-hazekawa-viklund-analysis.md](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/kitahara-hazekawa-viklund-analysis.md)。プレーモデルは今季固定とし、モデル自体は検証せず、戦略がモデルを実現できているかを見る。「ブレーキ」「加速器」は正式用語ではなく、検証する仮説の呼び名としてのみ使う。
+深掘り優先順位3。参照元は [2d-fresh-eyes-2026-12-09.md](2d-fresh-eyes-2026-12-09.md) の仮説9、[2d-deepening-applied-to-other-items-2026-12-09.md](2d-deepening-applied-to-other-items-2026-12-09.md) の型8段と項目9、左側の実施済み [kitahara-hazekawa-viklund-analysis.md](kitahara-hazekawa-viklund-analysis.md)。プレーモデルは今季固定とし、モデル自体は検証せず、戦略がモデルを実現できているかを見る。「ブレーキ」「加速器」は正式用語ではなく、検証する仮説の呼び名としてのみ使う。
 
 ## 結論
 
@@ -47,7 +47,7 @@
 | ワイド選手→内側の選手 | 110本（Tomoe→Sasai） | 62本（Viklund→Hazekawa） |
 | 内側の選手→ワイド選手 | 86本（Sasai→Tomoe） | 83本（Hazekawa→Viklund） |
 
-![図1 漏斗](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/winger-brake-sb-acceleration-visuals/funnel.png)
+![図1 漏斗](winger-brake-sb-acceleration-visuals/funnel.png)
 
 > 図1: 右はSBからワイド選手への供給が多く、ワイド受領の次に前向きとクロスへ進む回数も左より多い。母数は9試合、SB完了パス424本／399本と、その到達位置による受領回数。前提はTomoeが右W、ViklundがIFであり、役割が違うため単純な優劣比較にはしない。
 
@@ -63,7 +63,7 @@
 | Viklund左ワイド | 191回 | 2.5秒（148回） | 38.7% | 7.9% | 22.5% | 8.4% | 22.5% | 48.2% | +6.16m |
 | Hamada右ワイド | 68回 | 2.88秒（60回） | 33.8% | 7.4% | 22.1% | 25.0% | 11.8% | 67.6% | +7.93m |
 
-![図2 次行動](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/winger-brake-sb-acceleration-visuals/next-action.png)
+![図2 次行動](winger-brake-sb-acceleration-visuals/next-action.png)
 
 > 図2: Tomoeの後ろ向き割合はViklundより低く、クロス割合はHamadaより低い。母数はワイド受領回数（9試合）。Hamadaは起用場面と母数が違うため、個人差の断定には使わない。次行動なしは喪失と15秒保持継続の合計である。
 
@@ -82,7 +82,7 @@
 
 戻しの完了122回（後ろ向き100回・横向き22回）の戻し先はShimabukuro 51回、Sasai 31回、Barreiros 15回、その他25回である。戻し先別の完了後15秒は、Shimabukuro宛てで中央／ハーフスペース到達45.1%・シュートあり11.8%・xG0.0113、Sasai宛てで38.7%・12.9%・0.0116、Barreiros宛てで40.0%・6.7%・0.0012である。窓を30秒に延ばすと戻し全体でシュートあり13.1%、xG0.0132、中央／ハーフスペース到達41.0%まで上がるが、右ワイド再到達も54.1%に上がる。時間を延ばしても反対側へは広がりにくい。
 
-![図3 戻した後](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/winger-brake-sb-acceleration-visuals/after-return.png)
+![図3 戻した後](winger-brake-sb-acceleration-visuals/after-return.png)
 
 > 図3: Tomoeの戻しは中央／ハーフスペース到達とシュートではViklundの戻しを上回るが、左への到達は18.0%に留まり、右ワイド再到達が51.6%ある。ベレーザ2試合では戻し後15秒のシュートが0本である。母数は戻しの完了回数（9試合122回、ベレーザ除外92回、ベレーザのみ30回）。時間窓は重複計上があり得る集中場所の指標であり、因果ではない。Viklund戻しの左到達が高いのは、戻し先が左側にいるためであり、反対側への展開とは意味が違う。
 
@@ -102,7 +102,7 @@
 | 同点時 | 227回 | 29.5% | 26.0% | 14.5% | 6.2% | 0.0058 |
 | ビハインド時 | 37回 | 37.8% | 32.4% | 5.4% | 2.7% | 0.0049 |
 
-![図4 層別](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/winger-brake-sb-acceleration-visuals/strata.png)
+![図4 層別](winger-brake-sb-acceleration-visuals/strata.png)
 
 > 図4: Sasaiが受けられる位置にあるとTomoeの前向きパスが増え、ファイナルサード受領ではクロスが増える。母数はTomoe右ワイド受領331回（9試合）の層別。Sasaiが受けられる位置の70回はミドルサード受領が42回と多く、サードの違いと交絡するため、条件の効果として断定しない。
 
@@ -125,11 +125,11 @@
 | プログレッシブ後15秒xG/1本 | 0.0192 | 0.0077 |
 | ワイドからのクロス | 5本、完了1本 | 13本、完了4本 |
 
-![図5 SB](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/winger-brake-sb-acceleration-visuals/sb-acceleration.png)
+![図5 SB](winger-brake-sb-acceleration-visuals/sb-acceleration.png)
 
 > 図5: Shimabukuroはパス前進量、プログレッシブ割合、受領後の前向き割合でKitaharaを上回る。母数は完了パス424本／399本と受領389回／404回（9試合）。左右で役割と受け手の形が違うため、個人の優劣としてではなく、右の前進経路の性質として読む。
 
-![図6 右サイドの形](sandbox://workspace/goals/fm27-tactics-and-recruitment/files/winger-brake-sb-acceleration-visuals/pitch-right.png)
+![図6 右サイドの形](winger-brake-sb-acceleration-visuals/pitch-right.png)
 
 > 図6: 右サイドの形の模式図。Tomoe右ワイド受領331回時点で、SasaiはTomoeより前方距離の中央値-0.97m・最寄り相手2.92m、Shimabukuroは中央値-12.93m後方にいる。別々の母数の中央値を注記した模式配置であり、同時に起きた1場面ではない。
 

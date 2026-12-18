@@ -106,7 +106,7 @@
 | Q-007 | 測定バックログ5: T-10 上流条件 | [t10-upstream-2026-12-11.json](../analysis/t10-upstream-2026-12-11.json) [t10-upstream-2026-12-11.md](../analysis/t10-upstream-2026-12-11.md) [t10-upstream-2026-12-11.py](../analysis/t10-upstream-2026-12-11.py) |
 | Q-023 | FMPortugal追試3: TI-01「エリア内に運ぶ」の機序検証を過程指標で先に設計 | [ti01-process-design-2026-12-11.md](../analysis/ti01-process-design-2026-12-11.md) |
 | Q-013 | スカウティング: 次戦相手を先頭に、同リーグ他チーム全ての鮮度点検と次の一手 | [scouting-freshness-2026-12-11.md](scouting-freshness-2026-12-11.md) |
-| Q-016 | サッカー分析の観点シート(football-analysis-perspectives)の定期更新 | [football-analysis-perspectives.md](../football-analysis-perspectives.md) |
+| Q-016 | サッカー分析の観点シート(football-analysis-perspectives)の定期更新 | [football-analysis-perspectives.md](../../../common/football-analysis-perspectives.md) |
 | Q-015 | 知識蓄積: GitHub資料の矛盾・古い前提の洗い出し | [consistency-audit-2026-12-11-night.md](consistency-audit-2026-12-11-night.md) |
 | Q-017 | 移籍台帳の維持(期間外は軽く) | [recruitment-ledger-maintenance-2026-12-11.md](recruitment-ledger-maintenance-2026-12-11.md) |
 | Q-008 | T-20 残り: ワイド受領でクロスが実った10局面の違い | [t20-wide-cross-10-2026-12-11.md](../analysis/t20-wide-cross-10-2026-12-11.md) |

@@ -6,12 +6,12 @@
   "INDEX.md",
   "index.json"
  ],
- "tracked_files_total": 1169,
+ "tracked_files_total": 1542,
  "folders": [
   {
    "path": "common/",
    "role": "シーズンをまたぐ共通資料（運用ルール、テンプレート、技術マップ、ツール、台帳）",
-   "files": 91
+   "files": 105
   },
   {
    "path": "common/templates/",
@@ -28,17 +28,17 @@
   {
    "path": "seasons/2029-30/",
    "role": "2029-30シーズンの全資料",
-   "files": 986
+   "files": 1345
   },
   {
    "path": "seasons/2029-30/analysis/",
    "role": "項目・テーマ別の測定一式と図フォルダ",
-   "files": 483
+   "files": 619
   },
   {
    "path": "seasons/2029-30/records/",
    "role": "ルーティンと運用の実施記録",
-   "files": 181
+   "files": 189
   },
   {
    "path": "seasons/2029-30/teams/",
@@ -48,17 +48,17 @@
   {
    "path": "seasons/2029-30/matches/",
    "role": "試合ごとのフォルダ",
-   "files": 59
+   "files": 88
   },
   {
    "path": "seasons/2029-30/data/",
    "role": "元データ（CSV、画像、マニフェスト）",
-   "files": 56
+   "files": 199
   },
   {
    "path": "seasons/2029-30/meetings/",
    "role": "参謀会議の議事録",
-   "files": 17
+   "files": 22
   },
   {
    "path": "seasons/2029-30/templates/",
@@ -73,7 +73,7 @@
   {
    "path": "seasons/2029-30/voronoi-all-matches/",
    "role": "ボロノイ集計一式",
-   "files": 57
+   "files": 59
   },
   {
    "path": "seasons/2029-30/q147-logs/",
