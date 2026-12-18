@@ -9,7 +9,7 @@
 
 1. **本シート**（やり方）: `templates/noel-sheet.md`
 2. **サッカー言語シート系**（定義）: [football-language.md](football-language.md) ＋用語一覧 [football-language-terms.md](football-language-terms.md)／[football-language.json](football-language.json)（食い違えば一覧が勝つ）
-3. **ゲームモデル**（目的・原則）: [game-model.md](game-model.md)
+3. **ゲームモデル**（目的・原則）: [game-model.md](../../seasons/2029-30/templates/game-model.md)
 
 優先順位: 定義は言語シート、方針はゲームモデル、物差しは `FORMAT.md` 第9節＋`fmlens_metrics.py`、手順と観点は本シート、ルーティンの決まり（時間帯・優先順位・承認の束ね方）は `ROUTINE.md` と共通テンプレートが優先する。
 
@@ -54,7 +54,7 @@
 
 ### 1-1. 局面と構造
 - **4局面＋セットプレーを連鎖として見る**（定義→言語シート§2）: 1局面だけを切り取らず、前の局面の形が次の局面の出発点になる連鎖で読む。検証項目の配分は4局面を満遍なく（トランジションは多少小さくても省略しない）。
-- **ゲームモデル→戦略→実現度の順**で検証する（原則→[game-model.md](game-model.md)）。モデル自体の検証は試合分析に混ぜない。モデルを引くときは章・節・原則ID、適用した状態、結論へのつながりを明記する。
+- **ゲームモデル→戦略→実現度の順**で検証する（原則→[game-model.md](../../seasons/2029-30/templates/game-model.md)）。モデル自体の検証は試合分析に混ぜない。モデルを引くときは章・節・原則ID、適用した状態、結論へのつながりを明記する。
 - **ゾーンで読む**（5レーン×3サード、入口レーン、ポケット等の定義→言語シート§1。ゾーンの価値の2軸→ゲームモデル第1章）。
 
 ### 1-2. プレーの読み方
@@ -341,7 +341,7 @@
 |---|---|
 | **やり方（本シート）** | `templates/noel-sheet.md` |
 | **定義・サッカー言語** | [football-language.md](football-language.md)＋用語一覧 [football-language-terms.md](football-language-terms.md)／[football-language.json](football-language.json) |
-| **ゲームモデル（目的・原則）** | [game-model.md](game-model.md) |
+| **ゲームモデル（目的・原則）** | [game-model.md](../../seasons/2029-30/templates/game-model.md) |
 | 作業の進め方（7段階ループ） | `templates/work-loop-7steps.md`（2026-12-15ユーザー決定。計画=ノエル／テスト=ルチル／実装=ノエル＋リリ／レビュー=ルチル独立判定＋ミエル／検証=ノエル／記憶=ノエル＋統括／改善=統括。計画は成果物に残し、レビューで結論を先に見せない。段階4の分担と必須／任意の線引きは同日ルール化: ノエルはパケット準備と突き合わせ・次の作業への接続を担う） |
 | ナレッジシート（Instincts再現） | `templates/knowledge-sheet.md`（2026-12-15ユーザー指示。推論の開始時に信頼度0.7以上から関連度順に最大6件を思い出す。登録候補を挙げるのは記憶段階のノエル） |
 | 編成・担当・議論の回し方 | `templates/agent-roster.md` |

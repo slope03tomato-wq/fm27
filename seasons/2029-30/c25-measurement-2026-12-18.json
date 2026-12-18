@@ -1,0 +1,196 @@
+{
+ "candidate": "C-25",
+ "definition": "母数=局面最初のGKパス・30m未満／完了=受け手記録あり／フリー=完了時に最寄り相手4m超（T-12段階5確定形）",
+ "source": "t12-jef-stage3-2026-12-15.json all_rows",
+ "excluded": [
+  "2029-10-31 (千葉)",
+  "2029-10-27 (仙台)"
+ ],
+ "matches": [
+  {
+   "date": "2029-08-26",
+   "opponent": "AC長野パルセイロ・レディース",
+   "side": "ノジマ",
+   "n": 6,
+   "complete": 6,
+   "free": 6,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-08-26",
+   "opponent": "AC長野パルセイロ・レディース",
+   "side": "相手",
+   "n": 15,
+   "complete": 15,
+   "free": 15,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-09-01",
+   "opponent": "アルビレックス新潟レディース",
+   "side": "ノジマ",
+   "n": 4,
+   "complete": 4,
+   "free": 4,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-09-01",
+   "opponent": "アルビレックス新潟レディース",
+   "side": "相手",
+   "n": 13,
+   "complete": 13,
+   "free": 13,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-09-16",
+   "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+   "side": "ノジマ",
+   "n": 10,
+   "complete": 10,
+   "free": 10,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-09-16",
+   "opponent": "日テレ・東京ヴェルディベレーザ（カップ）",
+   "side": "相手",
+   "n": 14,
+   "complete": 14,
+   "free": 14,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-09-22",
+   "opponent": "RB大宮アルディージャWOMEN",
+   "side": "ノジマ",
+   "n": 4,
+   "complete": 4,
+   "free": 4,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-09-22",
+   "opponent": "RB大宮アルディージャWOMEN",
+   "side": "相手",
+   "n": 11,
+   "complete": 11,
+   "free": 11,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "side": "ノジマ",
+   "n": 4,
+   "complete": 4,
+   "free": 4,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-09-26",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "side": "相手",
+   "n": 5,
+   "complete": 5,
+   "free": 5,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "side": "ノジマ",
+   "n": 7,
+   "complete": 7,
+   "free": 7,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-10-07",
+   "opponent": "ちふれASエルフェン埼玉",
+   "side": "相手",
+   "n": 4,
+   "complete": 4,
+   "free": 4,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-10-13",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "side": "ノジマ",
+   "n": 8,
+   "complete": 8,
+   "free": 8,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-10-13",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "side": "相手",
+   "n": 12,
+   "complete": 12,
+   "free": 12,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-10-20",
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "side": "ノジマ",
+   "n": 10,
+   "complete": 10,
+   "free": 10,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-10-20",
+   "opponent": "日テレ・東京ヴェルディベレーザ",
+   "side": "相手",
+   "n": 13,
+   "complete": 13,
+   "free": 13,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-10-24",
+   "opponent": "三菱重工浦和レッズレディース",
+   "side": "ノジマ",
+   "n": 2,
+   "complete": 2,
+   "free": 2,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  },
+  {
+   "date": "2029-10-24",
+   "opponent": "三菱重工浦和レッズレディース",
+   "side": "相手",
+   "n": 14,
+   "complete": 14,
+   "free": 14,
+   "incomplete_rows": [],
+   "notfree_rows": []
+  }
+ ],
+ "totals": {
+  "n": 156,
+  "complete": 156,
+  "free": 156
+ }
+}

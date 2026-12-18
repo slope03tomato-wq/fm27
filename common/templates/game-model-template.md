@@ -71,8 +71,8 @@
 
 > **ゲームモデルは、チームの選手がそれぞれどう判断するかを支えるために作る。**
 > ここにはプレーの原則だけを書き、それ以外の観点の文言は出さない（2026-12-09ユーザー指示）。
-> どう見るかの観点は[game-model-analysis.md](game-model-analysis.md)が持ち、
-> 数値と過去の材料は[game-model-verification.md](game-model-verification.md)が持つ。
+> どう見るかの観点は[game-model-analysis.md](../../seasons/2029-30/templates/game-model-analysis.md)が持ち、
+> 数値と過去の材料は[game-model-verification.md](../../seasons/2029-30/templates/game-model-verification.md)が持つ。
 > ゲームモデル本体には、分析・検証シートへのリンクも置かない。
 > 変更履歴と整合確認は分析シートに残す。
 
