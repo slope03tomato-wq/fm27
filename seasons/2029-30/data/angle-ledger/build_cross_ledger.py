@@ -268,7 +268,7 @@ def collect_matches():
             if sha not in seen: seen[sha] = p
     matches = []
     extra = {}
-    reg = BASE / 'cross-ledger-matches.json'
+    reg = BASE.parent / 'cross-ledger' / 'cross-ledger-matches.json'  # 正本は cross-ledger 側に一本化（2026-12-18 Q-331）
     if reg.exists(): extra = json.loads(reg.read_text())
     for sha, p in seen.items():
         date = p.name[:10]
