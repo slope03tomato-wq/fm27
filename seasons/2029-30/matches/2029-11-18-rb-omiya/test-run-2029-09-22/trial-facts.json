@@ -1,0 +1,32 @@
+{
+ "match": {
+  "date": "2029-09-22",
+  "opponent": "RB大宮アルディージャ",
+  "nojima": "home",
+  "fmlens": "/home/hatch/workspace/goals/fm27-tactics-and-recruitment/files/data/2029-30/fmlens/2029-09-22-Nojima_Stella_Sagamihara-vs-RB_Omiya_Ardija-0-0.fmlens",
+  "halfL": 50.32500076293945
+ },
+ "frames": 23197,
+ "periods": [
+  1,
+  2
+ ],
+ "events_total": 1791,
+ "ノジマ": {
+  "events": 885,
+  "passes": 522,
+  "crosses": 30,
+  "shots": 10,
+  "goals": 0,
+  "xg_sum_event_attr": 1.434
+ },
+ "RB大宮": {
+  "events": 906,
+  "passes": 558,
+  "crosses": 19,
+  "shots": 7,
+  "goals": 0,
+  "xg_sum_event_attr": 0.193
+ },
+ "check": "既知の結果 0-0 と得点数が一致するか: 一致"
+}

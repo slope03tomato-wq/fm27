@@ -1,0 +1,216 @@
+{
+ "definition": {
+  "pass_success": "1本目のイベント種別が7（完了パス）。クロスは種別7にならないため成功に数えない（phenomenon-05と同一）",
+  "immediacy_measure": "最初のボールイベントから1本目までの秒数 (sec_to_first - wait_to_first_ball_s)"
+ },
+ "sec2_facing_x_dir": {
+  "('前向き', '前')": {
+   "n": 160,
+   "n_with_first": 160,
+   "pass_completed": 120,
+   "pass_success_pct": 75.0,
+   "shot_seg_pct": 8.8,
+   "shots_n": 14,
+   "xg_sum": 2.729,
+   "xg_per_seg": 0.0171,
+   "xg_per_shot": 0.195,
+   "reached_ft_pct": 73.8
+  },
+  "('前向き', '後ろ')": {
+   "n": 54,
+   "n_with_first": 54,
+   "pass_completed": 51,
+   "pass_success_pct": 94.4,
+   "shot_seg_pct": 13.0,
+   "shots_n": 10,
+   "xg_sum": 1.259,
+   "xg_per_seg": 0.0233,
+   "xg_per_shot": 0.126,
+   "reached_ft_pct": 90.7
+  },
+  "('前向き', '横')": {
+   "n": 37,
+   "n_with_first": 37,
+   "pass_completed": 35,
+   "pass_success_pct": 94.6,
+   "shot_seg_pct": 13.5,
+   "shots_n": 5,
+   "xg_sum": 1.737,
+   "xg_per_seg": 0.0469,
+   "xg_per_shot": 0.347,
+   "reached_ft_pct": 83.8
+  },
+  "('後ろ向き', '前')": {
+   "n": 81,
+   "n_with_first": 81,
+   "pass_completed": 67,
+   "pass_success_pct": 82.7,
+   "shot_seg_pct": 9.9,
+   "shots_n": 9,
+   "xg_sum": 0.814,
+   "xg_per_seg": 0.01,
+   "xg_per_shot": 0.09,
+   "reached_ft_pct": 66.7
+  },
+  "('後ろ向き', '後ろ')": {
+   "n": 50,
+   "n_with_first": 50,
+   "pass_completed": 49,
+   "pass_success_pct": 98.0,
+   "shot_seg_pct": 20.0,
+   "shots_n": 10,
+   "xg_sum": 0.966,
+   "xg_per_seg": 0.0193,
+   "xg_per_shot": 0.097,
+   "reached_ft_pct": 78.0
+  },
+  "('後ろ向き', '横')": {
+   "n": 30,
+   "n_with_first": 30,
+   "pass_completed": 30,
+   "pass_success_pct": 100.0,
+   "shot_seg_pct": 13.3,
+   "shots_n": 4,
+   "xg_sum": 0.55,
+   "xg_per_seg": 0.0183,
+   "xg_per_shot": 0.137,
+   "reached_ft_pct": 66.7
+  },
+  "('横向き', '前')": {
+   "n": 189,
+   "n_with_first": 189,
+   "pass_completed": 157,
+   "pass_success_pct": 83.1,
+   "shot_seg_pct": 7.4,
+   "shots_n": 15,
+   "xg_sum": 1.76,
+   "xg_per_seg": 0.0093,
+   "xg_per_shot": 0.117,
+   "reached_ft_pct": 69.8
+  },
+  "('横向き', '後ろ')": {
+   "n": 77,
+   "n_with_first": 77,
+   "pass_completed": 75,
+   "pass_success_pct": 97.4,
+   "shot_seg_pct": 13.0,
+   "shots_n": 12,
+   "xg_sum": 2.79,
+   "xg_per_seg": 0.0362,
+   "xg_per_shot": 0.233,
+   "reached_ft_pct": 88.3
+  },
+  "('横向き', '横')": {
+   "n": 35,
+   "n_with_first": 35,
+   "pass_completed": 33,
+   "pass_success_pct": 94.3,
+   "shot_seg_pct": 8.6,
+   "shots_n": 3,
+   "xg_sum": 1.067,
+   "xg_per_seg": 0.0305,
+   "xg_per_shot": 0.356,
+   "reached_ft_pct": 71.4
+  }
+ },
+ "sec2_no_first_ref": {
+  "1本目なし": {
+   "n": 141,
+   "n_with_first": 0,
+   "pass_completed": 0,
+   "pass_success_pct": null,
+   "shot_seg_pct": 1.4,
+   "shots_n": 2,
+   "xg_sum": 0.092,
+   "xg_per_seg": 0.0006,
+   "xg_per_shot": 0.046,
+   "reached_ft_pct": 17.7
+  }
+ },
+ "sec2_dir_totals": {
+  "前": {
+   "n": 430,
+   "n_with_first": 430,
+   "pass_completed": 344,
+   "pass_success_pct": 80.0,
+   "shot_seg_pct": 8.4,
+   "shots_n": 38,
+   "xg_sum": 5.303,
+   "xg_per_seg": 0.0123,
+   "xg_per_shot": 0.14,
+   "reached_ft_pct": 70.7
+  },
+  "後ろ": {
+   "n": 181,
+   "n_with_first": 181,
+   "pass_completed": 175,
+   "pass_success_pct": 96.7,
+   "shot_seg_pct": 14.9,
+   "shots_n": 32,
+   "xg_sum": 5.015,
+   "xg_per_seg": 0.0277,
+   "xg_per_shot": 0.157,
+   "reached_ft_pct": 86.2
+  },
+  "横": {
+   "n": 102,
+   "n_with_first": 102,
+   "pass_completed": 98,
+   "pass_success_pct": 96.1,
+   "shot_seg_pct": 11.8,
+   "shots_n": 12,
+   "xg_sum": 3.354,
+   "xg_per_seg": 0.0329,
+   "xg_per_shot": 0.279,
+   "reached_ft_pct": 74.5
+  }
+ },
+ "gap_distribution": {
+  "発見標本・主範囲581": {
+   "n": 581,
+   "min": 0.0,
+   "max": 46.75,
+   "p25": 0.0,
+   "median": 0.0,
+   "p75": 0.0,
+   "p90": 0.75,
+   "le_1s": 90.4,
+   "le_2s": 95.0,
+   "le_3s": 97.1,
+   "le_5s": 98.3,
+   "le_10s": 98.8,
+   "hist": {
+    "〜0.5秒": 520,
+    "〜1秒": 525,
+    "〜2秒": 552,
+    "〜3秒": 564,
+    "〜5秒": 571,
+    "〜10秒": 574,
+    "10秒超": 581
+   }
+  },
+  "新規3試合・主範囲187": {
+   "n": 187,
+   "min": 0.0,
+   "max": 31.25,
+   "p25": 0.0,
+   "median": 0.0,
+   "p75": 0.0,
+   "p90": 0.0,
+   "le_1s": 93.0,
+   "le_2s": 95.2,
+   "le_3s": 97.9,
+   "le_5s": 99.5,
+   "le_10s": 99.5,
+   "hist": {
+    "〜0.5秒": 174,
+    "〜1秒": 174,
+    "〜2秒": 178,
+    "〜3秒": 183,
+    "〜5秒": 186,
+    "〜10秒": 186,
+    "10秒超": 187
+   }
+  }
+ }
+}

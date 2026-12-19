@@ -1,0 +1,545 @@
+{
+ "threshold_s": 2.0,
+ "measure": "sec_to_first - wait_to_first_ball_s",
+ "discovery_main": {
+  "即時（2秒以内）": {
+   "total": {
+    "n": 552,
+    "pass_completed": 478,
+    "pass_success_pct": 86.6,
+    "shot_segs": 25,
+    "shot_seg_pct": 4.5,
+    "shots_n": 25,
+    "xg_sum": 3.527,
+    "xg_per_seg": 0.0064
+   },
+   "total_full": {
+    "n": 552,
+    "pass_completed": 478,
+    "pass_success_pct": 86.6,
+    "shot_segs": 55,
+    "shot_seg_pct": 10.0,
+    "shots_n": 59,
+    "xg_sum": 8.985,
+    "xg_per_seg": 0.0163
+   },
+   "by_bundle": {
+    "確保（後ろ・横）": {
+     "n": 192,
+     "pass_completed": 188,
+     "pass_success_pct": 97.9,
+     "shot_segs": 8,
+     "shot_seg_pct": 4.2,
+     "shots_n": 8,
+     "xg_sum": 1.115,
+     "xg_per_seg": 0.0058
+    },
+    "前": {
+     "n": 360,
+     "pass_completed": 290,
+     "pass_success_pct": 80.6,
+     "shot_segs": 17,
+     "shot_seg_pct": 4.7,
+     "shots_n": 17,
+     "xg_sum": 2.412,
+     "xg_per_seg": 0.0067
+    }
+   },
+   "by_bundle_full": {
+    "確保（後ろ・横）": {
+     "n": 192,
+     "pass_completed": 188,
+     "pass_success_pct": 97.9,
+     "shot_segs": 26,
+     "shot_seg_pct": 13.5,
+     "shots_n": 28,
+     "xg_sum": 4.881,
+     "xg_per_seg": 0.0254
+    },
+    "前": {
+     "n": 360,
+     "pass_completed": 290,
+     "pass_success_pct": 80.6,
+     "shot_segs": 29,
+     "shot_seg_pct": 8.1,
+     "shots_n": 31,
+     "xg_sum": 4.104,
+     "xg_per_seg": 0.0114
+    }
+   },
+   "by_dir": {
+    "後ろ": {
+     "n": 120,
+     "pass_completed": 117,
+     "pass_success_pct": 97.5,
+     "shot_segs": 6,
+     "shot_seg_pct": 5.0,
+     "shots_n": 6,
+     "xg_sum": 0.967,
+     "xg_per_seg": 0.0081
+    },
+    "横": {
+     "n": 72,
+     "pass_completed": 71,
+     "pass_success_pct": 98.6,
+     "shot_segs": 2,
+     "shot_seg_pct": 2.8,
+     "shots_n": 2,
+     "xg_sum": 0.147,
+     "xg_per_seg": 0.002
+    },
+    "前": {
+     "n": 360,
+     "pass_completed": 290,
+     "pass_success_pct": 80.6,
+     "shot_segs": 17,
+     "shot_seg_pct": 4.7,
+     "shots_n": 17,
+     "xg_sum": 2.412,
+     "xg_per_seg": 0.0067
+    }
+   }
+  },
+  "非即時（2秒超）": {
+   "total": {
+    "n": 29,
+    "pass_completed": 26,
+    "pass_success_pct": 89.7,
+    "shot_segs": 1,
+    "shot_seg_pct": 3.4,
+    "shots_n": 1,
+    "xg_sum": 0.104,
+    "xg_per_seg": 0.0036
+   },
+   "total_full": {
+    "n": 29,
+    "pass_completed": 26,
+    "pass_success_pct": 89.7,
+    "shot_segs": 5,
+    "shot_seg_pct": 17.2,
+    "shots_n": 5,
+    "xg_sum": 1.548,
+    "xg_per_seg": 0.0534
+   },
+   "by_bundle": {
+    "確保（後ろ・横）": {
+     "n": 19,
+     "pass_completed": 17,
+     "pass_success_pct": 89.5,
+     "shot_segs": 1,
+     "shot_seg_pct": 5.3,
+     "shots_n": 1,
+     "xg_sum": 0.104,
+     "xg_per_seg": 0.0055
+    },
+    "前": {
+     "n": 10,
+     "pass_completed": 9,
+     "pass_success_pct": 90.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    }
+   },
+   "by_bundle_full": {
+    "確保（後ろ・横）": {
+     "n": 19,
+     "pass_completed": 17,
+     "pass_success_pct": 89.5,
+     "shot_segs": 5,
+     "shot_seg_pct": 26.3,
+     "shots_n": 5,
+     "xg_sum": 1.548,
+     "xg_per_seg": 0.0815
+    },
+    "前": {
+     "n": 10,
+     "pass_completed": 9,
+     "pass_success_pct": 90.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    }
+   },
+   "by_dir": {
+    "後ろ": {
+     "n": 10,
+     "pass_completed": 10,
+     "pass_success_pct": 100.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    },
+    "横": {
+     "n": 9,
+     "pass_completed": 7,
+     "pass_success_pct": 77.8,
+     "shot_segs": 1,
+     "shot_seg_pct": 11.1,
+     "shots_n": 1,
+     "xg_sum": 0.104,
+     "xg_per_seg": 0.0116
+    },
+    "前": {
+     "n": 10,
+     "pass_completed": 9,
+     "pass_success_pct": 90.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    }
+   }
+  },
+  "全体": {
+   "total": {
+    "n": 581,
+    "pass_completed": 504,
+    "pass_success_pct": 86.7,
+    "shot_segs": 26,
+    "shot_seg_pct": 4.5,
+    "shots_n": 26,
+    "xg_sum": 3.631,
+    "xg_per_seg": 0.0062
+   },
+   "total_full": {
+    "n": 581,
+    "pass_completed": 504,
+    "pass_success_pct": 86.7,
+    "shot_segs": 60,
+    "shot_seg_pct": 10.3,
+    "shots_n": 64,
+    "xg_sum": 10.532,
+    "xg_per_seg": 0.0181
+   },
+   "by_bundle": {
+    "確保（後ろ・横）": {
+     "n": 211,
+     "pass_completed": 205,
+     "pass_success_pct": 97.2,
+     "shot_segs": 9,
+     "shot_seg_pct": 4.3,
+     "shots_n": 9,
+     "xg_sum": 1.219,
+     "xg_per_seg": 0.0058
+    },
+    "前": {
+     "n": 370,
+     "pass_completed": 299,
+     "pass_success_pct": 80.8,
+     "shot_segs": 17,
+     "shot_seg_pct": 4.6,
+     "shots_n": 17,
+     "xg_sum": 2.412,
+     "xg_per_seg": 0.0065
+    }
+   },
+   "by_dir": {
+    "後ろ": {
+     "n": 130,
+     "pass_completed": 127,
+     "pass_success_pct": 97.7,
+     "shot_segs": 6,
+     "shot_seg_pct": 4.6,
+     "shots_n": 6,
+     "xg_sum": 0.967,
+     "xg_per_seg": 0.0074
+    },
+    "横": {
+     "n": 81,
+     "pass_completed": 78,
+     "pass_success_pct": 96.3,
+     "shot_segs": 3,
+     "shot_seg_pct": 3.7,
+     "shots_n": 3,
+     "xg_sum": 0.252,
+     "xg_per_seg": 0.0031
+    },
+    "前": {
+     "n": 370,
+     "pass_completed": 299,
+     "pass_success_pct": 80.8,
+     "shot_segs": 17,
+     "shot_seg_pct": 4.6,
+     "shots_n": 17,
+     "xg_sum": 2.412,
+     "xg_per_seg": 0.0065
+    }
+   }
+  }
+ },
+ "new3_main": {
+  "即時（2秒以内）": {
+   "total": {
+    "n": 178,
+    "pass_completed": 153,
+    "pass_success_pct": 86.0,
+    "shot_segs": 8,
+    "shot_seg_pct": 4.5,
+    "shots_n": 9,
+    "xg_sum": 1.272,
+    "xg_per_seg": 0.0071
+   },
+   "total_full": {
+    "n": 178,
+    "pass_completed": 153,
+    "pass_success_pct": 86.0,
+    "shot_segs": 22,
+    "shot_seg_pct": 12.4,
+    "shots_n": 27,
+    "xg_sum": 3.485,
+    "xg_per_seg": 0.0196
+   },
+   "by_bundle": {
+    "確保（後ろ・横）": {
+     "n": 70,
+     "pass_completed": 69,
+     "pass_success_pct": 98.6,
+     "shot_segs": 2,
+     "shot_seg_pct": 2.9,
+     "shots_n": 2,
+     "xg_sum": 0.035,
+     "xg_per_seg": 0.0005
+    },
+    "前": {
+     "n": 108,
+     "pass_completed": 84,
+     "pass_success_pct": 77.8,
+     "shot_segs": 6,
+     "shot_seg_pct": 5.6,
+     "shots_n": 7,
+     "xg_sum": 1.237,
+     "xg_per_seg": 0.0115
+    }
+   },
+   "by_bundle_full": {
+    "確保（後ろ・横）": {
+     "n": 70,
+     "pass_completed": 69,
+     "pass_success_pct": 98.6,
+     "shot_segs": 8,
+     "shot_seg_pct": 11.4,
+     "shots_n": 10,
+     "xg_sum": 0.845,
+     "xg_per_seg": 0.0121
+    },
+    "前": {
+     "n": 108,
+     "pass_completed": 84,
+     "pass_success_pct": 77.8,
+     "shot_segs": 14,
+     "shot_seg_pct": 13.0,
+     "shots_n": 17,
+     "xg_sum": 2.64,
+     "xg_per_seg": 0.0244
+    }
+   },
+   "by_dir": {
+    "後ろ": {
+     "n": 45,
+     "pass_completed": 45,
+     "pass_success_pct": 100.0,
+     "shot_segs": 2,
+     "shot_seg_pct": 4.4,
+     "shots_n": 2,
+     "xg_sum": 0.035,
+     "xg_per_seg": 0.0008
+    },
+    "横": {
+     "n": 25,
+     "pass_completed": 24,
+     "pass_success_pct": 96.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    },
+    "前": {
+     "n": 108,
+     "pass_completed": 84,
+     "pass_success_pct": 77.8,
+     "shot_segs": 6,
+     "shot_seg_pct": 5.6,
+     "shots_n": 7,
+     "xg_sum": 1.237,
+     "xg_per_seg": 0.0115
+    }
+   }
+  },
+  "非即時（2秒超）": {
+   "total": {
+    "n": 9,
+    "pass_completed": 8,
+    "pass_success_pct": 88.9,
+    "shot_segs": 0,
+    "shot_seg_pct": 0.0,
+    "shots_n": 0,
+    "xg_sum": 0,
+    "xg_per_seg": 0.0
+   },
+   "total_full": {
+    "n": 9,
+    "pass_completed": 8,
+    "pass_success_pct": 88.9,
+    "shot_segs": 0,
+    "shot_seg_pct": 0.0,
+    "shots_n": 0,
+    "xg_sum": 0,
+    "xg_per_seg": 0.0
+   },
+   "by_bundle": {
+    "確保（後ろ・横）": {
+     "n": 6,
+     "pass_completed": 6,
+     "pass_success_pct": 100.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    },
+    "前": {
+     "n": 3,
+     "pass_completed": 2,
+     "pass_success_pct": 66.7,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    }
+   },
+   "by_bundle_full": {
+    "確保（後ろ・横）": {
+     "n": 6,
+     "pass_completed": 6,
+     "pass_success_pct": 100.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    },
+    "前": {
+     "n": 3,
+     "pass_completed": 2,
+     "pass_success_pct": 66.7,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    }
+   },
+   "by_dir": {
+    "後ろ": {
+     "n": 6,
+     "pass_completed": 6,
+     "pass_success_pct": 100.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    },
+    "横": {
+     "n": 0
+    },
+    "前": {
+     "n": 3,
+     "pass_completed": 2,
+     "pass_success_pct": 66.7,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    }
+   }
+  },
+  "全体": {
+   "total": {
+    "n": 187,
+    "pass_completed": 161,
+    "pass_success_pct": 86.1,
+    "shot_segs": 8,
+    "shot_seg_pct": 4.3,
+    "shots_n": 9,
+    "xg_sum": 1.272,
+    "xg_per_seg": 0.0068
+   },
+   "total_full": {
+    "n": 187,
+    "pass_completed": 161,
+    "pass_success_pct": 86.1,
+    "shot_segs": 22,
+    "shot_seg_pct": 11.8,
+    "shots_n": 27,
+    "xg_sum": 3.485,
+    "xg_per_seg": 0.0186
+   },
+   "by_bundle": {
+    "確保（後ろ・横）": {
+     "n": 76,
+     "pass_completed": 75,
+     "pass_success_pct": 98.7,
+     "shot_segs": 2,
+     "shot_seg_pct": 2.6,
+     "shots_n": 2,
+     "xg_sum": 0.035,
+     "xg_per_seg": 0.0005
+    },
+    "前": {
+     "n": 111,
+     "pass_completed": 86,
+     "pass_success_pct": 77.5,
+     "shot_segs": 6,
+     "shot_seg_pct": 5.4,
+     "shots_n": 7,
+     "xg_sum": 1.237,
+     "xg_per_seg": 0.0111
+    }
+   },
+   "by_dir": {
+    "後ろ": {
+     "n": 51,
+     "pass_completed": 51,
+     "pass_success_pct": 100.0,
+     "shot_segs": 2,
+     "shot_seg_pct": 3.9,
+     "shots_n": 2,
+     "xg_sum": 0.035,
+     "xg_per_seg": 0.0007
+    },
+    "横": {
+     "n": 25,
+     "pass_completed": 24,
+     "pass_success_pct": 96.0,
+     "shot_segs": 0,
+     "shot_seg_pct": 0.0,
+     "shots_n": 0,
+     "xg_sum": 0,
+     "xg_per_seg": 0.0
+    },
+    "前": {
+     "n": 111,
+     "pass_completed": 86,
+     "pass_success_pct": 77.5,
+     "shot_segs": 6,
+     "shot_seg_pct": 5.4,
+     "shots_n": 7,
+     "xg_sum": 1.237,
+     "xg_per_seg": 0.0111
+    }
+   }
+  }
+ }
+}

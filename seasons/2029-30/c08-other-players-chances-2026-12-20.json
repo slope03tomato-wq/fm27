@@ -1,0 +1,568 @@
+{
+ "task": "Q-1264 C-08型B測定: 走り込みが他の選手の決定機に繋がるか（既存2試合明細）",
+ "definition": {
+  "target_cross": "Viklund出場中の味方オープンプレークロス（本人が蹴った分を除く、CK/FK除外）",
+  "window": "蹴ったフレーム〜完了フレーム＋2秒、保持局面の終わりで打ち切り",
+  "other_player_shot": "窓内のノジマのシュートのうちViklund本人でないもの",
+  "run_types": "in_box_at_kick=蹴った時点で既にエリア内 / entered_from_outside=外からエリア左へ入った",
+  "note": "2試合とも『入らなかった』は0本で、全対象クロスで走り込み自体は起きている"
+ },
+ "sources": {
+  "jef": "matches/2029-10-31-jef/postmatch/postmatch-verification.json v4.viklund_runs",
+  "cerezo": "bundle-e-cerezo-2026-12-18.json c08.rows"
+ },
+ "jef": {
+  "summary": {
+   "all": {
+    "crosses": 13,
+    "crosses_with_other_shot": 2,
+    "other_shots": 2,
+    "xg_in_window": 0.279
+   },
+   "in_box_at_kick": {
+    "crosses": 10,
+    "crosses_with_other_shot": 2,
+    "other_shots": 2,
+    "xg_in_window": 0.279
+   },
+   "entered_from_outside": {
+    "crosses": 3,
+    "crosses_with_other_shot": 0,
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   "shot_rows": [
+    {
+     "match": "2029-10-31-jef",
+     "clock": "30:19",
+     "crosser": "Tomoe",
+     "kicked_lane5": "右ワイド",
+     "cross_completed": true,
+     "receiver": "Sasai",
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": 0.0963
+    },
+    {
+     "match": "2029-10-31-jef",
+     "clock": "58:28",
+     "crosser": "Sasai",
+     "kicked_lane5": "右ワイド",
+     "cross_completed": true,
+     "receiver": "Tomoe",
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": 0.1827
+    }
+   ]
+  },
+  "rows": [
+   {
+    "match": "2029-10-31-jef",
+    "clock": "0:16",
+    "crosser": "Nagao",
+    "kicked_lane5": "左ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "entered_from_outside",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "6:14",
+    "crosser": "Tomoe",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "11:07",
+    "crosser": "Sasai",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "entered_from_outside",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "21:06",
+    "crosser": "Nagao",
+    "kicked_lane5": "左ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "27:22",
+    "crosser": "Sasai",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "30:19",
+    "crosser": "Tomoe",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": true,
+    "receiver": "Sasai",
+    "run_type": "in_box_at_kick",
+    "other_shots": 1,
+    "xg_in_window": 0.0963
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "33:16",
+    "crosser": "Sasai",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "entered_from_outside",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "39:07",
+    "crosser": "Tomoe",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "48:48",
+    "crosser": "Tomoe",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "58:28",
+    "crosser": "Sasai",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": true,
+    "receiver": "Tomoe",
+    "run_type": "in_box_at_kick",
+    "other_shots": 1,
+    "xg_in_window": 0.1827
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "60:29",
+    "crosser": "Tomoe",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "60:42",
+    "crosser": "Tomoe",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": 0
+   },
+   {
+    "match": "2029-10-31-jef",
+    "clock": "63:53",
+    "crosser": "Tomoe",
+    "kicked_lane5": "右ワイド",
+    "cross_completed": false,
+    "receiver": null,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": 0
+   }
+  ]
+ },
+ "cerezo": {
+  "summary": {
+   "all": {
+    "crosses": 16,
+    "crosses_with_other_shot": 4,
+    "other_shots": 4,
+    "xg_in_window": null
+   },
+   "in_box_at_kick": {
+    "crosses": 12,
+    "crosses_with_other_shot": 3,
+    "other_shots": 3,
+    "xg_in_window": null
+   },
+   "entered_from_outside": {
+    "crosses": 4,
+    "crosses_with_other_shot": 1,
+    "other_shots": 1,
+    "xg_in_window": null
+   },
+   "shot_rows": [
+    {
+     "match": "2029-11-03-cerezo",
+     "minute": 17.6,
+     "crosser_id": 2000436715,
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": null
+    },
+    {
+     "match": "2029-11-03-cerezo",
+     "minute": 52.0,
+     "crosser_id": 2000501451,
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": null
+    },
+    {
+     "match": "2029-11-03-cerezo",
+     "minute": 52.0,
+     "crosser_id": 2000501451,
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": null
+    },
+    {
+     "match": "2029-11-03-cerezo",
+     "minute": 58.0,
+     "crosser_id": 2000489017,
+     "run_type": "entered_from_outside",
+     "other_shots": 1,
+     "xg_in_window": null
+    }
+   ]
+  },
+  "rows": [
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 14.7,
+    "crosser_id": 2000436715,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 17.6,
+    "crosser_id": 2000436715,
+    "run_type": "in_box_at_kick",
+    "other_shots": 1,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 29.2,
+    "crosser_id": 2000436715,
+    "run_type": "entered_from_outside",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 36.9,
+    "crosser_id": 2000436715,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 43.0,
+    "crosser_id": 2000436715,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 43.6,
+    "crosser_id": 2000436715,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 43.9,
+    "crosser_id": 2000436715,
+    "run_type": "entered_from_outside",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 46.2,
+    "crosser_id": 2000436715,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 52.0,
+    "crosser_id": 2000501451,
+    "run_type": "in_box_at_kick",
+    "other_shots": 1,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 52.0,
+    "crosser_id": 2000501451,
+    "run_type": "in_box_at_kick",
+    "other_shots": 1,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 58.0,
+    "crosser_id": 2000489017,
+    "run_type": "entered_from_outside",
+    "other_shots": 1,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 59.1,
+    "crosser_id": 2000489017,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 68.4,
+    "crosser_id": 2000489017,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 74.6,
+    "crosser_id": 2000489017,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 77.4,
+    "crosser_id": 2000489017,
+    "run_type": "in_box_at_kick",
+    "other_shots": 0,
+    "xg_in_window": null
+   },
+   {
+    "match": "2029-11-03-cerezo",
+    "minute": 79.9,
+    "crosser_id": 2000489017,
+    "run_type": "entered_from_outside",
+    "other_shots": 0,
+    "xg_in_window": null
+   }
+  ],
+  "shot_identity_check": {
+   "gate": "保存済み明細と行単位で完全一致（行数・分・蹴り手・型・窓内シュート数）",
+   "shot_rows": [
+    {
+     "minute": 17.6,
+     "crosser": 2000436715,
+     "in_box_at_kick": true,
+     "shots_in_window": 1,
+     "shot_details": [
+      {
+       "frame_idx": 4224,
+       "minute": 17.6,
+       "shooter": "Mayu Otake",
+       "shooter_id": 2000335276
+      }
+     ]
+    },
+    {
+     "minute": 52.0,
+     "crosser": 2000501451,
+     "in_box_at_kick": true,
+     "shots_in_window": 1,
+     "shot_details": [
+      {
+       "frame_idx": 13092,
+       "minute": 52.07,
+       "shooter": "Yuna Hazekawa",
+       "shooter_id": 2000458856
+      }
+     ]
+    },
+    {
+     "minute": 52.0,
+     "crosser": 2000501451,
+     "in_box_at_kick": true,
+     "shots_in_window": 1,
+     "shot_details": [
+      {
+       "frame_idx": 13092,
+       "minute": 52.07,
+       "shooter": "Yuna Hazekawa",
+       "shooter_id": 2000458856
+      }
+     ]
+    },
+    {
+     "minute": 58.0,
+     "crosser": 2000489017,
+     "in_box_at_kick": false,
+     "shots_in_window": 1,
+     "shot_details": [
+      {
+       "frame_idx": 14513,
+       "minute": 57.99,
+       "shooter": "Moe Tomoe",
+       "shooter_id": 2000436715
+      }
+     ]
+    }
+   ],
+   "rows_at_52_0": [
+    {
+     "minute": 52.0,
+     "crosser": 2000501451,
+     "in_box_at_kick": true,
+     "shots_in_window": 1,
+     "shot_details": [
+      {
+       "frame_idx": 13092,
+       "minute": 52.07,
+       "shooter": "Yuna Hazekawa",
+       "shooter_id": 2000458856
+      }
+     ]
+    },
+    {
+     "minute": 52.0,
+     "crosser": 2000501451,
+     "in_box_at_kick": true,
+     "shots_in_window": 1,
+     "shot_details": [
+      {
+       "frame_idx": 13092,
+       "minute": 52.07,
+       "shooter": "Yuna Hazekawa",
+       "shooter_id": 2000458856
+      }
+     ]
+    }
+   ],
+   "shared_shot_frames_between_52_0_rows": [
+    13092
+   ]
+  }
+ },
+ "combined": {
+  "summary": {
+   "all": {
+    "crosses": 29,
+    "crosses_with_other_shot": 6,
+    "other_shots": 6,
+    "xg_in_window": null
+   },
+   "in_box_at_kick": {
+    "crosses": 22,
+    "crosses_with_other_shot": 5,
+    "other_shots": 5,
+    "xg_in_window": null
+   },
+   "entered_from_outside": {
+    "crosses": 7,
+    "crosses_with_other_shot": 1,
+    "other_shots": 1,
+    "xg_in_window": null
+   },
+   "shot_rows": [
+    {
+     "match": "2029-10-31-jef",
+     "clock": "30:19",
+     "crosser": "Tomoe",
+     "kicked_lane5": "右ワイド",
+     "cross_completed": true,
+     "receiver": "Sasai",
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": 0.0963
+    },
+    {
+     "match": "2029-10-31-jef",
+     "clock": "58:28",
+     "crosser": "Sasai",
+     "kicked_lane5": "右ワイド",
+     "cross_completed": true,
+     "receiver": "Tomoe",
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": 0.1827
+    },
+    {
+     "match": "2029-11-03-cerezo",
+     "minute": 17.6,
+     "crosser_id": 2000436715,
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": null
+    },
+    {
+     "match": "2029-11-03-cerezo",
+     "minute": 52.0,
+     "crosser_id": 2000501451,
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": null
+    },
+    {
+     "match": "2029-11-03-cerezo",
+     "minute": 52.0,
+     "crosser_id": 2000501451,
+     "run_type": "in_box_at_kick",
+     "other_shots": 1,
+     "xg_in_window": null
+    },
+    {
+     "match": "2029-11-03-cerezo",
+     "minute": 58.0,
+     "crosser_id": 2000489017,
+     "run_type": "entered_from_outside",
+     "other_shots": 1,
+     "xg_in_window": null
+    }
+   ]
+  },
+  "xg_known_only_jef": {
+   "matches": "千葉戦のみ（セレッソ分は明細にxGなし）",
+   "other_shots": 2,
+   "xg_in_window": 0.279
+  }
+ }
+}

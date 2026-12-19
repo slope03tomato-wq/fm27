@@ -1,0 +1,90 @@
+{
+ "仙台+千葉（バニラ2試合）": {
+  "regains": 202,
+  "main_n": 123,
+  "raw_30s": {
+   "確保（後ろ・横）": {
+    "n": 55,
+    "shot_segments": 1,
+    "shot_pct": 1.8,
+    "shots_n": 1,
+    "xg_sum": 0.011,
+    "xg_per_segment": 0.0002
+   },
+   "前": {
+    "n": 68,
+    "shot_segments": 4,
+    "shot_pct": 5.9,
+    "shots_n": 4,
+    "xg_sum": 0.865,
+    "xg_per_segment": 0.0127
+   }
+  },
+  "standardized_30s": {
+   "mode": "位置3×向き3×奪い方2",
+   "target_n": 123,
+   "covered_n": 119,
+   "coverage_pct": 96.7,
+   "layers_total": 18,
+   "layers_covered": 16,
+   "確保（後ろ・横）": {
+    "shot_pct": 1.6,
+    "xg_per_segment": 0.0002,
+    "n": 55
+   },
+   "前": {
+    "shot_pct": 8.3,
+    "xg_per_segment": 0.0182,
+    "n": 64
+   },
+   "diff_確保−前": {
+    "shot_pct_pt": -6.7,
+    "xg_per_segment": -0.018
+   }
+  }
+ },
+ "セレッソのみ（RealFootball適用）": {
+  "regains": 100,
+  "main_n": 64,
+  "raw_30s": {
+   "確保（後ろ・横）": {
+    "n": 21,
+    "shot_segments": 1,
+    "shot_pct": 4.8,
+    "shots_n": 1,
+    "xg_sum": 0.024,
+    "xg_per_segment": 0.0012
+   },
+   "前": {
+    "n": 43,
+    "shot_segments": 2,
+    "shot_pct": 4.7,
+    "shots_n": 3,
+    "xg_sum": 0.372,
+    "xg_per_segment": 0.0087
+   }
+  },
+  "standardized_30s": {
+   "mode": "位置3×向き3",
+   "target_n": 64,
+   "covered_n": 58,
+   "coverage_pct": 90.6,
+   "layers_total": 9,
+   "layers_covered": 8,
+   "確保（後ろ・横）": {
+    "shot_pct": 2.9,
+    "xg_per_segment": 0.0007,
+    "n": 21
+   },
+   "前": {
+    "shot_pct": 7.8,
+    "xg_per_segment": 0.0146,
+    "n": 37
+   },
+   "diff_確保−前": {
+    "shot_pct_pt": -4.9,
+    "xg_per_segment": -0.0139
+   }
+  }
+ }
+}
