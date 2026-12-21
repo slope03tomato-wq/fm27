@@ -7,16 +7,16 @@
 | 予想 | チーム | 現在順位（2029-10-24） | 情報量 | シート |
 |---:|---|---:|---|---|
 | 1 | 日テレ・東京ヴェルディベレーザ | 1位 | 中（昨季CSV＋今季2対戦） | [beleza.md](beleza.md) |
-| 2 | INAC神戸レオネッサ | 3位 | 薄（昨季CSVのみ、今季対戦なし） | [leonessa.md](leonessa.md) |
+| 2 | INAC神戸レオネッサ | 3位 | 薄（昨季CSVのみ、今季対戦なし） | [leonessa.md](../../../../seasons/2029-30/teams/leonessa.md) |
 | 3 | 三菱重工浦和レッズレディース | 9位 | 厚（専用スカウティング＋試合日シート） | [urawa-reds.md](urawa-reds.md) |
-| 4 | サンフレッチェ広島レジーナ | 12位 | 中（昨季CSV＋今季1対戦、詳細欠落） | [hiroshima-regina.md](hiroshima-regina.md) |
+| 4 | サンフレッチェ広島レジーナ | 12位 | 中（昨季CSV＋今季1対戦、詳細欠落） | [hiroshima-regina.md](../../../../seasons/2029-30/teams/hiroshima-regina.md) |
 | 5 | ジェフユナイテッド市原・千葉 | 5位 | 中（昨季CSV＋今季カップ対戦） | [jef-chiba.md](jef-chiba.md) |
-| 6 | セレッソ大阪ヤンマー | 8位 | 中（昨季CSV＋今季カップ対戦） | [cerezo-osaka.md](cerezo-osaka.md) |
+| 6 | セレッソ大阪ヤンマー | 8位 | 中（昨季CSV＋今季カップ対戦） | [cerezo-osaka.md](../../../../seasons/2029-30/teams/cerezo-osaka.md) |
 | 7 | マイナビ仙台 | 4位 | 中（昨季CSV＋今季カップ対戦、詳細欠落） | [mynavi-sendai.md](mynavi-sendai.md) |
-| 8 | アルビレックス新潟 | 10位 | 中（昨季CSV＋今季1対戦） | [albirex-niigata.md](albirex-niigata.md) |
-| 9 | ノジマステラ（自チーム） | 2位 | 厚（own-team-sheet.mdが正） | [nojima-stella.md](nojima-stella.md) |
-| 10 | RB大宮アルディージャ | 6位 | 中〜薄（掲載10人と最少） | [rb-omiya.md](rb-omiya.md) |
-| 11 | ちふれASエルフェン埼玉 | 7位 | 中（昨季CSV＋今季カップ対戦） | [chifure-elfen.md](chifure-elfen.md) |
+| 8 | アルビレックス新潟 | 10位 | 中（昨季CSV＋今季1対戦） | [albirex-niigata.md](../../../../seasons/2029-30/teams/albirex-niigata.md) |
+| 9 | ノジマステラ（自チーム） | 2位 | 厚（own-team-sheet.mdが正） | [nojima-stella.md](../../../../seasons/2029-30/teams/nojima-stella.md) |
+| 10 | RB大宮アルディージャ | 6位 | 中〜薄（掲載10人と最少） | [rb-omiya.md](../../../../seasons/2029-30/teams/rb-omiya.md) |
+| 11 | ちふれASエルフェン埼玉 | 7位 | 中（昨季CSV＋今季カップ対戦） | [chifure-elfen.md](../../../../seasons/2029-30/teams/chifure-elfen.md) |
 | 12 | AC長野パルセイロ | 11位 | 中（昨季CSV＋今季1対戦） | [nagano-parceiro.md](nagano-parceiro.md) |
 
 ## 次戦・近接対戦

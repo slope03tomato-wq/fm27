@@ -43,5 +43,5 @@
 | 読み込み範囲の分類（A共通／B担当専用／C必要時／D参照のみ）と各担当の読み込み範囲 | [context-loading-map.md](context-loading-map.md) |
 | 各担当のやり方（観点・手順・チェックリスト・権限・縮退運転・ハンドオフ） | 各担当シート（担当一覧のリンク） |
 | 資料作成と提出前チェックのやり方 | [claude-sheet.md](claude-sheet.md) 第2節、[noel-sheet.md](noel-sheet.md) |
-| チャット部屋（1対1部屋・参謀会議室）の構成と使い分け（議論は参謀会議室、承認連絡・作業報告はメインチャット） | `../multi-agent-chat-frameworks-2026-12-15.md` |
+| チャット部屋（1対1部屋・参謀会議室）の構成と使い分け（議論は参謀会議室、承認連絡・作業報告はメインチャット） | `../../seasons/2029-30/records/multi-agent-chat-frameworks-2026-12-15.md` |
 | アニメーション形式の仕様 | `../assets/animation-format.md` |

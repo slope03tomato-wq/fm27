@@ -5,7 +5,7 @@
 [2d-deepening-applied-to-other-items-2026-12-09.md](2d-deepening-applied-to-other-items-2026-12-09.md) 項目8・10と型8段、
 [templates/game-model.md](../templates/game-model.md) 第1章・N-1・確認10、
 [templates/football-language.md](../templates/football-language.md)（5レーン・弾道・パス距離）、
-[data/2029-30/cross-ledger/](../data/2029-30/cross-ledger)（パーサ再利用）。
+[data/2029-30/cross-ledger/](../data/cross-ledger)（パーサ再利用）。
 集計: [press-and-corner-analysis.py](press-and-corner-analysis.py) →
 [press-and-corner-analysis.json](press-and-corner-analysis.json)、図は
 [press-and-corner-visuals/](../press-and-corner-visuals)、画像埋め込み版は
