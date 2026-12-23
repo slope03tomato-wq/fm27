@@ -44,13 +44,13 @@ add(id="EXP-06", title="スタッツは「量」は早く、「率と結果」�
     confidence=0.80, basis="解決済み（T-08）の別表。実サッカー研究と昨季WEリーグ161人の分布の突き合わせ。信頼時間は実サッカーの研究値でFMで測り直した値ではない",
     triggers=dict(phases=[], zones=[], players=[], items=["T-08", "T-19"], keywords=["スタッツ信頼度", "補強評価", "出場時間", "率の分母"]),
     body="シュート数/90やパス成功率は数百試行で傾向が読めるが、決定率・得点−xG・アシスト・成功率系は1季では誤差が選手差より大きい。時間の役割は門でなく重み。率は分母を必ず併記する。",
-    source="stats-reliability-table-2026-12-11.md（結論の正本は resolved-t08-conclusion-2026-12-11.md）", status="有効", evolved_to="")
+    source="stats-reliability-table-2026-12-11.md（結論の正本は resolved-t08-conclusion-2026-12-11.md）", status="進化済み", evolved_to="SK-12")
 
 add(id="EXP-07", title="出場時間の足切りを補強採用の門にしない",
     confidence=0.90, basis="ユーザー権限で解決した運用決定（T-08）。実測でなく決定事項のため、根拠の強さでなく決定の確定度として高く置く",
     triggers=dict(phases=[], zones=[], players=[], items=["T-08"], keywords=["補強", "足切り", "出場ゼロ", "評判と価格"]),
     body="昨季出場ゼロでも安くて評判が良ければ補強する。スタッツが無いことは減点にしない。スタッツを使うときはEXP-06の項目別の重みで運用する。",
-    source="resolved-t08-conclusion-2026-12-11.md", status="有効", evolved_to="")
+    source="resolved-t08-conclusion-2026-12-11.md", status="進化済み", evolved_to="SK-12")
 
 add(id="EXP-08", title="Tomoeの戻しは「前に受け手がいない形」の帰結",
     confidence=0.83, basis="解決済み（T-10卒業、ユーザー決定＋実測）。崩し377局面の追い越し実測と9試合パスマップ。介入の見返りは未測定",
@@ -98,13 +98,13 @@ add(id="EXP-15", title="フリー受領割合の全体差は、帯の中の差�
     confidence=0.74, basis="10試合合算の帯別分解（2026-12-15）。短い帯では両軍ほぼ同値。40〜50m帯だけ未分離で分母も小さい",
     triggers=dict(phases=["GK配球", "ビルドアップ"], zones=[], players=["Iwasaki"], items=["T-12", "VP-02"], keywords=["フリー受領", "構成差", "帯別に揃える", "仙台分52.9対50.0"]),
     body="30m未満は両軍フリー100%、30〜40mも82.4%対80.0%と並ぶ。全体差（55.2%対68.5%）は短い帯の占める割合の差で説明できる。仙台分の52.9%対50.0%の互角も、相手が長い球に寄った試合の見かけとして読む。",
-    source="~/workspace/proactivity/2d-analysis-2026-12-15.md", status="有効", evolved_to="")
+    source="~/workspace/proactivity/2d-analysis-2026-12-15.md", status="進化済み", evolved_to="SK-13")
 
 add(id="EXP-16", title="広がりは奪取の瞬間でなく、保持を続けた先に現れる",
     confidence=0.78, basis="ボロノイ全10試合の集計（1秒サンプリング）。傍証レイヤーであり、未解決項目の分母とは混ぜていない。保持表示の登録遅れ（中央値1.75秒）の留保つき",
     triggers=dict(phases=["保持", "攻撃トランジション"], zones=[], players=[], items=["F-05", "VP-03"], keywords=["ボロノイ", "支配面積", "保持継続", "奪回直後"]),
     body="支配面積シェアは奪回直後44.5%→保持7〜15秒54.4%→30秒超72.6%と単調に上がる。奪回直後のチームはまだブロックの形。失った直後は60.2%と広いまま残るが、それだけで危険とは言えない（守備トランジションの被シュートは厚くない）。",
-    source="voronoi-all-matches/voronoi-analysis-deep-2026-12-13.md", status="有効", evolved_to="")
+    source="voronoi-all-matches/voronoi-analysis-deep-2026-12-13.md", status="進化済み", evolved_to="SK-23")
 
 add(id="EXP-17", title="Sasaiの周りは保持が続いても開かない（窮屈さは構造的）",
     confidence=0.76, basis="ボロノイ全10試合で再現（保持30秒超でも122m²・先発最小クラス）。ユーザーの「キープ時間が短い」観察と整合。傍証レイヤー",
@@ -116,7 +116,7 @@ add(id="EXP-18", title="DM枠は非保持で最も縮む（個人でなく枠の
     confidence=0.73, basis="ボロノイ全10試合で非保持/保持比0.17〜0.65と全試合再現。交代で入るNakaoでも同水準（比0.36）で再現したため「個人」でなく「DM枠の形」へ読み替え（2026-12-15、F-13 v2棚卸し）。面積→疲労の因果は未検証のため、形の事実としてのみこの信頼度",
     triggers=dict(phases=["非保持", "ブロック"], zones=["ミドルサード"], players=["Barreiros", "Nakao"], items=["F-13"], keywords=["ボロノイ", "支配面積", "ブロックの底", "DMの縮小", "DM枠", "枠の形"]),
     body="Barreirosの面積は保持301m²→非保持91m²と全選手最大の落差で、全10試合で再現する。一方で保持30秒超では先発最大級（479m²）に広がる両極端の選手。交代で入るNakaoでも保持266.6m²→非保持95.2m²（比0.36、試合別0.23〜0.48）と同水準で、個人の性質でなくDM枠の形として読む。疲労との接続は別項目（EXP-19）として低く置く。",
-    source="voronoi-all-matches/voronoi-analysis-deep-2026-12-13.md", status="有効", evolved_to="")
+    source="voronoi-all-matches/voronoi-analysis-deep-2026-12-13.md", status="進化済み", evolved_to="SK-23")
 
 add(id="EXP-19", title="Barreirosの面積の縮小がDMの早期疲労の原因かもしれない（仮説のみ）",
     confidence=0.40, basis="傍証の接続のみ。因果の測定は無く、F-13側でも疲労の絵は3方向とも出ていない。思い出し対象にしない",
@@ -128,7 +128,7 @@ add(id="EXP-20", title="長く持たれたときの面積低下は「支配さ�
     confidence=0.75, basis="ボロノイ全10試合。相手保持30秒超でシェア33.0%・縦21.9m。現戦術（ローライン＋コンパクト）の意図と整合する読みで、傍証レイヤー",
     triggers=dict(phases=["非保持", "ブロック"], zones=["ディフェンシブサード"], players=[], items=["F-13", "VP-08"], keywords=["ボロノイ", "ブロックの沈み", "コンパクト", "ローライン"]),
     body="相手保持が30秒を超えるとノジマは深くコンパクトに沈む。面積シェアの低下だけを「押されている」証拠にしない。面積は良し悪しでなく形の事実として読む。",
-    source="voronoi-all-matches/voronoi-analysis-deep-2026-12-13.md", status="有効", evolved_to="")
+    source="voronoi-all-matches/voronoi-analysis-deep-2026-12-13.md", status="進化済み", evolved_to="SK-23")
 
 add(id="EXP-21", title="Shimabukuroは全局面で幅を保つ（右SB受領の追い風）",
     confidence=0.71, basis="ボロノイ全10試合で非保持/保持比0.76〜1.43と最も安定。T-22本体の測定とは別の傍証",
@@ -183,7 +183,7 @@ add(id="EXP-29", title="1本の軽さと時間あたりの重さは別々に読�
     confidence=0.74, basis="2026-12-11夜の再検証（Q-037＋Q-041）で、分母・帯のずらし・1試合抜きの感度でも残った。ただし9試合の母数",
     triggers=dict(phases=["非保持"], zones=[], players=[], items=["F-13"], keywords=["実時間あたり", "xG/本とxG/時間の分離", "終盤"]),
     body="オープンプレー被シュートは75分より前4.15本/90→75分以降8.86本/90、芯の75〜84分は12.22本/90。xG/本は0.113→0.075と軽くなるが、時間あたり被xGは0.469→0.665/90と重くなる。「軽いから守り切れている」とは書けない。",
-    source="unresolved-reports-2026-12-10/U-13.md（F-13）§2再検証（正本は recheck-2026-12-11-night-f13.md）", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-13.md（F-13）§2再検証（正本は recheck-2026-12-11-night-f13.md）", status="進化済み", evolved_to="SK-24")
 
 add(id="EXP-30", title="右SB到達の値打ちは、届いた後の質でなく届く頻度の側に寄る（発見標本の記述）",
     confidence=0.60, basis="発見標本のみの記述で、判定は新規分待ちのため思い出し対象にしない水準",
@@ -195,31 +195,31 @@ add(id="EXP-31", title="窓を固定すると確保の優位は消え、差は60
     confidence=0.70, basis="9試合・主範囲581局面・18層標準化で実施済みの実測。ただし卒業判定は新規分待ちで、総価値は未分離のため中程度",
     triggers=dict(phases=["攻撃トランジション"], zones=[], players=[], items=["F-05", "VP-03"], keywords=["窓固定", "同一局面シュート率", "60秒以降", "セットプレー経路"]),
     body="同一局面シュート率は保持の長さの産物を含む。主窓30秒では確保3.5%対前4.7%で優位なし、差の本体は60秒以降とセットプレー経路にある。確保が得だという読みは窓を固定すると支えられない。",
-    source="unresolved-reports-2026-12-10/U-05.md §2／f05-window-fixed-2026-12-11.md", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-05.md §2／f05-window-fixed-2026-12-11.md", status="進化済み", evolved_to="SK-25")
 
 add(id="EXP-32", title="条件文は満たす割合が高すぎると何も選り分けない（判別力を先に出す）",
     confidence=0.80, basis="セーフティ条件が親セル50局面中47局面＝94.0%を満たし格下げの直接理由になった実測。T-12でも緩い条件のつなぎ先が38/38・27/27で同じ型が再現",
     triggers=dict(phases=[], zones=[], players=[], items=["F-05", "T-12"], keywords=["判別力", "条件の満たす割合", "セーフティ条件", "つなぎ先"]),
     body="原則の条件文や「受け手あり」の二値を作ったら、まず満たす割合を出す。高すぎれば物差しとして機能していないので、連続量（最寄り相手の距離）へ替える。",
-    source="unresolved-reports-2026-12-10/U-05.md §2／U-12.md §2", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-05.md §2／U-12.md §2", status="進化済み", evolved_to="SK-14")
 
 add(id="EXP-33", title="セルのxG合計は少数局面に集中し、順位は1〜2局面で動く",
     confidence=0.75, basis="横102局面のxGは上位3局面で55.8%、上位局面抜きの感度まで実測済み",
     triggers=dict(phases=["攻撃トランジション"], zones=[], players=[], items=["F-05", "VP-02"], keywords=["上位局面の集中", "セルの脆さ", "1局面抜き感度"]),
     body="セル単位の順位は材料にせず束で比べる。上位局面を抜いた値を併記してから差を読む。",
-    source="unresolved-reports-2026-12-10/U-05.md §2", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-05.md §2", status="進化済み", evolved_to="SK-15")
 
 add(id="EXP-34", title="番号の系統が2つある場所では、片方だけが静かに消える",
     confidence=0.90, basis="全121本のスクリプト監査で確定した事実。イベント側のチーム内番号とフレーム側の通し番号の取り違えで、母数がホーム6試合80局面→9試合128局面に訂正された",
     triggers=dict(phases=[], zones=[], players=[], items=["T-12", "VP-06", "VP-07"], keywords=["スロット番号", "チーム内番号", "通し番号", "片側だけ件数が細い"]),
     body="「ある試合だけ0件」「片側だけ件数が細い」はサッカーの発見である前に番号の取り違えを疑う。定数は自前で定義せず共有モジュールから借りる。",
-    source="daytime-slot-audit-scrutiny-2026-12-11.md／unresolved-reports-2026-12-10/U-12.md §1", status="有効", evolved_to="")
+    source="daytime-slot-audit-scrutiny-2026-12-11.md／unresolved-reports-2026-12-10/U-12.md §1", status="進化済み", evolved_to="SK-16")
 
 add(id="EXP-35", title="2つの記録量が完全に一致したら、独立した証拠として数えない",
     confidence=0.85, basis="T-12の母数内288局面で回収と完了が局面単位で完全一致し、未完了率も種別とほぼ同一であることを実測で確認",
     triggers=dict(phases=[], zones=[], players=[], items=["T-12"], keywords=["回収と完了", "未完了率と種別", "独立証拠", "言い換え"]),
     body="未完了率は種別の言い換えであり、実質の証拠は「次のボールイベントのチーム」に置く。一致する量を2つの証拠として数えない。",
-    source="unresolved-reports-2026-12-10/U-12.md §1・§3仮説F", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-12.md §1・§3仮説F", status="進化済み", evolved_to="SK-17")
 
 add(id="EXP-36", title="GK頻度の差は、つなぎ先の有無では説明できない（仮説Kはこの形では不支持）",
     confidence=0.60, basis="実測で頻度差はつなぎ先なし層でむしろ拡大（61.8%対32.6%）。ただし状況未調整で、残りは選択・指示・能力・状況の混ざりとして未分離のため低め。思い出し対象にしない",
@@ -237,7 +237,7 @@ add(id="EXP-38", title="パスの量と決定機（xG）は別々に判定する
     confidence=0.74, basis="9試合・スコア／時間帯／相手の単独標準化を経たが、同時調整不可・セットプレー除外版未集計のため上限を抑える",
     triggers=dict(phases=["保持", "ビルドアップ"], zones=[], players=["Hazekawa"], items=["T-17"], keywords=["量とxGの分離", "同点で逆転", "指標ごとに判定"]),
     body="完了パスは3状態すべてで100〜132本/90低い一方、同点のxGは不在1.80対両名1.03と逆転。被xGも不在の方が低い。「抜けると攻守とも崩れる」形ではない。",
-    source="unresolved-reports-2026-12-10/U-17.md §2", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-17.md §2", status="進化済み", evolved_to="SK-26")
 
 add(id="EXP-39", title="再配分の会計は、編成分の置き方（本人の置き場所）で結論が動く",
     confidence=0.68, basis="1回の内訳測定で置き方により−16〜+9本/90、本人分だけで19ポイント動くことを実測。方法依存の教訓として強いが、再現確認は1系統のみのため思い出し対象外の帯",
@@ -255,49 +255,49 @@ add(id="EXP-41", title="受け手の選ばれ方は、空き方より出し手�
     confidence=0.78, basis="判断点1,553回の距離帯別で単調、選ばれた側13.0m対選ばれなかった側21.16m。局面単位の再検証2でも残った。ただし1選手・9試合",
     triggers=dict(phases=["崩し", "保持"], zones=[], players=["Otake"], items=["T-18", "VP-01"], keywords=["距離で分かれる", "15m未満", "近い出し手"]),
     body="距離帯別の選択は15m未満313回で31回→25〜30m445回で2回と単調に低下する。問いは「回数を増やす」から「近い出し手と付かれていない瞬間をどう作るか」へ移る。",
-    source="unresolved-reports-2026-12-10/U-18.md §2、recheck-2-2026-12-11-night.md", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-18.md §2、recheck-2-2026-12-11-night.md", status="進化済み", evolved_to="SK-27")
 
 add(id="EXP-42", title="受領の取り分（シェア）はチームの回りが悪いほど上がりうる。必ず/90と対で読む",
     confidence=0.80, basis="2026-12-12承認B-4で判定条件として事前固定された物差し＋T-19実測で運用。EXP-06の個別形だが、シェア指標固有の罠として独立登録",
     triggers=dict(phases=["保持"], zones=[], players=["Kiryu", "Hazekawa"], items=["T-19", "T-17"], keywords=["取り分", "シェア", "/90と対", "再配分含み"]),
     body="Kiryuの取り分13.6%は、チーム完了パスが悪い区間（362.0/90）の中で出ており、ハブ不在の再配分含み。単独で「Hazekawa並み」と読まない。",
-    source="unresolved-reports-2026-12-10/U-19.md §1・§5", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-19.md §1・§5", status="進化済み", evolved_to="SK-28")
 
 add(id="EXP-43", title="同じ区間を共有する2項目では、同じ数字を独立した根拠にしない",
     confidence=0.85, basis="T-17／T-19が同一区間を共有する実例で運用が明記された方法の教訓。EXP-26（独立観測）の項目間版",
     triggers=dict(phases=[], zones=[], players=["Hazekawa", "Kiryu"], items=["T-17", "T-19", "VP-02"], keywords=["区間の共有", "二重計上", "独立した根拠にしない"]),
     body="Kiryuの取り分の約70%はHazekawa不在区間と重なる。片方の数字をもう片方の裏付けに使うと、独立観測を水増しする。",
-    source="unresolved-reports-2026-12-10/U-17.md §4論点2、U-19.md §4", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-17.md §4論点2、U-19.md §4", status="進化済み", evolved_to="SK-17")
 
 add(id="EXP-44", title="距離の境界で切る前に、完了・未完了で先に分ける（「ロング」は出口と蹴らせた球の混ぜ物）",
     confidence=0.75, basis="9試合・相手GKロング131本の内訳付けを実施済み。ワイド48本が完了25本＝距離中央値38.7mと未完了23本＝58.9mの2群だった実測。ただし項目自体は未解決で再現待ちのため0.7台",
     triggers=dict(phases=["GK配球", "プレス"], zones=["ワイド"], players=[], items=["T-09", "T-12"], keywords=["距離境界", "完了で先に分ける", "出口と蹴らせたロングボール"]),
     body="「30m超」のような距離の境界は、ビルドアップの出口（短めで通る球）と蹴らせた本当のロングボール（長くて競り合いになる球）を同じ母数に入れる。GK配球の集計では距離だけでなく完了・未完了で先に分ける。EXP-13（宛先レーンと前進成分の併記）とは別軸。",
-    source="unresolved-reports-2026-12-10/U-09.md §1・§4論点3", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-09.md §1・§4論点3", status="進化済み", evolved_to="SK-29")
 
 add(id="EXP-45", title="入口の発生率でなく、同一局面の下流の重さで損を測る",
     confidence=0.74, basis="完了25本の同一局面を最後まで追い、対照306局面と比べた実測。ただし25本の記述で再現待ちのため中程度",
     triggers=dict(phases=["プレス", "ビルドアップ"], zones=[], players=[], items=["T-09"], keywords=["下流", "機会費用", "xG/局面", "損の置き場所"]),
     body="ワイド出口の完了率は52.1%と高くても、下流はシュート2本・xG0.056で対照より軽く、重要度は発生率でなく下流の重さで下がった。優先順位は発生率でなく損失の大きさで決める。",
-    source="unresolved-reports-2026-12-10/U-09.md §2下流・§4重要度見直し", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-09.md §2下流・§4重要度見直し", status="進化済み", evolved_to="SK-30")
 
 add(id="EXP-46", title="窓を広げて伸びないことは「続きがない」証拠にならない（続きが速く起きていれば増分は小さい）",
     confidence=0.80, basis="自軍コーナー49本の明細で訂正が確定し、ユーザー承認済み。第二波7本のうち6本が15秒以内だった実測。方法の教訓として複数項目へ転用できる",
     triggers=dict(phases=["セットプレー", "第2波"], zones=[], players=[], items=["T-11", "VP-04"], keywords=["窓の増分", "第二波", "続きは明細で追う"]),
     body="「30秒まで広げてもxGが微増しかしない」ことから「第二波はほぼ存在しない」と推論したのは誤りだった。実際は第二波が15秒以内に速く起きていたため増分が小さかった。窓の増分でなく、イベントの連鎖（E1→E2→シュート）を明細で追って初めて続きの有無が分かる。",
-    source="unresolved-reports-2026-12-10/U-11.md §2訂正1", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-11.md §2訂正1", status="進化済み", evolved_to="SK-18")
 
 add(id="EXP-47", title="ずれる物差しは、直せなければ比較の両側に同じずれを当てる／位置を揃えても状況が重なる層が無ければ判定できない",
     confidence=0.70, basis="基準線測定Q-004を実施済み。E2起点の物差しを両側で揃える設計は確定したが、判定自体は「できず」に終わったため下限の0.70",
     triggers=dict(phases=["セットプレー", "崩し"], zones=[], players=[], items=["T-11"], keywords=["基準線", "標準化", "起点の物差し", "状況の重なり"]),
     body="E2は拾った瞬間ではない（中央値3.75秒・11.5mのずれ）が、基準線側にも同じ取り方を当てることで相殺できる。距離帯×レーンで開始位置を揃えても、相手人数が違う層や基準線0局面の層が残れば判定はできない。「支持されず」と書かず「重なり待ち」とする。",
-    source="unresolved-reports-2026-12-10/U-11.md §1・§2（正本は t11-baseline-2026-12-11.md 第5・6節）", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/U-11.md §1・§2（正本は t11-baseline-2026-12-11.md 第5・6節）", status="進化済み", evolved_to="SK-31")
 
 add(id="EXP-48", title="代償と見返りは同じ試行分母で並べる（喪失回数分母は代償の主判定だけに残す）",
     confidence=0.80, basis="実測の結論でなく、2026-12-11にユーザー確定した測定設計であるため、EXP-07と同様に「決定・設計の確定度」として置く。見返りと代償の実測自体は未実施",
     triggers=dict(phases=["ビルドアップ"], zones=["中央レーン"], players=[], items=["T-21", "T-18"], keywords=["見返りと代償", "試行1回あたり", "代償だけ見ない"]),
     body="喪失回数を分母にすると通った分が見えず「代償だけ見て中央をさらに避ける」失敗形を再生産する。代償の重さの主判定は喪失回数のまま残し、交換の比較だけ両辺を「中央へ入れた試行」1回あたり（主分母は局面内最初の試行）に揃える。",
-    source="unresolved-reports-2026-12-10/T-21.md §1分母の揃え方・§4失敗形", status="有効", evolved_to="")
+    source="unresolved-reports-2026-12-10/T-21.md §1分母の揃え方・§4失敗形", status="進化済み", evolved_to="SK-19")
 
 add(id="EXP-49", title="差の置き場所は鏡像の水準で決める（中央が悪いのではなく、中央以外が良いのかもしれない）",
     confidence=0.62, basis="発見標本9試合のみで未分離。中央のxG/回は両軍で近い（0.0039対0.0047）一方、中央以外だけが違うという水準の置き場所の観察。判定には使わず記録として保持する水準",
@@ -309,7 +309,7 @@ add(id="EXP-50", title="期待値の式にリスクを混ぜない（xVは成功
     confidence=0.90, basis="2026-12-15ユーザー決定そのもの（会議室案の「−被カウンターリスク」項を式から外すと明示）。決定・設計の確定度として置く",
     triggers=dict(phases=["保持", "攻撃"], zones=[], players=[], items=[], keywords=["xV", "期待値", "プレー選択", "被カウンターリスク"]),
     body="プレー選択の期待値 xV は成功確率×到達ゾーンの価値だけで付ける。ロスト時の被カウンターリスクは値に混ぜず、必要なら別項目として並記する。指標を設計するときは「混ぜると1つの数字で判定できて便利」という理由で別概念を式に入れない。",
-    source="play-selection-xv-design-2026-12-15.md §1／football-language.md 第4節（2026-12-15ユーザー決定）", status="有効", evolved_to="")
+    source="play-selection-xv-design-2026-12-15.md §1／football-language.md 第4節（2026-12-15ユーザー決定）", status="進化済み", evolved_to="SK-32")
 add(id="EXP-51", title="xVの初回一周算定: 選び損ないは平均では小さく、クロスはモデル構造上ほぼ常に候補負けする",
     confidence=0.65, basis="全10試合・判断時点11,108件（ノジマ5,339／相手5,769）の初回算定。成功確率とゾーン価値の両方を同じ10試合で推定した初回版であり、モデル依存の読みとして信頼度は低めに置く",
     triggers=dict(phases=["保持", "崩し"], zones=[], players=[], items=[], keywords=["xV", "選び損ない", "プレー選択", "クロス"]),
@@ -326,7 +326,25 @@ add(id="EXP-53", title="集計の前に「測れる／代理指標のみ／ほ�
     confidence=0.85, basis="fmlensの記録項目（全フレームの位置・speed・angle・ボールイベント・xG・保持表示）の実地確認に基づく方法論の確定事項。辞書全931項目へ分類を実施した",
     triggers=dict(phases=[], zones=[], players=[], items=[], keywords=["定量化", "代理指標", "測定可能性", "弾道", "推定表記"]),
     body="fmlens 2Dに入っているのは位置・速さ・身体の向き・イベント・xGまでで、高さ（弾道）・使う部位・視線・意図は原理的に入っていない。全931項目の分類は測れる129件／代理指標のみ579件／ほぼ測れない223件。代理指標は「（推定）」と名前で分かる書き方をし、直接観測した事実のように書かない。新しい集計を始める前に、その項目がどの側にあるかを先に仕分ける。",
-    source="quantifiability-classification-2026-12-15.md（2026-12-15分類）", status="有効", evolved_to="")
+    source="quantifiability-classification-2026-12-15.md（2026-12-15分類）", status="進化済み", evolved_to="SK-20")
+
+add(id="EXP-54", title="候補の列挙範囲が広い見積もりは上限寄りになる（xV選び損ない）",
+    confidence=0.85, basis="解決済み（C-05卒業、2026-12-19ユーザー承認）。判断時点11,108件の再計算で主定義（開いたコースのみ）へ替えると選び損ないはノジマ−42%・相手−57%へ減り、全感度で同じ向き。両軍差そのものは結論の外",
+    triggers=dict(phases=["崩し"], zones=["ファイナルサード", "ポケット"], players=["Viklund", "Tomoe", "Hamada", "Sasai"], items=["C-05"], keywords=["xV", "選び損ない", "上限寄り", "開いたコース", "候補列挙範囲"]),
+    body="xV選び損ないの現行値（候補を全味方とシュートで数える）は上限寄りで、開いたコースに限ると約4〜6割小さい。膨らみは自陣・ミドル側にあり、残る実体はファイナルサードのポケット周辺に寄る。候補列挙型の集計では、列挙範囲の広さ自体が見積もりを膨らませることを先に点検する。",
+    source="resolved-c05-conclusion-2026-12-19.md", status="進化済み", evolved_to="SK-21")
+
+add(id="EXP-55", title="開始条件が広すぎる物差しは、拾いすぎの型を目視で特定してから締め直す（裏抜けランv2）",
+    confidence=0.85, basis="解決済み（C-07卒業、2026-12-19ユーザー承認）。v1試行（仙台戦・開始両軍6,129件）→目視照合で遠方からの走りと再発火の拾いすぎを特定→v2（開始距離1.0〜7.0m＋再発火抑制）で開始855件・成立率19.9%/15.8%、全12試合でも成立率の帯14.5〜21.1%に収まり検算ゲート通過。外部の正解データとの照合ではない留保つき",
+    triggers=dict(phases=["崩し"], zones=[], players=[], items=["C-07", "C-13", "C-29"], keywords=["裏抜けラン", "物差し", "開始条件", "再発火", "目視照合"]),
+    body="裏抜けランはv2主定義（開始距離1.0〜7.0m＋再発火抑制）でのみ数え、v1条件での全試合集計はしない。開始条件が広すぎる物差しは、成立率の異常な低さと目視照合で拾いすぎの型（遠方・再発火）を特定してから条件を締め直す。v2でも中盤のライン付近の走りは少量混ざるため、選手評価には使わず存在の数え上げとして扱う。",
+    source="resolved-c07-conclusion-2026-12-19.md", status="進化済み", evolved_to="SK-22")
+
+add(id="EXP-56", title="GKの30m未満の配球は距離が成否を決める天井（全本完了・フリー）",
+    confidence=0.80, basis="解決済み（C-25卒業、2026-12-19ユーザー承認）。全11試合・両軍で30m未満は全本完了・フリー（追加9試合156本を含む）。ただし段階3の明細行からの再集計であり、生データからの独立再生成ではない留保つき",
+    triggers=dict(phases=["ビルドアップ"], zones=["ディフェンシブサード"], players=[], items=["C-25", "T-12"], keywords=["GK配球", "短い配球", "30m未満", "フリー受領", "天井"]),
+    body="GKの30m未満の配球は、相手・試合によらず全本完了しフリーで受けられる。短い配球の成否は受け手の選び方より距離が決めている。GK配球の議論では30m未満を安全な土台として扱い、論点は30m以上の頻度と入り方に置く。崩れる試合が出たら相手のプレスの高さと分けて記録する。",
+    source="resolved-c25-conclusion-2026-12-19.md", status="有効", evolved_to="")
 
 # スキルストック（第7節の機械可読版）。実体ファイルがあるものだけ登録する。
 # フィールド: id / name / does / trigger / source / status（有効/育成中/失効）
@@ -344,6 +362,28 @@ sadd(id="SK-08", name="大きなJSONのgzip→base64格納と復元", does="大�
 sadd(id="SK-09", name="GitHubプッシュ経路（ssh.github.com:443）", does="ssh.github.com:443へCONNECTトンネル経由で接続し登録済み鍵でプッシュ、blob SHAで読み戻し照合する", trigger="承認済みのプッシュ束を実行するとき", source="git-work/ssh_connect_proxy.py（経緯: sendai-jef-intake-2026-12-12.md）", status="有効")
 sadd(id="SK-10", name="fmlens集計の共通物差し", does="FORMAT第9節で固定した定義（xG帰属・着地・セットプレー除外・速度/向き境界）を共有モジュールで全集計に適用する", trigger=".fmlensの新規集計を作るとき、集計同士を突き合わせるとき", source="fmlens_metrics.py（定義の正本: FORMAT.md 第9節）", status="有効")
 sadd(id="SK-11", name="作業キューの運用（queue.py）", does="ルーティンの作業キューを排他でclaim/completeし、使用量の実測・天井・ペースで着手を制御する", trigger="昼・夜ルーティンのバックグラウンド作業を回すとき", source="continuous-background/queue.py（運用の正本: continuous-background/README.md）", status="有効")
+
+sadd(id="SK-12", name="補強評価の物差し（スタッツの重み付けと足切り禁止）", does="候補選手のスタッツを項目別の信頼時間で重み付けし（率は分母併記、率と結果は1季分では選手差として扱わない）、出場時間の足切りを採用の門にしない型", trigger="補強候補の評価・推薦度づけを始めるとき", source="templates/analysis-type-skills.md SK-12節（関連: stats-reliability-table-2026-12-11.md）", status="有効")
+sadd(id="SK-13", name="全体差の帯別分解（構成差の点検）", does="全体差が出たら条件帯へ分解し、帯の中の差か構成の差かを切り分け、帯別に揃えても残る差だけを実差として扱う型", trigger="全体値の差を主張する集計を書くとき（両軍差ではSK-03と併用）", source="templates/analysis-type-skills.md SK-13節", status="有効")
+sadd(id="SK-14", name="条件文の判別力チェック", does="二値条件を作ったら集計前に満たす割合を出し、高すぎる（目安9割前後）条件は連続量へ置き換えてから使う型", trigger="新しい条件文・二値指標を定義したとき全て", source="templates/analysis-type-skills.md SK-14節", status="有効")
+sadd(id="SK-15", name="セルの集中度と上位局面抜き感度", does="セル別合計を比べる前に上位局面への集中度を出し、上位抜きの値を併記する。集中が高いセルの順位は材料にしない型", trigger="セル別の順位・優劣を主張しようとするとき", source="templates/analysis-type-skills.md SK-15節", status="有効")
+sadd(id="SK-16", name="ID・番号系統の監査（片側だけ細い件数の点検）", does="件数の偏りが出たら発見として扱う前に番号系統の取り違えを疑って監査し、定数・ID対応は共有モジュールから借りる型", trigger="新規集計の初回結果で件数の偏りを見たとき、母数が想定と合わないとき", source="templates/analysis-type-skills.md SK-16節", status="有効")
+sadd(id="SK-17", name="証拠の独立性チェック（一致・区間共有の二重計上回避）", does="完全に一致する2つの記録量は片方を言い換えとして数えず、区間を共有する2項目は重なり割合を出して裏付けに使わない型", trigger="複数の指標・項目を根拠として並べるとき", source="templates/analysis-type-skills.md SK-17節", status="有効")
+sadd(id="SK-18", name="時間窓の増分でなくイベント連鎖で続きを追う", does="窓を広げても増えないことを続きが無い証拠にせず、続きの有無はイベント連鎖を明細で追って判定する型", trigger="第二波・継続・フォローアップの有無を時間窓の集計で判定しようとするとき", source="templates/analysis-type-skills.md SK-18節", status="有効")
+sadd(id="SK-19", name="代償と見返りの同一試行分母", does="トレードオフのある選択は代償と見返りを同じ試行分母で並べ、喪失回数分母の値は代償の主判定だけに残す型", trigger="リスクと見返りの両方があるプレー選択・戦術選択の測定を設計するとき", source="templates/analysis-type-skills.md SK-19節", status="有効")
+sadd(id="SK-20", name="測定可能性の事前仕分け", does="新規集計の前に項目を直接測れる／代理指標のみ／ほぼ測れないへ仕分けし、代理指標には（推定）と分かる表記を付ける型", trigger="新規の集計・指標・辞書項目の定量化を設計するとき全て", source="templates/analysis-type-skills.md SK-20節（関連: quantifiability-classification-2026-12-15.md）", status="有効")
+sadd(id="SK-21", name="候補列挙型見積もりの上限点検", does="候補列挙型の見積もりは列挙範囲の広さが値を膨らませることを先に点検し、締めた主定義での感度を併記してから読む型", trigger="候補列挙型の集計を作ったとき、その値で両軍差・選手差を語ろうとするとき", source="templates/analysis-type-skills.md SK-21節", status="有効")
+sadd(id="SK-22", name="物差しの締め直し手順（拾いすぎの型の特定）", does="検出条件が広すぎる物差しは成立率の異常と目視照合で拾いすぎの型を特定してから条件を締め直し、締めた主定義でのみ全件集計する型", trigger="新しい検出型の集計で件数・成立率が想定と大きくずれるとき", source="templates/analysis-type-skills.md SK-22節", status="有効")
+sadd(id="SK-23", name="ボロノイ解釈の型（面積は形の事実として読む）", does="支配面積を良し悪しでなく形の事実として読み、時点を揃え、縮小・孤立は枠の形で再現するか確かめ、傍証として本体集計の分母に混ぜない型。SK-04（計算手順）とは独立の解釈スキル", trigger="SK-04で出した面積集計を解釈・報告するとき", source="templates/analysis-type-skills.md SK-23節", status="有効")
+sadd(id="SK-24", name="率の二重読み（1件あたり／時間あたり）", does="頻度を読むとき1本あたりの重さ（xG/本）と時間あたりの重さ（xG/90）を分けて出し、片方だけで軽い／重いを書かない型", trigger="時間帯別・局面別の危険度／決定機の量を比較するとき", source="templates/analysis-type-skills.md SK-24節", status="有効")
+sadd(id="SK-25", name="時間窓固定の読み方（同一局面率の解釈）", does="窓つき指標は保持の長さの産物を含むものとして読み、優位の主張前に窓固定の値を出し、差が残る場所を分けて書く型。SK-18と相互参照", trigger="保持継続・確保の価値を窓なし指標で比べようとするとき", source="templates/analysis-type-skills.md SK-25節", status="有効")
+sadd(id="SK-26", name="量と質の分離判定（選手影響の評価）", does="選手の不在・起用の影響は量の指標と質の指標（xG・被xG）を別々に判定し、片方の悪化だけで攻守とも崩れると書かない型", trigger="特定選手への依存度・不在時の影響を測るとき", source="templates/analysis-type-skills.md SK-26節", status="有効")
+sadd(id="SK-27", name="受け手の選択率を距離帯別に見る", does="選ばれない理由を問うとき空き方だけでなく出し手からの距離帯別に選択率を出し、単調な低下があるかを見る型（数値でなく測定の型）", trigger="特定の受け手が選ばれない理由を測るとき", source="templates/analysis-type-skills.md SK-27節", status="有効")
+sadd(id="SK-28", name="シェア指標の対読み（取り分と/90）", does="取り分（シェア）は必ず絶対量（/90）と対で出し、チームの回りが悪い区間で上がったシェアを単独で読まない型。SK-12と相互参照", trigger="取り分・関与率・占有率の類を選手評価に使うとき", source="templates/analysis-type-skills.md SK-28節", status="有効")
+sadd(id="SK-29", name="混合母数の先行分離（境界で切る前の内訳付け）", does="境界で母数を切る前に結果側の内訳で先に分け、性質の違う2群が混ざっていないか確かめる型", trigger="距離・時間などの境界つき集計を設計するとき", source="templates/analysis-type-skills.md SK-29節", status="有効")
+sadd(id="SK-30", name="下流の重さでの優先順位づけ", does="問題の重要度を入口の発生率・完了率でなく、同一局面の下流の重さ（シュート本数・xG/局面）を対照と比べて付け直す型", trigger="複数の問題候補の優先順位を決めるとき", source="templates/analysis-type-skills.md SK-30節", status="有効")
+sadd(id="SK-31", name="基準線のずれ相殺と「重なり待ち」判定", does="ずれる物差しは両側に同じ取り方を当てて相殺する設計にし、状況が重なる層が残らなければ支持されずでなく重なり待ちとして保持する型", trigger="基準線・対照群との比較測定を設計するとき、層別後に分母ゼロの層が残るとき", source="templates/analysis-type-skills.md SK-31節", status="有効")
+sadd(id="SK-32", name="指標設計の原則（式に別概念を混ぜない）", does="指標の式には測る概念だけを入れ、別概念（被カウンターリスク等）は値に混ぜず別項目として並記する型", trigger="新しい指標・スコアを設計するとき、既存指標へ項の追加を検討するとき", source="templates/analysis-type-skills.md SK-32節", status="有効")
 
 def main():
     data = {
