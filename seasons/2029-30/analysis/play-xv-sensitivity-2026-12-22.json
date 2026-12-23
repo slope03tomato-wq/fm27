@@ -1,0 +1,1960 @@
+{
+ "meta": {
+  "coefficient": 0.325622,
+  "dates": [
+   "2029-08-26",
+   "2029-09-01",
+   "2029-09-16",
+   "2029-09-22",
+   "2029-09-26",
+   "2029-10-07",
+   "2029-10-13",
+   "2029-10-20",
+   "2029-10-24",
+   "2029-10-27"
+  ],
+  "n_matches": 10,
+  "n_plays": 11108,
+  "n_by_side": {
+   "ノジマ": 5339,
+   "相手": 5769
+  }
+ },
+ "variants": {
+  "base": {
+   "overall": {
+    "ノジマ": {
+     "n": 5339,
+     "xv_sum": 14.26,
+     "xv_mean": 0.00267,
+     "diff_mean": 0.00173,
+     "diff_pos_share": 47.6
+    },
+    "相手": {
+     "n": 5769,
+     "xv_sum": 15.739,
+     "xv_mean": 0.00273,
+     "diff_mean": 0.00144,
+     "diff_pos_share": 40.6
+    }
+   },
+   "by_kind": {
+    "ノジマ": {
+     "パス": {
+      "n": 5070,
+      "xv_sum": 13.359,
+      "xv_mean": 0.00264,
+      "diff_mean": 0.00167,
+      "diff_pos_share": 46.3
+     },
+     "クロス": {
+      "n": 189,
+      "xv_sum": 0.232,
+      "xv_mean": 0.00123,
+      "diff_mean": 0.00397,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 80,
+      "xv_sum": 0.669,
+      "xv_mean": 0.00836,
+      "diff_mean": 0.00034,
+      "diff_pos_share": 8.8
+     }
+    },
+    "相手": {
+     "パス": {
+      "n": 5611,
+      "xv_sum": 15.219,
+      "xv_mean": 0.00271,
+      "diff_mean": 0.00141,
+      "diff_pos_share": 39.9
+     },
+     "クロス": {
+      "n": 105,
+      "xv_sum": 0.144,
+      "xv_mean": 0.00137,
+      "diff_mean": 0.00396,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 53,
+      "xv_sum": 0.376,
+      "xv_mean": 0.0071,
+      "diff_mean": 0.0002,
+      "diff_pos_share": 3.8
+     }
+    }
+   },
+   "by_match": {
+    "2029-08-26": {
+     "n": 1166,
+     "xv_sum": 3.139,
+     "xv_mean": 0.00269,
+     "diff_mean": 0.00174,
+     "diff_pos_share": 51.9
+    },
+    "2029-09-01": {
+     "n": 1115,
+     "xv_sum": 2.777,
+     "xv_mean": 0.00249,
+     "diff_mean": 0.00182,
+     "diff_pos_share": 51.8
+    },
+    "2029-09-16": {
+     "n": 1122,
+     "xv_sum": 3.293,
+     "xv_mean": 0.00293,
+     "diff_mean": 0.00114,
+     "diff_pos_share": 25.3
+    },
+    "2029-09-22": {
+     "n": 1013,
+     "xv_sum": 2.648,
+     "xv_mean": 0.00261,
+     "diff_mean": 0.00176,
+     "diff_pos_share": 50.4
+    },
+    "2029-09-26": {
+     "n": 1110,
+     "xv_sum": 2.83,
+     "xv_mean": 0.00255,
+     "diff_mean": 0.00176,
+     "diff_pos_share": 50.2
+    },
+    "2029-10-07": {
+     "n": 1025,
+     "xv_sum": 2.682,
+     "xv_mean": 0.00262,
+     "diff_mean": 0.00184,
+     "diff_pos_share": 54.2
+    },
+    "2029-10-13": {
+     "n": 1175,
+     "xv_sum": 3.192,
+     "xv_mean": 0.00272,
+     "diff_mean": 0.00176,
+     "diff_pos_share": 50.6
+    },
+    "2029-10-20": {
+     "n": 1110,
+     "xv_sum": 3.252,
+     "xv_mean": 0.00293,
+     "diff_mean": 0.00109,
+     "diff_pos_share": 25.0
+    },
+    "2029-10-24": {
+     "n": 1224,
+     "xv_sum": 3.126,
+     "xv_mean": 0.00255,
+     "diff_mean": 0.00186,
+     "diff_pos_share": 56.2
+    },
+    "2029-10-27": {
+     "n": 1048,
+     "xv_sum": 3.059,
+     "xv_mean": 0.00292,
+     "diff_mean": 0.00102,
+     "diff_pos_share": 22.2
+    }
+   },
+   "by_player_nojima": {
+    "Hazekawa": {
+     "n": 567,
+     "xv_sum": 1.518,
+     "xv_mean": 0.00268,
+     "diff_mean": 0.00188,
+     "diff_pos_share": 51.1
+    },
+    "Barreiros": {
+     "n": 477,
+     "xv_sum": 1.328,
+     "xv_mean": 0.00278,
+     "diff_mean": 0.00171,
+     "diff_pos_share": 45.5
+    },
+    "Tsutsui": {
+     "n": 444,
+     "xv_sum": 1.248,
+     "xv_mean": 0.00281,
+     "diff_mean": 0.00094,
+     "diff_pos_share": 21.8
+    },
+    "Sasai": {
+     "n": 469,
+     "xv_sum": 1.218,
+     "xv_mean": 0.0026,
+     "diff_mean": 0.00218,
+     "diff_pos_share": 56.1
+    },
+    "Shimabukuro": {
+     "n": 490,
+     "xv_sum": 1.202,
+     "xv_mean": 0.00245,
+     "diff_mean": 0.00171,
+     "diff_pos_share": 49.2
+    },
+    "Sokołowska": {
+     "n": 394,
+     "xv_sum": 1.147,
+     "xv_mean": 0.00291,
+     "diff_mean": 0.00087,
+     "diff_pos_share": 20.1
+    },
+    "Kitahara": {
+     "n": 445,
+     "xv_sum": 1.115,
+     "xv_mean": 0.00251,
+     "diff_mean": 0.00189,
+     "diff_pos_share": 57.3
+    },
+    "Tomoe": {
+     "n": 402,
+     "xv_sum": 0.938,
+     "xv_mean": 0.00233,
+     "diff_mean": 0.00211,
+     "diff_pos_share": 63.9
+    },
+    "Viklund": {
+     "n": 364,
+     "xv_sum": 0.936,
+     "xv_mean": 0.00257,
+     "diff_mean": 0.00228,
+     "diff_pos_share": 63.2
+    },
+    "Otake": {
+     "n": 265,
+     "xv_sum": 0.813,
+     "xv_mean": 0.00307,
+     "diff_mean": 0.00193,
+     "diff_pos_share": 50.2
+    },
+    "Nakao": {
+     "n": 197,
+     "xv_sum": 0.568,
+     "xv_mean": 0.00288,
+     "diff_mean": 0.0018,
+     "diff_pos_share": 46.7
+    },
+    "Hamada": {
+     "n": 204,
+     "xv_sum": 0.539,
+     "xv_mean": 0.00264,
+     "diff_mean": 0.00213,
+     "diff_pos_share": 61.3
+    },
+    "Iwasaki": {
+     "n": 177,
+     "xv_sum": 0.524,
+     "xv_mean": 0.00296,
+     "diff_mean": 0.00111,
+     "diff_pos_share": 32.8
+    },
+    "Nagao": {
+     "n": 98,
+     "xv_sum": 0.298,
+     "xv_mean": 0.00304,
+     "diff_mean": 0.00186,
+     "diff_pos_share": 57.1
+    },
+    "Ohashi": {
+     "n": 99,
+     "xv_sum": 0.277,
+     "xv_mean": 0.0028,
+     "diff_mean": 0.00119,
+     "diff_pos_share": 29.3
+    },
+    "Kamogawa": {
+     "n": 102,
+     "xv_sum": 0.276,
+     "xv_mean": 0.00271,
+     "diff_mean": 0.00183,
+     "diff_pos_share": 55.9
+    },
+    "Kiryu": {
+     "n": 98,
+     "xv_sum": 0.213,
+     "xv_mean": 0.00217,
+     "diff_mean": 0.00205,
+     "diff_pos_share": 49.0
+    },
+    "Ikeda": {
+     "n": 27,
+     "xv_sum": 0.062,
+     "xv_mean": 0.00228,
+     "diff_mean": 0.00013,
+     "diff_pos_share": 0.0
+    },
+    "Shinbori": {
+     "n": 20,
+     "xv_sum": 0.042,
+     "xv_mean": 0.00208,
+     "diff_mean": 0.00219,
+     "diff_pos_share": 70.0
+    }
+   }
+  },
+  "marg": {
+   "overall": {
+    "ノジマ": {
+     "n": 5339,
+     "xv_sum": 13.674,
+     "xv_mean": 0.00256,
+     "diff_mean": 0.00176,
+     "diff_pos_share": 46.4
+    },
+    "相手": {
+     "n": 5769,
+     "xv_sum": 14.896,
+     "xv_mean": 0.00258,
+     "diff_mean": 0.00142,
+     "diff_pos_share": 38.1
+    }
+   },
+   "by_kind": {
+    "ノジマ": {
+     "パス": {
+      "n": 5070,
+      "xv_sum": 12.77,
+      "xv_mean": 0.00252,
+      "diff_mean": 0.00168,
+      "diff_pos_share": 45.0
+     },
+     "クロス": {
+      "n": 189,
+      "xv_sum": 0.236,
+      "xv_mean": 0.00125,
+      "diff_mean": 0.00431,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 80,
+      "xv_sum": 0.669,
+      "xv_mean": 0.00836,
+      "diff_mean": 0.00039,
+      "diff_pos_share": 11.2
+     }
+    },
+    "相手": {
+     "パス": {
+      "n": 5611,
+      "xv_sum": 14.377,
+      "xv_mean": 0.00256,
+      "diff_mean": 0.00137,
+      "diff_pos_share": 37.2
+     },
+     "クロス": {
+      "n": 105,
+      "xv_sum": 0.143,
+      "xv_mean": 0.00136,
+      "diff_mean": 0.00441,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 53,
+      "xv_sum": 0.376,
+      "xv_mean": 0.0071,
+      "diff_mean": 0.00041,
+      "diff_pos_share": 13.2
+     }
+    }
+   },
+   "by_match": {
+    "2029-08-26": {
+     "n": 1166,
+     "xv_sum": 2.909,
+     "xv_mean": 0.00249,
+     "diff_mean": 0.00165,
+     "diff_pos_share": 48.9
+    },
+    "2029-09-01": {
+     "n": 1115,
+     "xv_sum": 2.601,
+     "xv_mean": 0.00233,
+     "diff_mean": 0.00175,
+     "diff_pos_share": 47.5
+    },
+    "2029-09-16": {
+     "n": 1122,
+     "xv_sum": 3.273,
+     "xv_mean": 0.00292,
+     "diff_mean": 0.00144,
+     "diff_pos_share": 30.5
+    },
+    "2029-09-22": {
+     "n": 1013,
+     "xv_sum": 2.445,
+     "xv_mean": 0.00241,
+     "diff_mean": 0.00169,
+     "diff_pos_share": 47.8
+    },
+    "2029-09-26": {
+     "n": 1110,
+     "xv_sum": 2.653,
+     "xv_mean": 0.00239,
+     "diff_mean": 0.00166,
+     "diff_pos_share": 45.0
+    },
+    "2029-10-07": {
+     "n": 1025,
+     "xv_sum": 2.502,
+     "xv_mean": 0.00244,
+     "diff_mean": 0.00171,
+     "diff_pos_share": 48.4
+    },
+    "2029-10-13": {
+     "n": 1175,
+     "xv_sum": 2.971,
+     "xv_mean": 0.00253,
+     "diff_mean": 0.00161,
+     "diff_pos_share": 44.7
+    },
+    "2029-10-20": {
+     "n": 1110,
+     "xv_sum": 3.258,
+     "xv_mean": 0.00294,
+     "diff_mean": 0.00132,
+     "diff_pos_share": 28.4
+    },
+    "2029-10-24": {
+     "n": 1224,
+     "xv_sum": 2.897,
+     "xv_mean": 0.00237,
+     "diff_mean": 0.00176,
+     "diff_pos_share": 51.6
+    },
+    "2029-10-27": {
+     "n": 1048,
+     "xv_sum": 3.062,
+     "xv_mean": 0.00292,
+     "diff_mean": 0.0012,
+     "diff_pos_share": 27.1
+    }
+   },
+   "by_player_nojima": {
+    "Hazekawa": {
+     "n": 567,
+     "xv_sum": 1.491,
+     "xv_mean": 0.00263,
+     "diff_mean": 0.00192,
+     "diff_pos_share": 49.4
+    },
+    "Barreiros": {
+     "n": 477,
+     "xv_sum": 1.293,
+     "xv_mean": 0.00271,
+     "diff_mean": 0.00181,
+     "diff_pos_share": 47.6
+    },
+    "Sasai": {
+     "n": 469,
+     "xv_sum": 1.171,
+     "xv_mean": 0.0025,
+     "diff_mean": 0.00217,
+     "diff_pos_share": 56.3
+    },
+    "Tsutsui": {
+     "n": 444,
+     "xv_sum": 1.161,
+     "xv_mean": 0.00261,
+     "diff_mean": 0.00092,
+     "diff_pos_share": 18.9
+    },
+    "Shimabukuro": {
+     "n": 490,
+     "xv_sum": 1.147,
+     "xv_mean": 0.00234,
+     "diff_mean": 0.00171,
+     "diff_pos_share": 52.7
+    },
+    "Sokołowska": {
+     "n": 394,
+     "xv_sum": 1.054,
+     "xv_mean": 0.00268,
+     "diff_mean": 0.00086,
+     "diff_pos_share": 18.8
+    },
+    "Kitahara": {
+     "n": 445,
+     "xv_sum": 1.05,
+     "xv_mean": 0.00236,
+     "diff_mean": 0.00187,
+     "diff_pos_share": 49.4
+    },
+    "Tomoe": {
+     "n": 402,
+     "xv_sum": 0.928,
+     "xv_mean": 0.00231,
+     "diff_mean": 0.00216,
+     "diff_pos_share": 63.9
+    },
+    "Viklund": {
+     "n": 364,
+     "xv_sum": 0.898,
+     "xv_mean": 0.00247,
+     "diff_mean": 0.00237,
+     "diff_pos_share": 61.8
+    },
+    "Otake": {
+     "n": 265,
+     "xv_sum": 0.791,
+     "xv_mean": 0.00299,
+     "diff_mean": 0.00186,
+     "diff_pos_share": 49.1
+    },
+    "Nakao": {
+     "n": 197,
+     "xv_sum": 0.564,
+     "xv_mean": 0.00287,
+     "diff_mean": 0.00186,
+     "diff_pos_share": 46.7
+    },
+    "Hamada": {
+     "n": 204,
+     "xv_sum": 0.535,
+     "xv_mean": 0.00262,
+     "diff_mean": 0.00239,
+     "diff_pos_share": 58.8
+    },
+    "Iwasaki": {
+     "n": 177,
+     "xv_sum": 0.482,
+     "xv_mean": 0.00272,
+     "diff_mean": 0.00091,
+     "diff_pos_share": 26.0
+    },
+    "Nagao": {
+     "n": 98,
+     "xv_sum": 0.283,
+     "xv_mean": 0.00289,
+     "diff_mean": 0.00203,
+     "diff_pos_share": 58.2
+    },
+    "Kamogawa": {
+     "n": 102,
+     "xv_sum": 0.27,
+     "xv_mean": 0.00265,
+     "diff_mean": 0.00198,
+     "diff_pos_share": 57.8
+    },
+    "Ohashi": {
+     "n": 99,
+     "xv_sum": 0.253,
+     "xv_mean": 0.00255,
+     "diff_mean": 0.00108,
+     "diff_pos_share": 23.2
+    },
+    "Kiryu": {
+     "n": 98,
+     "xv_sum": 0.206,
+     "xv_mean": 0.0021,
+     "diff_mean": 0.00206,
+     "diff_pos_share": 52.0
+    },
+    "Ikeda": {
+     "n": 27,
+     "xv_sum": 0.058,
+     "xv_mean": 0.00214,
+     "diff_mean": 0.00012,
+     "diff_pos_share": 0.0
+    },
+    "Shinbori": {
+     "n": 20,
+     "xv_sum": 0.039,
+     "xv_mean": 0.00194,
+     "diff_mean": 0.00217,
+     "diff_pos_share": 60.0
+    }
+   }
+  },
+  "kindonly": {
+   "overall": {
+    "ノジマ": {
+     "n": 5339,
+     "xv_sum": 16.594,
+     "xv_mean": 0.00311,
+     "diff_mean": 0.00181,
+     "diff_pos_share": 48.0
+    },
+    "相手": {
+     "n": 5769,
+     "xv_sum": 18.627,
+     "xv_mean": 0.00323,
+     "diff_mean": 0.00158,
+     "diff_pos_share": 41.2
+    }
+   },
+   "by_kind": {
+    "ノジマ": {
+     "パス": {
+      "n": 5070,
+      "xv_sum": 15.69,
+      "xv_mean": 0.00309,
+      "diff_mean": 0.00174,
+      "diff_pos_share": 46.6
+     },
+     "クロス": {
+      "n": 189,
+      "xv_sum": 0.236,
+      "xv_mean": 0.00125,
+      "diff_mean": 0.00437,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 80,
+      "xv_sum": 0.669,
+      "xv_mean": 0.00836,
+      "diff_mean": 0.00035,
+      "diff_pos_share": 11.2
+     }
+    },
+    "相手": {
+     "パス": {
+      "n": 5611,
+      "xv_sum": 18.108,
+      "xv_mean": 0.00323,
+      "diff_mean": 0.00153,
+      "diff_pos_share": 40.3
+     },
+     "クロス": {
+      "n": 105,
+      "xv_sum": 0.142,
+      "xv_mean": 0.00135,
+      "diff_mean": 0.00447,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 53,
+      "xv_sum": 0.376,
+      "xv_mean": 0.0071,
+      "diff_mean": 0.00036,
+      "diff_pos_share": 13.2
+     }
+    }
+   },
+   "by_match": {
+    "2029-08-26": {
+     "n": 1166,
+     "xv_sum": 3.966,
+     "xv_mean": 0.0034,
+     "diff_mean": 0.00175,
+     "diff_pos_share": 50.2
+    },
+    "2029-09-01": {
+     "n": 1115,
+     "xv_sum": 3.42,
+     "xv_mean": 0.00307,
+     "diff_mean": 0.00178,
+     "diff_pos_share": 48.4
+    },
+    "2029-09-16": {
+     "n": 1122,
+     "xv_sum": 3.301,
+     "xv_mean": 0.00294,
+     "diff_mean": 0.00162,
+     "diff_pos_share": 33.7
+    },
+    "2029-09-22": {
+     "n": 1013,
+     "xv_sum": 3.333,
+     "xv_mean": 0.00329,
+     "diff_mean": 0.0017,
+     "diff_pos_share": 46.1
+    },
+    "2029-09-26": {
+     "n": 1110,
+     "xv_sum": 3.496,
+     "xv_mean": 0.00315,
+     "diff_mean": 0.00172,
+     "diff_pos_share": 47.5
+    },
+    "2029-10-07": {
+     "n": 1025,
+     "xv_sum": 3.328,
+     "xv_mean": 0.00325,
+     "diff_mean": 0.00188,
+     "diff_pos_share": 53.3
+    },
+    "2029-10-13": {
+     "n": 1175,
+     "xv_sum": 4.064,
+     "xv_mean": 0.00346,
+     "diff_mean": 0.0018,
+     "diff_pos_share": 50.2
+    },
+    "2029-10-20": {
+     "n": 1110,
+     "xv_sum": 3.278,
+     "xv_mean": 0.00295,
+     "diff_mean": 0.00146,
+     "diff_pos_share": 32.0
+    },
+    "2029-10-24": {
+     "n": 1224,
+     "xv_sum": 3.948,
+     "xv_mean": 0.00323,
+     "diff_mean": 0.00187,
+     "diff_pos_share": 52.4
+    },
+    "2029-10-27": {
+     "n": 1048,
+     "xv_sum": 3.088,
+     "xv_mean": 0.00295,
+     "diff_mean": 0.00131,
+     "diff_pos_share": 29.4
+    }
+   },
+   "by_player_nojima": {
+    "Hazekawa": {
+     "n": 567,
+     "xv_sum": 1.724,
+     "xv_mean": 0.00304,
+     "diff_mean": 0.00181,
+     "diff_pos_share": 47.1
+    },
+    "Barreiros": {
+     "n": 477,
+     "xv_sum": 1.509,
+     "xv_mean": 0.00316,
+     "diff_mean": 0.00192,
+     "diff_pos_share": 49.5
+    },
+    "Tsutsui": {
+     "n": 444,
+     "xv_sum": 1.45,
+     "xv_mean": 0.00327,
+     "diff_mean": 0.00123,
+     "diff_pos_share": 32.2
+    },
+    "Shimabukuro": {
+     "n": 490,
+     "xv_sum": 1.447,
+     "xv_mean": 0.00295,
+     "diff_mean": 0.00186,
+     "diff_pos_share": 50.6
+    },
+    "Sasai": {
+     "n": 469,
+     "xv_sum": 1.379,
+     "xv_mean": 0.00294,
+     "diff_mean": 0.00214,
+     "diff_pos_share": 56.7
+    },
+    "Kitahara": {
+     "n": 445,
+     "xv_sum": 1.369,
+     "xv_mean": 0.00308,
+     "diff_mean": 0.0019,
+     "diff_pos_share": 49.7
+    },
+    "Sokołowska": {
+     "n": 394,
+     "xv_sum": 1.331,
+     "xv_mean": 0.00338,
+     "diff_mean": 0.00112,
+     "diff_pos_share": 29.7
+    },
+    "Tomoe": {
+     "n": 402,
+     "xv_sum": 1.109,
+     "xv_mean": 0.00276,
+     "diff_mean": 0.00203,
+     "diff_pos_share": 62.9
+    },
+    "Viklund": {
+     "n": 364,
+     "xv_sum": 1.07,
+     "xv_mean": 0.00294,
+     "diff_mean": 0.0022,
+     "diff_pos_share": 54.9
+    },
+    "Otake": {
+     "n": 265,
+     "xv_sum": 0.879,
+     "xv_mean": 0.00332,
+     "diff_mean": 0.0018,
+     "diff_pos_share": 51.7
+    },
+    "Iwasaki": {
+     "n": 177,
+     "xv_sum": 0.699,
+     "xv_mean": 0.00395,
+     "diff_mean": 0.00144,
+     "diff_pos_share": 32.2
+    },
+    "Nakao": {
+     "n": 197,
+     "xv_sum": 0.635,
+     "xv_mean": 0.00323,
+     "diff_mean": 0.00193,
+     "diff_pos_share": 50.8
+    },
+    "Hamada": {
+     "n": 204,
+     "xv_sum": 0.627,
+     "xv_mean": 0.00308,
+     "diff_mean": 0.00229,
+     "diff_pos_share": 52.9
+    },
+    "Nagao": {
+     "n": 98,
+     "xv_sum": 0.345,
+     "xv_mean": 0.00352,
+     "diff_mean": 0.00213,
+     "diff_pos_share": 55.1
+    },
+    "Ohashi": {
+     "n": 99,
+     "xv_sum": 0.329,
+     "xv_mean": 0.00332,
+     "diff_mean": 0.00145,
+     "diff_pos_share": 38.4
+    },
+    "Kamogawa": {
+     "n": 102,
+     "xv_sum": 0.311,
+     "xv_mean": 0.00305,
+     "diff_mean": 0.00189,
+     "diff_pos_share": 51.0
+    },
+    "Kiryu": {
+     "n": 98,
+     "xv_sum": 0.259,
+     "xv_mean": 0.00264,
+     "diff_mean": 0.00215,
+     "diff_pos_share": 56.1
+    },
+    "Ikeda": {
+     "n": 27,
+     "xv_sum": 0.069,
+     "xv_mean": 0.00257,
+     "diff_mean": 0.00031,
+     "diff_pos_share": 0.0
+    },
+    "Shinbori": {
+     "n": 20,
+     "xv_sum": 0.052,
+     "xv_mean": 0.00261,
+     "diff_mean": 0.00217,
+     "diff_pos_share": 55.0
+    }
+   }
+  },
+  "rawlayer": {
+   "overall": {
+    "ノジマ": {
+     "n": 5339,
+     "xv_sum": 14.152,
+     "xv_mean": 0.00265,
+     "diff_mean": 0.00175,
+     "diff_pos_share": 47.6
+    },
+    "相手": {
+     "n": 5769,
+     "xv_sum": 15.678,
+     "xv_mean": 0.00272,
+     "diff_mean": 0.00145,
+     "diff_pos_share": 40.6
+    }
+   },
+   "by_kind": {
+    "ノジマ": {
+     "パス": {
+      "n": 5070,
+      "xv_sum": 13.359,
+      "xv_mean": 0.00264,
+      "diff_mean": 0.00167,
+      "diff_pos_share": 46.3
+     },
+     "クロス": {
+      "n": 189,
+      "xv_sum": 0.124,
+      "xv_mean": 0.00065,
+      "diff_mean": 0.00454,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 80,
+      "xv_sum": 0.669,
+      "xv_mean": 0.00836,
+      "diff_mean": 0.00034,
+      "diff_pos_share": 8.8
+     }
+    },
+    "相手": {
+     "パス": {
+      "n": 5611,
+      "xv_sum": 15.219,
+      "xv_mean": 0.00271,
+      "diff_mean": 0.00141,
+      "diff_pos_share": 39.9
+     },
+     "クロス": {
+      "n": 105,
+      "xv_sum": 0.082,
+      "xv_mean": 0.00078,
+      "diff_mean": 0.00455,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 53,
+      "xv_sum": 0.376,
+      "xv_mean": 0.0071,
+      "diff_mean": 0.0002,
+      "diff_pos_share": 3.8
+     }
+    }
+   },
+   "by_match": {
+    "2029-08-26": {
+     "n": 1166,
+     "xv_sum": 3.121,
+     "xv_mean": 0.00268,
+     "diff_mean": 0.00175,
+     "diff_pos_share": 51.9
+    },
+    "2029-09-01": {
+     "n": 1115,
+     "xv_sum": 2.761,
+     "xv_mean": 0.00248,
+     "diff_mean": 0.00183,
+     "diff_pos_share": 51.8
+    },
+    "2029-09-16": {
+     "n": 1122,
+     "xv_sum": 3.291,
+     "xv_mean": 0.00293,
+     "diff_mean": 0.00114,
+     "diff_pos_share": 25.3
+    },
+    "2029-09-22": {
+     "n": 1013,
+     "xv_sum": 2.628,
+     "xv_mean": 0.00259,
+     "diff_mean": 0.00178,
+     "diff_pos_share": 50.4
+    },
+    "2029-09-26": {
+     "n": 1110,
+     "xv_sum": 2.804,
+     "xv_mean": 0.00253,
+     "diff_mean": 0.00178,
+     "diff_pos_share": 50.2
+    },
+    "2029-10-07": {
+     "n": 1025,
+     "xv_sum": 2.657,
+     "xv_mean": 0.00259,
+     "diff_mean": 0.00186,
+     "diff_pos_share": 54.2
+    },
+    "2029-10-13": {
+     "n": 1175,
+     "xv_sum": 3.17,
+     "xv_mean": 0.0027,
+     "diff_mean": 0.00177,
+     "diff_pos_share": 50.6
+    },
+    "2029-10-20": {
+     "n": 1110,
+     "xv_sum": 3.249,
+     "xv_mean": 0.00293,
+     "diff_mean": 0.00109,
+     "diff_pos_share": 25.0
+    },
+    "2029-10-24": {
+     "n": 1224,
+     "xv_sum": 3.096,
+     "xv_mean": 0.00253,
+     "diff_mean": 0.00188,
+     "diff_pos_share": 56.2
+    },
+    "2029-10-27": {
+     "n": 1048,
+     "xv_sum": 3.053,
+     "xv_mean": 0.00291,
+     "diff_mean": 0.00102,
+     "diff_pos_share": 22.2
+    }
+   },
+   "by_player_nojima": {
+    "Hazekawa": {
+     "n": 567,
+     "xv_sum": 1.516,
+     "xv_mean": 0.00267,
+     "diff_mean": 0.00188,
+     "diff_pos_share": 51.1
+    },
+    "Barreiros": {
+     "n": 477,
+     "xv_sum": 1.328,
+     "xv_mean": 0.00278,
+     "diff_mean": 0.00171,
+     "diff_pos_share": 45.5
+    },
+    "Tsutsui": {
+     "n": 444,
+     "xv_sum": 1.248,
+     "xv_mean": 0.00281,
+     "diff_mean": 0.00094,
+     "diff_pos_share": 21.8
+    },
+    "Sasai": {
+     "n": 469,
+     "xv_sum": 1.206,
+     "xv_mean": 0.00257,
+     "diff_mean": 0.0022,
+     "diff_pos_share": 56.1
+    },
+    "Shimabukuro": {
+     "n": 490,
+     "xv_sum": 1.196,
+     "xv_mean": 0.00244,
+     "diff_mean": 0.00172,
+     "diff_pos_share": 49.2
+    },
+    "Sokołowska": {
+     "n": 394,
+     "xv_sum": 1.147,
+     "xv_mean": 0.00291,
+     "diff_mean": 0.00087,
+     "diff_pos_share": 20.1
+    },
+    "Kitahara": {
+     "n": 445,
+     "xv_sum": 1.105,
+     "xv_mean": 0.00248,
+     "diff_mean": 0.00191,
+     "diff_pos_share": 57.3
+    },
+    "Viklund": {
+     "n": 364,
+     "xv_sum": 0.916,
+     "xv_mean": 0.00252,
+     "diff_mean": 0.00234,
+     "diff_pos_share": 63.2
+    },
+    "Tomoe": {
+     "n": 402,
+     "xv_sum": 0.898,
+     "xv_mean": 0.00223,
+     "diff_mean": 0.00221,
+     "diff_pos_share": 63.9
+    },
+    "Otake": {
+     "n": 265,
+     "xv_sum": 0.811,
+     "xv_mean": 0.00306,
+     "diff_mean": 0.00193,
+     "diff_pos_share": 50.2
+    },
+    "Nakao": {
+     "n": 197,
+     "xv_sum": 0.568,
+     "xv_mean": 0.00288,
+     "diff_mean": 0.0018,
+     "diff_pos_share": 46.7
+    },
+    "Hamada": {
+     "n": 204,
+     "xv_sum": 0.528,
+     "xv_mean": 0.00259,
+     "diff_mean": 0.00219,
+     "diff_pos_share": 61.3
+    },
+    "Iwasaki": {
+     "n": 177,
+     "xv_sum": 0.524,
+     "xv_mean": 0.00296,
+     "diff_mean": 0.00111,
+     "diff_pos_share": 32.8
+    },
+    "Nagao": {
+     "n": 98,
+     "xv_sum": 0.298,
+     "xv_mean": 0.00304,
+     "diff_mean": 0.00186,
+     "diff_pos_share": 57.1
+    },
+    "Ohashi": {
+     "n": 99,
+     "xv_sum": 0.277,
+     "xv_mean": 0.0028,
+     "diff_mean": 0.00119,
+     "diff_pos_share": 29.3
+    },
+    "Kamogawa": {
+     "n": 102,
+     "xv_sum": 0.276,
+     "xv_mean": 0.0027,
+     "diff_mean": 0.00183,
+     "diff_pos_share": 55.9
+    },
+    "Kiryu": {
+     "n": 98,
+     "xv_sum": 0.207,
+     "xv_mean": 0.00211,
+     "diff_mean": 0.00211,
+     "diff_pos_share": 49.0
+    },
+    "Ikeda": {
+     "n": 27,
+     "xv_sum": 0.062,
+     "xv_mean": 0.00228,
+     "diff_mean": 0.00013,
+     "diff_pos_share": 0.0
+    },
+    "Shinbori": {
+     "n": 20,
+     "xv_sum": 0.042,
+     "xv_mean": 0.00208,
+     "diff_mean": 0.00219,
+     "diff_pos_share": 70.0
+    }
+   }
+  },
+  "teamsplit": {
+   "overall": {
+    "ノジマ": {
+     "n": 5339,
+     "xv_sum": 13.775,
+     "xv_mean": 0.00258,
+     "diff_mean": 0.00171,
+     "diff_pos_share": 46.4
+    },
+    "相手": {
+     "n": 5769,
+     "xv_sum": 16.384,
+     "xv_mean": 0.00284,
+     "diff_mean": 0.00148,
+     "diff_pos_share": 41.6
+    }
+   },
+   "by_kind": {
+    "ノジマ": {
+     "パス": {
+      "n": 5070,
+      "xv_sum": 12.834,
+      "xv_mean": 0.00253,
+      "diff_mean": 0.00166,
+      "diff_pos_share": 45.0
+     },
+     "クロス": {
+      "n": 189,
+      "xv_sum": 0.272,
+      "xv_mean": 0.00144,
+      "diff_mean": 0.00373,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 80,
+      "xv_sum": 0.669,
+      "xv_mean": 0.00836,
+      "diff_mean": 0.00033,
+      "diff_pos_share": 8.8
+     }
+    },
+    "相手": {
+     "パス": {
+      "n": 5611,
+      "xv_sum": 15.888,
+      "xv_mean": 0.00283,
+      "diff_mean": 0.00144,
+      "diff_pos_share": 40.9
+     },
+     "クロス": {
+      "n": 105,
+      "xv_sum": 0.12,
+      "xv_mean": 0.00114,
+      "diff_mean": 0.00422,
+      "diff_pos_share": 100.0
+     },
+     "シュート": {
+      "n": 53,
+      "xv_sum": 0.376,
+      "xv_mean": 0.0071,
+      "diff_mean": 0.0002,
+      "diff_pos_share": 3.8
+     }
+    }
+   },
+   "by_match": {
+    "2029-08-26": {
+     "n": 1166,
+     "xv_sum": 3.172,
+     "xv_mean": 0.00272,
+     "diff_mean": 0.00175,
+     "diff_pos_share": 52.0
+    },
+    "2029-09-01": {
+     "n": 1115,
+     "xv_sum": 2.792,
+     "xv_mean": 0.0025,
+     "diff_mean": 0.0018,
+     "diff_pos_share": 50.5
+    },
+    "2029-09-16": {
+     "n": 1122,
+     "xv_sum": 3.296,
+     "xv_mean": 0.00294,
+     "diff_mean": 0.00114,
+     "diff_pos_share": 25.0
+    },
+    "2029-09-22": {
+     "n": 1013,
+     "xv_sum": 2.683,
+     "xv_mean": 0.00265,
+     "diff_mean": 0.0018,
+     "diff_pos_share": 50.5
+    },
+    "2029-09-26": {
+     "n": 1110,
+     "xv_sum": 2.808,
+     "xv_mean": 0.00253,
+     "diff_mean": 0.00176,
+     "diff_pos_share": 49.9
+    },
+    "2029-10-07": {
+     "n": 1025,
+     "xv_sum": 2.707,
+     "xv_mean": 0.00264,
+     "diff_mean": 0.00184,
+     "diff_pos_share": 53.9
+    },
+    "2029-10-13": {
+     "n": 1175,
+     "xv_sum": 3.244,
+     "xv_mean": 0.00276,
+     "diff_mean": 0.00177,
+     "diff_pos_share": 51.6
+    },
+    "2029-10-20": {
+     "n": 1110,
+     "xv_sum": 3.254,
+     "xv_mean": 0.00293,
+     "diff_mean": 0.00109,
+     "diff_pos_share": 25.0
+    },
+    "2029-10-24": {
+     "n": 1224,
+     "xv_sum": 3.138,
+     "xv_mean": 0.00256,
+     "diff_mean": 0.00188,
+     "diff_pos_share": 56.6
+    },
+    "2029-10-27": {
+     "n": 1048,
+     "xv_sum": 3.065,
+     "xv_mean": 0.00292,
+     "diff_mean": 0.00102,
+     "diff_pos_share": 22.3
+    }
+   },
+   "by_player_nojima": {
+    "Hazekawa": {
+     "n": 567,
+     "xv_sum": 1.476,
+     "xv_mean": 0.0026,
+     "diff_mean": 0.00189,
+     "diff_pos_share": 48.7
+    },
+    "Barreiros": {
+     "n": 477,
+     "xv_sum": 1.288,
+     "xv_mean": 0.0027,
+     "diff_mean": 0.00169,
+     "diff_pos_share": 46.1
+    },
+    "Tsutsui": {
+     "n": 444,
+     "xv_sum": 1.192,
+     "xv_mean": 0.00269,
+     "diff_mean": 0.00089,
+     "diff_pos_share": 18.7
+    },
+    "Sasai": {
+     "n": 469,
+     "xv_sum": 1.185,
+     "xv_mean": 0.00253,
+     "diff_mean": 0.00215,
+     "diff_pos_share": 55.7
+    },
+    "Shimabukuro": {
+     "n": 490,
+     "xv_sum": 1.151,
+     "xv_mean": 0.00235,
+     "diff_mean": 0.00168,
+     "diff_pos_share": 53.3
+    },
+    "Sokołowska": {
+     "n": 394,
+     "xv_sum": 1.094,
+     "xv_mean": 0.00278,
+     "diff_mean": 0.00083,
+     "diff_pos_share": 19.0
+    },
+    "Kitahara": {
+     "n": 445,
+     "xv_sum": 1.063,
+     "xv_mean": 0.00239,
+     "diff_mean": 0.00186,
+     "diff_pos_share": 50.8
+    },
+    "Tomoe": {
+     "n": 402,
+     "xv_sum": 0.918,
+     "xv_mean": 0.00228,
+     "diff_mean": 0.00209,
+     "diff_pos_share": 63.4
+    },
+    "Viklund": {
+     "n": 364,
+     "xv_sum": 0.914,
+     "xv_mean": 0.00251,
+     "diff_mean": 0.00227,
+     "diff_pos_share": 61.3
+    },
+    "Otake": {
+     "n": 265,
+     "xv_sum": 0.796,
+     "xv_mean": 0.003,
+     "diff_mean": 0.00193,
+     "diff_pos_share": 49.1
+    },
+    "Nakao": {
+     "n": 197,
+     "xv_sum": 0.554,
+     "xv_mean": 0.00281,
+     "diff_mean": 0.00178,
+     "diff_pos_share": 47.2
+    },
+    "Hamada": {
+     "n": 204,
+     "xv_sum": 0.53,
+     "xv_mean": 0.0026,
+     "diff_mean": 0.00211,
+     "diff_pos_share": 59.8
+    },
+    "Iwasaki": {
+     "n": 177,
+     "xv_sum": 0.489,
+     "xv_mean": 0.00276,
+     "diff_mean": 0.00101,
+     "diff_pos_share": 27.7
+    },
+    "Nagao": {
+     "n": 98,
+     "xv_sum": 0.286,
+     "xv_mean": 0.00292,
+     "diff_mean": 0.00183,
+     "diff_pos_share": 54.1
+    },
+    "Kamogawa": {
+     "n": 102,
+     "xv_sum": 0.269,
+     "xv_mean": 0.00264,
+     "diff_mean": 0.00183,
+     "diff_pos_share": 54.9
+    },
+    "Ohashi": {
+     "n": 99,
+     "xv_sum": 0.263,
+     "xv_mean": 0.00266,
+     "diff_mean": 0.00112,
+     "diff_pos_share": 28.3
+    },
+    "Kiryu": {
+     "n": 98,
+     "xv_sum": 0.207,
+     "xv_mean": 0.00211,
+     "diff_mean": 0.00198,
+     "diff_pos_share": 54.1
+    },
+    "Ikeda": {
+     "n": 27,
+     "xv_sum": 0.059,
+     "xv_mean": 0.0022,
+     "diff_mean": 0.00017,
+     "diff_pos_share": 0.0
+    },
+    "Shinbori": {
+     "n": 20,
+     "xv_sum": 0.039,
+     "xv_mean": 0.00197,
+     "diff_mean": 0.00218,
+     "diff_pos_share": 65.0
+    }
+   }
+  },
+  "outcome": {
+   "overall": {
+    "ノジマ": {
+     "n": 5339,
+     "xv_sum": 15.875,
+     "xv_mean": 0.00297
+    },
+    "相手": {
+     "n": 5769,
+     "xv_sum": 18.281,
+     "xv_mean": 0.00317
+    }
+   },
+   "by_kind": {
+    "ノジマ": {
+     "パス": {
+      "n": 5070,
+      "xv_sum": 15.116,
+      "xv_mean": 0.00298
+     },
+     "クロス": {
+      "n": 189,
+      "xv_sum": 0.09,
+      "xv_mean": 0.00048
+     },
+     "シュート": {
+      "n": 80,
+      "xv_sum": 0.669,
+      "xv_mean": 0.00836
+     }
+    },
+    "相手": {
+     "パス": {
+      "n": 5611,
+      "xv_sum": 17.833,
+      "xv_mean": 0.00318
+     },
+     "クロス": {
+      "n": 105,
+      "xv_sum": 0.072,
+      "xv_mean": 0.00069
+     },
+     "シュート": {
+      "n": 53,
+      "xv_sum": 0.376,
+      "xv_mean": 0.0071
+     }
+    }
+   },
+   "by_match": {
+    "2029-08-26": {
+     "n": 1166,
+     "xv_sum": 3.959,
+     "xv_mean": 0.0034
+    },
+    "2029-09-01": {
+     "n": 1115,
+     "xv_sum": 3.378,
+     "xv_mean": 0.00303
+    },
+    "2029-09-16": {
+     "n": 1122,
+     "xv_sum": 3.119,
+     "xv_mean": 0.00278
+    },
+    "2029-09-22": {
+     "n": 1013,
+     "xv_sum": 3.249,
+     "xv_mean": 0.00321
+    },
+    "2029-09-26": {
+     "n": 1110,
+     "xv_sum": 3.285,
+     "xv_mean": 0.00296
+    },
+    "2029-10-07": {
+     "n": 1025,
+     "xv_sum": 3.128,
+     "xv_mean": 0.00305
+    },
+    "2029-10-13": {
+     "n": 1175,
+     "xv_sum": 4.139,
+     "xv_mean": 0.00352
+    },
+    "2029-10-20": {
+     "n": 1110,
+     "xv_sum": 3.141,
+     "xv_mean": 0.00283
+    },
+    "2029-10-24": {
+     "n": 1224,
+     "xv_sum": 3.754,
+     "xv_mean": 0.00307
+    },
+    "2029-10-27": {
+     "n": 1048,
+     "xv_sum": 3.004,
+     "xv_mean": 0.00287
+    }
+   },
+   "by_player_nojima": {
+    "Hazekawa": {
+     "n": 567,
+     "xv_sum": 1.664,
+     "xv_mean": 0.00293
+    },
+    "Tsutsui": {
+     "n": 444,
+     "xv_sum": 1.534,
+     "xv_mean": 0.00345
+    },
+    "Shimabukuro": {
+     "n": 490,
+     "xv_sum": 1.441,
+     "xv_mean": 0.00294
+    },
+    "Barreiros": {
+     "n": 477,
+     "xv_sum": 1.431,
+     "xv_mean": 0.003
+    },
+    "Sokołowska": {
+     "n": 394,
+     "xv_sum": 1.42,
+     "xv_mean": 0.0036
+    },
+    "Kitahara": {
+     "n": 445,
+     "xv_sum": 1.297,
+     "xv_mean": 0.00291
+    },
+    "Sasai": {
+     "n": 469,
+     "xv_sum": 1.211,
+     "xv_mean": 0.00258
+    },
+    "Viklund": {
+     "n": 364,
+     "xv_sum": 1.008,
+     "xv_mean": 0.00277
+    },
+    "Tomoe": {
+     "n": 402,
+     "xv_sum": 0.957,
+     "xv_mean": 0.00238
+    },
+    "Otake": {
+     "n": 265,
+     "xv_sum": 0.797,
+     "xv_mean": 0.00301
+    },
+    "Iwasaki": {
+     "n": 177,
+     "xv_sum": 0.626,
+     "xv_mean": 0.00354
+    },
+    "Nakao": {
+     "n": 197,
+     "xv_sum": 0.626,
+     "xv_mean": 0.00318
+    },
+    "Hamada": {
+     "n": 204,
+     "xv_sum": 0.571,
+     "xv_mean": 0.0028
+    },
+    "Nagao": {
+     "n": 98,
+     "xv_sum": 0.342,
+     "xv_mean": 0.00349
+    },
+    "Ohashi": {
+     "n": 99,
+     "xv_sum": 0.341,
+     "xv_mean": 0.00345
+    },
+    "Kamogawa": {
+     "n": 102,
+     "xv_sum": 0.273,
+     "xv_mean": 0.00267
+    },
+    "Kiryu": {
+     "n": 98,
+     "xv_sum": 0.246,
+     "xv_mean": 0.00251
+    },
+    "Shinbori": {
+     "n": 20,
+     "xv_sum": 0.051,
+     "xv_mean": 0.00257
+    },
+    "Ikeda": {
+     "n": 27,
+     "xv_sum": 0.04,
+     "xv_mean": 0.00147
+    }
+   }
+  }
+ },
+ "player_rank_comparison_vs_base": {
+  "base": {
+   "spearman_rho": 1.0,
+   "max_rank_move": 0,
+   "top5_base": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "top5_variant": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "moves": {}
+  },
+  "marg": {
+   "spearman_rho": 0.9965,
+   "max_rank_move": 1,
+   "top5_base": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "top5_variant": [
+    "Hazekawa",
+    "Barreiros",
+    "Sasai",
+    "Tsutsui",
+    "Shimabukuro"
+   ],
+   "moves": {
+    "Tsutsui": [
+     3,
+     4
+    ],
+    "Sasai": [
+     4,
+     3
+    ],
+    "Ohashi": [
+     15,
+     16
+    ],
+    "Kamogawa": [
+     16,
+     15
+    ]
+   }
+  },
+  "kindonly": {
+   "spearman_rho": 0.9912,
+   "max_rank_move": 2,
+   "top5_base": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "top5_variant": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Shimabukuro",
+    "Sasai"
+   ],
+   "moves": {
+    "Sasai": [
+     4,
+     5
+    ],
+    "Shimabukuro": [
+     5,
+     4
+    ],
+    "Sokołowska": [
+     6,
+     7
+    ],
+    "Kitahara": [
+     7,
+     6
+    ],
+    "Nakao": [
+     11,
+     12
+    ],
+    "Hamada": [
+     12,
+     13
+    ],
+    "Iwasaki": [
+     13,
+     11
+    ]
+   }
+  },
+  "rawlayer": {
+   "spearman_rho": 0.9982,
+   "max_rank_move": 1,
+   "top5_base": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "top5_variant": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "moves": {
+    "Tomoe": [
+     8,
+     9
+    ],
+    "Viklund": [
+     9,
+     8
+    ]
+   }
+  },
+  "teamsplit": {
+   "spearman_rho": 0.9982,
+   "max_rank_move": 1,
+   "top5_base": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "top5_variant": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "moves": {
+    "Ohashi": [
+     15,
+     16
+    ],
+    "Kamogawa": [
+     16,
+     15
+    ]
+   }
+  },
+  "outcome": {
+   "spearman_rho": 0.9737,
+   "max_rank_move": 3,
+   "top5_base": [
+    "Hazekawa",
+    "Barreiros",
+    "Tsutsui",
+    "Sasai",
+    "Shimabukuro"
+   ],
+   "top5_variant": [
+    "Hazekawa",
+    "Tsutsui",
+    "Shimabukuro",
+    "Barreiros",
+    "Sokołowska"
+   ],
+   "moves": {
+    "Barreiros": [
+     2,
+     4
+    ],
+    "Tsutsui": [
+     3,
+     2
+    ],
+    "Sasai": [
+     4,
+     7
+    ],
+    "Shimabukuro": [
+     5,
+     3
+    ],
+    "Sokołowska": [
+     6,
+     5
+    ],
+    "Kitahara": [
+     7,
+     6
+    ],
+    "Tomoe": [
+     8,
+     9
+    ],
+    "Viklund": [
+     9,
+     8
+    ],
+    "Nakao": [
+     11,
+     12
+    ],
+    "Hamada": [
+     12,
+     13
+    ],
+    "Iwasaki": [
+     13,
+     11
+    ],
+    "Ikeda": [
+     18,
+     19
+    ],
+    "Shinbori": [
+     19,
+     18
+    ]
+   }
+  }
+ },
+ "team_order": {
+  "base": {
+   "nojima": 14.26,
+   "opp": 15.739,
+   "nojima_gt_opp": false,
+   "mean_order_nojima_gt_opp": false
+  },
+  "marg": {
+   "nojima": 13.674,
+   "opp": 14.896,
+   "nojima_gt_opp": false,
+   "mean_order_nojima_gt_opp": false
+  },
+  "kindonly": {
+   "nojima": 16.594,
+   "opp": 18.627,
+   "nojima_gt_opp": false,
+   "mean_order_nojima_gt_opp": false
+  },
+  "rawlayer": {
+   "nojima": 14.152,
+   "opp": 15.678,
+   "nojima_gt_opp": false,
+   "mean_order_nojima_gt_opp": false
+  },
+  "teamsplit": {
+   "nojima": 13.775,
+   "opp": 16.384,
+   "nojima_gt_opp": false,
+   "mean_order_nojima_gt_opp": false
+  },
+  "outcome": {
+   "nojima": 15.875,
+   "opp": 18.281,
+   "nojima_gt_opp": false,
+   "mean_order_nojima_gt_opp": false
+  }
+ },
+ "coefficient_sensitivity": [
+  {
+   "mult": 0.75,
+   "label": "-25%",
+   "coef": 0.244217,
+   "ノジマ": 10.695,
+   "相手": 11.804,
+   "diff_pos_share_fixed_threshold": {
+    "ノジマ": 35.5,
+    "相手": 28.5
+   }
+  },
+  {
+   "mult": 0.9,
+   "label": "-10%",
+   "coef": 0.29306,
+   "ノジマ": 12.834,
+   "相手": 14.165,
+   "diff_pos_share_fixed_threshold": {
+    "ノジマ": 43.9,
+    "相手": 37.0
+   }
+  },
+  {
+   "mult": 1.0,
+   "label": "現行",
+   "coef": 0.325622,
+   "ノジマ": 14.26,
+   "相手": 15.739,
+   "diff_pos_share_fixed_threshold": {
+    "ノジマ": 47.6,
+    "相手": 40.6
+   }
+  },
+  {
+   "mult": 1.1,
+   "label": "+10%",
+   "coef": 0.358184,
+   "ノジマ": 15.686,
+   "相手": 17.313,
+   "diff_pos_share_fixed_threshold": {
+    "ノジマ": 51.1,
+    "相手": 43.7
+   }
+  },
+  {
+   "mult": 1.25,
+   "label": "+25%",
+   "coef": 0.407028,
+   "ノジマ": 17.825,
+   "相手": 19.674,
+   "diff_pos_share_fixed_threshold": {
+    "ノジマ": 54.2,
+    "相手": 46.4
+   }
+  }
+ ],
+ "verification": {
+  "reference_known": {
+   "nojima": 14.261,
+   "opp": 15.741
+  },
+  "existing_json_sums": {
+   "ノジマ": 14.261,
+   "相手": 15.741
+  },
+  "existing_json_overall": {
+   "ノジマ": {
+    "n": 5339,
+    "xv_sum": 14.261,
+    "xv_mean": 0.00267,
+    "diff_mean": 0.00173,
+    "diff_pos_share": 47.6
+   },
+   "相手": {
+    "n": 5769,
+    "xv_sum": 15.741,
+    "xv_mean": 0.00273,
+    "diff_mean": 0.00144,
+    "diff_pos_share": 40.6
+   }
+  },
+  "recomputed_base": {
+   "ノジマ": {
+    "n": 5339,
+    "xv_sum": 14.26,
+    "xv_mean": 0.00267,
+    "diff_mean": 0.00173,
+    "diff_pos_share": 47.6
+   },
+   "相手": {
+    "n": 5769,
+    "xv_sum": 15.739,
+    "xv_mean": 0.00273,
+    "diff_mean": 0.00144,
+    "diff_pos_share": 40.6
+   }
+  },
+  "existing_json_n": 11108
+ }
+}
