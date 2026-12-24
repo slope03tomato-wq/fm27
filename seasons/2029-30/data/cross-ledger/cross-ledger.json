@@ -11,7 +11,23 @@
    "teamstat_home": 21,
    "teamstat_away": 10,
    "frames": 23129,
-   "sha256": "f74e50499a8e"
+   "sha256": "f74e50499a8e",
+   "xg_diag": {
+    "home": {
+     "shots": 8,
+     "xg_steps": 8,
+     "matched": 8,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 5,
+     "xg_steps": 5,
+     "matched": 5,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-09-01",
@@ -24,7 +40,23 @@
    "teamstat_home": 20,
    "teamstat_away": 26,
    "frames": 23103,
-   "sha256": "5014f4828ca4"
+   "sha256": "5014f4828ca4",
+   "xg_diag": {
+    "home": {
+     "shots": 7,
+     "xg_steps": 7,
+     "matched": 7,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 11,
+     "xg_steps": 11,
+     "matched": 11,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-09-16",
@@ -37,7 +69,23 @@
    "teamstat_home": 30,
    "teamstat_away": 19,
    "frames": 23373,
-   "sha256": "88fc2849da49"
+   "sha256": "88fc2849da49",
+   "xg_diag": {
+    "home": {
+     "shots": 6,
+     "xg_steps": 6,
+     "matched": 6,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 5,
+     "xg_steps": 5,
+     "matched": 5,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-09-22",
@@ -50,7 +98,23 @@
    "teamstat_home": 32,
    "teamstat_away": 21,
    "frames": 23197,
-   "sha256": "ba1dcc37fe02"
+   "sha256": "ba1dcc37fe02",
+   "xg_diag": {
+    "home": {
+     "shots": 10,
+     "xg_steps": 10,
+     "matched": 10,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 7,
+     "xg_steps": 7,
+     "matched": 7,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-09-26",
@@ -63,7 +127,23 @@
    "teamstat_home": 29,
    "teamstat_away": 24,
    "frames": 23251,
-   "sha256": "625cb8933d6f"
+   "sha256": "625cb8933d6f",
+   "xg_diag": {
+    "home": {
+     "shots": 8,
+     "xg_steps": 8,
+     "matched": 8,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 14,
+     "xg_steps": 14,
+     "matched": 14,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-10-07",
@@ -76,7 +156,23 @@
    "teamstat_home": 48,
    "teamstat_away": 11,
    "frames": 22963,
-   "sha256": "e6a06cacb9c9"
+   "sha256": "e6a06cacb9c9",
+   "xg_diag": {
+    "home": {
+     "shots": 13,
+     "xg_steps": 13,
+     "matched": 13,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 4,
+     "xg_steps": 4,
+     "matched": 4,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-10-13",
@@ -89,7 +185,23 @@
    "teamstat_home": 30,
    "teamstat_away": 20,
    "frames": 23373,
-   "sha256": "d96a3be2ce4c"
+   "sha256": "d96a3be2ce4c",
+   "xg_diag": {
+    "home": {
+     "shots": 10,
+     "xg_steps": 10,
+     "matched": 10,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 8,
+     "xg_steps": 8,
+     "matched": 8,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-10-20",
@@ -102,7 +214,23 @@
    "teamstat_home": 27,
    "teamstat_away": 18,
    "frames": 23145,
-   "sha256": "2a4bc614a36b"
+   "sha256": "2a4bc614a36b",
+   "xg_diag": {
+    "home": {
+     "shots": 16,
+     "xg_steps": 16,
+     "matched": 16,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 9,
+     "xg_steps": 9,
+     "matched": 9,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-10-24",
@@ -115,7 +243,23 @@
    "teamstat_home": 31,
    "teamstat_away": 13,
    "frames": 23124,
-   "sha256": "bbd19d8714bb"
+   "sha256": "bbd19d8714bb",
+   "xg_diag": {
+    "home": {
+     "shots": 5,
+     "xg_steps": 5,
+     "matched": 5,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 3,
+     "xg_steps": 3,
+     "matched": 3,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   },
   {
    "date": "2029-10-27",
@@ -128,7 +272,81 @@
    "teamstat_home": 13,
    "teamstat_away": 26,
    "frames": 24242,
-   "sha256": "13f6f29d9a30"
+   "sha256": "13f6f29d9a30",
+   "xg_diag": {
+    "home": {
+     "shots": 5,
+     "xg_steps": 5,
+     "matched": 5,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 16,
+     "xg_steps": 16,
+     "matched": 16,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
+  },
+  {
+   "date": "2029-10-31",
+   "opponent": "ジェフユナイテッド市原・千葉レディース",
+   "score": "1-2",
+   "nojima": "home",
+   "crosses_ledger": 43,
+   "nojima_crosses": 27,
+   "opp_crosses": 16,
+   "teamstat_home": 30,
+   "teamstat_away": 17,
+   "frames": 22884,
+   "sha256": "bde75094a0e0",
+   "xg_diag": {
+    "home": {
+     "shots": 8,
+     "xg_steps": 8,
+     "matched": 8,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 12,
+     "xg_steps": 12,
+     "matched": 12,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
+  },
+  {
+   "date": "2029-11-03",
+   "opponent": "セレッソ大阪ヤンマーレディース",
+   "score": "2-0",
+   "nojima": "home",
+   "crosses_ledger": 55,
+   "nojima_crosses": 30,
+   "opp_crosses": 25,
+   "teamstat_home": 33,
+   "teamstat_away": 25,
+   "frames": 23158,
+   "sha256": "383e91a771ea",
+   "xg_diag": {
+    "home": {
+     "shots": 14,
+     "xg_steps": 14,
+     "matched": 14,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 10,
+     "xg_steps": 10,
+     "matched": 10,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   }
  ],
  "missing": [
@@ -139,351 +357,401 @@
   "nojima_open_by_situation": [
    {
     "condition": "保持・エリア内味方3人以上・ハイボール",
-    "crosses": 63,
-    "completed": 10,
-    "completed_rate": 0.159,
-    "xg20_sum": 0.763,
-    "xg20_per_cross": 0.0121,
-    "xg15_sum": 1.405
+    "crosses": 65,
+    "completed": 8,
+    "completed_rate": 0.123,
+    "xg_sum": 1.826,
+    "xg_per_cross": 0.0281
    },
    {
     "condition": "保持・エリア内味方3人以上・ローボール",
-    "crosses": 43,
-    "completed": 7,
-    "completed_rate": 0.163,
-    "xg20_sum": 0.241,
-    "xg20_per_cross": 0.0056,
-    "xg15_sum": 0.446
+    "crosses": 51,
+    "completed": 11,
+    "completed_rate": 0.216,
+    "xg_sum": 1.164,
+    "xg_per_cross": 0.0228
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方3人以上・ハイボール",
-    "crosses": 23,
+    "crosses": 27,
     "completed": 3,
-    "completed_rate": 0.13,
-    "xg20_sum": 0.007,
-    "xg20_per_cross": 0.0003,
-    "xg15_sum": 0.107
+    "completed_rate": 0.111,
+    "xg_sum": 0.28,
+    "xg_per_cross": 0.0104
    },
    {
     "condition": "保持・エリア内味方3人以上・ミドルボール",
-    "crosses": 22,
+    "crosses": 25,
     "completed": 4,
-    "completed_rate": 0.182,
-    "xg20_sum": 1.093,
-    "xg20_per_cross": 0.0497,
-    "xg15_sum": 1.093
+    "completed_rate": 0.16,
+    "xg_sum": 1.093,
+    "xg_per_cross": 0.0437
    },
    {
     "condition": "保持・エリア内味方2人以下・ハイボール",
-    "crosses": 21,
-    "completed": 3,
-    "completed_rate": 0.143,
-    "xg20_sum": 0.128,
-    "xg20_per_cross": 0.0061,
-    "xg15_sum": 0.371
+    "crosses": 22,
+    "completed": 4,
+    "completed_rate": 0.182,
+    "xg_sum": 0.445,
+    "xg_per_cross": 0.0202
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方3人以上・ローボール",
-    "crosses": 12,
-    "completed": 5,
-    "completed_rate": 0.417,
-    "xg20_sum": 1.617,
-    "xg20_per_cross": 0.1348,
-    "xg15_sum": 1.703
+    "crosses": 14,
+    "completed": 6,
+    "completed_rate": 0.429,
+    "xg_sum": 1.819,
+    "xg_per_cross": 0.1299
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方2人以下・ハイボール",
-    "crosses": 10,
+    "crosses": 12,
     "completed": 3,
-    "completed_rate": 0.3,
-    "xg20_sum": 0.0,
-    "xg20_per_cross": 0.0,
-    "xg15_sum": 0.019
+    "completed_rate": 0.25,
+    "xg_sum": 0.019,
+    "xg_per_cross": 0.0016
    },
    {
     "condition": "保持・エリア内味方2人以下・ローボール",
-    "crosses": 8,
+    "crosses": 10,
     "completed": 1,
-    "completed_rate": 0.125,
-    "xg20_sum": 0.0,
-    "xg20_per_cross": 0.0,
-    "xg15_sum": 0.0
+    "completed_rate": 0.1,
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
    },
    {
     "condition": "保持・エリア内味方2人以下・ミドルボール",
-    "crosses": 7,
-    "completed": 1,
-    "completed_rate": 0.143,
-    "xg20_sum": 0.541,
-    "xg20_per_cross": 0.0773,
-    "xg15_sum": 0.824
+    "crosses": 8,
+    "completed": 2,
+    "completed_rate": 0.25,
+    "xg_sum": 0.968,
+    "xg_per_cross": 0.121
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方2人以下・ローボール",
-    "crosses": 4,
-    "completed": 1,
-    "completed_rate": 0.25,
-    "xg20_sum": 0.192,
-    "xg20_per_cross": 0.048,
-    "xg15_sum": 0.199
+    "crosses": 7,
+    "completed": 2,
+    "completed_rate": 0.286,
+    "xg_sum": 0.356,
+    "xg_per_cross": 0.0509
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方3人以上・ミドルボール",
-    "crosses": 3,
+    "crosses": 4,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg20_sum": 0.0,
-    "xg20_per_cross": 0.0,
-    "xg15_sum": 0.0
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方2人以下・ミドルボール",
-    "crosses": 2,
+    "crosses": 3,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg20_sum": 0.0,
-    "xg20_per_cross": 0.0,
-    "xg15_sum": 0.0
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
    }
   ],
   "nojima_open_by_trajectory": [
    {
     "condition": "ハイボール",
-    "crosses": 117,
-    "completed": 19,
-    "completed_rate": 0.162,
-    "xg20_sum": 0.898,
-    "xg20_per_cross": 0.0077,
-    "xg15_sum": 1.902
+    "crosses": 126,
+    "completed": 18,
+    "completed_rate": 0.143,
+    "xg_sum": 2.57,
+    "xg_per_cross": 0.0204
    },
    {
     "condition": "ローボール",
-    "crosses": 67,
-    "completed": 14,
-    "completed_rate": 0.209,
-    "xg20_sum": 2.05,
-    "xg20_per_cross": 0.0306,
-    "xg15_sum": 2.348
+    "crosses": 82,
+    "completed": 20,
+    "completed_rate": 0.244,
+    "xg_sum": 3.339,
+    "xg_per_cross": 0.0407
    },
    {
     "condition": "ミドルボール",
-    "crosses": 34,
-    "completed": 5,
-    "completed_rate": 0.147,
-    "xg20_sum": 1.634,
-    "xg20_per_cross": 0.0481,
-    "xg15_sum": 1.917
+    "crosses": 40,
+    "completed": 6,
+    "completed_rate": 0.15,
+    "xg_sum": 2.061,
+    "xg_per_cross": 0.0515
    }
   ],
   "nojima_open_by_phase": [
    {
     "condition": "保持15秒以上",
-    "crosses": 162,
-    "completed": 26,
-    "completed_rate": 0.16,
-    "xg20_sum": 2.766,
-    "xg20_per_cross": 0.0171,
-    "xg15_sum": 4.139
+    "crosses": 179,
+    "completed": 30,
+    "completed_rate": 0.168,
+    "xg_sum": 5.496,
+    "xg_per_cross": 0.0307
    },
    {
     "condition": "攻撃トランジション15秒以内",
-    "crosses": 54,
-    "completed": 12,
-    "completed_rate": 0.222,
-    "xg20_sum": 1.816,
-    "xg20_per_cross": 0.0336,
-    "xg15_sum": 2.028
+    "crosses": 67,
+    "completed": 14,
+    "completed_rate": 0.209,
+    "xg_sum": 2.474,
+    "xg_per_cross": 0.0369
    },
    {
     "condition": "保持15秒以内（奪回直後でない）",
     "crosses": 2,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg20_sum": 0.0,
-    "xg20_per_cross": 0.0,
-    "xg15_sum": 0.0
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
    }
   ],
   "nojima_open_by_box_teammates": [
    {
     "condition": "エリア内味方3人以上",
-    "crosses": 166,
-    "completed": 29,
-    "completed_rate": 0.175,
-    "xg20_sum": 3.721,
-    "xg20_per_cross": 0.0224,
-    "xg15_sum": 4.754
+    "crosses": 186,
+    "completed": 32,
+    "completed_rate": 0.172,
+    "xg_sum": 6.182,
+    "xg_per_cross": 0.0332
    },
    {
     "condition": "エリア内味方2人以下",
-    "crosses": 52,
-    "completed": 9,
-    "completed_rate": 0.173,
-    "xg20_sum": 0.861,
-    "xg20_per_cross": 0.0166,
-    "xg15_sum": 1.413
+    "crosses": 62,
+    "completed": 12,
+    "completed_rate": 0.194,
+    "xg_sum": 1.788,
+    "xg_per_cross": 0.0288
    }
   ],
   "nojima_open_by_box_diff": [
    {
     "condition": "エリア内人数 相手優位",
-    "crosses": 216,
-    "completed": 38,
-    "completed_rate": 0.176,
-    "xg20_sum": 4.582,
-    "xg20_per_cross": 0.0212,
-    "xg15_sum": 6.167
+    "crosses": 246,
+    "completed": 44,
+    "completed_rate": 0.179,
+    "xg_sum": 7.97,
+    "xg_per_cross": 0.0324
    },
    {
     "condition": "エリア内人数 同数",
     "crosses": 2,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg20_sum": 0.0,
-    "xg20_per_cross": 0.0,
-    "xg15_sum": 0.0
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
    }
   ],
   "nojima_open_by_zone_lane": [
    {
     "condition": "ワイド",
-    "crosses": 163,
-    "completed": 27,
-    "completed_rate": 0.166,
-    "xg20_sum": 2.393,
-    "xg20_per_cross": 0.0147,
-    "xg15_sum": 3.795
+    "crosses": 187,
+    "completed": 30,
+    "completed_rate": 0.16,
+    "xg_sum": 4.977,
+    "xg_per_cross": 0.0266
    },
    {
     "condition": "ハーフスペース",
-    "crosses": 55,
-    "completed": 11,
-    "completed_rate": 0.2,
-    "xg20_sum": 2.189,
-    "xg20_per_cross": 0.0398,
-    "xg15_sum": 2.372
+    "crosses": 61,
+    "completed": 14,
+    "completed_rate": 0.23,
+    "xg_sum": 2.993,
+    "xg_per_cross": 0.0491
    }
   ],
   "nojima_open_by_player": [
    {
     "condition": "Moe Tomoe",
-    "crosses": 68,
-    "completed": 11,
-    "completed_rate": 0.162,
-    "xg20_sum": 0.923,
-    "xg20_per_cross": 0.0136,
-    "xg15_sum": 1.866
+    "crosses": 82,
+    "completed": 13,
+    "completed_rate": 0.159,
+    "xg_sum": 2.397,
+    "xg_per_cross": 0.0292
    },
    {
     "condition": "Emma Viklund",
-    "crosses": 39,
-    "completed": 6,
-    "completed_rate": 0.154,
-    "xg20_sum": 0.861,
-    "xg20_per_cross": 0.0221,
-    "xg15_sum": 0.942
+    "crosses": 41,
+    "completed": 5,
+    "completed_rate": 0.122,
+    "xg_sum": 1.232,
+    "xg_per_cross": 0.03
    },
    {
     "condition": "Yurara Hamada",
-    "crosses": 31,
+    "crosses": 32,
     "completed": 6,
-    "completed_rate": 0.194,
-    "xg20_sum": 1.445,
-    "xg20_per_cross": 0.0466,
-    "xg15_sum": 1.445
+    "completed_rate": 0.188,
+    "xg_sum": 1.454,
+    "xg_per_cross": 0.0454
    },
    {
     "condition": "Yua Sasai",
-    "crosses": 27,
-    "completed": 4,
-    "completed_rate": 0.148,
-    "xg20_sum": 0.23,
-    "xg20_per_cross": 0.0085,
-    "xg15_sum": 0.473
+    "crosses": 30,
+    "completed": 5,
+    "completed_rate": 0.167,
+    "xg_sum": 0.961,
+    "xg_per_cross": 0.032
    },
    {
     "condition": "Shuka Kitahara",
-    "crosses": 21,
+    "crosses": 19,
     "completed": 4,
-    "completed_rate": 0.19,
-    "xg20_sum": 0.294,
-    "xg20_per_cross": 0.014,
-    "xg15_sum": 0.519
+    "completed_rate": 0.211,
+    "xg_sum": 0.442,
+    "xg_per_cross": 0.0233
    },
    {
     "condition": "Yuna Hazekawa",
     "crosses": 6,
     "completed": 2,
     "completed_rate": 0.333,
-    "xg20_sum": 0.0,
-    "xg20_per_cross": 0.0,
-    "xg15_sum": 0.086
+    "xg_sum": 0.086,
+    "xg_per_cross": 0.0143
    },
    {
     "condition": "Miho Kamogawa",
-    "crosses": 2,
+    "crosses": 1,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg20_sum": 0.0,
-    "xg20_per_cross": 0.0,
-    "xg15_sum": 0.0
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
    }
   ],
   "opp_open_by_trajectory": [
    {
     "condition": "ハイボール",
-    "crosses": 74,
-    "completed": 10,
-    "completed_rate": 0.135,
-    "xg20_sum": 0.466,
-    "xg20_per_cross": 0.0063,
-    "xg15_sum": 1.341
+    "crosses": 87,
+    "completed": 14,
+    "completed_rate": 0.161,
+    "xg_sum": 2.177,
+    "xg_per_cross": 0.025
    },
    {
     "condition": "ローボール",
-    "crosses": 39,
-    "completed": 5,
-    "completed_rate": 0.128,
-    "xg20_sum": 0.172,
-    "xg20_per_cross": 0.0044,
-    "xg15_sum": 0.172
+    "crosses": 50,
+    "completed": 6,
+    "completed_rate": 0.12,
+    "xg_sum": 0.399,
+    "xg_per_cross": 0.008
    },
    {
     "condition": "ミドルボール",
-    "crosses": 22,
-    "completed": 4,
-    "completed_rate": 0.182,
-    "xg20_sum": 0.41,
-    "xg20_per_cross": 0.0186,
-    "xg15_sum": 0.644
+    "crosses": 30,
+    "completed": 9,
+    "completed_rate": 0.3,
+    "xg_sum": 1.449,
+    "xg_per_cross": 0.0483
    }
   ],
   "corners_by_team": [
    {
     "condition": "ノジマ",
-    "crosses": 55,
+    "crosses": 68,
     "completed": 8,
-    "completed_rate": 0.145,
-    "xg20_sum": 0.602,
-    "xg20_per_cross": 0.0109,
-    "xg15_sum": 0.894
+    "completed_rate": 0.118,
+    "xg_sum": 1.434,
+    "xg_per_cross": 0.0211
    },
    {
     "condition": "相手",
-    "crosses": 33,
+    "crosses": 36,
     "completed": 3,
-    "completed_rate": 0.091,
-    "xg20_sum": 0.04,
-    "xg20_per_cross": 0.0012,
-    "xg15_sum": 1.036
+    "completed_rate": 0.083,
+    "xg_sum": 0.821,
+    "xg_per_cross": 0.0228
+   }
+  ],
+  "fk_by_team": [
+   {
+    "condition": "ノジマ",
+    "crosses": 14,
+    "completed": 3,
+    "completed_rate": 0.214,
+    "xg_sum": 0.119,
+    "xg_per_cross": 0.0085
+   },
+   {
+    "condition": "相手",
+    "crosses": 6,
+    "completed": 0,
+    "completed_rate": 0.0,
+    "xg_sum": 0.012,
+    "xg_per_cross": 0.002
+   }
+  ],
+  "nojima_fk_by_trajectory": [
+   {
+    "condition": "ハイボール",
+    "crosses": 14,
+    "completed": 3,
+    "completed_rate": 0.214,
+    "xg_sum": 0.119,
+    "xg_per_cross": 0.0085
+   }
+  ],
+  "opp_fk_by_trajectory": [
+   {
+    "condition": "ハイボール",
+    "crosses": 6,
+    "completed": 0,
+    "completed_rate": 0.0,
+    "xg_sum": 0.012,
+    "xg_per_cross": 0.002
+   }
+  ],
+  "end_status_by_type": [
+   {
+    "condition": "種別15・到達（実ボール3m以内を確認）",
+    "crosses": 211,
+    "completed": 0,
+    "completed_rate": 0.0,
+    "xg_sum": 2.099,
+    "xg_per_cross": 0.0099
+   },
+   {
+    "condition": "種別15・未実現（到達として数えない）",
+    "crosses": 131,
+    "completed": 0,
+    "completed_rate": 0.0,
+    "xg_sum": 0.629,
+    "xg_per_cross": 0.0048
+   },
+   {
+    "condition": "種別12・実現した場所の近似",
+    "crosses": 87,
+    "completed": 87,
+    "completed_rate": 1.0,
+    "xg_sum": 11.533,
+    "xg_per_cross": 0.1326
+   },
+   {
+    "condition": "種別13・実現した場所の近似",
+    "crosses": 74,
+    "completed": 0,
+    "completed_rate": 0.0,
+    "xg_sum": 0.12,
+    "xg_per_cross": 0.0016
+   },
+   {
+    "condition": "種別16・実現した場所の近似",
+    "crosses": 36,
+    "completed": 0,
+    "completed_rate": 0.0,
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
    }
   ]
  },
  "totals": {
-  "crosses": 441,
-  "nojima_open": 218,
-  "opp_open": 135,
-  "corners": 88,
-  "ambiguous": 49
+  "crosses": 539,
+  "nojima_open": 248,
+  "opp_open": 167,
+  "corners": 104,
+  "fk": 20,
+  "nojima_fk": 14,
+  "opp_fk": 6,
+  "ambiguous": 59,
+  "end_unrealized": 131,
+  "attributed_shots": 88,
+  "xg_attributed_total": 14.381
  }
 }

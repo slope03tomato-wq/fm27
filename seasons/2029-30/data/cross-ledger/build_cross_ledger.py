@@ -18,11 +18,27 @@ ABC / B-high のような造語は使わない。判定は結果でなく上げ�
   cross-ledger-summary.md     条件別集計と読み方
   cross-ledger-ambiguous.csv  確認待ち（曖昧場面のみ）
   cross-ledger.json           集計の機械可読版
+
+2026-12-24 数え直し（Q-1311、再検証#33の指摘3点への対応）:
+  - xGは累積差分（旧 xg_after20frames / xg_after15sec）を廃止し、
+    fmlens_metrics.assign_shot_xg のシュート単位帰属に置換。帰属先は
+    「同一保持局面内で、そのクロスの後に起きた自チームのシュート」で、
+    各シュートは直近の先行クロス1本にだけ帰属させる（重複なし）。
+    窓は局面全体（保持が相手に移るまで）で時間では打ち切らない
+    （FORMAT.md 第9節1項・7項。窓の起点と長さは summary にも明記）。
+  - 供給種別を flags で分離: コーナー（bit6）／フリーキック（bit4）／
+    オープンプレー。オープンプレーの集計はフリーキックを含まない。
+  - 到達点は種別で扱いを分ける（同第9節17項）: 種別12・13・16は軌跡終点を
+    実現した場所の近似として使う。種別15は実ボールが終点の3m以内に
+    来たかを照合窓（trajectory_endpoint_window/geometry）で確認し、
+    来ていないものは「未実現」として到達点系の列に入れない。
 """
 import collections, csv, hashlib, json, math, pathlib, struct, sys, zlib
 
 BASE = pathlib.Path(__file__).resolve().parent
 GOAL = BASE.parents[2]                      # files/
+sys.path.insert(0, str(GOAL))
+import fmlens_metrics as FM   # 測定定義の正本（FORMAT.md 第9節）。定義関数は複製しない
 HOME = pathlib.Path.home()
 SEARCH_DIRS = [
     GOAL / "data/2029-30/fmlens",
@@ -301,9 +317,24 @@ def extract(match, id2name):
         else:
             gap = 0
         f['_seq'] = (cur_team, cur_start, prev_team)
+    # 保持局面の通し番号（xG帰属の単位。保持チーム×ピリオドが変わるたびに進める。
+    # possession=None のフレームは直前の局面の継続として同じ番号を保つ）
+    seq_id, cur_key = -1, None
+    for f in frames:
+        if f['possession'] is not None:
+            key = (f['possession'], f['period'])
+            if key != cur_key:
+                cur_key = key; seq_id += 1
+        f['_seqid'] = seq_id
+    # シュート単位xG帰属（正本 fmlens_metrics.assign_shot_xg、累積差分は使わない）
+    shot_rows = [dict(team=e['team'], type=e['eventType'], frame_idx=by_tick[e['tick']],
+                      eventIndex=e['eventIndex'], seq=frames[by_tick[e['tick']]]['_seqid'])
+                 for e in events if e['eventType'] in FM.SHOT_TYPES and e['tick'] in by_tick]
+    xg_diag = {t: FM.assign_shot_xg(frames, shot_rows, t) for t in ('home', 'away')}
     # 浦和戦で選手ID→名前を学習
     slot_names = player_names() if match['date'] == '2029-10-24' else {}
     rows = []
+    cross_meta = []   # rows と平行（xG帰属用: フレーム番号・局面番号・攻撃チーム）
     crosses = [e for e in events if e['eventType'] in (12, 13, 15, 16) and e['tick'] in by_tick]
     for n, e in enumerate(crosses, 1):
         i = by_tick[e['tick']]; f = frames[i]; period = f['period']
@@ -318,6 +349,29 @@ def extract(match, id2name):
         max_h = max(frames[j]['ballZ'] / 100 for j in range(i, max(i, comp_i) + 1))
         dist = math.hypot(elx - lx, eay - ay)
         corner = bool(e['flags'] & 64)
+        # 供給種別（flags で分離。コーナーが最優先、次にフリーキック bit4）
+        supply = 'コーナー' if corner else 'フリーキック' if e['flags'] & FM.FK_BIT else 'オープンプレー'
+        # 到達点の扱い（FORMAT.md 第9節17項）: 種別15は未実現の行き先が混ざるため、
+        # 実ボールが軌跡終点の3m以内に来たかを正本の照合窓・幾何で確認する
+        end_status = '実現した場所の近似'
+        if not e['traj']:
+            end_status = '軌跡なし（供給点で代用）'
+        elif FM.traj_end_meaning(e['eventType']) == '未実現の行き先または事後の投影が混ざる':
+            j_end, j_comp, _ok = FM.trajectory_endpoint_window(
+                i, by_tick.get(e['completionTick']), e['completionTick'], e['tick'],
+                len(frames), lambda k: frames[k]['period'], lambda k: frames[k]['displayTick'])
+            def ball_at(k):
+                bx, by = norm(frames[k]['period'], frames[k]['ballX'] / 100, frames[k]['ballY'] / 100)
+                return (sign * bx, sign * by)
+            ball = [ball_at(k) for k in range(i, j_end + 1)]
+            ball_comp = [ball_at(k) for k in range(i, j_comp + 1)]
+            if len(ball) >= 2 and len(ball_comp) >= 2:
+                geo = FM.trajectory_endpoint_geometry(ball, ball_comp, (lx, ay), (elx, eay))
+                end_status = ('到達（実ボール3m以内を確認）' if geo['min_ball_dist_m'] <= 3.0
+                              else '未実現（到達として数えない）')
+            else:
+                end_status = '未確認（照合窓不足）'
+        end_unrealized = end_status.startswith('未実現')
         # 局面: 保持局面開始からの経過（試合時計 displayTick 4tick=1秒）
         team_seq, start_dt, prev_team = f['_seq']
         elapsed = (f['displayTick'] - start_dt) / 4 if start_dt is not None else None
@@ -349,15 +403,6 @@ def extract(match, id2name):
                 nearest_opp_end = d_end if nearest_opp_end is None else min(nearest_opp_end, d_end)
                 nearest_opp_kicker = d_kick if nearest_opp_kicker is None else min(nearest_opp_kicker, d_kick)
         box_area = 40.32 * 16.5
-        # 直後xG: クロス後20フレーム以内の攻撃側xG増分（言語シート定義、帰属は近似）
-        j20 = min(i + 20, len(frames) - 1)
-        xg20 = frames[j20][atk]['xg'] - f[atk]['xg'] if frames[j20]['period'] == period else 0.0
-        # 15秒以内xG（補助）
-        j15 = i
-        while j15 + 1 < len(frames) and frames[j15 + 1]['period'] == period and \
-                frames[j15 + 1]['displayTick'] - f['displayTick'] <= 60:
-            j15 += 1
-        xg15 = frames[j15][atk]['xg'] - f[atk]['xg']
         gslot = e['playerSlot'] + (18 if atk == 'away' else 0)
         rslot = None if e['receiverSlot'] == 255 else e['receiverSlot'] + (18 if atk == 'away' else 0)
         name = slot_names.get(gslot) or id2name.get(e['playerId']) or ''
@@ -382,28 +427,50 @@ def extract(match, id2name):
             player=name, player_id=e['playerId'], slot=gslot,
             receiver=rname, completed='完了' if rslot is not None else '未完了',
             corner='コーナー' if corner else 'オープンプレー',
+            supply=supply,
             phase=phase, elapsed_sec='' if elapsed is None else round(elapsed, 1),
             zone=zone_of(lx, ay, halfL), depth_from_goalline_m=round(halfL - ay, 2),
             width_from_center_m=round(abs(lx), 2), lx=round(lx, 2), ay=round(ay, 2),
-            end_zone=zone_of(elx, eay, halfL), end_lx=round(elx, 2), end_ay=round(eay, 2),
-            end_in_box='エリア内' if abs(elx) <= 20.16 and eay >= halfL - 16.5 else 'エリア外',
+            end_zone='未実現' if end_unrealized else zone_of(elx, eay, halfL),
+            end_lx=round(elx, 2), end_ay=round(eay, 2),
+            end_in_box='未実現' if end_unrealized else
+                       ('エリア内' if abs(elx) <= 20.16 and eay >= halfL - 16.5 else 'エリア外'),
+            end_status=end_status,
             trajectory=height_class(max_h), max_height_m=round(max_h, 2),
             distance_class=dist_class(dist), distance_m=round(dist, 2),
             box_teammates=box_atk, box_opponents=box_dfn, box_opponents_excl_gk=box_dfn_excl_gk,
             box_diff=box_atk - box_dfn,
             opp_density_per100m2=round(box_dfn / box_area * 100, 2),
-            opp_within5m_end=opp_near_end[5], opp_within10m_end=opp_near_end[10],
-            nearest_opp_end_m='' if nearest_opp_end is None else round(nearest_opp_end, 2),
+            opp_within5m_end='' if end_unrealized else opp_near_end[5],
+            opp_within10m_end='' if end_unrealized else opp_near_end[10],
+            nearest_opp_end_m='' if end_unrealized or nearest_opp_end is None else round(nearest_opp_end, 2),
             nearest_opp_kicker_m='' if nearest_opp_kicker is None else round(nearest_opp_kicker, 2),
-            xg_after20frames=round(xg20, 3), xg_after15sec=round(xg15, 3),
+            xg_attributed=0.0, attributed_shots=0,
             situation=(f"{phase}、エリア内味方{box_atk}人・相手{box_dfn}人、"
                        f"{height_class(max_h)}、{dist_class(dist)}"),
             ambiguous=';'.join(amb), label='', note='',
             event_type=e['eventType'], flags=e['flags'],
         ))
+        cross_meta.append(dict(frame_i=i, seq=f['_seqid'], team=atk))
+    # シュートの帰属: 同一保持局面・同一チームで、各シュートを直近の先行クロス
+    # 1本にだけ帰属させる（重複なし）。窓は局面全体（保持が相手に移るまで）
+    by_key = collections.defaultdict(list)
+    for meta in cross_meta: by_key[(meta['seq'], meta['team'])].append(meta)
+    for meta in cross_meta: meta['xg'] = 0.0; meta['n'] = 0
+    for s in sorted(shot_rows, key=lambda r: r['frame_idx']):
+        cands = [m for m in by_key.get((s['seq'], s['team']), [])
+                 if m['frame_i'] <= s['frame_idx']]
+        if cands:
+            m = max(cands, key=lambda m: m['frame_i'])
+            m['xg'] += s['_xg']; m['n'] += 1
+    for row, meta in zip(rows, cross_meta):
+        row['xg_attributed'] = round(meta['xg'], 3)
+        row['attributed_shots'] = meta['n']
     last = frames[-1]
     stat = dict(home_crosses=last['home']['crosses'], away_crosses=last['away']['crosses'],
-                frames=len(frames), halfL=halfL)
+                frames=len(frames), halfL=halfL,
+                xg_diag={t: {k: v for k, v in xg_diag[t].items() if k != 'delay_frames'}
+                         for t in ('home', 'away')})
     return rows, stat
 
 def aggregate(rows, keyfn):
@@ -415,17 +482,16 @@ def aggregate(rows, keyfn):
         out.append(dict(condition=k, crosses=len(v),
                         completed=sum(r['completed'] == '完了' for r in v),
                         completed_rate=round(sum(r['completed'] == '完了' for r in v) / len(v), 3),
-                        xg20_sum=round(sum(r['xg_after20frames'] for r in v), 3),
-                        xg20_per_cross=round(sum(r['xg_after20frames'] for r in v) / len(v), 4),
-                        xg15_sum=round(sum(r['xg_after15sec'] for r in v), 3)))
+                        xg_sum=round(sum(r['xg_attributed'] for r in v), 3),
+                        xg_per_cross=round(sum(r['xg_attributed'] for r in v) / len(v), 4)))
     return out
 
 def table_md(rows):
     if not rows: return '（なし）\n'
-    head = '| 条件 | 本数 | 完了 | 完了率 | 直後xG合計(20フレーム) | 1本あたり | 15秒以内xG合計 |\n|---|---:|---:|---:|---:|---:|---:|\n'
+    head = '| 条件 | 本数 | 完了 | 完了率 | 帰属xG合計 | 1本あたり |\n|---|---:|---:|---:|---:|---:|\n'
     return head + ''.join(
         f"| {r['condition']} | {r['crosses']} | {r['completed']} | {r['completed_rate']:.1%} | "
-        f"{r['xg20_sum']:.3f} | {r['xg20_per_cross']:.4f} | {r['xg15_sum']:.3f} |\n" for r in rows)
+        f"{r['xg_sum']:.3f} | {r['xg_per_cross']:.4f} |\n" for r in rows)
 
 def main():
     labels = {}
@@ -446,7 +512,8 @@ def main():
                                 nojima_crosses=sum(r['team'] == 'ノジマ' for r in rows),
                                 opp_crosses=sum(r['team'] == '相手' for r in rows),
                                 teamstat_home=stat['home_crosses'], teamstat_away=stat['away_crosses'],
-                                frames=stat['frames'], sha256=m['sha256'][:12]))
+                                frames=stat['frames'], sha256=m['sha256'][:12],
+                                xg_diag=stat['xg_diag']))
         print(m['date'], m['opponent'], 'crosses', len(rows), 'stat', stat['home_crosses'], stat['away_crosses'])
     # 名前が後から分かった行を補完
     for r in all_rows:
@@ -465,9 +532,12 @@ def main():
     if not lf.exists():
         lf.write_text('cross_id,label,note\n', encoding='utf-8')
 
-    nojima_open = [r for r in all_rows if r['team'] == 'ノジマ' and r['corner'] == 'オープンプレー']
-    opp_open = [r for r in all_rows if r['team'] == '相手' and r['corner'] == 'オープンプレー']
-    corners = [r for r in all_rows if r['corner'] == 'コーナー']
+    nojima_open = [r for r in all_rows if r['team'] == 'ノジマ' and r['supply'] == 'オープンプレー']
+    opp_open = [r for r in all_rows if r['team'] == '相手' and r['supply'] == 'オープンプレー']
+    corners = [r for r in all_rows if r['supply'] == 'コーナー']
+    fks = [r for r in all_rows if r['supply'] == 'フリーキック']
+    nojima_fk = [r for r in fks if r['team'] == 'ノジマ']
+    opp_fk = [r for r in fks if r['team'] == '相手']
     aggs = {
         'nojima_open_by_situation': aggregate(nojima_open, lambda r:
             f"{'攻撃トランジション15秒以内' if r['phase'].startswith('攻撃トランジション') else '保持'}・"
@@ -482,21 +552,31 @@ def main():
         'nojima_open_by_player': aggregate([r for r in nojima_open if r['player']], lambda r: r['player']),
         'opp_open_by_trajectory': aggregate(opp_open, lambda r: r['trajectory']),
         'corners_by_team': aggregate(corners, lambda r: r['team']),
+        'fk_by_team': aggregate(fks, lambda r: r['team']),
+        'nojima_fk_by_trajectory': aggregate(nojima_fk, lambda r: r['trajectory']),
+        'opp_fk_by_trajectory': aggregate(opp_fk, lambda r: r['trajectory']),
+        'end_status_by_type': aggregate(all_rows, lambda r: f"種別{r['event_type']}・{r['end_status']}"),
     }
     (BASE / 'cross-ledger.json').write_text(json.dumps(
         dict(matches=match_stats, missing=MISSING_MATCHES, aggregates=aggs,
              totals=dict(crosses=len(all_rows), nojima_open=len(nojima_open),
-                         opp_open=len(opp_open), corners=len(corners), ambiguous=len(amb))),
+                         opp_open=len(opp_open), corners=len(corners),
+                         fk=len(fks), nojima_fk=len(nojima_fk), opp_fk=len(opp_fk),
+                         ambiguous=len(amb),
+                         end_unrealized=sum(r['end_status'].startswith('未実現') for r in all_rows),
+                         attributed_shots=sum(r['attributed_shots'] for r in all_rows),
+                         xg_attributed_total=round(sum(r['xg_attributed'] for r in all_rows), 3))),
         ensure_ascii=False, indent=1), encoding='utf-8')
 
     md = []
     md.append('# クロス判定台帳（2029-30シーズン）\n')
     md.append('言語シート準拠：造語は使わず、一般用語＋数値条件で記録する。'
-              '判定は結果でなく上げる瞬間の状況。コーナーは別集計。'
-              '直後xGはクロス後20フレーム以内の攻撃側xG増分（帰属は近似）。\n')
+              '判定は結果でなく上げる瞬間の状況。コーナーとフリーキックは別集計。'
+              'xGはシュート単位帰属（累積差分は使わない）。\n')
     md.append(f"対象 {len(match_stats)}試合、全クロス {len(all_rows)}本"
               f"（ノジマ・オープンプレー {len(nojima_open)}本、相手・オープンプレー {len(opp_open)}本、"
-              f"コーナー {len(corners)}本）。確認待ち {len(amb)}本。\n")
+              f"コーナー {len(corners)}本、フリーキック {len(fks)}本"
+              f"（ノジマ{len(nojima_fk)}本／相手{len(opp_fk)}本））。確認待ち {len(amb)}本。\n")
     fm_nojima = sum(m['teamstat_home'] if m['nojima'] == 'home' else m['teamstat_away'] for m in match_stats)
     fm_opp = sum(m['teamstat_away'] if m['nojima'] == 'home' else m['teamstat_home'] for m in match_stats)
     fm_total = fm_nojima + fm_opp
@@ -513,7 +593,8 @@ def main():
               f"{fm_total-len(all_rows)}本（{(fm_total-len(all_rows))/fm_total:.1%}）を取りこぼしている。\n"
               f"- 内訳：オープンプレー{len(nojima_open)+len(opp_open)}本"
               f"（{(len(nojima_open)+len(opp_open))/n_matches:.1f}本/試合。ノジマ{len(nojima_open)}本＝{len(nojima_open)/n_matches:.1f}本/試合、"
-              f"相手{len(opp_open)}本＝{len(opp_open)/n_matches:.1f}本/試合）、コーナー{len(corners)}本（{len(corners)/n_matches:.1f}本/試合）。"
+              f"相手{len(opp_open)}本＝{len(opp_open)/n_matches:.1f}本/試合）、コーナー{len(corners)}本（{len(corners)/n_matches:.1f}本/試合）、"
+              f"フリーキック供給{len(fks)}本（ノジマ{len(nojima_fk)}本／相手{len(opp_fk)}本）。"
               '「多い」と感じる主因は、FM定義がコーナー等のセットプレー供給を含むことと、ノジマのオープンプレー自体が多いことの両方。\n'
               f"- 差{fm_total-len(all_rows)}本はイベント種別12/13/15/16以外でFMがクロスに数えた分とみられる。"
               '明細化できない分は推測で補わず、FM実数と台帳明細を併記する。\n')
@@ -535,6 +616,10 @@ def main():
     md.append('\n## ノジマ・オープンプレー：選手別（名前が同定できた分）\n'); md.append(table_md(aggs['nojima_open_by_player']))
     md.append('\n## 相手・オープンプレー：弾道別（被クロス）\n'); md.append(table_md(aggs['opp_open_by_trajectory']))
     md.append('\n## コーナーキック（別集計）\n'); md.append(table_md(aggs['corners_by_team']))
+    md.append('\n## フリーキック供給（別集計）\n'); md.append(table_md(aggs['fk_by_team']))
+    md.append('\n### ノジマ・フリーキック：弾道別\n'); md.append(table_md(aggs['nojima_fk_by_trajectory']))
+    md.append('\n### 相手・フリーキック：弾道別\n'); md.append(table_md(aggs['opp_fk_by_trajectory']))
+    md.append('\n## 到達点の扱い（種別別）\n'); md.append(table_md(aggs['end_status_by_type']))
     md.append('\n## 測定定義\n')
     md.append('- ゾーン：5レーン×3サード。中央 d≤9.16m、ハーフスペース 9.16<d≤20.16m、ワイド d>20.16m'
               '（d=中央線からの横距離、ペナルティエリア幅基準）。攻撃側基準で表記し、深さ（ゴールラインから）と幅（中央から）を数値併記。\n'
@@ -543,7 +628,16 @@ def main():
               '- 局面：保持局面開始からの経過。奪回後15秒以内は攻撃トランジション15秒以内、それ以外は保持。\n'
               '- エリア内人数：蹴った時点のペナルティエリア内人数（相手はGK含む／除くを両方記録）。'
               '相手密度：エリア内相手人数÷エリア面積×100（人/100m²）と、到達点5m/10m以内の相手人数、最寄り相手までの距離。\n'
-              '- 直後xG：クロス後20フレーム以内の攻撃側xG増分（言語シート定義、帰属は近似）。補助で15秒以内xGも記録。\n'
+              '- 供給種別：flags で分離する。コーナー（bit6）／フリーキック（bit4）／オープンプレー。'
+              'オープンプレーの集計にフリーキック供給は含まない。\n'
+              '- 帰属xG：シュート単位帰属（FORMAT.md 第9節1項。累積xGの差分は形を問わず使わない）。'
+              '窓は保持局面全体で、起点はクロスのフレーム、終わりは保持が相手に移るまで（時間では打ち切らない。同第9節7項に基づき本台帳の主窓として固定）。'
+              '同一局面内でクロスの後に起きた自チームのシュートのxGを、各シュートにつき直近の先行クロス1本にだけ帰属させる（重複なし）。'
+              'クロスとシュートの因果ではなく、局面に紐づく実測の配分である。\n'
+              '- 到達点：軌跡終点を使うが、意味は種別で切り替わる（同第9節17項）。種別12・13・16は実現した場所の近似。'
+              '種別15は実ボールが終点の3m以内に来たかを確認し（照合窓は正本 trajectory_endpoint_window／geometry）、'
+              '来ていない行は end_zone・end_in_box を「未実現」とし、到達点周辺の相手人数・距離も空欄にして到達として数えない。'
+              '種別15の距離区分は未実現の行き先までの弦の長さであり、奪われた場所までの距離とは読まない。\n'
               '- 完了：受け手が記録されたクロス。結果であり、状況判定には使わない。\n'
               '- 確認待ち：弾道・レーン・サード境界付近、軌道なし、局面15秒境界付近、中央レーンから、到達点がピッチ外。'
               'cross-ledger-labels.csv に短いラベルを書くと保持され確認待ちから外れる。\n'
