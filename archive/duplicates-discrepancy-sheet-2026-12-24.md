@@ -5,6 +5,7 @@
 - 棚卸しの出典: `~/workspace/proactivity/token95-stream-duplicates-2026-12-22.md`（第1ラウンド）、`~/workspace/proactivity/token95-stream-r2-2026-12-22.md`（第2ラウンド分類下書き）
 - 適用した判定ルール（2026-12-24 ユーザー決定）: 結論が同じものは統合する／結論が違うものは両方残す／食い違いはこのシートにまとめる
 - 実施結果の要約: 同一内容55グループは archive 側コピーを削除して現行ツリー側へ統合（情報の喪失なし。全件で残す側のMD5不変を再確認済み）。保持1グループ（#40）、要判断2グループ（#35・#56）は両方残置し、理由を第2節に記録した。
+- Q-1326 での決着（2026-12-24）: #40 は重複ルールの例外として確定（両方保持のまま）。#35 は正本を確定（正本＝goal files/ 直下の原本、clone 内の正式配置＝records/ 側。ファイル削除は未実施）。#56 は一本化を再実施し再発防止まで完了（正本＝cross-ledger 側の1ファイルのみ）。詳細は第2節の各「Q-1326」追記を参照。
 - 削除したファイルは git の履歴に残るため、コミット後も復元可能。
 
 ## 第1節 統合を実施したグループ（同一内容55件）
@@ -80,6 +81,7 @@
 - 論点: スクリプト冒頭の NAME 辞書が両フォルダ名をキーに持ち、自分の置かれたフォルダ名（OUT.name）で出力ファイル名を切り替える。片方を削除すると、そのフォルダ側のHTML生成が止まる。
 - 出典: make_html.py 5〜6行目の NAME 辞書。2026-12-18 の Q-331（ユーザー承認済みの重複5組整理）でも「自己位置依存設計のため据え置き」と判断された前例がある。
 - 扱い: 両方保持（統合しない）。
+- **Q-1326 での確定（2026-12-24）**: 本件を「ユーザーの重複ルール（同一内容は統合する）の例外」として正式に確定する。理由: (1) スクリプト冒頭（5〜6行目）の NAME 辞書が両フォルダ名をキーに持ち、`OUT.name`（自分の置かれたフォルダ名）で読み込むMDと出力HTMLのファイル名を切り替える自己位置依存設計であり、片方を削除すると削除した側フォルダのHTML生成が止まる。(2) Q-331（ユーザー承認済み）でも同じ理由で据え置きと判断された前例がある。Q-1326 実施時に両ファイルの現存とMD5一致（cbd82760630eedb1f200588acc23b768）を再確認した。ファイルの削除・変更は一切行っていない。今後の重複棚卸しでは、本件を「重複」として再び挙げないこと。
 
 ### #35 bundle-late-absorption-2026-12-11.md（要判断・両方残置）
 
@@ -88,6 +90,11 @@
 - 論点: (1) records/morning-brief-materials-2026-12-11.md の相対リンクは records/ 側を指す（解決可能な唯一のリンク）。(2) records/closing-procedure-2026-12-11.md の `files/bundle-late-absorption-2026-12-11.md` という表記は、clone 内のどちらのコピーでもなく、clone 外の goal files/ 直下にある同名・同サイズの原本（`~/workspace/goals/fm27-tactics-and-recruitment/files/bundle-late-absorption-2026-12-11.md`）を指すとみられる。(3) seasons 直下側コピーへの参照は、今回の全件 grep では確認できなかった（「無い」とは断定しない）。正本を records/ 側に寄せる根拠は相対リンクのみで、seasons 直下側が置かれた経緯が不明なため、機械的には決め切れない。
 - 出典: records/morning-brief-materials-2026-12-11.md 196行目、records/closing-procedure-2026-12-11.md 35行目、common/continuous-background/push_plan.py 204行目（basename のみの列挙で場所を特定できない）。
 - 扱い: 両方残置し、正本の決定を統括・ユーザーの判断に残す。
+- **Q-1326 での正本確定（2026-12-24、git履歴の実証による）**: Q-1318 時点では「機械的には決め切れない」としたが、git 履歴を精査した結果、正本を次のとおり確定できる。
+  - **正本は goal files/ 直下の原本**（`~/workspace/goals/fm27-tactics-and-recruitment/files/bundle-late-absorption-2026-12-11.md`）。根拠: 作業記録（queue.json の Q-110 結果、records/closing-procedure-2026-12-11.md 35行目）が成果物の所在として `files/bundle-late-absorption-2026-12-11.md` を指している。3コピーとも MD5 完全一致（51742420b4ecc9f396f1d87c8ddad3c8）を Q-1326 で再確認した。
+  - **clone 内の正式配置は records/ 側**。根拠: コミット 534a283（2026-12-14「リポジトリ整理: seasons/2029-30 直下の平置き654件を analysis/ と records/ へ再編」）で seasons 直下から records/ へ R100 リネーム（移設）されており、移設後の唯一の解決可能な相対リンク（morning-brief-materials-2026-12-11.md 196行目）も records/ 側を指す。
+  - **seasons 直下の clone コピーは同期で復活した複製**。根拠: コミット b19ae7d（2026-12-19、2026-12-18夜ルーティン同期）で status A（再追加）として現れた。これは #56 の angle-ledger 側ファイルが同じコミットで復活したのと同一の経緯で、files/ 側の平置き配置が同期でそのまま写ったものであり、意図的な再配置ではない（初出はコミット 669ce53、2026-12-12 の承認束プッシュ）。
+  - 実施範囲: Q-1326 では確定と記録までとし、ファイルの削除は行っていない。整理を進める場合は「records/ 側を残し seasons 直下コピーを削除」が上記の確定と整合する（統括の最終チェックでの判断材料として残す）。
 
 ### #56 cross-ledger-matches.json（要判断・両方残置）
 
@@ -96,6 +103,15 @@
 - 論点: (1) 2026-12-18 の Q-331（ユーザー承認済み）で cross-ledger 側へ一本化し angle-ledger 側を削除、スクリプトの読み先も付け替え、ROUTINE の手順も1か所へ追随した（コミット 4329072、議事録 meetings/2026-12-18-day.md 151行目）。(2) しかし同日夜のルーティン同期（コミット b19ae7d）で angle-ledger 側ファイルが再び追加され、(3) 現行の common/ROUTINE.md 497行目は再び「試合メタ登録ファイル2つ（angle-ledger 側と cross-ledger 側）へ明示登録する（2026-12-12承認 A-6(2)）」と定めている。つまり一本化の決定と、再生成・同期で戻った手順文が矛盾したまま併存している。今回ここで再び片方を消しても、手順の正本（routine-template 側）を直さない限り再発する。
 - 出典: common/continuous-background/queue.json の Q-331 記録、seasons/2029-30/meetings/2026-12-18-day.md、git コミット 4329072（削除）と b19ae7d（再追加）、common/ROUTINE.md 497行目、angle-ledger/build_cross_ledger.py 271行目（読み先は cross-ledger 側を指す）。
 - 扱い: 両方残置し、「一本化を再実施して手順文も直すか、2ファイル登録を正式な現行手順として認めるか」の決定を統括・ユーザーに残す。
+- **Q-1326 での解決（2026-12-24）**: Q-331 の決定（一本化）を正とし、再実施＋再発防止まで完了した。
+  - **正本の確定: 正本は cross-ledger 側の1ファイルのみ**（`seasons/2029-30/data/cross-ledger/cross-ledger-matches.json`、files/ 側は `files/data/2029-30/cross-ledger/cross-ledger-matches.json`）。根拠: (1) Q-331（2026-12-18、ユーザー承認済み）が cross-ledger 側を正本と決定済み。(2) 実働スクリプトの読み先は全て cross-ledger 側のみ（clone の angle-ledger/build_cross_ledger.py 271行目は cross-ledger 側を指し、cross-ledger/build_cross_ledger.py 277行目は自フォルダの正本を指す。angle-ledger 側コピーを読むスクリプトは存在しない)。(3) Q-1311（2026-12-24）のクロス台帳数え直しでも cross-ledger 側が正本として使われた。
+  - **復活の仕組み（今回特定）**: Q-331 の変更（angle 側スクリプトの読み先付け替え＋angle 側ファイル削除）は clone 内でだけ実施され、同期元である goal files/ 側には適用されていなかった。files/ 側の angle-ledger/build_cross_ledger.py は旧読み先（自フォルダの `cross-ledger-matches.json`）のままで、angle 側ファイルも残っていたため、2026-12-18夜の同期（b19ae7d）が旧状態を clone へ写し戻した。clone 側だけ直しても再発する構造だった。
+  - **実施した再発防止（同期元まで一体で修正）**:
+    1. files/ 側 angle-ledger/build_cross_ledger.py 271行目を clone 側と同一文へ付け替え（diff がこの1行のみだったことを確認し、修正後に files/ 側と clone 側のスクリプトが完全一致）。
+    2. angle-ledger 側の `cross-ledger-matches.json` を files/ 側・clone 側の両方から削除（内容は正本と MD5 完全一致だったため情報の喪失なし。clone 側は git 履歴から復元可能）。
+    3. 手順文の修正: 「試合メタ登録ファイル2つ」の文面は routine-template.md には存在せず（テンプレート52行目は当該手順の正本を ROUTINE.md「分析データのストック」節と明示している）、実体は ROUTINE.md 本体にあった。files/ROUTINE.md 498行目と clone common/ROUTINE.md 497行目の当該節を「登録ファイルは cross-ledger 側の1つだけ（Q-331 で一本化済み）」へ書き換えた（両ファイルで同一の置換を実施し、他の差分には触れていない）。あわせて build_routines.py を実行し、テンプレート・昼・夜本文に当該文面が無いことと、再生成で昼・夜本文が変わらないことを確認した。
+    4. 残る「2つ」記述は seasons/2029-30/analysis/postmatch-fixed-observation-2026-12-11.md（A-6(2) の決定当時の記録文書）内のもののみで、これは当時の決定の記録として改変しない。現行手順は ROUTINE.md が正本であり、Q-331 が A-6(2) の2ファイル登録を上書き済みという関係をここに明記する。
+  - 検証: 両ツリーの build_cross_ledger.py（計4ファイル）が py_compile を通過。正本ファイルは両ツリーに現存し MD5 不変（7fa5542bc6f2d54aeb1a48ad9cb9f73b）。github-export/fm27/common/ROUTINE.md はスナップショット同期側のコピーのため本作業では触れていない（次回スナップショット同期で追随する想定。統括確認事項として実施レポートに記載）。
 
 ## 第3節 解消した食い違い（archive の定義と実態）
 
