@@ -29,7 +29,10 @@ python3 postmatch-verification.py ... --sheet match-sheet.md
   ファイル名から推定して警告を出すが、外れると左右・攻守が全部逆になる）。
 - 出力は `<出力先>/postmatch-verification.json`（局面単位の明細全部）と
   `postmatch-verification.md`（5マーカー区間＋末尾に予想整合材料と
-  再確認リスト）。実行は1試合で約30秒。
+  再確認リスト）。実行は1試合で約30〜45秒（2026-12-24実測、Q-1312:
+  2029-09-22大宮戦ファイル32秒・最大級の2029-10-13千葉戦ファイル32秒・
+  並行負荷時に42秒。ファイルサイズとVM負荷で変動し、並行作業が多い
+  環境では169秒の実測もある）。
 - `--sheet` 指定時だけ流し込む。書き換えるのは同じidの
   `<!-- POSTMATCH-VERIFICATION:START <id> -->` 〜 `END <id>`
   （id=facts/v1/v2/v3/v4）の間だけで、マーカー行・検証文言・

@@ -35,6 +35,7 @@ import collections
 import json
 import pathlib
 import sys
+import tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 BASE = HERE.parents[1]
@@ -58,6 +59,87 @@ SIGN = {
 CROSS_TYPES = (12, 13, 15, 16)
 SHOT_TYPES = (1, 2, 3, 4, 5)
 PASS_TYPES = (7, 8, 10, 11)
+
+
+def _record_ends(b):
+    """FMLENS2 のトップレベルレコードのうち、最後まで読み切れたものの
+    終端オフセット一覧（build_cross_ledger.parse の読み方に合わせた走査）。
+    途中で切れたレコードは含めない。形式が違えば空を返す。"""
+    ends = []
+    try:
+        r = B.R(b)
+        if r.bytes(8) != b"FMLENS2\x00":
+            return ends
+        r.u16(); r.u16(); r.o = r.u32()
+        while not r.atEnd:
+            rt = r.byte()
+            if rt in (1, 5, 7, 3):
+                ln = r.u32(); r.u32(); r.bytes(ln)
+            elif rt == 4:
+                ln = r.u32(); r.u32(); r.bytes(ln)
+                if r.o <= len(b):
+                    ends.append(r.o)
+                break
+            elif rt == 2:
+                tail = r.bytes(28); r.u32()
+                hr = B.R(tail); hr.u32(); hr.u16(); hr.i32(); hr.i32()
+                hr.u16(); hr.u32(); clen = hr.u32(); hr.u32()
+                r.bytes(clen)
+            else:
+                break
+            if r.o > len(b):
+                break
+            ends.append(r.o)
+    except Exception:
+        pass
+    return ends
+
+
+def prepare_fmlens(path):
+    """入力 .fmlens の健全性を確認し、必要なら救済する（Q-1312 不具合2）。
+
+    - 空・マジック不一致・フレーム0件は、トレースバックではなく理由を
+      明示した SystemExit で止める。
+    - 途中で切断・破損している場合は、読み切れたレコード境界までの
+      救済コピーを一時ファイルに作り、警告を出してそちらで処理を続ける
+      （壊れた尾部だけをスキップし、残りは通常どおり集計する。欠けた
+      区間は未記録として扱い、推測で埋めない）。
+    戻り値: (実際に読むパス, 警告文のリスト)"""
+    raw = path.read_bytes()
+    if not raw:
+        raise SystemExit(f".fmlens が空です: {path}")
+    if raw[:8] != b"FMLENS2\x00":
+        raise SystemExit(f".fmlens の形式が違う（FMLENS2 マジックなし）: {path}")
+    try:
+        frames, _ = B.parse(str(path))
+        if frames:
+            return path, []
+        raise SystemExit(f".fmlens にフレームが1件も無い: {path}")
+    except SystemExit:
+        raise
+    except Exception:
+        pass  # 切断・破損の可能性。レコード単位で救済を試す
+    for end in reversed(_record_ends(raw)):
+        if end <= 0 or end >= len(raw):
+            continue
+        tmp = tempfile.NamedTemporaryFile(
+            prefix=path.stem + "-salvaged-", suffix=".fmlens", delete=False)
+        tmp.write(raw[:end]); tmp.close()
+        try:
+            frames, _ = B.parse(tmp.name)
+        except Exception:
+            pathlib.Path(tmp.name).unlink(missing_ok=True)
+            continue
+        if not frames:
+            pathlib.Path(tmp.name).unlink(missing_ok=True)
+            continue
+        warn = (f"警告: .fmlens が途中で切断/破損しているため、レコード境界までの"
+                f"救済コピーで処理を続ける（元 {len(raw)} バイト → 救済 {end} バイト、"
+                f"尾部 {len(raw) - end} バイトをスキップ、フレーム {len(frames)} 件を回収）。"
+                f"救済先: {tmp.name}。欠けた区間は未記録として扱う")
+        print(warn, file=sys.stderr)
+        return pathlib.Path(tmp.name), [warn]
+    raise SystemExit(f".fmlens が読み込めず、レコード単位の救済もできなかった: {path}")
 
 
 def clock(period, tick_in_period):
@@ -244,8 +326,15 @@ def v1(m, prev):
 
 
 def events_this():
-    frames, events = B.parse(str(THIS_F))
-    return frames, events
+    try:
+        return B.parse(str(THIS_F))
+    except Exception:
+        # 空・切断・破損のときだけ救済を試す（正常時は二重に読まない）。
+        # Q-1321: 正本（大宮戦フォルダ）の prepare_fmlens を移植したもの
+        path, warnings = prepare_fmlens(THIS_F)
+        if path == THIS_F and not warnings:
+            raise  # パース自体は通るのに落ちた＝入力以外の問題。そのまま上げる
+        return B.parse(str(path))
 
 
 def v2(m, events):

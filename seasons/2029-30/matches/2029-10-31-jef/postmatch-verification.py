@@ -47,7 +47,7 @@ viklund_runs）は各関数の docstring に明記する。選手名は .fmlens 
 END <id>、id=facts/v1/v2/v3/v4。--sheet 指定時だけ、同じidの間だけを
 置き換える。再実行は冪等）
 """
-import argparse, collections, json, math, pathlib, statistics as st, sys
+import argparse, collections, json, math, pathlib, statistics as st, sys, tempfile
 
 HERE = pathlib.Path(__file__).resolve().parent
 BASE = HERE.parents[1]                      # files/
@@ -89,6 +89,87 @@ PRESS_RECEIVERS = ("Shimizu", "Shiragaki", "Hasuwa", "Onuma",
 SEGMENTS = ("開始〜10分", "10分〜ハーフタイム", "ハーフタイム以降")
 
 
+def _record_ends(b):
+    """FMLENS2 のトップレベルレコードのうち、最後まで読み切れたものの
+    終端オフセット一覧（build_cross_ledger.parse の読み方に合わせた走査）。
+    途中で切れたレコードは含めない。形式が違えば空を返す。"""
+    ends = []
+    try:
+        r = B.R(b)
+        if r.bytes(8) != b"FMLENS2\x00":
+            return ends
+        r.u16(); r.u16(); r.o = r.u32()
+        while not r.atEnd:
+            rt = r.byte()
+            if rt in (1, 5, 7, 3):
+                ln = r.u32(); r.u32(); r.bytes(ln)
+            elif rt == 4:
+                ln = r.u32(); r.u32(); r.bytes(ln)
+                if r.o <= len(b):
+                    ends.append(r.o)
+                break
+            elif rt == 2:
+                tail = r.bytes(28); r.u32()
+                hr = B.R(tail); hr.u32(); hr.u16(); hr.i32(); hr.i32()
+                hr.u16(); hr.u32(); clen = hr.u32(); hr.u32()
+                r.bytes(clen)
+            else:
+                break
+            if r.o > len(b):
+                break
+            ends.append(r.o)
+    except Exception:
+        pass
+    return ends
+
+
+def prepare_fmlens(path):
+    """入力 .fmlens の健全性を確認し、必要なら救済する（Q-1312 不具合2）。
+
+    - 空・マジック不一致・フレーム0件は、トレースバックではなく理由を
+      明示した SystemExit で止める。
+    - 途中で切断・破損している場合は、読み切れたレコード境界までの
+      救済コピーを一時ファイルに作り、警告を出してそちらで処理を続ける
+      （壊れた尾部だけをスキップし、残りは通常どおり集計する。欠けた
+      区間は未記録として扱い、推測で埋めない）。
+    戻り値: (実際に読むパス, 警告文のリスト)"""
+    raw = path.read_bytes()
+    if not raw:
+        raise SystemExit(f".fmlens が空です: {path}")
+    if raw[:8] != b"FMLENS2\x00":
+        raise SystemExit(f".fmlens の形式が違う（FMLENS2 マジックなし）: {path}")
+    try:
+        frames, _ = B.parse(str(path))
+        if frames:
+            return path, []
+        raise SystemExit(f".fmlens にフレームが1件も無い: {path}")
+    except SystemExit:
+        raise
+    except Exception:
+        pass  # 切断・破損の可能性。レコード単位で救済を試す
+    for end in reversed(_record_ends(raw)):
+        if end <= 0 or end >= len(raw):
+            continue
+        tmp = tempfile.NamedTemporaryFile(
+            prefix=path.stem + "-salvaged-", suffix=".fmlens", delete=False)
+        tmp.write(raw[:end]); tmp.close()
+        try:
+            frames, _ = B.parse(tmp.name)
+        except Exception:
+            pathlib.Path(tmp.name).unlink(missing_ok=True)
+            continue
+        if not frames:
+            pathlib.Path(tmp.name).unlink(missing_ok=True)
+            continue
+        warn = (f"警告: .fmlens が途中で切断/破損しているため、レコード境界までの"
+                f"救済コピーで処理を続ける（元 {len(raw)} バイト → 救済 {end} バイト、"
+                f"尾部 {len(raw) - end} バイトをスキップ、フレーム {len(frames)} 件を回収）。"
+                f"救済先: {tmp.name}。欠けた区間は未記録として扱う")
+        print(warn, file=sys.stderr)
+        return pathlib.Path(tmp.name), [warn]
+    raise SystemExit(f".fmlens が読み込めず、レコード単位の救済もできなかった: {path}")
+
+
 def clock(dt):
     """displayTick（4Hz）→ 90分制の分:秒。"""
     s = int(round(dt / 4))
@@ -117,7 +198,18 @@ class Ctx:
                   "（仙台戦はアウェイ＝away。手順書どおり明示を推奨）", file=sys.stderr)
         self.m = dict(date=args.date or path.name[:10], path=str(path),
                       opponent=args.opponent, nojima=nojima, score="")
-        self.M = Match(self.m)
+        try:
+            self.M = Match(self.m)
+            self.load_warnings = []
+        except Exception:
+            # 空・切断・破損のときだけ救済を試す（正常時は二重に読まない）
+            read_path, self.load_warnings = prepare_fmlens(path)
+            if str(read_path) == self.m["path"] and not self.load_warnings:
+                raise  # パース自体は通るのに Match が落ちた＝入力以外の問題。そのまま上げる
+            self.m["path"] = str(read_path)
+            self.M = Match(self.m)
+        # 選手位置データの有無（位置なし録画では全フレーム0人になる）
+        self.has_positions = any(p[4] for rf in self.M.raw for p in rf["players"])
         self.F = self.M.frames
         self.noj, self.opp = self.M.noj, self.M.opp
         self.V = {t: View(self.M, t) for t in ("home", "away")}
@@ -631,8 +723,10 @@ def facts(C, ent, ft_rows, crosses):
             if poss_total else None
     bands = []
     for lo in range(0, 90, 15):
-        fs = [f for f in F if lo <= f["dt"] / 240 < lo + 15] or \
-             ([f for f in F if f["dt"] / 240 >= 75] if lo == 75 else [])
+        # 最終バンド（75分〜）は90分超のアディショナルタイム分も含める
+        # （バンド名の「延長分含む」のとおり。90分超のフレームを落とさない）
+        fs = [f for f in F if lo <= f["dt"] / 240
+              and (lo == 75 or f["dt"] / 240 < lo + 15)]
         n = sum(1 for f in fs if f["poss"] in ("home", "away"))
         bands.append(dict(
             band=f"{lo}〜{lo + 15}分" + ("（延長分含む）" if lo == 75 else ""),
@@ -1225,6 +1319,15 @@ def main():
                        crosses=len(cc), cross_lanes=counter(cc, "kicked_lane5"),
                        crosses_completed=sum(x["completed"] for x in cc))
     rec = recording_state(C)
+    F = facts(C, ent, ft_rows, crosses)
+    if C.load_warnings:
+        rec["load_warnings"] = C.load_warnings
+    if not C.has_positions:
+        rec["position_data"] = False
+        F["unmeasurable"].append(
+            "選手位置データ: この .fmlens には選手位置が記録されていない"
+            "（全フレーム0人）。位置依存の指標（出場・負荷表、エリア内人数、"
+            "受領位置）は測れない。イベント・ボール由来の基本量のみ集計した")
     R = dict(
         match=dict(date=C.m["date"], opponent=C.m["opponent"], nojima=C.noj,
                    fmlens=C.m["path"], halfL=C.halfL),
@@ -1234,7 +1337,7 @@ def main():
                                   if n not in C.target_pid],
                     notes=C.roster_notes),
         recording=rec,
-        facts=facts(C, ent, ft_rows, crosses),
+        facts=F,
         v1=press_block(C),
         v2=sasai_jef(C),
         v3=dict(scenes=wide, all_wide_scenes=wide_all, crosses=crosses["相手"],
