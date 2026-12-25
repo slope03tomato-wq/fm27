@@ -32,6 +32,19 @@ ABC / B-high のような造語は使わない。判定は結果でなく上げ�
     実現した場所の近似として使う。種別15は実ボールが終点の3m以内に
     来たかを照合窓（trajectory_endpoint_window/geometry）で確認し、
     来ていないものは「未実現」として到達点系の列に入れない。
+
+2026-12-25 P4・P5測定実施（Q-1328、Q-1311で範囲外として残置した2件）:
+  - P4: 弾道の最高点を正本の取り方へ是正。着地は fmlens_metrics.landing_frame
+    （completionTick が有効ならそのフレーム、蹴ったtick以下・欠落・8秒超なら
+    実軌跡の最接近フレーム）、最高点は fmlens_metrics.max_height
+    （蹴った次フレームから着地まで）。旧方式は「蹴ったフレーム〜
+    completionTickフレーム」の最大値で、直前プレーの残りの高さや
+    着地後の再上昇を拾うことがあった。
+  - P5: 到達時点（着地フレーム）のエリア内人数を box_teammates_end /
+    box_opponents_end / box_opponents_excl_gk_end / box_diff_end に追加。
+    物差しは蹴った時点と同一（エリア定義・GK含む/除くの両数え）。
+    到達が確認できない行（種別15の未実現・未確認、軌跡なし）は測定不可
+    として空欄にする（推測で埋めない）。
 """
 import collections, csv, hashlib, json, math, pathlib, struct, sys, zlib
 
@@ -305,6 +318,13 @@ def extract(match, id2name):
     by_tick = {f['tick']: i for i, f in enumerate(frames)}
     halfL = frames[-1]['halfL'] or 50.325
     nojima = match['nojima']
+    # 正本 landing_frame / estimate_landing 用のノジマ基準ボール座標（_ball）。
+    # 着地判定は端点との距離のみに依存するため、端点も同じ基準へ変換して渡す
+    ns = 1 if nojima == 'home' else -1
+    for f in frames:
+        bx, by = norm(f['period'], f['ballX'] / 100, f['ballY'] / 100)
+        f['_ball'] = (ns * bx, ns * by)
+    landing_sources = collections.Counter()
     # 保持局面（possession が同一チームで続く区間。None は直前継続）
     seq_start = {}   # frame index -> (team, start displayTick, prev team, none-gap frames)
     cur_team, cur_start, prev_team, gap = None, None, None, 0
@@ -345,8 +365,17 @@ def extract(match, id2name):
             elx, eay = norm(period, e['traj'][-1][0], e['traj'][-1][1]); elx, eay = sign * elx, sign * eay
         else:
             elx, eay = lx, ay
-        comp_i = by_tick.get(e['completionTick'], i)
-        max_h = max(frames[j]['ballZ'] / 100 for j in range(i, max(i, comp_i) + 1))
+        # 弾道の最高点（P4是正、Q-1328）: 正本 fmlens_metrics の取り方に統一。
+        # 着地は landing_frame（completionTick が有効ならそのフレーム、蹴った
+        # tick以下・欠落・8秒超なら実軌跡の最接近フレーム）、最高点は
+        # max_height（蹴った次フレームから着地まで）。端点は _ball と同じ
+        # ノジマ基準へ変換して渡す（着地判定は距離のみに依存する）
+        conv = 1 if atk == nojima else -1
+        rec = dict(frame_idx=i, type=e['eventType'], tick=e['tick'],
+                   comp=e['completionTick'], elx=conv * elx, eay=conv * eay)
+        land_i, _land_d, land_src = FM.landing_frame(frames, rec, by_tick)
+        max_h = FM.max_height(frames, rec, land_i)
+        landing_sources[land_src] += 1
         dist = math.hypot(elx - lx, eay - ay)
         corner = bool(e['flags'] & 64)
         # 供給種別（flags で分離。コーナーが最優先、次にフリーキック bit4）
@@ -372,6 +401,23 @@ def extract(match, id2name):
             else:
                 end_status = '未確認（照合窓不足）'
         end_unrealized = end_status.startswith('未実現')
+        # 到達時点のエリア内人数（P5、Q-1328）: 着地フレームの選手位置を、
+        # 蹴った時点と同じ物差し（エリア定義・相手はGK含む/除くの両数え）で数える。
+        # 到達が確認できない行（種別15の未実現・未確認、軌跡なし）は測定不可
+        # として空欄にする（推測で埋めない）
+        box_end = None
+        if end_status in ('実現した場所の近似', '到達（実ボール3m以内を確認）'):
+            lf = frames[land_i]; lperiod = lf['period']
+            ba = bd = bd_ex = 0
+            for p in lf['players']:
+                if not p[4]: continue
+                plx, pay = norm(lperiod, p[3], p[5]); plx, pay = sign * plx, sign * pay
+                if not (abs(plx) <= 20.16 and pay >= halfL - 16.5): continue
+                if p[2] == atk: ba += 1
+                elif p[2] == dfn:
+                    bd += 1
+                    if p[0] not in (0, 18): bd_ex += 1
+            box_end = (ba, bd, bd_ex)
         # 局面: 保持局面開始からの経過（試合時計 displayTick 4tick=1秒）
         team_seq, start_dt, prev_team = f['_seq']
         elapsed = (f['displayTick'] - start_dt) / 4 if start_dt is not None else None
@@ -440,6 +486,10 @@ def extract(match, id2name):
             distance_class=dist_class(dist), distance_m=round(dist, 2),
             box_teammates=box_atk, box_opponents=box_dfn, box_opponents_excl_gk=box_dfn_excl_gk,
             box_diff=box_atk - box_dfn,
+            box_teammates_end='' if box_end is None else box_end[0],
+            box_opponents_end='' if box_end is None else box_end[1],
+            box_opponents_excl_gk_end='' if box_end is None else box_end[2],
+            box_diff_end='' if box_end is None else box_end[0] - box_end[1],
             opp_density_per100m2=round(box_dfn / box_area * 100, 2),
             opp_within5m_end='' if end_unrealized else opp_near_end[5],
             opp_within10m_end='' if end_unrealized else opp_near_end[10],
@@ -468,7 +518,7 @@ def extract(match, id2name):
         row['attributed_shots'] = meta['n']
     last = frames[-1]
     stat = dict(home_crosses=last['home']['crosses'], away_crosses=last['away']['crosses'],
-                frames=len(frames), halfL=halfL,
+                frames=len(frames), halfL=halfL, landing_sources=dict(landing_sources),
                 xg_diag={t: {k: v for k, v in xg_diag[t].items() if k != 'delay_frames'}
                          for t in ('home', 'away')})
     return rows, stat
@@ -512,7 +562,8 @@ def main():
                                 nojima_crosses=sum(r['team'] == 'ノジマ' for r in rows),
                                 opp_crosses=sum(r['team'] == '相手' for r in rows),
                                 teamstat_home=stat['home_crosses'], teamstat_away=stat['away_crosses'],
-                                frames=stat['frames'], sha256=m['sha256'][:12],
+                                frames=stat['frames'], landing_sources=stat['landing_sources'],
+                                sha256=m['sha256'][:12],
                                 xg_diag=stat['xg_diag']))
         print(m['date'], m['opponent'], 'crosses', len(rows), 'stat', stat['home_crosses'], stat['away_crosses'])
     # 名前が後から分かった行を補完
@@ -548,6 +599,9 @@ def main():
             'エリア内味方3人以上' if r['box_teammates'] >= 3 else 'エリア内味方2人以下'),
         'nojima_open_by_box_diff': aggregate(nojima_open, lambda r:
             'エリア内人数 味方優位' if r['box_diff'] > 0 else 'エリア内人数 同数' if r['box_diff'] == 0 else 'エリア内人数 相手優位'),
+        'nojima_open_by_box_diff_end': aggregate(
+            [r for r in nojima_open if r['box_diff_end'] != ''], lambda r:
+            '到達時点 人数 味方優位' if r['box_diff_end'] > 0 else '到達時点 人数 同数' if r['box_diff_end'] == 0 else '到達時点 人数 相手優位'),
         'nojima_open_by_zone_lane': aggregate(nojima_open, lambda r: lane_of(abs(r['lx']))),
         'nojima_open_by_player': aggregate([r for r in nojima_open if r['player']], lambda r: r['player']),
         'opp_open_by_trajectory': aggregate(opp_open, lambda r: r['trajectory']),
@@ -563,6 +617,7 @@ def main():
                          opp_open=len(opp_open), corners=len(corners),
                          fk=len(fks), nojima_fk=len(nojima_fk), opp_fk=len(opp_fk),
                          ambiguous=len(amb),
+                         box_end_measurable=sum(r['box_diff_end'] != '' for r in all_rows),
                          end_unrealized=sum(r['end_status'].startswith('未実現') for r in all_rows),
                          attributed_shots=sum(r['attributed_shots'] for r in all_rows),
                          xg_attributed_total=round(sum(r['xg_attributed'] for r in all_rows), 3))),
@@ -612,6 +667,7 @@ def main():
     md.append('\n## ノジマ・オープンプレー：局面別\n'); md.append(table_md(aggs['nojima_open_by_phase']))
     md.append('\n## ノジマ・オープンプレー：エリア内味方人数別\n'); md.append(table_md(aggs['nojima_open_by_box_teammates']))
     md.append('\n## ノジマ・オープンプレー：エリア内人数差別（相手はGK含む）\n'); md.append(table_md(aggs['nojima_open_by_box_diff']))
+    md.append('\n## ノジマ・オープンプレー：到達時点のエリア内人数差別（到達が測定できた行のみ）\n'); md.append(table_md(aggs['nojima_open_by_box_diff_end']))
     md.append('\n## ノジマ・オープンプレー：供給レーン別\n'); md.append(table_md(aggs['nojima_open_by_zone_lane']))
     md.append('\n## ノジマ・オープンプレー：選手別（名前が同定できた分）\n'); md.append(table_md(aggs['nojima_open_by_player']))
     md.append('\n## 相手・オープンプレー：弾道別（被クロス）\n'); md.append(table_md(aggs['opp_open_by_trajectory']))
@@ -623,10 +679,14 @@ def main():
     md.append('\n## 測定定義\n')
     md.append('- ゾーン：5レーン×3サード。中央 d≤9.16m、ハーフスペース 9.16<d≤20.16m、ワイド d>20.16m'
               '（d=中央線からの横距離、ペナルティエリア幅基準）。攻撃側基準で表記し、深さ（ゴールラインから）と幅（中央から）を数値併記。\n'
-              '- 弾道：最高点 ローボール0.6m未満／ミドルボール0.6〜1.8m／ハイボール1.8m超。'
+              '- 弾道：最高点は蹴った次フレームから着地まで（正本 fmlens_metrics の max_height。'
+              '着地は landing_frame：completionTick が有効ならそのフレーム、蹴ったtick以下・欠落・8秒超なら実軌跡の最接近フレーム）。'
+              '区分は ローボール0.6m未満／ミドルボール0.6〜1.8m／ハイボール1.8m超。'
               '距離：ショートパス15m未満／ミドルパス15〜30m／ロングパス30m超（供給点から到達点の直線距離）。\n'
               '- 局面：保持局面開始からの経過。奪回後15秒以内は攻撃トランジション15秒以内、それ以外は保持。\n'
-              '- エリア内人数：蹴った時点のペナルティエリア内人数（相手はGK含む／除くを両方記録）。'
+              '- エリア内人数：蹴った時点と到達時点（着地フレーム）の両方のペナルティエリア内人数'
+              '（相手はGK含む／除くを両方記録。到達時点は box_teammates_end 等の列）。'
+              '到達が確認できない行（種別15の未実現・未確認、軌跡なし）は到達時点の人数を空欄にし、測定不可として数えない。'
               '相手密度：エリア内相手人数÷エリア面積×100（人/100m²）と、到達点5m/10m以内の相手人数、最寄り相手までの距離。\n'
               '- 供給種別：flags で分離する。コーナー（bit6）／フリーキック（bit4）／オープンプレー。'
               'オープンプレーの集計にフリーキック供給は含まない。\n'

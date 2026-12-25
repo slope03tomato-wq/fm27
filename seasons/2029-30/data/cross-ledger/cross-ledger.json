@@ -11,6 +11,9 @@
    "teamstat_home": 21,
    "teamstat_away": 10,
    "frames": 23129,
+   "landing_sources": {
+    "completionTick": 30
+   },
    "sha256": "f74e50499a8e",
    "xg_diag": {
     "home": {
@@ -40,6 +43,10 @@
    "teamstat_home": 20,
    "teamstat_away": 26,
    "frames": 23103,
+   "landing_sources": {
+    "軌跡終点への最初の最接近": 1,
+    "completionTick": 42
+   },
    "sha256": "5014f4828ca4",
    "xg_diag": {
     "home": {
@@ -69,6 +76,10 @@
    "teamstat_home": 30,
    "teamstat_away": 19,
    "frames": 23373,
+   "landing_sources": {
+    "completionTick": 46,
+    "軌跡終点への最初の最接近": 2
+   },
    "sha256": "88fc2849da49",
    "xg_diag": {
     "home": {
@@ -98,6 +109,10 @@
    "teamstat_home": 32,
    "teamstat_away": 21,
    "frames": 23197,
+   "landing_sources": {
+    "completionTick": 48,
+    "軌跡終点への最初の最接近": 1
+   },
    "sha256": "ba1dcc37fe02",
    "xg_diag": {
     "home": {
@@ -127,6 +142,11 @@
    "teamstat_home": 29,
    "teamstat_away": 24,
    "frames": 23251,
+   "landing_sources": {
+    "completionTick": 44,
+    "8秒内の最接近（極小なし）": 2,
+    "軌跡終点への最初の最接近": 1
+   },
    "sha256": "625cb8933d6f",
    "xg_diag": {
     "home": {
@@ -156,6 +176,9 @@
    "teamstat_home": 48,
    "teamstat_away": 11,
    "frames": 22963,
+   "landing_sources": {
+    "completionTick": 57
+   },
    "sha256": "e6a06cacb9c9",
    "xg_diag": {
     "home": {
@@ -185,6 +208,11 @@
    "teamstat_home": 30,
    "teamstat_away": 20,
    "frames": 23373,
+   "landing_sources": {
+    "completionTick": 46,
+    "8秒内の最接近（極小なし）": 1,
+    "軌跡終点への最初の最接近": 1
+   },
    "sha256": "d96a3be2ce4c",
    "xg_diag": {
     "home": {
@@ -214,6 +242,10 @@
    "teamstat_home": 27,
    "teamstat_away": 18,
    "frames": 23145,
+   "landing_sources": {
+    "completionTick": 40,
+    "8秒内の最接近（極小なし）": 1
+   },
    "sha256": "2a4bc614a36b",
    "xg_diag": {
     "home": {
@@ -243,6 +275,10 @@
    "teamstat_home": 31,
    "teamstat_away": 13,
    "frames": 23124,
+   "landing_sources": {
+    "completionTick": 43,
+    "8秒内の最接近（極小なし）": 1
+   },
    "sha256": "bbd19d8714bb",
    "xg_diag": {
     "home": {
@@ -272,6 +308,10 @@
    "teamstat_home": 13,
    "teamstat_away": 26,
    "frames": 24242,
+   "landing_sources": {
+    "completionTick": 33,
+    "8秒内の最接近（極小なし）": 1
+   },
    "sha256": "13f6f29d9a30",
    "xg_diag": {
     "home": {
@@ -301,6 +341,10 @@
    "teamstat_home": 30,
    "teamstat_away": 17,
    "frames": 22884,
+   "landing_sources": {
+    "completionTick": 42,
+    "8秒内の最接近（極小なし）": 1
+   },
    "sha256": "bde75094a0e0",
    "xg_diag": {
     "home": {
@@ -330,6 +374,10 @@
    "teamstat_home": 33,
    "teamstat_away": 25,
    "frames": 23158,
+   "landing_sources": {
+    "completionTick": 53,
+    "軌跡終点への最初の最接近": 2
+   },
    "sha256": "383e91a771ea",
    "xg_diag": {
     "home": {
@@ -357,19 +405,19 @@
   "nojima_open_by_situation": [
    {
     "condition": "保持・エリア内味方3人以上・ハイボール",
-    "crosses": 65,
+    "crosses": 64,
     "completed": 8,
-    "completed_rate": 0.123,
+    "completed_rate": 0.125,
     "xg_sum": 1.826,
-    "xg_per_cross": 0.0281
+    "xg_per_cross": 0.0285
    },
    {
     "condition": "保持・エリア内味方3人以上・ローボール",
-    "crosses": 51,
+    "crosses": 52,
     "completed": 11,
-    "completed_rate": 0.216,
+    "completed_rate": 0.212,
     "xg_sum": 1.164,
-    "xg_per_cross": 0.0228
+    "xg_per_cross": 0.0224
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方3人以上・ハイボール",
@@ -413,19 +461,11 @@
    },
    {
     "condition": "保持・エリア内味方2人以下・ローボール",
-    "crosses": 10,
+    "crosses": 11,
     "completed": 1,
-    "completed_rate": 0.1,
+    "completed_rate": 0.091,
     "xg_sum": 0.0,
     "xg_per_cross": 0.0
-   },
-   {
-    "condition": "保持・エリア内味方2人以下・ミドルボール",
-    "crosses": 8,
-    "completed": 2,
-    "completed_rate": 0.25,
-    "xg_sum": 0.968,
-    "xg_per_cross": 0.121
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方2人以下・ローボール",
@@ -434,6 +474,14 @@
     "completed_rate": 0.286,
     "xg_sum": 0.356,
     "xg_per_cross": 0.0509
+   },
+   {
+    "condition": "保持・エリア内味方2人以下・ミドルボール",
+    "crosses": 7,
+    "completed": 2,
+    "completed_rate": 0.286,
+    "xg_sum": 0.968,
+    "xg_per_cross": 0.1383
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方3人以上・ミドルボール",
@@ -455,27 +503,27 @@
   "nojima_open_by_trajectory": [
    {
     "condition": "ハイボール",
-    "crosses": 126,
+    "crosses": 125,
     "completed": 18,
-    "completed_rate": 0.143,
+    "completed_rate": 0.144,
     "xg_sum": 2.57,
-    "xg_per_cross": 0.0204
+    "xg_per_cross": 0.0206
    },
    {
     "condition": "ローボール",
-    "crosses": 82,
+    "crosses": 84,
     "completed": 20,
-    "completed_rate": 0.244,
+    "completed_rate": 0.238,
     "xg_sum": 3.339,
-    "xg_per_cross": 0.0407
+    "xg_per_cross": 0.0398
    },
    {
     "condition": "ミドルボール",
-    "crosses": 40,
+    "crosses": 39,
     "completed": 6,
-    "completed_rate": 0.15,
+    "completed_rate": 0.154,
     "xg_sum": 2.061,
-    "xg_per_cross": 0.0515
+    "xg_per_cross": 0.0528
    }
   ],
   "nojima_open_by_phase": [
@@ -538,6 +586,24 @@
     "completed_rate": 0.0,
     "xg_sum": 0.0,
     "xg_per_cross": 0.0
+   }
+  ],
+  "nojima_open_by_box_diff_end": [
+   {
+    "condition": "到達時点 人数 相手優位",
+    "crosses": 188,
+    "completed": 43,
+    "completed_rate": 0.229,
+    "xg_sum": 7.874,
+    "xg_per_cross": 0.0419
+   },
+   {
+    "condition": "到達時点 人数 同数",
+    "crosses": 1,
+    "completed": 1,
+    "completed_rate": 1.0,
+    "xg_sum": 0.096,
+    "xg_per_cross": 0.096
    }
   ],
   "nojima_open_by_zone_lane": [
@@ -619,19 +685,19 @@
   "opp_open_by_trajectory": [
    {
     "condition": "ハイボール",
-    "crosses": 87,
+    "crosses": 86,
     "completed": 14,
-    "completed_rate": 0.161,
+    "completed_rate": 0.163,
     "xg_sum": 2.177,
-    "xg_per_cross": 0.025
+    "xg_per_cross": 0.0253
    },
    {
     "condition": "ローボール",
-    "crosses": 50,
+    "crosses": 51,
     "completed": 6,
-    "completed_rate": 0.12,
+    "completed_rate": 0.118,
     "xg_sum": 0.399,
-    "xg_per_cross": 0.008
+    "xg_per_cross": 0.0078
    },
    {
     "condition": "ミドルボール",
@@ -749,7 +815,8 @@
   "fk": 20,
   "nojima_fk": 14,
   "opp_fk": 6,
-  "ambiguous": 59,
+  "ambiguous": 60,
+  "box_end_measurable": 408,
   "end_unrealized": 131,
   "attributed_shots": 88,
   "xg_attributed_total": 14.381
