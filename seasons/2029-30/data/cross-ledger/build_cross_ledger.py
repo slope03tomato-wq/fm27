@@ -45,6 +45,18 @@ ABC / B-high のような造語は使わない。判定は結果でなく上げ�
     物差しは蹴った時点と同一（エリア定義・GK含む/除くの両数え）。
     到達が確認できない行（種別15の未実現・未確認、軌跡なし）は測定不可
     として空欄にする（推測で埋めない）。
+
+2026-12-25 巻き方向の測定実施（Q-1331）:
+  - 全行に swing（インスイング／アウトスイング／ストレート／分類不可）、
+    swing_dev_m（ゴール中央側への膨らみを正とした符号付き最大ずれ、m）、
+    swing_reason（分類不可の理由）を追加。実ボールの軌跡（蹴ったフレーム〜
+    着地フレーム）が弦（蹴った地点→着地点）から横へ膨らんだ最大量と向きで
+    分類し、閾値は SWING_THRESHOLD_M = 0.50m。着地点が確認できない行は
+    分類不可（P5の測定可否と同じ408行が分類対象）。軌跡のみの分類で、
+    蹴り足の左右は判定しない。
+  - 得点の帰属を集計専用に追加（CSV列にはしない）: フレームのチーム得点
+    （goals累積）の増分を直前の自チームシュート（16フレーム以内）へ帰属
+    させ、既存のクロス帰属でクロスへ配分。巻き方向×結果の集計に使う。
 """
 import collections, csv, hashlib, json, math, pathlib, struct, sys, zlib
 
@@ -268,6 +280,30 @@ def zone_of(lx, ay, halfL):
     return third + (side + ln if ln != '中央' else ln)
 def height_class(h):
     return 'ローボール' if h < 0.6 else 'ミドルボール' if h <= 1.8 else 'ハイボール'
+
+# ---------- 巻き方向（Q-1331、2026-12-25ユーザー決定） ----------
+# 実ボールの軌跡（蹴ったフレーム〜着地フレーム）が、蹴った地点→着地点の
+# 弦から横へ膨らんだ最大量とその向きで分類する。ゴール中央側への膨らみが
+# 閾値以上ならインスイング、反対側ならアウトスイング、未満ならストレート。
+# 軌跡のみの分類であり、蹴り足の左右（利き足）は判定しない。
+SWING_THRESHOLD_M = 0.50    # ストレートとの境界（最大ずれ量、m）
+SWING_MIN_CHORD_M = 2.0     # これ未満の弦は分類不可（短すぎて曲がりを測れない）
+SWING_REF_EPS_M = 0.05      # ゴール中央が弦からこの距離未満なら参照方向が定まらない
+
+def swing_measure(K, L, pts, halfL):
+    """弦 K->L に対する軌跡 pts の最大横ずれを測る。
+    K・L・pts は攻撃側基準 (lx, ay)。ゴール中央は (0, halfL)。
+    戻り値 (dev, dev_norm, sg):
+      dev      … 符号付き最大ずれ（進行方向の左側が正、m）
+      dev_norm … ゴール中央側への膨らみを正に直した符号付き最大ずれ（m）
+      sg       … ゴール中央の弦からの符号付き距離（dev と同じ符号系、m）"""
+    dx, dy = L[0] - K[0], L[1] - K[1]
+    chord = math.hypot(dx, dy)
+    if chord == 0: return 0.0, 0.0, 0.0
+    dev = max(((dx * (P[1] - K[1]) - dy * (P[0] - K[0])) / chord for P in pts),
+              key=abs)
+    sg = (dx * (halfL - K[1]) - dy * (0.0 - K[0])) / chord
+    return dev, (dev if sg >= 0 else -dev), sg
 def dist_class(d):
     return 'ショートパス' if d < 15 else 'ミドルパス' if d <= 30 else 'ロングパス'
 
@@ -351,6 +387,25 @@ def extract(match, id2name):
                       eventIndex=e['eventIndex'], seq=frames[by_tick[e['tick']]]['_seqid'])
                  for e in events if e['eventType'] in FM.SHOT_TYPES and e['tick'] in by_tick]
     xg_diag = {t: FM.assign_shot_xg(frames, shot_rows, t) for t in ('home', 'away')}
+    # 得点の帰属（Q-1331、集計専用。CSV列にはしない）: フレームのチーム得点
+    # （goals 累積）の増分を、その直前の自チームシュートへ帰属させる。
+    # 実測では増分はシュートの2〜8フレーム後に登録された（窓は16フレーム）
+    for s in shot_rows: s['_goal'] = 0
+    for team in ('home', 'away'):
+        tshots = sorted((s for s in shot_rows if s['team'] == team),
+                        key=lambda s: s['frame_idx'])
+        prev_g, last_shot, si = frames[0][team]['goals'], None, 0
+        for gi in range(1, len(frames)):
+            while si < len(tshots) and tshots[si]['frame_idx'] <= gi:
+                last_shot = tshots[si]; si += 1
+            g = frames[gi][team]['goals']
+            if g > prev_g:
+                if last_shot is not None and gi - last_shot['frame_idx'] <= 16:
+                    last_shot['_goal'] += g - prev_g
+                prev_g = g
+    goals_check = dict(
+        frame_goals=frames[-1]['home']['goals'] + frames[-1]['away']['goals'],
+        attributed=sum(s['_goal'] for s in shot_rows))
     # 浦和戦で選手ID→名前を学習
     slot_names = player_names() if match['date'] == '2029-10-24' else {}
     rows = []
@@ -360,6 +415,10 @@ def extract(match, id2name):
         i = by_tick[e['tick']]; f = frames[i]; period = f['period']
         atk = e['team']; dfn = 'away' if atk == 'home' else 'home'
         sign = 1 if atk == 'home' else -1     # 攻撃側基準へ鏡像
+        def ball_atk(k):   # フレーム k の実ボール位置（攻撃側基準）
+            fk = frames[k]
+            bx, by = norm(fk['period'], fk['ballX'] / 100, fk['ballY'] / 100)
+            return (sign * bx, sign * by)
         lx, ay = norm(period, e['lat'], e['lon']); lx, ay = sign * lx, sign * ay
         if e['traj']:
             elx, eay = norm(period, e['traj'][-1][0], e['traj'][-1][1]); elx, eay = sign * elx, sign * eay
@@ -418,6 +477,37 @@ def extract(match, id2name):
                     bd += 1
                     if p[0] not in (0, 18): bd_ex += 1
             box_end = (ba, bd, bd_ex)
+        # 巻き方向（Q-1331）: 実ボールの軌跡が弦（蹴った地点＝蹴ったフレームの
+        # ボール位置 → 着地点＝着地フレームのボール位置）から横へ膨らんだ
+        # 最大量と向きで分類する。着地点が確認できない行（種別15の未実現・
+        # 未確認、軌跡なし）は分類不可とし、理由を swing_reason に記録する
+        # （推測で埋めない）。分類できた行は swing_dev_m に、ゴール中央側への
+        # 膨らみを正とした符号付き最大ずれ（m）を記録する
+        swing, swing_dev, swing_reason = '分類不可', '', ''
+        if end_status == '未実現（到達として数えない）':
+            swing_reason = '未実現（着地点が確認できない）'
+        elif end_status == '未確認（照合窓不足）':
+            swing_reason = '未確認（照合窓不足）'
+        elif end_status == '軌跡なし（供給点で代用）':
+            swing_reason = '軌跡なし'
+        elif frames[i]['period'] != frames[land_i]['period']:
+            swing_reason = 'ピリオド跨ぎ'
+        elif land_i - i + 1 < 3:
+            swing_reason = '軌跡点不足（3点未満）'
+        else:
+            K, L = ball_atk(i), ball_atk(land_i)
+            if math.hypot(L[0] - K[0], L[1] - K[1]) < SWING_MIN_CHORD_M:
+                swing_reason = '弦が短い（2m未満）'
+            else:
+                pts = [ball_atk(k) for k in range(i, land_i + 1)]
+                _dev, dev_norm, sg = swing_measure(K, L, pts, halfL)
+                if abs(dev_norm) < SWING_THRESHOLD_M:
+                    swing, swing_dev = 'ストレート', round(dev_norm, 2)
+                elif abs(sg) < SWING_REF_EPS_M:
+                    swing_reason = 'ゴール中央が弦上（参照方向が定まらない）'
+                else:
+                    swing = 'インスイング' if dev_norm > 0 else 'アウトスイング'
+                    swing_dev = round(dev_norm, 2)
         # 局面: 保持局面開始からの経過（試合時計 displayTick 4tick=1秒）
         team_seq, start_dt, prev_team = f['_seq']
         elapsed = (f['displayTick'] - start_dt) / 4 if start_dt is not None else None
@@ -490,6 +580,7 @@ def extract(match, id2name):
             box_opponents_end='' if box_end is None else box_end[1],
             box_opponents_excl_gk_end='' if box_end is None else box_end[2],
             box_diff_end='' if box_end is None else box_end[0] - box_end[1],
+            swing=swing, swing_dev_m=swing_dev, swing_reason=swing_reason,
             opp_density_per100m2=round(box_dfn / box_area * 100, 2),
             opp_within5m_end='' if end_unrealized else opp_near_end[5],
             opp_within10m_end='' if end_unrealized else opp_near_end[10],
@@ -506,19 +597,21 @@ def extract(match, id2name):
     # 1本にだけ帰属させる（重複なし）。窓は局面全体（保持が相手に移るまで）
     by_key = collections.defaultdict(list)
     for meta in cross_meta: by_key[(meta['seq'], meta['team'])].append(meta)
-    for meta in cross_meta: meta['xg'] = 0.0; meta['n'] = 0
+    for meta in cross_meta: meta['xg'] = 0.0; meta['n'] = 0; meta['goals'] = 0
     for s in sorted(shot_rows, key=lambda r: r['frame_idx']):
         cands = [m for m in by_key.get((s['seq'], s['team']), [])
                  if m['frame_i'] <= s['frame_idx']]
         if cands:
             m = max(cands, key=lambda m: m['frame_i'])
-            m['xg'] += s['_xg']; m['n'] += 1
+            m['xg'] += s['_xg']; m['n'] += 1; m['goals'] += s['_goal']
     for row, meta in zip(rows, cross_meta):
         row['xg_attributed'] = round(meta['xg'], 3)
         row['attributed_shots'] = meta['n']
+        row['_goals'] = meta['goals']   # 集計専用（main で取り除いてからCSV化）
     last = frames[-1]
     stat = dict(home_crosses=last['home']['crosses'], away_crosses=last['away']['crosses'],
                 frames=len(frames), halfL=halfL, landing_sources=dict(landing_sources),
+                goals_check=goals_check,
                 xg_diag={t: {k: v for k, v in xg_diag[t].items() if k != 'delay_frames'}
                          for t in ('home', 'away')})
     return rows, stat
@@ -563,6 +656,7 @@ def main():
                                 opp_crosses=sum(r['team'] == '相手' for r in rows),
                                 teamstat_home=stat['home_crosses'], teamstat_away=stat['away_crosses'],
                                 frames=stat['frames'], landing_sources=stat['landing_sources'],
+                                goals_check=stat['goals_check'],
                                 sha256=m['sha256'][:12],
                                 xg_diag=stat['xg_diag']))
         print(m['date'], m['opponent'], 'crosses', len(rows), 'stat', stat['home_crosses'], stat['away_crosses'])
@@ -573,6 +667,8 @@ def main():
             r['label'], r['note'] = labels[r['cross_id']]
     all_rows.sort(key=lambda r: (r['date'], r['tick']))
     match_stats.sort(key=lambda m: m['date'])
+    # 得点帰属（集計専用）は cross_id 引きにして行から取り除く（CSV列にしない）
+    goals_by_id = {r['cross_id']: r.pop('_goals', 0) for r in all_rows}
 
     fields = list(all_rows[0].keys())
     with (BASE / 'cross-ledger.csv').open('w', newline='', encoding='utf-8') as fh:
@@ -610,7 +706,21 @@ def main():
         'nojima_fk_by_trajectory': aggregate(nojima_fk, lambda r: r['trajectory']),
         'opp_fk_by_trajectory': aggregate(opp_fk, lambda r: r['trajectory']),
         'end_status_by_type': aggregate(all_rows, lambda r: f"種別{r['event_type']}・{r['end_status']}"),
+        'swing_by_team_supply': aggregate(all_rows, lambda r: f"{r['team']}・{r['supply']}・{r['swing']}"),
+        'swing_by_player': aggregate([r for r in all_rows if r['player']],
+                                      lambda r: f"{r['player']}（{r['team']}）・{r['swing']}"),
+        'swing_unclassified_reasons': aggregate(
+            [r for r in all_rows if r['swing'] == '分類不可'], lambda r: r['swing_reason']),
     }
+    def swing_result(rows_):
+        return dict(crosses=len(rows_),
+                    arrived_in_box=sum(r['end_in_box'] == 'エリア内' for r in rows_),
+                    completed=sum(r['completed'] == '完了' for r in rows_),
+                    attributed_shots=sum(r['attributed_shots'] for r in rows_),
+                    attributed_goals=sum(goals_by_id.get(r['cross_id'], 0) for r in rows_),
+                    xg_sum=round(sum(r['xg_attributed'] for r in rows_), 3))
+    aggs['swing_results'] = {c: swing_result([r for r in all_rows if r['swing'] == c])
+                             for c in ('インスイング', 'アウトスイング', 'ストレート', '分類不可')}
     (BASE / 'cross-ledger.json').write_text(json.dumps(
         dict(matches=match_stats, missing=MISSING_MATCHES, aggregates=aggs,
              totals=dict(crosses=len(all_rows), nojima_open=len(nojima_open),
@@ -620,6 +730,9 @@ def main():
                          box_end_measurable=sum(r['box_diff_end'] != '' for r in all_rows),
                          end_unrealized=sum(r['end_status'].startswith('未実現') for r in all_rows),
                          attributed_shots=sum(r['attributed_shots'] for r in all_rows),
+                         attributed_goals=sum(goals_by_id.values()),
+                         swing_classified=sum(r['swing'] != '分類不可' for r in all_rows),
+                         swing_threshold_m=SWING_THRESHOLD_M,
                          xg_attributed_total=round(sum(r['xg_attributed'] for r in all_rows), 3))),
         ensure_ascii=False, indent=1), encoding='utf-8')
 
@@ -675,6 +788,16 @@ def main():
     md.append('\n## フリーキック供給（別集計）\n'); md.append(table_md(aggs['fk_by_team']))
     md.append('\n### ノジマ・フリーキック：弾道別\n'); md.append(table_md(aggs['nojima_fk_by_trajectory']))
     md.append('\n### 相手・フリーキック：弾道別\n'); md.append(table_md(aggs['opp_fk_by_trajectory']))
+    md.append('\n## 巻き方向：チーム×供給種別×巻き方向\n'); md.append(table_md(aggs['swing_by_team_supply']))
+    md.append('\n## 巻き方向：供給選手別（名前が同定できた分のみ）\n'); md.append(table_md(aggs['swing_by_player']))
+    md.append('\n## 巻き方向：分類不可の理由\n'); md.append(table_md(aggs['swing_unclassified_reasons']))
+    md.append('\n## 巻き方向×結果（観察の提示。因果は主張しない）\n')
+    md.append('| 巻き方向 | 本数 | エリア内到達 | 完了 | 帰属シュート | 得点 | 帰属xG合計 |\n'
+              '|---|---:|---:|---:|---:|---:|---:|\n')
+    for c in ('インスイング', 'アウトスイング', 'ストレート', '分類不可'):
+        v = aggs['swing_results'][c]
+        md.append(f"| {c} | {v['crosses']} | {v['arrived_in_box']} | {v['completed']} | "
+                  f"{v['attributed_shots']} | {v['attributed_goals']} | {v['xg_sum']:.3f} |\n")
     md.append('\n## 到達点の扱い（種別別）\n'); md.append(table_md(aggs['end_status_by_type']))
     md.append('\n## 測定定義\n')
     md.append('- ゾーン：5レーン×3サード。中央 d≤9.16m、ハーフスペース 9.16<d≤20.16m、ワイド d>20.16m'
@@ -698,6 +821,15 @@ def main():
               '種別15は実ボールが終点の3m以内に来たかを確認し（照合窓は正本 trajectory_endpoint_window／geometry）、'
               '来ていない行は end_zone・end_in_box を「未実現」とし、到達点周辺の相手人数・距離も空欄にして到達として数えない。'
               '種別15の距離区分は未実現の行き先までの弦の長さであり、奪われた場所までの距離とは読まない。\n'
+              '- 巻き方向：実ボールの軌跡（蹴ったフレームから着地フレームまで）が、蹴った地点（蹴ったフレームのボール位置）→'
+              '着地点（着地フレームのボール位置）の弦から横へ膨らんだ最大量とその向きで分類する。'
+              'ゴール中央（攻撃側基準で (0, ピッチ半長)）側への膨らみが最大0.50m以上ならインスイング、反対側ならアウトスイング、'
+              '最大量が0.50m未満ならストレート。swing_dev_m はゴール中央側への膨らみを正とした符号付き最大ずれ（m）。'
+              '着地点が確認できない行（種別15の未実現・未確認、軌跡なし）は分類不可とし、理由を swing_reason 列に記録する。'
+              '軌跡のみの分類であり、蹴り足の左右（利き足）は判定しない。途中で相手などに当たって向きが変わった場合も、'
+              '幾何の最大ずれとしてそのまま測る（純粋な「巻き」だけの分離はしない）。\n'
+              '- 得点（巻き方向×結果の集計内のみ）：フレームのチーム得点（goals累積）の増分を、その直前の自チームシュート'
+              '（16フレーム以内）へ帰属させ、さらに既存のクロス帰属でクロスへ配分した実測の配分であり、因果ではない。\n'
               '- 完了：受け手が記録されたクロス。結果であり、状況判定には使わない。\n'
               '- 確認待ち：弾道・レーン・サード境界付近、軌道なし、局面15秒境界付近、中央レーンから、到達点がピッチ外。'
               'cross-ledger-labels.csv に短いラベルを書くと保持され確認待ちから外れる。\n'
