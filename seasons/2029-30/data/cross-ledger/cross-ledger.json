@@ -443,6 +443,43 @@
      "unmatched_steps": 0
     }
    }
+  },
+  {
+   "date": "2029-11-18",
+   "opponent": "RB大宮アルディージャWOMEN",
+   "score": "3-1",
+   "nojima": "away",
+   "crosses_ledger": 47,
+   "nojima_crosses": 26,
+   "opp_crosses": 21,
+   "teamstat_home": 24,
+   "teamstat_away": 26,
+   "frames": 23242,
+   "landing_sources": {
+    "completionTick": 46,
+    "8秒内の最接近（極小なし）": 1
+   },
+   "goals_check": {
+    "frame_goals": 4,
+    "attributed": 4
+   },
+   "sha256": "0be1c457714b",
+   "xg_diag": {
+    "home": {
+     "shots": 8,
+     "xg_steps": 8,
+     "matched": 8,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    },
+    "away": {
+     "shots": 10,
+     "xg_steps": 10,
+     "matched": 10,
+     "step_before_shot": 0,
+     "unmatched_steps": 0
+    }
+   }
   }
  ],
  "missing": [
@@ -453,27 +490,27 @@
   "nojima_open_by_situation": [
    {
     "condition": "保持・エリア内味方3人以上・ハイボール",
-    "crosses": 64,
+    "crosses": 68,
     "completed": 8,
-    "completed_rate": 0.125,
+    "completed_rate": 0.118,
     "xg_sum": 1.826,
-    "xg_per_cross": 0.0285
+    "xg_per_cross": 0.0269
    },
    {
     "condition": "保持・エリア内味方3人以上・ローボール",
-    "crosses": 52,
-    "completed": 11,
-    "completed_rate": 0.212,
-    "xg_sum": 1.164,
-    "xg_per_cross": 0.0224
+    "crosses": 56,
+    "completed": 12,
+    "completed_rate": 0.214,
+    "xg_sum": 1.42,
+    "xg_per_cross": 0.0254
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方3人以上・ハイボール",
-    "crosses": 27,
+    "crosses": 30,
     "completed": 3,
-    "completed_rate": 0.111,
+    "completed_rate": 0.1,
     "xg_sum": 0.28,
-    "xg_per_cross": 0.0104
+    "xg_per_cross": 0.0093
    },
    {
     "condition": "保持・エリア内味方3人以上・ミドルボール",
@@ -485,35 +522,35 @@
    },
    {
     "condition": "保持・エリア内味方2人以下・ハイボール",
-    "crosses": 22,
+    "crosses": 24,
     "completed": 4,
-    "completed_rate": 0.182,
-    "xg_sum": 0.445,
-    "xg_per_cross": 0.0202
+    "completed_rate": 0.167,
+    "xg_sum": 0.453,
+    "xg_per_cross": 0.0189
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方3人以上・ローボール",
-    "crosses": 14,
-    "completed": 6,
-    "completed_rate": 0.429,
-    "xg_sum": 1.819,
-    "xg_per_cross": 0.1299
-   },
-   {
-    "condition": "攻撃トランジション15秒以内・エリア内味方2人以下・ハイボール",
-    "crosses": 12,
-    "completed": 3,
-    "completed_rate": 0.25,
-    "xg_sum": 0.019,
-    "xg_per_cross": 0.0016
+    "crosses": 15,
+    "completed": 7,
+    "completed_rate": 0.467,
+    "xg_sum": 2.412,
+    "xg_per_cross": 0.1608
    },
    {
     "condition": "保持・エリア内味方2人以下・ローボール",
-    "crosses": 11,
+    "crosses": 13,
     "completed": 1,
-    "completed_rate": 0.091,
+    "completed_rate": 0.077,
     "xg_sum": 0.0,
     "xg_per_cross": 0.0
+   },
+   {
+    "condition": "攻撃トランジション15秒以内・エリア内味方2人以下・ハイボール",
+    "crosses": 13,
+    "completed": 3,
+    "completed_rate": 0.231,
+    "xg_sum": 0.019,
+    "xg_per_cross": 0.0015
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方2人以下・ローボール",
@@ -533,7 +570,7 @@
    },
    {
     "condition": "攻撃トランジション15秒以内・エリア内味方3人以上・ミドルボール",
-    "crosses": 4,
+    "crosses": 5,
     "completed": 0,
     "completed_rate": 0.0,
     "xg_sum": 0.0,
@@ -551,45 +588,45 @@
   "nojima_open_by_trajectory": [
    {
     "condition": "ハイボール",
-    "crosses": 125,
+    "crosses": 135,
     "completed": 18,
-    "completed_rate": 0.144,
-    "xg_sum": 2.57,
-    "xg_per_cross": 0.0206
+    "completed_rate": 0.133,
+    "xg_sum": 2.578,
+    "xg_per_cross": 0.0191
    },
    {
     "condition": "ローボール",
-    "crosses": 84,
-    "completed": 20,
-    "completed_rate": 0.238,
-    "xg_sum": 3.339,
-    "xg_per_cross": 0.0398
+    "crosses": 91,
+    "completed": 22,
+    "completed_rate": 0.242,
+    "xg_sum": 4.188,
+    "xg_per_cross": 0.046
    },
    {
     "condition": "ミドルボール",
-    "crosses": 39,
+    "crosses": 40,
     "completed": 6,
-    "completed_rate": 0.154,
+    "completed_rate": 0.15,
     "xg_sum": 2.061,
-    "xg_per_cross": 0.0528
+    "xg_per_cross": 0.0515
    }
   ],
   "nojima_open_by_phase": [
    {
     "condition": "保持15秒以上",
-    "crosses": 179,
-    "completed": 30,
-    "completed_rate": 0.168,
-    "xg_sum": 5.496,
-    "xg_per_cross": 0.0307
+    "crosses": 191,
+    "completed": 31,
+    "completed_rate": 0.162,
+    "xg_sum": 5.76,
+    "xg_per_cross": 0.0302
    },
    {
     "condition": "攻撃トランジション15秒以内",
-    "crosses": 67,
-    "completed": 14,
-    "completed_rate": 0.209,
-    "xg_sum": 2.474,
-    "xg_per_cross": 0.0369
+    "crosses": 73,
+    "completed": 15,
+    "completed_rate": 0.205,
+    "xg_sum": 3.067,
+    "xg_per_cross": 0.042
    },
    {
     "condition": "保持15秒以内（奪回直後でない）",
@@ -603,29 +640,29 @@
   "nojima_open_by_box_teammates": [
    {
     "condition": "エリア内味方3人以上",
-    "crosses": 186,
-    "completed": 32,
-    "completed_rate": 0.172,
-    "xg_sum": 6.182,
-    "xg_per_cross": 0.0332
+    "crosses": 199,
+    "completed": 34,
+    "completed_rate": 0.171,
+    "xg_sum": 7.031,
+    "xg_per_cross": 0.0353
    },
    {
     "condition": "エリア内味方2人以下",
-    "crosses": 62,
+    "crosses": 67,
     "completed": 12,
-    "completed_rate": 0.194,
-    "xg_sum": 1.788,
-    "xg_per_cross": 0.0288
+    "completed_rate": 0.179,
+    "xg_sum": 1.796,
+    "xg_per_cross": 0.0268
    }
   ],
   "nojima_open_by_box_diff": [
    {
     "condition": "エリア内人数 相手優位",
-    "crosses": 246,
-    "completed": 44,
-    "completed_rate": 0.179,
-    "xg_sum": 7.97,
-    "xg_per_cross": 0.0324
+    "crosses": 264,
+    "completed": 46,
+    "completed_rate": 0.174,
+    "xg_sum": 8.827,
+    "xg_per_cross": 0.0334
    },
    {
     "condition": "エリア内人数 同数",
@@ -639,37 +676,37 @@
   "nojima_open_by_box_diff_end": [
    {
     "condition": "到達時点 人数 相手優位",
-    "crosses": 188,
-    "completed": 43,
-    "completed_rate": 0.229,
-    "xg_sum": 7.874,
-    "xg_per_cross": 0.0419
+    "crosses": 199,
+    "completed": 45,
+    "completed_rate": 0.226,
+    "xg_sum": 8.723,
+    "xg_per_cross": 0.0438
    },
    {
     "condition": "到達時点 人数 同数",
-    "crosses": 1,
+    "crosses": 2,
     "completed": 1,
-    "completed_rate": 1.0,
+    "completed_rate": 0.5,
     "xg_sum": 0.096,
-    "xg_per_cross": 0.096
+    "xg_per_cross": 0.048
    }
   ],
   "nojima_open_by_zone_lane": [
    {
     "condition": "ワイド",
-    "crosses": 187,
+    "crosses": 199,
     "completed": 30,
-    "completed_rate": 0.16,
-    "xg_sum": 4.977,
-    "xg_per_cross": 0.0266
+    "completed_rate": 0.151,
+    "xg_sum": 4.985,
+    "xg_per_cross": 0.0251
    },
    {
     "condition": "ハーフスペース",
-    "crosses": 61,
-    "completed": 14,
-    "completed_rate": 0.23,
-    "xg_sum": 2.993,
-    "xg_per_cross": 0.0491
+    "crosses": 67,
+    "completed": 16,
+    "completed_rate": 0.239,
+    "xg_sum": 3.842,
+    "xg_per_cross": 0.0573
    }
   ],
   "nojima_open_by_player": [
@@ -683,27 +720,27 @@
    },
    {
     "condition": "Emma Viklund",
-    "crosses": 41,
+    "crosses": 45,
     "completed": 5,
-    "completed_rate": 0.122,
+    "completed_rate": 0.111,
     "xg_sum": 1.232,
-    "xg_per_cross": 0.03
+    "xg_per_cross": 0.0274
    },
    {
     "condition": "Yurara Hamada",
-    "crosses": 32,
+    "crosses": 35,
     "completed": 6,
-    "completed_rate": 0.188,
+    "completed_rate": 0.171,
     "xg_sum": 1.454,
-    "xg_per_cross": 0.0454
+    "xg_per_cross": 0.0415
    },
    {
     "condition": "Yua Sasai",
-    "crosses": 30,
-    "completed": 5,
-    "completed_rate": 0.167,
-    "xg_sum": 0.961,
-    "xg_per_cross": 0.032
+    "crosses": 31,
+    "completed": 6,
+    "completed_rate": 0.194,
+    "xg_sum": 1.217,
+    "xg_per_cross": 0.0393
    },
    {
     "condition": "Shuka Kitahara",
@@ -723,55 +760,55 @@
    },
    {
     "condition": "Miho Kamogawa",
-    "crosses": 1,
-    "completed": 0,
-    "completed_rate": 0.0,
-    "xg_sum": 0.0,
-    "xg_per_cross": 0.0
+    "crosses": 3,
+    "completed": 1,
+    "completed_rate": 0.333,
+    "xg_sum": 0.593,
+    "xg_per_cross": 0.1977
    }
   ],
   "opp_open_by_trajectory": [
    {
     "condition": "ハイボール",
-    "crosses": 86,
-    "completed": 14,
-    "completed_rate": 0.163,
-    "xg_sum": 2.177,
-    "xg_per_cross": 0.0253
+    "crosses": 97,
+    "completed": 16,
+    "completed_rate": 0.165,
+    "xg_sum": 2.909,
+    "xg_per_cross": 0.03
    },
    {
     "condition": "ローボール",
-    "crosses": 51,
-    "completed": 6,
-    "completed_rate": 0.118,
-    "xg_sum": 0.399,
-    "xg_per_cross": 0.0078
+    "crosses": 56,
+    "completed": 7,
+    "completed_rate": 0.125,
+    "xg_sum": 0.78,
+    "xg_per_cross": 0.0139
    },
    {
     "condition": "ミドルボール",
-    "crosses": 30,
+    "crosses": 32,
     "completed": 9,
-    "completed_rate": 0.3,
+    "completed_rate": 0.281,
     "xg_sum": 1.449,
-    "xg_per_cross": 0.0483
+    "xg_per_cross": 0.0453
    }
   ],
   "corners_by_team": [
    {
     "condition": "ノジマ",
-    "crosses": 68,
+    "crosses": 76,
     "completed": 8,
-    "completed_rate": 0.118,
-    "xg_sum": 1.434,
-    "xg_per_cross": 0.0211
+    "completed_rate": 0.105,
+    "xg_sum": 1.465,
+    "xg_per_cross": 0.0193
    },
    {
     "condition": "相手",
-    "crosses": 36,
-    "completed": 3,
-    "completed_rate": 0.083,
-    "xg_sum": 0.821,
-    "xg_per_cross": 0.0228
+    "crosses": 39,
+    "completed": 4,
+    "completed_rate": 0.103,
+    "xg_sum": 0.844,
+    "xg_per_cross": 0.0216
    }
   ],
   "fk_by_team": [
@@ -815,35 +852,35 @@
   "end_status_by_type": [
    {
     "condition": "種別15・到達（実ボール3m以内を確認）",
-    "crosses": 211,
+    "crosses": 234,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg_sum": 2.099,
-    "xg_per_cross": 0.0099
+    "xg_sum": 2.134,
+    "xg_per_cross": 0.0091
    },
    {
     "condition": "種別15・未実現（到達として数えない）",
-    "crosses": 131,
+    "crosses": 143,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg_sum": 0.629,
-    "xg_per_cross": 0.0048
+    "xg_sum": 0.637,
+    "xg_per_cross": 0.0045
    },
    {
     "condition": "種別12・実現した場所の近似",
-    "crosses": 87,
-    "completed": 87,
+    "crosses": 93,
+    "completed": 93,
     "completed_rate": 1.0,
-    "xg_sum": 11.533,
-    "xg_per_cross": 0.1326
+    "xg_sum": 13.514,
+    "xg_per_cross": 0.1453
    },
    {
     "condition": "種別13・実現した場所の近似",
-    "crosses": 74,
+    "crosses": 80,
     "completed": 0,
     "completed_rate": 0.0,
     "xg_sum": 0.12,
-    "xg_per_cross": 0.0016
+    "xg_per_cross": 0.0015
    },
    {
     "condition": "種別16・実現した場所の近似",
@@ -857,43 +894,51 @@
   "swing_by_team_supply": [
    {
     "condition": "ノジマ・オープンプレー・インスイング",
-    "crosses": 138,
-    "completed": 29,
-    "completed_rate": 0.21,
-    "xg_sum": 5.703,
-    "xg_per_cross": 0.0413
+    "crosses": 146,
+    "completed": 30,
+    "completed_rate": 0.205,
+    "xg_sum": 5.959,
+    "xg_per_cross": 0.0408
    },
    {
     "condition": "相手・オープンプレー・インスイング",
-    "crosses": 90,
-    "completed": 18,
-    "completed_rate": 0.2,
-    "xg_sum": 2.343,
-    "xg_per_cross": 0.026
+    "crosses": 96,
+    "completed": 20,
+    "completed_rate": 0.208,
+    "xg_sum": 3.075,
+    "xg_per_cross": 0.032
    },
    {
     "condition": "ノジマ・オープンプレー・分類不可",
-    "crosses": 61,
+    "crosses": 67,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg_sum": 0.0,
-    "xg_per_cross": 0.0
+    "xg_sum": 0.008,
+    "xg_per_cross": 0.0001
    },
    {
     "condition": "ノジマ・オープンプレー・アウトスイング",
-    "crosses": 38,
-    "completed": 11,
-    "completed_rate": 0.289,
-    "xg_sum": 1.571,
-    "xg_per_cross": 0.0413
+    "crosses": 41,
+    "completed": 12,
+    "completed_rate": 0.293,
+    "xg_sum": 2.164,
+    "xg_per_cross": 0.0528
    },
    {
     "condition": "相手・オープンプレー・分類不可",
-    "crosses": 31,
+    "crosses": 37,
     "completed": 0,
     "completed_rate": 0.0,
     "xg_sum": 0.07,
-    "xg_per_cross": 0.0023
+    "xg_per_cross": 0.0019
+   },
+   {
+    "condition": "ノジマ・コーナー・アウトスイング",
+    "crosses": 32,
+    "completed": 3,
+    "completed_rate": 0.094,
+    "xg_sum": 0.368,
+    "xg_per_cross": 0.0115
    },
    {
     "condition": "ノジマ・コーナー・分類不可",
@@ -904,56 +949,48 @@
     "xg_per_cross": 0.0217
    },
    {
-    "condition": "ノジマ・コーナー・アウトスイング",
-    "crosses": 26,
-    "completed": 3,
-    "completed_rate": 0.115,
-    "xg_sum": 0.337,
-    "xg_per_cross": 0.013
-   },
-   {
     "condition": "相手・オープンプレー・ストレート",
-    "crosses": 25,
-    "completed": 7,
-    "completed_rate": 0.28,
-    "xg_sum": 1.417,
-    "xg_per_cross": 0.0567
+    "crosses": 27,
+    "completed": 8,
+    "completed_rate": 0.296,
+    "xg_sum": 1.798,
+    "xg_per_cross": 0.0666
    },
    {
     "condition": "相手・オープンプレー・アウトスイング",
-    "crosses": 21,
+    "crosses": 25,
     "completed": 4,
-    "completed_rate": 0.19,
+    "completed_rate": 0.16,
     "xg_sum": 0.195,
-    "xg_per_cross": 0.0093
+    "xg_per_cross": 0.0078
    },
    {
     "condition": "ノジマ・コーナー・ストレート",
-    "crosses": 13,
+    "crosses": 15,
     "completed": 5,
-    "completed_rate": 0.385,
+    "completed_rate": 0.333,
     "xg_sum": 0.468,
-    "xg_per_cross": 0.036
-   },
-   {
-    "condition": "ノジマ・オープンプレー・ストレート",
-    "crosses": 11,
-    "completed": 4,
-    "completed_rate": 0.364,
-    "xg_sum": 0.696,
-    "xg_per_cross": 0.0633
+    "xg_per_cross": 0.0312
    },
    {
     "condition": "相手・コーナー・ストレート",
-    "crosses": 11,
-    "completed": 2,
-    "completed_rate": 0.182,
-    "xg_sum": 0.727,
-    "xg_per_cross": 0.0661
+    "crosses": 13,
+    "completed": 3,
+    "completed_rate": 0.231,
+    "xg_sum": 0.75,
+    "xg_per_cross": 0.0577
+   },
+   {
+    "condition": "ノジマ・オープンプレー・ストレート",
+    "crosses": 12,
+    "completed": 4,
+    "completed_rate": 0.333,
+    "xg_sum": 0.696,
+    "xg_per_cross": 0.058
    },
    {
     "condition": "相手・コーナー・分類不可",
-    "crosses": 10,
+    "crosses": 11,
     "completed": 0,
     "completed_rate": 0.0,
     "xg_sum": 0.0,
@@ -1051,19 +1088,19 @@
    },
    {
     "condition": "Emma Viklund（ノジマ）・インスイング",
-    "crosses": 26,
+    "crosses": 29,
     "completed": 4,
-    "completed_rate": 0.154,
+    "completed_rate": 0.138,
     "xg_sum": 1.116,
-    "xg_per_cross": 0.0429
+    "xg_per_cross": 0.0385
    },
    {
     "condition": "Yurara Hamada（ノジマ）・インスイング",
-    "crosses": 25,
+    "crosses": 26,
     "completed": 3,
-    "completed_rate": 0.12,
+    "completed_rate": 0.115,
     "xg_sum": 0.857,
-    "xg_per_cross": 0.0343
+    "xg_per_cross": 0.033
    },
    {
     "condition": "Moe Tomoe（ノジマ）・分類不可",
@@ -1090,20 +1127,20 @@
     "xg_per_cross": 0.0006
    },
    {
+    "condition": "Emma Viklund（ノジマ）・アウトスイング",
+    "crosses": 20,
+    "completed": 2,
+    "completed_rate": 0.1,
+    "xg_sum": 0.012,
+    "xg_per_cross": 0.0006
+   },
+   {
     "condition": "Yua Sasai（ノジマ）・アウトスイング",
     "crosses": 19,
     "completed": 3,
     "completed_rate": 0.158,
     "xg_sum": 0.316,
     "xg_per_cross": 0.0166
-   },
-   {
-    "condition": "Emma Viklund（ノジマ）・アウトスイング",
-    "crosses": 16,
-    "completed": 2,
-    "completed_rate": 0.125,
-    "xg_sum": 0.012,
-    "xg_per_cross": 0.0008
    },
    {
     "condition": "Moe Tomoe（ノジマ）・アウトスイング",
@@ -1115,11 +1152,11 @@
    },
    {
     "condition": "Yua Sasai（ノジマ）・インスイング",
-    "crosses": 13,
-    "completed": 3,
-    "completed_rate": 0.231,
-    "xg_sum": 0.855,
-    "xg_per_cross": 0.0658
+    "crosses": 14,
+    "completed": 4,
+    "completed_rate": 0.286,
+    "xg_sum": 1.111,
+    "xg_per_cross": 0.0794
    },
    {
     "condition": "Emma Viklund（ノジマ）・分類不可",
@@ -1138,10 +1175,34 @@
     "xg_per_cross": 0.0442
    },
    {
+    "condition": "Miho Kamogawa（ノジマ）・アウトスイング",
+    "crosses": 8,
+    "completed": 2,
+    "completed_rate": 0.25,
+    "xg_sum": 0.751,
+    "xg_per_cross": 0.0939
+   },
+   {
+    "condition": "Emma Viklund（ノジマ）・ストレート",
+    "crosses": 7,
+    "completed": 2,
+    "completed_rate": 0.286,
+    "xg_sum": 0.517,
+    "xg_per_cross": 0.0739
+   },
+   {
     "condition": "Shuka Kitahara（ノジマ）・アウトスイング",
     "crosses": 6,
     "completed": 1,
     "completed_rate": 0.167,
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
+   },
+   {
+    "condition": "Yua Sasai（ノジマ）・ストレート",
+    "crosses": 5,
+    "completed": 0,
+    "completed_rate": 0.0,
     "xg_sum": 0.0,
     "xg_per_cross": 0.0
    },
@@ -1154,36 +1215,12 @@
     "xg_per_cross": 0.0072
    },
    {
-    "condition": "Emma Viklund（ノジマ）・ストレート",
-    "crosses": 5,
-    "completed": 2,
-    "completed_rate": 0.4,
-    "xg_sum": 0.517,
-    "xg_per_cross": 0.1034
-   },
-   {
-    "condition": "Miho Kamogawa（ノジマ）・アウトスイング",
-    "crosses": 5,
-    "completed": 1,
-    "completed_rate": 0.2,
-    "xg_sum": 0.127,
-    "xg_per_cross": 0.0254
-   },
-   {
     "condition": "Miki Ito（相手）・インスイング",
     "crosses": 5,
     "completed": 1,
     "completed_rate": 0.2,
     "xg_sum": 0.094,
     "xg_per_cross": 0.0188
-   },
-   {
-    "condition": "Yua Sasai（ノジマ）・ストレート",
-    "crosses": 4,
-    "completed": 0,
-    "completed_rate": 0.0,
-    "xg_sum": 0.0,
-    "xg_per_cross": 0.0
    },
    {
     "condition": "Yurara Hamada（ノジマ）・アウトスイング",
@@ -1194,6 +1231,14 @@
     "xg_per_cross": 0.0323
    },
    {
+    "condition": "Yurara Hamada（ノジマ）・分類不可",
+    "crosses": 4,
+    "completed": 0,
+    "completed_rate": 0.0,
+    "xg_sum": 0.0,
+    "xg_per_cross": 0.0
+   },
+   {
     "condition": "Shuka Kitahara（ノジマ）・ストレート",
     "crosses": 4,
     "completed": 3,
@@ -1202,20 +1247,20 @@
     "xg_per_cross": 0.0077
    },
    {
+    "condition": "Miho Kamogawa（ノジマ）・分類不可",
+    "crosses": 4,
+    "completed": 0,
+    "completed_rate": 0.0,
+    "xg_sum": 0.344,
+    "xg_per_cross": 0.086
+   },
+   {
     "condition": "Moe Tomoe（ノジマ）・ストレート",
     "crosses": 3,
     "completed": 1,
     "completed_rate": 0.333,
     "xg_sum": 0.112,
     "xg_per_cross": 0.0373
-   },
-   {
-    "condition": "Miho Kamogawa（ノジマ）・分類不可",
-    "crosses": 3,
-    "completed": 0,
-    "completed_rate": 0.0,
-    "xg_sum": 0.344,
-    "xg_per_cross": 0.1147
    },
    {
     "condition": "Yuna Hazekawa（ノジマ）・インスイング",
@@ -1232,14 +1277,6 @@
     "completed_rate": 1.0,
     "xg_sum": 0.086,
     "xg_per_cross": 0.043
-   },
-   {
-    "condition": "Yurara Hamada（ノジマ）・分類不可",
-    "crosses": 2,
-    "completed": 0,
-    "completed_rate": 0.0,
-    "xg_sum": 0.0,
-    "xg_per_cross": 0.0
    },
    {
     "condition": "Miho Kamogawa（ノジマ）・インスイング",
@@ -1333,19 +1370,19 @@
   "swing_unclassified_reasons": [
    {
     "condition": "未実現（着地点が確認できない）",
-    "crosses": 131,
+    "crosses": 143,
     "completed": 0,
     "completed_rate": 0.0,
-    "xg_sum": 0.629,
-    "xg_per_cross": 0.0048
+    "xg_sum": 0.637,
+    "xg_per_cross": 0.0045
    },
    {
     "condition": "ゴール中央が弦上（参照方向が定まらない）",
-    "crosses": 2,
+    "crosses": 3,
     "completed": 0,
     "completed_rate": 0.0,
     "xg_sum": 0.07,
-    "xg_per_cross": 0.035
+    "xg_per_cross": 0.0233
    },
    {
     "condition": "軌跡点不足（3点未満）",
@@ -1358,54 +1395,54 @@
   ],
   "swing_results": {
    "インスイング": {
-    "crosses": 237,
-    "arrived_in_box": 211,
-    "completed": 48,
-    "attributed_shots": 46,
-    "attributed_goals": 7,
-    "xg_sum": 8.14
+    "crosses": 251,
+    "arrived_in_box": 224,
+    "completed": 51,
+    "attributed_shots": 48,
+    "attributed_goals": 8,
+    "xg_sum": 9.128
    },
    "アウトスイング": {
-    "crosses": 105,
-    "arrived_in_box": 103,
-    "completed": 20,
-    "attributed_shots": 17,
-    "attributed_goals": 1,
-    "xg_sum": 2.222
+    "crosses": 118,
+    "arrived_in_box": 116,
+    "completed": 21,
+    "attributed_shots": 19,
+    "attributed_goals": 2,
+    "xg_sum": 2.846
    },
    "ストレート": {
-    "crosses": 63,
-    "arrived_in_box": 63,
-    "completed": 19,
-    "attributed_shots": 21,
-    "attributed_goals": 2,
-    "xg_sum": 3.32
+    "crosses": 70,
+    "arrived_in_box": 70,
+    "completed": 21,
+    "attributed_shots": 24,
+    "attributed_goals": 3,
+    "xg_sum": 3.724
    },
    "分類不可": {
-    "crosses": 134,
-    "arrived_in_box": 3,
+    "crosses": 147,
+    "arrived_in_box": 4,
     "completed": 0,
-    "attributed_shots": 4,
+    "attributed_shots": 5,
     "attributed_goals": 0,
-    "xg_sum": 0.699
+    "xg_sum": 0.707
    }
   }
  },
  "totals": {
-  "crosses": 539,
-  "nojima_open": 248,
-  "opp_open": 167,
-  "corners": 104,
+  "crosses": 586,
+  "nojima_open": 266,
+  "opp_open": 185,
+  "corners": 115,
   "fk": 20,
   "nojima_fk": 14,
   "opp_fk": 6,
-  "ambiguous": 60,
-  "box_end_measurable": 408,
-  "end_unrealized": 131,
-  "attributed_shots": 88,
-  "attributed_goals": 10,
-  "swing_classified": 405,
+  "ambiguous": 62,
+  "box_end_measurable": 443,
+  "end_unrealized": 143,
+  "attributed_shots": 96,
+  "attributed_goals": 13,
+  "swing_classified": 439,
   "swing_threshold_m": 0.5,
-  "xg_attributed_total": 14.381
+  "xg_attributed_total": 16.405
  }
 }

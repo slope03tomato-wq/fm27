@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>試合後分析レポート RB大宮戦 2029-11-18</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #0d1526; }
+  .slide { width: 1280px; height: 720px; padding: 44px 60px; page-break-after: always; position: relative;
+           background: linear-gradient(135deg, #101c38 0%, #16294f 70%, #1b325e 100%); color: #eef2f9; overflow: hidden; }
+  .slide::after { content: ""; position: absolute; left: 0; top: 0; width: 10px; height: 100%; background: #c9a227; }
+  .kicker { color: #c9a227; font-size: 16px; letter-spacing: 3px; font-weight: 700; margin-bottom: 8px; }
+  h1 { font-size: 50px; line-height: 1.25; margin-bottom: 14px; }
+  h2 { font-size: 34px; line-height: 1.3; margin-bottom: 18px; border-bottom: 3px solid #c9a227; padding-bottom: 10px; }
+  p, li { font-size: 21px; line-height: 1.6; }
+  ul { margin-left: 26px; }
+  li { margin-bottom: 8px; }
+  .big { font-size: 28px; font-weight: 700; }
+  .gold { color: #e8c84a; }
+  .muted { color: #a9b8d0; font-size: 18px; }
+  .score { font-size: 108px; font-weight: 800; letter-spacing: 2px; margin: 18px 0 4px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 6px; }
+  th, td { border: 1px solid #3d5480; padding: 8px 12px; font-size: 20px; text-align: center; }
+  th { background: #22386a; color: #fff; }
+  td:first-child, th:first-child { text-align: left; }
+  .verdict { display: inline-block; background: #c9a227; color: #101c38; font-weight: 800; padding: 4px 16px; border-radius: 6px; font-size: 20px; margin-bottom: 12px; }
+  .verdict.gray { background: #5a6c8c; color: #eef2f9; }
+  .foot { position: absolute; bottom: 22px; left: 60px; right: 60px; color: #7e90b3; font-size: 15px; border-top: 1px solid #33477a; padding-top: 8px; }
+  .two { display: flex; gap: 36px; }
+  .two > div { flex: 1; }
+  .kpis { display: flex; gap: 18px; margin-top: 20px; }
+  .kpi { flex: 1; background: #1d2f57; border: 1px solid #3d5480; border-top: 5px solid #c9a227; border-radius: 8px; padding: 14px 10px; text-align: center; }
+  .kpi .v { font-size: 40px; font-weight: 800; color: #fff; }
+  .kpi .k { font-size: 16px; color: #a9b8d0; margin-top: 4px; }
+  .barrow { display: flex; align-items: center; margin-bottom: 12px; }
+  .barlab { width: 300px; font-size: 19px; }
+  .bartrack { flex: 1; background: #22386a; height: 26px; border-radius: 4px; }
+  .barfill { height: 26px; border-radius: 4px; }
+  .barval { width: 110px; font-size: 19px; font-weight: 700; margin-left: 12px; }
+  svg text { font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; }
+  .fig { text-align: center; }
+  .figcap { color: #a9b8d0; font-size: 16px; margin-top: 6px; text-align: left; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="kicker">試合後分析レポート ｜ WEリーグ 第9節</div>
+  <h1>RB大宮アルディージャWOMEN 戦<br>試合後分析</h1>
+  <div class="score">大宮 3 - 1 ノジマ</div>
+  <p class="big">2029年11月18日（日）・NACK5スタジアム大宮（アウェイ）</p>
+  <div class="kpis">
+    <div class="kpi"><div class="v">1.454</div><div class="k">ノジマ xG（10本）</div></div>
+    <div class="kpi"><div class="v">1.565</div><div class="k">大宮 xG（8本）</div></div>
+    <div class="kpi"><div class="v">70<span style="font-size:22px"> 対 </span>54</div><div class="k">ファイナルサード到達（ノジマ対大宮）</div></div>
+    <div class="kpi"><div class="v">16.7%</div><div class="k">大宮クロス成功率（3/18）</div></div>
+    <div class="kpi"><div class="v">47.1%</div><div class="k">ノジマ保持率（フレーム比）</div></div>
+  </div>
+  <p style="margin-top:20px;">到達局面では上回りながら、決定機の質と右クロス1本で差がついた敗戦。試合前に立てた検証6件のうち、測れる4件を実測で判定した。</p>
+  <div class="foot">数値はすべて .fmlens 実測（FORMAT.md第9節の定義、セットプレー除外・xGはシュート単位帰属）。図の位置・軌跡は replay JSON の実測座標から描いている。選手同定は実スタメン画面が未受領のためスロット表記とし、推測で名前を付けていない。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">結論</div>
+  <h2>負けの構造は「到達量」ではなく「到達の質」</h2>
+  <ul>
+    <li>ファイナルサード到達はノジマ <span class="gold">70局面</span> 対 大宮54。量では勝っていた</li>
+    <li>ところが xG はノジマ 1.454 対 大宮 <span class="gold">1.565</span>。大宮は少ない到達を大きな機会に変えた</li>
+    <li>分岐点は22:49の失点。右クロスから xG <span class="gold">0.732</span> の決定機を決められた（この試合最大の単一xG）</li>
+    <li>大宮のクロス成功率は 3/18＝<span class="gold">16.7%</span> と低く、試合前の見立て（18%以下が常態）は再現。ただし3点のうち1点にクロスが絡んだ</li>
+    <li>ノジマの得点は86:04、77分投入の交代選手。終盤の交代は機能したが、75分以降の保持率は35.8%まで落ちていた</li>
+  </ul>
+  <div class="foot">スコアで仮説を判定しない原則どおり、以下の判定はすべて局面単位の実測に基づく。戦術設定の変更判断は本レポートでは行わない（決定C）。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">試合の事実</div>
+  <h2>基本スタッツの比較（バーは同一尺度）</h2>
+  <div class="barrow"><div class="barlab">xG ノジマ</div><div class="bartrack"><div class="barfill" style="width:91%;background:#E8C84A"></div></div><div class="barval">1.454</div></div><div class="barrow"><div class="barlab">xG 大宮</div><div class="bartrack"><div class="barfill" style="width:98%;background:#E88A8A"></div></div><div class="barval">1.565</div></div><div class="barrow"><div class="barlab">ファイナルサード到達 ノジマ</div><div class="bartrack"><div class="barfill" style="width:100%;background:#E8C84A"></div></div><div class="barval">70局面</div></div><div class="barrow"><div class="barlab">ファイナルサード到達 大宮</div><div class="bartrack"><div class="barfill" style="width:77%;background:#E88A8A"></div></div><div class="barval">54局面</div></div><div class="barrow"><div class="barlab">シュート ノジマ</div><div class="bartrack"><div class="barfill" style="width:100%;background:#E8C84A"></div></div><div class="barval">10本</div></div><div class="barrow"><div class="barlab">シュート 大宮</div><div class="bartrack"><div class="barfill" style="width:80%;background:#E88A8A"></div></div><div class="barval">8本</div></div>
+  <table style="margin-top:14px;">
+    <tr><th></th><th>ノジマ</th><th>大宮</th></tr>
+    <tr><td>得点</td><td>1</td><td>3</td></tr>
+    <tr><td>パス</td><td>501</td><td>712</td></tr>
+    <tr><td>クロス全試行（完了）</td><td>26（2）</td><td>21（4）</td></tr>
+    <tr><td>コーナー</td><td>8</td><td>6</td></tr>
+  </table>
+  <p class="muted" style="margin-top:12px;">記録の欠けなし（フレーム23,242本、欠け区間0）。保持率は possession フレーム比で公式値ではない。</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">平均位置（前半）</div>
+  <h2>両チームの平均位置：大宮の前線がノジマ陣内寄り</h2>
+  <div class="fig"><svg width="1150" height="416" viewBox="0 0 1050 380">
+<rect x="0" y="0" width="1050" height="380" fill="#2E5D3A"/>
+<rect x="20" y="20" width="1010" height="340" fill="none" stroke="#fff" stroke-width="2"/>
+<line x1="525" y1="20" x2="525" y2="360" stroke="#fff" stroke-width="2"/>
+<circle cx="525" cy="190" r="55" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="870" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="970" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<circle cx="138.8" cy="192.7" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="138.8" y="197.7" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">0</text>
+<circle cx="437.4" cy="272.7" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="437.4" y="277.7" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="347.2" cy="220.9" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="347.2" y="225.9" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="344.9" cy="163.5" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="344.9" y="168.5" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="408.3" cy="115.7" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="408.3" y="120.7" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+<circle cx="435.2" cy="212.1" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="435.2" y="217.1" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+<circle cx="431.6" cy="167.1" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="431.6" y="172.1" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">6</text>
+<circle cx="536.8" cy="274.0" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="536.8" y="279.0" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">7</text>
+<circle cx="541.7" cy="216.9" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="541.7" y="221.9" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">8</text>
+<circle cx="527.8" cy="134.4" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="527.8" y="139.4" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">9</text>
+<circle cx="596.0" cy="179.8" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="596.0" y="184.8" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">10</text>
+<circle cx="977.8" cy="187.5" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="977.8" y="192.5" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">15</text>
+<circle cx="599.4" cy="117.3" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="599.4" y="122.3" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">16</text>
+<circle cx="649.9" cy="160.8" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="649.9" y="165.8" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">17</text>
+<circle cx="648.1" cy="220.4" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="648.1" y="225.4" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">18</text>
+<circle cx="559.6" cy="273.1" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="559.6" y="278.1" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">19</text>
+<circle cx="532.7" cy="210.9" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="532.7" y="215.9" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">20</text>
+<circle cx="481.0" cy="168.6" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="481.0" y="173.6" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">21</text>
+<circle cx="583.6" cy="194.7" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="583.6" y="199.7" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">22</text>
+<circle cx="440.7" cy="118.6" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="440.7" y="123.6" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">23</text>
+<circle cx="433.7" cy="250.2" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="433.7" y="255.2" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">24</text>
+<circle cx="418.8" cy="192.7" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="418.8" y="197.7" fill="#101c38" font-size="13" font-weight="bold" text-anchor="middle">25</text><text x="30" y="48" fill="#fff" font-size="16">大宮（赤）の攻撃方向 →（前半）</text><text x="1020" y="48" fill="#fff" font-size="16" text-anchor="end">●大宮 ○ノジマ（金）</text>
+</svg></div>
+  <p class="figcap">前半の平均位置（replay JSON実測、数字はスロット番号）。大宮のST（10番スロット）は平均位置がノジマ陣内側に入り、2得点した。ノジマは全体に自陣寄りで、到達70局面の割に平均位置が上がらなかった＝到達が一過性で、陣内での滞留が短かった傍証。</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">得点シーン 1/2</div>
+  <h2>大宮の2失点目までの軌跡（実測のボール経路）</h2>
+  <div class="two">
+    <div class="fig"><svg width="560" height="433" viewBox="610 20 440 340">
+<rect x="0" y="0" width="1050" height="380" fill="#2E5D3A"/>
+<rect x="20" y="20" width="1010" height="340" fill="none" stroke="#fff" stroke-width="2"/>
+<line x1="525" y1="20" x2="525" y2="360" stroke="#fff" stroke-width="2"/>
+<circle cx="525" cy="190" r="55" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="870" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="970" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<polyline points="1044.9,357.4 1044.9,357.4 1044.9,357.4 1044.9,357.4 1044.9,357.4 1044.9,357.4 1044.9,357.4 1033.3,301.8 1015.9,254.6 995.2,215.7 976.7,216.6 959.1,217.3 942.3,218.1 966.6,214.4 1003.9,208.3 1037.4,201.8 1066.8,200.9" fill="none" stroke="#E88A8A" stroke-width="6"/><circle cx="1066.8" cy="200.9" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="640" y="70" fill="#fff" font-size="19" font-weight="bold">19:38 大宮1点目（こぼれ・xG0.004）</text>
+</svg></div>
+    <div class="fig"><svg width="560" height="433" viewBox="610 20 440 340">
+<rect x="0" y="0" width="1050" height="380" fill="#2E5D3A"/>
+<rect x="20" y="20" width="1010" height="340" fill="none" stroke="#fff" stroke-width="2"/>
+<line x1="525" y1="20" x2="525" y2="360" stroke="#fff" stroke-width="2"/>
+<circle cx="525" cy="190" r="55" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="870" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="970" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<polyline points="721.1,313.7 731.5,327.6 722.4,327.6 679.8,342.2 649.7,352.7 668.9,351.6 691.6,351.6 753.9,341.3 818.3,328.4 868.1,318.4 908.8,310.1 942.8,303.3 971.4,297.5 997.8,292.2 1005.1,248.5 1004.0,210.2 1055.8,189.0" fill="none" stroke="#E88A8A" stroke-width="6"/><circle cx="1055.8" cy="189.0" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="640" y="70" fill="#fff" font-size="19" font-weight="bold">22:49 大宮2点目（右クロス・xG0.732）</text>
+</svg></div>
+  </div>
+  <p class="figcap">各図はゴール前8秒間のボールの実測軌跡（線）とゴール位置（丸）。左: 19:38は供給イベントなしのこぼれが xG0.004 のシュートに。右: 22:49は右サイドからのクロスが中央で合わさった、この試合最大の決定機。</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">得点シーン 2/2</div>
+  <h2>3点目と、ノジマの反撃</h2>
+  <div class="two">
+    <div class="fig"><svg width="560" height="433" viewBox="0 20 440 340">
+<rect x="0" y="0" width="1050" height="380" fill="#2E5D3A"/>
+<rect x="20" y="20" width="1010" height="340" fill="none" stroke="#fff" stroke-width="2"/>
+<line x1="525" y1="20" x2="525" y2="360" stroke="#fff" stroke-width="2"/>
+<circle cx="525" cy="190" r="55" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="870" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="970" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<polyline points="525.9,253.8 517.9,272.9 477.3,272.9 445.9,272.9 411.6,270.5 374.8,266.3 347.1,263.2 321.7,264.3 292.3,243.6 262.1,204.3 242.5,168.7 231.6,138.2 225.3,142.0 215.8,153.3 203.7,169.7 95.7,168.2 -3.2,173.4" fill="none" stroke="#E88A8A" stroke-width="6"/><circle cx="-3.2" cy="173.4" r="13" fill="#E88A8A" stroke="#fff" stroke-width="2"/><text x="30" y="70" fill="#fff" font-size="19" font-weight="bold">58:24 大宮3点目（パス供給・xG0.066）</text>
+</svg></div>
+    <div class="fig"><svg width="560" height="433" viewBox="610 20 440 340">
+<rect x="0" y="0" width="1050" height="380" fill="#2E5D3A"/>
+<rect x="20" y="20" width="1010" height="340" fill="none" stroke="#fff" stroke-width="2"/>
+<line x1="525" y1="20" x2="525" y2="360" stroke="#fff" stroke-width="2"/>
+<circle cx="525" cy="190" r="55" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="870" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="970" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<polyline points="706.5,110.0 762.4,112.7 810.2,115.0 850.4,117.1 883.9,118.8 911.7,120.2 945.5,119.5 980.4,117.1 1006.1,115.3 1031.1,113.8 1035.8,110.2 1032.9,107.7 1015.6,110.0 998.2,112.9 987.8,146.7 990.5,197.9 1074.2,199.7" fill="none" stroke="#E8C84A" stroke-width="6"/><circle cx="1074.2" cy="199.7" r="13" fill="#E8C84A" stroke="#fff" stroke-width="2"/><text x="640" y="70" fill="#fff" font-size="19" font-weight="bold">86:04 ノジマ得点（交代選手・xG0.593）</text>
+</svg></div>
+  </div>
+  <p class="figcap">左: 58:24、大宮の前線スロット同士のパス交換から（xG0.066）。右: 86:04、ノジマは77分投入の交代選手が xG0.593 の機会を決めた。後半は攻守が入れ替わるため図の攻撃方向は前半と逆になる。</p>
+</section>
+<section class="slide">
+  <div class="kicker">検証1 ｜ C-20</div>
+  <h2>大宮の得点は中央集中か、クロスと結びつくか</h2>
+  <div class="verdict">部分的に再現（同定待ちで保留付き）</div>
+  <div class="two">
+    <div>
+      <p class="big" style="margin-bottom:10px;">クロスの蹴り出しレーン（大宮・全18本）</p>
+      <div class="barrow"><div class="barlab">右ワイド</div><div class="bartrack"><div class="barfill" style="width:61%;background:#7fa8d8"></div></div><div class="barval">11本</div></div><div class="barrow"><div class="barlab">左ワイド</div><div class="bartrack"><div class="barfill" style="width:22%;background:#7fa8d8"></div></div><div class="barval">4本</div></div><div class="barrow"><div class="barlab">右ハーフスペース</div><div class="bartrack"><div class="barfill" style="width:11%;background:#7fa8d8"></div></div><div class="barval">2本</div></div><div class="barrow"><div class="barlab">左ハーフスペース</div><div class="bartrack"><div class="barfill" style="width:6%;background:#7fa8d8"></div></div><div class="barval">1本</div></div>
+      <p>成功は3本（16.7%）。右ワイドが18本中11本と、供給は右に偏っていた。</p>
+    </div>
+    <div>
+      <ul>
+        <li>得点3の経路は クロス1・パス1・供給なし1。クロスが主経路とは言えないが、最大の決定機（xG0.732）は右クロスから</li>
+        <li>2得点した前線スロットは予想布陣のST（Kadowaki）の位置。ただし実スタメン未受領のため「中央3人の割合」は同定完了まで保留</li>
+        <li>C-20は台帳へこの1試合分を明細単位で追加済み。進級・解決の判定はしない</li>
+      </ul>
+    </div>
+  </div>
+  <p class="muted">定義差の明記: 材料側の成功率は公式スタッツの数え方、こちらはfmlens定義（受け手に届いたか）。両定義を併記し、混ぜていない。</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">検証2 ｜ C-21 ／ 検証3 ｜ C-22</div>
+  <h2>交代選手と決定機の観察</h2>
+  <div class="two">
+    <div>
+      <div class="verdict gray">V2 同定未了（記録は完了）</div>
+      <ul>
+        <li>大宮の交代投入は4人: 58:39（後方）、72:18（前線・中盤）、86:16（後方）</li>
+        <li>交代選手全員のシュートは <span class="gold">0本</span>、得点関与なし。「交代選手が終盤の得点源」はこの試合では起きなかった</li>
+        <li>72:18投入の前線スロットが Nishio の候補だが、実スタメンなしに名前は付けない</li>
+        <li>逆にノジマ側は77分投入の選手が86:04に得点した</li>
+      </ul>
+    </div>
+    <div>
+      <div class="verdict gray">V3 観察の登録のみ</div>
+      <ul>
+        <li>決定機数は公式スタッツ画面が正本で、.fmlens からは数えない。画面が未受領のため「測れない」と記録</li>
+        <li>対応の記録: 大宮はシュート8本・xG 1.565 で3得点。うち1点は xG 0.004 のシュートから</li>
+        <li>C-22 の観察方向と矛盾しない試合だったが、決定力の評価には使わない</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="kicker">検証4 ｜ 右サイド</div>
+  <h2>大宮の右からの供給はどれだけ来たか</h2>
+  <div class="verdict">右が主供給源だった（対象選手は同定待ち）</div>
+  <ul>
+    <li>右サイド（ファイナルサード）からの供給は、中盤スロットの <span class="gold">7本（届いた2本）</span> が最多で、その1本が22:49の失点のアシストになった</li>
+    <li>試合前の論点だった Oshima 不在／Uzawa 未確定の影響は、実スタメン未受領のため個人単位では判定できない。ただし「右が細る」という展開にはならなかった</li>
+    <li>ノジマの左サイド守備（Nagao の側）が受けた量として、次の対戦に向けた材料になる</li>
+  </ul>
+  <p class="big" style="margin:16px 0 10px;">時間帯別のノジマ保持率（フレーム比）</p>
+  <div class="barrow"><div class="barlab">0-15分</div><div class="bartrack"><div class="barfill" style="width:56%;background:#E8C84A"></div></div><div class="barval">56.5%</div></div><div class="barrow"><div class="barlab">15-30分</div><div class="bartrack"><div class="barfill" style="width:50%;background:#E8C84A"></div></div><div class="barval">50.4%</div></div><div class="barrow"><div class="barlab">30-45分</div><div class="bartrack"><div class="barfill" style="width:43%;background:#E8C84A"></div></div><div class="barval">42.7%</div></div><div class="barrow"><div class="barlab">45-60分</div><div class="bartrack"><div class="barfill" style="width:48%;background:#E8C84A"></div></div><div class="barval">48.3%</div></div><div class="barrow"><div class="barlab">60-75分</div><div class="bartrack"><div class="barfill" style="width:51%;background:#E8C84A"></div></div><div class="barval">51.2%</div></div><div class="barrow"><div class="barlab">75-90分</div><div class="bartrack"><div class="barfill" style="width:36%;background:#E88A8A"></div></div><div class="barval">35.8%</div></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">検証5・6 ／ TI-07</div>
+  <h2>設定まわりの扱い</h2>
+  <ul>
+    <li>検証5（マーク常に）・検証6（GKプレス常に）は、戦術提案候補1・2を<span class="gold">採用しなかった</span>ため集計対象外（試合前の判定どおり）</li>
+    <li>TI-07（GK配球の配球先指定への一本化）は本試合から適用の決定済み。適用の実測確認は GK 配球の行き先集計が別途必要なため、本レポートでは「適用前提・効果測定は次回以降」とする</li>
+    <li>セットプレーは現行維持（2026-12-24決定どおり変更なし）</li>
+  </ul>
+  <div class="foot">戦術変更の有無の一言（現行維持で90分か、途中で変えたか）は、とまくんからもらえると記録が閉じます。</div>
+</section>
+
+<section class="slide">
+  <div class="kicker">予想との照合</div>
+  <h2>試合前の読みはどこまで当たったか</h2>
+  <div class="two">
+    <div>
+      <p class="big gold">当たった点</p>
+      <ul>
+        <li>クロス成功率の低さ（予想: 18%以下が常態 → 実測 16.7%）</li>
+        <li>得点の中心が前線の選手に寄る形（前線スロットが2得点）</li>
+        <li>大宮の得点経路がクロス一辺倒ではないこと</li>
+      </ul>
+    </div>
+    <div>
+      <p class="big gold">外れた・想定外だった点</p>
+      <ul>
+        <li>右サイドは「不在・未確定で細る」どころか主供給源だった（クロス11/18本が右ワイドから）</li>
+        <li>最大の決定機は右クロスから生まれた。クロス封じの優先度は想定より上げてよい</li>
+        <li>開催地の前提（ノジマのホーム）は誤りで、実際は大宮ホーム（NACK5）だった。試合前資料の前提ミスとして訂正する</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="slide">
+  <div class="kicker">ノジマ側の論点</div>
+  <h2>自チームで残った課題</h2>
+  <ul>
+    <li>到達70局面に対して xG 1.454。到達を決定機に変える質が大宮との差になった</li>
+    <li>シュート10本のうちスコア状態「同点」でのシュートは1本だけ。先制されるまでの作りが薄かった（最初の失点は19:38）</li>
+    <li>75分以降の保持率35.8%は全時間帯で最低。1点を追う時間帯に保持が続かなかった</li>
+    <li>交代は機能した面もある: 77分投入の選手が86:04に得点（xG 0.593）。5人の交代を全て使い切った</li>
+    <li>失点は 19:38（こぼれ）・22:49（右クロス）・58:24（パス）。前半の3分間2失点が試合を決めた</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="kicker">未検証・不足データ</div>
+  <h2>推測で埋めていないもの</h2>
+  <ul>
+    <li>選手の実名同定（得点者・Nishio・右サイド対象選手）: 実スタメン＋交代の画面が未受領。同定でき次第、名簿を作って再集計する</li>
+    <li>決定機数（V3）: 公式スタッツ画面が必要。未受領のため「測れない」で記録</li>
+    <li>戦術変更の有無: TI-07の適用含め、とまくんの一言待ち</li>
+    <li>Uzawa の出場可否・Oshima の復帰: 実スタメンで確定するはずが、画面未受領のため未確定のまま</li>
+    <li>Hasuwa の故障内容、Janež の所在、Marin／Mika Onozuka の同定: 従来どおり未確認</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="kicker">次節の情報</div>
+  <h2>次は首位争いの直接対決、INAC神戸戦</h2>
+  <div class="fig"><svg width="1150" height="416" viewBox="0 0 1050 380">
+<rect x="0" y="0" width="1050" height="380" fill="#2E5D3A"/>
+<rect x="20" y="20" width="1010" height="340" fill="none" stroke="#fff" stroke-width="2"/>
+<line x1="525" y1="20" x2="525" y2="360" stroke="#fff" stroke-width="2"/>
+<circle cx="525" cy="190" r="55" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="870" y="85" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="20" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<rect x="970" y="128" width="60" height="124" fill="none" stroke="#fff" stroke-width="2"/>
+<circle cx="70" cy="190" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="70" y="232" fill="#fff" font-size="15" text-anchor="middle">Miyaji</text><text x="70" y="250" fill="#a9b8d0" font-size="12" text-anchor="middle">GK</text><circle cx="230" cy="60" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="230" y="102" fill="#fff" font-size="15" text-anchor="middle">Kitamura</text><text x="230" y="120" fill="#a9b8d0" font-size="12" text-anchor="middle">DFL</text><circle cx="215" cy="145" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="215" y="187" fill="#fff" font-size="15" text-anchor="middle">Ide</text><text x="215" y="205" fill="#a9b8d0" font-size="12" text-anchor="middle">DFC</text><circle cx="215" cy="235" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="215" y="277" fill="#fff" font-size="15" text-anchor="middle">Miyake</text><text x="215" y="295" fill="#a9b8d0" font-size="12" text-anchor="middle">DFC</text><circle cx="230" cy="320" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="230" y="362" fill="#fff" font-size="15" text-anchor="middle">Mizuno</text><text x="230" y="380" fill="#a9b8d0" font-size="12" text-anchor="middle">DFR</text><circle cx="360" cy="190" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="360" y="232" fill="#fff" font-size="15" text-anchor="middle">Kimura</text><text x="360" y="250" fill="#a9b8d0" font-size="12" text-anchor="middle">DM</text><circle cx="520" cy="120" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="520" y="162" fill="#fff" font-size="15" text-anchor="middle">Hayashi</text><text x="520" y="180" fill="#a9b8d0" font-size="12" text-anchor="middle">MF</text><circle cx="520" cy="260" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="520" y="302" fill="#fff" font-size="15" text-anchor="middle">Ota</text><text x="520" y="320" fill="#a9b8d0" font-size="12" text-anchor="middle">MF</text><circle cx="700" cy="80" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="700" y="122" fill="#fff" font-size="15" text-anchor="middle">Trøan</text><text x="700" y="140" fill="#a9b8d0" font-size="12" text-anchor="middle">AMR</text><circle cx="700" cy="300" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="700" y="342" fill="#fff" font-size="15" text-anchor="middle">Yumura</text><text x="700" y="360" fill="#a9b8d0" font-size="12" text-anchor="middle">AML</text><circle cx="880" cy="190" r="17" fill="#B03A3A" stroke="#fff" stroke-width="2"/><text x="880" y="232" fill="#fff" font-size="15" text-anchor="middle">Ueno</text><text x="880" y="250" fill="#a9b8d0" font-size="12" text-anchor="middle">ST・14得点</text><text x="30" y="48" fill="#fff" font-size="16">INAC予想布陣 4-1-2-2-1（対戦相手画面より）</text><text x="1020" y="48" fill="#fff" font-size="15" text-anchor="end">Kuwahara（アシスト10）は鼠径部の張りで出場微妙</text>
+</svg></div>
+  <ul style="margin-top:10px;">
+    <li><span class="gold">2029年11月21日（水）15:00、ホーム・相模原ギオンスタジアム</span>（ゲーム内では本日）。INAC 2位・勝点21、ノジマ 4位・勝点18。勝てば勝点で並ぶ</li>
+    <li>INACの直近リーグ: 大宮に 1-0（11/14、Kimura の89分弾）、エルフェンに 4-2（11/17）。得点源は Ueno（14得点）、アシストは Aikawa（12）・Kuwahara（10）</li>
+    <li>アシスタントの助言: 「Mali Trøan を絶えず密着マークすれば優位に立てる」。ノジマは Kitahara（手首の骨折）が引き続き欠場</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="kicker">順位表</div>
+  <h2>WEリーグ 第9節終了時点</h2>
+  <table>
+    <tr><th>順位</th><th>チーム</th><th>試合</th><th>勝</th><th>分</th><th>負</th><th>差</th><th>勝点</th></tr>
+    <tr><td>1</td><td>日テレ・東京ヴェルディベレーザ</td><td>9</td><td>7</td><td>2</td><td>0</td><td>+14</td><td>23</td></tr>
+    <tr><td>2</td><td>INAC神戸レオネッサ</td><td>9</td><td>7</td><td>0</td><td>2</td><td>+8</td><td>21</td></tr>
+    <tr><td>3</td><td>ジェフ千葉レディース</td><td>9</td><td>6</td><td>1</td><td>2</td><td>+4</td><td>19</td></tr>
+    <tr><td>4</td><td class="gold">ノジマステラ神奈川相模原</td><td>9</td><td>6</td><td>0</td><td>3</td><td>+6</td><td>18</td></tr>
+    <tr><td>5</td><td>RB大宮アルディージャWOMEN</td><td>9</td><td>4</td><td>3</td><td>2</td><td>+6</td><td>15</td></tr>
+    <tr><td>6</td><td>マイナビ仙台レディース</td><td>9</td><td>3</td><td>3</td><td>3</td><td>+1</td><td>12</td></tr>
+  </table>
+  <p class="muted" style="margin-top:14px;">第9節の他結果: 新潟 1-1 長野／ベレーザ 1-0 千葉／仙台 2-0 浦和／INAC 4-2 エルフェン／セレッソ 0-0 広島。ノジマは第8節終了時点の2位から4位へ後退。</p>
+  <div class="foot">出典: 試合後の順位表画面（2029-11-21時点表示）。クラシエカップ順位は本レポートの対象外（対象はリーグ戦）。</div>
+</section>
+
+</body>
+</html>

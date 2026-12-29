@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>RB大宮戦 試合前分析レポート（ゲーム内2029-11-18）</title>
+<style>
+@page { size: 297mm 167mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Hiragino Kaku Gothic ProN", "Noto Sans CJK JP", sans-serif; }
+.slide { width: 297mm; height: 167mm; page-break-after: always; background: #0b1e3a; color: #eef3fa; padding: 12mm 14mm; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+h1 { font-size: 30pt; line-height: 1.25; color: #fff; }
+h2 { font-size: 21pt; line-height: 1.3; color: #fff; border-left: 3.5mm solid #d4af37; padding-left: 5mm; margin-bottom: 6mm; }
+h3 { font-size: 13.5pt; color: #9fc2e8; margin: 4mm 0 2mm; }
+p, li { font-size: 12pt; line-height: 1.65; }
+ul { margin-left: 6mm; }
+li { margin-bottom: 1.6mm; }
+.sub { color: #9fc2e8; font-size: 12.5pt; }
+.gold { color: #d4af37; font-weight: bold; }
+.big { font-size: 15pt; }
+table { border-collapse: collapse; width: 100%; margin-top: 3mm; }
+th, td { border: 0.3mm solid #33507c; padding: 1.8mm 3mm; font-size: 11pt; text-align: left; }
+th { background: #16305a; color: #cfe2f7; }
+td.n, th.n { text-align: center; }
+.card { background: #12294d; border: 0.3mm solid #33507c; border-radius: 2mm; padding: 4mm 5mm; }
+.cols { display: flex; gap: 6mm; }
+.col { flex: 1; }
+.foot { position: absolute; bottom: 6mm; left: 14mm; right: 14mm; font-size: 9.5pt; color: #7e97b8; border-top: 0.3mm solid #33507c; padding-top: 2mm; }
+.kpi { font-size: 26pt; color: #d4af37; font-weight: bold; }
+.warn { color: #ff9d7a; font-weight: bold; }
+.ok { color: #8fe3b0; font-weight: bold; }
+.cover { background: linear-gradient(135deg, #0b1e3a 55%, #16305a); }
+.cover .match { font-size: 15pt; color: #9fc2e8; margin-top: 8mm; }
+.concl { margin-top: 9mm; }
+.concl li { font-size: 14.5pt; margin-bottom: 3.5mm; }
+.pitch { background: #14532d; border: 0.4mm solid #e8f5e9; border-radius: 2mm; position: relative; height: 108mm; }
+</style>
+</head>
+<body>
+
+<!-- 1 表紙 -->
+<section class="slide cover">
+  <p class="sub">WEリーグ 2029-30 ／ ノジマステラ神奈川相模原 試合前分析</p>
+  <h1 style="margin-top:6mm;">RB大宮戦の勝ち筋は、<br>中央の3人を消し、右の不在側を固定し、<br>終盤の交代得点を封じること</h1>
+  <p class="match">ゲーム内 2029-11-18 ／ RB大宮アルディージャWOMEN（4-2-3-1予想）</p>
+  <ul class="concl">
+    <li>大宮の得点は <span class="gold">中央3人（Kadowaki・Čule・Hasuwa）で直近7試合15得点中11点</span>。クロスは主経路ではない</li>
+    <li>右サイドは Oshima 故障で供給源が変わる。<span class="gold">相手は Uzawa 予想も出場未確定</span>。先発発表で対象を固定する</li>
+    <li>交代専用の <span class="gold">Nishio が終盤に決める</span>（直近は90分・90+2分）。終盤の交代設計とセットで警戒する</li>
+  </ul>
+  <p class="foot">数値の出典: 相手シート teams/rb-omiya.md（順位表転記・試合スタッツ画面）、Q-250棚卸し、Q-236転記。不確実な点は各スライドに明記する。</p>
+</section>
+
+<!-- 2 決めてほしいこと・確定事項 -->
+<section class="slide">
+  <h2>この試合で適用する設定は確定済み。残る判断は先発発表後の右サイドの固定だけ</h2>
+  <div class="cols">
+    <div class="col card">
+      <h3>適用する（決定済み）</h3>
+      <ul>
+        <li><span class="ok">TI-07: GK配球を「配球先指定」へ一本化</span>（2026-12-24採用）。この試合から適用し、試合後に効きを測定する</li>
+        <li>左SBは <span class="gold">Nagao</span>（Kitahara は手首骨折で欠場中、復帰まで5〜8週）</li>
+        <li>セットプレーは現行維持（2026-12-24決定）</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3>採用しない（現行維持）</h3>
+      <ul>
+        <li>相手指示「MFRのマーク常に」「GKのプレス常に」の2件は、上書き点検で<span class="warn">効いていない疑い側</span>に置かれたため、この試合では入れない</li>
+        <li>特にGKプレスは、大宮GK Craig の配球傾向の事前材料が無い（未確認のまま）</li>
+      </ul>
+    </div>
+  </div>
+  <p style="margin-top:6mm;" class="big">試合当日の判断: 大宮の右（AMR）の先発が Uzawa か代役かを見て、Nagao 側の受け方を固定する。それ以外は事前に決め切れている。</p>
+  <p class="foot">TI-07の測定は試合後検証の検証ポイントと合わせて実施する（手順書・match-sheet は準備済み）。</p>
+</section>
+
+<!-- 3 相手の現在地 -->
+<section class="slide">
+  <h2>大宮はリーグでもカップでも堅い相手。ノジマは両方で上位にいる</h2>
+  <div class="cols">
+    <div class="col">
+      <h3>WEリーグ（2029-10-31時点）</h3>
+      <table>
+        <tr><th>チーム</th><th class="n">順位</th><th class="n">試合</th><th class="n">勝点</th><th>成績</th></tr>
+        <tr><td>ノジマステラ</td><td class="n">2位</td><td class="n">7</td><td class="n">15</td><td>5勝0分2敗</td></tr>
+        <tr><td>RB大宮</td><td class="n">—</td><td class="n">8</td><td class="n">—</td><td>直近5試合 2勝2分1敗（⑦〜⑪）</td></tr>
+      </table>
+      <p style="margin-top:3mm;">大宮のリーグ直近5試合: セレッソ3-0勝／浦和2-0勝／ベレーザ3-3分／新潟1-1分／INAC0-1敗。敗れたINAC戦も xG 0.49・決定機0 と「持っても作れない」負け方だった。</p>
+    </div>
+    <div class="col">
+      <h3>クラシエカップ リーグフェーズ（2029-11-03時点・6試合）</h3>
+      <table>
+        <tr><th>チーム</th><th class="n">順位</th><th class="n">勝点</th><th>成績</th><th class="n">得失</th></tr>
+        <tr><td>INAC神戸</td><td class="n">1位</td><td class="n">15</td><td>—</td><td class="n">—</td></tr>
+        <tr><td>ノジマステラ</td><td class="n">2位</td><td class="n">14</td><td>無敗</td><td class="n">8-2</td></tr>
+        <tr><td>RB大宮</td><td class="n">4位</td><td class="n">12</td><td>3勝1PK勝1PK敗1敗</td><td class="n">9-5</td></tr>
+      </table>
+      <p style="margin-top:3mm;">大宮はカップでも敗戦1つだけ。失点5はノジマ（2）・広島（3）に次ぐ少なさで、大会が変わっても堅さは同じ。リーグとカップの分母は混ぜない。</p>
+    </div>
+  </div>
+  <p class="foot">順位・戦績の正本は順位表の転記。大宮のリーグ順位・勝点は手元の転記に無いため「—」とし、推測で埋めていない。</p>
+</section>
+
+<!-- 4 直近7試合 -->
+<section class="slide">
+  <h2>直近7試合の大宮は「中央で決め、終盤にも決める」。クロス成功率は7試合中5試合で18%以下</h2>
+  <table>
+    <tr><th>日付</th><th>大会</th><th>対戦</th><th class="n">結果</th><th>大宮の得点者</th><th class="n">xG</th><th class="n">決定機</th><th class="n">クロス成功</th></tr>
+    <tr><td>10-07</td><td>カップ</td><td>INAC神戸（A）</td><td class="n">3-3P</td><td>Kadowaki、Čule、Hasuwa</td><td class="n">1.01</td><td class="n">1</td><td class="n">18%</td></tr>
+    <tr><td>10-13</td><td>カップ</td><td>新潟（A）</td><td class="n">3-0勝</td><td>Čule×2、<span class="gold">Nishio（90分）</span></td><td class="n">2.31</td><td class="n">2</td><td class="n">35%</td></tr>
+    <tr><td>10-24</td><td>リーグ</td><td>セレッソ（H）</td><td class="n">3-0勝</td><td>Kadowaki、<span class="gold">Nishio（90+2分）</span>、他1点※</td><td class="n">1.37</td><td class="n">1</td><td class="n">28%</td></tr>
+    <tr><td>10-28</td><td>リーグ</td><td>ベレーザ（A）</td><td class="n">3-3分</td><td>Hasuwa×2、OG</td><td class="n">1.11</td><td class="n">0</td><td class="n">0%</td></tr>
+    <tr><td>10-31</td><td>リーグ</td><td>浦和（H）</td><td class="n">2-0勝</td><td>Kadowaki×2</td><td class="n">0.74</td><td class="n">0</td><td class="n">0%</td></tr>
+    <tr><td>11-10</td><td>リーグ</td><td>新潟（A）</td><td class="n">1-1分</td><td>Kadowaki</td><td class="n">1.80</td><td class="n">4</td><td class="n">14%</td></tr>
+    <tr><td>11-14</td><td>リーグ</td><td>INAC神戸（H）</td><td class="n">0-1敗</td><td>—</td><td class="n">0.49</td><td class="n">0</td><td class="n">18%</td></tr>
+  </table>
+  <p style="margin-top:4mm;">得点内訳（7試合15点）: <span class="gold">Kadowaki 5・Čule 3・Hasuwa 3</span>・Nishio 2・OG 1・未確認 1。xG が低くても決め切る試合（浦和戦 xG0.74で2点）と、量を作っても決まらない試合（千葉戦 xG0.37・決定機0で敗戦）の両方がある。</p>
+  <p class="foot">※セレッソ戦の3点目は画面に得点イベントが無く内訳未確認（残件として保持）。出典: 2029-11-03取り込みの試合スタッツ画面7件（Q-236転記）。</p>
+</section>
+
+<!-- 5 前回対戦 -->
+<section class="slide">
+  <h2>前回対戦はカップで0-0（PK決着）。大宮の形の実例が取れた試合でもある</h2>
+  <div class="cols">
+    <div class="col card">
+      <h3>2029-09-22 クラシエカップ（ノジマホーム）</h3>
+      <ul>
+        <li>スコアレスのまま PK 決着。大宮の失点のしにくさはこの試合でも出た</li>
+        <li>大宮の保持形は 4-2-3-1（下記の予想と同じ骨格）</li>
+        <li><span class="gold">非保持では Čule が下がらず Kadowaki の横へ上がる</span>（4-2-2-2型）。トップ下が落ちてくる前提の守り方は通用しない</li>
+        <li>セットプレーのキッカー実績（この1試合のみ）: CK は Kadowaki 7本・Oshima 2本</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3>割り引いて読む点</h3>
+      <ul>
+        <li>約2か月前の試合で、その後の直近7試合では Hasuwa の中央起用など形が動いている</li>
+        <li>この試合の先発にはいた Oshima が今回は故障で不在。右の形は前回と違う</li>
+        <li>したがって前回対戦は「骨格の確認」に使い、傾向の根拠は直近7試合に置く</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">布陣は .fmlens の戦術ブロック設定記録（Q-059）。1試合の記録であり、既定の形の証明ではない。</p>
+</section>
+<!-- 6 噛み合わせ 保持 -->
+<section class="slide">
+  <h2>大宮の攻撃は Čule を結節点に中央へ集まる。最初の受け渡しが試合を決める</h2>
+  <div class="cols">
+    <div class="col" style="flex:1.25;">
+      <svg viewBox="0 0 520 340" width="100%">
+        <rect x="0" y="0" width="520" height="340" fill="#14532d" stroke="#e8f5e9" stroke-width="2"/>
+        <line x1="260" y1="0" x2="260" y2="340" stroke="#e8f5e9" stroke-width="1"/>
+        <circle cx="260" cy="170" r="42" fill="none" stroke="#e8f5e9" stroke-width="1"/>
+        <rect x="0" y="95" width="70" height="150" fill="none" stroke="#e8f5e9" stroke-width="1"/>
+        <rect x="450" y="95" width="70" height="150" fill="none" stroke="#e8f5e9" stroke-width="1"/>
+        <rect x="330" y="60" width="150" height="220" fill="#d4af37" opacity="0.16"/>
+        <!-- Omiya (attacking right) -->
+        <g fill="#e63946" stroke="#fff" stroke-width="1">
+          <circle cx="40" cy="170" r="11"/><circle cx="130" cy="60" r="11"/><circle cx="120" cy="140" r="11"/><circle cx="120" cy="205" r="11"/><circle cx="130" cy="285" r="11"/>
+          <circle cx="215" cy="130" r="11"/><circle cx="215" cy="215" r="11"/>
+          <circle cx="330" cy="55" r="11"/><circle cx="345" cy="170" r="12"/><circle cx="330" cy="290" r="11"/><circle cx="435" cy="170" r="11"/>
+        </g>
+        <g fill="#fff" font-size="10" text-anchor="middle">
+          <text x="40" y="174">Craig</text><text x="130" y="64">Ogikubo</text><text x="120" y="144">Norimatsu</text><text x="120" y="209">Edri</text><text x="130" y="289">Sato</text>
+          <text x="215" y="134">Makino</text><text x="215" y="219">Yamanochi</text>
+          <text x="330" y="59">Uzawa?</text><text x="345" y="174" font-weight="bold">Čule</text><text x="330" y="294">Pizarro</text><text x="435" y="174">Kadowaki</text>
+        </g>
+        <!-- Nojima (defending) -->
+        <g fill="#3a86ff" stroke="#fff" stroke-width="1">
+          <circle cx="492" cy="170" r="10"/><circle cx="425" cy="70" r="10"/><circle cx="432" cy="140" r="10"/><circle cx="432" cy="205" r="10"/><circle cx="425" cy="280" r="10"/>
+          <circle cx="368" cy="170" r="11"/><circle cx="300" cy="120" r="10"/><circle cx="300" cy="225" r="10"/>
+          <circle cx="238" cy="80" r="10"/><circle cx="238" cy="170" r="10"/><circle cx="238" cy="262" r="10"/>
+        </g>
+        <g fill="#fff" font-size="9.5" text-anchor="middle">
+          <text x="492" y="173">Iwasaki</text><text x="425" y="73">Shimab.</text><text x="432" y="143">Sokolow.</text><text x="432" y="208">Tsutsui</text><text x="425" y="283">Nagao</text>
+          <text x="368" y="174" font-weight="bold">Barreiros</text><text x="300" y="123">Hazekawa</text><text x="300" y="228">Sasai</text>
+          <text x="238" y="83">Tomoe</text><text x="238" y="173">Otake</text><text x="238" y="265">Viklund</text>
+        </g>
+      </svg>
+      <p style="font-size:10pt; color:#9fc2e8;">図: 大宮の保持（左→右へ攻める）×ノジマの非保持（Otake が下がる4-3-3系）。金色は大宮の得点集中エリア（中央）。</p>
+    </div>
+    <div class="col">
+      <h3>見るべき対面関係</h3>
+      <ul>
+        <li><span class="gold">Čule ↔ Barreiros</span>: 中央の結節点。Čule の評価点7.38は予想11人の最高値帯</li>
+        <li><span class="gold">Kadowaki ↔ Tsutsui／Sokolowska</span>: 最前線の決定力。裏と前、両方の受け方を揃える</li>
+        <li><span class="gold">Pizarro ↔ Shimabukuro</span>: その後ろの Sato の前進との縦関係。釣り出されると Sato が空く（仙台戦は Sato のアシストから Pizarro が得点）</li>
+        <li><span class="gold">Uzawa（未確定）↔ Nagao</span>: 不在側の論点。先発発表で固定</li>
+      </ul>
+      <p>大宮の非保持は Čule が前へ出る 4-2-2-2 型（前回対戦の実例）。プレスをかける位置取りはこの形を前提にする。</p>
+    </div>
+  </div>
+  <p class="foot">予想布陣はゲーム側の予想（2029-11-18当日の画面、Q-236転記）。実績ではない。</p>
+</section>
+
+<!-- 7 噛み合わせ 非保持 -->
+<section class="slide">
+  <h2>ノジマの攻め筋は左の前進と中央のライン間。大宮の2DMの間合いを突く</h2>
+  <div class="cols">
+    <div class="col" style="flex:1.25;">
+      <svg viewBox="0 0 520 340" width="100%">
+        <rect x="0" y="0" width="520" height="340" fill="#14532d" stroke="#e8f5e9" stroke-width="2"/>
+        <line x1="260" y1="0" x2="260" y2="340" stroke="#e8f5e9" stroke-width="1"/>
+        <circle cx="260" cy="170" r="42" fill="none" stroke="#e8f5e9" stroke-width="1"/>
+        <rect x="0" y="95" width="70" height="150" fill="none" stroke="#e8f5e9" stroke-width="1"/>
+        <rect x="450" y="95" width="70" height="150" fill="none" stroke="#e8f5e9" stroke-width="1"/>
+        <rect x="255" y="105" width="90" height="130" fill="#3a86ff" opacity="0.18"/>
+        <!-- Nojima (attacking right) -->
+        <g fill="#3a86ff" stroke="#fff" stroke-width="1">
+          <circle cx="40" cy="170" r="11"/><circle cx="140" cy="285" r="11"/><circle cx="125" cy="140" r="11"/><circle cx="125" cy="205" r="11"/><circle cx="140" cy="60" r="11"/>
+          <circle cx="205" cy="170" r="11"/><circle cx="290" cy="120" r="11"/><circle cx="290" cy="225" r="11"/>
+          <circle cx="395" cy="70" r="11"/><circle cx="420" cy="170" r="11"/><circle cx="395" cy="275" r="11"/>
+        </g>
+        <g fill="#fff" font-size="10" text-anchor="middle">
+          <text x="40" y="174">Iwasaki</text><text x="140" y="289" font-weight="bold">Nagao</text><text x="125" y="144">Tsutsui</text><text x="125" y="209">Sokolow.</text><text x="140" y="64">Shimab.</text>
+          <text x="205" y="174">Barreiros</text><text x="290" y="124">Hazekawa</text><text x="290" y="229" font-weight="bold">Sasai</text>
+          <text x="395" y="74">Viklund</text><text x="420" y="174">Otake</text><text x="395" y="279">Tomoe</text>
+        </g>
+        <!-- Omiya block -->
+        <g fill="#e63946" stroke="#fff" stroke-width="1">
+          <circle cx="492" cy="170" r="10"/><circle cx="440" cy="65" r="10"/><circle cx="448" cy="140" r="10"/><circle cx="448" cy="205" r="10"/><circle cx="440" cy="280" r="10"/>
+          <circle cx="352" cy="130" r="11"/><circle cx="352" cy="215" r="11"/>
+          <circle cx="300" cy="60" r="10"/><circle cx="312" cy="170" r="10"/><circle cx="300" cy="282" r="10"/><circle cx="262" cy="170" r="10"/>
+        </g>
+        <g fill="#fff" font-size="9.5" text-anchor="middle">
+          <text x="492" y="173">Craig</text><text x="440" y="68">Ogikubo</text><text x="448" y="143">Norimatsu</text><text x="448" y="208">Edri</text><text x="440" y="283">Sato</text>
+          <text x="352" y="134">Makino</text><text x="352" y="219">Yamanochi</text>
+          <text x="300" y="63">Uzawa?</text><text x="312" y="173">Čule</text><text x="300" y="285">Pizarro</text><text x="262" y="173">Kadowaki</text>
+        </g>
+      </svg>
+      <p style="font-size:10pt; color:#9fc2e8;">図: ノジマの保持（左→右）×大宮の守備ブロック（4-2-3-1基本形）。青は Sasai のライン間受領エリア。</p>
+    </div>
+    <div class="col">
+      <h3>攻めの論点</h3>
+      <ul>
+        <li><span class="gold">Sasai のライン間受領</span>（右ハーフスペース）と大宮2DM（Makino・Yamanochi）の間合い。Yamanochi はパス14・タックル13・予測14で、昨季の「圧力が弱い」前提は当てはまらない</li>
+        <li><span class="gold">Nagao の前進</span>と大宮AMR側の戻りの噛み合わせ。相手が Uzawa なら守備のマーキングが短所とされる選手で、攻めの起点にできる</li>
+        <li>クロスの狙い所: Norimatsu のヘディング競勝率54.8%（昨季）は Otake へのクロスで狙える読み。ただし昨季数値として割り引く</li>
+        <li>GK Craig は反射9・ハンドリング11・空中戦13・支配力14。昨季GK前提の「シュート量で押す」読みは当てはめ直しが必要</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">大宮の守備形は前回対戦（2029-09-22）の実配置を傍証とした基本形の置き方で、断定はしない。</p>
+</section>
+
+<!-- 8 中央集中 -->
+<section class="slide">
+  <h2>大宮の得点は中央に集中する。サイドのクロス対応より中央の密度が先</h2>
+  <div class="cols">
+    <div class="col card" style="text-align:center;">
+      <p class="kpi">11 / 15</p>
+      <p>直近7試合の大宮の得点のうち、中央3人（Kadowaki・Čule・Hasuwa）の得点</p>
+    </div>
+    <div class="col card" style="text-align:center;">
+      <p class="kpi">5 / 7試合</p>
+      <p>クロス成功率が18%以下だった試合数。得点経路はクロスの量に結びついていない</p>
+    </div>
+    <div class="col card" style="text-align:center;">
+      <p class="kpi">決定機0で5点</p>
+      <p>決定機0の3試合（ベレーザ・浦和・千葉）で計5得点。決定機を作らせなければ安全、とはならない（観察 V3）</p>
+    </div>
+  </div>
+  <p style="margin-top:6mm;">守備の優先順位: ①Čule の受領と前進を Barreiros の正面で管理する、②Kadowaki の決定力を CB 2人の受け渡しで消す、③Hasuwa が中央に入る形（浦和・ベレーザ戦の実例）にも同じ密度で対応する。サイドは「切る」より「中央へ戻させない」ことを先に置く。</p>
+  <p class="foot">検証 V1（中央集中とクロスの成否）は候補台帳 C-20 と接続済み。試合後に同一定義で判定する。</p>
+</section>
+
+<!-- 9 Kadowaki -->
+<section class="slide">
+  <h2>キープレイヤー1: Kadowaki は中央の決定力そのもの。直近7試合で5得点</h2>
+  <div class="cols">
+    <div class="col">
+      <h3>Mai Kadowaki（ST／28歳／右利き／1.58m）</h3>
+      <table>
+        <tr><th>決定力</th><th>ドリブル</th><th>予測</th><th>速さ／加速</th><th>運動量</th></tr>
+        <tr><td class="n">12</td><td class="n">14</td><td class="n">13</td><td class="n">13／13</td><td class="n">14</td></tr>
+      </table>
+      <ul style="margin-top:4mm;">
+        <li>昨季: 10得点（チーム最多級）、xG 7.45、評価6.82</li>
+        <li>今季の予想画面では今季得点7で Čule と並ぶチーム最多</li>
+        <li>浦和戦は2得点とも Kadowaki（最優秀選手8.68）。xG 0.74の試合を決定力で持っていった</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3>対応の置き方</h3>
+      <ul>
+        <li>Tsutsui／Sokolowska の受け渡しで「前で受ける形」と「裏へ抜ける形」の担当を先に決める</li>
+        <li>供給側（Čule・Hasuwa）を断つことが先。Kadowaki 単体への寄せだけで解こうとしない</li>
+        <li>空中戦はノジマ優位という昨季の読みは据え置くが、今季の裏取りは限定的と明記する</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">能力値は相手シート §3（2029-11-18時点の個別画面転記）。今季スタッツは大会別に分け、時点の違う累計は合算していない。</p>
+</section>
+
+<!-- 10 Čule -->
+<section class="slide">
+  <h2>キープレイヤー2: Čule は決定力15の結節点。今季の大宮の中心はこの選手</h2>
+  <div class="cols">
+    <div class="col">
+      <h3>Andrea Čule（AMC／背番号7）</h3>
+      <table>
+        <tr><th>決定力</th><th>パス</th><th>加速</th><th>速さ</th><th>予測</th></tr>
+        <tr><td class="n">15</td><td class="n">14</td><td class="n">14</td><td class="n">12</td><td class="n">11</td></tr>
+      </table>
+      <ul style="margin-top:4mm;">
+        <li>決定力15は予想布陣内で突出。評価点7.38は11人の最高値帯</li>
+        <li>今季（2029-09-22時点）: WEリーグ3試合2得点・xG1.92、杯戦千葉戦でも得点</li>
+        <li>直近7試合3得点。昨季の中心だった Janež は今季の大宮28人におらず、中心は Čule へ移っている</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3>対応の置き方</h3>
+      <ul>
+        <li>Barreiros との正面の対面が試合の軸（次スライド）</li>
+        <li>非保持で前に出る形（4-2-2-2型）では、プレス側の背後の受領にもなる。二重に見る</li>
+        <li>セットプレーでは FK（相手陣）のキッカー実績あり（前回対戦で1本）</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">Čule の昨季分・利き足は未確認（推測で埋めない）。Janež の移籍先は未確認のまま。</p>
+</section>
+
+<!-- 11 マッチアップ Čule -->
+<section class="slide">
+  <h2>マッチアップの軸は Čule 対 Barreiros。中央の結節点を消せるかで試合が変わる</h2>
+  <div class="cols">
+    <div class="col card">
+      <h3>Čule が効く理由（仕組み）</h3>
+      <ul>
+        <li>2DMの前、CBの前という「誰の正面でもない位置」で受け、パス14で散らしながら決定力15で自分でも決める</li>
+        <li>大宮の得点の中央集中（11/15）は、この受領が起点になっている分が大きい</li>
+        <li>止め方を間違えると、消しに行った側の裏を Kadowaki・Hasuwa に使われる</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3>だからこうする</h3>
+      <ul>
+        <li>Barreiros は距離を詰め切らず、<span class="gold">前進の角度を消す位置</span>を先に取る</li>
+        <li>Čule が下がって受ける場面は Hazekawa 側との受け渡しを決めておく（無理に追うと中央が空く）</li>
+        <li>試合後は V1 と同一定義で「Čule のファイナルサード受領とボックス到達」を数えて判定する</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">これは検証設計と一体の置き方で、結果の断定ではない。判定は試合後の実測で行う。</p>
+</section>
+
+<!-- 12 マッチアップ 右サイド -->
+<section class="slide">
+  <h2>右サイドは「不在の側」。相手の顔ぶれが先発発表まで動く唯一の場所</h2>
+  <table>
+    <tr><th>選手</th><th>状況</th><th>読み</th></tr>
+    <tr><td>Oshima（本来の右AM）</td><td><span class="warn">ハムストリングの張り、復帰まで2〜9日。予想ラインナップ外</span></td><td>昨季 xA 7.33 の供給源。今季も右で先発を続けていた選手で、不在の影響は大きい</td></tr>
+    <tr><td>Uzawa（予想AMR）</td><td><span class="warn">足首の捻挫（復帰1〜3日）ながら予想に入る。出場可否は未確定</span></td><td>テクニック14・スピード14・運動量14、今季出場0。守備のマーキングが短所とされる</td></tr>
+    <tr><td>Hasuwa（代役候補）</td><td>故障表示あり。ただし浦和・ベレーザ戦では中央で先発し計3得点</td><td>右でなく中央に入る形の方が実績がある。配置次第で論点が中央へ戻る</td></tr>
+    <tr><td>Nishio（代役候補）</td><td>先発0回・交代14回で3得点の交代専用</td><td>先発で出る形は未確認。出れば終盤の論点（次スライド）と合わせて見る</td></tr>
+  </table>
+  <p style="margin-top:4mm;">ノジマ側の受け手は Nagao（Kitahara 欠場）。相手が誰でも「右から中央へ戻させない」原則は共通で、個別の寄せ方は先発発表で固定する（検証 V4）。</p>
+  <p class="foot">負傷の内容・復帰時期は個別画面の転記（Q-236）。先発は試合当日の発表が正本。</p>
+</section>
+
+<!-- 13 Nishio -->
+<section class="slide">
+  <h2>終盤の失点リスクは Nishio に集まる。交代の設計とセットで封じる</h2>
+  <div class="cols">
+    <div class="col">
+      <ul>
+        <li><span class="gold">先発0回・交代14回で3得点</span>。役割が交代得点に特化している</li>
+        <li>直近では新潟戦 90分、セレッソ戦 90+2分と、<span class="gold">試合の最後に決めている</span></li>
+        <li>ノジマ側の C-17（終盤の交代得点への備え）とも同方向の論点</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3>備え方</h3>
+      <ul>
+        <li>Nishio の投入タイミングをベンチの動きで先に掴み、入った位置（右か中央か）で担当を切り替える</li>
+        <li>ノジマの終盤の交代は、疲労交代と警戒の両立を先に設計しておく（誰を残し、誰で受けるか）</li>
+        <li>検証 V2: Nishio の出場分数帯と得点・決定機への関与を試合後に数える</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">出典: 候補台帳 C-21、直近7試合のイベント欄（Q-236）。</p>
+</section>
+
+<!-- 14 勝ち筋・負け筋 -->
+<section class="slide">
+  <h2>勝ち筋は「中央を消して左から崩す」。負け筋は「終盤の一発」と「決定機0でも決められる形」</h2>
+  <div class="cols">
+    <div class="col card">
+      <h3><span class="ok">勝ち筋</span></h3>
+      <ul>
+        <li>Čule の受領を管理し、大宮をサイドの低質なクロスへ寄せる（成功率18%以下の形に落とす）</li>
+        <li>Nagao の前進と Sasai のライン間で、右の不在側と中央の両方を突く</li>
+        <li>TI-07 の配球先指定で、ビルドアップの出口を先に決めて試合の主導権を取る</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3><span class="warn">負け筋</span></h3>
+      <ul>
+        <li>中央を消す意識が強すぎて、右の不在側と Sato の前進への警戒が薄くなる（ルチルの事前失敗要因1）</li>
+        <li>終盤、疲労交代と Nishio 警戒が衝突して受け手が曖昧になる（同2）</li>
+        <li>決定機を作らせていないのに、Kadowaki・Čule の決定力だけで持っていかれる（浦和戦型）</li>
+      </ul>
+    </div>
+  </div>
+  <p class="foot">失敗要因はルチルの事前検討の2本を軸に構成（構成案スライド16の置き方）。</p>
+</section>
+
+<!-- 15 検証ポイント -->
+<section class="slide">
+  <h2>試合後の検証は V1・V2・V4 を軸に、V3 を観察として添える</h2>
+  <table>
+    <tr><th style="width:16%;">検証</th><th>内容</th><th>判定の置き方</th></tr>
+    <tr><td><span class="gold">V1</span></td><td>得点の中央集中とクロスの成否（C-20）</td><td>大宮の得点・決定機が中央3人経由か、クロス経由かを同一定義で数える</td></tr>
+    <tr><td><span class="gold">V2</span></td><td>交代選手 Nishio の終盤の得点（C-21）</td><td>出場分数帯と得点・決定機への関与を記録する</td></tr>
+    <tr><td><span class="gold">V4</span></td><td>右サイド供給源の不在・交代</td><td>先発発表で対象を固定してから物差しを用意する（不確定の扱いが本体）</td></tr>
+    <tr><td>V3（観察）</td><td>決定機0でも得点する形（C-22）</td><td>観察の登録に留め、提言にはしない</td></tr>
+    <tr><td>TI-07</td><td>GK配球の配球先指定への一本化の効き</td><td>配球の行き先と回収・前進の結果を試合後に測定する</td></tr>
+  </table>
+  <p style="margin-top:4mm;">試合後作業は、fmlens 受領後に検証手順書どおり実施し、この試合分の局面クリップ生成までをセットで行う（Q-1270）。</p>
+  <p class="foot">検証ポイントの確定は本レポートの提出をもって行う。V候補5・6（戦術提案）は別枠で、今回は現行維持とした。</p>
+</section>
+
+<!-- 16 未確認＋意気込み -->
+<section class="slide">
+  <h2>未確認は未確認のまま置く。分からないことを分からないと言うのが、このレポートの前提</h2>
+  <ul>
+    <li>Uzawa の出場可否／Oshima の復帰時期／Hasuwa の故障の内容 — 先発発表と当日の状態で確定する</li>
+    <li>大宮対セレッソ3点目の内訳 — 画面に得点イベントが無く、未確認のまま残す</li>
+    <li>Janež の所在 — 今季の大宮トップチーム28人に名前が無いことまで判明。移籍先は未確認</li>
+    <li>Marin と Mika Onozuka の同一人物性 — 未確認（図・表には載せていない）</li>
+    <li>大宮GK Craig の配球傾向 — 事前材料なし。TI-07 の測定と合わせて試合で取る</li>
+  </ul>
+  <div class="card" style="margin-top:7mm;">
+    <p class="big">中央を消し、右を固定し、最後まで集中を切らさない。準備はできている。あとはピッチで証明するだけだ。</p>
+  </div>
+  <p class="foot">RB大宮戦（ゲーム内2029-11-18）試合前分析レポート。材料: teams/rb-omiya.md、検証ポイント最終棚卸し（Q-311）、キープレイヤー材料（Q-310）、噛み合わせ材料（Q-309）、カップ順位材料（Q-276）、戦術提案候補メモ、構成案（Q-258）。</p>
+</section>
+
+</body>
+</html>

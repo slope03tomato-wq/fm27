@@ -1,0 +1,1809 @@
+{
+ "definition": "本文書冒頭のとおり（分類と優先順位は集計前に固定）",
+ "counts": {
+  "baseline9": 141,
+  "new3": 58,
+  "omiya": 16,
+  "total": 215
+ },
+ "total_breakdown": {
+  "L 保持喪失": {
+   "n": 203,
+   "share_pct": 94.4,
+   "dur_median_s": 1.75,
+   "gain_median_m": 12.26,
+   "reached_ft_pct": 16.3
+  },
+  "O ボールアウトの形": {
+   "n": 10,
+   "share_pct": 4.7,
+   "dur_median_s": 4.12,
+   "gain_median_m": 21.8,
+   "reached_ft_pct": 50.0
+  },
+  "S シュートで終了": {
+   "n": 2,
+   "share_pct": 0.9,
+   "dur_median_s": 8.0,
+   "gain_median_m": 47.41,
+   "reached_ft_pct": 100.0
+  }
+ },
+ "baseline9_breakdown": {
+  "L 保持喪失": {
+   "n": 132,
+   "share_pct": 93.6,
+   "dur_median_s": 2.0,
+   "gain_median_m": 12.38,
+   "reached_ft_pct": 15.2
+  },
+  "O ボールアウトの形": {
+   "n": 7,
+   "share_pct": 5.0,
+   "dur_median_s": 4.25,
+   "gain_median_m": 20.23,
+   "reached_ft_pct": 42.9
+  },
+  "S シュートで終了": {
+   "n": 2,
+   "share_pct": 1.4,
+   "dur_median_s": 8.0,
+   "gain_median_m": 47.41,
+   "reached_ft_pct": 100.0
+  }
+ },
+ "new3_breakdown": {
+  "L 保持喪失": {
+   "n": 56,
+   "share_pct": 96.6,
+   "dur_median_s": 1.75,
+   "gain_median_m": 13.09,
+   "reached_ft_pct": 16.1
+  },
+  "O ボールアウトの形": {
+   "n": 2,
+   "share_pct": 3.4,
+   "dur_median_s": 2.25,
+   "gain_median_m": 24.21,
+   "reached_ft_pct": 50.0
+  }
+ },
+ "omiya_breakdown": {
+  "L 保持喪失": {
+   "n": 15,
+   "share_pct": 93.8,
+   "dur_median_s": 1.5,
+   "gain_median_m": 4.35,
+   "reached_ft_pct": 26.7
+  },
+  "O ボールアウトの形": {
+   "n": 1,
+   "share_pct": 6.2,
+   "dur_median_s": 9.25,
+   "gain_median_m": 66.39,
+   "reached_ft_pct": 100.0
+  }
+ },
+ "rows": [
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 14.08,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 5.22,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": 12.24,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 25.75,
+   "gain_m": 13.15,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 9.95,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 6.25,
+   "gain_m": 45.78,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 5.25,
+   "gain_m": 48.15,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 3.5,
+   "gain_m": 14.17,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 3.44,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": -1.51,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "O ボールアウトの形",
+   "dur_s": 1.5,
+   "gain_m": 15.98,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 2.5,
+   "gain_m": 18.76,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 16.56,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-08-26",
+   "cls": "L 保持喪失",
+   "dur_s": 22.25,
+   "gain_m": 17.2,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 27.0,
+   "gain_m": 11.49,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 26.0,
+   "gain_m": 12.33,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 8.94,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 7.37,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 3.25,
+   "gain_m": 27.13,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 24.0,
+   "gain_m": 11.96,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 25.0,
+   "gain_m": 17.41,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 11.44,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 13.1,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 2.25,
+   "gain_m": 20.4,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 2.5,
+   "gain_m": 13.09,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 0.25,
+   "gain_m": -0.07,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 7.0,
+   "gain_m": 59.11,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "O ボールアウトの形",
+   "dur_s": 90.25,
+   "gain_m": 25.09,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "O ボールアウトの形",
+   "dur_s": 1.5,
+   "gain_m": -4.48,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 4.53,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 32.0,
+   "gain_m": 49.5,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 27.25,
+   "gain_m": 13.12,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-01",
+   "cls": "L 保持喪失",
+   "dur_s": 2.75,
+   "gain_m": 18.53,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": 10.56,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": -4.93,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 23.06,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": 14.81,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "L 保持喪失",
+   "dur_s": 0.75,
+   "gain_m": -0.02,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": 18.25,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "L 保持喪失",
+   "dur_s": 2.75,
+   "gain_m": 31.75,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "O ボールアウトの形",
+   "dur_s": 25.75,
+   "gain_m": 23.36,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "O ボールアウトの形",
+   "dur_s": 4.25,
+   "gain_m": 29.2,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-16",
+   "cls": "L 保持喪失",
+   "dur_s": 0.0,
+   "gain_m": 0.0,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 2.25,
+   "gain_m": 17.3,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 5.5,
+   "gain_m": 45.02,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": 12.42,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 4.0,
+   "gain_m": 40.96,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 1.72,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 3.75,
+   "gain_m": 26.94,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 11.42,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 7.75,
+   "gain_m": 52.43,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 11.48,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 12.7,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": -0.98,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "O ボールアウトの形",
+   "dur_s": 3.5,
+   "gain_m": 20.23,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 25.25,
+   "gain_m": 14.68,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 24.75,
+   "gain_m": 11.92,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 3.25,
+   "gain_m": 18.31,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 13.59,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": -1.91,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": -0.08,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-22",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 5.47,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 12.18,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 11.53,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 6.69,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 7.83,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 6.75,
+   "gain_m": 41.8,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 0.25,
+   "gain_m": 0.63,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 11.84,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 2.75,
+   "gain_m": 20.93,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 11.25,
+   "gain_m": 49.02,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 3.0,
+   "gain_m": 22.98,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 7.07,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 2.5,
+   "gain_m": 30.27,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 3.5,
+   "gain_m": 39.09,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 3.5,
+   "gain_m": 5.73,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 11.96,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-09-26",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 12.19,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 10.56,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 2.75,
+   "gain_m": 35.39,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 27.5,
+   "gain_m": 18.36,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 3.95,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 2.75,
+   "gain_m": 27.62,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 2.25,
+   "gain_m": 28.32,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 3.25,
+   "gain_m": 30.41,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 8.29,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 0.75,
+   "gain_m": -0.02,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 2.5,
+   "gain_m": -8.39,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "S シュートで終了",
+   "dur_s": 13.75,
+   "gain_m": 76.12,
+   "reached_ft": true,
+   "shots_n": 1
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 0.0,
+   "gain_m": 0.0,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 9.65,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 2.25,
+   "gain_m": 25.49,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 11.45,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "L 保持喪失",
+   "dur_s": 6.0,
+   "gain_m": 48.77,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-07",
+   "cls": "O ボールアウトの形",
+   "dur_s": 32.5,
+   "gain_m": -0.06,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 102.0,
+   "gain_m": 31.83,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 2.02,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 0.5,
+   "gain_m": 1.98,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 13.25,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 2.25,
+   "gain_m": 19.94,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": 14.98,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 0.0,
+   "gain_m": 0.0,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": -0.97,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 3.77,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "S シュートで終了",
+   "dur_s": 2.25,
+   "gain_m": 18.7,
+   "reached_ft": true,
+   "shots_n": 1
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": -3.74,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 0.75,
+   "gain_m": 1.1,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 10.5,
+   "gain_m": 63.42,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-13",
+   "cls": "L 保持喪失",
+   "dur_s": 4.5,
+   "gain_m": 41.95,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 2.5,
+   "gain_m": 25.46,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 3.0,
+   "gain_m": 35.45,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 0.82,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 3.0,
+   "gain_m": -10.93,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 14.86,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 33.5,
+   "gain_m": 44.92,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 2.75,
+   "gain_m": 34.42,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 3.25,
+   "gain_m": -3.36,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 26.0,
+   "gain_m": 13.44,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 2.5,
+   "gain_m": 11.75,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 13.18,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 2.25,
+   "gain_m": 18.61,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": 12.26,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 0.5,
+   "gain_m": -0.21,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-20",
+   "cls": "L 保持喪失",
+   "dur_s": 20.25,
+   "gain_m": 4.79,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 27.0,
+   "gain_m": 13.52,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 8.13,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 2.5,
+   "gain_m": 30.51,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 0.75,
+   "gain_m": 3.01,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 0.5,
+   "gain_m": -0.28,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 0.5,
+   "gain_m": -3.08,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 2.3,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": 16.55,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 5.5,
+   "gain_m": 57.33,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": 2.54,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 3.0,
+   "gain_m": 26.87,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 6.5,
+   "gain_m": 30.25,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 15.53,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 9.55,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 2.25,
+   "gain_m": 19.14,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 11.64,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-24",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 10.69,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 10.07,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 0.25,
+   "gain_m": -0.91,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 0.25,
+   "gain_m": -0.14,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 4.25,
+   "gain_m": 30.61,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 28.0,
+   "gain_m": 28.33,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 2.75,
+   "gain_m": 18.99,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 274.75,
+   "gain_m": 19.34,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": -22.46,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 26.25,
+   "gain_m": 13.07,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 3.0,
+   "gain_m": 40.99,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 2.25,
+   "gain_m": 14.54,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 0.75,
+   "gain_m": 2.49,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 4.0,
+   "gain_m": 40.89,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 0.5,
+   "gain_m": 0.04,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 0.0,
+   "gain_m": 0.0,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 3.5,
+   "gain_m": 38.0,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 11.57,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 11.35,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": -0.52,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": 14.09,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-27",
+   "cls": "L 保持喪失",
+   "dur_s": 0.75,
+   "gain_m": 1.82,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 4.25,
+   "gain_m": 41.79,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 1.35,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 5.25,
+   "gain_m": 41.9,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 9.64,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": -0.27,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 4.75,
+   "gain_m": 39.55,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 0.0,
+   "gain_m": 0.0,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 3.0,
+   "gain_m": 18.89,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 6.75,
+   "gain_m": 48.14,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 11.04,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 29.0,
+   "gain_m": 32.51,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 12.16,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 4.5,
+   "gain_m": 31.71,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 2.75,
+   "gain_m": 30.14,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 14.93,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 0.25,
+   "gain_m": 0.07,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 4.0,
+   "gain_m": 33.47,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 6.5,
+   "gain_m": 20.4,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 5.5,
+   "gain_m": 44.25,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "O ボールアウトの形",
+   "dur_s": 4.0,
+   "gain_m": 46.42,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 21.88,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-10-31",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 11.91,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "O ボールアウトの形",
+   "dur_s": 0.5,
+   "gain_m": 2.0,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 9.38,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": -5.37,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 10.22,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 4.0,
+   "gain_m": 34.95,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 5.25,
+   "gain_m": 30.87,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 3.5,
+   "gain_m": 27.43,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 8.12,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": -3.98,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 27.5,
+   "gain_m": 11.68,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": 18.97,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 9.28,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 13.1,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 12.87,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-03",
+   "cls": "L 保持喪失",
+   "dur_s": 7.25,
+   "gain_m": 48.97,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 2.5,
+   "gain_m": 30.44,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 0.25,
+   "gain_m": 0.46,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 8.8,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": -3.59,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 6.79,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 1.75,
+   "gain_m": 19.05,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": -1.79,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": 4.35,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 7.75,
+   "gain_m": 30.33,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 1.0,
+   "gain_m": 0.75,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "O ボールアウトの形",
+   "dur_s": 9.25,
+   "gain_m": 66.39,
+   "reached_ft": true,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 2.0,
+   "gain_m": -2.73,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 1.5,
+   "gain_m": 11.46,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 3.5,
+   "gain_m": 31.15,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 1.25,
+   "gain_m": 3.68,
+   "reached_ft": false,
+   "shots_n": 0
+  },
+  {
+   "date": "2029-11-18",
+   "cls": "L 保持喪失",
+   "dur_s": 0.75,
+   "gain_m": 2.01,
+   "reached_ft": false,
+   "shots_n": 0
+  }
+ ]
+}

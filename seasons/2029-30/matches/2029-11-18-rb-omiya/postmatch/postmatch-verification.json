@@ -1,0 +1,1314 @@
+{
+ "match": {
+  "date": "2029-11-18",
+  "opponent": "RB大宮アルディージャ",
+  "nojima": "away",
+  "fmlens": "/home/hatch/workspace/goals/fm27-tactics-and-recruitment/files/data/2029-30/fmlens/2029-11-18-RB_Omiya_Ardija-vs-Nojima_Stella_Sagamihara-3-1.fmlens",
+  "halfL": 50.32500076293945
+ },
+ "roster": {
+  "identified": {},
+  "unidentified": [
+   "Nishio",
+   "Kadowaki",
+   "Čule",
+   "Hasuwa"
+  ],
+  "notes": [],
+  "v4_target": null,
+  "v5_target": null
+ },
+ "adopted": {
+  "candidate1": false,
+  "candidate2": false
+ },
+ "recording": {
+  "frames": 23242,
+  "periods": {
+   "1": {
+    "frames": 11400,
+    "from_clock": "0:00",
+    "to_clock": "47:30"
+   },
+   "2": {
+    "frames": 11842,
+    "from_clock": "47:30",
+    "to_clock": "94:00"
+   }
+  },
+  "frame_gaps": [],
+  "gap_note": "同じ期間内で displayTick が2tick超飛んだ区間。欠けは推測で埋めていない",
+  "angle_sentinel_361": 0,
+  "player_frames": 511324,
+  "frames_under_22_players": 0,
+  "events_total": 1909,
+  "events_without_frame": 0,
+  "possession_none_frames": 1038,
+  "xg_diag": {
+   "home": {
+    "shots": 8,
+    "xg_steps": 8,
+    "matched": 8,
+    "step_before_shot": 0,
+    "unmatched_steps": 0,
+    "late_over_4s": 1,
+    "late_over_4s_xg": 0.0038
+   },
+   "away": {
+    "shots": 10,
+    "xg_steps": 10,
+    "matched": 10,
+    "step_before_shot": 0,
+    "unmatched_steps": 0,
+    "late_over_4s": 1,
+    "late_over_4s_xg": 0.0312
+   }
+  },
+  "xg_note": "シュート本数と累積xGの段差数が合わない場合は貪欲対応（fmlens_metrics）。その試合のxGは近似として読む"
+ },
+ "facts": {
+  "teams": {
+   "ノジマ": {
+    "goals": 1,
+    "goal_scenes": [
+     {
+      "clock": "86:04",
+      "player": "slot33/pid2000436715（中盤寄り）",
+      "xg": 0.5927,
+      "setpiece": false
+     }
+    ],
+    "shots": 10,
+    "passes": 501,
+    "shots_by_type": {
+     "4": 5,
+     "2": 1,
+     "5": 3,
+     "1": 1
+    },
+    "xg": 1.454,
+    "ft_phases": 70,
+    "crosses": 26,
+    "crosses_completed": 2,
+    "crosses_open_play": 18,
+    "crosses_open_play_completed": 2,
+    "corners": 8,
+    "possession_frames": 10450,
+    "score_state_phases": {
+     "同点": 20,
+     "ビハインド": 86
+    },
+    "score_state_shots": {
+     "同点": 1,
+     "ビハインド": 9
+    },
+    "possession_pct": 47.1
+   },
+   "相手": {
+    "goals": 3,
+    "goal_scenes": [
+     {
+      "clock": "19:38",
+      "player": "slot6/pid2002088445（後方寄り）",
+      "xg": 0.0035,
+      "setpiece": false
+     },
+     {
+      "clock": "22:49",
+      "player": "slot10/pid2000303096（前線寄り）",
+      "xg": 0.7319,
+      "setpiece": false
+     },
+     {
+      "clock": "58:24",
+      "player": "slot10/pid2000303096（前線寄り）",
+      "xg": 0.066,
+      "setpiece": false
+     }
+    ],
+    "shots": 8,
+    "passes": 712,
+    "shots_by_type": {
+     "1": 3,
+     "4": 1,
+     "3": 2,
+     "5": 2
+    },
+    "xg": 1.565,
+    "ft_phases": 54,
+    "crosses": 21,
+    "crosses_completed": 4,
+    "crosses_open_play": 18,
+    "crosses_open_play_completed": 3,
+    "corners": 6,
+    "possession_frames": 11754,
+    "score_state_phases": {
+     "同点": 21,
+     "リード": 81
+    },
+    "score_state_shots": {
+     "同点": 1,
+     "リード": 7
+    },
+    "possession_pct": 52.9
+   }
+  },
+  "time_bands": [
+   {
+    "band": "0〜15分",
+    "nojima_possession_pct": 56.5,
+    "frames": 3600
+   },
+   {
+    "band": "15〜30分",
+    "nojima_possession_pct": 50.4,
+    "frames": 3600
+   },
+   {
+    "band": "30〜45分",
+    "nojima_possession_pct": 42.7,
+    "frames": 3600
+   },
+   {
+    "band": "45〜60分",
+    "nojima_possession_pct": 48.3,
+    "frames": 4280
+   },
+   {
+    "band": "60〜75分",
+    "nojima_possession_pct": 51.2,
+    "frames": 3600
+   },
+   {
+    "band": "75〜90分（延長分含む）",
+    "nojima_possession_pct": 35.8,
+    "frames": 4562
+   }
+  ],
+  "load": {
+   "ノジマ": [
+    {
+     "player": "slot18/pid2000230459（GK）",
+     "pid": 2000230459,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 4196,
+     "m_per_min": 44.6,
+     "condition": null
+    },
+    {
+     "player": "slot19/pid2000231621（後方寄り）",
+     "pid": 2000231621,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 12022,
+     "m_per_min": 127.9,
+     "condition": null
+    },
+    {
+     "player": "slot20/pid2000341681（後方寄り）",
+     "pid": 2000341681,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 9650,
+     "m_per_min": 102.7,
+     "condition": null
+    },
+    {
+     "player": "slot21/pid2000333853（後方寄り）",
+     "pid": 2000333853,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 9450,
+     "m_per_min": 100.5,
+     "condition": null
+    },
+    {
+     "player": "slot23/pid2000458856（後方寄り）",
+     "pid": 2000458856,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 12431,
+     "m_per_min": 132.2,
+     "condition": null
+    },
+    {
+     "player": "slot27/pid2000257160（中盤寄り）",
+     "pid": 2000257160,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 12440,
+     "m_per_min": 132.3,
+     "condition": null
+    },
+    {
+     "player": "slot24/pid2000499814（中盤寄り）",
+     "pid": 2000499814,
+     "from_clock": "0:00",
+     "to_clock": "77:01",
+     "minutes": 77.0,
+     "distance_m": 10628,
+     "m_per_min": 138.0,
+     "condition": null
+    },
+    {
+     "player": "slot25/pid2000501451（後方寄り）",
+     "pid": 2000501451,
+     "from_clock": "0:00",
+     "to_clock": "66:23",
+     "minutes": 66.4,
+     "distance_m": 8877,
+     "m_per_min": 133.7,
+     "condition": null
+    },
+    {
+     "player": "slot28/pid2000335276（前線寄り）",
+     "pid": 2000335276,
+     "from_clock": "0:00",
+     "to_clock": "60:40",
+     "minutes": 60.7,
+     "distance_m": 8644,
+     "m_per_min": 142.5,
+     "condition": null
+    },
+    {
+     "player": "slot22/pid2000580551（後方寄り）",
+     "pid": 2000580551,
+     "from_clock": "0:00",
+     "to_clock": "47:30",
+     "minutes": 47.5,
+     "distance_m": 5860,
+     "m_per_min": 123.4,
+     "condition": null
+    },
+    {
+     "player": "slot26/pid2000489162（中盤寄り）",
+     "pid": 2000489162,
+     "from_clock": "0:00",
+     "to_clock": "47:30",
+     "minutes": 47.5,
+     "distance_m": 6242,
+     "m_per_min": 131.4,
+     "condition": null
+    },
+    {
+     "player": "slot30/pid2000335272（後方寄り）",
+     "pid": 2000335272,
+     "from_clock": "47:30",
+     "to_clock": "94:00",
+     "minutes": 46.5,
+     "distance_m": 6078,
+     "m_per_min": 130.7,
+     "condition": null
+    },
+    {
+     "player": "slot34/pid2000489017（前線寄り）",
+     "pid": 2000489017,
+     "from_clock": "47:30",
+     "to_clock": "94:00",
+     "minutes": 46.5,
+     "distance_m": 6138,
+     "m_per_min": 132.0,
+     "condition": null
+    },
+    {
+     "player": "slot35/pid2000232058（前線寄り）",
+     "pid": 2000232058,
+     "from_clock": "60:41",
+     "to_clock": "94:00",
+     "minutes": 33.3,
+     "distance_m": 4095,
+     "m_per_min": 122.9,
+     "condition": null
+    },
+    {
+     "player": "slot32/pid2000444084（後方寄り）",
+     "pid": 2000444084,
+     "from_clock": "66:23",
+     "to_clock": "94:00",
+     "minutes": 27.6,
+     "distance_m": 3355,
+     "m_per_min": 121.4,
+     "condition": null
+    },
+    {
+     "player": "slot33/pid2000436715（中盤寄り）",
+     "pid": 2000436715,
+     "from_clock": "77:02",
+     "to_clock": "94:00",
+     "minutes": 17.0,
+     "distance_m": 1884,
+     "m_per_min": 111.0,
+     "condition": null
+    }
+   ],
+   "相手": [
+    {
+     "player": "slot0/pid2000482669（GK）",
+     "pid": 2000482669,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 6594,
+     "m_per_min": 70.1,
+     "condition": null
+    },
+    {
+     "player": "slot2/pid2000230583（後方寄り）",
+     "pid": 2000230583,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 9393,
+     "m_per_min": 99.9,
+     "condition": null
+    },
+    {
+     "player": "slot3/pid2000340039（後方寄り）",
+     "pid": 2000340039,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 9385,
+     "m_per_min": 99.8,
+     "condition": null
+    },
+    {
+     "player": "slot4/pid2000496123（後方寄り）",
+     "pid": 2000496123,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 11527,
+     "m_per_min": 122.6,
+     "condition": null
+    },
+    {
+     "player": "slot7/pid2002088439（中盤寄り）",
+     "pid": 2002088439,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 11841,
+     "m_per_min": 126.0,
+     "condition": null
+    },
+    {
+     "player": "slot8/pid2000390457（前線寄り）",
+     "pid": 2000390457,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 12490,
+     "m_per_min": 132.9,
+     "condition": null
+    },
+    {
+     "player": "slot9/pid2000301037（中盤寄り）",
+     "pid": 2000301037,
+     "from_clock": "0:00",
+     "to_clock": "94:00",
+     "minutes": 94.0,
+     "distance_m": 11931,
+     "m_per_min": 126.9,
+     "condition": null
+    },
+    {
+     "player": "slot6/pid2002088445（後方寄り）",
+     "pid": 2002088445,
+     "from_clock": "0:00",
+     "to_clock": "86:16",
+     "minutes": 86.3,
+     "distance_m": 11090,
+     "m_per_min": 128.6,
+     "condition": null
+    },
+    {
+     "player": "slot1/pid2000333855（後方寄り）",
+     "pid": 2000333855,
+     "from_clock": "0:00",
+     "to_clock": "72:18",
+     "minutes": 72.3,
+     "distance_m": 9467,
+     "m_per_min": 130.9,
+     "condition": null
+    },
+    {
+     "player": "slot10/pid2000303096（前線寄り）",
+     "pid": 2000303096,
+     "from_clock": "0:00",
+     "to_clock": "72:18",
+     "minutes": 72.3,
+     "distance_m": 9486,
+     "m_per_min": 131.2,
+     "condition": null
+    },
+    {
+     "player": "slot5/pid2000351623（中盤寄り）",
+     "pid": 2000351623,
+     "from_clock": "0:00",
+     "to_clock": "58:39",
+     "minutes": 58.6,
+     "distance_m": 7848,
+     "m_per_min": 133.8,
+     "condition": null
+    },
+    {
+     "player": "slot13/pid2002108163（後方寄り）",
+     "pid": 2002108163,
+     "from_clock": "58:39",
+     "to_clock": "94:00",
+     "minutes": 35.4,
+     "distance_m": 4041,
+     "m_per_min": 114.3,
+     "condition": null
+    },
+    {
+     "player": "slot14/pid2000232783（前線寄り）",
+     "pid": 2000232783,
+     "from_clock": "72:18",
+     "to_clock": "94:00",
+     "minutes": 21.7,
+     "distance_m": 2403,
+     "m_per_min": 110.7,
+     "condition": null
+    },
+    {
+     "player": "slot15/pid2002088440（中盤寄り）",
+     "pid": 2002088440,
+     "from_clock": "72:18",
+     "to_clock": "94:00",
+     "minutes": 21.7,
+     "distance_m": 2636,
+     "m_per_min": 121.5,
+     "condition": null
+    },
+    {
+     "player": "slot16/pid2000232537（後方寄り）",
+     "pid": 2000232537,
+     "from_clock": "86:16",
+     "to_clock": "94:00",
+     "minutes": 7.7,
+     "distance_m": 768,
+     "m_per_min": 99.3,
+     "condition": null
+    }
+   ]
+  },
+  "unmeasurable": [
+   "決定機数: 測れない。公式スタッツ画面の表示が正で、.fmlensだけでは数えない（V3。--clear-chances で公式値を渡した場合だけ記録する）",
+   "枠内シュート: 測れない。シュート種別2〜5の内訳定義が正本（FORMAT.md／fmlens_metrics.py）に無いため、種別別の本数だけ出す",
+   "終了時コンディション: 測れない。パーサーが読むフレームに無い（選手スタッツ画面が別途必要）",
+   "実際のスタメン・控え・交代の確定: フレーム在場からの推定まで。控えで出なかった選手は.fmlensに出ない（布陣画面が必要）"
+  ]
+ },
+ "v1": {
+  "goal_routes": [
+   {
+    "clock": "19:38",
+    "minute": 19.6,
+    "scorer": "slot6/pid2002088445（後方寄り）",
+    "scorer_pid": 2002088445,
+    "scorer_group": "同定未了（中央3人かは名簿が無いため判定できない）",
+    "supply_kind": "供給イベントなし（こぼれ・単独等）",
+    "supplier": null,
+    "supply_clock": null,
+    "route": "供給イベントなし",
+    "setpiece": false,
+    "xg": 0.0035
+   },
+   {
+    "clock": "22:49",
+    "minute": 22.8,
+    "scorer": "slot10/pid2000303096（前線寄り）",
+    "scorer_pid": 2000303096,
+    "scorer_group": "同定未了（中央3人かは名簿が無いため判定できない）",
+    "supply_kind": "クロス",
+    "supplier": "slot7/pid2002088439（中盤寄り）",
+    "supply_clock": "22:48",
+    "route": "クロス供給",
+    "setpiece": false,
+    "xg": 0.7319
+   },
+   {
+    "clock": "58:24",
+    "minute": 58.4,
+    "scorer": "slot10/pid2000303096（前線寄り）",
+    "scorer_pid": 2000303096,
+    "scorer_group": "同定未了（中央3人かは名簿が無いため判定できない）",
+    "supply_kind": "パス",
+    "supplier": "slot8/pid2000390457（前線寄り）",
+    "supply_clock": "58:23",
+    "route": "クロス以外の供給",
+    "setpiece": false,
+    "xg": 0.066
+   }
+  ],
+  "goals": 3,
+  "central3_goals": 0,
+  "central3_share_pct": 0.0,
+  "cross_summary": {
+   "total": 18,
+   "completed": 3,
+   "rate_pct": 16.7,
+   "by_lane": {
+    "右ワイド": 11,
+    "左ワイド": 4,
+    "右ハーフスペース": 2,
+    "左ハーフスペース": 1
+   }
+  },
+  "crosses": [
+   {
+    "clock": "5:28",
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -26.15,
+    "kicked_depth_m": 13.56,
+    "height_m": 0.37,
+    "height_class": "ローボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 1,
+    "def_box": 3
+   },
+   {
+    "clock": "9:16",
+    "player": "slot10/pid2000303096（前線寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -21.7,
+    "kicked_depth_m": 1.15,
+    "height_m": 0.67,
+    "height_class": "ミドルボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 1,
+    "def_box": 5
+   },
+   {
+    "clock": "9:47",
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -30.62,
+    "kicked_depth_m": 1.64,
+    "height_m": 2.78,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 3,
+    "def_box": 6
+   },
+   {
+    "clock": "10:11",
+    "player": "slot4/pid2000496123（後方寄り）",
+    "kicked_lane5": "左ワイド",
+    "kicked_lx": 29.56,
+    "kicked_depth_m": 20.45,
+    "height_m": 0.48,
+    "height_class": "ローボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 0,
+    "def_box": 0
+   },
+   {
+    "clock": "10:56",
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -21.03,
+    "kicked_depth_m": 6.92,
+    "height_m": 2.98,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 3,
+    "def_box": 6
+   },
+   {
+    "clock": "12:04",
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -23.79,
+    "kicked_depth_m": 2.24,
+    "height_m": 2.41,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 3,
+    "def_box": 3
+   },
+   {
+    "clock": "14:40",
+    "player": "slot9/pid2000301037（中盤寄り）",
+    "kicked_lane5": "左ワイド",
+    "kicked_lx": 27.3,
+    "kicked_depth_m": 19.16,
+    "height_m": 3.53,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 2,
+    "def_box": 2
+   },
+   {
+    "clock": "22:48",
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -20.67,
+    "kicked_depth_m": 3.45,
+    "height_m": 1.92,
+    "height_class": "ハイボール",
+    "completed": true,
+    "receiver": "slot10/pid2000303096（前線寄り）",
+    "att_box": 2,
+    "def_box": 5
+   },
+   {
+    "clock": "24:02",
+    "player": "slot10/pid2000303096（前線寄り）",
+    "kicked_lane5": "左ワイド",
+    "kicked_lx": 22.26,
+    "kicked_depth_m": 4.19,
+    "height_m": null,
+    "height_class": null,
+    "completed": false,
+    "receiver": null,
+    "att_box": 2,
+    "def_box": 4
+   },
+   {
+    "clock": "27:28",
+    "player": "slot1/pid2000333855（後方寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -30.53,
+    "kicked_depth_m": -0.02,
+    "height_m": 1.11,
+    "height_class": "ミドルボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 3,
+    "def_box": 5
+   },
+   {
+    "clock": "34:36",
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -25.43,
+    "kicked_depth_m": 16.98,
+    "height_m": 2.12,
+    "height_class": "ハイボール",
+    "completed": true,
+    "receiver": "slot9/pid2000301037（中盤寄り）",
+    "att_box": 0,
+    "def_box": 0
+   },
+   {
+    "clock": "49:11",
+    "player": "slot8/pid2000390457（前線寄り）",
+    "kicked_lane5": "右ハーフスペース",
+    "kicked_lx": -16.37,
+    "kicked_depth_m": -0.95,
+    "height_m": 0.0,
+    "height_class": "ローボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 4,
+    "def_box": 7
+   },
+   {
+    "clock": "64:08",
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -29.51,
+    "kicked_depth_m": 3.84,
+    "height_m": 3.32,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 3,
+    "def_box": 6
+   },
+   {
+    "clock": "78:30",
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -27.12,
+    "kicked_depth_m": 13.67,
+    "height_m": 3.04,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 3,
+    "def_box": 4
+   },
+   {
+    "clock": "84:39",
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "kicked_lane5": "右ハーフスペース",
+    "kicked_lx": -13.85,
+    "kicked_depth_m": -1.05,
+    "height_m": 0.22,
+    "height_class": "ローボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 4,
+    "def_box": 7
+   },
+   {
+    "clock": "85:38",
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -22.26,
+    "kicked_depth_m": 2.45,
+    "height_m": 1.86,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 1,
+    "def_box": 3
+   },
+   {
+    "clock": "85:45",
+    "player": "slot9/pid2000301037（中盤寄り）",
+    "kicked_lane5": "左ワイド",
+    "kicked_lx": 26.74,
+    "kicked_depth_m": 12.26,
+    "height_m": 4.04,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 4,
+    "def_box": 4
+   },
+   {
+    "clock": "89:44",
+    "player": "slot14/pid2000232783（前線寄り）",
+    "kicked_lane5": "左ハーフスペース",
+    "kicked_lx": 13.44,
+    "kicked_depth_m": -1.63,
+    "height_m": 0.16,
+    "height_class": "ローボール",
+    "completed": true,
+    "receiver": "slot8/pid2000390457（前線寄り）",
+    "att_box": 3,
+    "def_box": 5
+   }
+  ],
+  "cross_all_total": 21,
+  "cross_all_completed": 4,
+  "cross_definition_note": "材料側の画面スタッツの数え方とfmlens定義（受け手の有無）が一致するかは未確認。両定義を併記し混ぜない",
+  "caveat": "1試合分は記述。C-20の判定は候補台帳側の蓄積で扱う"
+ },
+ "v2": {
+  "status": "同定未了",
+  "slotwise": [
+   {
+    "player": "slot0/pid2000482669（GK）",
+    "pid": 2000482669,
+    "from_clock": "0:00",
+    "to_clock": "94:00",
+    "minutes": 94.0,
+    "distance_m": 6594,
+    "m_per_min": 70.1,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot2/pid2000230583（後方寄り）",
+    "pid": 2000230583,
+    "from_clock": "0:00",
+    "to_clock": "94:00",
+    "minutes": 94.0,
+    "distance_m": 9393,
+    "m_per_min": 99.9,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot3/pid2000340039（後方寄り）",
+    "pid": 2000340039,
+    "from_clock": "0:00",
+    "to_clock": "94:00",
+    "minutes": 94.0,
+    "distance_m": 9385,
+    "m_per_min": 99.8,
+    "condition": null,
+    "shots": 2,
+    "xg": 0.023,
+    "goals": 0
+   },
+   {
+    "player": "slot4/pid2000496123（後方寄り）",
+    "pid": 2000496123,
+    "from_clock": "0:00",
+    "to_clock": "94:00",
+    "minutes": 94.0,
+    "distance_m": 11527,
+    "m_per_min": 122.6,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "pid": 2002088439,
+    "from_clock": "0:00",
+    "to_clock": "94:00",
+    "minutes": 94.0,
+    "distance_m": 11841,
+    "m_per_min": 126.0,
+    "condition": null,
+    "shots": 1,
+    "xg": 0.059,
+    "goals": 0
+   },
+   {
+    "player": "slot8/pid2000390457（前線寄り）",
+    "pid": 2000390457,
+    "from_clock": "0:00",
+    "to_clock": "94:00",
+    "minutes": 94.0,
+    "distance_m": 12490,
+    "m_per_min": 132.9,
+    "condition": null,
+    "shots": 1,
+    "xg": 0.381,
+    "goals": 0
+   },
+   {
+    "player": "slot9/pid2000301037（中盤寄り）",
+    "pid": 2000301037,
+    "from_clock": "0:00",
+    "to_clock": "94:00",
+    "minutes": 94.0,
+    "distance_m": 11931,
+    "m_per_min": 126.9,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot6/pid2002088445（後方寄り）",
+    "pid": 2002088445,
+    "from_clock": "0:00",
+    "to_clock": "86:16",
+    "minutes": 86.3,
+    "distance_m": 11090,
+    "m_per_min": 128.6,
+    "condition": null,
+    "shots": 1,
+    "xg": 0.004,
+    "goals": 1
+   },
+   {
+    "player": "slot1/pid2000333855（後方寄り）",
+    "pid": 2000333855,
+    "from_clock": "0:00",
+    "to_clock": "72:18",
+    "minutes": 72.3,
+    "distance_m": 9467,
+    "m_per_min": 130.9,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot10/pid2000303096（前線寄り）",
+    "pid": 2000303096,
+    "from_clock": "0:00",
+    "to_clock": "72:18",
+    "minutes": 72.3,
+    "distance_m": 9486,
+    "m_per_min": 131.2,
+    "condition": null,
+    "shots": 3,
+    "xg": 1.099,
+    "goals": 2
+   },
+   {
+    "player": "slot5/pid2000351623（中盤寄り）",
+    "pid": 2000351623,
+    "from_clock": "0:00",
+    "to_clock": "58:39",
+    "minutes": 58.6,
+    "distance_m": 7848,
+    "m_per_min": 133.8,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot13/pid2002108163（後方寄り）",
+    "pid": 2002108163,
+    "from_clock": "58:39",
+    "to_clock": "94:00",
+    "minutes": 35.4,
+    "distance_m": 4041,
+    "m_per_min": 114.3,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot14/pid2000232783（前線寄り）",
+    "pid": 2000232783,
+    "from_clock": "72:18",
+    "to_clock": "94:00",
+    "minutes": 21.7,
+    "distance_m": 2403,
+    "m_per_min": 110.7,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "pid": 2002088440,
+    "from_clock": "72:18",
+    "to_clock": "94:00",
+    "minutes": 21.7,
+    "distance_m": 2636,
+    "m_per_min": 121.5,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   },
+   {
+    "player": "slot16/pid2000232537（後方寄り）",
+    "pid": 2000232537,
+    "from_clock": "86:16",
+    "to_clock": "94:00",
+    "minutes": 7.7,
+    "distance_m": 768,
+    "m_per_min": 99.3,
+    "condition": null,
+    "shots": 0,
+    "xg": 0.0,
+    "goals": 0
+   }
+  ],
+  "note": "Nishio同定未了（--roster 無し/一意でない）。スロット別に出す"
+ },
+ "v3": {
+  "clear_chances": null,
+  "clear_chances_status": "測れない: 決定機は公式スタッツ画面の表示が正で、.fmlensだけでは数えない",
+  "omiya_goals": 3,
+  "nojima_goals": 1,
+  "caveat": "対応の記録のみ。得点経路の内訳を分ける材料が無い限り決定力の評価に使わない"
+ },
+ "v4": {
+  "status": "同定未了",
+  "target_name": null,
+  "rows": [
+   {
+    "clock": "5:28",
+    "minute": 5.5,
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "player_pid": 2002088439,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -26.15,
+    "depth_m": 13.56,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "9:16",
+    "minute": 9.3,
+    "player": "slot10/pid2000303096（前線寄り）",
+    "player_pid": 2000303096,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -21.7,
+    "depth_m": 1.15,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "9:47",
+    "minute": 9.8,
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "player_pid": 2002088439,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -30.62,
+    "depth_m": 1.64,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "10:56",
+    "minute": 10.9,
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "player_pid": 2002088439,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -21.03,
+    "depth_m": 6.92,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "12:04",
+    "minute": 12.1,
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "player_pid": 2002088439,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -23.79,
+    "depth_m": 2.24,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "22:48",
+    "minute": 22.8,
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "player_pid": 2002088439,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -20.67,
+    "depth_m": 3.45,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot10/pid2000303096（前線寄り）",
+    "setpiece": false
+   },
+   {
+    "clock": "27:28",
+    "minute": 27.5,
+    "player": "slot1/pid2000333855（後方寄り）",
+    "player_pid": 2000333855,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -30.53,
+    "depth_m": -0.02,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "34:36",
+    "minute": 34.6,
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "player_pid": 2002088439,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -25.43,
+    "depth_m": 16.98,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot9/pid2000301037（中盤寄り）",
+    "setpiece": false
+   },
+   {
+    "clock": "49:11",
+    "minute": 49.2,
+    "player": "slot8/pid2000390457（前線寄り）",
+    "player_pid": 2000390457,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -16.37,
+    "depth_m": -0.95,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "58:23",
+    "minute": 58.4,
+    "player": "slot8/pid2000390457（前線寄り）",
+    "player_pid": 2000390457,
+    "kind": "キーパス",
+    "side": "右",
+    "lx": -9.65,
+    "depth_m": 20.37,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot10/pid2000303096（前線寄り）",
+    "setpiece": false
+   },
+   {
+    "clock": "64:08",
+    "minute": 64.1,
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "player_pid": 2002088439,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -29.51,
+    "depth_m": 3.84,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "78:30",
+    "minute": 78.5,
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "player_pid": 2002088440,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -27.12,
+    "depth_m": 13.67,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "79:09",
+    "minute": 79.2,
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "player_pid": 2002088440,
+    "kind": "キーパス",
+    "side": "右",
+    "lx": -20.04,
+    "depth_m": 12.29,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot7/pid2002088439（中盤寄り）",
+    "setpiece": false
+   },
+   {
+    "clock": "84:39",
+    "minute": 84.7,
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "player_pid": 2002088440,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -13.85,
+    "depth_m": -1.05,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "85:38",
+    "minute": 85.6,
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "player_pid": 2002088440,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -22.26,
+    "depth_m": 2.45,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   }
+  ],
+  "slotwise_right_ft": [
+   {
+    "player": "slot7/pid2002088439（中盤寄り）",
+    "total": 7,
+    "completed": 2,
+    "crosses": 7,
+    "key_passes": 0
+   },
+   {
+    "player": "slot15/pid2002088440（中盤寄り）",
+    "total": 4,
+    "completed": 1,
+    "crosses": 3,
+    "key_passes": 1
+   },
+   {
+    "player": "slot8/pid2000390457（前線寄り）",
+    "total": 2,
+    "completed": 1,
+    "crosses": 1,
+    "key_passes": 1
+   },
+   {
+    "player": "slot10/pid2000303096（前線寄り）",
+    "total": 1,
+    "completed": 0,
+    "crosses": 1,
+    "key_passes": 0
+   },
+   {
+    "player": "slot1/pid2000333855（後方寄り）",
+    "total": 1,
+    "completed": 0,
+    "crosses": 1,
+    "key_passes": 0
+   }
+  ],
+  "note": "対象選手は先発発表で固定してから名簿へ入れる。不確定は不確定のまま扱う"
+ },
+ "v5": {
+  "status": "不採用",
+  "note": "不採用のため集計対象外"
+ },
+ "v6": {
+  "status": "不採用",
+  "note": "不採用のため集計対象外"
+ },
+ "prediction_materials": {
+  "source": "match-sheet.md 検証1〜6（Q-250棚卸しの文言どおり）",
+  "v1_material": "直近7試合で15得点、中央3人で11/15。クロス成功率は18%以下が5試合（画面スタッツの数え方）",
+  "v1_this_match": {
+   "goals": 3,
+   "central3_goals": 0,
+   "cross_rate_fmlens_pct": 16.7,
+   "cross_completed": 3,
+   "cross_total": 18
+  },
+  "v2_material": "Nishioは先発0回・交代出場14回で今季3得点、直近7試合でも交代出場から2得点（90分・90+2分）",
+  "v2_this_match": {
+   "status": "同定未了"
+  },
+  "v3_material": "直近リーグ5試合のうち決定機0が3試合、その3試合で計5得点",
+  "v3_this_match": {
+   "clear_chances": null,
+   "omiya_goals": 3
+  },
+  "v4_material": "Oshima不在／Uzawa未確定。対象選手は先発発表で固定する",
+  "v4_this_match": {
+   "status": "同定未了",
+   "target_name": null
+  },
+  "v5_v6": "戦術提案候補1・2は採用した場合のみ集計（不採用なら対象外）",
+  "note": "1試合分は記述。群間差や設定変更の判定には使わない（決定C）"
+ },
+ "recheck_list": [
+  "同定未了: Nishio／Kadowaki／Čule／Hasuwa。実スタメン画面と.fmlensのスロット/並びを突き合わせて --roster（pid推奨）を作り再実行する",
+  "V4の対象選手が未指定。先発発表で右サイドの実配置を確定させ、--v4-target か roster の _v4_target で固定してから再実行する",
+  "V3の決定機数は公式スタッツ画像が届けば --clear-chances で公式値を記録する（.fmlensでは数えない）",
+  "V5・V6は戦術提案候補1・2を採用したかどうかの一言が前提。採用した場合は--adopted-candidate1／--adopted-candidate2 を付けて再実行する",
+  "V1のクロス成功率は材料側（画面スタッツ）とfmlens定義の一致を流し込み前に確認する。一致しなければ両定義を併記し混ぜない",
+  "実際のスタメン＋控え・交代（時刻・選手）は布陣／選手スタッツ画面が正。フレーム在場は推定まで",
+  "空中戦・枠内シュート・終了時コンディションは.fmlensで測れない（factsの測れない分）。スタッツ画面で補うか欄を落とす"
+ ]
+}
