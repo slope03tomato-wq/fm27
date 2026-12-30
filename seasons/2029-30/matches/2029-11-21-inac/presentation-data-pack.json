@@ -1,0 +1,663 @@
+{
+ "avg_positions": {
+  "0": {
+   "name": "Uruha Iwasaki",
+   "team": "home",
+   "x": 0.5,
+   "y": -44.1,
+   "frames": 23967
+  },
+  "1": {
+   "name": "Aki Kiryu",
+   "team": "home",
+   "x": 16.9,
+   "y": -10.7,
+   "frames": 23967
+  },
+  "2": {
+   "name": "Daria Sokołowska",
+   "team": "home",
+   "x": 6.3,
+   "y": -15.9,
+   "frames": 23967
+  },
+  "3": {
+   "name": "Sakurako Ohashi",
+   "team": "home",
+   "x": -4.6,
+   "y": -15.2,
+   "frames": 16778
+  },
+  "4": {
+   "name": "Nonoka Nagao",
+   "team": "home",
+   "x": -16.3,
+   "y": -5.8,
+   "frames": 11864
+  },
+  "5": {
+   "name": "Yuna Hazekawa",
+   "team": "home",
+   "x": -3.5,
+   "y": -5.8,
+   "frames": 14644
+  },
+  "6": {
+   "name": "Yua Sasai",
+   "team": "home",
+   "x": 6.7,
+   "y": -0.3,
+   "frames": 23967
+  },
+  "7": {
+   "name": "Patrícia Barreiros",
+   "team": "home",
+   "x": 2.4,
+   "y": -7.0,
+   "frames": 11864
+  },
+  "8": {
+   "name": "Moe Tomoe",
+   "team": "home",
+   "x": 16.1,
+   "y": 4.1,
+   "frames": 23967
+  },
+  "9": {
+   "name": "Yurara Hamada",
+   "team": "home",
+   "x": -12.2,
+   "y": 4.7,
+   "frames": 23967
+  },
+  "10": {
+   "name": "Mayu Otake",
+   "team": "home",
+   "x": 1.1,
+   "y": 8.6,
+   "frames": 17863
+  },
+  "16": {
+   "name": "Ayaka Miyaji",
+   "team": "away",
+   "x": 0.3,
+   "y": 45.7,
+   "frames": 23967
+  },
+  "17": {
+   "name": "Fukina Mizuno",
+   "team": "away",
+   "x": -4.8,
+   "y": 6.1,
+   "frames": 23967
+  },
+  "18": {
+   "name": "Hinata Ide",
+   "team": "away",
+   "x": -0.8,
+   "y": 14.6,
+   "frames": 23967
+  },
+  "19": {
+   "name": "Shiori Miyake",
+   "team": "away",
+   "x": 4.1,
+   "y": 14.0,
+   "frames": 23967
+  },
+  "20": {
+   "name": "Rei Kitamura",
+   "team": "away",
+   "x": 16.7,
+   "y": 7.2,
+   "frames": 23967
+  },
+  "21": {
+   "name": "Sana Kimura",
+   "team": "away",
+   "x": 1.7,
+   "y": 5.9,
+   "frames": 23967
+  },
+  "22": {
+   "name": "Manaka Hayashi",
+   "team": "away",
+   "x": -4.3,
+   "y": -3.7,
+   "frames": 15581
+  },
+  "23": {
+   "name": "Adriana Taranto",
+   "team": "away",
+   "x": 6.5,
+   "y": -0.2,
+   "frames": 17422
+  },
+  "24": {
+   "name": "Mali Trøan",
+   "team": "away",
+   "x": -16.9,
+   "y": -4.7,
+   "frames": 15581
+  },
+  "25": {
+   "name": "Hikaru Yumura",
+   "team": "away",
+   "x": 16.8,
+   "y": -3.3,
+   "frames": 17422
+  },
+  "26": {
+   "name": "Mami Ueno",
+   "team": "away",
+   "x": 0.5,
+   "y": -11.4,
+   "frames": 21324
+  },
+  "11": {
+   "name": "Namie Shimabukuro",
+   "team": "home",
+   "x": -15.1,
+   "y": -9.4,
+   "frames": 12103
+  },
+  "13": {
+   "name": "Momo Nakao",
+   "team": "home",
+   "x": -0.5,
+   "y": -9.6,
+   "frames": 12103
+  },
+  "14": {
+   "name": "Miho Kamogawa",
+   "team": "home",
+   "x": -0.6,
+   "y": -1.3,
+   "frames": 9323
+  },
+  "27": {
+   "name": "Arisu Ota",
+   "team": "away",
+   "x": -5.6,
+   "y": 1.6,
+   "frames": 8386
+  },
+  "28": {
+   "name": "Yui Narumiya",
+   "team": "away",
+   "x": 8.4,
+   "y": -1.9,
+   "frames": 8386
+  },
+  "12": {
+   "name": "Riko Tsutsui",
+   "team": "home",
+   "x": -4.8,
+   "y": -17.4,
+   "frames": 7189
+  },
+  "29": {
+   "name": "Valery Vigilucci",
+   "team": "away",
+   "x": -14.4,
+   "y": 3.9,
+   "frames": 6545
+  },
+  "31": {
+   "name": "Miyabi Moriya",
+   "team": "away",
+   "x": -18.2,
+   "y": -8.5,
+   "frames": 6545
+  },
+  "15": {
+   "name": "Emma Viklund",
+   "team": "home",
+   "x": 1.0,
+   "y": 5.9,
+   "frames": 6104
+  },
+  "30": {
+   "name": "Fuuka Haruna",
+   "team": "away",
+   "x": -0.1,
+   "y": -8.6,
+   "frames": 2643
+  }
+ },
+ "goal_chain": [
+  {
+   "frame": 7082,
+   "sec": 1770.5,
+   "holder": "Sana Kimura",
+   "team": "away",
+   "pos": [
+    29.6,
+    -52.0
+   ],
+   "ball": [
+    29.3,
+    -52.2
+   ]
+  },
+  {
+   "frame": 7084,
+   "sec": 1771.0,
+   "holder": "Sana Kimura",
+   "team": "away",
+   "pos": [
+    29.1,
+    -52.2
+   ],
+   "ball": [
+    28.9,
+    -52.4
+   ]
+  },
+  {
+   "frame": 7086,
+   "sec": 1771.5,
+   "holder": "Sana Kimura",
+   "team": "away",
+   "pos": [
+    28.6,
+    -52.5
+   ],
+   "ball": [
+    28.3,
+    -52.7
+   ]
+  },
+  {
+   "frame": 7091,
+   "sec": 1772.8,
+   "holder": "Daria Sokołowska",
+   "team": "home",
+   "pos": [
+    -0.7,
+    -49.2
+   ],
+   "ball": [
+    3.4,
+    -50.5
+   ]
+  },
+  {
+   "frame": 7234,
+   "sec": 1808.5,
+   "holder": "Sana Kimura",
+   "team": "away",
+   "pos": [
+    -36.6,
+    -54.5
+   ],
+   "ball": [
+    -34.8,
+    -52.8
+   ]
+  },
+  {
+   "frame": 7239,
+   "sec": 1809.8,
+   "holder": "Hikaru Yumura",
+   "team": "away",
+   "pos": [
+    -30.4,
+    -49.7
+   ],
+   "ball": [
+    -32.2,
+    -50.6
+   ]
+  },
+  {
+   "frame": 7243,
+   "sec": 1810.8,
+   "holder": "Hikaru Yumura",
+   "team": "away",
+   "pos": [
+    -30.9,
+    -50.3
+   ],
+   "ball": [
+    -30.8,
+    -50.6
+   ]
+  },
+  {
+   "frame": 7245,
+   "sec": 1811.2,
+   "holder": "Hikaru Yumura",
+   "team": "away",
+   "pos": [
+    -30.5,
+    -51.0
+   ],
+   "ball": [
+    -30.3,
+    -51.4
+   ]
+  },
+  {
+   "frame": 7247,
+   "sec": 1811.8,
+   "holder": "Hikaru Yumura",
+   "team": "away",
+   "pos": [
+    -30.3,
+    -51.5
+   ],
+   "ball": [
+    -30.2,
+    -51.9
+   ]
+  },
+  {
+   "frame": 7249,
+   "sec": 1812.2,
+   "holder": "Hikaru Yumura",
+   "team": "away",
+   "pos": [
+    -30.2,
+    -51.7
+   ],
+   "ball": [
+    -30.2,
+    -51.9
+   ]
+  },
+  {
+   "frame": 7251,
+   "sec": 1812.8,
+   "holder": "Yuna Hazekawa",
+   "team": "home",
+   "pos": [
+    -29.6,
+    -52.1
+   ],
+   "ball": [
+    -30.2,
+    -51.9
+   ]
+  },
+  {
+   "frame": 7265,
+   "sec": 1816.2,
+   "holder": "Sana Kimura",
+   "team": "away",
+   "pos": [
+    -31.1,
+    -43.8
+   ],
+   "ball": [
+    -32.6,
+    -45.5
+   ]
+  },
+  {
+   "frame": 7270,
+   "sec": 1817.5,
+   "holder": "Sana Kimura",
+   "team": "away",
+   "pos": [
+    -33.7,
+    -46.0
+   ],
+   "ball": [
+    -33.1,
+    -45.4
+   ]
+  },
+  {
+   "frame": 7277,
+   "sec": 1819.2,
+   "holder": "Hikaru Yumura",
+   "team": "away",
+   "pos": [
+    -27.1,
+    -45.9
+   ],
+   "ball": [
+    -27.4,
+    -45.8
+   ]
+  },
+  {
+   "frame": 7279,
+   "sec": 1819.8,
+   "holder": "Hikaru Yumura",
+   "team": "away",
+   "pos": [
+    -27.2,
+    -45.5
+   ],
+   "ball": [
+    -27.4,
+    -45.2
+   ]
+  },
+  {
+   "frame": 7281,
+   "sec": 1820.2,
+   "holder": "Hikaru Yumura",
+   "team": "away",
+   "pos": [
+    -27.2,
+    -44.6
+   ],
+   "ball": [
+    -27.1,
+    -44.3
+   ]
+  },
+  {
+   "frame": 7286,
+   "sec": 1821.5,
+   "holder": "Sana Kimura",
+   "team": "away",
+   "pos": [
+    -26.6,
+    -36.8
+   ],
+   "ball": [
+    -26.3,
+    -36.3
+   ]
+  },
+  {
+   "frame": 7288,
+   "sec": 1822.0,
+   "holder": "Sana Kimura",
+   "team": "away",
+   "pos": [
+    -26.2,
+    -35.4
+   ],
+   "ball": [
+    -25.8,
+    -34.2
+   ]
+  },
+  {
+   "frame": 7303,
+   "sec": 1825.8,
+   "holder": "Fukina Mizuno",
+   "team": "away",
+   "pos": [
+    -13.5,
+    -18.5
+   ],
+   "ball": [
+    -13.6,
+    -18.9
+   ]
+  },
+  {
+   "frame": 7310,
+   "sec": 1827.5,
+   "holder": "Adriana Taranto",
+   "team": "away",
+   "pos": [
+    3.6,
+    -31.4
+   ],
+   "ball": [
+    3.4,
+    -31.7
+   ]
+  },
+  {
+   "frame": 7312,
+   "sec": 1828.0,
+   "holder": "Adriana Taranto",
+   "team": "away",
+   "pos": [
+    3.0,
+    -32.0
+   ],
+   "ball": [
+    2.8,
+    -32.3
+   ]
+  },
+  {
+   "frame": 7319,
+   "sec": 1829.8,
+   "holder": "Mami Ueno",
+   "team": "away",
+   "pos": [
+    6.8,
+    -45.3
+   ],
+   "ball": [
+    7.4,
+    -45.7
+   ]
+  }
+ ],
+ "shot_frame": 7319,
+ "shot_snapshot": {
+  "Uruha Iwasaki": {
+   "team": "home",
+   "x": 3.1,
+   "y": -50.3
+  },
+  "Aki Kiryu": {
+   "team": "home",
+   "x": 2.7,
+   "y": -37.2
+  },
+  "Daria Sokołowska": {
+   "team": "home",
+   "x": 2.2,
+   "y": -40.8
+  },
+  "Sakurako Ohashi": {
+   "team": "home",
+   "x": -4.3,
+   "y": -38.9
+  },
+  "Nonoka Nagao": {
+   "team": "home",
+   "x": -11.0,
+   "y": -40.3
+  },
+  "Yuna Hazekawa": {
+   "team": "home",
+   "x": -2.4,
+   "y": -35.3
+  },
+  "Yua Sasai": {
+   "team": "home",
+   "x": -0.9,
+   "y": -30.5
+  },
+  "Patrícia Barreiros": {
+   "team": "home",
+   "x": -3.0,
+   "y": -39.7
+  },
+  "Moe Tomoe": {
+   "team": "home",
+   "x": 17.8,
+   "y": -29.7
+  },
+  "Yurara Hamada": {
+   "team": "home",
+   "x": -19.6,
+   "y": -32.7
+  },
+  "Mayu Otake": {
+   "team": "home",
+   "x": -8.7,
+   "y": -20.6
+  },
+  "Ayaka Miyaji": {
+   "team": "away",
+   "x": -1.7,
+   "y": 43.1
+  },
+  "Fukina Mizuno": {
+   "team": "away",
+   "x": -10.7,
+   "y": -21.1
+  },
+  "Hinata Ide": {
+   "team": "away",
+   "x": -8.4,
+   "y": -10.3
+  },
+  "Shiori Miyake": {
+   "team": "away",
+   "x": 8.6,
+   "y": -10.2
+  },
+  "Rei Kitamura": {
+   "team": "away",
+   "x": 18.7,
+   "y": -27.4
+  },
+  "Sana Kimura": {
+   "team": "away",
+   "x": -1.5,
+   "y": -19.2
+  },
+  "Manaka Hayashi": {
+   "team": "away",
+   "x": -2.9,
+   "y": -38.9
+  },
+  "Adriana Taranto": {
+   "team": "away",
+   "x": 3.4,
+   "y": -32.2
+  },
+  "Mali Trøan": {
+   "team": "away",
+   "x": -24.6,
+   "y": -36.0
+  },
+  "Hikaru Yumura": {
+   "team": "away",
+   "x": -11.7,
+   "y": -37.0
+  },
+  "Mami Ueno": {
+   "team": "away",
+   "x": 6.8,
+   "y": -45.3
+  }
+ },
+ "centroids": {
+  "nojima": {
+   "x": -0.5,
+   "y": -5.0,
+   "n": 15
+  },
+  "inac": {
+   "x": -0.7,
+   "y": 0.7,
+   "n": 15
+  }
+ }
+}

@@ -1,0 +1,1507 @@
+{
+ "meta": {
+  "match": "2029-11-21 ノジマステラ神奈川相模原 0-1 INAC神戸レオネッサ（ホーム）",
+  "frames": 23967,
+  "total_minutes_from_frames": 99.5,
+  "poss_distribution": {
+   "0": 9370,
+   "1": 13680,
+   "-1": 917
+  },
+  "poss_away_value": 1,
+  "lane_convention_check": {
+   "home": {
+    "Nonoka Nagao": 16.29,
+    "Aki Kiryu": -17.89
+   },
+   "away": {
+    "Rei Kitamura": 17.1,
+    "Fukina Mizuno": -11.92
+   }
+  },
+  "calibration": {
+   "passes_home": {
+    "derived_completed": 348,
+    "fm_completed": 373,
+    "derived_attempts_incl_incomplete": 422,
+    "fm_attempts": 427
+   },
+   "shots_home": {
+    "derived": 4,
+    "fm": 7
+   },
+   "progressive_home": {
+    "fm_official_total": 40,
+    "derived_wyscout": 49,
+    "derived_fm_approx": 39
+   },
+   "passes_away": {
+    "derived_completed": 578,
+    "fm_completed": 627,
+    "derived_attempts_incl_incomplete": 662,
+    "fm_attempts": 680
+   },
+   "shots_away": {
+    "derived": 9,
+    "fm": 12
+   },
+   "progressive_away": {
+    "fm_official_total": 54,
+    "derived_wyscout": 58,
+    "derived_fm_approx": 41
+   },
+   "goal_event": {
+    "official_dt": 7321,
+    "derived_goals": [
+     {
+      "minute": 30.5,
+      "shooter": "Mami Ueno",
+      "i_start": 7320
+     }
+    ]
+   }
+  }
+ },
+ "facts": {
+  "score": "0-1",
+  "xg": {
+   "nojima": 0.582365095615387,
+   "inac": 1.4231723546981812
+  },
+  "shots_fm": {
+   "nojima": 7,
+   "inac": 12
+  },
+  "possession_frames_ratio": {
+   "nojima": 10287,
+   "inac": 13680
+  },
+  "presses_fm": {
+   "nojima": [
+    80,
+    15
+   ],
+   "inac": [
+    37,
+    5
+   ]
+  },
+  "absent_from_match_data": [
+   "Haruna Aikawa",
+   "Ai Kuwahara",
+   "Natsume Kingetsu"
+  ],
+  "inac_xi": [
+   "Ayaka Miyaji",
+   "Fukina Mizuno",
+   "Hinata Ide",
+   "Shiori Miyake",
+   "Rei Kitamura",
+   "Sana Kimura",
+   "Manaka Hayashi",
+   "Adriana Taranto",
+   "Mali Trøan",
+   "Hikaru Yumura",
+   "Mami Ueno"
+  ],
+  "inac_subs": [
+   {
+    "on": "Arisu Ota",
+    "minute": 61
+   },
+   {
+    "on": "Yui Narumiya",
+    "minute": 61
+   },
+   {
+    "on": "Valery Vigilucci",
+    "minute": 68
+   },
+   {
+    "on": "Miyabi Moriya",
+    "minute": 68
+   },
+   {
+    "on": "Fuuka Haruna",
+    "minute": 85
+   }
+  ],
+  "goal": {
+   "scorer": "Mami Ueno",
+   "assist": "Adriana Taranto",
+   "minute_derived": [
+    30.5
+   ],
+   "pass_chain_last4": [
+    {
+     "minute": 30.34,
+     "from": "Hikaru Yumura",
+     "to": "Sana Kimura",
+     "gain_m": -8.0
+    },
+    {
+     "minute": 30.41,
+     "from": "Sana Kimura",
+     "to": "Fukina Mizuno",
+     "gain_m": -4.6
+    },
+    {
+     "minute": 30.43,
+     "from": "Fukina Mizuno",
+     "to": "Adriana Taranto",
+     "gain_m": 12.8
+    },
+    {
+     "minute": 30.47,
+     "from": "Adriana Taranto",
+     "to": "Mami Ueno",
+     "gain_m": 13.4
+    }
+   ]
+  },
+  "shots_missing_unregistered": {
+   "Yua Sasai": 1,
+   "Yurara Hamada": 1,
+   "Mayu Otake": 1,
+   "Mami Ueno": 3
+  },
+  "deflection_shot_candidates": [
+   {
+    "minute": 72.04,
+    "team": "away",
+    "shooter_nearest": "Valery Vigilucci",
+    "kick_lx": -23.7,
+    "kick_ay": 37.5,
+    "vmax_ms": 10.6
+   }
+  ],
+  "kink_shot_candidates": [
+   {
+    "minute": 70.98,
+    "team": "away",
+    "shooter_nearest": "Mami Ueno",
+    "kick_lx": 6.5,
+    "kick_ay": 45.8,
+    "supplier_prev_holder": "Sana Kimura"
+   },
+   {
+    "minute": 84.83,
+    "team": "home",
+    "shooter_nearest": "Momo Nakao",
+    "kick_lx": 3.1,
+    "kick_ay": 44.8,
+    "supplier_prev_holder": "Yui Narumiya"
+   },
+   {
+    "minute": 86.61,
+    "team": "home",
+    "shooter_nearest": "Emma Viklund",
+    "kick_lx": -2.6,
+    "kick_ay": 43.4,
+    "supplier_prev_holder": "Namie Shimabukuro"
+   }
+  ],
+  "shot_recovery_scan": {
+   "Yua Sasai": {
+    "fm_shots": 1,
+    "derived": 0,
+    "candidates": [
+     {
+      "minute": 2.7,
+      "receiver": "Ayaka Miyaji",
+      "kick_lx": -23.3,
+      "kick_ay": 22.2,
+      "kind": "GK行き"
+     },
+     {
+      "minute": 75.07,
+      "receiver": "Ayaka Miyaji",
+      "kick_lx": 6.7,
+      "kick_ay": 28.9,
+      "kind": "GK行き"
+     }
+    ]
+   },
+   "Yurara Hamada": {
+    "fm_shots": 2,
+    "derived": 1,
+    "candidates": [
+     {
+      "minute": 3.03,
+      "receiver": "Ayaka Miyaji",
+      "kick_lx": 5.8,
+      "kick_ay": 39.5,
+      "kind": "GK行き"
+     }
+    ]
+   },
+   "Mayu Otake": {
+    "fm_shots": 1,
+    "derived": 0,
+    "candidates": [
+     {
+      "minute": 26.39,
+      "receiver": "Ayaka Miyaji",
+      "kick_lx": 7.7,
+      "kick_ay": 18.9,
+      "kind": "GK行き"
+     },
+     {
+      "minute": 35.18,
+      "receiver": "Ayaka Miyaji",
+      "kick_lx": 27.7,
+      "kick_ay": 48.5,
+      "kind": "GK行き"
+     }
+    ]
+   },
+   "Mami Ueno": {
+    "fm_shots": 4,
+    "derived": 1,
+    "candidates": [
+     {
+      "minute": 28.97,
+      "receiver": "Uruha Iwasaki",
+      "kick_lx": -12.7,
+      "kick_ay": 40.7,
+      "kind": "GK行き"
+     }
+    ]
+   }
+  },
+  "all_shots_derived": [
+   {
+    "minute": 4.36,
+    "team": "home",
+    "shooter": "Yurara Hamada",
+    "outcome": "その他",
+    "kick_lx": 6.0,
+    "kick_ay": 35.9,
+    "last_passer": "Mayu Otake"
+   },
+   {
+    "minute": 10.3,
+    "team": "home",
+    "shooter": "Yuna Hazekawa",
+    "outcome": "GKセーブ/キャッチ",
+    "kick_lx": -7.3,
+    "kick_ay": 35.4,
+    "last_passer": "Yua Sasai"
+   },
+   {
+    "minute": 14.35,
+    "team": "away",
+    "shooter": "Manaka Hayashi",
+    "outcome": "GKセーブ/キャッチ",
+    "kick_lx": -11.5,
+    "kick_ay": 31.8,
+    "last_passer": "Fukina Mizuno"
+   },
+   {
+    "minute": 18.37,
+    "team": "away",
+    "shooter": "Adriana Taranto",
+    "outcome": "その他",
+    "kick_lx": 11.1,
+    "kick_ay": 44.3,
+    "last_passer": "Hikaru Yumura"
+   },
+   {
+    "minute": 23.65,
+    "team": "home",
+    "shooter": "Yuna Hazekawa",
+    "outcome": "その他",
+    "kick_lx": 3.9,
+    "kick_ay": 34.8,
+    "last_passer": "Nonoka Nagao"
+   },
+   {
+    "minute": 26.1,
+    "team": "away",
+    "shooter": "Sana Kimura",
+    "outcome": "その他",
+    "kick_lx": -17.9,
+    "kick_ay": 38.6,
+    "last_passer": "Hikaru Yumura"
+   },
+   {
+    "minute": 30.5,
+    "team": "away",
+    "shooter": "Mami Ueno",
+    "outcome": "ゴール",
+    "kick_lx": 6.5,
+    "kick_ay": 48.5,
+    "last_passer": "Adriana Taranto"
+   },
+   {
+    "minute": 33.52,
+    "team": "away",
+    "shooter": "Adriana Taranto",
+    "outcome": "ブロック/クリア",
+    "kick_lx": 13.1,
+    "kick_ay": 9.7,
+    "last_passer": "Hikaru Yumura"
+   },
+   {
+    "minute": 36.71,
+    "team": "away",
+    "shooter": "Sana Kimura",
+    "outcome": "GKセーブ/キャッチ",
+    "kick_lx": 10.1,
+    "kick_ay": 21.4,
+    "last_passer": null
+   },
+   {
+    "minute": 48.87,
+    "team": "away",
+    "shooter": "Hikaru Yumura",
+    "outcome": "ブロック/クリア",
+    "kick_lx": 30.4,
+    "kick_ay": 46.5,
+    "last_passer": "Sana Kimura"
+   },
+   {
+    "minute": 53.26,
+    "team": "away",
+    "shooter": "Manaka Hayashi",
+    "outcome": "こぼれ球を味方が保持",
+    "kick_lx": 15.2,
+    "kick_ay": 37.3,
+    "last_passer": "Rei Kitamura"
+   },
+   {
+    "minute": 77.31,
+    "team": "home",
+    "shooter": "Miho Kamogawa",
+    "outcome": "その他",
+    "kick_lx": 0.8,
+    "kick_ay": 29.6,
+    "last_passer": "Momo Nakao"
+   },
+   {
+    "minute": 87.78,
+    "team": "away",
+    "shooter": "Rei Kitamura",
+    "outcome": "ブロック/クリア",
+    "kick_lx": 31.8,
+    "kick_ay": 17.7,
+    "last_passer": "Fukina Mizuno"
+   }
+  ]
+ },
+ "v1_aikawa": {
+  "status": "判定不能",
+  "reason": "Aikawa は試合データに存在しない（ベンチ外）。台本§9 V1 の判定不能条件「Aikawa が欠場」に該当",
+  "note": "右W は Trøan が先発し61分まで出場（ドリブル6本・キーパス2、選手CSV）。対象の置き換えは台本に無いため行わない",
+  "troan_reference": {
+   "dribbles_fm": 6,
+   "key_passes_fm": 2,
+   "minutes": 64.6
+  }
+ },
+ "v2_kimura": {
+  "player": "Sana Kimura",
+  "minutes_present": 99.5,
+  "fm_official": {
+   "progressive_passes": 10,
+   "progressive_per90": 9.05,
+   "passes": "87/93",
+   "key_passes_fm": 2,
+   "assists_fm": 0,
+   "xg_fm": 0.22411316633224487,
+   "rating": 6.760000228881836
+  },
+  "baseline_per90": 9.24,
+  "support_threshold_per90": 6.47,
+  "derived": {
+   "completed_passes": 80,
+   "progressive_wyscout_total": 13,
+   "progressive_fm_approx_total": 8,
+   "progressive_wyscout_by_30min": 4,
+   "progressive_fm_approx_by_30min": 2,
+   "progressive_wyscout_minutes": [
+    12.25,
+    12.37,
+    21.49,
+    21.65,
+    42.4,
+    45.11,
+    48.8,
+    53.0,
+    54.55,
+    57.13,
+    66.94,
+    73.94,
+    74.32
+   ],
+   "passes_received_completed": 80,
+   "own_passes_forward_share": "41/80"
+  },
+  "key_passes_derived": [
+   {
+    "minute": 48.8,
+    "receiver": "Hikaru Yumura",
+    "shot_minute": 48.87,
+    "shot_outcome": "ブロック/クリア"
+   }
+  ],
+  "chain1_threshold_at_30min": "基準ペース 9.24/90 ≒ 30分で約3.08本"
+ },
+ "v3_late": {
+  "inac_shots_75plus": [
+   {
+    "minute": 87.78,
+    "shooter": "Rei Kitamura",
+    "shooter_is_sub": false,
+    "last_passer": "Fukina Mizuno",
+    "passer_is_sub": false,
+    "outcome": "ブロック/クリア",
+    "shooter_xg_total_fm": 0.008159399032592773,
+    "shooter_shots_fm": 1
+   }
+  ],
+  "inac_subs_xg_and_shots": {
+   "Arisu Ota": {
+    "xg_total": 0.0,
+    "shots": 0,
+    "on_minute": 61
+   },
+   "Yui Narumiya": {
+    "xg_total": 0.0,
+    "shots": 0,
+    "on_minute": 61
+   },
+   "Valery Vigilucci": {
+    "xg_total": 0.0,
+    "shots": 0,
+    "on_minute": 68
+   },
+   "Fuuka Haruna": {
+    "xg_total": 0.0,
+    "shots": 0,
+    "on_minute": 85
+   },
+   "Miyabi Moriya": {
+    "xg_total": 0.0,
+    "shots": 0,
+    "on_minute": 68
+   }
+  },
+  "inac_goals_75plus": 0,
+  "inac_box_deliveries_75plus": [
+   {
+    "minute": 75.78,
+    "kicker": "Valery Vigilucci",
+    "kicker_is_sub": true,
+    "receiver": "Riko Tsutsui",
+    "completed": false
+   },
+   {
+    "minute": 78.42,
+    "kicker": "Valery Vigilucci",
+    "kicker_is_sub": true,
+    "receiver": "Uruha Iwasaki",
+    "completed": false
+   },
+   {
+    "minute": 79.81,
+    "kicker": "Miyabi Moriya",
+    "kicker_is_sub": true,
+    "receiver": "Uruha Iwasaki",
+    "completed": false
+   },
+   {
+    "minute": 80.48,
+    "kicker": "Fukina Mizuno",
+    "kicker_is_sub": false,
+    "receiver": "Daria Sokołowska",
+    "completed": false
+   },
+   {
+    "minute": 82.23,
+    "kicker": "Fukina Mizuno",
+    "kicker_is_sub": false,
+    "receiver": "Rei Kitamura",
+    "completed": true
+   },
+   {
+    "minute": 82.26,
+    "kicker": "Rei Kitamura",
+    "kicker_is_sub": false,
+    "receiver": "Uruha Iwasaki",
+    "completed": false
+   },
+   {
+    "minute": 83.28,
+    "kicker": "Yui Narumiya",
+    "kicker_is_sub": true,
+    "receiver": "Uruha Iwasaki",
+    "completed": false
+   },
+   {
+    "minute": 89.33,
+    "kicker": "Rei Kitamura",
+    "kicker_is_sub": false,
+    "receiver": "Yui Narumiya",
+    "completed": true
+   },
+   {
+    "minute": 89.36,
+    "kicker": "Yui Narumiya",
+    "kicker_is_sub": true,
+    "receiver": "Moe Tomoe",
+    "completed": false
+   },
+   {
+    "minute": 90.8,
+    "kicker": "Fukina Mizuno",
+    "kicker_is_sub": false,
+    "receiver": "Uruha Iwasaki",
+    "completed": false
+   }
+  ],
+  "shots_missing_note": {
+   "Yua Sasai": 1,
+   "Yurara Hamada": 1,
+   "Mayu Otake": 1,
+   "Mami Ueno": 3
+  }
+ },
+ "v4_crosses": {
+  "nojima_open_play_crosses": [
+   {
+    "minute": 0.29,
+    "kicker": "Yuna Hazekawa",
+    "completed": true,
+    "receiver": "Yurara Hamada",
+    "receiver_team": "home",
+    "height_class": "ミドルボール",
+    "max_height_m": 0.63,
+    "box_players": 3,
+    "shot_link": null,
+    "start_lx": 20.9,
+    "start_ay": 29.7
+   },
+   {
+    "minute": 2.7,
+    "kicker": "Yua Sasai",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ミドルボール",
+    "max_height_m": 1.24,
+    "box_players": 0,
+    "shot_link": null,
+    "start_lx": -23.3,
+    "start_ay": 22.2
+   },
+   {
+    "minute": 9.22,
+    "kicker": "Aki Kiryu",
+    "completed": false,
+    "receiver": "Yurara Hamada",
+    "receiver_team": "home",
+    "height_class": "ハイボール",
+    "max_height_m": 4.07,
+    "box_players": 2,
+    "shot_link": null,
+    "start_lx": -32.7,
+    "start_ay": 21.4
+   },
+   {
+    "minute": 10.18,
+    "kicker": "Moe Tomoe",
+    "completed": false,
+    "receiver": "Yuna Hazekawa",
+    "receiver_team": "home",
+    "height_class": "ハイボール",
+    "max_height_m": 3.99,
+    "box_players": 6,
+    "shot_link": null,
+    "start_lx": 27.9,
+    "start_ay": 32.1
+   },
+   {
+    "minute": 23.55,
+    "kicker": "Yurara Hamada",
+    "completed": true,
+    "receiver": "Nonoka Nagao",
+    "receiver_team": "home",
+    "height_class": "ローボール",
+    "max_height_m": 0.13,
+    "box_players": 4,
+    "shot_link": null,
+    "start_lx": 25.0,
+    "start_ay": 46.1
+   },
+   {
+    "minute": 32.0,
+    "kicker": "Aki Kiryu",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ローボール",
+    "max_height_m": 0.14,
+    "box_players": 0,
+    "shot_link": null,
+    "start_lx": -27.9,
+    "start_ay": 19.2
+   },
+   {
+    "minute": 35.18,
+    "kicker": "Mayu Otake",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ハイボール",
+    "max_height_m": 3.83,
+    "box_players": 3,
+    "shot_link": null,
+    "start_lx": 27.7,
+    "start_ay": 48.5
+   },
+   {
+    "minute": 38.09,
+    "kicker": "Yurara Hamada",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ミドルボール",
+    "max_height_m": 0.78,
+    "box_players": 3,
+    "shot_link": null,
+    "start_lx": 32.2,
+    "start_ay": 45.6
+   },
+   {
+    "minute": 51.51,
+    "kicker": "Namie Shimabukuro",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ハイボール",
+    "max_height_m": 4.78,
+    "box_players": 0,
+    "shot_link": null,
+    "start_lx": 35.8,
+    "start_ay": 15.0
+   },
+   {
+    "minute": 55.92,
+    "kicker": "Moe Tomoe",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ミドルボール",
+    "max_height_m": 0.68,
+    "box_players": 3,
+    "shot_link": null,
+    "start_lx": -29.9,
+    "start_ay": 50.1
+   },
+   {
+    "minute": 60.2,
+    "kicker": "Moe Tomoe",
+    "completed": true,
+    "receiver": "Mayu Otake",
+    "receiver_team": "home",
+    "height_class": "ミドルボール",
+    "max_height_m": 1.65,
+    "box_players": 2,
+    "shot_link": null,
+    "start_lx": -22.4,
+    "start_ay": 47.9
+   },
+   {
+    "minute": 65.11,
+    "kicker": "Moe Tomoe",
+    "completed": false,
+    "receiver": "Miho Kamogawa",
+    "receiver_team": "home",
+    "height_class": "ローボール",
+    "max_height_m": 0.53,
+    "box_players": 3,
+    "shot_link": null,
+    "start_lx": -25.8,
+    "start_ay": 46.5
+   },
+   {
+    "minute": 67.87,
+    "kicker": "Moe Tomoe",
+    "completed": true,
+    "receiver": "Mayu Otake",
+    "receiver_team": "home",
+    "height_class": "ローボール",
+    "max_height_m": 0.45,
+    "box_players": 2,
+    "shot_link": null,
+    "start_lx": -34.5,
+    "start_ay": 34.0
+   },
+   {
+    "minute": 76.01,
+    "kicker": "Moe Tomoe",
+    "completed": false,
+    "receiver": "Riko Tsutsui",
+    "receiver_team": "home",
+    "height_class": "ハイボール",
+    "max_height_m": 3.23,
+    "box_players": 0,
+    "shot_link": null,
+    "start_lx": -27.2,
+    "start_ay": 16.4
+   },
+   {
+    "minute": 76.38,
+    "kicker": "Moe Tomoe",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ハイボール",
+    "max_height_m": 3.66,
+    "box_players": 3,
+    "shot_link": null,
+    "start_lx": -33.9,
+    "start_ay": 41.8
+   },
+   {
+    "minute": 83.68,
+    "kicker": "Aki Kiryu",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ハイボール",
+    "max_height_m": 7.81,
+    "box_players": 0,
+    "shot_link": null,
+    "start_lx": -31.0,
+    "start_ay": -1.5
+   },
+   {
+    "minute": 86.57,
+    "kicker": "Namie Shimabukuro",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ハイボール",
+    "max_height_m": 6.44,
+    "box_players": 4,
+    "shot_link": null,
+    "start_lx": 27.9,
+    "start_ay": 32.0
+   },
+   {
+    "minute": 89.78,
+    "kicker": "Momo Nakao",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ハイボール",
+    "max_height_m": 5.55,
+    "box_players": 1,
+    "shot_link": null,
+    "start_lx": 24.1,
+    "start_ay": 4.6
+   },
+   {
+    "minute": 91.94,
+    "kicker": "Moe Tomoe",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ハイボール",
+    "max_height_m": 2.25,
+    "box_players": 2,
+    "shot_link": null,
+    "start_lx": -29.9,
+    "start_ay": 45.4
+   },
+   {
+    "minute": 93.6,
+    "kicker": "Namie Shimabukuro",
+    "completed": false,
+    "receiver": null,
+    "receiver_team": "away",
+    "height_class": "ハイボール",
+    "max_height_m": 4.56,
+    "box_players": 3,
+    "shot_link": null,
+    "start_lx": 34.1,
+    "start_ay": 15.6
+   }
+  ],
+  "nojima_count": 20,
+  "nojima_completed": 4,
+  "nojima_completed_rate": 0.2,
+  "fm_reference": {
+   "crosses": 18,
+   "crosses_completed": 3,
+   "corners": 4
+  },
+  "nojima_shot_links": [],
+  "gk_second_attacks_after_miyaji": [],
+  "mirror_inac_open_play_crosses": {
+   "count": 25,
+   "completed": 6,
+   "crosses": [
+    {
+     "minute": 11.56,
+     "kicker": "Mali Trøan",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ローボール",
+     "max_height_m": 0.03,
+     "box_players": 3,
+     "shot_link": null,
+     "start_lx": -29.2,
+     "start_ay": 35.5
+    },
+    {
+     "minute": 14.97,
+     "kicker": "Sana Kimura",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ローボール",
+     "max_height_m": 0.04,
+     "box_players": 7,
+     "shot_link": null,
+     "start_lx": -26.8,
+     "start_ay": 40.0
+    },
+    {
+     "minute": 16.06,
+     "kicker": "Hikaru Yumura",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 2.57,
+     "box_players": 7,
+     "shot_link": null,
+     "start_lx": 28.7,
+     "start_ay": 51.0
+    },
+    {
+     "minute": 25.48,
+     "kicker": "Hikaru Yumura",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ミドルボール",
+     "max_height_m": 1.07,
+     "box_players": 5,
+     "shot_link": null,
+     "start_lx": -26.1,
+     "start_ay": 51.0
+    },
+    {
+     "minute": 28.38,
+     "kicker": "Mali Trøan",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ローボール",
+     "max_height_m": 0.57,
+     "box_players": 3,
+     "shot_link": null,
+     "start_lx": -22.1,
+     "start_ay": 50.7
+    },
+    {
+     "minute": 29.52,
+     "kicker": "Sana Kimura",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 3.36,
+     "box_players": 6,
+     "shot_link": null,
+     "start_lx": 28.3,
+     "start_ay": 52.7
+    },
+    {
+     "minute": 42.53,
+     "kicker": "Mali Trøan",
+     "completed": true,
+     "receiver": "Manaka Hayashi",
+     "receiver_team": "away",
+     "height_class": "ローボール",
+     "max_height_m": 0.0,
+     "box_players": 2,
+     "shot_link": null,
+     "start_lx": -23.8,
+     "start_ay": 28.4
+    },
+    {
+     "minute": 48.86,
+     "kicker": "Hikaru Yumura",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 5.72,
+     "box_players": 5,
+     "shot_link": null,
+     "start_lx": 30.7,
+     "start_ay": 45.6
+    },
+    {
+     "minute": 49.75,
+     "kicker": "Mali Trøan",
+     "completed": true,
+     "receiver": "Manaka Hayashi",
+     "receiver_team": "away",
+     "height_class": "ミドルボール",
+     "max_height_m": 1.33,
+     "box_players": 4,
+     "shot_link": null,
+     "start_lx": -26.4,
+     "start_ay": 52.0
+    },
+    {
+     "minute": 53.18,
+     "kicker": "Hikaru Yumura",
+     "completed": true,
+     "receiver": "Adriana Taranto",
+     "receiver_team": "away",
+     "height_class": "ローボール",
+     "max_height_m": 0.06,
+     "box_players": 4,
+     "shot_link": null,
+     "start_lx": 20.4,
+     "start_ay": 51.5
+    },
+    {
+     "minute": 53.24,
+     "kicker": "Rei Kitamura",
+     "completed": false,
+     "receiver": "Manaka Hayashi",
+     "receiver_team": "away",
+     "height_class": "ローボール",
+     "max_height_m": 0.0,
+     "box_players": 4,
+     "shot_link": {
+      "shooter": "Manaka Hayashi",
+      "minute": 53.26,
+      "outcome": "こぼれ球を味方が保持",
+      "shooter_xg_total_fm": 0.3009346127510071,
+      "shooter_shots_fm": 2
+     },
+     "start_lx": 21.2,
+     "start_ay": 37.7
+    },
+    {
+     "minute": 54.19,
+     "kicker": "Fukina Mizuno",
+     "completed": false,
+     "receiver": "Hinata Ide",
+     "receiver_team": "away",
+     "height_class": "ローボール",
+     "max_height_m": 0.36,
+     "box_players": 2,
+     "shot_link": null,
+     "start_lx": -29.2,
+     "start_ay": 44.3
+    },
+    {
+     "minute": 54.75,
+     "kicker": "Rei Kitamura",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 2.78,
+     "box_players": 1,
+     "shot_link": null,
+     "start_lx": 21.6,
+     "start_ay": 46.7
+    },
+    {
+     "minute": 57.81,
+     "kicker": "Adriana Taranto",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 7.61,
+     "box_players": 7,
+     "shot_link": null,
+     "start_lx": 33.5,
+     "start_ay": 21.3
+    },
+    {
+     "minute": 62.77,
+     "kicker": "Hikaru Yumura",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ローボール",
+     "max_height_m": 0.29,
+     "box_players": 0,
+     "shot_link": null,
+     "start_lx": 23.5,
+     "start_ay": 20.8
+    },
+    {
+     "minute": 70.94,
+     "kicker": "Sana Kimura",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 3.08,
+     "box_players": 7,
+     "shot_link": null,
+     "start_lx": -23.6,
+     "start_ay": 35.2
+    },
+    {
+     "minute": 71.55,
+     "kicker": "Fukina Mizuno",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 3.93,
+     "box_players": 5,
+     "shot_link": null,
+     "start_lx": -32.6,
+     "start_ay": 44.5
+    },
+    {
+     "minute": 72.03,
+     "kicker": "Valery Vigilucci",
+     "completed": true,
+     "receiver": "Miyabi Moriya",
+     "receiver_team": "away",
+     "height_class": "ローボール",
+     "max_height_m": 0.03,
+     "box_players": 4,
+     "shot_link": null,
+     "start_lx": -23.9,
+     "start_ay": 37.3
+    },
+    {
+     "minute": 74.44,
+     "kicker": "Fukina Mizuno",
+     "completed": true,
+     "receiver": "Rei Kitamura",
+     "receiver_team": "away",
+     "height_class": "ローボール",
+     "max_height_m": 0.03,
+     "box_players": 4,
+     "shot_link": null,
+     "start_lx": 31.8,
+     "start_ay": 45.3
+    },
+    {
+     "minute": 78.42,
+     "kicker": "Valery Vigilucci",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ローボール",
+     "max_height_m": 0.0,
+     "box_players": 2,
+     "shot_link": null,
+     "start_lx": -31.5,
+     "start_ay": 30.0
+    },
+    {
+     "minute": 79.81,
+     "kicker": "Miyabi Moriya",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 3.94,
+     "box_players": 4,
+     "shot_link": null,
+     "start_lx": -25.7,
+     "start_ay": 35.0
+    },
+    {
+     "minute": 82.23,
+     "kicker": "Fukina Mizuno",
+     "completed": true,
+     "receiver": "Rei Kitamura",
+     "receiver_team": "away",
+     "height_class": "ローボール",
+     "max_height_m": 0.11,
+     "box_players": 5,
+     "shot_link": null,
+     "start_lx": 25.8,
+     "start_ay": 52.1
+    },
+    {
+     "minute": 83.28,
+     "kicker": "Yui Narumiya",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 2.57,
+     "box_players": 3,
+     "shot_link": null,
+     "start_lx": 27.4,
+     "start_ay": 51.0
+    },
+    {
+     "minute": 89.13,
+     "kicker": "Yui Narumiya",
+     "completed": false,
+     "receiver": "Sana Kimura",
+     "receiver_team": "away",
+     "height_class": "ハイボール",
+     "max_height_m": 6.96,
+     "box_players": 5,
+     "shot_link": null,
+     "start_lx": 33.5,
+     "start_ay": 32.8
+    },
+    {
+     "minute": 90.8,
+     "kicker": "Fukina Mizuno",
+     "completed": false,
+     "receiver": null,
+     "receiver_team": "home",
+     "height_class": "ハイボール",
+     "max_height_m": 5.6,
+     "box_players": 4,
+     "shot_link": null,
+     "start_lx": 30.9,
+     "start_ay": 33.0
+    }
+   ],
+   "fm_reference": {
+    "crosses": 22,
+    "crosses_completed": 3
+   },
+   "gk_second_attacks_after_iwasaki": []
+  }
+ },
+ "v5_entries": {
+  "total_entries": 54,
+  "left_entries": 24,
+  "left_share": 0.444,
+  "by_lane": {
+   "左": 24,
+   "中央": 16,
+   "右": 14
+  },
+  "left_w_starter": "Hikaru Yumura（68分まで出場。Kuwahara はベンチ外）",
+  "entries": [
+   {
+    "minute": 5.26,
+    "lane": "左",
+    "holder": "Hikaru Yumura"
+   },
+   {
+    "minute": 6.68,
+    "lane": "右",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 10.68,
+    "lane": "左",
+    "holder": "Hikaru Yumura"
+   },
+   {
+    "minute": 10.97,
+    "lane": "中央",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 11.5,
+    "lane": "右",
+    "holder": "Mali Trøan"
+   },
+   {
+    "minute": 12.39,
+    "lane": "左",
+    "holder": "Hikaru Yumura"
+   },
+   {
+    "minute": 12.79,
+    "lane": "左",
+    "holder": "Hikaru Yumura"
+   },
+   {
+    "minute": 14.32,
+    "lane": "右",
+    "holder": "Manaka Hayashi"
+   },
+   {
+    "minute": 15.12,
+    "lane": "中央",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 16.45,
+    "lane": "中央",
+    "holder": "Manaka Hayashi"
+   },
+   {
+    "minute": 18.27,
+    "lane": "左",
+    "holder": "Hikaru Yumura"
+   },
+   {
+    "minute": 19.74,
+    "lane": "右",
+    "holder": null
+   },
+   {
+    "minute": 21.54,
+    "lane": "左",
+    "holder": "Adriana Taranto"
+   },
+   {
+    "minute": 21.8,
+    "lane": "左",
+    "holder": "Sana Kimura"
+   },
+   {
+    "minute": 24.78,
+    "lane": "中央",
+    "holder": "Mami Ueno"
+   },
+   {
+    "minute": 28.25,
+    "lane": "右",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 28.9,
+    "lane": "右",
+    "holder": "Mali Trøan"
+   },
+   {
+    "minute": 34.9,
+    "lane": "中央",
+    "holder": "Hinata Ide"
+   },
+   {
+    "minute": 39.47,
+    "lane": "左",
+    "holder": "Rei Kitamura"
+   },
+   {
+    "minute": 41.57,
+    "lane": "左",
+    "holder": "Hikaru Yumura"
+   },
+   {
+    "minute": 41.96,
+    "lane": "右",
+    "holder": null
+   },
+   {
+    "minute": 42.44,
+    "lane": "中央",
+    "holder": "Mami Ueno"
+   },
+   {
+    "minute": 46.02,
+    "lane": "左",
+    "holder": "Shiori Miyake"
+   },
+   {
+    "minute": 47.84,
+    "lane": "中央",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 45.17,
+    "lane": "左",
+    "holder": "Adriana Taranto"
+   },
+   {
+    "minute": 47.27,
+    "lane": "右",
+    "holder": "Mali Trøan"
+   },
+   {
+    "minute": 47.9,
+    "lane": "左",
+    "holder": "Rei Kitamura"
+   },
+   {
+    "minute": 48.26,
+    "lane": "左",
+    "holder": "Sana Kimura"
+   },
+   {
+    "minute": 49.63,
+    "lane": "右",
+    "holder": "Mali Trøan"
+   },
+   {
+    "minute": 52.75,
+    "lane": "左",
+    "holder": "Rei Kitamura"
+   },
+   {
+    "minute": 52.95,
+    "lane": "中央",
+    "holder": "Hinata Ide"
+   },
+   {
+    "minute": 53.52,
+    "lane": "中央",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 54.56,
+    "lane": "中央",
+    "holder": "Sana Kimura"
+   },
+   {
+    "minute": 61.27,
+    "lane": "左",
+    "holder": null
+   },
+   {
+    "minute": 62.75,
+    "lane": "左",
+    "holder": "Hikaru Yumura"
+   },
+   {
+    "minute": 64.42,
+    "lane": "右",
+    "holder": "Arisu Ota"
+   },
+   {
+    "minute": 66.97,
+    "lane": "中央",
+    "holder": "Mami Ueno"
+   },
+   {
+    "minute": 70.4,
+    "lane": "右",
+    "holder": "Miyabi Moriya"
+   },
+   {
+    "minute": 71.71,
+    "lane": "左",
+    "holder": "Sana Kimura"
+   },
+   {
+    "minute": 72.35,
+    "lane": "中央",
+    "holder": "Shiori Miyake"
+   },
+   {
+    "minute": 74.22,
+    "lane": "中央",
+    "holder": "Mami Ueno"
+   },
+   {
+    "minute": 75.69,
+    "lane": "中央",
+    "holder": "Mami Ueno"
+   },
+   {
+    "minute": 78.33,
+    "lane": "右",
+    "holder": "Valery Vigilucci"
+   },
+   {
+    "minute": 79.09,
+    "lane": "右",
+    "holder": "Shiori Miyake"
+   },
+   {
+    "minute": 79.67,
+    "lane": "右",
+    "holder": "Arisu Ota"
+   },
+   {
+    "minute": 80.39,
+    "lane": "左",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 80.65,
+    "lane": "左",
+    "holder": "Yui Narumiya"
+   },
+   {
+    "minute": 81.48,
+    "lane": "左",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 82.6,
+    "lane": "中央",
+    "holder": "Arisu Ota"
+   },
+   {
+    "minute": 85.81,
+    "lane": "左",
+    "holder": "Rei Kitamura"
+   },
+   {
+    "minute": 87.78,
+    "lane": "左",
+    "holder": "Rei Kitamura"
+   },
+   {
+    "minute": 90.73,
+    "lane": "中央",
+    "holder": "Fuuka Haruna"
+   },
+   {
+    "minute": 91.41,
+    "lane": "左",
+    "holder": "Fukina Mizuno"
+   },
+   {
+    "minute": 92.16,
+    "lane": "左",
+    "holder": null
+   }
+  ]
+ },
+ "chains": {
+  "chain1": {
+   "condition_a_progressive_by_30min": {
+    "threshold": "約3.08本以上",
+    "wyscout": 4,
+    "fm_approx": 2
+   },
+   "condition_b_kimura_chance_in_1st_half": {
+    "key_passes_derived_1st_half": [],
+    "goal_assist": "Taranto（選手CSV）であり Kimura ではない",
+    "per_shot_xg": "測れない（シュート単位 xG は replay・選手CSVのどちらにも無い）"
+   }
+  },
+  "chain2": {
+   "sub_involvement_75plus": [
+    {
+     "minute": 87.78,
+     "shooter": "Rei Kitamura",
+     "shooter_is_sub": false,
+     "last_passer": "Fukina Mizuno",
+     "passer_is_sub": false,
+     "outcome": "ブロック/クリア",
+     "shooter_xg_total_fm": 0.008159399032592773,
+     "shooter_shots_fm": 1
+    }
+   ],
+   "xg_pace_clause": "測れない＋理由: 時間帯別の被xGはシュート単位 xG が必要だが、replay にも選手CSV（合計のみ）にも無い"
+  },
+  "chain3": {
+   "premise": "Kuwahara 先発",
+   "actual": "Kuwahara はベンチ外（試合データに存在しない）。前提が成立しなかった",
+   "left_share_first_30min": {
+    "entries": 17,
+    "left": 7,
+    "share": 0.412
+   }
+  }
+ }
+}

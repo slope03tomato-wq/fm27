@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang='ja'><head><meta charset='utf-8'><style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { margin:0; font-family:"Noto Sans CJK JP",sans-serif; color:#16232C; }
+.slide { width:1280px; height:720px; page-break-after:always; position:relative;
+  background:#F4F1EA; overflow:hidden; }
+.slide:last-child { page-break-after:auto; }
+.bar { background:#0B2535; color:#8597B2; padding:14px 44px 12px; font-size:15px;
+  letter-spacing:2px; border-bottom:5px solid #C49363; }
+.bar .n { float:right; color:#C49363; font-weight:bold; }
+h1 { font-family:"Noto Serif CJK JP",serif; color:#0B2535; font-size:34px;
+  margin:26px 44px 6px; line-height:1.3; }
+.lead { margin:4px 44px 14px; font-size:18px; color:#3D4F5E; line-height:1.55; }
+.body { padding:6px 44px; }
+.src { position:absolute; bottom:18px; left:44px; right:44px; font-size:13px; color:#6B7C8C; }
+.cols { display:flex; }
+.col { flex:1; }
+.card { background:#fff; border:1.5px solid #8597B2; border-radius:12px;
+  padding:18px 20px; margin:0 8px; }
+.card h3 { margin:0 0 8px; color:#0B2535; font-size:20px; font-family:"Noto Serif CJK JP",serif; }
+.card p, .card li { font-size:16.5px; line-height:1.6; }
+.card ul { margin:0; padding-left:20px; }
+.navy { background:#0B2535; color:#EAF0F5; border-radius:12px; padding:22px 28px; margin:0 8px 16px; }
+.navy .big { font-size:24px; font-weight:bold; line-height:1.55; }
+.gold { color:#C49363; } .warn { color:#D64541; font-weight:bold; }
+table { border-collapse:collapse; width:100%; font-size:16px; background:#fff; }
+th { background:#0B2535; color:#EAF0F5; padding:10px 14px; text-align:left; font-size:15.5px; }
+td { border-bottom:1px solid #C6CFDA; padding:8px 14px; line-height:1.45; vertical-align:top; }
+.barrow { margin:9px 0; font-size:16px; }
+.barrow .lab { display:inline-block; width:252px; vertical-align:middle; white-space:nowrap; }
+.barrow .track { display:inline-block; width:200px; height:20px; background:#DCE3EA; vertical-align:middle; }
+.barrow .fill { height:20px; background:#8597B2; }
+.barrow .fill.g { background:#C49363; } .barrow .fill.d { background:#0B2535; }
+.barrow .val { font-weight:bold; color:#0B2535; margin-left:12px; font-size:18px; white-space:nowrap; }
+.kpi { text-align:center; }
+.kpi .v { font-size:44px; font-weight:bold; color:#0B2535; font-family:"Noto Serif CJK JP",serif; }
+.kpi .k { font-size:14.5px; color:#3D4F5E; line-height:1.45; }
+.cover { background:#0B2535; color:#fff; }
+.cover .tx { position:absolute; left:60px; bottom:60px; width:1160px; }
+.cover .kick { color:#C49363; letter-spacing:4px; font-size:16px; font-weight:bold; }
+.cover h2 { font-family:"Noto Serif CJK JP",serif; font-size:46px; margin:10px 0 8px; line-height:1.3; }
+.cover .sub { font-size:19px; color:#C9D4E0; line-height:1.6; }
+.cover .score { font-size:110px; font-weight:bold; font-family:"Noto Serif CJK JP",serif; color:#fff; margin-top:40px; }
+.cover .score .g { color:#C49363; }
+.verdict { display:inline-block; padding:4px 16px; border-radius:20px; font-weight:bold; font-size:18px;
+  background:#0B2535; color:#C49363; }
+.verdict.warn { background:#D64541; color:#fff; }
+.verdict.hold { background:#8597B2; color:#fff; }
+.mini td { padding:4px 10px; font-size:14.5px; }
+.mini th { padding:6px 10px; font-size:14px; }
+.ask { background:#C49363; color:#0B2535; border-radius:12px; padding:16px 24px; margin:18px 8px 0; font-size:20px; font-weight:bold; line-height:1.5; }
+</style></head><body><section class="slide cover"><div class="tx">
+<div class="kick">MATCH REVIEW — WEリーグ 2029-11-21（ホーム） INAC神戸レオネッサ戦</div>
+<div class="score">ノジマ <span class="g">0 - 1</span> INAC</div>
+<h2>保持とプレスで互角に戦いながら、Kimuraの前進を止め切れず、その連鎖で失点した試合</h2>
+<p class="sub">失点は30.5分、Ueno（供給 Taranto）。xGは0.582対1.423と差がついたが、保持時間は41.5%対58.5%、プレスは試行80・成功15とINAC（37・5）を上回った。
+検証5件の判定は V1=判定不能／V2=中間／V3=支持／V4=反証（留保つき）／V5=反証。数値は全て分母つきで、測れないものは測れないと書く。</p>
+<div class="ask">決めてほしいこと: V2の物差し（Kimura型の前進を測る定義）を、次戦からFM公式に固定するか</div>
+</div></section><section class="slide"><div class="bar">FACTS — KPI<span class="n">2 / 10</span></div>
+<h1>数字の全体像: 決定力で差がつき、内容は互角に近かった</h1>
+<p class="lead">検証集計（postmatch-verification）の確定値。シュート単位のxG内訳は材料に無いため、ここでは合計値だけを使う。</p>
+<div class="body">
+<div class="cols"><div class="col"><div class="card kpi"><div class="v">0.582</div><div class="k">ノジマ xG（シュート7本）</div></div></div><div class="col"><div class="card kpi"><div class="v">1.423</div><div class="k">INAC xG（シュート12本）</div></div></div><div class="col"><div class="card kpi"><div class="v">41.5%</div><div class="k">ノジマ保持時間（5171秒 / 全体12453秒）</div></div></div><div class="col"><div class="card kpi"><div class="v">54件</div><div class="k">INAC ファイナルサード進入（左起点44.4%）</div></div></div></div>
+<div class="cols" style="margin-top:16px"><div class="col"><div class="card kpi"><div class="v">80 / 15</div><div class="k">ノジマ プレス試行 / 成功</div></div></div><div class="col"><div class="card kpi"><div class="v">37 / 5</div><div class="k">INAC プレス試行 / 成功</div></div></div><div class="col"><div class="card kpi"><div class="v">4 / 20</div><div class="k">ノジマ クロス到達（オープンプレー導出）</div></div></div><div class="col"><div class="card kpi"><div class="v">9.05</div><div class="k">Kimura プログレッシブパス/90（FM公式）</div></div></div></div>
+<div class="navy" style="margin-top:20px"><div class="big">プレスと保持では押し返せていた一方、ファイナルサードでの質とクロスの到達で差がついた。INACの進入54件は左起点が24件（44.4%）と太く、失点もKimuraの前進の連鎖から生まれた。</div></div>
+</div><div class="src">出典: matches/2029-11-21-inac/postmatch-verification.md と match-sheet.md の確定値。</div></section><section class="slide"><div class="bar">SHAPE — 平均位置図<span class="n">3 / 10</span></div>
+<h1>平均位置: INACの重心はノジマより約5.7m高く、前から圧をかけ続けた</h1>
+<p class="lead">replay全フレームの実測平均位置（先発11人同士）。紺=ノジマ、赤=INAC。両軍とも攻撃方向を右にそろえて重ねた。</p>
+<div class="body"><svg width="1192" height="430" viewBox="0 0 1050 380"><rect x="0" y="0" width="1050" height="380" fill="#2E5D3A"/><rect x="20" y="20" width="1010" height="340" fill="none" stroke="#fff" stroke-width="2"/><line x1="525.0" y1="20" x2="525.0" y2="360" stroke="#fff" stroke-width="2"/><circle cx="525.0" cy="190.0" r="52" fill="none" stroke="#fff" stroke-width="2"/><rect x="870" y="85.0" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/><rect x="20" y="85.0" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/><rect x="975" y="135.0" width="55" height="110" fill="none" stroke="#fff" stroke-width="2"/><rect x="20" y="135.0" width="55" height="110" fill="none" stroke="#fff" stroke-width="2"/><text x="1015" y="45" fill="#fff" font-size="17" text-anchor="end">ノジマ攻撃方向 →</text><circle cx="90" cy="189" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="90" y="193" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">1</text><text x="90" y="215" fill="#fff" font-size="12.5" text-anchor="middle">Miyaji</text><circle cx="467" cy="213" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="467" y="217" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">2</text><text x="467" y="239" fill="#fff" font-size="12.5" text-anchor="middle">Mizuno</text><circle cx="386" cy="194" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="386" y="198" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">3</text><text x="386" y="220" fill="#fff" font-size="12.5" text-anchor="middle">Ide</text><circle cx="392" cy="170" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="392" y="174" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">5</text><text x="392" y="196" fill="#fff" font-size="12.5" text-anchor="middle">Miyake</text><circle cx="456" cy="110" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="456" y="114" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">4</text><text x="456" y="136" fill="#fff" font-size="12.5" text-anchor="middle">Kitamura</text><circle cx="469" cy="182" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="469" y="186" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">6</text><text x="469" y="208" fill="#fff" font-size="12.5" text-anchor="middle">Kimura</text><circle cx="560" cy="211" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="560" y="215" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">8</text><text x="560" y="237" fill="#fff" font-size="12.5" text-anchor="middle">Hayashi</text><circle cx="527" cy="159" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="527" y="163" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">10</text><text x="527" y="185" fill="#fff" font-size="12.5" text-anchor="middle">Taranto</text><circle cx="570" cy="271" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="570" y="275" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">7</text><text x="570" y="297" fill="#fff" font-size="12.5" text-anchor="middle">Trøan</text><circle cx="556" cy="110" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="556" y="114" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">11</text><text x="556" y="136" fill="#fff" font-size="12.5" text-anchor="middle">Yumura</text><circle cx="634" cy="188" r="13" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="634" y="192" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">9</text><text x="634" y="214" fill="#fff" font-size="12.5" text-anchor="middle">Ueno</text><circle cx="105" cy="192" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="105" y="196" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">1</text><text x="105" y="218" fill="#fff" font-size="12.5" text-anchor="middle">Iwasaki</text><circle cx="423" cy="271" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="423" y="275" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">2</text><text x="423" y="297" fill="#fff" font-size="12.5" text-anchor="middle">Kiryu</text><circle cx="374" cy="220" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="374" y="224" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">5</text><text x="374" y="246" fill="#fff" font-size="12.5" text-anchor="middle">Sokołowska</text><circle cx="380" cy="168" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="380" y="172" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">4</text><text x="380" y="194" fill="#fff" font-size="12.5" text-anchor="middle">Ohashi</text><circle cx="470" cy="112" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="470" y="116" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">3</text><text x="470" y="138" fill="#fff" font-size="12.5" text-anchor="middle">Nagao</text><circle cx="470" cy="173" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="470" y="177" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">8</text><text x="470" y="199" fill="#fff" font-size="12.5" text-anchor="middle">Hazekawa</text><circle cx="522" cy="222" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="522" y="226" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">6</text><text x="522" y="248" fill="#fff" font-size="12.5" text-anchor="middle">Sasai</text><circle cx="458" cy="201" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="458" y="205" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">16</text><text x="458" y="227" fill="#fff" font-size="12.5" text-anchor="middle">Barreiros</text><circle cx="564" cy="267" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="564" y="271" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">9</text><text x="564" y="293" fill="#fff" font-size="12.5" text-anchor="middle">Tomoe</text><circle cx="570" cy="132" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="570" y="136" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">7</text><text x="570" y="158" fill="#fff" font-size="12.5" text-anchor="middle">Hamada</text><circle cx="607" cy="195" r="13" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="607" y="199" fill="#fff" font-size="12" font-weight="bold" text-anchor="middle">10</text><text x="607" y="221" fill="#fff" font-size="12.5" text-anchor="middle">Otake</text></svg>
+<p style="font-size:14px;color:#3D4F5E;margin-top:6px">重心（GK除く全選手の平均）はノジマ y=-5.0 に対し INAC y=+0.7（ノジマの攻撃方向を+とした座標）。INACは Kimura（6）が中盤の底で高く構え、Yumura（11）と Ueno（9）の2トップがノジマの最終ラインに圧をかけた。ノジマは Barreiros（16）がアンカー、Hazekawa（8）と Sasai（6）がその前で受けた形。</p></div>
+<div class="src">出典: replay-2029-11-21-inac.json の全23,967フレーム実測（presentation-data-pack.json）。背番号はセーブ登録値。</div></section><section class="slide"><div class="bar">GOAL — 失点の仕組み<span class="n">4 / 10</span></div>
+<h1>失点: 自陣深部の喪失を Kimura が回収し、縦→右への展開で崩された</h1>
+<p class="lead">30.5分の失点を保持者の推移で追った実測図（破線はボールの移動経路）。左の拡大図はシュート時点の両軍配置。</p>
+<div class="body"><div class="cols"><div class="col" style="flex:1.9"><div class="card" style="padding:10px 12px"><svg width="700" height="253" viewBox="0 0 1050 380"><rect x="0" y="0" width="1050" height="380" fill="#2E5D3A"/><rect x="20" y="20" width="1010" height="340" fill="none" stroke="#fff" stroke-width="2"/><line x1="525.0" y1="20" x2="525.0" y2="360" stroke="#fff" stroke-width="2"/><circle cx="525.0" cy="190.0" r="52" fill="none" stroke="#fff" stroke-width="2"/><rect x="870" y="85.0" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/><rect x="20" y="85.0" width="160" height="210" fill="none" stroke="#fff" stroke-width="2"/><rect x="975" y="135.0" width="55" height="110" fill="none" stroke="#fff" stroke-width="2"/><rect x="20" y="135.0" width="55" height="110" fill="none" stroke="#fff" stroke-width="2"/><text x="35" y="368" fill="#fff" font-size="15">左端 = ノジマ ゴール</text><polyline points="28,330 26,328 23,326 44,206 22,23 43,36 43,43 35,45 30,45 30,45 30,45 91,34 92,31 89,59 94,59 103,60 179,64 199,66 345,125 223,206 217,203 90,225" fill="none" stroke="#FFD98A" stroke-width="3" stroke-dasharray="7 5" opacity="0.85"/><circle cx="30" cy="332" r="14" fill="#B03A2E" stroke="#fff" stroke-width="2.5"/><text x="74" y="308" fill="#fff" font-size="13.5" font-weight="bold" text-anchor="middle">2 Kimura 回収</text><circle cx="349" cy="125" r="14" fill="#B03A2E" stroke="#fff" stroke-width="2.5"/><text x="349" y="101" fill="#fff" font-size="13.5" font-weight="bold" text-anchor="middle">3 Mizuno</text><circle cx="226" cy="207" r="14" fill="#B03A2E" stroke="#fff" stroke-width="2.5"/><text x="226" y="239" fill="#fff" font-size="13.5" font-weight="bold" text-anchor="middle">4 Taranto</text><circle cx="93" cy="223" r="14" fill="#B03A2E" stroke="#fff" stroke-width="2.5"/><text x="145" y="229" fill="#fff" font-size="13.5" font-weight="bold" text-anchor="middle">5 Ueno 得点</text><circle cx="29" cy="48" r="14" fill="#0B2535" stroke="#C49363" stroke-width="2.5"/><text x="107" y="52" fill="#fff" font-size="13.5" font-weight="bold" text-anchor="middle">1 Hazekawa 喪失</text></svg></div>
+<p style="font-size:14.5px;line-height:1.55;margin:8px 4px">①自陣深部（自ゴール前）で Hazekawa の保持を <b>Kimura が回収</b>（30:16）→ ②Yumura を経て Kimura が縦に前進し <b>Mizuno</b> へ（30:26）→ ③右ハーフスペースの <b>Taranto</b> へ展開（30:28）→ ④<b>Ueno</b> がボックス内でフィニッシュ（30:30）。喪失から得点まで約14秒。</p></div>
+<div class="col" style="flex:1.1"><div class="card" style="padding:10px 12px"><svg width="600" height="330" viewBox="0 0 600 330"><rect x="0" y="0" width="600" height="330" fill="#2E5D3A"/><rect x="20" y="15" width="560" height="300" fill="none" stroke="#fff" stroke-width="2"/><rect x="20" y="60" width="150" height="210" fill="none" stroke="#fff" stroke-width="2"/><text x="30" y="40" fill="#fff" font-size="14">シュート時点（30.5分）: ノジマ守備側の配置</text><circle cx="57" cy="178" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><text x="57" y="200" fill="#fff" font-size="11" text-anchor="middle">Iwasaki</text><circle cx="236" cy="176" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><text x="236" y="198" fill="#fff" font-size="11" text-anchor="middle">Kiryu</text><circle cx="187" cy="174" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><text x="187" y="196" fill="#fff" font-size="11" text-anchor="middle">Sokołowska</text><circle cx="213" cy="147" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><text x="213" y="169" fill="#fff" font-size="11" text-anchor="middle">Ohashi</text><circle cx="193" cy="119" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><text x="193" y="141" fill="#fff" font-size="11" text-anchor="middle">Nagao</text><circle cx="262" cy="155" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><text x="262" y="177" fill="#fff" font-size="11" text-anchor="middle">Hazekawa</text><circle cx="327" cy="161" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><circle cx="202" cy="152" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><text x="202" y="174" fill="#fff" font-size="11" text-anchor="middle">Barreiros</text><circle cx="338" cy="240" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><text x="338" y="262" fill="#fff" font-size="11" text-anchor="middle">Tomoe</text><circle cx="297" cy="82" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><circle cx="463" cy="128" r="10" fill="#0B2535" stroke="#C49363" stroke-width="2"/><circle cx="456" cy="120" r="10" fill="#B03A2E" stroke="#fff" stroke-width="2"/><circle cx="370" cy="244" r="10" fill="#B03A2E" stroke="#fff" stroke-width="2"/><circle cx="482" cy="159" r="10" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="482" y="181" fill="#fff" font-size="11" text-anchor="middle">Kimura</text><circle cx="213" cy="153" r="10" fill="#B03A2E" stroke="#fff" stroke-width="2"/><circle cx="304" cy="179" r="10" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="304" y="201" fill="#fff" font-size="11" text-anchor="middle">Taranto</text><circle cx="252" cy="61" r="10" fill="#B03A2E" stroke="#fff" stroke-width="2"/><circle cx="239" cy="116" r="10" fill="#B03A2E" stroke="#fff" stroke-width="2"/><circle cx="125" cy="194" r="10" fill="#B03A2E" stroke="#fff" stroke-width="2"/><text x="125" y="216" fill="#fff" font-size="11" text-anchor="middle">Ueno</text></svg></div>
+<p style="font-size:14.5px;line-height:1.55;margin:8px 4px">シュート時点でノジマの守備はボックス内に人数を残していたが、Ueno の位置取りに付き切れなかった。局面の人数配置・対面人数の精密な測定は未実施（未測定として扱う）。</p></div></div></div>
+<div class="src">出典: replay の holder 推移と ball 実測（presentation-data-pack.json の goal_chain / shot_snapshot）。</div></section><section class="slide"><div class="bar">VERIFICATION — 検証判定<span class="n">5 / 10</span></div>
+<h1>検証5件と連鎖3件: 判定は支持1・反証2・中間1・判定不能1</h1>
+<p class="lead">判定は試合前に固定した判定表に基づく。V2とV4は独立判定（ルチル）を経た最終ラベル。</p>
+<div class="body"><table><tr><th style="width:80px">項目</th><th style="width:330px">試合前の問い</th><th>この試合で分かったこと</th><th style="width:170px">判定</th></tr><tr><td>V1</td><td>Aikawa の個人突破は脅威になるか</td><td>対象選手がベンチ外で欠場。代役 Trøan はドリブル6・キーパス2</td><td><span class="verdict hold">判定不能</span></td></tr><tr><td>V2</td><td>Kimura の前進を抑えられるか</td><td>FM公式9.05/90は基準9.24とほぼ同水準。3定義とも支持閾値6.47を上回る</td><td><span class="verdict ">中間</span></td></tr><tr><td>V3</td><td>INACの終盤の交代策は脅威になるか</td><td>75分以降のINACシュートは Kitamura の1件（xG 0.008）のみ。交代出場5人は全員シュート0</td><td><span class="verdict ">支持</span></td></tr><tr><td>V4</td><td>ノジマのクロスは味方に届くか</td><td>到達4/20（20.0%）、ハイクロス0/11、クロス→シュート接続0</td><td><span class="verdict warn">反証（留保つき）</span></td></tr><tr><td>V5</td><td>INACの進入は左に偏らないか</td><td>左起点24/54件=44.4%で、予測（30%未満）と逆に左が太かった</td><td><span class="verdict warn">反証</span></td></tr><tr><td>連鎖1</td><td>Kimura の前進→失点の連鎖</td><td>30分時点で前進ペースが閾値に到達し、その連鎖のまま失点した</td><td><span class="verdict warn">入った</span></td></tr><tr><td>連鎖2</td><td>もう1本の想定連鎖</td><td>この形は発生しなかった</td><td><span class="verdict hold">入らなかった</span></td></tr><tr><td>連鎖3</td><td>Kuwahara 起点の連鎖</td><td>対象選手がベンチ外で前提が成立しなかった</td><td><span class="verdict hold">前提不成立</span></td></tr></table></div>
+<div class="src">出典: postmatch-verification.md（2026-12-30確定版）。V4の留保条件はスライド7に明記。</div></section><section class="slide"><div class="bar">V2 — Kimura の前進<span class="n">6 / 10</span></div>
+<h1>V2: 物差しで姿は変わるが、「抑えた」と言える定義は1つもなかった</h1>
+<p class="lead">Kimura のプログレッシブパス/90。基準は今季これまでの 9.24、支持（抑えたと言える）閾値はその7割の 6.47。</p>
+<div class="body"><div class="cols"><div class="col"><div class="card"><h3>定義別の実測（/90）</h3>
+<div class="barrow"><span class="lab" style="width:252px">FM公式</span><span class="track" style="width:200px"><div class="fill d" style="width:150px"></div></span><span class="val">9.05</span></div>
+<div class="barrow"><span class="lab" style="width:252px">主定義（Wyscout式・導出）</span><span class="track" style="width:200px"><div class="fill g" style="width:196px"></div></span><span class="val">11.76</span></div>
+<div class="barrow"><span class="lab" style="width:252px">FM近似（感度）</span><span class="track" style="width:200px"><div class="fill " style="width:120px"></div></span><span class="val">7.24</span></div>
+<p>基準 9.24 ／ 支持閾値 6.47。3定義とも閾値を上回るため支持は不成立。一方、反証の条件（関与の条項）も満たさず、判定は <b>中間</b>。実質は「ほぼ今季水準どおりに前進された」という反証寄りの内容。</p></div></div>
+<div class="col"><div class="card"><h3>Kimura の公式スタッツ</h3>
+<div class="barrow"><span class="lab" style="width:252px">パス成功</span><span class="track" style="width:200px"><div class="fill d" style="width:187px"></div></span><span class="val">87 / 93（93.5%）</span></div>
+<div class="barrow"><span class="lab" style="width:252px">キーパス</span><span class="track" style="width:200px"><div class="fill g" style="width:33px"></div></span><span class="val">2本</span></div>
+<div class="barrow"><span class="lab" style="width:252px">シュート</span><span class="track" style="width:200px"><div class="fill " style="width:33px"></div></span><span class="val">2本（xG 0.224）</span></div>
+<p>評価 6.76、出場 99.5分（フル出場）。失点の場面では回収と前進の起点になり、アシストの2つ前のパスを供給した。</p></div></div></div>
+<div class="navy" style="margin-top:16px"><div class="big">宿題: 物差しを試合前に固定しないと、同じ試合でも結論が定義で揺れる。次戦からFM公式に固定するかを決めてほしい（表紙の「決めてほしいこと」）。</div></div></div>
+<div class="src">出典: postmatch-verification.md の V2 節と独立判定（ルチル）。</div></section><section class="slide"><div class="bar">V4 — クロスの到達<span class="n">7 / 10</span></div>
+<h1>V4: 高いボールは11本すべて届かず、狙いと結果が逆になっていた</h1>
+<p class="lead">ノジマのオープンプレークロス（導出20本）。到達は味方が最初に触れたもの。</p>
+<div class="body"><div class="cols"><div class="col"><div class="card"><h3>高さ別の本数と到達</h3>
+<div class="barrow"><span class="lab" style="width:252px">ハイ（11本）</span><span class="track" style="width:200px"><div class="fill d" style="width:0px"></div></span><span class="val">到達 0 / 11</span></div>
+<div class="barrow"><span class="lab" style="width:252px">ミドル（5本）</span><span class="track" style="width:200px"><div class="fill g" style="width:90px"></div></span><span class="val">到達はミドル・ローで計4本</span></div>
+<div class="barrow"><span class="lab" style="width:252px">ロー（4本）</span><span class="track" style="width:200px"><div class="fill " style="width:72px"></div></span><span class="val">到達率 合計 4 / 20 = 20.0%</span></div>
+<p>クロスからシュートに繋がった場面は0件。GKのミスを突いた2次攻撃も0件。FM公式の数え方でも 3/18=16.7% で、結論は定義に依らず同じ。</p></div></div>
+<div class="col"><div class="card"><h3>相手との対比と留保</h3>
+<div class="barrow"><span class="lab" style="width:252px">INAC クロス到達</span><span class="track" style="width:200px"><div class="fill d" style="width:48px"></div></span><span class="val">6 / 25</span></div>
+<div class="barrow"><span class="lab" style="width:252px">ノジマ クロス到達</span><span class="track" style="width:200px"><div class="fill g" style="width:32px"></div></span><span class="val">4 / 20</span></div>
+<p><span class="warn">留保:</span> Otake のシュート（xG 0.155）の発生局面が未同定。これがハイ／ミドルのクロス由来だった場合は、判定が支持へ反転する条件つき。再判定の条件は「帰属の確定」。</p></div></div></div>
+<div class="navy" style="margin-top:16px"><div class="big">高いボールを増やす前に、届く高さ（ミドル・ロー）での供給と、ボックス内の入り方を先に整えるべき試合だった。</div></div></div>
+<div class="src">出典: postmatch-verification.md の V4 節と独立判定（ルチル）。</div></section><section class="slide"><div class="bar">V5・V3・V1 — 進入と終盤と欠場<span class="n">8 / 10</span></div>
+<h1>V5は予測と逆、V3は想定どおり、V1は対象不在だった</h1>
+<p class="lead">INACのファイナルサード進入54件の起点内訳と、終盤・欠場まわりの確定事項。</p>
+<div class="body"><div class="cols"><div class="col"><div class="card"><h3>進入の起点（INAC 54件）</h3>
+<div class="barrow"><span class="lab" style="width:252px">左</span><span class="track" style="width:200px"><div class="fill d" style="width:88px"></div></span><span class="val">24件（44.4%）</span></div>
+<div class="barrow"><span class="lab" style="width:252px">中央</span><span class="track" style="width:200px"><div class="fill " style="width:59px"></div></span><span class="val">16件</span></div>
+<div class="barrow"><span class="lab" style="width:252px">右</span><span class="track" style="width:200px"><div class="fill g" style="width:51px"></div></span><span class="val">14件</span></div>
+<p>主な供給は Yumura 7件・Kitamura 5件。左の先発は Yumura で、序盤30分でも左の割合は41.2%あった。予測（左は30%未満）は外れた。</p></div></div>
+<div class="col"><div class="card"><h3>V3 終盤（75分以降）</h3><p>INACのシュートは Kitamura の1件（xG 0.008）のみで、供給は先発の Mizuno。交代出場5人は全員シュート0。終盤の交代策は脅威にならなかった（支持）。</p>
+<h3>V1 欠場</h3><p>Aikawa はベンチ外。Kuwahara・Kingetsu も不在で、試合前の想定（Aikawa へのマーク計画）は前提から崩れた。代役 Trøan の参考値はドリブル6・キーパス2。</p></div></div></div></div>
+<div class="src">出典: postmatch-verification.md の V5・V3・V1 節。</div></section><section class="slide"><div class="bar">PREDICTIONS — 展開予想との照合<span class="n">9 / 10</span></div>
+<h1>予想との照合: 当たったのは終盤の読み、外れたのは左サイドの想定</h1>
+<p class="lead">試合前資料（スカウティング台本）の想定と、実際の食い違いを分けて記録する。</p>
+<div class="body"><table>
+<tr><th style="width:300px">試合前の想定</th><th style="width:150px">結果</th><th>実際</th></tr>
+<tr><td>Aikawa が左で脅威になり、専用のマーク対応が要る</td><td><span class="verdict hold">前提崩壊</span></td><td>本人がベンチ外。対策の対象自体が不在で、左は代役と Yumura の形になった</td></tr>
+<tr><td>INACの左起点は抑え気味（30%未満）になる</td><td><span class="verdict warn">外れた</span></td><td>左起点は44.4%。Yumura の先発起用で左が最も太い供給路になった</td></tr>
+<tr><td>Kimura の前進が失点の連鎖になり得る</td><td><span class="verdict warn">的中（悪い形で）</span></td><td>回収→前進→供給の起点になり、その連鎖で失点した</td></tr>
+<tr><td>終盤の交代策で INAC の圧は強まる</td><td><span class="verdict">外れた（良い形で）</span></td><td>75分以降のシュートは1件のみ。交代出場の関与は0</td></tr>
+<tr><td>ノジマのクロスが得点の供給路になる</td><td><span class="verdict warn">外れた</span></td><td>到達4/20、シュート接続0。供給路として機能しなかった</td></tr>
+</table></div>
+<div class="src">出典: scouting-script.md の検証項目と postmatch-verification.md の判定。</div></section><section class="slide"><div class="bar">NEXT — 論点・未検証・次戦・順位<span class="n">10 / 10</span></div>
+<h1>次戦はエルフェン（アウェイ）。論点は物差しの固定とクロスの高さ</h1>
+<div class="body"><div class="cols"><div class="col"><div class="card"><h3>自チームの論点（直近3試合の調子から）</h3><ul>
+<li>評価が上昇したのは Tsutsui・Barreiros・Nakao の3人だけ。Otake は評価低下も xG/90 は上昇</li>
+<li>Hazekawa の直近 PP/90 は 10.37 で対象選手中最高。クロスは「届く高さ」への寄せ直しが論点（V4）</li></ul>
+<h3>未検証・不足データ</h3><ul>
+<li>シュート単位xGが無いため決定機の形と時間帯別被xGは未測定。失点局面の人数配置も未測定</li>
+<li>Otake のシュート（xG 0.155）の発生局面が未同定（V4の留保）</li></ul>
+<h3>次戦</h3><ul>
+<li>2029-11-24 エルフェン埼玉戦（アウェイ）、次は 12-15 千葉戦（アウェイ）。11-23 の同カード記録はリザーブ同士の試合</li></ul></div></div>
+<div class="col"><div class="card"><h3>WEリーグ順位（第10節終了・セーブ実測）</h3>
+<table class="mini"><tr><th>順位</th><th>チーム</th><th>勝点</th></tr><tr><td>1</td><td>ベレーザ</td><td>24</td></tr><tr><td>2</td><td>INAC</td><td>24</td></tr><tr><td>3</td><td>千葉</td><td>22</td></tr><tr><td>4</td><td>ノジマ</td><td>18</td></tr><tr><td>5</td><td>大宮</td><td>15</td></tr><tr><td>6</td><td>仙台</td><td>15</td></tr><tr><td>7</td><td>広島</td><td>11</td></tr><tr><td>8</td><td>セレッソ</td><td>10</td></tr><tr><td>9</td><td>エルフェン</td><td>9</td></tr><tr><td>10</td><td>長野</td><td>8</td></tr><tr><td>11</td><td>浦和</td><td>6</td></tr><tr><td>12</td><td>新潟</td><td>5</td></tr></table>
+<p>ノジマは4位（6勝0分4敗、16得点11失点）。首位ベレーザ・INACとは6点差。</p></div></div></div></div>
+<div class="src">出典: 調子は player-form-trajectory-2026-12-30.md、順位と日程はセーブデータ（2029-11-24時点）の実測。本資料はCanvaクレジット上限のためHTML→PDFで代替制作。</div></section></body></html>
