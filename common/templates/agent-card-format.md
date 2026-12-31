@@ -25,7 +25,7 @@
 できないこと: ノジマ本命セーブの戦術変更・推論の卒業/解決の最終判断（ユーザー）、補強の獲得決定（ユーザー）
 入力: ユーザーの指示、参謀の成果物、外部AIの結果、各種台帳
 出力: 検収済みの成果物、ブリーフィング、判断材料（推奨案つき）
-正本: ROUTINE.md、inference-flow.md、各論点の台帳
+正本: ROUTINE.md、推論ループパッケージ（fm27-inference-loop-package、半期ごとに作成）の docs/03-inference-loop.md・docs/06-transition-rules.md、各論点の台帳
 ```
 
 ## 運用

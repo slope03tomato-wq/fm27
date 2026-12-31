@@ -1,5 +1,7 @@
 # 較正台帳（出した判定・予測と、その結果の記録）
 
+> 注記（2026-12-31）: 本台帳が参照する `common/templates/inference-accuracy.md` は廃止・削除済み。判定表と判定の運用は、現行では推論ループパッケージ（fm27-inference-loop-package、半期ごとに作成）の docs/06-transition-rules.md に従う。本台帳は旧制度の較正記録として保持する。
+
 作成: 2026-12-15（推論精度の改革。正本の決まりは
 `templates/inference-accuracy.md` 第6節）。
 
