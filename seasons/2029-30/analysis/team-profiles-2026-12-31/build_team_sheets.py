@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""team-profiles.json からリーグ分析シートとチーム別シートの数値部を生成する。"""
+"""team-profiles.json からリーグのデータとチーム別シートの数値部を生成する。"""
 import json, os
 D = json.load(open("/home/hatch/workspace/fm-saves/exports/team-profiles.json"))
 OUT = "/home/hatch/workspace/fm-saves/exports/team-profiles"
@@ -14,10 +14,10 @@ for lg, b in D.items():
     matches = round(ls["minutes"] / 990 / n)
     teams = b["teams"]
     ca_rank = {t: i + 1 for i, t in enumerate(sorted(teams, key=lambda t: -teams[t]["ca"]))}
-    # チームシート
+    # 各チームのデータ
     for t, d in teams.items():
         s = d["stats"]; sr = d["stat_rank"]
-        L = [f"# {t} チーム分析シート（{lg}）", "",
+        L = [f"# {t} 各チームのデータ（{lg}）", "",
              f"一次データ: 能力値プール FP {d['n_fp']}人（CA平均 {d['ca']}、リーグ{n}チーム中 {ca_rank[t]}位）／スタッツはリーグ戦 {matches}試合分の選手スタッツ総量。",
              "", "## 特徴", "<!--CHARACTERIZATION-->", "",
              "## 能力値（FP平均、対リーグ平均）", "| 項目 | チーム | リーグ平均 | 差 | 順位 |", "|---|---|---|---|---|"]
@@ -28,10 +28,10 @@ for lg, b in D.items():
             L.append(f"| {jp} | {s['per_match'][k]} | {ls['per_match'][k]} | {sr[k]}/{n} |")
         for k in RK:
             L.append(f"| {k} | {s['rates'][k]} | {ls['rates'][k]} | {sr[k]}/{n} |")
-        L += ["", "※ 能力値はプール内FPの平均（GK除外）。スタッツはGKを含む全選手の総量をチーム総出場分で換算。標本の前提はリーグ分析シート参照。"]
+        L += ["", "※ 能力値はプール内FPの平均（GK除外）。スタッツはGKを含む全選手の総量をチーム総出場分で換算。標本の前提はリーグのデータ参照。"]
         open(os.path.join(ldir, SLUG[t] + ".md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     # リーグシート骨格
-    L = [f"# {lg} リーグ分析シート", "",
+    L = [f"# {lg} リーグのデータ", "",
          f"対象: {lg} {n}チーム。一次データ = 両セーブから抽出した選手能力値とリーグ戦選手スタッツ。集計方法と前提はスキル fm27-team-profiling 参照。",
          f"リーグ全体: FP {sum(d['n_fp'] for d in teams.values())}人、CA平均 {b['league_ca']}、スタッツは {matches}試合分。",
          "", "## チーム一覧（CA平均順）", "| チーム | FP人数 | CA平均 | 得点 | xG | 失点 | パス成功率 | シート |", "|---|---|---|---|---|---|---|---|"]
