@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>C-36 本論プレゼン（ビジュアル版）</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans CJK JP", sans-serif; color: #16283f; margin: 0; }
+.slide { width: 1280px; height: 720px; padding: 52px 72px; page-break-after: always; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+.kicker { font-size: 17px; letter-spacing: .18em; color: #1f4e79; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 44px; line-height: 1.4; margin: 6px 0 18px; }
+h2 { font-size: 36px; line-height: 1.4; margin: 4px 0 14px; }
+.big { font-size: 30px; line-height: 1.6; }
+.note { font-size: 19px; color: #5a6c84; line-height: 1.6; }
+.foot { position: absolute; bottom: 30px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 14px; color: #8fa1b8; border-top: 1px solid #dbe4ef; padding-top: 10px; }
+.verdict { display: inline-block; font-size: 26px; font-weight: 700; padding: 10px 26px; border-radius: 10px; color: #fff; }
+.v-ng { background: #b03a2e; }
+.v-ok { background: #1e8449; }
+.v-unk { background: #b7950b; }
+.cards { display: flex; gap: 22px; margin-top: 26px; }
+.card { flex: 1; background: #eef3f9; border-top: 6px solid #1f4e79; border-radius: 8px; padding: 22px 24px; }
+.card .n { font-size: 15px; color: #1f4e79; font-weight: 700; letter-spacing: .1em; }
+.card .t { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 8px; }
+.card .d { font-size: 18px; color: #44586f; line-height: 1.55; margin-top: 6px; }
+svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+.axis { stroke: #9db2c8; stroke-width: 1; }
+.grid { stroke: #e3eaf2; stroke-width: 1; }
+</style>
+</head>
+<body>
+<section class="slide">
+<div class="kicker">C-36 本論</div>
+<h1>Otakeのドリブル成功率の低さは<br>受ける位置の構成では説明できない</h1>
+<p class="big">開始位置で揃えても、差は消えなかった <span class="verdict v-ok">支持</span></p>
+<p class="note">対象: ドリブル明細（閾値5m）10試合。母数は既存明細全1,475件のうちノジマ側808件で、Otake 49件 対 Otakeを除く味方759件（成功率の分母は判定可能な749件）。数値は全て台本（フォーマットv2）第1段の確定値。低さの理由そのものは主張に含めません。</p>
+<div class="foot"><span>C-36</span><span>1 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 1 ― 全体の成功率</div>
+<h2>Otake 0.673 は、味方全体 0.825 を大きく下回る</h2>
+<svg width="1136" height="260" viewBox="0 0 1136 260"><line x1="300" y1="20" x2="300" y2="220" class="axis"/><text x="300" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.00</text><line x1="470" y1="20" x2="470" y2="220" class="grid"/><text x="470" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.25</text><line x1="640" y1="20" x2="640" y2="220" class="grid"/><text x="640" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.50</text><line x1="810" y1="20" x2="810" y2="220" class="grid"/><text x="810" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.75</text><line x1="980" y1="20" x2="980" y2="220" class="grid"/><text x="980" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">1.00</text><text x="285" y="71" font-size="21" text-anchor="end">Otake</text><rect x="300" y="40" width="458" height="44" fill="#7fa6c9"/><text x="772" y="71" font-size="24" font-weight="700">0.673（33/49）</text><text x="285" y="161" font-size="21" text-anchor="end">Otakeを除く味方</text><rect x="300" y="130" width="561" height="44" fill="#1f4e79"/><text x="875" y="161" font-size="24" font-weight="700">0.825（618/749）</text></svg>
+<p class="note">素の差は約 −0.152。この差が「受ける位置の構成」で消えるかどうかが問いです。</p>
+<div class="foot"><span>C-36</span><span>2 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 2 ― 構成を揃えた標準化</div>
+<h2>開始位置を揃えても、差 −0.163 が残る</h2>
+<svg width="1136" height="260" viewBox="0 0 1136 260"><line x1="300" y1="20" x2="300" y2="220" class="axis"/><text x="300" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.00</text><line x1="470" y1="20" x2="470" y2="220" class="grid"/><text x="470" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.25</text><line x1="640" y1="20" x2="640" y2="220" class="grid"/><text x="640" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.50</text><line x1="810" y1="20" x2="810" y2="220" class="grid"/><text x="810" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.75</text><line x1="980" y1="20" x2="980" y2="220" class="grid"/><text x="980" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">1.00</text><text x="285" y="71" font-size="21" text-anchor="end">期待値（構成を揃えた場合）</text><rect x="300" y="40" width="568" height="44" fill="#1f4e79"/><text x="882" y="71" font-size="24" font-weight="700">0.836</text><text x="285" y="161" font-size="21" text-anchor="end">Otake 実測</text><rect x="300" y="130" width="458" height="44" fill="#7fa6c9"/><text x="772" y="161" font-size="24" font-weight="700">0.673</text></svg>
+<p class="note">差 −0.163 は、測定前に固定したバンド（0.05以内＝ほぼ消える／0.10以上低い＝揃えても残る）の「残る」側。終点側で揃えた標準化でも差 −0.160（期待0.833）とほぼ同じ大きさでした。開始サードのみの標準化でも −0.157（期待0.830）です。</p>
+<div class="foot"><span>C-36</span><span>3 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 3 ― 開始サード別</div>
+<h2>3サード全てで、層の中でもOtakeが下回る</h2>
+<svg width="1136" height="410" viewBox="0 0 1136 410"><line x1="120" y1="350" x2="1080" y2="350" class="axis"/><text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0</text><line x1="120" y1="278" x2="1080" y2="278" class="grid"/><text x="105" y="282" font-size="16" fill="#5a6c84" text-anchor="end">0.25</text><line x1="120" y1="205" x2="1080" y2="205" class="grid"/><text x="105" y="210" font-size="16" fill="#5a6c84" text-anchor="end">0.5</text><line x1="120" y1="132" x2="1080" y2="132" class="grid"/><text x="105" y="138" font-size="16" fill="#5a6c84" text-anchor="end">0.75</text><line x1="120" y1="60" x2="1080" y2="60" class="grid"/><text x="105" y="65" font-size="16" fill="#5a6c84" text-anchor="end">1</text><rect x="163" y="132" width="110" height="218" fill="#7fa6c9"/><text x="218" y="120" font-size="22" font-weight="700" text-anchor="middle">0.750</text><rect x="287" y="79" width="110" height="271" fill="#1f4e79"/><text x="342" y="67" font-size="22" font-weight="700" text-anchor="middle">0.936</text><text x="280" y="382" font-size="19" text-anchor="middle">自陣サード</text><rect x="483" y="128" width="110" height="222" fill="#7fa6c9"/><text x="538" y="116" font-size="22" font-weight="700" text-anchor="middle">0.765</text><rect x="607" y="98" width="110" height="252" fill="#1f4e79"/><text x="662" y="86" font-size="22" font-weight="700" text-anchor="middle">0.868</text><text x="600" y="382" font-size="19" text-anchor="middle">ミドルサード</text><rect x="803" y="244" width="110" height="106" fill="#7fa6c9"/><text x="858" y="232" font-size="22" font-weight="700" text-anchor="middle">0.364</text><rect x="927" y="155" width="110" height="195" fill="#1f4e79"/><text x="982" y="143" font-size="22" font-weight="700" text-anchor="middle">0.673</text><text x="920" y="382" font-size="19" text-anchor="middle">ファイナルサード</text></svg>
+<p class="note">成功率（Otake 対 Otakeを除く味方）。分母は 自陣 3/4 対 147/157、ミドル 26/34 対 323/372、ファイナル 4/11 対 148/220。淡い色＝Otake、濃い色＝Otakeを除く味方。</p>
+<div class="foot"><span>C-36</span><span>4 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 4 ― 開始レーン別</div>
+<h2>右ワイドを除く4レーンで、Otakeが下回る</h2>
+<svg width="1136" height="410" viewBox="0 0 1136 410"><line x1="120" y1="350" x2="1080" y2="350" class="axis"/><text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0</text><line x1="120" y1="278" x2="1080" y2="278" class="grid"/><text x="105" y="282" font-size="16" fill="#5a6c84" text-anchor="end">0.25</text><line x1="120" y1="205" x2="1080" y2="205" class="grid"/><text x="105" y="210" font-size="16" fill="#5a6c84" text-anchor="end">0.5</text><line x1="120" y1="132" x2="1080" y2="132" class="grid"/><text x="105" y="138" font-size="16" fill="#5a6c84" text-anchor="end">0.75</text><line x1="120" y1="60" x2="1080" y2="60" class="grid"/><text x="105" y="65" font-size="16" fill="#5a6c84" text-anchor="end">1</text><rect x="143" y="132" width="66" height="218" fill="#7fa6c9"/><text x="176" y="120" font-size="22" font-weight="700" text-anchor="middle">0.750</text><rect x="223" y="121" width="66" height="229" fill="#1f4e79"/><text x="256" y="109" font-size="22" font-weight="700" text-anchor="middle">0.790</text><text x="216" y="382" font-size="19" text-anchor="middle">左ワイド</text><rect x="335" y="166" width="66" height="184" fill="#7fa6c9"/><text x="368" y="154" font-size="22" font-weight="700" text-anchor="middle">0.636</text><rect x="415" y="85" width="66" height="265" fill="#1f4e79"/><text x="448" y="73" font-size="22" font-weight="700" text-anchor="middle">0.913</text><text x="408" y="382" font-size="19" text-anchor="middle">左ハーフスペース</text><rect x="527" y="176" width="66" height="174" fill="#7fa6c9"/><text x="560" y="164" font-size="22" font-weight="700" text-anchor="middle">0.600</text><rect x="607" y="100" width="66" height="250" fill="#1f4e79"/><text x="640" y="88" font-size="22" font-weight="700" text-anchor="middle">0.863</text><text x="600" y="382" font-size="19" text-anchor="middle">中央</text><rect x="719" y="205" width="66" height="145" fill="#7fa6c9"/><text x="752" y="193" font-size="22" font-weight="700" text-anchor="middle">0.500</text><rect x="799" y="110" width="66" height="240" fill="#1f4e79"/><text x="832" y="98" font-size="22" font-weight="700" text-anchor="middle">0.826</text><text x="792" y="382" font-size="19" text-anchor="middle">右ハーフスペース</text><rect x="911" y="92" width="66" height="258" fill="#7fa6c9"/><text x="944" y="80" font-size="22" font-weight="700" text-anchor="middle">0.889</text><rect x="991" y="114" width="66" height="236" fill="#1f4e79"/><text x="1024" y="102" font-size="22" font-weight="700" text-anchor="middle">0.815</text><text x="984" y="382" font-size="19" text-anchor="middle">右ワイド</text></svg>
+<p class="note">成功率（Otake 対 Otakeを除く味方）。分母は 中央 9/15 対 88/102、左ハーフスペース 7/11 対 63/69、左ワイド 6/8 対 158/200、右ハーフスペース 3/6 対 71/86、右ワイド 8/9 対 238/292。右ワイドだけは Otake が上回る例外ですが、Otake側は9件と小さい分母です。</p>
+<div class="foot"><span>C-36</span><span>5 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 5 ― 開始位置の構成そのもの</div>
+<h2>Otakeの開始構成は、むしろ易しい側だった</h2>
+<svg width="1136" height="410" viewBox="0 0 1136 410"><line x1="120" y1="350" x2="1080" y2="350" class="axis"/><text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0%</text><line x1="120" y1="278" x2="1080" y2="278" class="grid"/><text x="105" y="282" font-size="16" fill="#5a6c84" text-anchor="end">7.5%</text><line x1="120" y1="205" x2="1080" y2="205" class="grid"/><text x="105" y="210" font-size="16" fill="#5a6c84" text-anchor="end">15%</text><line x1="120" y1="132" x2="1080" y2="132" class="grid"/><text x="105" y="138" font-size="16" fill="#5a6c84" text-anchor="end">22.5%</text><line x1="120" y1="60" x2="1080" y2="60" class="grid"/><text x="105" y="65" font-size="16" fill="#5a6c84" text-anchor="end">30%</text><rect x="243" y="133" width="110" height="217" fill="#7fa6c9"/><text x="298" y="121" font-size="22" font-weight="700" text-anchor="middle">22.4%</text><rect x="367" y="62" width="110" height="288" fill="#1f4e79"/><text x="422" y="50" font-size="22" font-weight="700" text-anchor="middle">29.8%</text><text x="360" y="382" font-size="19" text-anchor="middle">ファイナルサード開始</text><rect x="723" y="271" width="110" height="79" fill="#7fa6c9"/><text x="778" y="259" font-size="22" font-weight="700" text-anchor="middle">8.2%</text><rect x="847" y="149" width="110" height="201" fill="#1f4e79"/><text x="902" y="137" font-size="22" font-weight="700" text-anchor="middle">20.8%</text><text x="840" y="382" font-size="19" text-anchor="middle">自陣サード開始</text></svg>
+<p class="note">構成比（Otake 対 Otakeを除く味方）。ファイナル開始は Otake 11/49 対 226/759、自陣開始は 4/49 対 158/759。難しい位置で受けすぎている、という構成にはなっていません。</p>
+<div class="foot"><span>C-36</span><span>6 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 6 ― 選手別の位置づけ</div>
+<h2>成功率は攻撃陣で最も低い</h2>
+<svg width="1136" height="440" viewBox="0 0 1136 440"><line x1="300" y1="20" x2="300" y2="400" class="axis"/><text x="300" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">0.00</text><line x1="470" y1="20" x2="470" y2="400" class="grid"/><text x="470" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">0.25</text><line x1="640" y1="20" x2="640" y2="400" class="grid"/><text x="640" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">0.50</text><line x1="810" y1="20" x2="810" y2="400" class="grid"/><text x="810" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">0.75</text><line x1="980" y1="20" x2="980" y2="400" class="grid"/><text x="980" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">1.00</text><text x="285" y="71" font-size="21" text-anchor="end">Sasai（77件）</text><rect x="300" y="40" width="583" height="44" fill="#1f4e79"/><text x="897" y="71" font-size="24" font-weight="700">0.857</text><text x="285" y="161" font-size="21" text-anchor="end">Kitahara（63件）</text><rect x="300" y="130" width="583" height="44" fill="#1f4e79"/><text x="897" y="161" font-size="24" font-weight="700">0.857</text><text x="285" y="251" font-size="21" text-anchor="end">Hamada（97件）</text><rect x="300" y="220" width="554" height="44" fill="#1f4e79"/><text x="868" y="251" font-size="24" font-weight="700">0.814</text><text x="285" y="341" font-size="21" text-anchor="end">Otake（49件）</text><rect x="300" y="310" width="458" height="44" fill="#7fa6c9"/><text x="772" y="341" font-size="24" font-weight="700">0.673</text></svg>
+<p class="note">選手別再集計（束F）。ただし1件あたりxVDは攻撃陣で0.0028〜0.0030とほぼ横並びで、成功率の差は「運んで生む価値の総量」の差としては出ていません。成功率と価値は分けて読みます。</p>
+<div class="foot"><span>C-36</span><span>7 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 7 ― 終点側から見ても</div>
+<h2>終点の条件で揃えても、差 −0.160 が残った</h2>
+<svg width="1136" height="260" viewBox="0 0 1136 260"><line x1="300" y1="20" x2="300" y2="220" class="axis"/><text x="300" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.00</text><line x1="470" y1="20" x2="470" y2="220" class="grid"/><text x="470" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.25</text><line x1="640" y1="20" x2="640" y2="220" class="grid"/><text x="640" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.50</text><line x1="810" y1="20" x2="810" y2="220" class="grid"/><text x="810" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0.75</text><line x1="980" y1="20" x2="980" y2="220" class="grid"/><text x="980" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">1.00</text><text x="285" y="71" font-size="21" text-anchor="end">期待値（終点側の標準化）</text><rect x="300" y="40" width="566" height="44" fill="#1f4e79"/><text x="880" y="71" font-size="24" font-weight="700">0.833</text><text x="285" y="161" font-size="21" text-anchor="end">Otake 実測</text><rect x="300" y="130" width="458" height="44" fill="#7fa6c9"/><text x="772" y="161" font-size="24" font-weight="700">0.673</text></svg>
+<p class="note">Q-1266の終点ゾーン・終点プレッシャー帯での標準化。ファイナル比率は Otake 34.7%（17/49）対 Otakeを除く味方 45.7%と、構成は易しい側でした。寄せ最強の&lt;3m帯では差は小さく（0.650 対 0.716）、ここだけは留保が残ります。</p>
+<div class="foot"><span>C-36</span><span>8 / 10</span></div></section><section class="slide">
+<div class="kicker">判定</div>
+<h2>判定の内訳 ― 「構成では説明できない」を支持</h2>
+<div class="cards">
+<div class="card"><div class="n">主張</div><div class="t">低さは受ける位置の構成では説明できない</div><div class="d">標準化の差 −0.163 は事前固定バンドの「揃えても残る」側。全層で向きが一致</div><p><span class="verdict v-ok">支持</span></p></div>
+<div class="card"><div class="n">確信度</div><div class="t">中程度</div><div class="d">分母49件と小さく、個別セルは証拠にしない。根拠は標準化の差と全層の向きの一致の組み合わせ</div></div>
+<div class="card"><div class="n">射程</div><div class="t">理由そのものは主張しない</div><div class="d">運び方の質か、開始プレッシャー等の細かい文脈かは未分離のまま</div></div>
+</div>
+<p class="note">独立判定も同じ結論でした（主張と測定データのみを渡し、既存の結論は見せていません）。</p>
+<div class="foot"><span>C-36</span><span>9 / 10</span></div></section><section class="slide">
+<div class="kicker">実務への含意と次の一手</div>
+<h2>次に測るのは「受けた瞬間の寄せの強さ」</h2>
+<div class="cards">
+<div class="card"><div class="n">残材料</div><div class="t">開始プレッシャー帯での層別</div><div class="d">受ける時点の最寄り相手距離で層別すれば、抽出器への計算追加で実施できる</div></div>
+<div class="card"><div class="n">分岐</div><div class="t">消えれば文脈、残れば運び方</div><div class="d">差が消えれば寄せの強さで説明できる可能性が開き、消えなければ運び方の質の切り分けへ進む</div></div>
+<div class="card"><div class="n">解決の条件</div><div class="t">本論 → 解決は承認が必要</div><div class="d">解決への移行はユーザーの明示承認が条件です</div></div>
+</div>
+<p class="note">台本に実務への含意の確定した記述は無いため、このページは解決条件と次の一手のみで構成しています。</p>
+<div class="foot"><span>C-36</span><span>10 / 10</span></div></section>
+</body>
+</html>

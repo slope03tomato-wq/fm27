@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>C-40 本論プレゼン（ビジュアル版）</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans CJK JP", sans-serif; color: #16283f; margin: 0; }
+.slide { width: 1280px; height: 720px; padding: 52px 72px; page-break-after: always; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+.kicker { font-size: 17px; letter-spacing: .18em; color: #1f4e79; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 44px; line-height: 1.4; margin: 6px 0 18px; }
+h2 { font-size: 36px; line-height: 1.4; margin: 4px 0 14px; }
+.big { font-size: 30px; line-height: 1.6; }
+.note { font-size: 19px; color: #5a6c84; line-height: 1.6; }
+.foot { position: absolute; bottom: 30px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 14px; color: #8fa1b8; border-top: 1px solid #dbe4ef; padding-top: 10px; }
+.verdict { display: inline-block; font-size: 26px; font-weight: 700; padding: 10px 26px; border-radius: 10px; color: #fff; }
+.v-ng { background: #b03a2e; }
+.v-ok { background: #1e8449; }
+.v-unk { background: #b7950b; }
+.cards { display: flex; gap: 22px; margin-top: 26px; }
+.card { flex: 1; background: #eef3f9; border-top: 6px solid #1f4e79; border-radius: 8px; padding: 22px 24px; }
+.card .n { font-size: 15px; color: #1f4e79; font-weight: 700; letter-spacing: .1em; }
+.card .t { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 8px; }
+.card .d { font-size: 18px; color: #44586f; line-height: 1.55; margin-top: 6px; }
+svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+.axis { stroke: #9db2c8; stroke-width: 1; }
+.grid { stroke: #e3eaf2; stroke-width: 1; }
+</style>
+</head>
+<body>
+<section class="slide">
+<div class="kicker">C-40 本論</div>
+<h1>Otakeのドリブル終点の中央集中は<br>「受ける位置」と「運びの寄り」の両方の重なり</h1>
+<p class="big">両方が効いている（定性的な形まで） <span class="verdict v-ok">支持</span></p>
+<p class="note">対象: fmlens 10試合のドリブル明細（閾値5m）。母数は既存明細全1,475件のうちノジマ側808件で、Otake 49件 対 Otakeを除くノジマ759件。寄与の配分（何ポイントずつか）は固定しません。数値は全て台本（フォーマットv2）第1段の確定値。</p>
+<div class="foot"><span>C-40</span><span>1 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 1 ― 終点中央率の全体差</div>
+<h2>終点が中央レーンになる率は 40.8% 対 12.0%</h2>
+<svg width="1136" height="260" viewBox="0 0 1136 260"><line x1="300" y1="20" x2="300" y2="220" class="axis"/><text x="300" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0%%</text><line x1="470" y1="20" x2="470" y2="220" class="grid"/><text x="470" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">12.5%%</text><line x1="640" y1="20" x2="640" y2="220" class="grid"/><text x="640" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">25%%</text><line x1="810" y1="20" x2="810" y2="220" class="grid"/><text x="810" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">37.5%%</text><line x1="980" y1="20" x2="980" y2="220" class="grid"/><text x="980" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">50%%</text><text x="285" y="71" font-size="21" text-anchor="end">Otake</text><rect x="300" y="40" width="555" height="44" fill="#7fa6c9"/><text x="869" y="71" font-size="24" font-weight="700">40.8%（20/49）</text><text x="285" y="161" font-size="21" text-anchor="end">Otakeを除く</text><rect x="300" y="130" width="163" height="44" fill="#1f4e79"/><text x="477" y="161" font-size="24" font-weight="700">12.0%（91/759）</text></svg>
+<p class="note">差は28.8ポイント。Otake側の標準誤差（約7ポイント）を差し引いても、偶然の振れでは説明しにくい大きさです。</p>
+<div class="foot"><span>C-40</span><span>2 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 2 ― 開始レーンの構成</div>
+<h2>Otakeは中央と左ハーフスペースで受け始めることが多い</h2>
+<svg width="1136" height="410" viewBox="0 0 1136 410"><line x1="120" y1="350" x2="1080" y2="350" class="axis"/><text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0%</text><line x1="120" y1="278" x2="1080" y2="278" class="grid"/><text x="105" y="282" font-size="16" fill="#5a6c84" text-anchor="end">10%</text><line x1="120" y1="205" x2="1080" y2="205" class="grid"/><text x="105" y="210" font-size="16" fill="#5a6c84" text-anchor="end">20%</text><line x1="120" y1="132" x2="1080" y2="132" class="grid"/><text x="105" y="138" font-size="16" fill="#5a6c84" text-anchor="end">30%</text><line x1="120" y1="60" x2="1080" y2="60" class="grid"/><text x="105" y="65" font-size="16" fill="#5a6c84" text-anchor="end">40%</text><rect x="150" y="128" width="83" height="222" fill="#7fa6c9"/><text x="192" y="116" font-size="22" font-weight="700" text-anchor="middle">30.6%</text><rect x="247" y="253" width="83" height="97" fill="#1f4e79"/><text x="288" y="241" font-size="22" font-weight="700" text-anchor="middle">13.4%</text><text x="240" y="382" font-size="19" text-anchor="middle">中央開始</text><rect x="390" y="188" width="83" height="162" fill="#7fa6c9"/><text x="432" y="176" font-size="22" font-weight="700" text-anchor="middle">22.4%</text><rect x="487" y="284" width="83" height="66" fill="#1f4e79"/><text x="528" y="272" font-size="22" font-weight="700" text-anchor="middle">9.1%</text><text x="480" y="382" font-size="19" text-anchor="middle">左ハーフスペース開始</text><rect x="630" y="232" width="83" height="118" fill="#7fa6c9"/><text x="672" y="220" font-size="22" font-weight="700" text-anchor="middle">16.3%</text><rect x="727" y="155" width="83" height="195" fill="#1f4e79"/><text x="768" y="143" font-size="22" font-weight="700" text-anchor="middle">26.9%</text><text x="720" y="382" font-size="19" text-anchor="middle">左ワイド開始</text><rect x="870" y="217" width="83" height="133" fill="#7fa6c9"/><text x="912" y="205" font-size="22" font-weight="700" text-anchor="middle">18.4%</text><rect x="967" y="67" width="83" height="283" fill="#1f4e79"/><text x="1008" y="55" font-size="22" font-weight="700" text-anchor="middle">39.1%</text><text x="960" y="382" font-size="19" text-anchor="middle">右ワイド開始</text></svg>
+<p class="note">構成比（Otake 対 Otakeを除く）。中央開始は 15/49 対 102/759 で2倍強、左ハーフスペース開始は 11/49 対 69/759。ワイド開始はOtakeの方が少ない側です。</p>
+<div class="foot"><span>C-40</span><span>3 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 3 ― 開始レーン別の終点中央率</div>
+<h2>同じ開始レーンからでも、中央へ寄る率が違う</h2>
+<svg width="1136" height="410" viewBox="0 0 1136 410"><line x1="120" y1="350" x2="1080" y2="350" class="axis"/><text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0%</text><line x1="120" y1="278" x2="1080" y2="278" class="grid"/><text x="105" y="282" font-size="16" fill="#5a6c84" text-anchor="end">25%</text><line x1="120" y1="205" x2="1080" y2="205" class="grid"/><text x="105" y="210" font-size="16" fill="#5a6c84" text-anchor="end">50%</text><line x1="120" y1="132" x2="1080" y2="132" class="grid"/><text x="105" y="138" font-size="16" fill="#5a6c84" text-anchor="end">75%</text><line x1="120" y1="60" x2="1080" y2="60" class="grid"/><text x="105" y="65" font-size="16" fill="#5a6c84" text-anchor="end">100%</text><rect x="163" y="192" width="110" height="158" fill="#7fa6c9"/><text x="218" y="180" font-size="22" font-weight="700" text-anchor="middle">54.5%</text><rect x="287" y="312" width="110" height="38" fill="#1f4e79"/><text x="342" y="300" font-size="22" font-weight="700" text-anchor="middle">13.0%</text><text x="280" y="382" font-size="19" text-anchor="middle">左ハーフスペース開始</text><rect x="483" y="99" width="110" height="251" fill="#7fa6c9"/><text x="538" y="87" font-size="22" font-weight="700" text-anchor="middle">86.7%</text><rect x="607" y="151" width="110" height="199" fill="#1f4e79"/><text x="662" y="139" font-size="22" font-weight="700" text-anchor="middle">68.6%</text><text x="600" y="382" font-size="19" text-anchor="middle">中央開始</text><rect x="803" y="302" width="110" height="48" fill="#7fa6c9"/><text x="858" y="290" font-size="22" font-weight="700" text-anchor="middle">16.7%</text><rect x="927" y="313" width="110" height="37" fill="#1f4e79"/><text x="982" y="301" font-size="22" font-weight="700" text-anchor="middle">12.6%</text><text x="920" y="382" font-size="19" text-anchor="middle">右ハーフスペース開始</text></svg>
+<p class="note">左ハーフスペース開始では 6/11 対 9/69、中央開始での留まりは 13/15 対 70/102、右ハーフスペース開始では 1/6 対 11/87 と差は小さい側です。ワイド開始からは両群ともほぼ中央へ行きません（Otake 左 0/8・右 0/9、Otake除く 左 0/204・右 1/297）。</p>
+<div class="foot"><span>C-40</span><span>4 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 4 ― 終点中央の内訳</div>
+<h2>Otakeの終点中央20件の出どころ</h2>
+<svg width="1136" height="440" viewBox="0 0 1136 440"><line x1="300" y1="20" x2="300" y2="400" class="axis"/><text x="300" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">0件件</text><line x1="470" y1="20" x2="470" y2="400" class="grid"/><text x="470" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">5件件</text><line x1="640" y1="20" x2="640" y2="400" class="grid"/><text x="640" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">10件件</text><line x1="810" y1="20" x2="810" y2="400" class="grid"/><text x="810" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">15件件</text><line x1="980" y1="20" x2="980" y2="400" class="grid"/><text x="980" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">20件件</text><text x="285" y="71" font-size="21" text-anchor="end">開始も中央</text><rect x="300" y="40" width="442" height="44" fill="#1f4e79"/><text x="756" y="71" font-size="24" font-weight="700">13件（65.0%）</text><text x="285" y="161" font-size="21" text-anchor="end">左ハーフスペースから</text><rect x="300" y="130" width="204" height="44" fill="#7fa6c9"/><text x="518" y="161" font-size="24" font-weight="700">6件</text><text x="285" y="251" font-size="21" text-anchor="end">右ハーフスペースから</text><rect x="300" y="220" width="34" height="44" fill="#7fa6c9"/><text x="348" y="251" font-size="24" font-weight="700">1件</text><text x="285" y="341" font-size="21" text-anchor="end">ワイドから</text><rect x="300" y="310" width="2" height="44" fill="#7fa6c9"/><text x="316" y="341" font-size="24" font-weight="700">0件</text></svg>
+<p class="note">Otakeを除く側の91件は、開始中央 70件（76.9%）、左ハーフスペースから 9件、右ハーフスペースから 11件、ワイドから 1件。Otakeは「途中で中央へ寄ってきた」件の比率が相対的に大きい側です。</p>
+<div class="foot"><span>C-40</span><span>5 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 5 ― 置き換え分解（1つ目の置き方）</div>
+<h2>Otakeの開始構成 × 相手側の遷移率では 25.5% どまり</h2>
+<svg width="1136" height="350" viewBox="0 0 1136 350"><line x1="300" y1="20" x2="300" y2="310" class="axis"/><text x="300" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">0%%</text><line x1="470" y1="20" x2="470" y2="310" class="grid"/><text x="470" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">12.5%%</text><line x1="640" y1="20" x2="640" y2="310" class="grid"/><text x="640" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">25%%</text><line x1="810" y1="20" x2="810" y2="310" class="grid"/><text x="810" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">37.5%%</text><line x1="980" y1="20" x2="980" y2="310" class="grid"/><text x="980" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">50%%</text><text x="285" y="71" font-size="21" text-anchor="end">Otake 実測</text><rect x="300" y="40" width="555" height="44" fill="#7fa6c9"/><text x="869" y="71" font-size="24" font-weight="700">40.8%</text><text x="285" y="161" font-size="21" text-anchor="end">開始構成だけOtakeに置き換え</text><rect x="300" y="130" width="347" height="44" fill="#1f4e79"/><text x="661" y="161" font-size="24" font-weight="700">25.5%</text><text x="285" y="251" font-size="21" text-anchor="end">Otakeを除く 実測</text><rect x="300" y="220" width="163" height="44" fill="#1f4e79"/><text x="477" y="251" font-size="24" font-weight="700">12.0%</text></svg>
+<p class="note">この置き方では、開始構成の寄与 約13.5ポイント・遷移率の寄与 約15.3ポイント。開始構成だけでは差28.8ポイントに届きません。</p>
+<div class="foot"><span>C-40</span><span>6 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 6 ― 置き換え分解（2つ目の置き方）</div>
+<h2>置き方を入れ替えても、両方の寄与が正</h2>
+<svg width="1136" height="350" viewBox="0 0 1136 350"><line x1="300" y1="20" x2="300" y2="310" class="axis"/><text x="300" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">0%%</text><line x1="470" y1="20" x2="470" y2="310" class="grid"/><text x="470" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">12.5%%</text><line x1="640" y1="20" x2="640" y2="310" class="grid"/><text x="640" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">25%%</text><line x1="810" y1="20" x2="810" y2="310" class="grid"/><text x="810" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">37.5%%</text><line x1="980" y1="20" x2="980" y2="310" class="grid"/><text x="980" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">50%%</text><text x="285" y="71" font-size="21" text-anchor="end">Otake 実測</text><rect x="300" y="40" width="555" height="44" fill="#7fa6c9"/><text x="869" y="71" font-size="24" font-weight="700">40.8%</text><text x="285" y="161" font-size="21" text-anchor="end">遷移率だけOtakeに置き換え</text><rect x="300" y="130" width="252" height="44" fill="#1f4e79"/><text x="566" y="161" font-size="24" font-weight="700">18.5%</text><text x="285" y="251" font-size="21" text-anchor="end">Otakeを除く 実測</text><rect x="300" y="220" width="163" height="44" fill="#1f4e79"/><text x="477" y="251" font-size="24" font-weight="700">12.0%</text></svg>
+<p class="note">この置き方では、遷移率の寄与 約6.5ポイント・開始構成の寄与 約22.3ポイント。まとめると開始構成 約13.5〜22.3ポイント、遷移率 約6.5〜15.3ポイントの幅があり、単独ではどちらも28.8ポイントに届きません。</p>
+<div class="foot"><span>C-40</span><span>7 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 7 ― 証拠の弱いところ</div>
+<h2>遷移率側の証拠は、小さいセルに依存する</h2>
+<div class="cards">
+<div class="card"><div class="n">セル 1</div><div class="t">左ハーフスペース開始 11件</div><div class="d">6/11（54.5%）。信頼区間は概ね23〜83%と広い</div></div>
+<div class="card"><div class="n">セル 2</div><div class="t">中央開始 15件</div><div class="d">13/15（86.7%）が中央に留まった</div></div>
+<div class="card"><div class="n">読み方</div><div class="t">配分は固定しない</div><div class="d">この2セルが数件動けば遷移率側の寄与（下限 約6.5ポイント）はさらに細りうる。「半々くらい」という読みは材料からは出ない</div></div>
+</div>
+<p class="note">関連数値として、中央レーンでのドリブル成功率は Otake 0.600（12/20）対 Otake除く 0.857 ですが、成功率の差そのものは C-36 の問いであり、本論の主張には含めません。</p>
+<div class="foot"><span>C-40</span><span>8 / 10</span></div></section><section class="slide">
+<div class="kicker">判定</div>
+<h2>判定の内訳 ― 「両方の重なり」を支持（定性的まで）</h2>
+<div class="cards">
+<div class="card"><div class="n">主張</div><div class="t">構成と遷移率の両方が効いている</div><div class="d">置き換えの両方向で両要因の寄与が正で、単独では差に届かない</div><p><span class="verdict v-ok">支持</span></p></div>
+<div class="card"><div class="n">届かない部分</div><div class="t">寄与の配分の確定</div><div class="d">構成 約13.5〜22.3ポイント／遷移率 約6.5〜15.3ポイントの幅ごと記録し、固定した配分としては主張しない</div></div>
+<div class="card"><div class="n">射程</div><div class="t">原因には踏み込まない</div><div class="d">個人の癖か、役割・ポジションの反映かは材料の外にある</div></div>
+</div>
+<p class="note">独立判定も同じ結論でした（主張と測定データのみを渡し、既存の結論は見せていません）。</p>
+<div class="foot"><span>C-40</span><span>9 / 10</span></div></section><section class="slide">
+<div class="kicker">実務への含意と次の一手</div>
+<h2>配分を固めるには、Otakeの件数の積み増しが要る</h2>
+<div class="cards">
+<div class="card"><div class="n">残材料</div><div class="t">新しい試合の明細追加</div><div class="d">Otakeのドリブル件数を積み増せば、寄与の配分の確定と遷移率側の証拠の補強ができる</div></div>
+<div class="card"><div class="n">現時点の扱い</div><div class="t">主張は定性的な形に留める</div><div class="d">「両方が効いている」までが現在の射程で、配分の数字は幅のまま置く</div></div>
+<div class="card"><div class="n">解決の条件</div><div class="t">本論 → 解決は承認が必要</div><div class="d">解決への移行はユーザーの明示承認が条件です</div></div>
+</div>
+<p class="note">台本に実務への含意の確定した記述は無いため、このページは解決条件と次の一手のみで構成しています。</p>
+<div class="foot"><span>C-40</span><span>10 / 10</span></div></section>
+</body>
+</html>

@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>S-08 本論プレゼン（ビジュアル版）</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans CJK JP", sans-serif; color: #16283f; margin: 0; }
+.slide { width: 1280px; height: 720px; padding: 52px 72px; page-break-after: always; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+.kicker { font-size: 17px; letter-spacing: .18em; color: #1f4e79; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 44px; line-height: 1.4; margin: 6px 0 18px; }
+h2 { font-size: 36px; line-height: 1.4; margin: 4px 0 14px; }
+.big { font-size: 30px; line-height: 1.6; }
+.note { font-size: 19px; color: #5a6c84; line-height: 1.6; }
+.foot { position: absolute; bottom: 30px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 14px; color: #8fa1b8; border-top: 1px solid #dbe4ef; padding-top: 10px; }
+.verdict { display: inline-block; font-size: 26px; font-weight: 700; padding: 10px 26px; border-radius: 10px; color: #fff; }
+.v-ng { background: #b03a2e; }
+.v-ok { background: #1e8449; }
+.v-na { background: #7d6608; }
+.cards { display: flex; gap: 22px; margin-top: 26px; }
+.card { flex: 1; background: #eef3f9; border-top: 6px solid #1f4e79; border-radius: 8px; padding: 22px 24px; }
+.card .n { font-size: 15px; color: #1f4e79; font-weight: 700; letter-spacing: .1em; }
+.card .t { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 8px; }
+.card .d { font-size: 18px; color: #44586f; line-height: 1.55; margin-top: 6px; }
+svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+.axis { stroke: #9db2c8; stroke-width: 1; }
+.grid { stroke: #e3eaf2; stroke-width: 1; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="kicker">S-08 本論</div>
+  <h1>ノジマのプレスはリーグ最多<br>機会で割り直しても、差は残る</h1>
+  <p class="big">試合あたり本数でリーグ最多 <span class="verdict v-ok">支持</span></p>
+  <p class="big">分母を付け替えても優位が残る（INAC戦） <span class="verdict v-ok">支持</span></p>
+  <p class="note">部分1は公式スタッツ・リーグ戦10試合。部分2・部分3の材料は、フレーム累計にプレス項目があるINAC戦（2029-11-21）1試合のみです。数値は全て台本（フォーマットv2）第1段の確定値。</p>
+  <div class="foot"><span>S-08</span><span>1 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 1 ― リーグ比較（公式スタッツ）</div>
+  <h2>71.1本/試合 ― 2位とも10.9本の開き</h2>
+  <svg width="1136" height="410" viewBox="0 0 1136 410">
+    <line x1="120" y1="350" x2="1080" y2="350" class="axis"/>
+    <line x1="120" y1="280" x2="1080" y2="280" class="grid"/>
+    <line x1="120" y1="210" x2="1080" y2="210" class="grid"/>
+    <line x1="120" y1="140" x2="1080" y2="140" class="grid"/>
+    <line x1="120" y1="70" x2="1080" y2="70" class="grid"/>
+    <text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0本</text>
+    <text x="105" y="215" font-size="16" fill="#5a6c84" text-anchor="end">28本</text>
+    <text x="105" y="75" font-size="16" fill="#5a6c84" text-anchor="end">56本</text>
+    <rect x="170" y="94" width="120" height="256" fill="#1f4e79"/>
+    <text x="230" y="78" font-size="24" font-weight="700" text-anchor="middle">71.1</text>
+    <text x="230" y="382" font-size="20" text-anchor="middle">ノジマ</text>
+    <rect x="400" y="133" width="120" height="217" fill="#7fa6c9"/>
+    <text x="460" y="117" font-size="24" font-weight="700" text-anchor="middle">60.2</text>
+    <text x="460" y="382" font-size="20" text-anchor="middle">新潟（2位）</text>
+    <rect x="630" y="156" width="120" height="194" fill="#54799e"/>
+    <text x="690" y="140" font-size="24" font-weight="700" text-anchor="middle">53.8</text>
+    <text x="690" y="382" font-size="20" text-anchor="middle">リーグ平均</text>
+    <rect x="860" y="181" width="120" height="169" fill="#b9cfe2"/>
+    <text x="920" y="165" font-size="24" font-weight="700" text-anchor="middle">46.8</text>
+    <text x="920" y="382" font-size="20" text-anchor="middle">INAC（最少）</text>
+  </svg>
+  <p class="note">ノジマは試行711本÷10試合。リーグ平均53.8本（標準偏差6.9）から z=+2.5 の外れ値です。再現ゲートで公表値と全項目一致を確認済みです。</p>
+  <div class="foot"><span>S-08</span><span>2 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 2 ― 成功率</div>
+  <h2>成功率は、リーグ平均を下回らない</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <line x1="300" y1="30" x2="300" y2="270" class="axis"/>
+    <line x1="470" y1="30" x2="470" y2="270" class="grid"/>
+    <line x1="640" y1="30" x2="640" y2="270" class="grid"/>
+    <line x1="810" y1="30" x2="810" y2="270" class="grid"/>
+    <line x1="980" y1="30" x2="980" y2="270" class="grid"/>
+    <text x="300" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">0%</text>
+    <text x="470" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">8.5%</text>
+    <text x="640" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">17%</text>
+    <text x="810" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">25.5%</text>
+    <text x="980" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">34%</text>
+    <text x="285" y="102" font-size="21" text-anchor="end">ノジマ（168/711）</text>
+    <rect x="300" y="72" width="472" height="46" fill="#1f4e79"/>
+    <text x="786" y="103" font-size="24" font-weight="700">23.6%</text>
+    <text x="285" y="192" font-size="21" text-anchor="end">リーグ平均</text>
+    <rect x="300" y="162" width="450" height="46" fill="#7fa6c9"/>
+    <text x="764" y="193" font-size="24" font-weight="700">22.5%</text>
+  </svg>
+  <p class="note">量ほどの突出は成功率にはありません。+1.1ポイントの差は、ばらつきが提示されていないため「下回ってはいない」までしか言えません。選手別では総数は Tomoe 76本・Viklund 75本・Shimabukuro 73本、90分あたりでは Nakao 12.3・Hamada 11.9・Shinbori 11.7・Tomoe 10.0 です。</p>
+  <div class="foot"><span>S-08</span><span>3 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 3 ― INAC戦・生の本数</div>
+  <h2>材料のあるINAC戦では、80本 対 37本</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <line x1="300" y1="30" x2="300" y2="270" class="axis"/>
+    <line x1="470" y1="30" x2="470" y2="270" class="grid"/>
+    <line x1="640" y1="30" x2="640" y2="270" class="grid"/>
+    <line x1="810" y1="30" x2="810" y2="270" class="grid"/>
+    <line x1="980" y1="30" x2="980" y2="270" class="grid"/>
+    <text x="300" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">0本</text>
+    <text x="470" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">20本</text>
+    <text x="640" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">40本</text>
+    <text x="810" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">60本</text>
+    <text x="980" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">80本</text>
+    <text x="285" y="102" font-size="21" text-anchor="end">ノジマ（試行80・成功15）</text>
+    <rect x="300" y="72" width="680" height="46" fill="#1f4e79"/>
+    <text x="994" y="103" font-size="24" font-weight="700">80本</text>
+    <text x="285" y="192" font-size="21" text-anchor="end">INAC（試行37・成功5）</text>
+    <rect x="300" y="162" width="315" height="46" fill="#7fa6c9"/>
+    <text x="629" y="193" font-size="24" font-weight="700">37本</text>
+  </svg>
+  <p class="note">生の本数では2.16倍。ただしINACは保持型で、相手の保持が長い分だけプレス機会も多い試合です。次のページで機会の分を割り直します。</p>
+  <div class="foot"><span>S-08</span><span>4 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 4 ― 分母の付け替え（INAC戦）</div>
+  <h2>割り直すと差は縮むが、消えない</h2>
+  <svg width="1136" height="410" viewBox="0 0 1136 410">
+    <text x="60" y="45" font-size="21">相手保持100回あたり（ノジマ 80本÷129回／INAC 37本÷110回）</text>
+    <text x="285" y="105" font-size="21" text-anchor="end">ノジマ</text>
+    <rect x="300" y="75" width="620" height="44" fill="#1f4e79"/>
+    <text x="934" y="106" font-size="24" font-weight="700">62.0本</text>
+    <text x="285" y="175" font-size="21" text-anchor="end">INAC</text>
+    <rect x="300" y="145" width="336" height="44" fill="#7fa6c9"/>
+    <text x="650" y="176" font-size="24" font-weight="700">33.6本</text>
+    <text x="60" y="255" font-size="21">相手保持10分あたり（相手保持 ノジマ側 3,107.5秒／INAC側 2,315.0秒）</text>
+    <text x="285" y="315" font-size="21" text-anchor="end">ノジマ</text>
+    <rect x="300" y="285" width="620" height="44" fill="#1f4e79"/>
+    <text x="934" y="316" font-size="24" font-weight="700">15.45本</text>
+    <text x="285" y="385" font-size="21" text-anchor="end">INAC</text>
+    <rect x="300" y="355" width="384" height="44" fill="#7fa6c9"/>
+    <text x="698" y="386" font-size="24" font-weight="700">9.59本</text>
+  </svg>
+  <p class="note">比は 2.16倍 → 1.85倍 → 1.61倍 と縮みます。機会の多さが差の一部を説明しますが、この試合では全部は説明しきれません。感度定義（空白10秒以下の連結）では100.0本 対 46.2本で、比は2.16倍でした。</p>
+  <div class="foot"><span>S-08</span><span>5 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 5 ― 類型（INAC戦・ノジマ80件）</div>
+  <h2>自陣ブロック内とミドルブロックからの前進で88.8%</h2>
+  <svg width="1136" height="410" viewBox="0 0 1136 410">
+    <line x1="120" y1="350" x2="1080" y2="350" class="axis"/>
+    <line x1="120" y1="280" x2="1080" y2="280" class="grid"/>
+    <line x1="120" y1="210" x2="1080" y2="210" class="grid"/>
+    <line x1="120" y1="140" x2="1080" y2="140" class="grid"/>
+    <line x1="120" y1="70" x2="1080" y2="70" class="grid"/>
+    <text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0件</text>
+    <text x="105" y="215" font-size="16" fill="#5a6c84" text-anchor="end">20件</text>
+    <text x="105" y="75" font-size="16" fill="#5a6c84" text-anchor="end">40件</text>
+    <rect x="160" y="70" width="110" height="280" fill="#1f4e79"/>
+    <text x="215" y="54" font-size="24" font-weight="700" text-anchor="middle">40件</text>
+    <text x="215" y="382" font-size="19" text-anchor="middle">自陣ブロック内</text>
+    <rect x="370" y="133" width="110" height="217" fill="#54799e"/>
+    <text x="425" y="117" font-size="24" font-weight="700" text-anchor="middle">31件</text>
+    <text x="425" y="382" font-size="19" text-anchor="middle">ミドルブロックからの前進</text>
+    <rect x="580" y="315" width="110" height="35" fill="#7fa6c9"/>
+    <text x="635" y="299" font-size="24" font-weight="700" text-anchor="middle">5件</text>
+    <text x="635" y="382" font-size="19" text-anchor="middle">ハイプレス</text>
+    <rect x="790" y="329" width="110" height="21" fill="#7fa6c9"/>
+    <text x="845" y="313" font-size="24" font-weight="700" text-anchor="middle">3件</text>
+    <text x="845" y="382" font-size="19" text-anchor="middle">リスタート直後</text>
+    <rect x="1000" y="343" width="60" height="7" fill="#b9cfe2"/>
+    <text x="1030" y="327" font-size="24" font-weight="700" text-anchor="middle">1件</text>
+    <text x="1030" y="382" font-size="19" text-anchor="middle">カウンタープレス</text>
+  </svg>
+  <p class="note">2類型で71/80件。ハイプレス5件とカウンタープレス1件は合わせて6/80件 = 7.5%です。自陣ブロック内40件（50.0%）は奪回14件、ミドルブロックからの前進31件（38.8%）は奪回4件・突破11件、リスタート直後3件は奪回3件でした。</p>
+  <div class="foot"><span>S-08</span><span>6 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 6 ― 類型（INAC戦・相手37件）との対比</div>
+  <h2>相手も同じ2類型に寄る ― ただし総量が違う</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <text x="285" y="72" font-size="21" text-anchor="end">INAC 自陣ブロック内</text>
+    <rect x="300" y="42" width="320" height="44" fill="#7fa6c9"/>
+    <text x="634" y="73" font-size="24" font-weight="700">16件（奪回8）</text>
+    <text x="285" y="142" font-size="21" text-anchor="end">INAC ミドルブロック前進</text>
+    <rect x="300" y="112" width="300" height="44" fill="#b9cfe2"/>
+    <text x="614" y="143" font-size="24" font-weight="700">15件（奪回6）</text>
+    <text x="285" y="212" font-size="21" text-anchor="end">INAC リスタート直後</text>
+    <rect x="300" y="182" width="120" height="44" fill="#b9cfe2"/>
+    <text x="434" y="213" font-size="24" font-weight="700">6件</text>
+    <text x="300" y="272" font-size="19" fill="#5a6c84">INACのハイプレスとカウンタープレスは各0件。FM成功記録はノジマ15件（15/80 = 18.8%）、INAC5件でした。全117件（ノジマ80＋INAC37）の検出数は最終累計と一致しています。</text>
+  </svg>
+  <p class="note">類型の偏り自体は両チームに共通します。ノジマの特徴は、総量の多さの側にあります。</p>
+  <div class="foot"><span>S-08</span><span>7 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 7 ― 材料の射程</div>
+  <h2>付け替えと類型が測れるのは、14試合中1試合だけ</h2>
+  <div class="cards">
+    <div class="card"><div class="n">INAC戦（形式2.18）</div><div class="t">分子も分母も測れる</div><div class="d">フレーム累計にプレス項目がある唯一の試合。部分2・部分3の射程はこの1試合に限ります</div></div>
+    <div class="card"><div class="n">他13試合（形式2.12／2.13）</div><div class="t">分母だけ測れる</div><div class="d">相手スペル数119〜148回/試合、ノジマ保持率41.4〜58.0%。試合別のプレス本数は材料にありません</div></div>
+    <div class="card"><div class="n">使えなかった経路</div><div class="t">メタデータ差分は不合格</div><div class="d">逆算すると152本（名簿保持でも120本）となり、実測80本と食い違うため不使用（再現ゲートB）。Otakeは全スナップショット0本に対しセーブ正本では42本でした</div></div>
+  </div>
+  <p class="note">リーグ全体の付け替え（他クラブ同士の試合）も材料がなく、できていません。INAC戦は相手がリーグ最少プレスの保持型で、ノジマが前半30分に失点して以降追う展開だった1試合です。</p>
+  <div class="foot"><span>S-08</span><span>8 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">判定</div>
+  <h2>判定の内訳 ― 3部分とも、射程の内側で支持</h2>
+  <div class="cards">
+    <div class="card"><div class="n">部分 1</div><div class="t">試合あたり本数でリーグ最多、成功率は平均を下回らない</div><div class="d">71.1本/試合、成功率23.6%（168/711）。物差しの記述として</div><p><span class="verdict v-ok">支持</span></p></div>
+    <div class="card"><div class="n">部分 2</div><div class="t">分母を付け替えても優位が残る</div><div class="d">2.16倍 → 1.85倍 → 1.61倍。材料のあるINAC戦1試合の範囲で</div><p><span class="verdict v-ok">支持</span></p></div>
+    <div class="card"><div class="n">部分 3</div><div class="t">類型は自陣ブロック内とミドルブロックからの前進に集中</div><div class="d">71/80件 = 88.8%。当該1試合の分布として</div><p><span class="verdict v-ok">支持</span></p></div>
+  </div>
+  <p class="note">独立判定も同じ結論でした。推論の条件つき主張（多さは設計と非保持時間の長さの合成）とは、INAC戦の範囲では整合します。ただし主因の配分（設計か機会か）をリーグ範囲で判定する材料はなく、その判定は行っていません。</p>
+  <div class="foot"><span>S-08</span><span>9 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">実務への含意</div>
+  <h2>「最多」は強度の証明ではない ― 射程を守って読む</h2>
+  <div class="cards">
+    <div class="card"><div class="n">読み方 1</div><div class="t">最多 ≠ プレス強度が高い</div><div class="d">「試合あたり本数」は相手の保持量に依存する物差しで、機会を揃えた強度を意味しません</div></div>
+    <div class="card"><div class="n">読み方 2</div><div class="t">類型は1試合の分布</div><div class="d">保持型の強豪との1試合のもので、ノジマの一般的な型としては読めません</div></div>
+    <div class="card"><div class="n">次に必要な材料</div><div class="t">形式2.18の試合の蓄積</div><div class="d">今後の試合がこの形式で記録されれば、付け替えを複数試合とリーグ比較へ広げられます</div></div>
+  </div>
+  <p class="note">類型値の注意: プレス試行の加算はデュエルの決着フレームに寄っており（両軍117件中34件は加算フレームで保持が移っているか保持なし）、位置判定は寄せ開始位置よりずれている可能性があります。ハイプレス5件は最寄り選手が7.1〜15.9m離れており参考値扱いです。本論 → 解決はユーザーの明示承認が必要です。</p>
+  <div class="foot"><span>S-08</span><span>10 / 10</span></div>
+</section>
+
+</body>
+</html>

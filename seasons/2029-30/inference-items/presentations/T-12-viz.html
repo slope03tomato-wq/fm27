@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>T-12 本論プレゼン（ビジュアル版）</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans CJK JP", sans-serif; color: #16283f; margin: 0; }
+.slide { width: 1280px; height: 720px; padding: 52px 72px; page-break-after: always; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+.kicker { font-size: 17px; letter-spacing: .18em; color: #1f4e79; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 44px; line-height: 1.4; margin: 6px 0 18px; }
+h2 { font-size: 36px; line-height: 1.4; margin: 4px 0 14px; }
+.big { font-size: 30px; line-height: 1.6; }
+.note { font-size: 19px; color: #5a6c84; line-height: 1.6; }
+.foot { position: absolute; bottom: 30px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 14px; color: #8fa1b8; border-top: 1px solid #dbe4ef; padding-top: 10px; }
+.verdict { display: inline-block; font-size: 26px; font-weight: 700; padding: 10px 26px; border-radius: 10px; color: #fff; }
+.v-ng { background: #b03a2e; }
+.v-ok { background: #1e8449; }
+.v-na { background: #7d6608; }
+.cards { display: flex; gap: 22px; margin-top: 26px; }
+.card { flex: 1; background: #eef3f9; border-top: 6px solid #1f4e79; border-radius: 8px; padding: 22px 24px; }
+.card .n { font-size: 15px; color: #1f4e79; font-weight: 700; letter-spacing: .1em; }
+.card .t { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 8px; }
+.card .d { font-size: 18px; color: #44586f; line-height: 1.55; margin-top: 6px; }
+svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+.axis { stroke: #9db2c8; stroke-width: 1; }
+.grid { stroke: #e3eaf2; stroke-width: 1; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="kicker">T-12 本論</div>
+  <h1>GKの長い配球は、2つの違う形の<br>混ざりものだった</h1>
+  <p class="big">頻度の差（相手より長く蹴る）は <span class="verdict v-na">再現なし</span></p>
+  <p class="big">届いた19局面の内訳（SBへの出口と中央の競り合い）は <span class="verdict v-ok">支持</span></p>
+  <p class="note">発見標本9試合（ノジマGK起点128局面／相手160局面）と、新規3試合（ノジマ47局面／相手69局面）。数値は全て台本（フォーマットv2）第1段の確定値。</p>
+  <div class="foot"><span>T-12</span><span>1 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 1 ― 発見標本の頻度</div>
+  <h2>発見標本では、30m以上が57.0% 対 36.9%</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <line x1="300" y1="30" x2="300" y2="270" class="axis"/>
+    <line x1="470" y1="30" x2="470" y2="270" class="grid"/>
+    <line x1="640" y1="30" x2="640" y2="270" class="grid"/>
+    <line x1="810" y1="30" x2="810" y2="270" class="grid"/>
+    <line x1="980" y1="30" x2="980" y2="270" class="grid"/>
+    <text x="300" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">0%</text>
+    <text x="470" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">17%</text>
+    <text x="640" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">34%</text>
+    <text x="810" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">51%</text>
+    <text x="980" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">68%</text>
+    <text x="285" y="102" font-size="21" text-anchor="end">ノジマ（73/128局面）</text>
+    <rect x="300" y="72" width="570" height="46" fill="#1f4e79"/>
+    <text x="884" y="103" font-size="24" font-weight="700">57.0%</text>
+    <text x="285" y="192" font-size="21" text-anchor="end">相手（59/160局面）</text>
+    <rect x="300" y="162" width="369" height="46" fill="#7fa6c9"/>
+    <text x="683" y="193" font-size="24" font-weight="700">36.9%</text>
+  </svg>
+  <p class="note">9試合で出たこの差が、本当にノジマの特徴なのかを、新しい3試合で確かめました。</p>
+  <div class="foot"><span>T-12</span><span>2 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 2 ― 新規3試合の頻度</div>
+  <h2>新規分では向きが逆転 ― 差は再現しなかった</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <line x1="300" y1="30" x2="300" y2="270" class="axis"/>
+    <line x1="470" y1="30" x2="470" y2="270" class="grid"/>
+    <line x1="640" y1="30" x2="640" y2="270" class="grid"/>
+    <line x1="810" y1="30" x2="810" y2="270" class="grid"/>
+    <line x1="980" y1="30" x2="980" y2="270" class="grid"/>
+    <text x="300" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">0%</text>
+    <text x="470" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">17%</text>
+    <text x="640" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">34%</text>
+    <text x="810" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">51%</text>
+    <text x="980" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">68%</text>
+    <text x="285" y="102" font-size="21" text-anchor="end">ノジマ（22/47局面）</text>
+    <rect x="300" y="72" width="468" height="46" fill="#1f4e79"/>
+    <text x="782" y="103" font-size="24" font-weight="700">46.8%</text>
+    <text x="285" y="192" font-size="21" text-anchor="end">相手（37/69局面）</text>
+    <rect x="300" y="162" width="536" height="46" fill="#7fa6c9"/>
+    <text x="850" y="193" font-size="24" font-weight="700">53.6%</text>
+  </svg>
+  <p class="note">仙台・千葉・セレッソの3試合。頻度の差そのものは、主張として残りません。なお50m以上の完了はノジマ4/13局面・相手4/23局面で、崖は両軍に残りました。</p>
+  <div class="foot"><span>T-12</span><span>3 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 3 ― 距離帯ごとの頻度（発見標本）</div>
+  <h2>長い帯ほど、発見標本の差は小さくなる</h2>
+  <svg width="1136" height="410" viewBox="0 0 1136 410">
+    <line x1="120" y1="350" x2="1080" y2="350" class="axis"/>
+    <line x1="120" y1="280" x2="1080" y2="280" class="grid"/>
+    <line x1="120" y1="210" x2="1080" y2="210" class="grid"/>
+    <line x1="120" y1="140" x2="1080" y2="140" class="grid"/>
+    <line x1="120" y1="70" x2="1080" y2="70" class="grid"/>
+    <text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0%</text>
+    <text x="105" y="215" font-size="16" fill="#5a6c84" text-anchor="end">20%</text>
+    <text x="105" y="75" font-size="16" fill="#5a6c84" text-anchor="end">40%</text>
+    <rect x="185" y="51" width="100" height="299" fill="#1f4e79"/>
+    <rect x="300" y="117" width="100" height="233" fill="#7fa6c9"/>
+    <text x="235" y="37" font-size="23" font-weight="700" text-anchor="middle">45.3%</text>
+    <text x="350" y="103" font-size="23" font-weight="700" text-anchor="middle">31.9%</text>
+    <text x="292" y="382" font-size="19" text-anchor="middle">40m以上（58/128 対 51/160）</text>
+    <rect x="505" y="120" width="100" height="230" fill="#1f4e79"/>
+    <rect x="620" y="188" width="100" height="162" fill="#7fa6c9"/>
+    <text x="555" y="106" font-size="23" font-weight="700" text-anchor="middle">32.8%</text>
+    <text x="670" y="174" font-size="23" font-weight="700" text-anchor="middle">23.1%</text>
+    <text x="612" y="382" font-size="19" text-anchor="middle">50m以上（42/128 対 37/160）</text>
+    <rect x="880" y="18" width="26" height="18" fill="#1f4e79"/><text x="914" y="34" font-size="18">ノジマ</text>
+    <rect x="990" y="18" width="26" height="18" fill="#7fa6c9"/><text x="1024" y="34" font-size="18">相手</text>
+  </svg>
+  <p class="note">発見標本の中の内訳です。この差自体も、新規分では再現しませんでした。</p>
+  <div class="foot"><span>T-12</span><span>4 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 4 ― 距離を揃えた回収率（発見標本）</div>
+  <h2>同じ長さなら、回収できる割合は相手とほぼ同じ</h2>
+  <svg width="1136" height="410" viewBox="0 0 1136 410">
+    <line x1="120" y1="350" x2="1080" y2="350" class="axis"/>
+    <line x1="120" y1="280" x2="1080" y2="280" class="grid"/>
+    <line x1="120" y1="210" x2="1080" y2="210" class="grid"/>
+    <line x1="120" y1="140" x2="1080" y2="140" class="grid"/>
+    <line x1="120" y1="70" x2="1080" y2="70" class="grid"/>
+    <text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0%</text>
+    <text x="105" y="215" font-size="16" fill="#5a6c84" text-anchor="end">20%</text>
+    <text x="105" y="75" font-size="16" fill="#5a6c84" text-anchor="end">40%</text>
+    <rect x="150" y="43" width="80" height="307" fill="#1f4e79"/>
+    <rect x="245" y="53" width="80" height="297" fill="#7fa6c9"/>
+    <text x="190" y="29" font-size="22" font-weight="700" text-anchor="middle">43.8%</text>
+    <text x="285" y="39" font-size="22" font-weight="700" text-anchor="middle">42.4%</text>
+    <text x="237" y="382" font-size="19" text-anchor="middle">30m以上（32/73 対 25/59）</text>
+    <rect x="440" y="145" width="80" height="205" fill="#1f4e79"/>
+    <rect x="535" y="117" width="80" height="233" fill="#7fa6c9"/>
+    <text x="480" y="131" font-size="22" font-weight="700" text-anchor="middle">29.3%</text>
+    <text x="575" y="103" font-size="22" font-weight="700" text-anchor="middle">33.3%</text>
+    <text x="527" y="382" font-size="19" text-anchor="middle">40m以上（17/58 対 17/51）</text>
+    <rect x="730" y="250" width="80" height="100" fill="#1f4e79"/>
+    <rect x="825" y="180" width="80" height="170" fill="#7fa6c9"/>
+    <text x="770" y="236" font-size="22" font-weight="700" text-anchor="middle">14.3%</text>
+    <text x="865" y="166" font-size="22" font-weight="700" text-anchor="middle">24.3%</text>
+    <text x="817" y="382" font-size="19" text-anchor="middle">50m以上（6/42 対 9/37）</text>
+    <rect x="880" y="18" width="26" height="18" fill="#1f4e79"/><text x="914" y="34" font-size="18">ノジマ</text>
+    <rect x="990" y="18" width="26" height="18" fill="#7fa6c9"/><text x="1024" y="34" font-size="18">相手</text>
+  </svg>
+  <p class="note">差の95%区間は3帯とも0をまたぎます。長く蹴れば失いやすいのは両軍共通の「一般の形」です。50m以上の落下点が中央に寄る割合も、ノジマ69.0%（29/42）・相手70.3%（26/37）で共通でした。</p>
+  <div class="foot"><span>T-12</span><span>5 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 5 ― 届いた19局面の二分</div>
+  <h2>40mを境に、球の種類が切り替わる</h2>
+  <div class="cards">
+    <div class="card"><div class="n">30〜40m ― 11局面</div><div class="t">フリーなSBへの斜めの配球</div><div class="d">全て最寄り相手が9m以上離れていました。監査では両軍23本とも前進成分中央値20.0m・横成分中央値28.5m、落下点はワイド19/23本。ノジマ15本の受け手はKitaharaが11本</div></div>
+    <div class="card"><div class="n">40m以上 ― 8局面</div><div class="t">中央の競り合い球</div><div class="d">全て最寄り相手が4m以内でした。「落下地点の周辺は相手が多く、Otakeが孤立する」という旧来の見立てが成り立つのは、この8局面（とくにOtakeの4局面）に限られます</div></div>
+  </div>
+  <p class="note">接触の内訳は、フリーで受けた11局面／相手は近くにいたが届かなかった4局面／付かれていたが収めた4局面。5m以内で相手の方が多かったのは3/19局面のみで、最寄り相手までの距離の中央値は11.22mでした。</p>
+  <div class="foot"><span>T-12</span><span>6 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 6 ― 受け手と向き（19局面）</div>
+  <h2>受け手はKitaharaに集中し、40m以上では前を向けない</h2>
+  <svg width="1136" height="300" viewBox="0 0 1136 300">
+    <text x="285" y="72" font-size="21" text-anchor="end">Kitahara</text>
+    <rect x="300" y="42" width="473" height="44" fill="#1f4e79"/>
+    <text x="787" y="73" font-size="24" font-weight="700">9局面</text>
+    <text x="285" y="142" font-size="21" text-anchor="end">Otake</text>
+    <rect x="300" y="112" width="210" height="44" fill="#7fa6c9"/>
+    <text x="524" y="143" font-size="24" font-weight="700">4局面</text>
+    <text x="285" y="212" font-size="21" text-anchor="end">Hazekawa</text>
+    <rect x="300" y="182" width="105" height="44" fill="#7fa6c9"/>
+    <text x="419" y="213" font-size="24" font-weight="700">2局面</text>
+    <text x="300" y="272" font-size="19" fill="#5a6c84">Barreiros・Sasai・Shimabukuro・Tomoe が各1局面。Otakeの4局面は全て40m以上・最寄り相手4m以内でした。</text>
+  </svg>
+  <p class="big">受け手の向き: 前向き（45度以内）は30〜40mで6/11局面、40m以上では0/8局面。全体の中央値は82.2度です。</p>
+  <div class="foot"><span>T-12</span><span>7 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 7 ― 届いた後の産出（19局面）</div>
+  <h2>届いても、シュートは0本だった</h2>
+  <div class="cards">
+    <div class="card"><div class="n">シュート</div><div class="t">0本</div><div class="d">19局面全て。xGも0でした</div></div>
+    <div class="card"><div class="n">エリア到達</div><div class="t">9/19局面</div><div class="d">ポケット到達も9/19局面。到達先が無害な場所ばかりではありませんでした</div></div>
+    <div class="card"><div class="n">保持の続き</div><div class="t">中央値15.0秒</div><div class="d">保持の代理では、蹴った側が先に続けたのが15/19局面、相手側2局面、どちらもなし2局面</div></div>
+  </div>
+  <p class="note">ただし分母は19しかなく、「届いても何も生まれない」という性質の主張には届きません（0/19でも、真の発生率はおよそ16%程度までありえます）。長い配球全体では、30m以上でノジマ0/73局面、相手1/59局面・xG0.024、40m以上は両軍合わせて0/109局面でした。発見標本の段階でも、到達後の変換差（ロング到達0/22局面 対 ショート8/40局面）は95%区間が大きく重なる仮説の域でした。</p>
+  <div class="foot"><span>T-12</span><span>8 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">判定</div>
+  <h2>判定の内訳 ― 3つの部分は別々に読む</h2>
+  <div class="cards">
+    <div class="card"><div class="n">部分 1 ― 頻度</div><div class="t">発見標本の差は新規分で再現せず</div><div class="d">57.0% 対 36.9% → 46.8% 対 53.6% と逆転。頻度差そのものは主張として残りません</div><p><span class="verdict v-na">再現なし</span></p></div>
+    <div class="card"><div class="n">部分 2 ― 内訳</div><div class="t">19局面は2つの形に分かれる</div><div class="d">旧来の見立ての射程は40m以上の8局面へ訂正されます</div><p><span class="verdict v-ok">支持</span></p></div>
+    <div class="card"><div class="n">部分 3 ― 産出</div><div class="t">この19局面ではシュート0本・xG 0</div><div class="d">観測事実の記述として固定し、性質の主張にはしません</div><p><span class="verdict v-ok">記述として支持</span></p></div>
+  </div>
+  <p class="note">部分1と部分3は別の主張です。「GK起点は無力」のような一枚の結論にはしません。独立判定も同じ切り分けでした（部分1は提示材料の関係で一段弱く置かれています）。</p>
+  <div class="foot"><span>T-12</span><span>9 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">実務への含意</div>
+  <h2>GK配球の設定は、この項目を根拠に変えない</h2>
+  <p class="big">残る問いは「条件を揃えても、頻度と入り方の差が残るか」です。</p>
+  <p class="note">残材料: 層とつなぎ先を揃えた相手側対照／相手側の「完了して到達した局面」の内訳付け／回避の価値の固定窓測定（奪われた後30秒の被xGと次の相手局面の開始位置）。いずれも未実施です。守り切った直後の層では、長く蹴った38局面で「前向き90度以内＋GKより10m以上前」のつなぎ先があったのは6/38局面（16%）、短く出した27局面では13/27局面（48%）でした。つなぎ先なし層では30m以上がノジマ63/102本（61.8%）対相手46/141本（32.6%）と、揃えても頻度差は消えず逆に出ました（仮説Kは「この物差しで測った配置では不支持」）。本論 → 解決はユーザーの明示承認が必要です。</p>
+  <div class="foot"><span>T-12</span><span>10 / 10</span></div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>C-46 本論プレゼン（ビジュアル版）</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans CJK JP", sans-serif; color: #16283f; margin: 0; }
+.slide { width: 1280px; height: 720px; padding: 52px 72px; page-break-after: always; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+.kicker { font-size: 17px; letter-spacing: .18em; color: #1f4e79; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 44px; line-height: 1.4; margin: 6px 0 18px; }
+h2 { font-size: 36px; line-height: 1.4; margin: 4px 0 14px; }
+.big { font-size: 30px; line-height: 1.6; }
+.note { font-size: 19px; color: #5a6c84; line-height: 1.6; }
+.foot { position: absolute; bottom: 30px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 14px; color: #8fa1b8; border-top: 1px solid #dbe4ef; padding-top: 10px; }
+.verdict { display: inline-block; font-size: 26px; font-weight: 700; padding: 10px 26px; border-radius: 10px; color: #fff; }
+.v-ng { background: #b03a2e; }
+.v-ok { background: #1e8449; }
+.v-na { background: #7d6608; }
+.cards { display: flex; gap: 22px; margin-top: 26px; }
+.card { flex: 1; background: #eef3f9; border-top: 6px solid #1f4e79; border-radius: 8px; padding: 22px 24px; }
+.card .n { font-size: 15px; color: #1f4e79; font-weight: 700; letter-spacing: .1em; }
+.card .t { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 8px; }
+.card .d { font-size: 18px; color: #44586f; line-height: 1.55; margin-top: 6px; }
+svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+.axis { stroke: #9db2c8; stroke-width: 1; }
+.grid { stroke: #e3eaf2; stroke-width: 1; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="kicker">C-46 本論</div>
+  <h1>「パスが少ない」は、物差しを<br>決めて初めて言える</h1>
+  <p class="big">FM公式値のチーム平均ではリーグ最下位 <span class="verdict v-ok">支持</span></p>
+  <p class="big">定義を決めない「試合ごとに対戦相手より少ない」は <span class="verdict v-na">判定できない</span></p>
+  <p class="note">保持1%あたりパス本数（パス本数÷保持率%ポイント）。物差しは2つ: 台帳定義（fmlens、13試合）とFM公式値（公式戦16試合）。数値は全て台本（フォーマットv2）第1段の確定値。</p>
+  <div class="foot"><span>C-46</span><span>1 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 1 ― 台帳定義（fmlens）・試合ごと</div>
+  <h2>13試合中11試合で、ノジマが相手を下回る</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <line x1="300" y1="30" x2="300" y2="270" class="axis"/>
+    <line x1="470" y1="30" x2="470" y2="270" class="grid"/>
+    <line x1="640" y1="30" x2="640" y2="270" class="grid"/>
+    <line x1="810" y1="30" x2="810" y2="270" class="grid"/>
+    <line x1="980" y1="30" x2="980" y2="270" class="grid"/>
+    <text x="300" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">0試合</text>
+    <text x="470" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">3.25試合</text>
+    <text x="640" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">6.5試合</text>
+    <text x="810" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">9.75試合</text>
+    <text x="980" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">13試合</text>
+    <text x="285" y="102" font-size="21" text-anchor="end">下回った</text>
+    <rect x="300" y="72" width="578" height="46" fill="#1f4e79"/>
+    <text x="892" y="103" font-size="24" font-weight="700">11試合</text>
+    <text x="285" y="192" font-size="21" text-anchor="end">下回らなかった</text>
+    <rect x="300" y="162" width="105" height="46" fill="#b9cfe2"/>
+    <text x="419" y="193" font-size="24" font-weight="700">2試合</text>
+  </svg>
+  <p class="note">例外は2試合だけ: セレッソ戦（11.50 対 11.21）と仙台戦（11.33 対 10.62）はノジマが上回りました。</p>
+  <div class="foot"><span>C-46</span><span>2 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 2 ― 台帳定義（fmlens）・平均</div>
+  <h2>13試合の平均でも、ノジマが0.86本少ない</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <line x1="300" y1="30" x2="300" y2="270" class="axis"/>
+    <line x1="505" y1="30" x2="505" y2="270" class="grid"/>
+    <line x1="710" y1="30" x2="710" y2="270" class="grid"/>
+    <line x1="915" y1="30" x2="915" y2="270" class="grid"/>
+    <text x="300" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">0本</text>
+    <text x="505" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">4本</text>
+    <text x="710" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">8本</text>
+    <text x="915" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">12本</text>
+    <text x="285" y="102" font-size="21" text-anchor="end">ノジマ（13試合平均）</text>
+    <rect x="300" y="72" width="563" height="46" fill="#7fa6c9"/>
+    <text x="877" y="103" font-size="24" font-weight="700">10.99本</text>
+    <text x="285" y="192" font-size="21" text-anchor="end">相手（13試合平均）</text>
+    <rect x="300" y="162" width="607" height="46" fill="#1f4e79"/>
+    <text x="921" y="193" font-size="24" font-weight="700">11.85本</text>
+  </svg>
+  <p class="note">差が最も開いたのは大宮戦で、相手の13.46本は13試合の相手側で最大でした。</p>
+  <div class="foot"><span>C-46</span><span>3 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 3 ― FM公式値・試合ごと</div>
+  <h2>公式値で数え直すと、向きは再現しない</h2>
+  <svg width="1136" height="300" viewBox="0 0 1136 300">
+    <rect x="120" y="80" width="360" height="64" fill="#7fa6c9"/>
+    <rect x="480" y="80" width="540" height="64" fill="#1f4e79"/>
+    <rect x="1020" y="80" width="60" height="64" fill="#b9cfe2"/>
+    <text x="300" y="122" font-size="24" font-weight="700" text-anchor="middle" fill="#16283f">下回った 6試合</text>
+    <text x="750" y="122" font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">上回った 9試合</text>
+    <text x="1050" y="170" font-size="19" text-anchor="middle" fill="#44586f">同値 1試合</text>
+    <text x="120" y="220" font-size="20" fill="#44586f">同値の1試合は広島戦（10.50 対 10.50）。公式戦16試合の内訳です。</text>
+    <text x="120" y="248" font-size="20" fill="#44586f">台帳定義の「11/13で下回る」とは、正面から食い違う結果です。</text>
+  </svg>
+  <p class="note">帯の幅は試合数に比例しています（6＋9＋1＝16試合）。</p>
+  <div class="foot"><span>C-46</span><span>4 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 4 ― FM公式値・試合ごとの平均</div>
+  <h2>試合ごとの平均では、符号まで逆転する</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <line x1="300" y1="30" x2="300" y2="270" class="axis"/>
+    <line x1="505" y1="30" x2="505" y2="270" class="grid"/>
+    <line x1="710" y1="30" x2="710" y2="270" class="grid"/>
+    <line x1="915" y1="30" x2="915" y2="270" class="grid"/>
+    <text x="300" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">0本</text>
+    <text x="505" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">4本</text>
+    <text x="710" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">8本</text>
+    <text x="915" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">12本</text>
+    <text x="285" y="102" font-size="21" text-anchor="end">ノジマ（16試合平均）</text>
+    <rect x="300" y="72" width="588" height="46" fill="#7fa6c9"/>
+    <text x="902" y="103" font-size="24" font-weight="700">11.47本</text>
+    <text x="285" y="192" font-size="21" text-anchor="end">相手（16試合平均）</text>
+    <rect x="300" y="162" width="584" height="46" fill="#1f4e79"/>
+    <text x="898" y="193" font-size="24" font-weight="700">11.39本</text>
+  </svg>
+  <p class="note">公式値では平均でノジマがわずかに上（11.47 対 11.39）。「試合ごとに対戦相手より少ない」は公式値では成り立ちません。</p>
+  <div class="foot"><span>C-46</span><span>5 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 5 ― FM公式値・リーグ分布</div>
+  <h2>チーム平均で並べると、ノジマが12チーム中最下位</h2>
+  <svg width="1136" height="400" viewBox="0 0 1136 400">
+    <line x1="120" y1="330" x2="1080" y2="330" class="axis"/>
+    <text x="120" y="362" font-size="16" fill="#5a6c84" text-anchor="middle">11.0本</text>
+    <text x="360" y="362" font-size="16" fill="#5a6c84" text-anchor="middle">11.5本</text>
+    <text x="600" y="362" font-size="16" fill="#5a6c84" text-anchor="middle">12.0本</text>
+    <text x="840" y="362" font-size="16" fill="#5a6c84" text-anchor="middle">12.5本</text>
+    <text x="1080" y="362" font-size="16" fill="#5a6c84" text-anchor="middle">13.0本</text>
+    <circle cx="346" cy="300" r="13" fill="#b03a2e"/>
+    <text x="346" y="268" font-size="22" font-weight="700" text-anchor="middle">ノジマ 11.47</text>
+    <text x="346" y="240" font-size="17" fill="#5a6c84" text-anchor="middle">12チーム中最下位</text>
+    <circle cx="394" cy="300" r="10" fill="#7fa6c9"/>
+    <text x="394" y="268" font-size="19" text-anchor="middle">広島 11.57</text>
+    <text x="394" y="240" font-size="17" fill="#5a6c84" text-anchor="middle">次点</text>
+    <circle cx="686" cy="300" r="10" fill="#54799e"/>
+    <text x="686" y="268" font-size="19" text-anchor="middle">平均 12.03</text>
+    <circle cx="758" cy="300" r="10" fill="#54799e"/>
+    <text x="758" y="240" font-size="19" text-anchor="middle">中央値 12.18</text>
+    <circle cx="1046" cy="300" r="10" fill="#1f4e79"/>
+    <text x="1046" y="268" font-size="19" text-anchor="middle">千葉 12.78</text>
+    <text x="1046" y="240" font-size="17" fill="#5a6c84" text-anchor="middle">最高</text>
+    <text x="120" y="90" font-size="20" fill="#44586f">分母: スタッツあり70試合・140チーム試合から出した12チームのチーム平均。</text>
+    <text x="120" y="130" font-size="20" fill="#44586f">読み方を「チーム平均の順位」に変えると、ノジマの少なさははっきり出ます。</text>
+  </svg>
+  <p class="note">ただし次点の広島との差は0.10本と僅差で、「突出して少ない」とまでは言えません。</p>
+  <div class="foot"><span>C-46</span><span>6 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 6 ― 2つの物差しの対比</div>
+  <h2>食い違いの理由は、定義・読み方・標本の3つ</h2>
+  <div class="cards">
+    <div class="card"><div class="n">物差し 1</div><div class="t">台帳定義（fmlens）</div><div class="d">保持率＝フレーム比、パス本数＝試合台帳。13試合（26チーム試合分）。11/13試合で下回り、平均 10.99 対 11.85</div></div>
+    <div class="card"><div class="n">物差し 2</div><div class="t">FM公式値・試合ごと</div><div class="d">保持率・パス本数とも公式スタッツ。公式戦16試合（32チーム試合分）。下回ったのは6/16試合、平均 11.47 対 11.39</div></div>
+    <div class="card"><div class="n">物差し 2 の別読み</div><div class="t">FM公式値・チーム平均</div><div class="d">70試合・140チーム試合の分布で、ノジマ11.47本は12チーム中最下位（中央値12.18本）</div></div>
+  </div>
+  <p class="note">物差し間で向きが食い違うとき、主張は定義とセットでなければ意味を持ちません（独立判定で確認された原則）。</p>
+  <div class="foot"><span>C-46</span><span>7 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">判定</div>
+  <h2>判定の内訳 ― 言える形は2つ、言えない形は1つ</h2>
+  <div class="cards">
+    <div class="card"><div class="n">形 B</div><div class="t">FM公式値ではチーム平均11.47本が12チーム中最下位</div><div class="d">定義を明記した形でのみ成立します</div><p><span class="verdict v-ok">支持</span></p></div>
+    <div class="card"><div class="n">fmlens定義の記述</div><div class="t">台帳定義では13試合中11試合で相手を下回る（10.99 対 11.85）</div><div class="d">この物差しのもとでは一貫した材料があります</div><p><span class="verdict v-ok">支持</span></p></div>
+    <div class="card"><div class="n">形 A</div><div class="t">定義を限定しない「試合ごとに対戦相手より少ない」</div><div class="d">公式値では向きが再現せず、主張しません</div><p><span class="verdict v-na">判定できない</span></p></div>
+  </div>
+  <p class="note">独立判定も同じ結論でした。</p>
+  <div class="foot"><span>C-46</span><span>8 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">実務への含意</div>
+  <h2>この数字は、定義つきでだけ使える</h2>
+  <div class="cards">
+    <div class="card"><div class="n">使える言い方</div><div class="t">「FM公式値ではリーグ最下位」「台帳定義では11/13で下回る」</div><div class="d">定義を明記した2つの形は、裏づけのある記述として使えます</div></div>
+    <div class="card"><div class="n">まだ言えないこと</div><div class="t">「循環が遅い」</div><div class="d">パスが少ない分の受け皿（運びや個人の保持）が未測定で、解釈は置けません</div></div>
+    <div class="card"><div class="n">注意</div><div class="t">最下位でも僅差</div><div class="d">次点の広島とは0.10本差。別定義で他チームを測った材料もありません</div></div>
+  </div>
+  <p class="note">2つの物差しの標本（13試合／公式戦16試合）も異なるため、食い違いの一部が標本差に由来する可能性は残ります。</p>
+  <div class="foot"><span>C-46</span><span>9 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">次に必要な材料</div>
+  <h2>主張を強くするには、あと2つの測定</h2>
+  <p class="big">1. 「パスの少なさの受け皿」（パスあたりの平均運び距離・ドリブル回数）と並べる<br>2. 台帳へ同じ形で積み増し、11/13の向きが保たれるかを見る</p>
+  <p class="note">受け皿が測れれば、「循環が遅いのか運びが多いのか」の解釈まで置けます。現時点ではどちらも未実施です。本論 → 解決はユーザーの明示承認が必要です。</p>
+  <div class="foot"><span>C-46</span><span>10 / 10</span></div>
+</section>
+
+</body>
+</html>

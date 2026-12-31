@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>F-05 本論プレゼン（ビジュアル版）</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans CJK JP", sans-serif; color: #16283f; margin: 0; }
+.slide { width: 1280px; height: 720px; padding: 52px 72px; page-break-after: always; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+.kicker { font-size: 17px; letter-spacing: .18em; color: #1f4e79; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 44px; line-height: 1.4; margin: 6px 0 18px; }
+h2 { font-size: 36px; line-height: 1.4; margin: 4px 0 14px; }
+.big { font-size: 30px; line-height: 1.6; }
+.note { font-size: 19px; color: #5a6c84; line-height: 1.6; }
+.foot { position: absolute; bottom: 30px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 14px; color: #8fa1b8; border-top: 1px solid #dbe4ef; padding-top: 10px; }
+.verdict { display: inline-block; font-size: 26px; font-weight: 700; padding: 10px 26px; border-radius: 10px; color: #fff; }
+.v-ng { background: #b03a2e; }
+.v-ok { background: #1e8449; }
+.cards { display: flex; gap: 22px; margin-top: 26px; }
+.card { flex: 1; background: #eef3f9; border-top: 6px solid #1f4e79; border-radius: 8px; padding: 22px 24px; }
+.card .n { font-size: 15px; color: #1f4e79; font-weight: 700; letter-spacing: .1em; }
+.card .t { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 8px; }
+.card .d { font-size: 18px; color: #44586f; line-height: 1.55; margin-top: 6px; }
+svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+.axis { stroke: #9db2c8; stroke-width: 1; }
+.grid { stroke: #e3eaf2; stroke-width: 1; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="kicker">F-05 本論</div>
+  <h1>奪取直後の1本目は、一律に決めない<br>有利な方向は、局面の条件で入れ替わる</h1>
+  <p class="big">「確保（後ろ・横）は一律に有利」は <span class="verdict v-ng">反証</span></p>
+  <p class="big">「有利な方向は条件で入れ替わる」は <span class="verdict v-ok">支持</span></p>
+  <p class="note">対象: 録画のある全14試合の奪取局面 1,507件（主範囲 1,020件＝確保398／前622）。数値は全て台本（フォーマットv2）の確定値。</p>
+  <div class="foot"><span>F-05</span><span>1 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 1 ― 全体の到達率</div>
+  <h2>全体では「前」が上 ― 確保の優位は見えない</h2>
+  <svg width="1136" height="400" viewBox="0 0 1136 400">
+    <line x1="300" y1="30" x2="300" y2="350" class="axis"/>
+    <line x1="470" y1="30" x2="470" y2="350" class="grid"/>
+    <line x1="640" y1="30" x2="640" y2="350" class="grid"/>
+    <line x1="810" y1="30" x2="810" y2="350" class="grid"/>
+    <line x1="980" y1="30" x2="980" y2="350" class="grid"/>
+    <text x="300" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">0%</text>
+    <text x="470" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">1%</text>
+    <text x="640" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">2%</text>
+    <text x="810" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">3%</text>
+    <text x="980" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">4%</text>
+    <text x="285" y="92" font-size="21" text-anchor="end">確保（標準化）</text>
+    <rect x="300" y="62" width="578" height="44" fill="#7fa6c9"/>
+    <text x="892" y="93" font-size="24" font-weight="700">3.4%</text>
+    <text x="285" y="162" font-size="21" text-anchor="end">前（標準化）</text>
+    <rect x="300" y="132" width="714" height="44" fill="#1f4e79"/>
+    <text x="1028" y="163" font-size="24" font-weight="700">4.2%</text>
+    <text x="285" y="252" font-size="21" text-anchor="end">確保（素の値）</text>
+    <rect x="300" y="222" width="646" height="44" fill="#b9cfe2"/>
+    <text x="960" y="253" font-size="24" font-weight="700">3.8%</text>
+    <text x="285" y="322" font-size="21" text-anchor="end">前（素の値）</text>
+    <rect x="300" y="292" width="680" height="44" fill="#54799e"/>
+    <text x="994" y="323" font-size="24" font-weight="700">4.0%</text>
+  </svg>
+  <p class="note">30秒以内にシュートへ到達した割合。標準化しても、素の値でも、向きは同じです。</p>
+  <div class="foot"><span>F-05</span><span>2 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 2 ― 全体の質（xG）</div>
+  <h2>シュートの質でも「前」が上</h2>
+  <svg width="1136" height="400" viewBox="0 0 1136 400">
+    <line x1="300" y1="30" x2="300" y2="350" class="axis"/>
+    <line x1="505" y1="30" x2="505" y2="350" class="grid"/>
+    <line x1="710" y1="30" x2="710" y2="350" class="grid"/>
+    <line x1="915" y1="30" x2="915" y2="350" class="grid"/>
+    <text x="300" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">0</text>
+    <text x="505" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">0.002</text>
+    <text x="710" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">0.004</text>
+    <text x="915" y="378" font-size="16" fill="#5a6c84" text-anchor="middle">0.006</text>
+    <text x="285" y="117" font-size="21" text-anchor="end">確保（標準化）</text>
+    <rect x="300" y="87" width="441" height="52" fill="#7fa6c9"/>
+    <text x="755" y="122" font-size="26" font-weight="700">0.0043</text>
+    <text x="285" y="237" font-size="21" text-anchor="end">前（標準化）</text>
+    <rect x="300" y="207" width="728" height="52" fill="#1f4e79"/>
+    <text x="1042" y="242" font-size="26" font-weight="700">0.0071</text>
+    <text x="300" y="330" font-size="18" fill="#5a6c84">局面あたりxG。素の値でも確保 0.0046 対 前 0.0071 で同じ向きです。</text>
+  </svg>
+  <p class="note">到達の量だけでなく、1局面が生むシュートの質でも確保は上回りません。</p>
+  <div class="foot"><span>F-05</span><span>3 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 3 ― 差の確からしさ</div>
+  <h2>差の幅は0をまたぐ ― 「一律に有利」は言えない</h2>
+  <svg width="1136" height="400" viewBox="0 0 1136 400">
+    <line x1="568" y1="30" x2="568" y2="340" stroke="#b03a2e" stroke-width="2" stroke-dasharray="7 5"/>
+    <text x="568" y="368" font-size="17" fill="#b03a2e" text-anchor="middle">差 = 0</text>
+    <text x="60" y="112" font-size="21">到達率の差（確保 − 前）</text>
+    <line x1="296" y1="150" x2="726" y2="150" stroke="#1f4e79" stroke-width="5"/>
+    <circle cx="422" cy="150" r="10" fill="#1f4e79"/>
+    <circle cx="296" cy="150" r="7" fill="#1f4e79"/><circle cx="726" cy="150" r="7" fill="#1f4e79"/>
+    <text x="296" y="132" font-size="18" text-anchor="middle">-3.2</text>
+    <text x="726" y="132" font-size="18" text-anchor="middle">+1.5</text>
+    <text x="422" y="186" font-size="19" text-anchor="middle">推定値 -0.85ポイント</text>
+    <text x="60" y="252" font-size="21">xGの差（確保 − 前）</text>
+    <line x1="118" y1="290" x2="712" y2="290" stroke="#1f4e79" stroke-width="5"/>
+    <circle cx="362" cy="290" r="10" fill="#1f4e79"/>
+    <circle cx="118" cy="290" r="7" fill="#1f4e79"/><circle cx="712" cy="290" r="7" fill="#1f4e79"/>
+    <text x="118" y="272" font-size="18" text-anchor="middle">-0.0079</text>
+    <text x="712" y="272" font-size="18" text-anchor="middle">+0.0017</text>
+    <text x="362" y="326" font-size="19" text-anchor="middle">推定値 -0.0028</text>
+  </svg>
+  <p class="note">95%信頼区間は2指標とも0を含みます。中心はどちらも「前が上」側です。</p>
+  <div class="foot"><span>F-05</span><span>4 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 4 ― 奪い方で分ける</div>
+  <h2>インターセプト直後だけ、確保が上回る</h2>
+  <svg width="1136" height="410" viewBox="0 0 1136 410">
+    <line x1="120" y1="350" x2="1080" y2="350" class="axis"/>
+    <line x1="120" y1="280" x2="1080" y2="280" class="grid"/>
+    <line x1="120" y1="210" x2="1080" y2="210" class="grid"/>
+    <line x1="120" y1="140" x2="1080" y2="140" class="grid"/>
+    <line x1="120" y1="70" x2="1080" y2="70" class="grid"/>
+    <text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0%</text>
+    <text x="105" y="215" font-size="16" fill="#5a6c84" text-anchor="end">2%</text>
+    <text x="105" y="75" font-size="16" fill="#5a6c84" text-anchor="end">4%</text>
+    <rect x="250" y="66" width="130" height="284" fill="#7fa6c9"/>
+    <rect x="400" y="198" width="130" height="152" fill="#1f4e79"/>
+    <text x="315" y="50" font-size="24" font-weight="700" text-anchor="middle">4.1%</text>
+    <text x="465" y="182" font-size="24" font-weight="700" text-anchor="middle">2.2%</text>
+    <text x="390" y="382" font-size="20" text-anchor="middle">インターセプト直後</text>
+    <rect x="680" y="309" width="130" height="41" fill="#7fa6c9"/>
+    <rect x="830" y="66" width="130" height="284" fill="#1f4e79"/>
+    <text x="745" y="293" font-size="24" font-weight="700" text-anchor="middle">0.6%</text>
+    <text x="895" y="50" font-size="24" font-weight="700" text-anchor="middle">4.1%</text>
+    <text x="820" y="382" font-size="20" text-anchor="middle">それ以外の奪い方</text>
+    <rect x="880" y="18" width="26" height="18" fill="#7fa6c9"/><text x="914" y="34" font-size="18">確保</text>
+    <rect x="990" y="18" width="26" height="18" fill="#1f4e79"/><text x="1024" y="34" font-size="18">前</text>
+  </svg>
+  <p class="note">到達率の符号が反転するのは、この奪い方の層だけです（xGでは反転しません）。</p>
+  <div class="foot"><span>F-05</span><span>5 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 5 ― 奪った場所で分ける</div>
+  <h2>相手陣寄りでは前が明確に上、深い位置では差が消える</h2>
+  <svg width="1136" height="410" viewBox="0 0 1136 410">
+    <line x1="120" y1="350" x2="1080" y2="350" class="axis"/>
+    <line x1="120" y1="280" x2="1080" y2="280" class="grid"/>
+    <line x1="120" y1="210" x2="1080" y2="210" class="grid"/>
+    <line x1="120" y1="140" x2="1080" y2="140" class="grid"/>
+    <line x1="120" y1="70" x2="1080" y2="70" class="grid"/>
+    <text x="105" y="355" font-size="16" fill="#5a6c84" text-anchor="end">0%</text>
+    <text x="105" y="215" font-size="16" fill="#5a6c84" text-anchor="end">2%</text>
+    <text x="105" y="75" font-size="16" fill="#5a6c84" text-anchor="end">4%</text>
+    <rect x="185" y="196" width="100" height="154" fill="#7fa6c9"/>
+    <rect x="300" y="45" width="100" height="305" fill="#1f4e79"/>
+    <text x="235" y="180" font-size="23" font-weight="700" text-anchor="middle">2.2%</text>
+    <text x="350" y="32" font-size="23" font-weight="700" text-anchor="middle">5.2%</text>
+    <text x="292" y="382" font-size="19" text-anchor="middle">相手陣寄り（-17〜0）</text>
+    <rect x="505" y="56" width="100" height="294" fill="#7fa6c9"/>
+    <rect x="620" y="70" width="100" height="280" fill="#1f4e79"/>
+    <text x="555" y="42" font-size="23" font-weight="700" text-anchor="middle">4.2%</text>
+    <text x="670" y="56" font-size="23" font-weight="700" text-anchor="middle">4.0%</text>
+    <text x="612" y="382" font-size="19" text-anchor="middle">中間帯</text>
+    <rect x="825" y="342" width="100" height="8" fill="#7fa6c9"/>
+    <rect x="940" y="342" width="100" height="8" fill="#1f4e79"/>
+    <text x="875" y="326" font-size="23" font-weight="700" text-anchor="middle">ほぼ0</text>
+    <text x="990" y="326" font-size="23" font-weight="700" text-anchor="middle">ほぼ0</text>
+    <text x="932" y="382" font-size="19" text-anchor="middle">深い位置（-42未満）</text>
+    <rect x="880" y="18" width="26" height="18" fill="#7fa6c9"/><text x="914" y="34" font-size="18">確保</text>
+    <rect x="990" y="18" width="26" height="18" fill="#1f4e79"/><text x="1024" y="34" font-size="18">前</text>
+  </svg>
+  <p class="note">層別の分母は923件。相手陣寄りではxGも 0.0005 対 0.0101 と前が大きく上です。</p>
+  <div class="foot"><span>F-05</span><span>6 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 6 ― 奪った向きで分ける</div>
+  <h2>後ろ向きのときだけ、到達率は確保がわずかに上</h2>
+  <svg width="1136" height="330" viewBox="0 0 1136 330">
+    <line x1="300" y1="30" x2="300" y2="270" class="axis"/>
+    <line x1="470" y1="30" x2="470" y2="270" class="grid"/>
+    <line x1="640" y1="30" x2="640" y2="270" class="grid"/>
+    <line x1="810" y1="30" x2="810" y2="270" class="grid"/>
+    <line x1="980" y1="30" x2="980" y2="270" class="grid"/>
+    <text x="300" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">0%</text>
+    <text x="470" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">1%</text>
+    <text x="640" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">2%</text>
+    <text x="810" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">3%</text>
+    <text x="980" y="298" font-size="16" fill="#5a6c84" text-anchor="middle">4%</text>
+    <text x="285" y="102" font-size="21" text-anchor="end">確保（後ろ向き）</text>
+    <rect x="300" y="72" width="510" height="46" fill="#7fa6c9"/>
+    <text x="824" y="103" font-size="24" font-weight="700">3.0%</text>
+    <text x="285" y="192" font-size="21" text-anchor="end">前（後ろ向き）</text>
+    <rect x="300" y="162" width="476" height="46" fill="#1f4e79"/>
+    <text x="790" y="193" font-size="24" font-weight="700">2.8%</text>
+  </svg>
+  <p class="big">ただしxGでは、前・横・後ろの3向き全てで「前」が上です。</p>
+  <p class="note">体の向きが後ろを向いている奪取では、無理に前へ出さず確保する読みが、到達率の上では裏づけられます。</p>
+  <div class="foot"><span>F-05</span><span>7 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">データ 7 ― 保持の続き方</div>
+  <h2>保持の長さでは、確保がはっきり勝つ</h2>
+  <svg width="1136" height="430" viewBox="0 0 1136 430">
+    <text x="60" y="40" font-size="21">保持が続いた時間（中央値）</text>
+    <text x="285" y="100" font-size="21" text-anchor="end">確保</text>
+    <rect x="300" y="70" width="712" height="44" fill="#7fa6c9"/>
+    <text x="1026" y="101" font-size="24" font-weight="700">10.47秒</text>
+    <text x="285" y="170" font-size="21" text-anchor="end">前</text>
+    <rect x="300" y="140" width="494" height="44" fill="#1f4e79"/>
+    <text x="808" y="171" font-size="24" font-weight="700">7.27秒</text>
+    <text x="60" y="248" font-size="21">30秒以上続いた割合</text>
+    <text x="285" y="308" font-size="21" text-anchor="end">確保</text>
+    <rect x="300" y="278" width="612" height="44" fill="#7fa6c9"/>
+    <text x="926" y="309" font-size="24" font-weight="700">21.6%</text>
+    <text x="285" y="378" font-size="21" text-anchor="end">前</text>
+    <rect x="300" y="348" width="414" height="44" fill="#1f4e79"/>
+    <text x="728" y="379" font-size="24" font-weight="700">14.6%</text>
+  </svg>
+  <p class="note">確保の強みは「攻めの価値」ではなく「保持の長さ」にあります。使い分けの根拠はここです。</p>
+  <div class="foot"><span>F-05</span><span>8 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">判定</div>
+  <h2>判定の内訳 ― 単純な主張は反証、条件つきは支持</h2>
+  <div class="cards">
+    <div class="card"><div class="n">主張 1</div><div class="t">確保は一律に有利</div><div class="d">全体の到達率・xGとも前が上で、信頼区間も0をまたぐ</div><p><span class="verdict v-ng">反証</span></p></div>
+    <div class="card"><div class="n">主張 2</div><div class="t">有利な方向は条件で入れ替わる</div><div class="d">奪い方・位置・向きの層別で、方向の優劣が実際に切り替わる</div><p><span class="verdict v-ok">支持</span></p></div>
+    <div class="card"><div class="n">主張 3</div><div class="t">確保の強みは保持の長さ</div><div class="d">継続時間の中央値 10.47秒 対 7.27秒、30秒継続率 21.6% 対 14.6%</div><p><span class="verdict v-ok">支持</span></p></div>
+  </div>
+  <p class="note">独立判定も同じ結論でした。層別の信頼区間までは出していないため、主張2・3は「パターンとしての支持」です。</p>
+  <div class="foot"><span>F-05</span><span>9 / 10</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">実務への含意</div>
+  <h2>1本目の出し方は、条件で使い分ける</h2>
+  <div class="cards">
+    <div class="card"><div class="n">場面 A</div><div class="t">インターセプト直後</div><div class="d">確保が到達率で上回る唯一の層。まず確保して落ち着かせる</div></div>
+    <div class="card"><div class="n">場面 B</div><div class="t">相手陣寄りの奪取・前向きの奪取</div><div class="d">前へ出す方が到達・xGとも大きい。迷わず前に付ける</div></div>
+    <div class="card"><div class="n">場面 C</div><div class="t">深い位置の奪取</div><div class="d">到達はどちらでもほぼ起きない。確保で時間を買う割り切りでよい</div></div>
+  </div>
+  <p class="note">「確保しろ」「前に出せ」の一律の指示は、どちらもデータと合いません。</p>
+  <div class="foot"><span>F-05</span><span>10 / 10</span></div>
+</section>
+
+</body>
+</html>

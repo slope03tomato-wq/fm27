@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><title>C-08 本論プレゼン（ビジュアル版）</title><style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans CJK JP", sans-serif; color: #16283f; margin: 0; }
+.slide { width: 1280px; height: 720px; padding: 52px 72px; page-break-after: always; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+.kicker { font-size: 17px; letter-spacing: .18em; color: #1f4e79; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 44px; line-height: 1.4; margin: 6px 0 18px; }
+h2 { font-size: 36px; line-height: 1.4; margin: 4px 0 14px; }
+.big { font-size: 30px; line-height: 1.6; }
+.note { font-size: 19px; color: #5a6c84; line-height: 1.6; }
+.foot { position: absolute; bottom: 30px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 14px; color: #8fa1b8; border-top: 1px solid #dbe4ef; padding-top: 10px; }
+.verdict { display: inline-block; font-size: 26px; font-weight: 700; padding: 10px 26px; border-radius: 10px; color: #fff; }
+.v-ng { background: #b03a2e; }
+.v-ok { background: #1e8449; }
+.cards { display: flex; gap: 22px; margin-top: 26px; }
+.card { flex: 1; background: #eef3f9; border-top: 6px solid #1f4e79; border-radius: 8px; padding: 22px 24px; }
+.card .n { font-size: 15px; color: #1f4e79; font-weight: 700; letter-spacing: .1em; }
+.card .t { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 8px; }
+.card .d { font-size: 18px; color: #44586f; line-height: 1.55; margin-top: 6px; }
+svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+.axis { stroke: #9db2c8; stroke-width: 1; }
+.grid { stroke: #e3eaf2; stroke-width: 1; }
+
+.v-mid { background: #b7950b; }
+</style></head><body>
+<section class="slide"><div class="kicker">C-08 本論</div><h1>Viklundの走り込みは<br>本人のシュートに届いていない</h1>
+<p class="big">本人のシュート 0/32 は <span class="verdict v-ok">支持</span>　因果は主張しない形も <span class="verdict v-ok">支持</span></p>
+<p class="big">対照との率の比較は <span class="verdict v-mid">判定できない</span></p>
+<p class="note">対象: 千葉戦・セレッソ戦・INAC戦の3試合、対象クロス32本。数値は全て台本（フォーマットv2）第1段の確定値。</p><div class="foot"><span>C-08</span><span>1 / 10</span></div></section>
+<section class="slide"><div class="kicker">データ 1 ― 本人のシュート</div><h2>走り込んだ先で、本人のシュートは0本</h2><svg width="1136" height="400" viewBox="0 0 1136 400"><text x="285" y="71" font-size="21" text-anchor="end">千葉戦</text><rect x="300" y="40" width="2" height="44" fill="#1f4e79"/><text x="316" y="71" font-size="24" font-weight="700">0/13本</text><text x="285" y="151" font-size="21" text-anchor="end">セレッソ戦</text><rect x="300" y="120" width="2" height="44" fill="#54799e"/><text x="316" y="151" font-size="24" font-weight="700">0/16本</text><text x="285" y="231" font-size="21" text-anchor="end">INAC戦</text><rect x="300" y="200" width="2" height="44" fill="#7fa6c9"/><text x="316" y="231" font-size="24" font-weight="700">0/3本</text><text x="285" y="311" font-size="21" text-anchor="end">3試合合算</text><rect x="300" y="280" width="2" height="44" fill="#1f4e79"/><text x="316" y="311" font-size="24" font-weight="700">0/32本</text></svg><p class="note">型別でも、既にエリア内25本・外から入った7本のどちらにも本人のシュートはありません。</p><div class="foot"><span>C-08</span><span>2 / 10</span></div></section>
+<section class="slide"><div class="kicker">データ 2 ― 他の選手のシュート</div><h2>他の選手のシュートは、窓内に出ている</h2><svg width="1136" height="400" viewBox="0 0 1136 400"><text x="285" y="71" font-size="21" text-anchor="end">シュートがあったクロス</text><rect x="300" y="40" width="511" height="44" fill="#1f4e79"/><text x="825" y="71" font-size="24" font-weight="700">18.8%（6/32本）</text><text x="285" y="151" font-size="21" text-anchor="end">エリア内型</text><rect x="300" y="120" width="544" height="44" fill="#54799e"/><text x="858" y="151" font-size="24" font-weight="700">20.0%（5/25本）</text><text x="285" y="231" font-size="21" text-anchor="end">外から入った型</text><rect x="300" y="200" width="388" height="44" fill="#7fa6c9"/><text x="702" y="231" font-size="24" font-weight="700">14.3%（1/7本）</text></svg><p class="note">実数のシュートは5本（千葉2本・セレッソ3本・INAC0本）。クロス単位が6本になるのは、Hazekawaのシュート1本が2本のクロスの窓に重なったためです。</p><div class="foot"><span>C-08</span><span>3 / 10</span></div></section>
+<section class="slide"><div class="kicker">データ 3 ― 他の選手のシュートの質</div><h2>5本のxG合計は1.2753、試合で質に差がある</h2><svg width="1136" height="400" viewBox="0 0 1136 400"><text x="285" y="71" font-size="21" text-anchor="end">セレッソ分3本</text><rect x="300" y="40" width="677" height="44" fill="#1f4e79"/><text x="991" y="71" font-size="24" font-weight="700">合計0.9963（平均0.3321）</text><text x="285" y="151" font-size="21" text-anchor="end">千葉分2本</text><rect x="300" y="120" width="189" height="44" fill="#7fa6c9"/><text x="503" y="151" font-size="24" font-weight="700">合計0.279（平均0.1395）</text></svg><p class="note">内訳: Otake 17.60分＝0.4275／Hazekawa 52.07分＝0.4051／Tomoe 57.99分＝0.1637（セレッソ分）、Sasai 0.0963／Tomoe 0.1827（千葉分）。「質が一様に小さい」とは言えません。</p><div class="foot"><span>C-08</span><span>4 / 10</span></div></section>
+<section class="slide"><div class="kicker">データ 4 ― 対象クロスの構成</div><h2>対象は「既にエリア内」が中心の32本</h2><svg width="1136" height="410" viewBox="0 0 1136 410"><line x1="120" y1="350" x2="1080" y2="350" class="axis"/><line x1="120" y1="280" x2="1080" y2="280" class="grid"/><line x1="120" y1="210" x2="1080" y2="210" class="grid"/><line x1="120" y1="140" x2="1080" y2="140" class="grid"/><line x1="120" y1="70" x2="1080" y2="70" class="grid"/><rect x="225" y="100" width="110" height="250" fill="#1f4e79"/><text x="280" y="88" font-size="22" font-weight="700" text-anchor="middle">25本</text><text x="280" y="382" font-size="19" text-anchor="middle">既にエリア内</text><rect x="545" y="280" width="110" height="70" fill="#54799e"/><text x="600" y="268" font-size="22" font-weight="700" text-anchor="middle">7本</text><text x="600" y="382" font-size="19" text-anchor="middle">外から入った</text><rect x="865" y="348" width="110" height="2" fill="#7fa6c9"/><text x="920" y="336" font-size="22" font-weight="700" text-anchor="middle">0本</text><text x="920" y="382" font-size="19" text-anchor="middle">入らなかった</text></svg><p class="note">試合別は千葉13本・セレッソ16本・INAC3本。INAC分は途中出場（69.8分〜95.2分）の3本で、全て既にエリア内型でした。</p><div class="foot"><span>C-08</span><span>5 / 10</span></div></section>
+<section class="slide"><div class="kicker">データ 5 ― 対照との比較</div><h2>観測率は対照を下回らないが、比較は判定できない</h2><svg width="1136" height="400" viewBox="0 0 1136 400"><text x="285" y="71" font-size="21" text-anchor="end">対象群</text><rect x="300" y="40" width="511" height="44" fill="#1f4e79"/><text x="825" y="71" font-size="24" font-weight="700">18.8%（6/32本）</text><text x="285" y="151" font-size="21" text-anchor="end">対照群（不在時）</text><rect x="300" y="120" width="247" height="44" fill="#7fa6c9"/><text x="561" y="151" font-size="24" font-weight="700">9.1%（1/11本）</text></svg><p class="note">対照の実数シュートは1本（INAC戦60.2分、Tomoeのクロスから Otake、xG 0.1557）。対照は千葉4本・セレッソ0本・INAC7本で実質2試合分であり、走り込みの有無の対照ではありません。</p><div class="foot"><span>C-08</span><span>6 / 10</span></div></section>
+<section class="slide"><div class="kicker">データ 6 ― 差の確からしさ</div><h2>率の差の幅は、0を大きくまたぐ</h2>
+<svg width="1136" height="330" viewBox="0 0 1136 330">
+<line x1="568" y1="30" x2="568" y2="270" stroke="#b03a2e" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="568" y="300" font-size="17" fill="#b03a2e" text-anchor="middle">差 = 0</text>
+<text x="60" y="100" font-size="21">率の差（対象群 − 対照）95%区間</text>
+<line x1="300" y1="170" x2="940" y2="170" stroke="#1f4e79" stroke-width="5"/>
+<circle cx="713" cy="170" r="10" fill="#1f4e79"/><circle cx="300" cy="170" r="7" fill="#1f4e79"/><circle cx="940" cy="170" r="7" fill="#1f4e79"/>
+<text x="300" y="150" font-size="18" text-anchor="middle">約−12</text>
+<text x="940" y="150" font-size="18" text-anchor="middle">約+31</text>
+<text x="713" y="208" font-size="19" text-anchor="middle">観測差 +9.7ポイント</text></svg>
+<p class="note">95%区間は約−12〜+31ポイント。「低くない」という比較の主張は成立しません。</p><div class="foot"><span>C-08</span><span>7 / 10</span></div></section>
+<section class="slide"><div class="kicker">データ 7 ― 0件の読み方</div><h2>0/32でも、真の率は約9%まで残る</h2>
+<p class="big">本人のシュート率の95%上限は約9% ― 「率は高くても1割弱まで」とまでしか言えません。</p>
+<p class="note">したがって判定は「この32本では届かなかった」という3試合の記述としての支持であり、「走り込んでもシュートに届かない選手」という特性の主張は出しません。INAC分では他の選手のシュートも0本で、部分2の形は再現していません（分母3本）。</p><div class="foot"><span>C-08</span><span>8 / 10</span></div></section>
+<section class="slide"><div class="kicker">判定</div><h2>判定の内訳 ― 部分ごとに切り分ける</h2><div class="cards">
+<div class="card"><div class="n">部分 1</div><div class="t">本人のシュートは0/32</div><div class="d">3試合・型別のどちらでも0本。記述として一致</div><p><span class="verdict v-ok">支持</span></p></div>
+<div class="card"><div class="n">部分 2</div><div class="t">他の選手のシュートと対照比較</div><div class="d">発生（実数5本・xG合計1.28）は記録。率の比較は区間が広く判定できない</div><p><span class="verdict v-mid">判定できない</span></p></div>
+<div class="card"><div class="n">部分 3</div><div class="t">因果は主張しない</div><div class="d">着地点・タイミング・人数構成はいずれも未集計</div><p><span class="verdict v-ok">支持</span></p></div></div>
+<p class="note">独立判定も部分ごとに同じ結論でした。</p><div class="foot"><span>C-08</span><span>9 / 10</span></div></section>
+<section class="slide"><div class="kicker">実務への含意</div><h2>「本人の決定機」の根拠には使えない</h2><div class="cards">
+<div class="card"><div class="n">含意 1</div><div class="t">本人の決定機としては見ない</div><div class="d">走り込みの窓内で本人のシュートは0/32</div></div>
+<div class="card"><div class="n">含意 2</div><div class="t">他の選手の前提としては余地</div><div class="d">他の選手のシュート実数5本・xG合計1.2753が出ている。ただし因果は未分離</div></div>
+<div class="card"><div class="n">含意 3</div><div class="t">残る材料</div><div class="d">着地点とコースのずれ、タイミング、エリア内の人数構成の集計が次の分離材料</div></div></div>
+<p class="note">解決にはユーザーの明示承認が必要です。</p><div class="foot"><span>C-08</span><span>10 / 10</span></div></section>
+</body></html>

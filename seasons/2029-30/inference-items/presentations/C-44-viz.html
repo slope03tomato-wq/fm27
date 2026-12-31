@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>C-44 本論プレゼン（ビジュアル版）</title>
+<style>
+@page { size: 1280px 720px; margin: 0; }
+* { box-sizing: border-box; }
+body { font-family: "Noto Sans CJK JP", sans-serif; color: #16283f; margin: 0; }
+.slide { width: 1280px; height: 720px; padding: 52px 72px; page-break-after: always; position: relative; overflow: hidden; }
+.slide:last-child { page-break-after: avoid; }
+.kicker { font-size: 17px; letter-spacing: .18em; color: #1f4e79; font-weight: 700; margin-bottom: 10px; }
+h1 { font-size: 44px; line-height: 1.4; margin: 6px 0 18px; }
+h2 { font-size: 36px; line-height: 1.4; margin: 4px 0 14px; }
+.big { font-size: 30px; line-height: 1.6; }
+.note { font-size: 19px; color: #5a6c84; line-height: 1.6; }
+.foot { position: absolute; bottom: 30px; left: 72px; right: 72px; display: flex; justify-content: space-between; font-size: 14px; color: #8fa1b8; border-top: 1px solid #dbe4ef; padding-top: 10px; }
+.verdict { display: inline-block; font-size: 26px; font-weight: 700; padding: 10px 26px; border-radius: 10px; color: #fff; }
+.v-ng { background: #b03a2e; }
+.v-ok { background: #1e8449; }
+.v-unk { background: #b7950b; }
+.cards { display: flex; gap: 22px; margin-top: 26px; }
+.card { flex: 1; background: #eef3f9; border-top: 6px solid #1f4e79; border-radius: 8px; padding: 22px 24px; }
+.card .n { font-size: 15px; color: #1f4e79; font-weight: 700; letter-spacing: .1em; }
+.card .t { font-size: 23px; font-weight: 700; line-height: 1.5; margin-top: 8px; }
+.card .d { font-size: 18px; color: #44586f; line-height: 1.55; margin-top: 6px; }
+svg text { font-family: "Noto Sans CJK JP", sans-serif; }
+.axis { stroke: #9db2c8; stroke-width: 1; }
+.grid { stroke: #e3eaf2; stroke-width: 1; }
+</style>
+</head>
+<body>
+<section class="slide">
+<div class="kicker">C-44 本論</div>
+<h1>相手CKの失点は、第一波では起きていない<br>失点2件はいずれもクリア後の継続局面</h1>
+<p class="big">事実の記述（対象12試合） <span class="verdict v-ok">支持</span> ／ 傾向の読み <span class="verdict v-unk">判定できない</span></p>
+<p class="note">対象: fmlens全12試合（2029-08-26〜11-03）の相手CK 53本（全数）。数値は全て台本（フォーマットv2）第1段の確定値。</p>
+<div class="foot"><span>C-44</span><span>1 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 1 ― 相手CKの全体像</div>
+<h2>53本のCKで、ゴールは2件・xGは2.51</h2>
+<svg width="1136" height="440" viewBox="0 0 1136 440"><line x1="300" y1="20" x2="300" y2="400" class="axis"/><text x="300" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">0本</text><line x1="470" y1="20" x2="470" y2="400" class="grid"/><text x="470" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">15本</text><line x1="640" y1="20" x2="640" y2="400" class="grid"/><text x="640" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">30本</text><line x1="810" y1="20" x2="810" y2="400" class="grid"/><text x="810" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">45本</text><line x1="980" y1="20" x2="980" y2="400" class="grid"/><text x="980" y="428" font-size="16" fill="#5a6c84" text-anchor="middle">60本</text><text x="285" y="71" font-size="21" text-anchor="end">相手CK</text><rect x="300" y="40" width="601" height="44" fill="#1f4e79"/><text x="915" y="71" font-size="24" font-weight="700">53本</text><text x="285" y="161" font-size="21" text-anchor="end">シュート到達</text><rect x="300" y="130" width="136" height="44" fill="#1f4e79"/><text x="450" y="161" font-size="24" font-weight="700">12本</text><text x="285" y="251" font-size="21" text-anchor="end">シュート</text><rect x="300" y="220" width="147" height="44" fill="#1f4e79"/><text x="461" y="251" font-size="24" font-weight="700">13本</text><text x="285" y="341" font-size="21" text-anchor="end">ゴール</text><rect x="300" y="310" width="23" height="44" fill="#b03a2e"/><text x="337" y="341" font-size="24" font-weight="700">2件</text></svg>
+<p class="note">xGは合計2.51（0.047/本）。標本抽出ではなく全数調査です。</p>
+<div class="foot"><span>C-44</span><span>2 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 2 ― 失点が起きた局面</div>
+<h2>第一波の直接失点は 0/53、失点は継続局面にだけある</h2>
+<svg width="1136" height="260" viewBox="0 0 1136 260"><line x1="300" y1="20" x2="300" y2="220" class="axis"/><text x="300" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0件件</text><line x1="470" y1="20" x2="470" y2="220" class="grid"/><text x="470" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">1件件</text><line x1="640" y1="20" x2="640" y2="220" class="grid"/><text x="640" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">2件件</text><line x1="810" y1="20" x2="810" y2="220" class="grid"/><text x="810" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">3件件</text><line x1="980" y1="20" x2="980" y2="220" class="grid"/><text x="980" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">4件件</text><text x="285" y="71" font-size="21" text-anchor="end">第一波（10秒以内）の直接失点</text><rect x="300" y="40" width="2" height="44" fill="#1f4e79"/><text x="316" y="71" font-size="24" font-weight="700">0件（0/53）</text><text x="285" y="161" font-size="21" text-anchor="end">継続局面での失点</text><rect x="300" y="130" width="340" height="44" fill="#b03a2e"/><text x="654" y="161" font-size="24" font-weight="700">2件</text></svg>
+<p class="note">CK起点の失点2件は、いずれもクリア等で第一波が終わった後の継続局面で起きました。</p>
+<div class="foot"><span>C-44</span><span>3 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 3 ― 失点2件の中身</div>
+<h2>どちらの失点も、初シュートまで35秒以上かかっている</h2>
+<svg width="1136" height="350" viewBox="0 0 1136 350"><line x1="300" y1="20" x2="300" y2="310" class="axis"/><text x="300" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">0秒秒</text><line x1="470" y1="20" x2="470" y2="310" class="grid"/><text x="470" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">12.5秒秒</text><line x1="640" y1="20" x2="640" y2="310" class="grid"/><text x="640" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">25秒秒</text><line x1="810" y1="20" x2="810" y2="310" class="grid"/><text x="810" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">37.5秒秒</text><line x1="980" y1="20" x2="980" y2="310" class="grid"/><text x="980" y="338" font-size="16" fill="#5a6c84" text-anchor="middle">50秒秒</text><text x="285" y="71" font-size="21" text-anchor="end">セレッソ戦 44.4分</text><rect x="300" y="40" width="479" height="44" fill="#7fa6c9"/><text x="793" y="71" font-size="24" font-weight="700">35.2秒</text><text x="285" y="161" font-size="21" text-anchor="end">ベレーザ戦 59.8分</text><rect x="300" y="130" width="592" height="44" fill="#7fa6c9"/><text x="906" y="161" font-size="24" font-weight="700">43.5秒</text><text x="285" y="251" font-size="21" text-anchor="end">第一波の境界</text><rect x="300" y="220" width="136" height="44" fill="#1f4e79"/><text x="450" y="251" font-size="24" font-weight="700">10秒</text></svg>
+<p class="note">初シュートまでの時間。ベレーザ戦の失点は、相手の唯一のショートCKからでした。第一波の境界（10秒）とは大きく離れています。</p>
+<div class="foot"><span>C-44</span><span>4 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 4 ― 「0件」の確からしさ</div>
+<h2>0/53 でも、第一波失点率の上限は約5.7%までありうる</h2>
+<svg width="1136" height="330" viewBox="0 0 1136 330">
+<line x1="300" y1="30" x2="300" y2="250" class="axis"/>
+<line x1="470" y1="30" x2="470" y2="250" class="grid"/>
+<line x1="640" y1="30" x2="640" y2="250" class="grid"/>
+<line x1="810" y1="30" x2="810" y2="250" class="grid"/>
+<line x1="980" y1="30" x2="980" y2="250" class="grid"/>
+<text x="300" y="278" font-size="16" fill="#5a6c84" text-anchor="middle">0%</text>
+<text x="470" y="278" font-size="16" fill="#5a6c84" text-anchor="middle">1.7%</text>
+<text x="640" y="278" font-size="16" fill="#5a6c84" text-anchor="middle">3.4%</text>
+<text x="810" y="278" font-size="16" fill="#5a6c84" text-anchor="middle">5.1%</text>
+<text x="980" y="278" font-size="16" fill="#5a6c84" text-anchor="middle">6.8%</text>
+<text x="285" y="102" font-size="21" text-anchor="end">点推定</text>
+<rect x="300" y="72" width="4" height="46" fill="#1f4e79"/>
+<text x="318" y="103" font-size="24" font-weight="700">0%</text>
+<text x="285" y="192" font-size="21" text-anchor="end">95%信頼上限</text>
+<rect x="300" y="162" width="570" height="46" fill="#b7950b"/>
+<text x="884" y="193" font-size="24" font-weight="700">約5.7%（3/53）</text>
+</svg>
+<p class="note">届くのは「この12試合では1件もなかった」という観測の記述までで、「第一波では失点しない」という性質の主張には届きません。</p>
+<div class="foot"><span>C-44</span><span>5 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 5 ― もう一つの説明</div>
+<h2>第一波のシュートの質の低さでも、ゴール0は説明できる</h2>
+<div class="cards">
+<div class="card"><div class="n">第一波の到達</div><div class="t">シュート到達12本・シュート13本</div><div class="d">第一波でシュートそのものは生まれていた</div></div>
+<div class="card"><div class="n">質</div><div class="t">xG/シュート 0.193</div><div class="d">それでもゴールは0件だった</div></div>
+<div class="card"><div class="n">読み</div><div class="t">配置の問題とは限らない</div><div class="d">シュートの質の低さという代替説明は、現材料では未分離のまま残る</div></div>
+</div>
+<div class="foot"><span>C-44</span><span>6 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 6 ― CK以外の別掲</div>
+<h2>スローインからの失点1件も、継続局面の形だった</h2>
+<svg width="1136" height="260" viewBox="0 0 1136 260"><line x1="300" y1="20" x2="300" y2="220" class="axis"/><text x="300" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">0秒秒</text><line x1="470" y1="20" x2="470" y2="220" class="grid"/><text x="470" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">12.5秒秒</text><line x1="640" y1="20" x2="640" y2="220" class="grid"/><text x="640" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">25秒秒</text><line x1="810" y1="20" x2="810" y2="220" class="grid"/><text x="810" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">37.5秒秒</text><line x1="980" y1="20" x2="980" y2="220" class="grid"/><text x="980" y="248" font-size="16" fill="#5a6c84" text-anchor="middle">50秒秒</text><text x="285" y="71" font-size="21" text-anchor="end">スローイン失点（ベレーザ戦 31.3分）</text><rect x="300" y="40" width="506" height="44" fill="#7fa6c9"/><text x="820" y="71" font-size="24" font-weight="700">初シュートまで37.2秒</text><text x="285" y="161" font-size="21" text-anchor="end">第一波の境界</text><rect x="300" y="130" width="136" height="44" fill="#1f4e79"/><text x="450" y="161" font-size="24" font-weight="700">10秒</text></svg>
+<p class="note">CKではないため主表には含めていません。問いをCKに限るか「セットプレー後の継続局面」一般に広げるかは、未決定の論点として残ります。</p>
+<div class="foot"><span>C-44</span><span>7 / 10</span></div></section><section class="slide">
+<div class="kicker">データ 7 ― 定義と標本の留保</div>
+<h2>分類は境界定義に依存し、標本条件も混ざっている</h2>
+<div class="cards">
+<div class="card"><div class="n">境界定義</div><div class="t">第一波 = 初シュートまで10秒以内</div><div class="d">成果ウィンドウは上限45秒。境界付近の事象の分類は、定義の置き方で動きうる</div></div>
+<div class="card"><div class="n">標本条件</div><div class="t">12試合中1試合だけ条件が違う</div><div class="d">2029-11-03セレッソ戦のみ RealFootball 適用下で、残り11試合はバニラ。エンジン条件が混ざった標本</div></div>
+<div class="card"><div class="n">欠けている分母</div><div class="t">継続局面に至ったCKの本数が無い</div><div class="d">53本のうち何本がクリア後に継続局面へ至ったかは未集計で、局面ごとの失点率は比べられない</div></div>
+</div>
+<div class="foot"><span>C-44</span><span>8 / 10</span></div></section><section class="slide">
+<div class="kicker">判定</div>
+<h2>判定の内訳 ― 事実は支持、傾向は判定できない</h2>
+<div class="cards">
+<div class="card"><div class="n">部分 1</div><div class="t">事実の記述</div><div class="d">第一波の直接失点 0/53件、CK起点の失点2件はいずれも継続局面（12試合の範囲）</div><p><span class="verdict v-ok">支持</span></p></div>
+<div class="card"><div class="n">部分 2</div><div class="t">傾向の読み「継続局面に集中する」</div><div class="d">失点2件のみに依り、局面ごとの機会分母も無いため、判定の基準を満たさない</div><p><span class="verdict v-unk">判定できない</span></p></div>
+<div class="card"><div class="n">分離した仮説</div><div class="t">「弱点はクリア後の再配置の遅れ」</div><div class="d">解釈としてはありうるが、本論の主張には含めず仮説として分離した</div></div>
+</div>
+<p class="note">独立判定も同じ切り分けでした（主張と測定データのみを渡し、既存の結論は見せていません）。</p>
+<div class="foot"><span>C-44</span><span>9 / 10</span></div></section><section class="slide">
+<div class="kicker">実務への含意と次の一手</div>
+<h2>傾向を判定するには、2つの材料が要る</h2>
+<div class="cards">
+<div class="card"><div class="n">材料 1</div><div class="t">次戦以降の積み増し</div><div class="d">被CK・被スローインの失点と決定機を、第一波／継続局面に分けて積む（INAC戦分の追加も指定あり）</div></div>
+<div class="card"><div class="n">材料 2</div><div class="t">局面ごとの機会分母</div><div class="d">53本のうちクリア後に継続局面へ至った本数を数え、局面ごとの失点率を比べられる形にする</div></div>
+<div class="card"><div class="n">解決の条件</div><div class="t">本論 → 解決は承認が必要</div><div class="d">2点が揃えば部分2を仮説から判定の対象へ上げられる。解決への移行はユーザーの明示承認が条件</div></div>
+</div>
+<p class="note">台本に実務への含意の確定した記述は無いため、このページは解決条件と次の一手のみで構成しています。</p>
+<div class="foot"><span>C-44</span><span>10 / 10</span></div></section>
+</body>
+</html>
