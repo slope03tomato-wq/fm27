@@ -107,7 +107,7 @@
 | `templates/presentation-template.md`（30,194B） | 試合前プレゼン／台本を作るとき | ノエル＋リリ |
 | `templates/postmatch-presentation-template.md`（892B） | 試合後プレゼンを作るとき | ノエル |
 | `templates/report-template.md`（24,735B） | レポート類を作るとき | ノエル・統括 |
-| `templates/unresolved-item-template.md`（4,338B） | 未解決項目レポートを作る・直すとき | ノエル |
+| 推論ループのルール一式（スキル fm27-team-profiling とパッケージ docs/06・移行別チェックリスト・状態別レポート書式） | 推論項目の観察・推論・本論・保留・解決を扱うとき | ノエル |
 | `templates/team-sheet-template.md`（2,997B） | チームシートを新設するとき | ノエル |
 | `templates/game-model-template.md`（9,862B） | ゲームモデル文書を改訂するとき | ノエル・統括 |
 | スキル `fm27_match_analysis`（`~/workspace/custom-skills/fm27_match_analysis/SKILL.md`） | 試合分析タスクの入口 | 分析系全員 |
