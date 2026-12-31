@@ -2,6 +2,7 @@
 """team-profiles.json からリーグのデータとチーム別シートの数値部を生成する。"""
 import json, os
 D = json.load(open("/home/hatch/workspace/fm-saves/exports/team-profiles.json"))
+STORE = json.load(open("/home/hatch/workspace/fm-saves/exports/team-findings-store.json"))
 OUT = "/home/hatch/workspace/fm-saves/exports/team-profiles"
 JP = {"corners":"コーナー","crossing":"クロス","dribbling":"ドリブル","finishing":"決定力","first_touch":"トラップ","free_kick_taking":"フリーキック","heading":"ヘディング","long_shots":"ロングシュート","long_throws":"ロングスロー","marking":"マーキング","passing":"パス","penalty_taking":"PK","tackling":"タックル","technique":"テクニック","aggression":"積極性","anticipation":"予測力","bravery":"勇敢さ","composure":"冷静さ","concentration":"集中力","decisions":"判断力","determination":"決断力","flair":"ひらめき","leadership":"リーダーシップ","off_the_ball":"オフザボール","positioning":"ポジショニング","teamwork":"チームワーク","vision":"視野","work_rate":"運動量","acceleration":"加速","agility":"敏捷性","balance":"バランス","jumping_reach":"ジャンプ到達点","natural_fitness":"天然の体力","pace":"ペース","stamina":"スタミナ","strength":"強さ"}
 SLUG = {"日テレ・東京ヴェルディベレーザ":"beleza","三菱重工浦和レッズレディース":"urawa","INAC神戸レオネッサ":"inac","ジェフ千葉レディース":"jef","ちふれASエルフェン埼玉":"elfen","マイナビ仙台レディース":"sendai","セレッソ大阪ヤンマーレディース":"cerezo","サンフレッチェ広島レジーナ":"regina","AC長野パルセイロ・レディース":"nagano","アルビレックス新潟レディース":"albirex","RB大宮アルディージャWOMEN":"omiya","ノジマステラ神奈川相模原":"nojima",
@@ -17,7 +18,7 @@ for lg, b in D.items():
     # 各チームのデータ
     for t, d in teams.items():
         s = d["stats"]; sr = d["stat_rank"]
-        L = [f"# {t} 各チームのデータ（{lg}）", "",
+        L = [f"# {t} 各チームのデータ（{lg}）", "", "## 観察の部（一次データから再生成する。手で書き換えない）", "",
              f"一次データ: 能力値プール FP {d['n_fp']}人（CA平均 {d['ca']}、リーグ{n}チーム中 {ca_rank[t]}位）／スタッツはリーグ戦 {matches}試合分の選手スタッツ総量。",
              "", "## 特徴", "<!--CHARACTERIZATION-->", "",
              "## 能力値（FP平均、対リーグ平均）", "| 項目 | チーム | リーグ平均 | 差 | 順位 |", "|---|---|---|---|---|"]
@@ -28,7 +29,16 @@ for lg, b in D.items():
             L.append(f"| {jp} | {s['per_match'][k]} | {ls['per_match'][k]} | {sr[k]}/{n} |")
         for k in RK:
             L.append(f"| {k} | {s['rates'][k]} | {ls['rates'][k]} | {sr[k]}/{n} |")
-        L += ["", "※ 能力値はプール内FPの平均（GK除外）。スタッツはGKを含む全選手の総量をチーム総出場分で換算。標本の前提はリーグのデータ参照。"]
+        L += ["", "※ 能力値はプール内FPの平均（GK除外）。スタッツはGKを含む全選手の総量をチーム総出場分で換算。標本の前提はリーグのデータ参照。",
+              "", "## 知見の追記欄（測定済みのみ）"]
+        entries = []
+        for item_key, es in STORE.get(lg, {}).get(SLUG[t], {}).items():
+            for e in es: entries.append((e["date"], e["seed"], e.get("item_label", item_key), e["text"]))
+        if entries:
+            for date, seed, label, text in sorted(entries):
+                L += [f"> **測定知見（{seed}・{date}）** 項目: {label}", f"> {text}", ""]
+        else:
+            L += ["（まだ追記なし。測定済みの知見だけが、タネIDと日付つきでここに追記される。追記の原データは別ストア team-findings-store.json にあり、再生成でも消えない）"]
         open(os.path.join(ldir, SLUG[t] + ".md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     # リーグシート骨格
     L = [f"# {lg} リーグのデータ", "",
