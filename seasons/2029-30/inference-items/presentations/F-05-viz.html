@@ -106,14 +106,14 @@ svg text { font-family: "Noto Sans CJK JP", sans-serif; }
     <circle cx="296" cy="150" r="7" fill="#1f4e79"/><circle cx="726" cy="150" r="7" fill="#1f4e79"/>
     <text x="296" y="132" font-size="18" text-anchor="middle">-3.2</text>
     <text x="726" y="132" font-size="18" text-anchor="middle">+1.5</text>
-    <text x="422" y="186" font-size="19" text-anchor="middle">推定値 -0.85ポイント</text>
+    
     <text x="60" y="252" font-size="21">xGの差（確保 − 前）</text>
     <line x1="118" y1="290" x2="712" y2="290" stroke="#1f4e79" stroke-width="5"/>
     <circle cx="362" cy="290" r="10" fill="#1f4e79"/>
     <circle cx="118" cy="290" r="7" fill="#1f4e79"/><circle cx="712" cy="290" r="7" fill="#1f4e79"/>
     <text x="118" y="272" font-size="18" text-anchor="middle">-0.0079</text>
     <text x="712" y="272" font-size="18" text-anchor="middle">+0.0017</text>
-    <text x="362" y="326" font-size="19" text-anchor="middle">推定値 -0.0028</text>
+    
   </svg>
   <p class="note">95%信頼区間は2指標とも0を含みます。中心はどちらも「前が上」側です。</p>
   <div class="foot"><span>F-05</span><span>4 / 10</span></div>
@@ -215,17 +215,12 @@ svg text { font-family: "Noto Sans CJK JP", sans-serif; }
     <text x="60" y="40" font-size="21">保持が続いた時間（中央値）</text>
     <text x="285" y="100" font-size="21" text-anchor="end">確保</text>
     <rect x="300" y="70" width="712" height="44" fill="#7fa6c9"/>
-    <text x="1026" y="101" font-size="24" font-weight="700">10.47秒</text>
+    <text x="1026" y="101" font-size="24" font-weight="700">33.9秒</text>
     <text x="285" y="170" font-size="21" text-anchor="end">前</text>
-    <rect x="300" y="140" width="494" height="44" fill="#1f4e79"/>
-    <text x="808" y="171" font-size="24" font-weight="700">7.27秒</text>
-    <text x="60" y="248" font-size="21">30秒以上続いた割合</text>
-    <text x="285" y="308" font-size="21" text-anchor="end">確保</text>
-    <rect x="300" y="278" width="612" height="44" fill="#7fa6c9"/>
-    <text x="926" y="309" font-size="24" font-weight="700">21.6%</text>
-    <text x="285" y="378" font-size="21" text-anchor="end">前</text>
-    <rect x="300" y="348" width="414" height="44" fill="#1f4e79"/>
-    <text x="728" y="379" font-size="24" font-weight="700">14.6%</text>
+    <rect x="300" y="140" width="473" height="44" fill="#1f4e79"/>
+    <text x="787" y="171" font-size="24" font-weight="700">22.5秒</text>
+    <text x="60" y="270" font-size="22">保持秒数は、全8層で確保が長い ― 一部の層だけの現象ではありません</text>
+    <text x="60" y="315" font-size="19" fill="#5a6c84">中央値は主範囲（1,020件）の値。確保398件／前622件。</text>
   </svg>
   <p class="note">確保の強みは「攻めの価値」ではなく「保持の長さ」にあります。使い分けの根拠はここです。</p>
   <div class="foot"><span>F-05</span><span>8 / 10</span></div>
@@ -237,7 +232,7 @@ svg text { font-family: "Noto Sans CJK JP", sans-serif; }
   <div class="cards">
     <div class="card"><div class="n">主張 1</div><div class="t">確保は一律に有利</div><div class="d">全体の到達率・xGとも前が上で、信頼区間も0をまたぐ</div><p><span class="verdict v-ng">反証</span></p></div>
     <div class="card"><div class="n">主張 2</div><div class="t">有利な方向は条件で入れ替わる</div><div class="d">奪い方・位置・向きの層別で、方向の優劣が実際に切り替わる</div><p><span class="verdict v-ok">支持</span></p></div>
-    <div class="card"><div class="n">主張 3</div><div class="t">確保の強みは保持の長さ</div><div class="d">継続時間の中央値 10.47秒 対 7.27秒、30秒継続率 21.6% 対 14.6%</div><p><span class="verdict v-ok">支持</span></p></div>
+    <div class="card"><div class="n">主張 3</div><div class="t">確保の強みは保持の長さ</div><div class="d">保持秒数の中央値 33.9秒 対 22.5秒（主範囲）。全8層で確保が長い</div><p><span class="verdict v-ok">支持</span></p></div>
   </div>
   <p class="note">独立判定も同じ結論でした。層別の信頼区間までは出していないため、主張2・3は「パターンとしての支持」です。</p>
   <div class="foot"><span>F-05</span><span>9 / 10</span></div>
