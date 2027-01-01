@@ -1,0 +1,148 @@
+--- /home/hatch/workspace/goals/fm27-tactics-and-recruitment/files/data/2029-30/cross-ledger/build_cross_ledger.py	2026-12-25 11:54:02.600899908 +0000
++++ /home/hatch/workspace/proactivity/cross-ledger-rebuild-2027-01-02/deliverables/build_cross_ledger.py	2027-01-01 23:51:43.206979883 +0000
+@@ -57,6 +57,15 @@
+   - 得点の帰属を集計専用に追加（CSV列にはしない）: フレームのチーム得点
+     （goals累積）の増分を直前の自チームシュート（16フレーム以内）へ帰属
+     させ、既存のクロス帰属でクロスへ配分。巻き方向×結果の集計に使う。
++
++2027-01-02 形式2.18対応の移植（もふもふ修正版 build_cross_ledger_fixed.py から
++パーサー部分だけを正本へ移植。台帳の測定・集計ロジックは正本のまま不変）:
++  - 2.18: フレームヘッダの period 差分は matchPeriod（基準-1）になり、その後に
++    executedStage 差分 varint が possession バイトの前に挟まる。旧パーサーは
++    その先頭バイト（例: 200）を possession と誤読して KeyError: 200 で停止した。
++    両方を消費し、matchPeriod は vendor の playingPeriod 対応で period へ写像する。
++  - 2.15+: チーム統計ブロック（53bit）と選手統計ブロック（bit44、24bit）を
++    読み飛ばす。2.16+ のレコード種別8（選手スカウト）も読み飛ばす。
+ """
+ import collections, csv, hashlib, json, math, pathlib, struct, sys, zlib
+ 
+@@ -117,11 +126,18 @@
+  'progressivePasses','finalThirdPasses','tacklesAttempted','tacklesWon','fouls','corners','offsides',
+  'yellowCards','redCards','firstHalfShots','secondHalfShots']
+ 
+-def read_team(r, prev):
++def read_team(r, prev, minor=12):
+     mask = r.varuint(); out = dict(prev) if prev else {k: 0 for k in TEAM_FIELDS}
+     for bit, k in enumerate(TEAM_FIELDS):
+         if mask >> bit & 1:
+             out[k] = r.floatxor(out[k] if prev else 0) if k == 'xg' else (out[k] if prev else 0) + r.varint()
++    if minor >= 15:
++        # 2.15+: team statistics block follows (53-bit mask; bit0 floatxor, rest varint).
++        # Ledger does not use it, but it must be consumed or the stream desyncs.
++        smask = r.varuint()
++        for bit in range(53):
++            if smask >> bit & 1:
++                r.varuint() if bit == 0 else r.varint()
+     return out
+ 
+ def skip_player_fields(r, p, mask):
+@@ -139,14 +155,21 @@
+         if bit == 37 and has(36): r.varuint()   # distanceM floatxor
+         if has(bit): r.varint()
+     if has(43): r.varint()
++    if has(44):
++        # 2.15+: player statistics block (24-bit mask; bits0-2 floatxor, rest varint).
++        smask = r.varuint()
++        for bit in range(24):
++            if smask >> bit & 1:
++                r.varuint() if bit < 3 else r.varint()
+     return p
+ 
+ COMPACT = ((1 << 44) - 1) & ~(1 << 36)
+-def read_full_player(r):
++COMPACT_215 = ((1 << 45) - 1) & ~(1 << 36)   # 2.15+ adds bit44 (player statistics)
++def read_full_player(r, minor=12):
+     slot = r.varuint(); pid = r.varint(); team = 'away' if r.byte() == 1 else 'home'
+     x = r.i16() / 100; y = r.i16() / 100; r.varuint(); r.varuint()
+     p = [slot, pid, team, x, False, y]          # slot,pid,team,x,onpitch,y
+-    skip_player_fields(r, p, COMPACT); r.varint()
++    skip_player_fields(r, p, COMPACT_215 if minor >= 15 else COMPACT); r.varint()
+     return p
+ 
+ def read_event(r):
+@@ -207,11 +230,11 @@
+ def parse(path):
+     b = pathlib.Path(path).read_bytes(); r = R(b)
+     assert r.bytes(8) == b'FMLENS2\x00'
+-    r.u16(); r.u16(); r.o = r.u32()
++    r.u16(); minor = r.u16(); r.o = r.u32()
+     frames = []; events = {}
+     while not r.atEnd:
+         rt = r.byte()
+-        if rt in (1, 5, 7, 3):
++        if rt in (1, 5, 7, 3, 8):   # 8 = player scouting record (2.16+), skippable
+             ln = r.u32(); r.u32(); r.bytes(ln)
+         elif rt == 4:
+             ln = r.u32(); r.u32(); r.bytes(ln); break
+@@ -222,12 +245,22 @@
+             payload = r.bytes(clen)
+             if comp == 1: payload = zlib.decompress(payload)
+             assert len(payload) == ulen
+-            read_frames(payload, fc, frames, events)
++            read_frames(payload, fc, frames, events, minor)
+         else:
+             raise ValueError(f'unknown record {rt}')
+     return frames, sorted(events.values(), key=lambda e: (e['tick'], e['eventIndex']))
+ 
+-def read_frames(payload, fc, frames, events):
++def _playing_period(match_period, prev_period, dtick):
++    # Mirrors vendor matchPeriod.ts playingPeriod() for 2.18 matchPeriod values.
++    if match_period is not None and 6 <= match_period <= 9: return match_period - 5
++    if match_period in (0, 1): return 1
++    if match_period in (2, 3): return match_period
++    if prev_period is not None and 1 <= prev_period <= 4: return prev_period
++    if dtick >= 105 * 240: return 4
++    if dtick >= 45 * 240 or match_period in (4, 5): return 2
++    return 1
++
++def read_frames(payload, fc, frames, events, minor=12):
+     r = R(payload); prev = None   # ブロック先頭はフルスナップショット（前ブロックから差分を継がない）
+     for _ in range(fc):
+         flags = r.byte(); roster = flags & 1; pitch = flags & 2
+@@ -235,18 +268,33 @@
+         tick = (prev['tick'] if prev else 0) + r.varint()
+         dtick = (prev['displayTick'] if prev else 0) + r.varint()
+         cap = (prev['captured'] if prev else 0) + r.varint()
+-        period = (prev['period'] if prev else 0) + r.varint()
+-        poss = {0: None, 1: 'home', 2: 'away'}[r.byte()]
++        match_period = executed_stage = None
++        if minor >= 18:
++            # 2.18: period delta is matchPeriod (base -1), followed by an
++            # executedStage delta varint BEFORE the possession byte.
++            # The old parser read that varint's first byte (e.g. 200) as
++            # possession -> KeyError: 200. Consume both, map to playing period.
++            raw = (prev['matchPeriod'] if prev and prev['matchPeriod'] is not None else -1) + r.varint()
++            stage = (prev['executedStage'] if prev and prev['executedStage'] is not None else 0) + r.varint()
++            match_period = None if raw == -1 else raw
++            executed_stage = None if stage == 0 else stage
++            period = _playing_period(match_period, prev['period'] if prev else None, dtick)
++        else:
++            period = (prev['period'] if prev else 0) + r.varint()
++        poss_byte = r.byte()
++        if poss_byte not in (0, 1, 2):
++            raise ValueError(f'invalid possession marker {poss_byte} (minor={minor}, tick={tick})')
++        poss = {0: None, 1: 'home', 2: 'away'}[poss_byte]
+         holder = r.varuint()
+         bx = (prev['ballX'] if prev else 0) + (r.varint() if flags & 4 else 0)
+         by = (prev['ballY'] if prev else 0) + (r.varint() if flags & 8 else 0)
+         bz = (prev['ballZ'] if prev else 0) + (r.varint() if flags & 16 else 0)
+         hw = prev['halfW'] if prev else 0; hl = prev['halfL'] if prev else 0
+         if pitch: hw = r.f32(); hl = r.f32()
+-        home = read_team(r, prev['home'] if prev else None)
+-        away = read_team(r, prev['away'] if prev else None)
++        home = read_team(r, prev['home'] if prev else None, minor)
++        away = read_team(r, prev['away'] if prev else None, minor)
+         if roster:
+-            n = r.varuint(); players = [read_full_player(r) for _ in range(n)]
++            n = r.varuint(); players = [read_full_player(r, minor) for _ in range(n)]
+         else:
+             players = []
+             for prior in prev['players']:
+@@ -264,6 +312,7 @@
+         skip_tail(r, skip_momentum); skip_tail(r, skip_momentum)
+         skip_rating(r, len(players)); skip_tactics(r)
+         fr = dict(sequence=seq, tick=tick, displayTick=dtick, captured=cap, period=period,
++                  matchPeriod=match_period, executedStage=executed_stage,
+                   possession=poss, holderSlot=(holder - 1 if holder > 0 else None),
+                   ballX=bx, ballY=by, ballZ=bz, halfW=hw, halfL=hl,
+                   home=home, away=away, players=players)
