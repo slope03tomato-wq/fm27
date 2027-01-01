@@ -91,3 +91,5 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 
 - この INDEX.md は約6KB、index.json は約10KB。毎回最初にこの2枚（約16KB）を読むだけで、構造と正本の所在が把握できる。
 - 従来は README 2枚＋各索引をその都度探して読む形で、全体像の把握に複数ファイルの行き来が必要だった。用語集（約400KB）や analysis-data-index 本体（約172KB）は「最初に読むもの」ではなく、必要な項目だけ引くものとして役割を分けた。
+
+配置規則の正本: [common/REPO-RULES.md](common/REPO-RULES.md)
