@@ -98,7 +98,7 @@ td { border-bottom:1px solid #C6CFDA; padding:9px 13px; line-height:1.5; vertica
 <tr><td>空中戦 試行／勝利</td><td>19／11</td><td>19／8</td><td>競り合い自体は相手が上（想定どおり）</td></tr>
 <tr><td>コーナー</td><td>5</td><td>9</td><td>セットプレーの本数でも圧倒</td></tr></table></div><div class="src">出典: セーブ抽出の公式チームスタッツ。シュート本数とxGはfmlens導出とも完全一致を確認済み</div></section><section class="slide"><div class="bar">VERIFICATION — 検証ポイント<span class="n">5 / 11</span></div><h1>判定は試合前の物差しのまま</h1><p class="lead">支持と反証ははっきり書き、測れないものは理由つきで判定不能に置く。</p><div class="body"><table><tr><th style="width:7%">#</th><th style="width:30%">問い</th><th style="width:14%">判定</th><th>理由</th></tr>
 <tr><td>V1</td><td>相手の攻撃量は平均の範囲か</td><td><b>支持</b></td><td>シュート7本・xG 0.626（条件: 7本以下・0.8以下）。決定機0件</td></tr>
-<tr><td>V2</td><td>クロスの種別で完了率に差が出るか</td><td><b>判定保留</b></td><td>種別集計（クロス台帳の再構築）が終わり次第、同じ物差しで判定する</td></tr>
+<tr><td>V2</td><td>クロスの種別で完了率に差が出るか</td><td><b>支持</b></td><td>高 0/17本（0%）に対し、低 2/6本（33.3%）・カットバック 3/11本（27.3%）。届いた5本は全て低いボール。オープンプレー限定では p=0.12 と不確かさは大きい（台本2節）</td></tr>
 <tr><td>V3</td><td>Higuchi を封じられるか</td><td><b>判定不能</b></td><td>ロスト数が位置データ欠落で数えられない。事実として52分で交代・パス成功率90%・決定機関与なし</td></tr>
 <tr><td>V4</td><td>相手の決定機はセットプレーに寄るか</td><td><b>判定不能</b></td><td>決定機の由来の切り分けができない。警戒した形での決定機は無かった</td></tr>
 <tr><td>V5</td><td>プレスは相手のビルドアップを壊したか</td><td><b>反証</b></td><td>相手のパス成功率87.4%は今季平均86.1%を下回らなかった</td></tr>
@@ -141,11 +141,11 @@ td { border-bottom:1px solid #C6CFDA; padding:9px 13px; line-height:1.5; vertica
 <li>そのため、平均位置図・ボロノイ・受領位置・レストディフェンス等の位置依存の分析と、局面クリップの生成が今回はできない（復元もできない）</li>
 <li>集計できたのは、イベント・ボール由来の基本量（シュート・xG・クロス本数・到達局面など）と、セーブ抽出の公式スタッツ。シュート本数とxGは公式と完全一致しており、使った数値の裏づけは取れている</li>
 <li>INAC戦の記録は新形式（2.18）で位置データがあった。今回だけ旧形式だった原因は、こちらでは特定できない</li></ul>
-<p>次回の録画前に、FMMatchLens の版と記録設定を確認してもらえると、同じ欠落を防げる。</p></div></div><div class="src">記録の状態: フレーム23,589、イベント1,767件。位置データの欠落は postmatch-verification.md の「測れない分」にも明記</div></section><section class="slide"><div class="bar">NEXT — 次戦と申し送り<span class="n">11 / 11</span></div><h1>次はカップの千葉戦</h1><p class="lead">リーグは中断へ。判定の残り2件（V2・V6）は材料が揃い次第、このフォルダへ追記する。</p><div class="body"><div class="cols">
+<p>次回の録画前に、FMMatchLens の版と記録設定を確認してもらえると、同じ欠落を防げる。</p></div></div><div class="src">記録の状態: フレーム23,589、イベント1,767件。位置データの欠落は postmatch-verification.md の「測れない分」にも明記</div></section><section class="slide"><div class="bar">NEXT — 次戦と申し送り<span class="n">11 / 11</span></div><h1>次はカップの千葉戦</h1><p class="lead">リーグは中断へ。判定の残りはV6（TI-07）のみで、ゲーム内設定の確認待ち。</p><div class="body"><div class="cols">
 <div class="col"><div class="card"><h3>次戦</h3><p style="font-size:19px"><b>2029-12-15 クラシエカップ ノックアウト</b><br>ジェフ千葉レディース（アウェイ）</p>
 <p>リーグの次戦は冬の中断明け、2030-02-09 長野（アウェイ）。カップはリーグ2位（千葉3位）と勝点差4の相手で、リーグフェーズでノジマが2位・千葉がその下という構図の続きになる。</p></div></div>
 <div class="col"><div class="card"><h3>申し送り</h3><ul>
-<li>V2（クロスの種別）は台帳の再構築が終わり次第、判定を追記する</li>
+<li>V2（クロスの種別）は判定確定（支持）。台本2節に数値と留保を追記済み</li>
 <li>V6（TI-07）はゲーム内のGK配球設定の確認が取れたら判定する</li>
 <li>Otake のシュート累計など蓄積項目は、この試合の分を台帳へ反映する</li>
 <li>今回の局面クリップは生成できない（位置データ欠落のため）。IAアップロードも対象なし</li></ul></div></div>
