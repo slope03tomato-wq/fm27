@@ -1,0 +1,519 @@
+{
+ "match": {
+  "date": "2029-11-24",
+  "opponent": "ちふれASエルフェン埼玉",
+  "nojima": "away",
+  "fmlens": "/home/hatch/workspace/goals/fm27-tactics-and-recruitment/files/data/2029-30/fmlens/2029-11-24-Chifure_AS_Elfen_Saitama-vs-Nojima_Stella_Sagamihara-0-3.fmlens",
+  "halfL": 50.32500076293945
+ },
+ "roster": {
+  "identified": {},
+  "unidentified": [
+   "Nishio",
+   "Kadowaki",
+   "Čule",
+   "Hasuwa"
+  ],
+  "notes": [],
+  "v4_target": null,
+  "v5_target": null
+ },
+ "adopted": {
+  "candidate1": false,
+  "candidate2": false
+ },
+ "recording": {
+  "frames": 23589,
+  "periods": {
+   "1": {
+    "frames": 11522,
+    "from_clock": "0:00",
+    "to_clock": "48:00"
+   },
+   "2": {
+    "frames": 12067,
+    "from_clock": "48:00",
+    "to_clock": "94:56"
+   }
+  },
+  "frame_gaps": [],
+  "gap_note": "同じ期間内で displayTick が2tick超飛んだ区間。欠けは推測で埋めていない",
+  "angle_sentinel_361": 0,
+  "player_frames": 0,
+  "frames_under_22_players": 23589,
+  "events_total": 1767,
+  "events_without_frame": 0,
+  "possession_none_frames": 1030,
+  "xg_diag": {
+   "home": {
+    "shots": 7,
+    "xg_steps": 7,
+    "matched": 7,
+    "step_before_shot": 0,
+    "unmatched_steps": 0,
+    "late_over_4s": 0,
+    "late_over_4s_xg": 0.0
+   },
+   "away": {
+    "shots": 15,
+    "xg_steps": 15,
+    "matched": 15,
+    "step_before_shot": 0,
+    "unmatched_steps": 0,
+    "late_over_4s": 2,
+    "late_over_4s_xg": 0.1785
+   }
+  },
+  "xg_note": "シュート本数と累積xGの段差数が合わない場合は貪欲対応（fmlens_metrics）。その試合のxGは近似として読む",
+  "position_data": false
+ },
+ "facts": {
+  "teams": {
+   "ノジマ": {
+    "goals": 3,
+    "goal_scenes": [
+     {
+      "clock": "17:43",
+      "player": "slot?/pid2000499814",
+      "xg": 0.0347,
+      "setpiece": false
+     },
+     {
+      "clock": "73:44",
+      "player": "slot?/pid2000232058",
+      "xg": 0.8451,
+      "setpiece": false
+     },
+     {
+      "clock": "89:44",
+      "player": "slot?/pid2000489017",
+      "xg": 0.0394,
+      "setpiece": false
+     }
+    ],
+    "shots": 15,
+    "passes": 497,
+    "shots_by_type": {
+     "4": 2,
+     "5": 5,
+     "2": 4,
+     "1": 3,
+     "3": 1
+    },
+    "xg": 1.921,
+    "ft_phases": 79,
+    "crosses": 34,
+    "crosses_completed": 5,
+    "crosses_open_play": 24,
+    "crosses_open_play_completed": 5,
+    "corners": 9,
+    "possession_frames": 12441,
+    "score_state_phases": {
+     "同点": 15,
+     "リード": 90
+    },
+    "score_state_shots": {
+     "同点": 4,
+     "リード": 11
+    },
+    "possession_pct": 55.1
+   },
+   "相手": {
+    "goals": 0,
+    "goal_scenes": [],
+    "shots": 7,
+    "passes": 556,
+    "shots_by_type": {
+     "2": 3,
+     "5": 2,
+     "4": 2
+    },
+    "xg": 0.626,
+    "ft_phases": 60,
+    "crosses": 13,
+    "crosses_completed": 2,
+    "crosses_open_play": 6,
+    "crosses_open_play_completed": 2,
+    "corners": 5,
+    "possession_frames": 10118,
+    "score_state_phases": {
+     "同点": 14,
+     "ビハインド": 85
+    },
+    "score_state_shots": {
+     "同点": 1,
+     "ビハインド": 6
+    },
+    "possession_pct": 44.9
+   }
+  },
+  "time_bands": [
+   {
+    "band": "0〜15分",
+    "nojima_possession_pct": 46.6,
+    "frames": 3600
+   },
+   {
+    "band": "15〜30分",
+    "nojima_possession_pct": 58.7,
+    "frames": 3600
+   },
+   {
+    "band": "30〜45分",
+    "nojima_possession_pct": 55.8,
+    "frames": 3600
+   },
+   {
+    "band": "45〜60分",
+    "nojima_possession_pct": 55.3,
+    "frames": 4402
+   },
+   {
+    "band": "60〜75分",
+    "nojima_possession_pct": 54.9,
+    "frames": 3600
+   },
+   {
+    "band": "75〜90分（延長分含む）",
+    "nojima_possession_pct": 58.6,
+    "frames": 4787
+   }
+  ],
+  "load": {
+   "ノジマ": [],
+   "相手": []
+  },
+  "unmeasurable": [
+   "決定機数: 測れない。公式スタッツ画面の表示が正で、.fmlensだけでは数えない（V3。--clear-chances で公式値を渡した場合だけ記録する）",
+   "枠内シュート: 測れない。シュート種別2〜5の内訳定義が正本（FORMAT.md／fmlens_metrics.py）に無いため、種別別の本数だけ出す",
+   "終了時コンディション: 測れない。パーサーが読むフレームに無い（選手スタッツ画面が別途必要）",
+   "実際のスタメン・控え・交代の確定: フレーム在場からの推定まで。控えで出なかった選手は.fmlensに出ない（布陣画面が必要）",
+   "選手位置データ: この .fmlens には選手位置が記録されていない（全フレーム0人）。位置依存の指標（出場・負荷表、エリア内人数、受領位置）は測れない。イベント・ボール由来の基本量のみ集計した"
+  ]
+ },
+ "v1": {
+  "goal_routes": [],
+  "goals": 0,
+  "central3_goals": 0,
+  "central3_share_pct": null,
+  "cross_summary": {
+   "total": 6,
+   "completed": 2,
+   "rate_pct": 33.3,
+   "by_lane": {
+    "右ワイド": 4,
+    "左ワイド": 2
+   }
+  },
+  "crosses": [
+   {
+    "clock": "38:44",
+    "player": "slot?/pid2000498896",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -20.32,
+    "kicked_depth_m": 22.89,
+    "height_m": 0.02,
+    "height_class": "ローボール",
+    "completed": true,
+    "receiver": "slot?/pid2000230779",
+    "att_box": 0,
+    "def_box": 0
+   },
+   {
+    "clock": "59:07",
+    "player": "slot?/pid2000163813",
+    "kicked_lane5": "左ワイド",
+    "kicked_lx": 30.0,
+    "kicked_depth_m": 16.66,
+    "height_m": 2.61,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 0,
+    "def_box": 0
+   },
+   {
+    "clock": "71:51",
+    "player": "slot?/pid2000163813",
+    "kicked_lane5": "左ワイド",
+    "kicked_lx": 33.93,
+    "kicked_depth_m": 24.0,
+    "height_m": 5.32,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 0,
+    "def_box": 0
+   },
+   {
+    "clock": "75:25",
+    "player": "slot?/pid2000387727",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -31.68,
+    "kicked_depth_m": 20.31,
+    "height_m": 3.8,
+    "height_class": "ハイボール",
+    "completed": true,
+    "receiver": "slot?/pid2000454785",
+    "att_box": 0,
+    "def_box": 0
+   },
+   {
+    "clock": "79:38",
+    "player": "slot?/pid2000454785",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -20.91,
+    "kicked_depth_m": 1.18,
+    "height_m": 1.44,
+    "height_class": "ミドルボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 0,
+    "def_box": 0
+   },
+   {
+    "clock": "93:03",
+    "player": "slot?/pid2000387727",
+    "kicked_lane5": "右ワイド",
+    "kicked_lx": -20.85,
+    "kicked_depth_m": 19.23,
+    "height_m": 4.52,
+    "height_class": "ハイボール",
+    "completed": false,
+    "receiver": null,
+    "att_box": 0,
+    "def_box": 0
+   }
+  ],
+  "cross_all_total": 13,
+  "cross_all_completed": 2,
+  "cross_definition_note": "材料側の画面スタッツの数え方とfmlens定義（受け手の有無）が一致するかは未確認。両定義を併記し混ぜない",
+  "caveat": "1試合分は記述。C-20の判定は候補台帳側の蓄積で扱う"
+ },
+ "v2": {
+  "status": "同定未了",
+  "slotwise": [],
+  "note": "Nishio同定未了（--roster 無し/一意でない）。スロット別に出す"
+ },
+ "v3": {
+  "clear_chances": null,
+  "clear_chances_status": "測れない: 決定機は公式スタッツ画面の表示が正で、.fmlensだけでは数えない",
+  "omiya_goals": 0,
+  "nojima_goals": 3,
+  "caveat": "対応の記録のみ。得点経路の内訳を分ける材料が無い限り決定力の評価に使わない"
+ },
+ "v4": {
+  "status": "同定未了",
+  "target_name": null,
+  "rows": [
+   {
+    "clock": "24:23",
+    "minute": 24.4,
+    "player": "slot?/pid2000371211",
+    "player_pid": 2000371211,
+    "kind": "キーパス",
+    "side": "右",
+    "lx": -24.61,
+    "depth_m": 12.68,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot?/pid2000230779",
+    "setpiece": false
+   },
+   {
+    "clock": "34:33",
+    "minute": 34.5,
+    "player": "slot?/pid2000371211",
+    "player_pid": 2000371211,
+    "kind": "キーパス",
+    "side": "右",
+    "lx": -32.12,
+    "depth_m": 16.71,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot?/pid2000230779",
+    "setpiece": false
+   },
+   {
+    "clock": "36:34",
+    "minute": 36.6,
+    "player": "slot?/pid2000371211",
+    "player_pid": 2000371211,
+    "kind": "キーパス",
+    "side": "右",
+    "lx": -25.11,
+    "depth_m": 9.74,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot?/pid2000358045",
+    "setpiece": false
+   },
+   {
+    "clock": "38:44",
+    "minute": 38.7,
+    "player": "slot?/pid2000498896",
+    "player_pid": 2000498896,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -20.32,
+    "depth_m": 22.89,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot?/pid2000230779",
+    "setpiece": false
+   },
+   {
+    "clock": "40:15",
+    "minute": 40.2,
+    "player": "slot?/pid2000230779",
+    "player_pid": 2000230779,
+    "kind": "キーパス",
+    "side": "右",
+    "lx": -15.25,
+    "depth_m": 10.29,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot?/pid2000231022",
+    "setpiece": false
+   },
+   {
+    "clock": "75:25",
+    "minute": 75.4,
+    "player": "slot?/pid2000387727",
+    "player_pid": 2000387727,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -31.68,
+    "depth_m": 20.31,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot?/pid2000454785",
+    "setpiece": false
+   },
+   {
+    "clock": "79:38",
+    "minute": 79.6,
+    "player": "slot?/pid2000454785",
+    "player_pid": 2000454785,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -20.91,
+    "depth_m": 1.18,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   },
+   {
+    "clock": "82:35",
+    "minute": 82.6,
+    "player": "slot?/pid2000387727",
+    "player_pid": 2000387727,
+    "kind": "キーパス",
+    "side": "右",
+    "lx": -22.47,
+    "depth_m": 25.41,
+    "final_third": true,
+    "completed": true,
+    "receiver": "slot?/pid2000454785",
+    "setpiece": false
+   },
+   {
+    "clock": "93:03",
+    "minute": 93.1,
+    "player": "slot?/pid2000387727",
+    "player_pid": 2000387727,
+    "kind": "クロス",
+    "side": "右",
+    "lx": -20.85,
+    "depth_m": 19.23,
+    "final_third": true,
+    "completed": false,
+    "receiver": null,
+    "setpiece": false
+   }
+  ],
+  "slotwise_right_ft": [
+   {
+    "player": "slot?/pid2000371211",
+    "total": 3,
+    "completed": 3,
+    "crosses": 0,
+    "key_passes": 3
+   },
+   {
+    "player": "slot?/pid2000387727",
+    "total": 3,
+    "completed": 2,
+    "crosses": 2,
+    "key_passes": 1
+   },
+   {
+    "player": "slot?/pid2000498896",
+    "total": 1,
+    "completed": 1,
+    "crosses": 1,
+    "key_passes": 0
+   },
+   {
+    "player": "slot?/pid2000230779",
+    "total": 1,
+    "completed": 1,
+    "crosses": 0,
+    "key_passes": 1
+   },
+   {
+    "player": "slot?/pid2000454785",
+    "total": 1,
+    "completed": 0,
+    "crosses": 1,
+    "key_passes": 0
+   }
+  ],
+  "note": "対象選手は先発発表で固定してから名簿へ入れる。不確定は不確定のまま扱う"
+ },
+ "v5": {
+  "status": "不採用",
+  "note": "不採用のため集計対象外"
+ },
+ "v6": {
+  "status": "不採用",
+  "note": "不採用のため集計対象外"
+ },
+ "prediction_materials": {
+  "source": "match-sheet.md 検証1〜6（Q-250棚卸しの文言どおり）",
+  "v1_material": "直近7試合で15得点、中央3人で11/15。クロス成功率は18%以下が5試合（画面スタッツの数え方）",
+  "v1_this_match": {
+   "goals": 0,
+   "central3_goals": 0,
+   "cross_rate_fmlens_pct": 33.3,
+   "cross_completed": 2,
+   "cross_total": 6
+  },
+  "v2_material": "Nishioは先発0回・交代出場14回で今季3得点、直近7試合でも交代出場から2得点（90分・90+2分）",
+  "v2_this_match": {
+   "status": "同定未了"
+  },
+  "v3_material": "直近リーグ5試合のうち決定機0が3試合、その3試合で計5得点",
+  "v3_this_match": {
+   "clear_chances": null,
+   "omiya_goals": 0
+  },
+  "v4_material": "Oshima不在／Uzawa未確定。対象選手は先発発表で固定する",
+  "v4_this_match": {
+   "status": "同定未了",
+   "target_name": null
+  },
+  "v5_v6": "戦術提案候補1・2は採用した場合のみ集計（不採用なら対象外）",
+  "note": "1試合分は記述。群間差や設定変更の判定には使わない（決定C）"
+ },
+ "recheck_list": [
+  "同定未了: Nishio／Kadowaki／Čule／Hasuwa。実スタメン画面と.fmlensのスロット/並びを突き合わせて --roster（pid推奨）を作り再実行する",
+  "V4の対象選手が未指定。先発発表で右サイドの実配置を確定させ、--v4-target か roster の _v4_target で固定してから再実行する",
+  "V3の決定機数は公式スタッツ画像が届けば --clear-chances で公式値を記録する（.fmlensでは数えない）",
+  "V5・V6は戦術提案候補1・2を採用したかどうかの一言が前提。採用した場合は--adopted-candidate1／--adopted-candidate2 を付けて再実行する",
+  "V1のクロス成功率は材料側（画面スタッツ）とfmlens定義の一致を流し込み前に確認する。一致しなければ両定義を併記し混ぜない",
+  "実際のスタメン＋控え・交代（時刻・選手）は布陣／選手スタッツ画面が正。フレーム在場は推定まで",
+  "空中戦・枠内シュート・終了時コンディションは.fmlensで測れない（factsの測れない分）。スタッツ画面で補うか欄を落とす"
+ ]
+}
