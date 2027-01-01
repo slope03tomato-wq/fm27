@@ -1,2 +1,4 @@
-
 __pycache__/
+*.pyc
+*.log
+!seasons/**/q147-logs/*.log
