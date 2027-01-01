@@ -1,0 +1,322 @@
+[
+ {
+  "id": 2000496094,
+  "name": "Miku Shimizu",
+  "team": "away",
+  "pos_tag": "GK",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": -0.04,
+  "avg_length": -45.54
+ },
+ {
+  "id": 2000232053,
+  "name": "Makoto Hasuwa",
+  "team": "away",
+  "pos_tag": "DC",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": 6.6,
+  "avg_length": -18.92
+ },
+ {
+  "id": 2000334884,
+  "name": "Ayuko Onuma",
+  "team": "away",
+  "pos_tag": "DC",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": -7.37,
+  "avg_length": -18.81
+ },
+ {
+  "id": 2000457990,
+  "name": "Iku Tsukiji",
+  "team": "away",
+  "pos_tag": "DL",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": -19.04,
+  "avg_length": -13.29
+ },
+ {
+  "id": 2000333926,
+  "name": "Uno Shiragaki",
+  "team": "away",
+  "pos_tag": "DC",
+  "starter": true,
+  "frames": 18101,
+  "avg_width": 12.86,
+  "avg_length": -11.68
+ },
+ {
+  "id": 2000406293,
+  "name": "Ena Ochiai",
+  "team": "away",
+  "pos_tag": "DR",
+  "starter": true,
+  "frames": 15260,
+  "avg_width": 0.83,
+  "avg_length": -11.2
+ },
+ {
+  "id": 2000152715,
+  "name": "Alana Murphy",
+  "team": "away",
+  "pos_tag": "DM",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": -6.37,
+  "avg_length": -6.54
+ },
+ {
+  "id": 2000170153,
+  "name": "Miku Kojima",
+  "team": "away",
+  "pos_tag": "MR",
+  "starter": true,
+  "frames": 15260,
+  "avg_width": 19.81,
+  "avg_length": 0.66
+ },
+ {
+  "id": 2000224241,
+  "name": "Sanne Lekven",
+  "team": "away",
+  "pos_tag": "AML",
+  "starter": true,
+  "frames": 18101,
+  "avg_width": -18.7,
+  "avg_length": 1.0
+ },
+ {
+  "id": 2000334906,
+  "name": "Yuki Ogawa",
+  "team": "away",
+  "pos_tag": "AMC",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": 1.45,
+  "avg_length": 2.48
+ },
+ {
+  "id": 2000224135,
+  "name": "Agnete Nielsen",
+  "team": "away",
+  "pos_tag": "ST",
+  "starter": true,
+  "frames": 20602,
+  "avg_width": -0.72,
+  "avg_length": 9.78
+ },
+ {
+  "id": 2000436713,
+  "name": "Wakana Onishi",
+  "team": "away",
+  "pos_tag": "DR",
+  "starter": false,
+  "frames": 4784,
+  "avg_width": 16.0,
+  "avg_length": -12.65
+ },
+ {
+  "id": 2000406863,
+  "name": "Ririka Nedu",
+  "team": "away",
+  "pos_tag": "DM",
+  "starter": false,
+  "frames": 7625,
+  "avg_width": 8.09,
+  "avg_length": -4.45
+ },
+ {
+  "id": 2000377506,
+  "name": "Bea Vélez",
+  "team": "away",
+  "pos_tag": "ST",
+  "starter": false,
+  "frames": 2283,
+  "avg_width": -1.82,
+  "avg_length": -0.45
+ },
+ {
+  "id": 2000203473,
+  "name": "Raquel Morcillo",
+  "team": "away",
+  "pos_tag": "AML",
+  "starter": false,
+  "frames": 4784,
+  "avg_width": -15.56,
+  "avg_length": 2.43
+ },
+ {
+  "id": 2000568294,
+  "name": "Mai Kokubo",
+  "team": "away",
+  "pos_tag": "AMR",
+  "starter": false,
+  "frames": 7625,
+  "avg_width": 18.96,
+  "avg_length": 4.15
+ },
+ {
+  "id": 2000230459,
+  "name": "Uruha Iwasaki",
+  "team": "home",
+  "pos_tag": "GK",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": 0.32,
+  "avg_length": -43.86
+ },
+ {
+  "id": 2000341681,
+  "name": "Daria Sokołowska",
+  "team": "home",
+  "pos_tag": "DC",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": 6.4,
+  "avg_length": -13.47
+ },
+ {
+  "id": 2000333853,
+  "name": "Riko Tsutsui",
+  "team": "home",
+  "pos_tag": "DC",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": -5.68,
+  "avg_length": -13.32
+ },
+ {
+  "id": 2000231621,
+  "name": "Namie Shimabukuro",
+  "team": "home",
+  "pos_tag": "WBR",
+  "starter": true,
+  "frames": 14574,
+  "avg_width": 18.57,
+  "avg_length": -8.48
+ },
+ {
+  "id": 2000580551,
+  "name": "Nonoka Nagao",
+  "team": "home",
+  "pos_tag": "DL",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": -17.77,
+  "avg_length": -6.74
+ },
+ {
+  "id": 2000501451,
+  "name": "Patrícia Barreiros",
+  "team": "home",
+  "pos_tag": "DM",
+  "starter": true,
+  "frames": 14574,
+  "avg_width": 0.01,
+  "avg_length": -2.78
+ },
+ {
+  "id": 2000458856,
+  "name": "Yuna Hazekawa",
+  "team": "home",
+  "pos_tag": "MC",
+  "starter": true,
+  "frames": 13009,
+  "avg_width": -5.2,
+  "avg_length": 3.37
+ },
+ {
+  "id": 2000499814,
+  "name": "Yua Sasai",
+  "team": "home",
+  "pos_tag": "MC",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": 5.99,
+  "avg_length": 5.13
+ },
+ {
+  "id": 2000436715,
+  "name": "Moe Tomoe",
+  "team": "home",
+  "pos_tag": "ST",
+  "starter": true,
+  "frames": 17195,
+  "avg_width": 17.39,
+  "avg_length": 7.99
+ },
+ {
+  "id": 2000257160,
+  "name": "Emma Viklund",
+  "team": "home",
+  "pos_tag": "AML",
+  "starter": true,
+  "frames": 17195,
+  "avg_width": -12.87,
+  "avg_length": 10.5
+ },
+ {
+  "id": 2000335276,
+  "name": "Mayu Otake",
+  "team": "home",
+  "pos_tag": "GK",
+  "starter": true,
+  "frames": 22885,
+  "avg_width": 0.27,
+  "avg_length": 11.02
+ },
+ {
+  "id": 2000335272,
+  "name": "Aki Kiryu",
+  "team": "home",
+  "pos_tag": "WBR",
+  "starter": false,
+  "frames": 8311,
+  "avg_width": 15.32,
+  "avg_length": -9.49
+ },
+ {
+  "id": 2000444084,
+  "name": "Momo Nakao",
+  "team": "home",
+  "pos_tag": "MC",
+  "starter": false,
+  "frames": 8311,
+  "avg_width": -0.51,
+  "avg_length": -7.69
+ },
+ {
+  "id": 2000232058,
+  "name": "Miho Kamogawa",
+  "team": "home",
+  "pos_tag": "AMC",
+  "starter": false,
+  "frames": 9876,
+  "avg_width": -6.48,
+  "avg_length": -0.03
+ },
+ {
+  "id": 2000489162,
+  "name": "Yurara Hamada",
+  "team": "home",
+  "pos_tag": "AMR",
+  "starter": false,
+  "frames": 5690,
+  "avg_width": -13.87,
+  "avg_length": 6.8
+ },
+ {
+  "id": 2000489017,
+  "name": "Kanami Shinbori",
+  "team": "home",
+  "pos_tag": "ST",
+  "starter": false,
+  "frames": 5690,
+  "avg_width": 15.5,
+  "avg_length": 8.72
+ }
+]
