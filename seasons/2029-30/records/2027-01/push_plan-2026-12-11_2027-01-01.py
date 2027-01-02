@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# 記録: 2026-12-11〜2027-01-01 の配置判定の記録（旧 common/continuous-background/push_plan.py）
+# 現行の配置規則の正本は common/REPO-RULES.md、機械判定は common/tools/repo-check.py。本ファイルは経緯の記録で、現行判定には使わない。
 """GitHubプッシュ直前再集計と分割計画（配置・除外規則の正本は本ファイル冒頭）。
 
 2026-12-11 夜ルーティン決定4・承認束23/24で新規作成。ミラー

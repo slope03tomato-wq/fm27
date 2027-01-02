@@ -11,7 +11,7 @@
 | [football-technique-map/](football-technique-map/) | サッカー技術マップ（技術の体系と辞書の接続） |
 | [assets/](assets/) | アニメーション形式などの共通アセット |
 | [tools/](tools/) | fmlens リプレイ等の共通ツール |
-| [continuous-background/](continuous-background/) | バックグラウンド運用の台帳と道具（キュー queue.json／queue.py、配置規則 push_plan.py、大きなJSON復元 large-json-restore.py、ルーティン生成物） |
+| [continuous-background/](continuous-background/) | バックグラウンド運用の台帳と道具（キュー queue.json／queue.py、大きなJSON復元 large-json-restore.py、ルーティン生成物） |
 | [repo-reorganization-2026-12-15/](repo-reorganization-2026-12-15/) | 2026-12-15のリポジトリ整理の計画と作業報告 |
 | ai-manager-operations.md／ai-manager-career.md | Muse監督別キャリアの運用メモ |
 | small-tasks-procedures.md | 小さな繰り返し作業の手順書 |
