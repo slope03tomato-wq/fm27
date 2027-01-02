@@ -39,7 +39,7 @@ Football Manager 27でノジマステラ神奈川相模原（WEリーグ）を�
   [seasons/2029-30/records/2026-12/large-json-transfer-2026-12-12.md](seasons/2029-30/records/2026-12/large-json-transfer-2026-12-12.md)。
 - ファイルの置き場は [INDEX.md](INDEX.md) の配置規則と、`common/REPO-RULES.md` と `common/tools/repo-check.py` の機械判定が正本。
 - ファイル構成の棚卸しと見直しの記録は
-  [seasons/2029-30/records/file-structure-inventory-2026-12-12.md](seasons/2029-30/records/file-structure-inventory-2026-12-12.md)、
+  [seasons/2029-30/records/2026-12/file-structure-inventory-2026-12-12.md](seasons/2029-30/records/2026-12/file-structure-inventory-2026-12-12.md)、
   2026-12-15の整理の報告は [common/repo-reorganization-2026-12-15/report.md](common/repo-reorganization-2026-12-15/report.md)。
 
 ## その他
