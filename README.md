@@ -10,7 +10,7 @@ Football Manager 27でノジマステラ神奈川相模原（WEリーグ）を�
 | 知りたいこと | 場所 |
 |---|---|
 | 全体の構造・正本の所在 | [INDEX.md](INDEX.md) |
-| 今の課題一覧（未解決の項目） | [seasons/2029-30/records/2026-12/unresolved-items-2026-12-09.md](seasons/2029-30/records/2026-12/unresolved-items-2026-12-09.md)（表1つだけ） |
+| 今の課題一覧（未解決の項目） | [seasons/2029-30/unresolved-items-2026-12-09.md](seasons/2029-30/unresolved-items-2026-12-09.md)（表1つだけ） |
 | 項目ごとの詳しい検証 | [seasons/2029-30/unresolved-reports-2026-12-10/](seasons/2029-30/unresolved-reports-2026-12-10/) |
 | すぐ考察を出せるデータの索引 | [seasons/2029-30/analysis-data-index.md](seasons/2029-30/analysis-data-index.md) |
 | 自チームと相手チームのシート | [seasons/2029-30/teams/](seasons/2029-30/teams/) |
@@ -34,12 +34,12 @@ Football Manager 27でノジマステラ神奈川相模原（WEリーグ）を�
 
 - テンプレート類は `common/templates/` の1か所にだけ置く。シーズン側に複製を作らない。
 - ゲームモデル文書（game-model.md 等）はテンプレートではなく今季の文書で、
-  `seasons/2029-30/game-model/` に置いてある（索引で読み分ける）。
+  `seasons/2029-30/templates/` に置いてある（索引で読み分ける）。
 - 大きなJSONの明細は gzip＋base64 のテキストで置くことがある。戻し方は
-  [seasons/2029-30/records/2026-12/large-json-transfer-2026-12-12.md](seasons/2029-30/records/2026-12/large-json-transfer-2026-12-12.md)。
-- ファイルの置き場は [INDEX.md](INDEX.md) の配置規則と、`common/REPO-RULES.md` と `common/tools/repo-check.py` の機械判定が正本。
+  [seasons/2029-30/large-json-transfer-2026-12-12.md](seasons/2029-30/large-json-transfer-2026-12-12.md)。
+- ファイルの置き場は [INDEX.md](INDEX.md) の配置規則と、`common/continuous-background/push_plan.py` の機械判定が正本。
 - ファイル構成の棚卸しと見直しの記録は
-  [seasons/2029-30/records/2026-12/file-structure-inventory-2026-12-12.md](seasons/2029-30/records/2026-12/file-structure-inventory-2026-12-12.md)、
+  [seasons/2029-30/records/file-structure-inventory-2026-12-12.md](seasons/2029-30/records/file-structure-inventory-2026-12-12.md)、
   2026-12-15の整理の報告は [common/repo-reorganization-2026-12-15/report.md](common/repo-reorganization-2026-12-15/report.md)。
 
 ## その他

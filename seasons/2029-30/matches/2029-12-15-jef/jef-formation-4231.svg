@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1000" height="640" fill="#0B2535"/>
+<rect x="40" y="40" width="920" height="560" fill="#12344A" stroke="#8597B2" stroke-width="2"/>
+<line x1="500" y1="40" x2="500" y2="600" stroke="#8597B2" stroke-width="1.5"/>
+<circle cx="500" cy="320" r="70" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<rect x="40" y="170" width="130" height="300" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<rect x="830" y="170" width="130" height="300" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<rect x="40" y="245" width="48" height="150" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<rect x="912" y="245" width="48" height="150" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#C49363"/></marker></defs>
+<g font-size="15" fill="#E8EEF4" text-anchor="middle">
+<!-- GK -->
+<circle cx="100" cy="320" r="17" fill="#C49363"/><text x="100" y="296" fill="#8597B2" font-size="12">GK</text><text x="100" y="358">Shimizu</text>
+<!-- back 4 -->
+<circle cx="255" cy="105" r="17" fill="#C49363"/><text x="255" y="81" fill="#8597B2" font-size="12">RB</text><text x="255" y="143">Shiragaki</text>
+<circle cx="228" cy="262" r="17" fill="#C49363"/><text x="228" y="238" fill="#8597B2" font-size="12">CB</text><text x="228" y="300">Hasuwa</text>
+<circle cx="228" cy="392" r="17" fill="#C49363"/><text x="228" y="368" fill="#8597B2" font-size="12">CB</text><text x="228" y="430">Onuma</text>
+<circle cx="255" cy="540" r="17" fill="#C49363"/><text x="255" y="516" fill="#8597B2" font-size="12">LB</text><text x="255" y="578">Tsukiji</text>
+<!-- double pivot -->
+<circle cx="405" cy="225" r="17" fill="#C49363"/><text x="405" y="201" fill="#8597B2" font-size="12">DM</text><text x="405" y="263">Ochiai</text>
+<circle cx="405" cy="415" r="17" fill="#C49363"/><text x="405" y="391" fill="#8597B2" font-size="12">DM</text><text x="405" y="453">Murphy</text>
+<!-- line of 3 -->
+<circle cx="600" cy="105" r="17" fill="#C49363"/><text x="600" y="81" fill="#8597B2" font-size="12">RW</text><text x="600" y="143">Kojima</text>
+<circle cx="620" cy="320" r="17" fill="#C49363"/><text x="620" y="296" fill="#8597B2" font-size="12">AMC</text><text x="620" y="358">Ogawa</text>
+<circle cx="600" cy="540" r="17" fill="#C49363"/><text x="600" y="516" fill="#8597B2" font-size="12">LW</text><text x="600" y="578">Lekven</text>
+<!-- ST -->
+<circle cx="800" cy="320" r="17" fill="#C49363"/><text x="800" y="296" fill="#8597B2" font-size="12">ST</text><text x="800" y="358">Nielsen</text>
+</g>
+<g stroke="#C49363" stroke-width="2.5" fill="none">
+<path d="M272,540 L345,540" marker-end="url(#ar)"/>
+<path d="M617,105 L690,105" marker-end="url(#ar)"/>
+<path d="M640,300 L700,255" marker-end="url(#ar)"/>
+<path d="M817,320 L880,320" marker-end="url(#ar)"/>
+</g>
+</svg>

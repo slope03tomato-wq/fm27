@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1000" height="620" fill="#0B2535"/>
+<rect x="30" y="30" width="940" height="560" fill="#12344A" stroke="#8597B2" stroke-width="2"/>
+<circle cx="330" cy="310" r="105" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<line x1="330" y1="30" x2="330" y2="590" stroke="#8597B2" stroke-width="1.5"/>
+<rect x="760" y="130" width="210" height="360" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<defs>
+<marker id="aw2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#E8EEF4"/></marker>
+<marker id="ag2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#C49363"/></marker>
+</defs>
+<g font-size="15" text-anchor="middle">
+<!-- Murphy (JEF) -->
+<circle cx="215" cy="310" r="17" fill="#C49363"/><text x="215" y="280" fill="#8597B2" font-size="12">DM</text><text x="215" y="348" fill="#E8EEF4">Murphy</text>
+<!-- Ogawa (JEF) -->
+<circle cx="520" cy="310" r="17" fill="#C49363"/><text x="520" y="280" fill="#8597B2" font-size="12">AMC</text><text x="520" y="348" fill="#E8EEF4">Ogawa</text>
+<!-- Nielsen (JEF) -->
+<circle cx="760" cy="240" r="17" fill="#C49363"/><text x="760" y="210" fill="#8597B2" font-size="12">ST</text><text x="760" y="278" fill="#E8EEF4">Nielsen</text>
+<!-- Barreiros (Nojima) -->
+<circle cx="445" cy="180" r="17" fill="#E8EEF4"/><text x="445" y="150" fill="#8597B2" font-size="12">DM</text><text x="445" y="218" fill="#E8EEF4">Barreiros</text>
+<!-- Hazekawa (Nojima) -->
+<circle cx="445" cy="440" r="17" fill="#E8EEF4"/><text x="445" y="410" fill="#8597B2" font-size="12">DM</text><text x="445" y="478" fill="#E8EEF4">Hazekawa</text>
+<!-- Sokolowska (Nojima) -->
+<circle cx="700" cy="420" r="17" fill="#E8EEF4"/><text x="700" y="390" fill="#8597B2" font-size="12">CB</text><text x="700" y="458" fill="#E8EEF4">Sokolowska</text>
+</g>
+<g fill="none" stroke-width="2.5">
+<path d="M235,310 L495,310" stroke="#C49363" stroke-dasharray="7 6" marker-end="url(#ag2)"/>
+<path d="M540,295 L725,255" stroke="#C49363" stroke-dasharray="7 6" marker-end="url(#ag2)"/>
+<path d="M455,197 L495,268" stroke="#E8EEF4" marker-end="url(#aw2)"/>
+<path d="M455,423 L495,352" stroke="#E8EEF4" marker-end="url(#aw2)"/>
+</g>
+</svg>

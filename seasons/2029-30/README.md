@@ -59,4 +59,4 @@
 | `angle-recheck-2026-12-10/` | 角度・左右の再検証（2026-12-10、F-05／T-06の角度集計スクリプトと明細）の記録 |
 
 迷ったら [analysis-data-index.md](analysis-data-index.md) が項目番号から明細へ引ける正本の索引。
-置き場の規則は [../../common/REPO-RULES.md](../../common/REPO-RULES.md)、機械判定は `common/tools/repo-check.py` が正本（旧 push_plan.py は records/2027-01/ に記録として保存）。
+置き場の機械判定は `common/continuous-background/push_plan.py` が正本。

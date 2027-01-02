@@ -1,410 +1,483 @@
-<!DOCTYPE html><html lang='ja'><head><meta charset='utf-8'><style>
-@page { size: 1920px 1080px; margin: 0; }
-* { margin:0; padding:0; box-sizing:border-box; }
-body { font-family:'Noto Sans CJK JP',sans-serif; background:#0B2535; }
-.slide { width:1920px; height:1080px; page-break-after:always; position:relative; overflow:hidden;
-  background:linear-gradient(135deg,#0B2535 0%,#0E2E42 60%,#12344A 100%); color:#E8EEF4; padding:64px 84px; }
-.slide:last-child { page-break-after:auto; }
-.kicker { color:#C49363; font-size:24px; letter-spacing:4px; font-weight:700; margin-bottom:18px; }
-h1.title { font-size:58px; line-height:1.25; font-weight:900; color:#FFFFFF; }
-h1.title .gold { color:#C49363; }
-.rule { width:180px; height:6px; background:#C49363; margin:26px 0 34px 0; }
-.bullets { list-style:none; }
-.bullets li { font-size:34px; line-height:1.5; margin-bottom:22px; padding-left:34px; position:relative; color:#DCE6EF; }
-.bullets li::before { content:''; position:absolute; left:0; top:20px; width:16px; height:16px; background:#C49363; }
-.bullets li b { color:#FFFFFF; }
-.bullets li .rank { color:#C49363; font-weight:700; }
-.small { font-size:26px; color:#8597B2; line-height:1.55; }
-.foot { position:absolute; left:84px; right:84px; bottom:44px; font-size:22px; color:#8597B2; border-top:1px solid #2A4A61; padding-top:16px; }
-.pageno { position:absolute; right:84px; top:64px; font-size:22px; color:#8597B2; }
-.decision { background:#C49363; color:#0B2535; border-radius:14px; padding:30px 38px; margin-bottom:30px; }
-.decision .dlabel { font-size:24px; font-weight:900; letter-spacing:2px; margin-bottom:8px; }
-.decision .dtext { font-size:38px; font-weight:900; line-height:1.4; }
-.uncertain { border-left:6px solid #D64541; background:rgba(214,69,65,.12); padding:18px 26px; font-size:26px; line-height:1.5; color:#F2D7D5; margin-top:28px; }
-.kpis { display:flex; gap:28px; margin:36px 0 8px 0; }
-.kpi { flex:1; background:#12344A; border:2px solid #2A4A61; border-top:8px solid #C49363; border-radius:12px; padding:28px 30px; }
-.kpi .kv { font-size:76px; font-weight:900; color:#FFFFFF; line-height:1.05; }
-.kpi .kv small { font-size:30px; color:#8597B2; font-weight:700; }
-.kpi .kl { font-size:27px; color:#B9C9D8; margin-top:8px; line-height:1.4; }
-table.data { width:100%; border-collapse:collapse; font-size:29px; margin-top:8px; }
-table.data th { background:#12344A; color:#C49363; padding:16px 18px; text-align:left; font-size:26px; border-bottom:3px solid #C49363; }
-table.data td { padding:16px 18px; border-bottom:1px solid #2A4A61; color:#DCE6EF; }
-table.data td b { color:#fff; }
-.bars { margin-top:30px; }
-.bar-row { display:flex; align-items:center; margin-bottom:16px; font-size:27px; }
-.bar-row .bl { width:340px; color:#B9C9D8; }
-.bar-row .track { flex:1; background:#12344A; height:38px; border-radius:6px; position:relative; }
-.bar-row .fill { height:38px; border-radius:6px; }
-.bar-row .bv { width:130px; text-align:right; font-weight:900; color:#fff; font-size:30px; }
-.figwrap { background:#081C29; border:2px solid #2A4A61; border-radius:12px; padding:18px; }
-.figwrap svg { width:100%; height:auto; display:block; }
-.avgwrap svg { width:100%; height:auto; display:block; }
-.figcap { font-size:24px; color:#C49363; margin-top:14px; font-weight:700; }
-.figcap .basis { color:#8597B2; font-weight:400; }
-.split { display:flex; gap:44px; }
-.split .left { flex:1.05; } .split .right { flex:1; }
-.chips { display:flex; gap:16px; flex-wrap:wrap; margin-top:10px; }
-.chip { background:#12344A; border:1px solid #2A4A61; border-radius:999px; padding:12px 24px; font-size:27px; color:#DCE6EF; }
-.chip b { color:#fff; } .chip .win{color:#7FD08C;font-weight:900;} .chip .lose{color:#D64541;font-weight:900;}
-.bigcenter { text-align:center; }
-.cover-sub { font-size:40px; color:#B9C9D8; line-height:1.6; }
-.cover-meta { margin-top:56px; font-size:30px; color:#8597B2; line-height:1.7; }
-.vgrid { display:flex; flex-wrap:wrap; gap:26px; margin-top:10px; } .vcard { width:47%; }
-.vcard { background:#12344A; border:2px solid #2A4A61; border-left:8px solid #C49363; border-radius:10px; padding:24px 28px; }
-.vcard .vh { font-size:32px; font-weight:900; color:#fff; margin-bottom:8px; }
-.vcard .vb { font-size:26px; color:#B9C9D8; line-height:1.5; }
-.motto { font-size:44px; line-height:1.75; color:#E8EEF4; font-weight:700; }
-.motto b { color:#C49363; }
-</style></head><body><section class="slide"><div class="pageno">1 / 20</div>
-<div style="margin-top:150px"><div class="kicker">PRE-MATCH PRESENTATION</div>
-<h1 class="title" style="font-size:96px;line-height:1.3">千葉は回す、<br>ぼくたちは<span class="gold">仕留める</span></h1>
-<div class="rule"></div>
-<div class="cover-sub">2029-12-15 クラシエカップ・ノックアウト、アウェイ<br>ジェフ千葉レディース戦 試合前分析</div>
-<div class="cover-meta">ノジマステラ｜相手は今季リーグで最もパスを回し、失点が最も少ないチーム。<br>持たれる試合を、中央圧縮と低クロス／カットバックの質で制する設計を示す。</div>
-</div><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">2 / 20</div><div class="kicker">結論</div><h1 class="title">持たれることは<span class='gold'>負け筋ではない</span></h1><div class="rule"></div>
-<div class="decision"><div class="dlabel">決めてほしいこと</div><div class="dtext">千葉の保持を止めにいくか、持たせて低クロス／カットバックで崩すか</div></div>
-<ul class="bullets">
-<li>パス試行 <b>713.9</b>/試合 <span class="rank">（1/12位）</span>・成功率 <b>91.68%</b> <span class="rank">（2/12位）</span>：リーグで最も回すチーム</li>
-<li>失点 <b>0.7</b>/試合でリーグ最少、だが守備能力値は下位（ポジショニング12/12位・タックル12/12位）</li>
-<li>低得点の接戦予想、判定は検証ポイント（V1〜V4）で行う</li>
-</ul>
-<div class="uncertain">不確実性：予想布陣の全容とキープレーヤー能力値は未確定で、根拠はリーグ10試合分、直接対戦2試合、カップ6試合再計算が上限。</div><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">3 / 20</div><div class="kicker">相手の立ち位置</div><h1 class="title">リーグ2位、カップも<span class='gold'>無敗</span></h1><div class="rule"></div>
-<ul class="bullets">
-<li>リーグ：第11節終了時点で千葉 <b>2位・勝点25</b>、8勝1分2敗（首位INAC27、3位ベレーザ24、ノジマ4位21）</li>
-<li>カップ：6試合 <b>1勝5分0敗で無敗</b>、通常換算8点（公式勝点はPK戦記録が無く確定不可）</li>
-</ul>
-<div class="chips">
-<span class="chip">11-04 浦和 <b>2-1</b> <span class="win">勝</span></span>
-<span class="chip">11-10 仙台 <b>1-0</b> <span class="win">勝</span></span>
-<span class="chip">11-17 ベレーザ <b>0-1</b> <span class="lose">敗</span></span>
-<span class="chip">11-21 セレッソ <b>3-1</b> <span class="win">勝</span></span>
-<span class="chip">11-24 長野 <b>2-1</b> <span class="win">勝</span></span>
-<span class="chip">直近5試合（リーグ） <b>4勝1敗</b>、8得点4失点</span>
-</div>
-<div class="kpis">
-<div class="kpi"><div class="kv">1.3<small> /試合</small></div><div class="kl">得点（6/12位）</div></div>
-<div class="kpi"><div class="kv">1.0</div><div class="kl">xG（7/12位）</div></div>
-<div class="kpi"><div class="kv">0.7<small> /試合</small></div><div class="kl">失点（リーグ最少）</div></div>
-<div class="kpi"><div class="kv">2.0</div><div class="kl">決定機創出（8/12位）</div></div>
-</div>
-<p class="small">KPIはいずれもリーグ10試合分母。リーグとカップの分母は混ぜない。</p><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">4 / 20</div><div class="kicker">前回対戦</div><h1 class="title">xGで上回っても<span class='gold'>未勝利</span></h1><div class="rule"></div>
-<table class="data">
-<tr><th>試合</th><th>ポゼッション（ノジマ-千葉）</th><th>xG</th><th>決定機</th><th>クロス成功/試行</th><th>前進パス</th><th>最終3rdパス</th></tr>
-<tr><td><b>2029-10-13 カップ 1-1</b></td><td>44%-56%</td><td><b>1.87-1.05</b></td><td>2-0</td><td>2/30 - 3/20</td><td>56-39</td><td>118-71</td></tr>
-<tr><td><b>2029-10-31 リーグ 1-2敗</b></td><td>42%-58%</td><td><b>1.33-1.14</b></td><td>1-2</td><td>5/30 - 3/17</td><td>44-54</td><td>145-102</td></tr>
-</table>
-<div class="bars">
-<div class="bar-row"><div class="bl">10-13 ノジマ xG</div><div class="track"><div class="fill" style="width:93.5%;background:#C49363"></div></div><div class="bv">1.87</div></div>
-<div class="bar-row"><div class="bl">10-13 千葉 xG</div><div class="track"><div class="fill" style="width:52.5%;background:#8597B2"></div></div><div class="bv">1.05</div></div>
-<div class="bar-row"><div class="bl">10-31 ノジマ xG</div><div class="track"><div class="fill" style="width:66.5%;background:#C49363"></div></div><div class="bv">1.33</div></div>
-<div class="bar-row"><div class="bl">10-31 千葉 xG</div><div class="track"><div class="fill" style="width:57%;background:#8597B2"></div></div><div class="bv">1.14</div></div>
-</div>
-<p class="small">バーは同一尺度（0〜2.0）。2戦とも千葉が保持で上回りクロスは少ない。ノジマは作れているのに勝ち切れていない。数値はセーブ公式チームスタッツ。</p><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide" style="padding:44px 84px"><div class="pageno">5 / 20</div><div class="kicker">実測平均位置（2029-10-31）</div>
-<h1 class="title">千葉は<span class="gold">後ろ重心</span>で回す</h1><div class="rule"></div>
-<div class="avgwrap" style="width:930px;margin:0 auto;background:#fff;border-radius:12px;padding:10px"><svg xmlns="http://www.w3.org/2000/svg" width="1050" height="770" viewBox="0 0 1050 770"><rect width="100%" height="100%" fill="#ffffff"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="525.0" y="30" font-size="24" font-weight="bold" text-anchor="middle" fill="#0B2535">2029-10-31 リーグ ノジマ vs 千葉 平均位置図（fmlens実測）</text><g transform="translate(0,45)"><rect x="0.0" y="0" width="1050" height="680" fill="#f4f8f4" stroke="#333" stroke-width="2"/><line x1="525.0" y1="0" x2="525.0" y2="680" stroke="#333" stroke-width="2"/><circle cx="525.0" cy="340" r="91.5" fill="none" stroke="#333" stroke-width="2"/><rect x="0.0" y="138.4" width="162" height="403" fill="none" stroke="#333" stroke-width="2"/><rect x="0.0" y="248.4" width="55" height="183" fill="none" stroke="#333" stroke-width="2"/><rect x="888.0" y="138.4" width="162" height="403" fill="none" stroke="#333" stroke-width="2"/><rect x="995.0" y="248.4" width="55" height="183" fill="none" stroke="#333" stroke-width="2"/><circle cx="70" cy="340" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="70" y="378" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Shimizu</text><circle cx="336" cy="274" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="336" y="312" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Hasuwa</text><circle cx="337" cy="414" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="337" y="452" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Onuma</text><circle cx="392" cy="530" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="392" y="568" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Tsukiji</text><circle cx="408" cy="211" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="408" y="249" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Shiragaki</text><circle cx="413" cy="332" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="413" y="370" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Ochiai</text><circle cx="460" cy="404" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="460" y="442" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Murphy</text><circle cx="532" cy="142" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="532" y="180" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Kojima</text><circle cx="535" cy="527" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="535" y="565" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Lekven</text><circle cx="550" cy="326" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="550" y="364" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Ogawa</text><circle cx="623" cy="347" r="17" fill="#D64541" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="623" y="385" font-size="15" font-weight="bold" text-anchor="middle" fill="#D64541">Nielsen</text><circle cx="86" cy="337" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="86" y="375" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Iwasaki</text><circle cx="390" cy="276" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="390" y="314" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Sokolowska</text><circle cx="392" cy="397" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="392" y="435" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Tsutsui</text><circle cx="440" cy="154" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="440" y="192" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Shimabukuro</text><circle cx="458" cy="518" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="458" y="556" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Nagao</text><circle cx="497" cy="340" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="497" y="378" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Barreiros</text><circle cx="559" cy="392" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="559" y="430" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Hazekawa</text><circle cx="576" cy="280" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="576" y="318" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Sasai</text><circle cx="605" cy="166" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="605" y="204" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Tomoe</text><circle cx="630" cy="469" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="630" y="507" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Viklund</text><circle cx="635" cy="337" r="17" fill="#0B2535" stroke="#fff" stroke-width="2"/><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="635" y="375" font-size="15" font-weight="bold" text-anchor="middle" fill="#0B2535">Otake</text></g><text font-family="'Noto Sans CJK JP','Noto Serif CJK JP',sans-serif" x="20" y="750" font-size="14" fill="#333">● ノジマ（紺） ● 千葉（赤）。両軍とも攻撃方向を右に統一。先発11人の出場フレーム平均位置。出典: fmlens実測 2029-10-31（22,885フレーム）。Otakeの位置タグ異常（GK表記）はメタデータ側の誤りで、実座標はST。</text></svg></div>
-<p class="small" style="margin-top:12px;text-align:center;font-size:23px">根拠：2029-10-31リーグ戦のfmlens実測平均位置（模式図ではない）。千葉は3バック＋両WB、MurphyがDM、全体に自陣寄りの重心で保持を組み立てる。</p>
-<div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">6 / 20</div><div class="kicker">局面1｜保持</div><h1 class="title">量で支配し、少ないクロスを<span class='gold'>当てる</span></h1><div class="rule"></div>
-<div class="split"><div class="left"><ul class="bullets">
-<li>パス試行 <b>713.9</b>/試合 <span class="rank">（1/12位）</span>、成功率 <b>91.68%</b> <span class="rank">（2/12位）</span></li>
-<li>プログレッシブパス <b>52.6</b>/試合 <span class="rank">（4/12位）</span>で前進もする</li>
-<li>クロス試行 <b>17.5</b> <span class="rank">（11/12位）</span>と少ないが、成功率 <b>18.857%</b> <span class="rank">（3/12位）</span></li>
-<li>起点は保持そのもの。終わり方の質が高い</li>
-</ul></div><div class="right"><div class="figwrap"><svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
-<rect width="1000" height="620" fill="#0B2535"/>
-<text x="40" y="42" fill="white" font-size="28" font-family="sans-serif" font-weight="bold">図2 千葉保持 vs ノジマ非保持</text>
-<text x="40" y="72" fill="#C49363" font-size="17" font-family="sans-serif">模式図（平均位置の実測ではない）／赤=千葉 青=ノジマ／千葉の攻撃方向→右</text>
-<rect x="60" y="100" width="880" height="440" fill="#1d6b45" stroke="white" stroke-width="3"/>
-<line x1="500" y1="100" x2="500" y2="540" stroke="white" stroke-width="2"/>
-<circle cx="500" cy="320" r="65" fill="none" stroke="white" stroke-width="2"/>
-<rect x="60" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
-<rect x="810" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
-<text x="70" y="92" fill="white" font-size="15" font-family="sans-serif">自陣（左）</text>
-<text x="850" y="92" fill="white" font-size="15" font-family="sans-serif">敵陣（右）→ 攻撃方向</text>
-<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#FFD166"/></marker></defs>
-<line x1="456.00000000000006" y1="284.8" x2="588.0" y2="320.0" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<line x1="588.0" y1="320.0" x2="693.6" y2="320.0" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<circle cx="869.6" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="869.6" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
-<circle cx="764.0" cy="196.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="764.0" y="201.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
-<circle cx="781.6" cy="284.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="781.6" y="289.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
-<circle cx="781.6" cy="355.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="781.6" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
-<circle cx="764.0" cy="443.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="764.0" y="448.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
-<circle cx="640.8000000000001" cy="293.6" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="640.8000000000001" y="298.6" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
-<circle cx="640.8000000000001" cy="346.40000000000003" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="640.8000000000001" y="351.40000000000003" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
-<circle cx="570.4000000000001" cy="223.20000000000002" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="570.4000000000001" y="228.20000000000002" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">IH</text>
-<circle cx="570.4000000000001" cy="416.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="570.4000000000001" y="421.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">IH</text>
-<circle cx="456.00000000000006" cy="188.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="193.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
-<circle cx="456.00000000000006" cy="452.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="457.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
-<circle cx="130.4" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="130.4" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
-<circle cx="306.40000000000003" cy="179.2" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="184.2" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="271.20000000000005" cy="267.20000000000005" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="272.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="271.20000000000005" cy="372.8" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="377.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="306.40000000000003" cy="460.8" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="465.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="456.00000000000006" cy="284.8" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="289.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="456.00000000000006" cy="355.20000000000005" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="605.6" cy="188.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="605.6" y="193.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="588.0" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="588.0" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="605.6" cy="452.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="605.6" y="457.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="746.4000000000001" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="746.4000000000001" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
-<text x="40" y="575" fill="white" font-size="16" font-family="sans-serif">狙い：コンパクトなダブルピボット（UO-01・記述レベル）で中央を閉じ、サイドへ誘導</text>
-<text x="40" y="597" fill="white" font-size="16" font-family="sans-serif">千葉：パス試行713.9/試合（1/12位）・成功率91.68%（2/12位）。持たれること自体は負け筋ではない</text>
-</svg></div><div class="figcap">模式図 <span class="basis">：千葉保持 vs ノジマ非保持（平均位置の実測ではない）</span></div></div></div><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">7 / 20</div><div class="kicker">局面2｜非保持</div><h1 class="title">奪いに来ないのに<span class='gold'>失点最少</span></h1><div class="rule"></div>
-<div class="split"><div class="left"><ul class="bullets">
-<li>プレス試行 <b>50.8</b>/試合 <span class="rank">（7/12位）</span>、成功率 <b>19.882%</b> <span class="rank">（10/12位）</span>：強く奪いに来る形ではない</li>
-<li>ポジショニング <span class="rank">12/12位</span>・タックル <span class="rank">12/12位</span>・マーキング <span class="rank">11/12位</span></li>
-<li>それでも失点 <b>0.7</b>/試合でリーグ最少。この食い違いが最大の謎で、<b>V1で検証</b>する</li>
-<li>含意：ノジマ保持は比較的運べるはずで、崩しの質が勝負所</li>
-</ul></div><div class="right"><div class="figwrap"><svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
-<rect width="1000" height="620" fill="#0B2535"/>
-<text x="40" y="42" fill="white" font-size="28" font-family="sans-serif" font-weight="bold">図1 ノジマ保持 vs 千葉非保持</text>
-<text x="40" y="72" fill="#C49363" font-size="17" font-family="sans-serif">模式図（平均位置の実測ではない）／青=ノジマ 赤=千葉／攻撃方向→右</text>
-<rect x="60" y="100" width="880" height="440" fill="#1d6b45" stroke="white" stroke-width="3"/>
-<line x1="500" y1="100" x2="500" y2="540" stroke="white" stroke-width="2"/>
-<circle cx="500" cy="320" r="65" fill="none" stroke="white" stroke-width="2"/>
-<rect x="60" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
-<rect x="810" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
-<text x="70" y="92" fill="white" font-size="15" font-family="sans-serif">自陣（左）</text>
-<text x="850" y="92" fill="white" font-size="15" font-family="sans-serif">敵陣（右）→ 攻撃方向</text>
-<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#FFD166"/></marker></defs>
-<line x1="605.6" y1="452.0" x2="816.8000000000001" y2="399.20000000000005" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<line x1="816.8000000000001" y1="399.20000000000005" x2="728.8000000000001" y2="328.8" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<line x1="605.6" y1="188.0" x2="816.8000000000001" y2="240.8" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<circle cx="130.4" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="130.4" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
-<circle cx="306.40000000000003" cy="179.2" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="184.2" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
-<circle cx="271.20000000000005" cy="267.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="272.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
-<circle cx="271.20000000000005" cy="372.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="377.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
-<circle cx="306.40000000000003" cy="460.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="465.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
-<circle cx="456.00000000000006" cy="284.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="289.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
-<circle cx="456.00000000000006" cy="355.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
-<circle cx="605.6" cy="188.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="605.6" y="193.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
-<circle cx="588.0" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="588.0" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">IH</text>
-<circle cx="605.6" cy="452.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="605.6" y="457.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
-<circle cx="746.4000000000001" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="746.4000000000001" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">ST</text>
-<circle cx="869.6" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="869.6" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
-<circle cx="781.6" cy="210.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="781.6" y="215.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="799.2" cy="298.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="799.2" y="303.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="799.2" cy="355.20000000000005" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="799.2" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="781.6" cy="430.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="781.6" y="435.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="658.4000000000001" cy="254.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="658.4000000000001" y="259.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="658.4000000000001" cy="386.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="658.4000000000001" y="391.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="570.4000000000001" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="570.4000000000001" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="482.40000000000003" cy="210.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="482.40000000000003" y="215.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
-<circle cx="482.40000000000003" cy="430.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="482.40000000000003" y="435.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
-<circle cx="429.6" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="429.6" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
-<text x="40" y="575" fill="white" font-size="16" font-family="sans-serif">狙い：高クロスでなく低クロス／カットバック（V2：低+カットバック29.4% vs 高0.0%）</text>
-<text x="40" y="597" fill="white" font-size="16" font-family="sans-serif">千葉：プレス成功率19.882%（10/12位）、守備能力値下位だが失点0.7/試合で最少</text>
-</svg></div><div class="figcap">模式図 <span class="basis">：ノジマ保持 vs 千葉非保持（平均位置の実測ではない）</span></div></div></div><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">8 / 20</div><div class="kicker">局面3｜攻撃トランジション</div><h1 class="title"><span class='gold'>個人運搬</span>が脅威</h1><div class="rule"></div>
-<ul class="bullets">
-<li>ドリブル成功 <b>13.0</b>/試合 <span class="rank">（2/12位）</span>、オフザボール <span class="rank">1/12位</span></li>
-<li>奪った後の個人運搬と裏抜けが脅威になる</li>
-<li>含意：ネガティブトランジションで両IHが圧縮し切れない形（UO-07保留）を避ける</li>
-<li>攻撃の質は上位：決定力 <span class="rank">2/12位</span>、ひらめき <span class="rank">1/12位</span></li>
-</ul><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">9 / 20</div><div class="kicker">局面4｜守備トランジション</div><h1 class="title">測定なし、<span class='gold'>仮説止まり</span></h1><div class="rule"></div>
-<ul class="bullets">
-<li>直接測定は未実施（fmlens登録2試合から測定可能）</li>
-<li>プレス成功率の低さ（19.882%、10/12位）から、奪い返しより戻る選択の可能性は仮説止まり</li>
-<li>断定はしない。試合後の測定で確かめる領域として残す</li>
-</ul>
-<div class="uncertain">留保：この局面は実測が無い。数値で固められる範囲だけで他局面の設計を組み立てる。</div><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">10 / 20</div><div class="kicker">キープレーヤー1</div><h1 class="title">Murphyは杯戦で<span class='gold'>最優秀選手</span></h1><div class="rule"></div>
-<ul class="bullets">
-<li><b>Alana Murphy</b>：2029-09-26 ちふれ戦で最優秀選手（評価 <b>8.01</b>）</li>
-<li>2029-10-31リーグ戦は <b>DM先発</b>、平均位置は自陣寄り（avg_length <b>-6.54m</b>、実測平均位置図の明細より）</li>
-<li>能力値は未確定</li>
-<li>キープレーヤー2人目は同定未了。<b>推測で置かない</b></li>
-</ul><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">11 / 20</div><div class="kicker">千葉予想布陣</div>
-<h1 class="title">実績ベース、補完枠は<span class="gold">不確実</span></h1><div class="rule"></div>
-<div class="split"><div class="left"><div class="figwrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 772" font-family="Noto Sans CJK JP, sans-serif">
-<rect width="1050" height="772" fill="#0B2535"/>
-<text x="525.0" y="30" fill="#E8EEF4" font-size="21" font-weight="bold" text-anchor="middle">ジェフ千葉 予想布陣（実測平均位置ベース）</text>
-<rect x="40" y="54" width="970" height="526" fill="#12344A" stroke="#8597B2" stroke-width="2"/>
-<line x1="525.0" y1="54" x2="525.0" y2="580" stroke="#8597B2" stroke-width="1.5"/>
-<circle cx="525.0" cy="317.0" r="60" fill="none" stroke="#8597B2" stroke-width="1.5"/>
-<circle cx="104" cy="317" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="104" y="347" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Shimizu</text>
-<text x="104" y="321" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">GK</text>
-<circle cx="350" cy="368" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="350" y="398" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Hasuwa</text>
-<text x="350" y="372" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DC</text>
-<circle cx="351" cy="260" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="351" y="290" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Onuma</text>
-<text x="351" y="264" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DC</text>
-<circle cx="402" cy="170" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="402" y="200" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Tsukiji</text>
-<text x="402" y="174" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DL</text>
-<circle cx="417" cy="416" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="417" y="446" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Shiragaki</text>
-<text x="417" y="420" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DC</text>
-<circle cx="422" cy="323" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="422" y="353" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Ochiai</text>
-<text x="422" y="327" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DR</text>
-<circle cx="465" cy="268" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="465" y="298" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Murphy</text>
-<text x="465" y="272" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DM</text>
-<circle cx="531" cy="470" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="531" y="500" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Kojima</text>
-<text x="531" y="474" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">MR</text>
-<circle cx="534" cy="172" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="534" y="202" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Lekven</text>
-<text x="534" y="176" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">AML</text>
-<circle cx="548" cy="328" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="548" y="358" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Ogawa</text>
-<text x="548" y="332" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">AMC</text>
-<circle cx="615" cy="311" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
-<text x="615" y="341" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Nielsen</text>
-<text x="615" y="315" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">ST</text>
-<text x="40" y="714" fill="#B9C7D6" font-size="13.5">根拠: 2029-10-31リーグ戦の実測平均位置（先発11人、全フレーム平均）。形は3-5-2（守備時はWBが下がり5-3-2</text>
-<text x="40" y="736" fill="#B9C7D6" font-size="13.5">）。GKはカップ戦でAdachiが先発した実績があり、入れ替わる可能性あり。先発・布陣は未確定の予想。</text>
-</svg></div><div class="figcap">予想布陣図 <span class="basis">：2029-10-31の実測平均位置ベース（確定ではない）</span></div></div>
-<div class="right"><ul class="bullets">
-<li>2029-10-31先発実績：Shimizu(GK)、Hasuwa・Onuma・Shiragaki(DC)、Tsukiji(DL)、Ochiai(DR)、Murphy(DM)、Kojima(MR)、Lekven(AML)、Ogawa(AMC)、Nielsen(ST)</li>
-<li>実測の形は <b>3-5-2</b>。次戦の断定ではなく前回対戦の実績として扱う</li>
-<li>代替候補：Onishi(DR)、Morcillo(AML)、Kokubo(AMR)</li>
-</ul></div></div>
-<div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">12 / 20</div><div class="kicker">マッチアップ1</div><h1 class="title">低クロスの質が<span class='gold'>勝負所</span></h1><div class="rule"></div>
-<div class="split"><div class="left"><ul class="bullets">
-<li>低＋カットバック完了 <b>29.4%</b> vs 高 <b>0.0%</b>（エルフェン戦V2、全体分母）</li>
-<li>千葉の守備能力値下位 vs 失点最少という食い違いに、この質を持ち込めるかが焦点</li>
-<li>ノジマ保持 vs 千葉非保持の局面で試す</li>
-</ul></div><div class="right"><div class="figwrap"><svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
-<rect width="1000" height="620" fill="#0B2535"/>
-<text x="40" y="42" fill="white" font-size="28" font-family="sans-serif" font-weight="bold">図1 ノジマ保持 vs 千葉非保持</text>
-<text x="40" y="72" fill="#C49363" font-size="17" font-family="sans-serif">模式図（平均位置の実測ではない）／青=ノジマ 赤=千葉／攻撃方向→右</text>
-<rect x="60" y="100" width="880" height="440" fill="#1d6b45" stroke="white" stroke-width="3"/>
-<line x1="500" y1="100" x2="500" y2="540" stroke="white" stroke-width="2"/>
-<circle cx="500" cy="320" r="65" fill="none" stroke="white" stroke-width="2"/>
-<rect x="60" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
-<rect x="810" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
-<text x="70" y="92" fill="white" font-size="15" font-family="sans-serif">自陣（左）</text>
-<text x="850" y="92" fill="white" font-size="15" font-family="sans-serif">敵陣（右）→ 攻撃方向</text>
-<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#FFD166"/></marker></defs>
-<line x1="605.6" y1="452.0" x2="816.8000000000001" y2="399.20000000000005" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<line x1="816.8000000000001" y1="399.20000000000005" x2="728.8000000000001" y2="328.8" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<line x1="605.6" y1="188.0" x2="816.8000000000001" y2="240.8" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<circle cx="130.4" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="130.4" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
-<circle cx="306.40000000000003" cy="179.2" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="184.2" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
-<circle cx="271.20000000000005" cy="267.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="272.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
-<circle cx="271.20000000000005" cy="372.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="377.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
-<circle cx="306.40000000000003" cy="460.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="465.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
-<circle cx="456.00000000000006" cy="284.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="289.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
-<circle cx="456.00000000000006" cy="355.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
-<circle cx="605.6" cy="188.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="605.6" y="193.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
-<circle cx="588.0" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="588.0" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">IH</text>
-<circle cx="605.6" cy="452.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="605.6" y="457.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
-<circle cx="746.4000000000001" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="746.4000000000001" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">ST</text>
-<circle cx="869.6" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="869.6" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
-<circle cx="781.6" cy="210.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="781.6" y="215.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="799.2" cy="298.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="799.2" y="303.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="799.2" cy="355.20000000000005" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="799.2" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="781.6" cy="430.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="781.6" y="435.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="658.4000000000001" cy="254.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="658.4000000000001" y="259.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="658.4000000000001" cy="386.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="658.4000000000001" y="391.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="570.4000000000001" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="570.4000000000001" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="482.40000000000003" cy="210.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="482.40000000000003" y="215.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
-<circle cx="482.40000000000003" cy="430.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="482.40000000000003" y="435.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
-<circle cx="429.6" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="429.6" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
-<text x="40" y="575" fill="white" font-size="16" font-family="sans-serif">狙い：高クロスでなく低クロス／カットバック（V2：低+カットバック29.4% vs 高0.0%）</text>
-<text x="40" y="597" fill="white" font-size="16" font-family="sans-serif">千葉：プレス成功率19.882%（10/12位）、守備能力値下位だが失点0.7/試合で最少</text>
-</svg></div><div class="figcap">模式図 <span class="basis">：ノジマ保持 vs 千葉非保持（平均位置の実測ではない）</span></div></div></div><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">13 / 20</div><div class="kicker">マッチアップ2</div><h1 class="title">中央を閉じれば保持は<span class='gold'>怖くない</span></h1><div class="rule"></div>
-<div class="split"><div class="left"><ul class="bullets">
-<li>パス成功率 <b>91.68%</b> の保持をどこで止めるか</li>
-<li>コンパクトなダブルピボット（UO-01、記述レベル）が中央を閉じられるか</li>
-<li>中央を閉じ、サイドへ誘導するのが局面Bの設計</li>
-</ul></div><div class="right"><div class="figwrap"><svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
-<rect width="1000" height="620" fill="#0B2535"/>
-<text x="40" y="42" fill="white" font-size="28" font-family="sans-serif" font-weight="bold">図2 千葉保持 vs ノジマ非保持</text>
-<text x="40" y="72" fill="#C49363" font-size="17" font-family="sans-serif">模式図（平均位置の実測ではない）／赤=千葉 青=ノジマ／千葉の攻撃方向→右</text>
-<rect x="60" y="100" width="880" height="440" fill="#1d6b45" stroke="white" stroke-width="3"/>
-<line x1="500" y1="100" x2="500" y2="540" stroke="white" stroke-width="2"/>
-<circle cx="500" cy="320" r="65" fill="none" stroke="white" stroke-width="2"/>
-<rect x="60" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
-<rect x="810" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
-<text x="70" y="92" fill="white" font-size="15" font-family="sans-serif">自陣（左）</text>
-<text x="850" y="92" fill="white" font-size="15" font-family="sans-serif">敵陣（右）→ 攻撃方向</text>
-<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#FFD166"/></marker></defs>
-<line x1="456.00000000000006" y1="284.8" x2="588.0" y2="320.0" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<line x1="588.0" y1="320.0" x2="693.6" y2="320.0" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
-<circle cx="869.6" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="869.6" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
-<circle cx="764.0" cy="196.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="764.0" y="201.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
-<circle cx="781.6" cy="284.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="781.6" y="289.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
-<circle cx="781.6" cy="355.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="781.6" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
-<circle cx="764.0" cy="443.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="764.0" y="448.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
-<circle cx="640.8000000000001" cy="293.6" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="640.8000000000001" y="298.6" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
-<circle cx="640.8000000000001" cy="346.40000000000003" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="640.8000000000001" y="351.40000000000003" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
-<circle cx="570.4000000000001" cy="223.20000000000002" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="570.4000000000001" y="228.20000000000002" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">IH</text>
-<circle cx="570.4000000000001" cy="416.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="570.4000000000001" y="421.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">IH</text>
-<circle cx="456.00000000000006" cy="188.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="193.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
-<circle cx="456.00000000000006" cy="452.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="457.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
-<circle cx="130.4" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="130.4" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
-<circle cx="306.40000000000003" cy="179.2" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="184.2" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="271.20000000000005" cy="267.20000000000005" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="272.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="271.20000000000005" cy="372.8" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="377.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="306.40000000000003" cy="460.8" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="465.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
-<circle cx="456.00000000000006" cy="284.8" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="289.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="456.00000000000006" cy="355.20000000000005" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="605.6" cy="188.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="605.6" y="193.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="588.0" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="588.0" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="605.6" cy="452.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="605.6" y="457.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
-<circle cx="746.4000000000001" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="746.4000000000001" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
-<text x="40" y="575" fill="white" font-size="16" font-family="sans-serif">狙い：コンパクトなダブルピボット（UO-01・記述レベル）で中央を閉じ、サイドへ誘導</text>
-<text x="40" y="597" fill="white" font-size="16" font-family="sans-serif">千葉：パス試行713.9/試合（1/12位）・成功率91.68%（2/12位）。持たれること自体は負け筋ではない</text>
-</svg></div><div class="figcap">模式図 <span class="basis">：千葉保持 vs ノジマ非保持（平均位置の実測ではない）</span></div></div></div><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">14 / 20</div><div class="kicker">相手まとめ</div><h1 class="title">勝ち筋は保持、負け筋は<span class='gold'>標本の反動</span></h1><div class="rule"></div>
-<ul class="bullets">
-<li>勝ち筋：保持で試合を支配し、少ないクロスを高い成功率（18.857%、3/12位）で仕留める。決定力・オフザボールは上位</li>
-<li>負け筋：被決定機の少なさが標本・運だった場合、決定機を作られると失点が跳ねる。検証で分離する</li>
-<li>ベンチ・交代候補・時間帯は未確定</li>
-</ul><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">15 / 20</div><div class="kicker">設定提案1</div><h1 class="title">低クロス／カットバック優先を<span class='gold'>継続</span></h1><div class="rule"></div>
-<ul class="bullets">
-<li>保持の崩しは低クロス／カットバック優先を継続する（V2支持の追試）</li>
-<li>根拠：低＋カットバック完了 <b>29.4%</b> vs 高 <b>0.0%</b>（エルフェン戦V2、全体分母）</li>
-<li>コスト：高クロスの量が減る</li>
-<li>FM27設定名での具体化は未確定（現行設定シート無し）。設定名を推測で書かない</li>
-</ul>
-<p class="small">提案は仮説であり、採用はユーザーが決める。</p><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">16 / 20</div><div class="kicker">設定提案2</div><h1 class="title">中央圧縮で<span class='gold'>サイドへ誘導</span></h1><div class="rule"></div>
-<ul class="bullets">
-<li>千葉保持時は中央圧縮を優先し、サイドへ誘導する</li>
-<li>根拠：保持は量の圧力だが、決定機創出は2.0/試合（8/12位）と中位</li>
-<li>コスト：逆サイドの裏（UO-04は反証寄りで、絞れている測定あり）</li>
-</ul>
-<p class="small">提案は仮説であり、採用はユーザーが決める。</p><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">17 / 20</div><div class="kicker">失敗要因</div><h1 class="title">プレスが外れると<span class='gold'>中央を割られる</span></h1><div class="rule"></div>
-<ul class="bullets">
-<li>失敗連鎖：保持を止めに行ってプレスが外れ、ドリブル成功2/12位の個人運搬で中央を割られる</li>
-<li>逆の失敗：持たせ過ぎて低得点のままPK戦／終盤1点で落とす（ちふれ戦0-0PKの前例）</li>
-<li>反証条件：千葉の保持局面でノジマが決定機を上回れば、この連鎖は弱い</li>
-</ul><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">18 / 20</div><div class="kicker">検証ポイント</div><h1 class="title">V1〜V4を試合前に<span class='gold'>固定</span></h1><div class="rule"></div>
-<div class="vgrid">
-<div class="vcard"><div class="vh">V1 千葉の被決定機</div><div class="vb">問い：失点最少は被決定機の少なさか。分母：千葉の非保持局面全体。支持：被決定機創出がリーグ平均以下。反証：被決定機は多いのに失点だけ少ない。</div></div>
-<div class="vcard"><div class="vh">V2 クロス種別</div><div class="vb">問い：低＋カットバック完了率が高を上回るか。分母：ノジマ全クロス（セットプレー由来は別集計）。基準はエルフェン戦V2と同一、変更不可。</div></div>
-<div class="vcard"><div class="vh">V3 千葉保持の前進</div><div class="vb">問い：プログレッシブパスが平均（52.6/試合）級か。分母：千葉保持局面。</div></div>
-<div class="vcard"><div class="vh">V4 ネガティブトランジション</div><div class="vb">問い：両IH圧縮局面で奪取できるか（UO-07の追試）。分母：圧縮条件を満たす局面。</div></div>
-</div>
-<p class="small" style="margin-top:24px">試合後に動かさない。判定はこの4点で行う。</p><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">19 / 20</div><div class="kicker">結論の再提示</div><h1 class="title">低得点の接戦を<span class='gold'>質で制する</span></h1><div class="rule"></div>
-<ul class="bullets">
-<li>千葉は回すが決め切る量は中位、守備は数値と実績が食い違う</li>
-<li>低クロス／カットバックの質と中央圧縮で、低得点の接戦を制する設計</li>
-<li>判定はV1〜V4で行い、<b>スコアでは判定しない</b></li>
-</ul>
-<div class="decision"><div class="dlabel">決めてほしいこと（再掲）</div><div class="dtext">千葉の保持を止めにいくか、持たせて低クロス／カットバックで崩すか</div></div><div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section>
-<section class="slide"><div class="pageno">20 / 20</div>
-<div style="margin-top:170px"><div class="kicker">意気込み</div>
-<div class="motto">ぼくたちは、回される試合を<b>怖がらない</b>。<br>
-千葉の保持は量の圧力であって、決定機の圧力ではない。<br>
-中央を閉じて、低く速い供給で<b>仕留める</b>。<br>
-今季未勝利の相手に、カップの舞台で答えを出す。</div></div>
-<div class="foot">2029-12-15 クラシエカップ・ノックアウト｜ジェフ千葉レディース戦（アウェイ）試合前分析</div></section></body></html>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ジェフ千葉戦 試合前プレゼン（改訂版）</title>
+<style>
+@page { size: 320mm 180mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Noto Sans CJK JP", sans-serif; }
+.slide { width: 320mm; height: 180mm; page-break-after: always; position: relative; overflow: hidden;
+  background: #0B2535; color: #E8EEF4; padding: 9mm 13mm 13mm 13mm; }
+.slide:last-child { page-break-after: auto; }
+footer { position: absolute; left: 13mm; right: 13mm; bottom: 4.5mm; display: flex; justify-content: space-between; align-items: center; }
+.logo { background: #E00000; color: #000000; font-weight: 700; font-size: 8.5pt; padding: 1mm 3mm; letter-spacing: .04em; }
+.pg { color: #8597B2; font-size: 9pt; }
+.kicker { color: #C49363; font-size: 10pt; font-weight: 700; letter-spacing: .12em; margin-bottom: 1.5mm; }
+h2.title { font-size: 17pt; font-weight: 700; line-height: 1.3; border-bottom: 0.6mm solid #C49363; padding-bottom: 2.2mm; margin-bottom: 4mm; }
+ul { list-style: none; }
+ul li { font-size: 11pt; line-height: 1.5; padding-left: 5mm; position: relative; margin-bottom: 1.8mm; }
+ul li::before { content: "▸"; position: absolute; left: 0; color: #C49363; }
+ul li b, p b { color: #FFFFFF; }
+.small { font-size: 9.5pt; color: #B9C7D6; line-height: 1.5; }
+table { border-collapse: collapse; width: 100%; font-size: 10pt; }
+th, td { border: 0.25mm solid #8597B2; padding: 1.1mm 2mm; text-align: left; }
+th { background: #12344A; color: #FFFFFF; }
+td.num, th.num { text-align: right; }
+.box { background: #12344A; border-left: 1.2mm solid #C49363; padding: 3mm 4mm; margin-top: 3mm; }
+.box .lbl { color: #C49363; font-weight: 700; font-size: 10pt; letter-spacing: .08em; }
+.warn { border-left-color: #D64541; }
+.warn .lbl { color: #D64541; }
+.cols { display: flex; gap: 6mm; }
+.figcap { font-size: 9pt; color: #8597B2; margin-top: 1.5mm; }
+img.fig { width: 100%; display: block; }
+.dense ul li { font-size: 10pt; margin-bottom: 1.3mm; }
+.dense table { font-size: 9.5pt; }
+/* cover */
+.cover { display: flex; flex-direction: column; justify-content: center; }
+.cover .rule { width: 34mm; height: 1.4mm; background: #C49363; margin: 6mm 0; }
+.cover h1 { font-size: 29pt; line-height: 1.35; font-weight: 700; }
+.cover .match { font-size: 16pt; color: #FFFFFF; font-weight: 700; }
+.cover .meta { font-size: 13pt; color: #B9C7D6; line-height: 1.7; }
+/* slide 9 cards */
+.cards { display: flex; gap: 5mm; }
+.card { flex: 1; background: #12344A; border: 0.25mm solid #8597B2; }
+.card .band { background: #F8E000; color: #68B888; font-weight: 700; font-size: 11.5pt; padding: 2mm 3mm; }
+.card .band .pos { font-size: 9.5pt; }
+.card .body { padding: 2.5mm 3mm; font-size: 9.8pt; line-height: 1.5; }
+.card .ca { color: #C49363; font-weight: 700; font-size: 10.5pt; }
+.nielsen { margin-top: 4mm; background: #12344A; border: 0.4mm solid #C49363; padding: 3mm 4mm; font-size: 10pt; line-height: 1.5; }
+.nielsen .lbl { color: #C49363; font-weight: 700; }
+tr.hl-jef td { background: #4A3E14; }
+tr.hl-noj td { background: #6E1010; }
+</style>
+</head>
+<body>
+
+<!-- 1 表紙 -->
+<section class="slide cover">
+  <div class="kicker">試合前レポート｜皇后杯5回戦</div>
+  <div class="match">ノジマステラ × ジェフ千葉レディース</div>
+  <div class="rule"></div>
+  <h1>ジェフ千葉戦、保持の量で支配する相手をどう崩すか</h1>
+  <div class="meta" style="margin-top:6mm;">
+    2029-12-15 皇后杯5回戦・中立地<br>
+    論点：持たれる時間を、決定機の差へ変えられるか
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">1 / 19</span></footer>
+</section>
+
+<!-- 2 結論先出し -->
+<section class="slide">
+  <div class="kicker">結論先出し</div>
+  <h2 class="title">千葉に持たれても、決定機は作れる</h2>
+  <ul>
+    <li>千葉はパス試行<b>713.9/試合（リーグ1/12位、平均599.3）</b>・成功率<b>91.68%（2/12位）</b>で保持の量はリーグ随一</li>
+    <li>しかし千葉の決定機創出は<b>2.0/試合（8/12位、平均2.34）</b>、xG<b>1.0（7/12位）</b>。保持がそのまま決定機になっていない</li>
+    <li>ノジマは決定機<b>3.6/試合（2/12位）</b>、xG<b>1.35（3/12位）</b>。前回2戦もxGで上回った（1.87-1.05、1.33-1.14）</li>
+  </ul>
+  <div class="box">
+    <span class="lbl">予想</span>
+    <p style="font-size:11pt; line-height:1.5;">低得点の接戦。自信度 中（55%）。千葉の失点0.7/試合（最少）が最大の反する材料</p>
+  </div>
+  <ul style="margin-top:3mm;">
+    <li>選手総量（全大会、セーブ抽出）：ノジマは<b>xG25.34・決定機創出66回</b>、千葉は<b>xG17.17・35回</b>。ただし千葉の上位11人の現在能力平均<b>118.9</b>はノジマ<b>113.8</b>を上回り、個の質では千葉が上。量と決定機はノジマ、個の上限は千葉という対比</li>
+  </ul>
+  <div class="box">
+    <span class="lbl">決めてほしいこと</span>
+    <p style="font-size:11pt; line-height:1.5;">千葉の保持を止めにいくか、持たせて中央を閉じ低クロス／カットバックで崩すかを1つ選んでほしい</p>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">2 / 19</span></footer>
+</section>
+
+<!-- 3 前提・順位表 -->
+<section class="slide dense">
+  <div class="kicker">前提・順位表</div>
+  <h2 class="title">リーグ2位の千葉、4位のノジマが追う</h2>
+  <div class="cols">
+    <div style="width:52%;">
+      <table>
+        <tr><th class="num">順位</th><th>チーム</th><th class="num">試合</th><th>勝-分-敗</th><th>得点-失点</th><th class="num">勝点</th></tr>
+        <tr><td class="num">1</td><td>INAC神戸</td><td class="num">11</td><td>9-0-2</td><td>21-11</td><td class="num">27</td></tr>
+        <tr class="hl-jef"><td class="num">2</td><td>ジェフ千葉</td><td class="num">11</td><td>8-1-2</td><td>15-8</td><td class="num">25</td></tr>
+        <tr><td class="num">3</td><td>ベレーザ</td><td class="num">11</td><td>7-3-1</td><td>21-8</td><td class="num">24</td></tr>
+        <tr class="hl-noj"><td class="num">4</td><td>ノジマステラ</td><td class="num">11</td><td>7-0-4</td><td>19-11</td><td class="num">21</td></tr>
+        <tr><td class="num">5</td><td>マイナビ仙台</td><td class="num">11</td><td>5-3-3</td><td>15-11</td><td class="num">18</td></tr>
+        <tr><td class="num">6</td><td>RB大宮</td><td class="num">11</td><td>4-3-4</td><td>18-17</td><td class="num">15</td></tr>
+        <tr><td class="num">7</td><td>サンフレッチェ広島</td><td class="num">11</td><td>4-2-5</td><td>12-15</td><td class="num">14</td></tr>
+        <tr><td class="num">8</td><td>セレッソ大阪</td><td class="num">11</td><td>3-2-6</td><td>7-14</td><td class="num">11</td></tr>
+        <tr><td class="num">9</td><td>ちふれASエルフェン</td><td class="num">11</td><td>2-3-6</td><td>9-16</td><td class="num">9</td></tr>
+        <tr><td class="num">10</td><td>AC長野</td><td class="num">11</td><td>2-2-7</td><td>12-20</td><td class="num">8</td></tr>
+        <tr><td class="num">11</td><td>三菱重工浦和</td><td class="num">11</td><td>1-3-7</td><td>6-15</td><td class="num">6</td></tr>
+        <tr><td class="num">12</td><td>アルビレックス新潟</td><td class="num">11</td><td>0-6-5</td><td>6-15</td><td class="num">6</td></tr>
+      </table>
+      <p class="figcap">出典：第11節終了時点（2029-11-24）のセーブ内公式順位表を直接抽出し、全66試合の結果からの再計算と完全一致。千葉とは4点差</p>
+    </div>
+    <div style="width:48%;">
+      <ul>
+        <li>千葉の直近5試合（リーグ）：浦和2-1勝、仙台1-0勝、ベレーザ0-1敗、セレッソ3-1勝、長野2-1勝＝<b>4勝1敗、8得点4失点</b></li>
+        <li>千葉の負けはリーグ11試合で広島・ベレーザへのアウェイ0-1のみ。崩れにくい相手</li>
+        <li>クラシエカップは別分母：ノジマは勝点14で2位・無敗（8得点2失点。公式順位、2029-11-03時点。引き分け1試合がPK戦勝利＝勝点3扱いを含む）、千葉も6試合無敗（7得点6失点）。カップでも両者負けていない</li>
+        <li>含意：皇后杯は一発勝負。リーグの順位差より「先に決定機を仕留めるか」が重い</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">3 / 19</span></footer>
+</section>
+
+<!-- 4 前回対戦と知見 -->
+<section class="slide dense">
+  <div class="kicker">前回対戦と得られた知見</div>
+  <h2 class="title">内容で上回り、結果で取りこぼした</h2>
+  <div class="cols">
+    <div style="width:58%;">
+      <table>
+        <tr><th>試合</th><th>保持率（ノジマ-千葉）</th><th class="num">xG</th><th class="num">決定機</th><th>クロス成功/試行</th><th class="num">前進パス</th><th class="num">最終3rdパス</th></tr>
+        <tr><td>2029-10-13 カップ 1-1</td><td>44%-56%</td><td class="num">1.87-1.05</td><td class="num">2-0</td><td>2/30 - 3/20</td><td class="num">56-39</td><td class="num">118-71</td></tr>
+        <tr><td>2029-10-31 リーグ 1-2</td><td>42%-58%</td><td class="num">1.33-1.14</td><td class="num">1-2</td><td>5/30 - 3/17</td><td class="num">44-54</td><td class="num">145-102</td></tr>
+      </table>
+      <ul style="margin-top:3mm;">
+        <li>知見1：千葉に持たれても最終3rdパスはノジマが多い（118-71、145-102）。持たせて崩す形は実際に機能した</li>
+        <li>知見2：クロスは量が多いのに成功が少ない（2/30、5/30）。高さで勝負する供給は効率が悪い</li>
+        <li>知見3：ノジマ得点はTomoe、Viklund（アシストOtake）。サイドからの低く速い供給が得点に結び付いた</li>
+        <li>試合後レポートの知見（2029-10-31、fmlens実測・公式スタッツとは分母を分ける）：千葉得点はNielsen（38:06、xG0.30）とOgawa（80:24、xG0.49、この試合最大の決定機）。リードした約26分間は千葉シュート2本・xG0.055に抑えていたのに同点にされた</li>
+        <li>検証判定：千葉の自陣開始61局面の44%（27局面）が最終3rdへ到達し、ハイプレスでMurphyへの供給は止まらなかった（不支持）。一方サイドの1対1は支持寄りで、Lekvenクロス9本は完了1本、Kojimaクロスは0本</li>
+        <li>交代直後の窓が弱点：千葉の62分2枚替え（Ochiai→Nedu、Kojima→Kokubo）直後5分は8局面中6局面が最終3rd到達。同点の60〜75分が最も押し込まれた（ノジマ保持率34.4%）。先制しても有利とは限らない</li>
+        <li>今も有効か：千葉の保持量・クロスの少なさはリーグ10試合データと一致し、形は変わっていないと予想。自信度 高（75%）</li>
+      </ul>
+    </div>
+    <div style="width:42%;">
+      <img class="fig" src="avg-positions-2029-10-31.svg" alt="実測平均位置図">
+      <p class="figcap">実測の平均位置（2029-10-31）。千葉は後ろ重心、Murphyは自陣寄り</p>
+    </div>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">4 / 19</span></footer>
+</section>
+
+<!-- 5 攻撃（千葉の保持） -->
+<section class="slide">
+  <div class="kicker">攻撃（相手の保持）</div>
+  <h2 class="title">量で支配し、少ないクロスを当てる</h2>
+  <div class="cols">
+    <div style="width:55%;">
+      <ul>
+        <li>パス試行<b>713.9（1/12位、平均599.3の+19%）</b>、成功<b>654.5（1/12位）</b>、成功率<b>91.68%（2/12位、平均90.07%）</b></li>
+        <li>前進もする：プログレッシブパス<b>52.6/試合（4/12位、平均48.0）</b>。ただ回すだけの保持ではない</li>
+        <li>終わり方は絞られている：クロス試行<b>17.5（11/12位、平均21.6）</b>と少ないが成功率<b>18.86%（3/12位、平均16.56%）</b></li>
+        <li>決定機<b>2.0（8/12位）</b>、シュート<b>9.9（8/12位）</b>。保持の量に対して最後の場面は多くない</li>
+        <li>仕組み：後ろ重心で回し、相手を引き出してから質の高いクロスと個人運搬で仕留める</li>
+        <li>前進の担い手はMurphyだけではない（全大会プログレッシブパス）：<b>Tsukiji143本、Shiragaki134本、Murphy121本</b>。サイドバック2人が前進の入口で、中央だけ閉じても外から運ばれる</li>
+        <li>ノジマへの含意：保持を奪いに行くより、中央を閉じてクロスの質を落とす方が失点リスクが小さい</li>
+      </ul>
+    </div>
+    <div style="width:45%;">
+      <img class="fig" src="jef-pitch-2-chiba-possession.svg" alt="千葉保持の模式図">
+      <p class="figcap">模式図。攻撃方向右</p>
+    </div>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">5 / 19</span></footer>
+</section>
+
+<!-- 6 ネガトラ -->
+<section class="slide dense">
+  <div class="kicker">ネガティブトランジション（千葉が失った直後）</div>
+  <h2 class="title">奪い返しより、まず戻る</h2>
+  <table style="width:70%;">
+    <tr><th>チーム</th><th class="num">プレス試行/試合</th><th class="num">プレス成功/試合</th><th class="num">成功率</th></tr>
+    <tr><td>ジェフ千葉</td><td class="num">50.8（7/12位）</td><td class="num">10.1（11/12位）</td><td class="num">19.88%（10/12位）</td></tr>
+    <tr><td>リーグ平均</td><td class="num">53.8</td><td class="num">12.13</td><td class="num">22.54%</td></tr>
+    <tr><td>ノジマ</td><td class="num">―</td><td class="num">―</td><td class="num">23.63%（5/12位）</td></tr>
+  </table>
+  <p class="figcap">定型図表：プレス成功率の比較（分母＝プレス試行、リーグ10試合）</p>
+  <ul style="margin-top:3mm;">
+    <li>千葉は失った直後に強く奪い返しに来る形ではない。試行自体は平均並みだが成功が少ない</li>
+    <li>インターセプト<b>24.6（5/12位、平均24.38）</b>は平均以上。圧力より読みで奪う傾向</li>
+    <li>予想：ノジマが奪った直後は、千葉がブロックへ戻る前に縦へ運べる場面がある。自信度 中（60%）</li>
+    <li>反証条件：序盤に千葉が喪失直後5秒で繰り返し奪い返したら、この予想は外れ。前線の受け手の位置を下げる</li>
+    <li>ノジマへの含意：奪ったらまず前を向く。戻る前の千葉の背後、特にサイドの裏が狙い目</li>
+    <li>補足実測（前回2戦fmlens、保持交代基準・4フレーム/秒）：千葉の喪失は計193回、5秒以内再奪取33回（17.1%）、10秒以内59回（30.6%）。ノジマは喪失195回、5秒以内21回（10.8%）、10秒以内39回（20.0%）。プレス成功率の低さと違い、再奪取自体は千葉が速い。反証条件の「5秒で繰り返し奪い返す」は既に前回実績の範囲内であり、奪った直後の縦運搬は千葉の再圧縮より先に実行する必要がある</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">6 / 19</span></footer>
+</section>
+
+<!-- 7 守備（千葉の非保持） -->
+<section class="slide dense">
+  <div class="kicker">守備（相手の非保持）</div>
+  <h2 class="title">奪いに来ないのに失点最少、その仕組み</h2>
+  <div class="cols">
+    <div style="width:56%;">
+      <ul>
+        <li>失点<b>0.7/試合（リーグ最少、平均1.22）</b>。11試合で8失点、直近5試合でも4失点</li>
+        <li>一方で守備能力値は下位：ポジショニング<b>9.5（12/12位、平均10.66）</b>、タックル<b>9.25（12/12位）</b>、マーキング<b>9.17（11/12位）</b></li>
+        <li>実測（セーブ抽出、チームスタッツが有る千葉戦9試合＝リーグ8＋カップ1、相手側の数値）：被シュート9.9/試合（WE平均10.4）、被枠内3.7（平均4.8）、被xG1.07（平均1.11、12チーム中6番目に少ない）、被決定機0.78（平均1.03）</li>
+        <li>入口は止めていない：被最終3rdパス130.4/試合は平均127.9を上回り、被クロス試行21.7も平均並み。ただし被クロス完了2.7（平均3.4）と質は落としている。守る時間の短さだけではなく、入られてもシュートの質を落とす守備</li>
+        <li>GK Shimizu（リーグ11試合全先発）：被枠内42本で8失点、クリーンシート4試合。最終ラインのHasuwa（現在能力130）・Onuma・Shiragakiが全大会でほぼ全試合先発</li>
+        <li>狙い目はOnuma：現在能力101は予想先発で最低、パス7・集中力9とHasuwa（130）との差が大きい。低クロス／カットバックはHasuwa側ではなくOnuma側へ寄せる。Shimizuは全大会パス成功97.1%（340/350）で、GKへのプレスでは崩れにくい</li>
+        <li>予想：失点の少なさの主因は「保持で守る時間を減らす＋入られても決定機・枠内へ変えさせない」こと。自信度 中（65%）</li>
+        <li>根拠：前回2戦でノジマは決定機2-0、1-2と作れている。千葉の守備が決定機を封じているわけではない</li>
+        <li>反する材料：被xG1.07はリーグ最少級（ベレーザ・INAC0.60）ではなく、失点0.7/試合は被xGを下回る。仕留め切れば崩れる余地はある</li>
+        <li>反証条件：序盤15分でノジマが最終3rdへ入れなければ、千葉のブロックは想定より強い。供給方法を変える</li>
+      </ul>
+    </div>
+    <div style="width:44%;">
+      <img class="fig" src="jef-pitch-1-nojima-possession.svg" alt="ノジマ保持の模式図">
+      <p class="figcap">模式図。攻撃方向右</p>
+    </div>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">7 / 19</span></footer>
+</section>
+
+<!-- 8 ポジトラ -->
+<section class="slide dense">
+  <div class="kicker">ポジティブトランジション（千葉が奪った直後）</div>
+  <h2 class="title">個人運搬と裏抜けが脅威</h2>
+  <table style="width:72%;">
+    <tr><th>項目</th><th class="num">千葉</th><th class="num">リーグ平均</th><th>順位</th></tr>
+    <tr><td>ドリブル成功/試合</td><td class="num">13.0</td><td class="num">10.04</td><td>2/12位</td></tr>
+    <tr><td>オフザボール（能力値）</td><td class="num">11.92</td><td class="num">10.88</td><td>1/12位</td></tr>
+    <tr><td>ひらめき（能力値）</td><td class="num">10.62</td><td class="num">9.55</td><td>1/12位</td></tr>
+    <tr><td>決定力（能力値）</td><td class="num">9.88</td><td class="num">8.72</td><td>2/12位</td></tr>
+  </table>
+  <p class="figcap">定型図表：奪取後の前進材料（リーグ10試合）</p>
+  <ul style="margin-top:3mm;">
+    <li>千葉は奪った後、パスで回す前に個人で運んで局面を変える力がある</li>
+    <li>運搬の中心はLekven（全大会ドリブル88回、90分換算6.12回）とKojima（44回、3.92回）。ただしLekvenのクロス能力は7で完了10/72本。運ばせても最後のクロスの質は落とせる。交代のKokuboは90分換算ドリブル7.02回・xA0.90と両チーム最高水準で、投入直後が最も危険</li>
+    <li>オフザボール1位＋決定力2位。裏へ抜ける動きと仕留める質が揃い、仕留め役Nielsenは全大会8得点</li>
+    <li>予想：ノジマの喪失直後、千葉の最初の選択は運搬か裏へのパス。自信度 中（65%）</li>
+    <li>反証条件：千葉が奪取後に後ろへ戻して保持し直す場面が続けば脅威は下がる。圧力を強めてよい</li>
+    <li>ノジマへの含意：攻めているときほど、両インサイドハーフがボール側へ寄り切らない形を保つ</li>
+    <li>補足実測（前回2戦fmlens）：奪取後15秒以内の最終3rd到達は千葉37/165回（22.4%）、ノジマ68/168回（40.5%）。千葉のポジトラは運搬能力の割に最終3rd到達へ直結しておらず、ノジマの方が奪取後の前進効率が高い。脅威は到達率より、到達した際の個人の質（決定力2位）に置く</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">8 / 19</span></footer>
+</section>
+
+<!-- 9 キープレイヤー -->
+<section class="slide dense">
+  <div class="kicker">キープレイヤー</div>
+  <h2 class="title">千葉の軸はOgawa、Murphy、Hasuwa</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="band">Yuki Ogawa <span class="pos">AMC</span></div>
+      <div class="body">
+        <div class="ca">現在能力 128 / 潜在能力 130</div>
+        16試合先発・1,440分、5得点2アシスト、xG3.45／xA2.47、平均評価7.15。前回対戦の決勝点（xG0.49）。保持から決定機への変換点
+      </div>
+    </div>
+    <div class="card">
+      <div class="band">Alana Murphy <span class="pos">DM</span></div>
+      <div class="body">
+        <div class="ca">現在能力 125 / 潜在能力 132</div>
+        16試合先発・1,406分、1得点2アシスト、xG1.35／xA1.92、平均評価7.08、前進パス121本。保持の起点
+      </div>
+    </div>
+    <div class="card">
+      <div class="band">Makoto Hasuwa <span class="pos">DC</span></div>
+      <div class="body">
+        <div class="ca">現在能力 130 / 潜在能力 130</div>
+        17試合全先発・1,530分、平均評価7.00、インターセプト57回・ボール奪取165回。最終ラインの軸
+      </div>
+    </div>
+  </div>
+  <p class="figcap">全大会スタッツ（分母＝今季リーグ11試合＋クラシエカップ6試合の全体、セーブ抽出）。</p>
+  <div class="nielsen">
+    <span class="lbl">残り候補の筆頭：Agnete Nielsen（ST、121/123）</span><br>
+    16試合先発・1,420分、8得点1アシスト（リーグ6得点＋カップ2得点）、xG6.87、平均評価6.87。WE全体の得点5位で、千葉の全22得点の36%。前回対戦の同点弾（xG0.30）。Nielsen＋Ogawaで千葉の全得点の59%（13/22）。扱いはキープレイヤー同格で、エリア内で前を向かせない
+  </div>
+  <ul style="margin-top:3mm;">
+    <li>能力値はWEリーグ299人の分布で中央値109。3人とNielsenはいずれも上回る</li>
+    <li>補足：交代の脅威はMai Kokubo（全大会372分で4アシスト、xA3.70、平均評価7.16）。途中出場で試合を動かす型であり、投入後は右サイドの受け渡しを再確認する</li>
+    <li>対策：Murphyへの供給を中央で遮り、Ogawaには前を向かせず、Nielsenにはエリア内で前を向かせない。Hasuwaとの高さ勝負は避け、低く速い供給でずらす</li>
+    <li>ノジマ側の軸（全大会）：Sasai（現在能力131は両チーム最高、視野17・決定力16、5得点2アシスト・xG3.30／xA3.75）、Viklund（6得点5アシスト）、Otake（7得点4アシスト）。千葉の個に対抗できるのはSasaiで、Ogawaとの中央の主導権争いが鍵。交代ではKamogawa（347分で3得点）、Hamada（決定機創出90分換算1.05回）が切り札</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">9 / 19</span></footer>
+</section>
+
+<!-- 10 予想陣形・予想メンバー -->
+<section class="slide dense">
+  <div class="kicker">予想陣形・予想メンバー</div>
+  <h2 class="title">千葉の予想陣形・予想メンバー：4-2-3-1系、Nielsenが仕留め役</h2>
+  <div class="cols">
+    <div style="width:52%;">
+      <img class="fig" src="jef-formation-4231.svg" alt="4-2-3-1システム再現図">
+      <p class="figcap">4-2-3-1のシステム再現図（各ポジションに予想メンバー入り）。攻撃方向右</p>
+    </div>
+    <div style="width:48%;">
+      <ul>
+        <li>本命（自信度 高 75%）：Shimizu／Shiragaki・Hasuwa・Onuma・Tsukiji／Ochiai・Murphy／Kojima・Ogawa・Lekven／Nielsen（4-2-3-1系）。予想の軸はこの形に置く</li>
+        <li>根拠：全大会の先発実績（Hasuwa17先発、Lekven17、Nielsen16、Ogawa16、Murphy16、Onuma16、Kojima16、Tsukiji16、Shiragaki17、Ochiai8先発＋8途中出場、Shimizuはリーグ11試合全先発）と2029-10-31先発・交代実績</li>
+      </ul>
+      <table style="margin-top:2mm;">
+        <tr><th>候補</th><th>使用実績</th><th>採用可能性</th><th>自信度</th></tr>
+        <tr><td>4-2-3-1系（本命）</td><td>全大会の先発実績が集中</td><td>高</td><td>高（75%）</td></tr>
+        <tr><td>3バック継続</td><td>前回対戦2029-10-31の実測平均位置はこの形</td><td>中</td><td>中</td></tr>
+        <tr><td>GK交代（Adachi）</td><td>カップ4試合先発、リーグはShimizuが11試合全先発</td><td>中</td><td>低（35%）</td></tr>
+        <tr><td>交代で形が動く（Nedu／Kokubo／Onishi／Morcillo／Vélez）</td><td>前回62分・74分・84分に投入</td><td>高</td><td>高（70%）</td></tr>
+      </table>
+      <ul style="margin-top:2.5mm;">
+        <li>反証条件：先発発表でNielsen／Murphyが不在、または2トップなら保持の起点と仕留め役が変わる。中央圧縮の対象を組み替える</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">10 / 19</span></footer>
+</section>
+
+<!-- 11 マッチアップ1 -->
+<section class="slide">
+  <div class="kicker">マッチアップ1</div>
+  <h2 class="title">右WG Tomoe vs 千葉左SB Tsukiji、裏のスペース</h2>
+  <div class="cols">
+    <div style="width:52%;">
+      <img class="fig" src="matchup1-closeup.svg" alt="右サイド最終3rdのクローズアップ模式図">
+      <p class="figcap">関係ゾーンのクローズアップ（右サイド最終3rd、主役2人＋サポート）。模式図、攻撃方向右</p>
+    </div>
+    <div style="width:48%;">
+      <ul>
+        <li>争う局面：千葉左サイドの裏と、低クロス／カットバックの供給路</li>
+        <li>Tomoeはカップ前回対戦で得点（評価8.1）。Tsukijiは前回先発、平均位置は幅広く自陣寄り</li>
+        <li>Tomoeは全大会キーパス28回・決定機創出12回・xA4.03と供給量は両チーム上位だが、ボール喪失196回（90分換算15.54回）も最多水準。仕掛けの裏返しでカウンターの起点にもなるため、Tomoeの後ろの受け渡しを先に決める。Tsukijiはプログレッシブパス143本と千葉最多で、守るだけでなく前進の起点でもある</li>
+        <li>低＋カットバックの完了率29.4%（エルフェン戦、全体分母）に対し高クロスは0.0%。供給は低く速く</li>
+        <li>勝ち筋：Tsukijiを引き出して裏を取り、Hasuwaが寄る前に折り返す</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">11 / 19</span></footer>
+</section>
+
+<!-- 12 マッチアップ2 -->
+<section class="slide">
+  <div class="kicker">マッチアップ2</div>
+  <h2 class="title">中央の2枚 vs 千葉AMC Ogawa、前向きの受け</h2>
+  <div class="cols">
+    <div style="width:52%;">
+      <img class="fig" src="matchup2-closeup.svg" alt="中央ゾーンのクローズアップ模式図">
+      <p class="figcap">中央ゾーンのクローズアップ（主役＋周辺サポート）。模式図、攻撃方向右</p>
+    </div>
+    <div style="width:48%;">
+      <ul>
+        <li>争う局面：千葉の保持から決定機への変換点。Ogawaに前を向かせないこと</li>
+        <li>Ogawa現在能力128、平均位置は相手陣寄り。Murphy（125）からの縦パスが入口</li>
+        <li>対抗軸はSasai（131、視野17）。Hazekawa（タックル15・予測14）とBarreiros（タックル14・加速15）で挟めるが、2人とも強さは1〜2と空中・競り合いに弱く、Nielsen（ヘディング14・強さ14）へのロングボールは別途Sokołowska（ヘディング15・現在能力126）で受ける</li>
+        <li>ノジマのダブルピボットは典型9〜13mのコンパクトな距離感で中央を閉じられる（実測、記述レベル）</li>
+        <li>勝ち筋：Ogawaを背負わせ、千葉の保持をサイドへ逃がす。クロスの質はそこで落とす</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">12 / 19</span></footer>
+</section>
+
+<!-- 13 千葉の勝ち筋・負け筋 -->
+<section class="slide">
+  <div class="kicker">相手の勝ち筋・負け筋</div>
+  <h2 class="title">千葉の勝ち筋・負け筋</h2>
+  <div class="box">
+    <span class="lbl">勝ち筋</span>
+    <p style="font-size:11.5pt; line-height:1.55;">条件＝保持で試合を支配し続ける → 仕組み＝決定機は少なくても、質の高いクロス（成功率3/12位）と決定力2/12位で1点を仕留める → 展開＝1-0で逃げ切る形。直近5試合の勝ちは全て1点差</p>
+  </div>
+  <div class="box warn">
+    <span class="lbl">負け筋</span>
+    <p style="font-size:11.5pt; line-height:1.55;">条件＝ノジマが決定機を作り続ける → 仕組み＝守備能力値下位の最終ラインが、低クロス／カットバックの連続でずれる → 展開＝失点が跳ね、保持で追う形は得点1.3/試合（6/12位）と得意ではない</p>
+  </div>
+  <ul style="margin-top:4mm;">
+    <li>どちらも前段の数値に根拠：保持量1位、決定機8位、失点最少、守備能力値下位</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">13 / 19</span></footer>
+</section>
+
+<!-- 14 戦術指示提案1 -->
+<section class="slide">
+  <div class="kicker">戦術指示提案 1 / 2</div>
+  <h2 class="title">クロスは低クロス／カットバック優先</h2>
+  <ul>
+    <li>相手の特徴：千葉の最終ラインは高さ・ポジショニング下位（スライド7）。前回クロス成功2/30、5/30</li>
+    <li>変更なしのデメリット：高クロスの量を増やしても成功率が上がらず、千葉の保持に戻る</li>
+    <li>提案：チーム指示「クロスの種類」を低クロス優先へ。適用は開始から</li>
+    <li>メリット：完了率29.4%の供給路（エルフェン戦実測）を再現できる</li>
+    <li>デメリット／リスク：折り返し先の人数が足りないと決定機にならない</li>
+    <li>戻す条件：低クロスが3本続けて手前で切られたら、混合へ戻す</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">14 / 19</span></footer>
+</section>
+
+<!-- 15 戦術指示提案2 -->
+<section class="slide">
+  <div class="kicker">戦術指示提案 2 / 2</div>
+  <h2 class="title">千葉保持時は中央圧縮、サイドへ誘導</h2>
+  <ul>
+    <li>相手の特徴：保持量1位だが決定機8位（スライド5）。中央のOgawaが変換点（スライド12）</li>
+    <li>変更なしのデメリット：前から奪いに行くと、ドリブル成功2/12位の運搬で中央を割られる</li>
+    <li>提案：ユニット指示として中盤の圧縮を優先し、プレス開始位置を下げる。適用は開始から</li>
+    <li>メリット：千葉の保持を決定機に変えさせない。前回2戦のxG優位を再現する形</li>
+    <li>デメリット／リスク：持たれる時間が長くなり、終盤の1点で落とす形（ちふれ戦0-0PKの前例）</li>
+    <li>戻す条件：千葉が序盤から最終3rdへ入り続けたら、プレス開始位置を上げる</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">15 / 19</span></footer>
+</section>
+
+<!-- 16 自チームの負け筋 -->
+<section class="slide">
+  <div class="kicker">自チームの負け筋</div>
+  <h2 class="title" style="border-bottom-color:#D64541;">持たせ過ぎて、終盤の1点で落ちる</h2>
+  <ul>
+    <li>シナリオ：中央圧縮が効いても得点できず、千葉の質の高いクロス1本で失点する</li>
+    <li>兆候：前半の決定機が千葉を下回る、最終3rdパスが前回（118、145）を大きく下回る</li>
+    <li>予防：奪った直後の縦への運び（スライド6）と低クロスの質（スライド14）で決定機の量を確保する</li>
+    <li>対処：60分時点で無得点ならプレス開始位置を上げ、保持を止めにいく形へ切り替える</li>
+    <li>もう1つの負け筋：喪失直後に両インサイドハーフが寄り切り、千葉の運搬と裏抜け（スライド8）で中央を割られる。兆候は千葉の奪取後シュート。対処は喪失時のポジション規律を戻す</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">16 / 19</span></footer>
+</section>
+
+<!-- 17 検証ポイント -->
+<section class="slide">
+  <div class="kicker">検証ポイント</div>
+  <h2 class="title">試合前に固定した物差し</h2>
+  <ul>
+    <li>千葉の被決定機：千葉の非保持全体を分母に、被決定機がリーグ平均以下なら「守る時間の短さ」説を支持</li>
+    <li>クロス種別：ノジマ全クロスを分母に（セットプレー由来は別集計）、低＋カットバック完了率が高を上回るか</li>
+    <li>千葉保持の前進：プログレッシブパスが平均52.6/試合級か。分母は千葉の保持局面</li>
+    <li>喪失直後の奪い返し：両インサイドハーフが圧縮した局面を分母に、奪取できているか</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">17 / 19</span></footer>
+</section>
+
+<!-- 18 まとめ -->
+<section class="slide">
+  <div class="kicker">まとめ</div>
+  <h2 class="title">見るべきは決定機の差と、Ogawaの向き</h2>
+  <ul>
+    <li>判断の分かれ目1：千葉の保持が決定機に変わっているか（変わっていなければ持たせてよい）</li>
+    <li>判断の分かれ目2：Ogawaが前を向いて受け、Nielsenへ入っているか（入っていれば中央圧縮を強める）</li>
+    <li>判断の分かれ目3：低クロス／カットバックが完了しているか（していなければ供給を変える）</li>
+  </ul>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">18 / 19</span></footer>
+</section>
+
+<!-- 19 締め -->
+<section class="slide">
+  <svg style="position:absolute; right:0; top:0; height:180mm; width:150mm;" viewBox="0 0 600 720" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <rect width="600" height="720" fill="#0B2535"/>
+    <g fill="#12344A" stroke="#8597B2" stroke-width="1.5" opacity="0.9">
+      <polygon points="300,180 380,180 380,260 300,260"/>
+      <polygon points="395,180 475,180 475,260 395,260"/>
+      <polygon points="300,275 380,275 380,355 300,355"/>
+      <polygon points="395,275 475,275 475,355 395,355"/>
+      <polygon points="348,370 428,370 428,450 348,450"/>
+    </g>
+    <path d="M40,640 C200,600 360,560 560,470" fill="none" stroke="#C49363" stroke-width="5"/>
+    <path d="M40,665 C210,628 370,592 565,505" fill="none" stroke="#8597B2" stroke-width="2.5" opacity="0.8"/>
+    <circle cx="566" cy="466" r="7" fill="#C49363"/>
+    <polygon points="120,120 520,120 560,160 80,160" fill="#8597B2" opacity="0.25"/>
+  </svg>
+  <div style="position:relative; z-index:2; width:58%; padding-top:16mm;">
+    <div class="kicker">締め</div>
+    <p style="font-size:16pt; line-height:1.9; font-weight:700;">
+      ぼくたちは、回される試合を怖がらない。<br>
+      千葉の保持は量の圧力であって、決定機の圧力ではない。中央を閉じて、低く速い供給で仕留める。<br>
+      今季未勝利の相手に、皇后杯の舞台で答えを出す。
+    </p>
+  </div>
+  <footer><span class="logo">ノジマステラ</span><span class="pg">19 / 19</span></footer>
+</section>
+
+</body>
+</html>

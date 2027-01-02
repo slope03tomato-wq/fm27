@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1000" height="620" fill="#0B2535"/>
+<rect x="30" y="30" width="940" height="560" fill="#12344A" stroke="#8597B2" stroke-width="2"/>
+<rect x="700" y="130" width="270" height="360" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<rect x="880" y="220" width="90" height="180" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<line x1="970" y1="255" x2="970" y2="365" stroke="#E8EEF4" stroke-width="4"/>
+<line x1="30" y1="590" x2="970" y2="590" stroke="#8597B2" stroke-width="2"/>
+<defs>
+<marker id="aw" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#E8EEF4"/></marker>
+<marker id="ag" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#C49363"/></marker>
+</defs>
+<g font-size="15" text-anchor="middle">
+<!-- Tomoe (Nojima, light) -->
+<circle cx="380" cy="520" r="17" fill="#E8EEF4"/><text x="380" y="490" fill="#8597B2" font-size="12">RW</text><text x="380" y="558" fill="#E8EEF4">Tomoe</text>
+<!-- Tsukiji (JEF, gold) -->
+<circle cx="620" cy="445" r="17" fill="#C49363"/><text x="620" y="415" fill="#8597B2" font-size="12">LB</text><text x="620" y="483" fill="#E8EEF4">Tsukiji</text>
+<!-- Hasuwa shifting -->
+<circle cx="905" cy="450" r="17" fill="#C49363"/><text x="905" y="420" fill="#8597B2" font-size="12">CB</text><text x="905" y="488" fill="#E8EEF4">Hasuwa</text>
+<!-- Shimizu GK -->
+<circle cx="935" cy="310" r="17" fill="#C49363"/><text x="935" y="280" fill="#8597B2" font-size="12">GK</text><text x="900" y="348" fill="#E8EEF4">Shimizu</text>
+<!-- Otake arriving -->
+<circle cx="790" cy="215" r="17" fill="#E8EEF4"/><text x="790" y="185" fill="#8597B2" font-size="12">CF</text><text x="790" y="253" fill="#E8EEF4">Otake</text>
+<!-- Sasai support -->
+<circle cx="430" cy="300" r="17" fill="#E8EEF4"/><text x="430" y="270" fill="#8597B2" font-size="12">AMC</text><text x="430" y="338" fill="#E8EEF4">Sasai</text>
+</g>
+<g fill="none" stroke-width="2.5">
+<path d="M400,520 L585,512" stroke="#E8EEF4" marker-end="url(#aw)"/>
+<path d="M660,530 C760,520 830,430 872,352" stroke="#E8EEF4" stroke-dasharray="7 6" marker-end="url(#aw)"/>
+<path d="M772,232 L838,268" stroke="#E8EEF4" marker-end="url(#aw)"/>
+<path d="M560,300 L640,300" stroke="#E8EEF4" stroke-dasharray="7 6" marker-end="url(#aw)"/>
+<path d="M888,432 L852,398" stroke="#C49363" marker-end="url(#ag)"/>
+</g>
+</svg>
