@@ -1,0 +1,673 @@
+{
+ "jef": {
+  "2029-10-13": {
+   "home": "Nojima Stella Sagamihara",
+   "away": "JEF United Chiba",
+   "home_bg": "#E00000",
+   "home_fg": "#000000",
+   "away_bg": "#F8E000",
+   "away_fg": "#68B888",
+   "transitions": {
+    "nojima": {
+     "losses": 97,
+     "regain_le5s": 11,
+     "regain_le5s_rate": 11.3,
+     "regain_le10s": 23,
+     "regain_le10s_rate": 23.7,
+     "median_time_to_regain_s_capped60": 20.5,
+     "regains_within60s": 81,
+     "final_third_entry_15s_after_regain": 31,
+     "ft_entry_rate_of_regains": 38.3
+    },
+    "chiba": {
+     "losses": 96,
+     "regain_le5s": 13,
+     "regain_le5s_rate": 13.5,
+     "regain_le10s": 30,
+     "regain_le10s_rate": 31.2,
+     "median_time_to_regain_s_capped60": 18.5,
+     "regains_within60s": 79,
+     "final_third_entry_15s_after_regain": 13,
+     "ft_entry_rate_of_regains": 16.5
+    }
+   }
+  },
+  "2029-10-31": {
+   "home": "ノジマステラ神奈川相模原",
+   "away": "ジェフ千葉レディース",
+   "home_bg": "#E00000",
+   "home_fg": "#000000",
+   "away_bg": "#F8E000",
+   "away_fg": "#68B888",
+   "transitions": {
+    "nojima": {
+     "losses": 98,
+     "regain_le5s": 10,
+     "regain_le5s_rate": 10.2,
+     "regain_le10s": 16,
+     "regain_le10s_rate": 16.3,
+     "median_time_to_regain_s_capped60": 21.75,
+     "regains_within60s": 87,
+     "final_third_entry_15s_after_regain": 37,
+     "ft_entry_rate_of_regains": 42.5
+    },
+    "chiba": {
+     "losses": 97,
+     "regain_le5s": 20,
+     "regain_le5s_rate": 20.6,
+     "regain_le10s": 29,
+     "regain_le10s_rate": 29.9,
+     "median_time_to_regain_s_capped60": 15.0,
+     "regains_within60s": 86,
+     "final_third_entry_15s_after_regain": 24,
+     "ft_entry_rate_of_regains": 27.9
+    }
+   }
+  }
+ },
+ "uo01_per_match": {
+  "2029-08-26": {
+   "haz_bar": {
+    "n": 4755,
+    "median": 11.61,
+    "mean": 13.32,
+    "p25": 8.46,
+    "p75": 15.33,
+    "le20_rate": 86.1
+   },
+   "haz_bar_sp_excluded": {
+    "n": 4587,
+    "median": 11.42,
+    "mean": 12.95,
+    "p25": 8.38,
+    "p75": 14.84,
+    "le20_rate": 88.4
+   },
+   "adjacent_mid_pairs": {
+    "n": 15390,
+    "median": 17.2,
+    "mean": 18.09,
+    "p25": 12.62,
+    "p75": 21.47,
+    "le20_rate": 67.6
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 6715,
+    "median": 9.36,
+    "mean": 8.95,
+    "p25": 5.92,
+    "p75": 11.73,
+    "le20_rate": 99.8
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 1960,
+    "median": 9.98,
+    "mean": 10.39,
+    "p25": 6.77,
+    "p75": 14.29,
+    "le20_rate": 99.0
+   }
+  },
+  "2029-09-01": {
+   "haz_bar": {
+    "n": 4617,
+    "median": 11.47,
+    "mean": 13.44,
+    "p25": 8.76,
+    "p75": 15.78,
+    "le20_rate": 83.2
+   },
+   "haz_bar_sp_excluded": {
+    "n": 4255,
+    "median": 11.15,
+    "mean": 12.76,
+    "p25": 8.5,
+    "p75": 15.02,
+    "le20_rate": 86.7
+   },
+   "adjacent_mid_pairs": {
+    "n": 13881,
+    "median": 17.59,
+    "mean": 20.9,
+    "p25": 11.93,
+    "p75": 23.05,
+    "le20_rate": 62.5
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 5305,
+    "median": 12.1,
+    "mean": 12.18,
+    "p25": 8.07,
+    "p75": 15.64,
+    "le20_rate": 94.3
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 0
+   }
+  },
+  "2029-09-16": {
+   "haz_bar": {
+    "n": 4241,
+    "median": 11.79,
+    "mean": 12.53,
+    "p25": 8.61,
+    "p75": 15.06,
+    "le20_rate": 91.5
+   },
+   "haz_bar_sp_excluded": {
+    "n": 3897,
+    "median": 12.01,
+    "mean": 12.59,
+    "p25": 8.88,
+    "p75": 15.14,
+    "le20_rate": 91.9
+   },
+   "adjacent_mid_pairs": {
+    "n": 19669,
+    "median": 14.99,
+    "mean": 16.03,
+    "p25": 8.95,
+    "p75": 21.1,
+    "le20_rate": 70.5
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 7970,
+    "median": 10.86,
+    "mean": 10.52,
+    "p25": 7.06,
+    "p75": 14.15,
+    "le20_rate": 95.3
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 0
+   }
+  },
+  "2029-09-22": {
+   "haz_bar": {
+    "n": 5272,
+    "median": 12.47,
+    "mean": 15.15,
+    "p25": 9.3,
+    "p75": 18.88,
+    "le20_rate": 78.3
+   },
+   "haz_bar_sp_excluded": {
+    "n": 5010,
+    "median": 12.35,
+    "mean": 15.05,
+    "p25": 9.24,
+    "p75": 18.95,
+    "le20_rate": 78.3
+   },
+   "adjacent_mid_pairs": {
+    "n": 17027,
+    "median": 19.67,
+    "mean": 21.04,
+    "p25": 13.43,
+    "p75": 25.56,
+    "le20_rate": 51.4
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 7433,
+    "median": 6.74,
+    "mean": 6.72,
+    "p25": 4.52,
+    "p75": 8.73,
+    "le20_rate": 99.9
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 748,
+    "median": 9.69,
+    "mean": 9.16,
+    "p25": 6.47,
+    "p75": 11.33,
+    "le20_rate": 97.9
+   }
+  },
+  "2029-09-26": {
+   "haz_bar": {
+    "n": 3644,
+    "median": 10.96,
+    "mean": 12.41,
+    "p25": 8.07,
+    "p75": 14.4,
+    "le20_rate": 90.3
+   },
+   "haz_bar_sp_excluded": {
+    "n": 3497,
+    "median": 10.68,
+    "mean": 12.0,
+    "p25": 8.02,
+    "p75": 14.16,
+    "le20_rate": 91.7
+   },
+   "adjacent_mid_pairs": {
+    "n": 16651,
+    "median": 16.41,
+    "mean": 18.08,
+    "p25": 11.82,
+    "p75": 22.07,
+    "le20_rate": 66.8
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 6184,
+    "median": 10.95,
+    "mean": 11.6,
+    "p25": 9.03,
+    "p75": 13.52,
+    "le20_rate": 94.0
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 3121,
+    "median": 11.35,
+    "mean": 12.54,
+    "p25": 8.65,
+    "p75": 14.53,
+    "le20_rate": 87.4
+   }
+  },
+  "2029-10-07": {
+   "haz_bar": {
+    "n": 4523,
+    "median": 12.07,
+    "mean": 14.41,
+    "p25": 8.82,
+    "p75": 17.46,
+    "le20_rate": 79.2
+   },
+   "haz_bar_sp_excluded": {
+    "n": 4141,
+    "median": 12.12,
+    "mean": 14.32,
+    "p25": 8.79,
+    "p75": 17.21,
+    "le20_rate": 80.0
+   },
+   "adjacent_mid_pairs": {
+    "n": 19696,
+    "median": 19.04,
+    "mean": 21.91,
+    "p25": 13.64,
+    "p75": 25.75,
+    "le20_rate": 54.3
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 8073,
+    "median": 7.7,
+    "mean": 8.94,
+    "p25": 5.49,
+    "p75": 10.42,
+    "le20_rate": 97.7
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 0
+   }
+  },
+  "2029-10-13": {
+   "haz_bar": {
+    "n": 6128,
+    "median": 14.25,
+    "mean": 17.88,
+    "p25": 9.63,
+    "p75": 22.73,
+    "le20_rate": 70.7
+   },
+   "haz_bar_sp_excluded": {
+    "n": 5765,
+    "median": 13.89,
+    "mean": 17.52,
+    "p25": 9.61,
+    "p75": 21.16,
+    "le20_rate": 72.7
+   },
+   "adjacent_mid_pairs": {
+    "n": 20875,
+    "median": 19.7,
+    "mean": 20.81,
+    "p25": 14.39,
+    "p75": 24.56,
+    "le20_rate": 51.8
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 9001,
+    "median": 10.6,
+    "mean": 10.59,
+    "p25": 6.97,
+    "p75": 13.57,
+    "le20_rate": 97.7
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 0
+   }
+  },
+  "2029-10-20": {
+   "haz_bar": {
+    "n": 4410,
+    "median": 11.72,
+    "mean": 13.44,
+    "p25": 8.63,
+    "p75": 16.5,
+    "le20_rate": 88.1
+   },
+   "haz_bar_sp_excluded": {
+    "n": 3909,
+    "median": 11.65,
+    "mean": 12.77,
+    "p25": 8.68,
+    "p75": 15.95,
+    "le20_rate": 92.3
+   },
+   "adjacent_mid_pairs": {
+    "n": 13227,
+    "median": 17.95,
+    "mean": 20.14,
+    "p25": 13.41,
+    "p75": 22.77,
+    "le20_rate": 64.7
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 5879,
+    "median": 11.23,
+    "mean": 11.54,
+    "p25": 8.53,
+    "p75": 14.1,
+    "le20_rate": 94.5
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 0
+   }
+  },
+  "2029-10-24": {
+   "haz_bar": {
+    "n": 5601,
+    "median": 12.52,
+    "mean": 13.76,
+    "p25": 9.7,
+    "p75": 16.02,
+    "le20_rate": 86.9
+   },
+   "haz_bar_sp_excluded": {
+    "n": 5471,
+    "median": 12.34,
+    "mean": 13.31,
+    "p25": 9.62,
+    "p75": 15.69,
+    "le20_rate": 89.0
+   },
+   "adjacent_mid_pairs": {
+    "n": 21540,
+    "median": 17.99,
+    "mean": 19.79,
+    "p25": 13.14,
+    "p75": 23.19,
+    "le20_rate": 60.1
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 9047,
+    "median": 9.84,
+    "mean": 10.2,
+    "p25": 7.17,
+    "p75": 12.63,
+    "le20_rate": 96.1
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 363,
+    "median": 13.41,
+    "mean": 13.01,
+    "p25": 10.8,
+    "p75": 15.18,
+    "le20_rate": 100.0
+   }
+  },
+  "2029-10-27": {
+   "haz_bar": {
+    "n": 3987,
+    "median": 10.8,
+    "mean": 11.68,
+    "p25": 8.39,
+    "p75": 14.52,
+    "le20_rate": 92.6
+   },
+   "haz_bar_sp_excluded": {
+    "n": 3757,
+    "median": 10.78,
+    "mean": 11.67,
+    "p25": 8.56,
+    "p75": 14.52,
+    "le20_rate": 92.5
+   },
+   "adjacent_mid_pairs": {
+    "n": 18969,
+    "median": 14.86,
+    "mean": 16.39,
+    "p25": 10.19,
+    "p75": 20.44,
+    "le20_rate": 72.9
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 7652,
+    "median": 9.63,
+    "mean": 10.01,
+    "p25": 6.13,
+    "p75": 13.16,
+    "le20_rate": 93.5
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 3665,
+    "median": 12.46,
+    "mean": 12.34,
+    "p25": 8.1,
+    "p75": 17.12,
+    "le20_rate": 92.1
+   }
+  },
+  "2029-10-31": {
+   "haz_bar": {
+    "n": 3841,
+    "median": 10.88,
+    "mean": 11.21,
+    "p25": 7.7,
+    "p75": 13.79,
+    "le20_rate": 94.5
+   },
+   "haz_bar_sp_excluded": {
+    "n": 3679,
+    "median": 10.95,
+    "mean": 11.25,
+    "p25": 7.71,
+    "p75": 13.8,
+    "le20_rate": 94.4
+   },
+   "adjacent_mid_pairs": {
+    "n": 16583,
+    "median": 17.29,
+    "mean": 19.27,
+    "p25": 12.67,
+    "p75": 22.21,
+    "le20_rate": 65.3
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 2173,
+    "median": 12.99,
+    "mean": 13.42,
+    "p25": 8.39,
+    "p75": 17.1,
+    "le20_rate": 84.9
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 0
+   }
+  },
+  "2029-11-03": {
+   "haz_bar": {
+    "n": 6134,
+    "median": 11.96,
+    "mean": 13.4,
+    "p25": 8.53,
+    "p75": 17.0,
+    "le20_rate": 83.6
+   },
+   "haz_bar_sp_excluded": {
+    "n": 5923,
+    "median": 11.96,
+    "mean": 13.35,
+    "p25": 8.46,
+    "p75": 16.9,
+    "le20_rate": 83.8
+   },
+   "adjacent_mid_pairs": {
+    "n": 20037,
+    "median": 16.32,
+    "mean": 17.5,
+    "p25": 12.22,
+    "p75": 20.75,
+    "le20_rate": 70.0
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 8643,
+    "median": 11.37,
+    "mean": 11.68,
+    "p25": 8.43,
+    "p75": 13.89,
+    "le20_rate": 93.5
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 0
+   }
+  },
+  "2029-11-18": {
+   "haz_bar": {
+    "n": 5910,
+    "median": 9.79,
+    "mean": 11.0,
+    "p25": 6.57,
+    "p75": 13.8,
+    "le20_rate": 86.4
+   },
+   "haz_bar_sp_excluded": {
+    "n": 5350,
+    "median": 9.7,
+    "mean": 10.77,
+    "p25": 6.53,
+    "p75": 13.7,
+    "le20_rate": 86.9
+   },
+   "adjacent_mid_pairs": {
+    "n": 21351,
+    "median": 15.05,
+    "mean": 16.52,
+    "p25": 9.34,
+    "p75": 21.75,
+    "le20_rate": 69.5
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 7781,
+    "median": 6.13,
+    "mean": 6.58,
+    "p25": 3.93,
+    "p75": 8.45,
+    "le20_rate": 100.0
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 1871,
+    "median": 9.16,
+    "mean": 9.33,
+    "p25": 4.83,
+    "p75": 12.34,
+    "le20_rate": 100.0
+   }
+  },
+  "2029-11-21": {
+   "haz_bar": {
+    "n": 3859,
+    "median": 9.27,
+    "mean": 10.13,
+    "p25": 6.97,
+    "p75": 12.31,
+    "le20_rate": 91.9
+   },
+   "haz_bar_sp_excluded": {
+    "n": 3316,
+    "median": 9.12,
+    "mean": 9.97,
+    "p25": 6.87,
+    "p75": 12.02,
+    "le20_rate": 92.7
+   },
+   "adjacent_mid_pairs": {
+    "n": 16124,
+    "median": 16.68,
+    "mean": 18.28,
+    "p25": 11.17,
+    "p75": 21.95,
+    "le20_rate": 64.3
+   },
+   "opp_nearest_dm_mc_pair": {
+    "n": 6661,
+    "median": 7.67,
+    "mean": 8.11,
+    "p25": 5.23,
+    "p75": 10.85,
+    "le20_rate": 99.3
+   },
+   "haz_to_nearest_mid_when_barreiros_absent": {
+    "n": 407,
+    "median": 6.27,
+    "mean": 7.07,
+    "p25": 5.5,
+    "p75": 8.51,
+    "le20_rate": 100.0
+   }
+  }
+ },
+ "uo01_pooled": {
+  "haz_bar": {
+   "n": 66922,
+   "median": 11.51,
+   "mean": 13.31,
+   "p25": 8.43,
+   "p75": 16.01,
+   "le20_rate": 85.2
+  },
+  "haz_bar_sp": {
+   "n": 62557,
+   "median": 11.44,
+   "mean": 13.08,
+   "p25": 8.43,
+   "p75": 15.67,
+   "le20_rate": 86.4
+  },
+  "adj": {
+   "n": 251020,
+   "median": 17.25,
+   "mean": 18.84,
+   "p25": 11.92,
+   "p75": 22.73,
+   "le20_rate": 63.6
+  },
+  "opp": {
+   "n": 98517,
+   "median": 9.41,
+   "mean": 9.84,
+   "p25": 6.22,
+   "p75": 12.62,
+   "le20_rate": 96.4
+  },
+  "resid": {
+   "n": 66922,
+   "median": 3.55,
+   "mean": 5.11,
+   "p25": 0.73,
+   "p75": 7.72,
+   "le20_rate": 97.6
+  },
+  "sub": {
+   "n": 12135,
+   "median": 10.54,
+   "mean": 11.26,
+   "p25": 7.46,
+   "p75": 14.59,
+   "le20_rate": 94.1
+  }
+ }
+}
