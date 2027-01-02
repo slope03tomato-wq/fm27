@@ -2,7 +2,7 @@
 """repo-check.py — fm27 配置ルール判定（Phase 1 ルール10の試作）
 
 使い方: python3 repo-check.py [repo_root] [--strict]
-  --strict: 直下ホワイトリスト違反と索引ずれを block にする（第2段完了後）。
+  --strict: 直下ホワイトリスト違反・索引ずれ・生成物再生成記録欠け・索引サイズ超を block にする（Phase3以降）。
             既定は warn（第1段導入期）。
 終了コード: block があれば 1、なければ 0。
 
@@ -146,6 +146,7 @@ def main(argv):
     root = Path(args[0] if args else ".").resolve()
     rep = Report()
     check_season_roots(root, rep, strict)
+    check_generated(root, rep, strict)
     check_work_projects(root, rep)
     check_files(root, rep)
     check_links(root, rep)
@@ -161,3 +162,14 @@ def main(argv):
 
 if __name__ == "__main__":
     sys.exit(main(sys.argv))
+
+
+def check_generated(root: Path, rep: Report, strict: bool):
+    """Phase3/ルール5: html/pdfのあるフォルダにREADME（再生成/deliverable記録）がなければ判定。"""
+    seen = set()
+    for f in root.rglob("*"):
+        if f.suffix.lower() in (".html", ".pdf") and f.parent not in seen:
+            seen.add(f.parent)
+            if not (f.parent / "README.md").exists() and not any(f.parent.glob("*.md")):
+                (rep.block if strict else rep.warn)(
+                    f"生成物の再生成記録なし: {f.parent.relative_to(root)}")
