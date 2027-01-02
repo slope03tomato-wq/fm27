@@ -28,7 +28,7 @@ APPENDIX_A_PATTERNS = [
 ]
 SEASON_ROOT_OK_FILES = ["README.md", "analysis-data-index.md", "analysis-data-index.json", "analysis-data-index-items.md"]
 PERMANENT_CATEGORIES = {"analysis", "data", "records", "matches", "teams",
-                        "meetings", "inference-items", "clips-library", "work", "archive", "game-model"}
+                        "meetings", "inference-items", "clips-library", "work", "archive", "game-model", "loop-rerun"}
 EXCLUDED_SUFFIXES = {".pyc", ".mp4", ".fmlens", ".pptx"}
 SIZE_LIMITS = {".png": 5, ".jpg": 5, ".jpeg": 5, ".webp": 5, ".pdf": 10}  # MB
 KNOWN_CODE_PREFIXES = {"Q", "F", "T", "C", "S", "G", "U", "TI", "V"}
