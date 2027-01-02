@@ -6,12 +6,12 @@
     "INDEX.md",
     "index.json"
   ],
-  "tracked_files_total": 1819,
+  "tracked_files_total": 1821,
   "folders": [
     {
       "path": "common/",
       "role": "シーズンをまたぐ共通資料（運用ルール、テンプレート、技術マップ、ツール、台帳）",
-      "files": 120
+      "files": 119
     },
     {
       "path": "common/templates/",
@@ -26,22 +26,22 @@
     {
       "path": "common/continuous-background/",
       "role": "バックグラウンド運用の台帳と道具（キュー、配置規則、大きなJSON復元）",
-      "files": 14
+      "files": 13
     },
     {
       "path": "seasons/2029-30/",
       "role": "2029-30シーズンの全資料",
-      "files": 1660
+      "files": 1663
     },
     {
       "path": "seasons/2029-30/analysis/",
       "role": "項目・テーマ別の測定一式と図フォルダ",
-      "files": 706
+      "files": 778
     },
     {
       "path": "seasons/2029-30/records/",
       "role": "ルーティンと運用の実施記録",
-      "files": 190
+      "files": 199
     },
     {
       "path": "seasons/2029-30/teams/",
