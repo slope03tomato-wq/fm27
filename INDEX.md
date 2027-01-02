@@ -32,8 +32,8 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 
 | 知りたいこと | 正本 |
 |---|---|
-| 今の課題一覧 | `seasons/2029-30/unresolved-items-2026-12-09.md`（表1つ） |
-| 保留中の項目 | `seasons/2029-30/on-hold-sheet-2026-12-12.md` |
+| 今の課題一覧 | `seasons/2029-30/records/2026-12/unresolved-items-2026-12-09.md`（表1つ） |
+| 保留中の項目 | `seasons/2029-30/records/2026-12/on-hold-sheet-2026-12-12.md` |
 | 項目ごとの詳しい検証 | `seasons/2029-30/unresolved-reports-2026-12-10/` の各レポート |
 | 項目→明細データの索引 | `seasons/2029-30/analysis-data-index.md`（機械可読版 `.json`） |
 | ゲームモデル | `seasons/2029-30/templates/game-model.md`（＋game-model-analysis／game-model-verification） |
@@ -49,9 +49,9 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 | 推論の精度（判定表・支持度語彙・較正） | 推論ループパッケージ（fm27-inference-loop-package、半期ごとに作成）の docs/06-transition-rules.md、較正台帳 `seasons/2029-30/inference-calibration.md` |
 | 成果物の成立条件（ゲート） | `common/templates/template-gates.md` |
 | 戦術指示の候補 | `seasons/2029-30/tactical-instruction-candidates.md` |
-| 定点観測の台帳 | `seasons/2029-30/fixed-observation-backlog-2026-12-11.md` |
+| 定点観測の台帳 | `seasons/2029-30/records/2026-12/fixed-observation-backlog-2026-12-11.md` |
 | スタッツの信頼できる時間 | `seasons/2029-30/stats-reliability-table-2026-12-11.md` |
-| 大きなJSONの戻し方 | `seasons/2029-30/large-json-transfer-2026-12-12.md` と `common/continuous-background/large-json-restore.py` |
+| 大きなJSONの戻し方 | `seasons/2029-30/records/2026-12/large-json-transfer-2026-12-12.md` と `common/continuous-background/large-json-restore.py` |
 | 配置規則（どこへ置くかの機械判定） | `common/REPO-RULES.md`（旧 push_plan.py は seasons/2029-30/records/2027-01/ へ記録として移行） |
 | 作業キュー | `common/continuous-background/queue.json`（操作は queue.py） |
 
