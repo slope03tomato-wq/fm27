@@ -6,12 +6,12 @@
     "INDEX.md",
     "index.json"
   ],
-  "tracked_files_total": 1824,
+  "tracked_files_total": 1825,
   "folders": [
     {
       "path": "common/",
       "role": "シーズンをまたぐ共通資料（運用ルール、テンプレート、技術マップ、ツール、台帳）",
-      "files": 123
+      "files": 124
     },
     {
       "path": "common/templates/",
@@ -246,7 +246,7 @@
     "移動・整理ではリンク機械修正と検証（リンク切れ・件数・ハッシュ照合）をセットで行い記録を残す"
   ],
   "generated": {
-    "tracked_files_total": 1824,
+    "tracked_files_total": 1825,
     "files_by_top_dir": {
       "(root)": 5,
       "archive": 34,
