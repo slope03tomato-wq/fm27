@@ -6,12 +6,12 @@
     "INDEX.md",
     "index.json"
   ],
-  "tracked_files_total": 1821,
+  "tracked_files_total": 1822,
   "folders": [
     {
       "path": "common/",
       "role": "シーズンをまたぐ共通資料（運用ルール、テンプレート、技術マップ、ツール、台帳）",
-      "files": 121
+      "files": 122
     },
     {
       "path": "common/templates/",
