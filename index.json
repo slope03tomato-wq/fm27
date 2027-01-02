@@ -11,17 +11,17 @@
     {
       "path": "common/",
       "role": "シーズンをまたぐ共通資料（運用ルール、テンプレート、技術マップ、ツール、台帳）",
-      "files": 119
+      "files": 121
     },
     {
       "path": "common/templates/",
       "role": "テンプレートと参謀シートの唯一の置き場",
-      "files": 34
+      "files": 35
     },
     {
       "path": "common/tools/",
       "role": "fmlensリプレイ等の共通ツール",
-      "files": 7
+      "files": 8
     },
     {
       "path": "common/continuous-background/",
@@ -31,17 +31,17 @@
     {
       "path": "seasons/2029-30/",
       "role": "2029-30シーズンの全資料",
-      "files": 1663
+      "files": 1661
     },
     {
       "path": "seasons/2029-30/analysis/",
       "role": "項目・テーマ別の測定一式と図フォルダ",
-      "files": 778
+      "files": 816
     },
     {
       "path": "seasons/2029-30/records/",
       "role": "ルーティンと運用の実施記録",
-      "files": 199
+      "files": 302
     },
     {
       "path": "seasons/2029-30/teams/",
@@ -56,7 +56,7 @@
     {
       "path": "seasons/2029-30/data/",
       "role": "元データ（CSV、画像、マニフェスト）",
-      "files": 209
+      "files": 268
     },
     {
       "path": "seasons/2029-30/meetings/",
@@ -71,17 +71,17 @@
     {
       "path": "seasons/2029-30/unresolved-reports-2026-12-10/",
       "role": "未解決項目ごとの検証レポート",
-      "files": 78
+      "files": 0
     },
     {
       "path": "seasons/2029-30/voronoi-all-matches/",
       "role": "ボロノイ集計一式",
-      "files": 57
+      "files": 0
     },
     {
       "path": "seasons/2029-30/q147-logs/",
       "role": "Q-147再実行ログ（検算証跡）",
-      "files": 12
+      "files": 0
     },
     {
       "path": "archive/",
