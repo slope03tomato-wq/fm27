@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>試合前プレゼン v7（本編19枚・A案）</title>
+<style>
+@page { size: 320mm 180mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Noto Sans CJK JP", sans-serif; background: #FFFFFF; }
+.slide { width: 320mm; height: 180mm; page-break-after: always; position: relative; overflow: hidden;
+  background: #FFFFFF; color: #10222E; padding: 9mm 13mm 10mm 15mm; }
+.slide:last-child { page-break-after: auto; }
+.slide::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4mm; background: #0B3D91; }
+.kicker { display: inline-block; background: #0B3D91; color: #fff; font-size: 15px; font-weight: 900;
+  letter-spacing: .14em; padding: 1.2mm 4mm; margin-bottom: 3mm; }
+.kicker .y { color: #FFD400; }
+h2.title { font-size: 50px; font-weight: 900; line-height: 1.2; color: #0B2440; letter-spacing: -.01em; }
+.rule { height: 2.4mm; background: #FFD400; width: 58mm; margin: 3mm 0 5mm 0; }
+p, li { font-size: 20px; line-height: 1.5; }
+ul { list-style: none; }
+ul li { padding-left: 7mm; position: relative; margin-bottom: 2.6mm; }
+ul li::before { content: ""; position: absolute; left: 0; top: .32em; width: 3.6mm; height: 3.6mm; background: #0B3D91; }
+ul li.sky::before { background: #38BDF8; }
+.impl { margin-top: 4mm; background: #EFF4FA; border-left: 3mm solid #0B3D91; padding: 3mm 5mm;
+  font-size: 21px; font-weight: 700; color: #0B2440; }
+footer { position: absolute; right: 13mm; bottom: 4mm; }
+.pg { font-size: 11px; font-weight: 700; color: #7A8CA3; }
+/* number cards */
+.cards { display: flex; gap: 5mm; margin-top: 2mm; }
+.card { flex: 1; min-width: 0; padding: 8mm 5mm 7mm; box-shadow: 0 1.2mm 3mm rgba(11,36,64,.18); }
+.split > * { min-width: 0; }
+.card .num { font-size: 72px; font-weight: 900; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.card .lab { font-size: 17px; font-weight: 700; line-height: 1.45; margin-top: 2.5mm; }
+.card.gold { background: #E6B800; color: #0B2440; }
+.card.gold .lab { color: #4A3A00; }
+.card.duo { background: #fff; color: #0B2440; border: 0.8mm solid #0B3D91; box-shadow: none; }
+.card.duo .lab { color: #41597A; }
+.gn { color: #D9A400; } .sn { color: #29A8E0; }
+/* split layout / figures */
+.split { display: flex; gap: 7mm; }
+.figwrap { background: #F2F6FA; padding: 3mm; box-shadow: 0 1mm 2.6mm rgba(11,36,64,.15); }
+img.fig { display: block; }
+.figcap { font-size: 13px; color: #7A8CA3; margin-top: 1.5mm; }
+/* tables */
+table.tbl { width: 100%; border-collapse: collapse; font-size: 17px; }
+table.tbl th, table.tbl td { border: 0.35mm solid #C9D4E2; padding: 1.7mm 3mm; text-align: left; line-height: 1.3; }
+table.tbl thead th { background: #0B3D91; color: #fff; font-size: 18px; font-weight: 900; }
+table.tbl td.dim, table.tbl th.dim { color: #8296AC; }
+table.tbl tr.jef td { background: #FFF3B0; font-weight: 900; color: #0B2440; }
+table.tbl tr.noj td { background: #E1F4FE; font-weight: 900; color: #0B2440; }
+table.tbl td.chg { background: #FFF3B0; font-weight: 900; color: #0B2440; }
+table.stand th, table.stand td { padding: 0.95mm 3mm; }
+table.tbl thead th.chg { background: #E6B800; color: #0B2440; }
+.premise { font-size: 17px; color: #41597A; margin-bottom: 3.5mm; }
+/* instruction slides */
+.arrowband { display: flex; align-items: stretch; gap: 0; margin: 4mm 0 5mm; }
+.val { flex: 1; padding: 9mm 5mm; text-align: center; }
+.val .v { font-size: 52px; font-weight: 900; line-height: 1.2; }
+.val .cap { font-size: 15px; font-weight: 700; letter-spacing: .2em; margin-bottom: 2mm; }
+.val.cur { background: #E7EDF5; color: #41597A; }
+.val.new { background: #0B3D91; color: #fff; }
+.val.new .cap { color: #FFD400; }
+.arrow { align-self: center; font-size: 64px; font-weight: 900; color: #E6B800; padding: 0 3mm; }
+.md { display: flex; gap: 5mm; }
+.md .col { flex: 1; padding: 6mm 5mm; }
+.md .col h3 { font-size: 19px; font-weight: 900; letter-spacing: .1em; margin-bottom: 2mm; }
+.md .merit { background: #EFF6FF; border-top: 1.6mm solid #0B3D91; }
+.md .merit h3 { color: #0B3D91; }
+.md .demerit { background: #FDF1F1; border-top: 1.6mm solid #D64541; }
+.md .demerit h3 { color: #D64541; }
+.cond { margin-top: 4mm; font-size: 18px; }
+.cond b { color: #0B3D91; }
+/* chips */
+.chips { display: flex; gap: 5mm; justify-content: center; }
+.chip { border: 0.6mm solid #0B3D91; padding: 2.6mm 6mm; font-size: 19px; font-weight: 700; color: #0B2440; background: #fff; }
+.chip b { font-size: 24px; font-weight: 900; color: #0B3D91; }
+/* cover (B navy) */
+.cover { background: #0B2535; color: #fff; padding: 14mm 16mm 12mm 20mm; }
+.cover::before { background: #C49363; }
+.cover .kick { font-size: 17px; font-weight: 700; letter-spacing: .18em; color: #C49363; }
+.cover h1 { font-size: 56px; font-weight: 900; line-height: 1.3; margin-top: 6mm; }
+.cover .match { margin: 12mm auto 0; border: 1.2mm solid #C49363; padding: 10mm 8mm; text-align: center; max-width: 250mm; }
+.cover .match .teams { font-size: 47px; font-weight: 900; line-height: 1.3; }
+.cover .match .meta { font-size: 20px; color: #B9CCDD; margin-top: 4mm; }
+.cover .point { text-align: center; font-size: 23px; font-weight: 700; color: #FFD98A; margin-top: 10mm; }
+.cover footer .pg { color: #8597B2; }
+/* closing */
+.closing { padding: 0; }
+.closing::before { display: none; }
+.closing img.bg { position: absolute; inset: 0; width: 320mm; height: 180mm; object-fit: cover; }
+.closing .shade { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(6,24,38,.88) 0%, rgba(6,24,38,.25) 45%, rgba(6,24,38,0) 70%); }
+.closing .txt { position: absolute; left: 16mm; right: 16mm; bottom: 14mm; color: #fff; }
+.closing .txt .l1 { font-size: 40px; font-weight: 900; line-height: 1.3; }
+.closing .txt p { font-size: 22px; line-height: 1.55; margin-top: 3mm; }
+.closing footer .pg { color: #D7E3EE; }
+</style>
+</head>
+<body>
+
+<!-- 1 表紙（B濃紺） -->
+<section class="slide cover">
+  <div class="kick">2029-12-15　皇后杯5回戦・中立地</div>
+  <h1>ジェフ千葉戦、保持の量で支配する相手をどう崩すか</h1>
+  <div class="match">
+    <div class="teams">ノジマステラ × ジェフ千葉レディース</div>
+    <div class="meta">2029-12-15 皇后杯5回戦・中立地</div>
+  </div>
+  <div class="point">論点：持たれる時間を、決定機の差へ変えられるか</div>
+  <footer><span class="pg">1 / 19</span></footer>
+</section>
+
+<!-- 2 結論型 -->
+<section class="slide">
+  <div class="kicker">結論先出し <span class="y">／ CONCLUSION</span></div>
+  <h2 class="title">千葉に持たれても、決定機は作れる</h2>
+  <div class="rule"></div>
+  <div class="cards">
+    <div class="card gold"><div class="num">713.9</div><div class="lab">千葉のパス試行/試合（リーグ1/12位、リーグ10試合）</div></div>
+    <div class="card duo"><div style="display:flex; align-items:baseline; gap:2.5mm; font-weight:900; line-height:1.05;"><span class="gn" style="font-size:46px;">2.0</span><span style="color:#7A8CA3; font-size:32px;">対</span><span class="sn" style="font-size:46px;">3.6</span></div><div class="lab">決定機/試合（千葉 対 ノジマ、リーグ10試合）</div></div>
+    <div class="card gold"><div class="num">0.73</div><div class="lab">千葉の失点/試合（リーグ11試合で最少）</div></div>
+  </div>
+  <ul style="margin-top:5mm;">
+    <li>保持の量は千葉、決定機の量はノジマ。個の上限は千葉が上</li>
+    <li>予想：低得点の接戦。自信度 中（55%）</li>
+  </ul>
+  <div class="impl">決めてほしいこと：止めにいくか、持たせて崩すか</div>
+  <footer><span class="pg">2 / 19</span></footer>
+</section>
+
+<!-- 3 表型：順位表 -->
+<section class="slide">
+  <div class="kicker">前提・順位表</div>
+  <h2 class="title">リーグ2位の千葉、4位のノジマが追う</h2>
+  <div class="rule"></div>
+  <table class="tbl stand" style="font-size:15px;">
+    <thead><tr><th style="width:8%;">順位</th><th>チーム</th><th style="width:9%;">試合</th><th style="width:14%;">勝-分-敗</th><th style="width:15%;">得点-失点</th><th style="width:10%;">勝点</th></tr></thead>
+    <tbody>
+      <tr><td class="dim">1</td><td class="dim">INAC神戸</td><td class="dim">11</td><td class="dim">9-0-2</td><td class="dim">21-11</td><td class="dim">27</td></tr>
+      <tr class="jef"><td>2</td><td>ジェフ千葉</td><td>11</td><td>8-1-2</td><td>15-8</td><td>25</td></tr>
+      <tr><td class="dim">3</td><td class="dim">ベレーザ</td><td class="dim">11</td><td class="dim">7-3-1</td><td class="dim">21-8</td><td class="dim">24</td></tr>
+      <tr class="noj"><td>4</td><td>ノジマステラ</td><td>11</td><td>7-0-4</td><td>19-11</td><td>21</td></tr>
+      <tr><td class="dim">5</td><td class="dim">マイナビ仙台</td><td class="dim">11</td><td class="dim">5-3-3</td><td class="dim">15-11</td><td class="dim">18</td></tr>
+      <tr><td class="dim">6</td><td class="dim">RB大宮</td><td class="dim">11</td><td class="dim">4-3-4</td><td class="dim">18-17</td><td class="dim">15</td></tr>
+      <tr><td class="dim">7</td><td class="dim">サンフレッチェ広島</td><td class="dim">11</td><td class="dim">4-2-5</td><td class="dim">12-15</td><td class="dim">14</td></tr>
+      <tr><td class="dim">8</td><td class="dim">セレッソ大阪</td><td class="dim">11</td><td class="dim">3-2-6</td><td class="dim">7-14</td><td class="dim">11</td></tr>
+      <tr><td class="dim">9</td><td class="dim">ちふれASエルフェン</td><td class="dim">11</td><td class="dim">2-3-6</td><td class="dim">9-16</td><td class="dim">9</td></tr>
+      <tr><td class="dim">10</td><td class="dim">AC長野</td><td class="dim">11</td><td class="dim">2-2-7</td><td class="dim">12-20</td><td class="dim">8</td></tr>
+      <tr><td class="dim">11</td><td class="dim">三菱重工浦和</td><td class="dim">11</td><td class="dim">1-3-7</td><td class="dim">6-15</td><td class="dim">6</td></tr>
+      <tr><td class="dim">12</td><td class="dim">アルビレックス新潟</td><td class="dim">11</td><td class="dim">0-6-5</td><td class="dim">6-15</td><td class="dim">6</td></tr>
+    </tbody>
+  </table>
+  <ul style="margin-top:3mm;">
+    <li>第11節終了時点。千葉とは4点差。直近5試合は千葉4勝1敗、ノジマ2勝3敗</li>
+  </ul>
+  <div class="impl" style="margin-top:2.5mm;">含意：一発勝負では順位差より「先に決定機を仕留めるか」が重い</div>
+  <footer><span class="pg">3 / 19</span></footer>
+</section>
+
+<!-- 4 前回対戦（弱いページ修正：主図1つ） -->
+<section class="slide">
+  <div class="kicker">前回対戦と知見</div>
+  <h2 class="title">内容で上回り、結果で取りこぼした</h2>
+  <div class="rule"></div>
+  <div class="split">
+    <div style="width:112mm; padding-top:2mm;">
+      <div class="card duo" style="margin-bottom:5mm;"><div class="num" style="font-size:35px; white-space:nowrap;">xG <span class="sn">1.87</span><span style="color:#7A8CA3;">-</span><span class="gn">1.05</span></div><div class="lab">2029-10-13 カップ 1-1（ノジマ-千葉）</div></div>
+      <div class="card duo"><div class="num" style="font-size:35px; white-space:nowrap;">xG <span class="sn">1.33</span><span style="color:#7A8CA3;">-</span><span class="gn">1.14</span></div><div class="lab">2029-10-31 リーグ 1-2（ノジマ-千葉）</div></div>
+      <div class="impl">持たせても最終3rdパスはノジマが多い。形は実際に機能した</div>
+      <p style="font-size:17px; color:#41597A; margin-top:3.5mm;">今も有効か：形は変わっていないと予想。自信度 高（75%）</p>
+    </div>
+    <div class="figwrap" style="flex:1;">
+      <img class="fig" style="height:104mm; margin:0 auto;" src="assets/jef-goal-scenes.svg" alt="失点の仕組み図">
+      <div class="figcap">失点の仕組み図（2029-10-31）</div>
+    </div>
+  </div>
+  <footer><span class="pg">4 / 19</span></footer>
+</section>
+
+<!-- 5 局面型：千葉の保持 -->
+<section class="slide">
+  <div class="kicker">攻撃 <span class="y">／ 千葉の保持</span></div>
+  <h2 class="title">量で支配し、少ないクロスを当てる</h2>
+  <div class="rule"></div>
+  <div class="split">
+    <div style="width:88mm; padding-top:2mm;">
+      <ul>
+        <li>パス試行713.9（1/12位）。ただ回すだけでなく前進もする（リーグ10試合）</li>
+        <li>クロスは少ないが当てる：試行17.5、成功率18.86%（リーグ10試合）</li>
+        <li>前進の入口は両サイドバック。中央だけ閉じても外から運ばれる</li>
+      </ul>
+      <div class="impl">奪いに行くより、中央を閉じてクロスの質を落とす</div>
+    </div>
+    <div class="figwrap" style="flex:1;">
+      <img class="fig" style="width:100%;" src="assets/jef-pitch-2-chiba-possession.svg" alt="千葉保持の模式図">
+      <div class="figcap">※模式図。攻撃方向右</div>
+    </div>
+  </div>
+  <footer><span class="pg">5 / 19</span></footer>
+</section>
+
+<!-- 6 比較型：ネガトラ -->
+<section class="slide">
+  <div class="kicker">ネガトラ <span class="y">／ 千葉が失った直後</span></div>
+  <h2 class="title">再奪取は速いが、プレス成功は低い</h2>
+  <div class="rule"></div>
+  <div class="split">
+    <div class="figwrap" style="width:196mm;">
+      <img class="fig" style="width:100%;" src="assets-light/jef-negtrans-chart-light.svg" alt="再奪取率とプレス成功率の図表">
+    </div>
+    <div style="flex:1; padding-top:2mm;">
+      <ul>
+        <li>再奪取は千葉が速い（5秒17.1% 対 10.8%、前回2戦）</li>
+        <li>プレス成功率は千葉19.88%でリーグ平均22.54%より低い（リーグ10試合）</li>
+        <li>予想：奪った直後は、千葉が戻る前に縦へ運べる。自信度 中（60%）</li>
+      </ul>
+    </div>
+  </div>
+  <div class="impl">読み取り：奪ったらまず前を向く。千葉の背後、特にサイドの裏が狙い目</div>
+  <footer><span class="pg">6 / 19</span></footer>
+</section>
+
+<!-- 7 局面型：千葉の守備（弱いページ修正：Onumaゾーン図を右に大きく） -->
+<section class="slide">
+  <div class="kicker">守備 <span class="y">／ 千葉の非保持</span></div>
+  <h2 class="title">奪いに来ないのに失点最少、その仕組み</h2>
+  <div class="rule"></div>
+  <div class="split">
+    <div style="flex:1; padding-top:2mm;">
+      <div class="card gold" style="margin-bottom:5mm;"><div class="num">0.73</div><div class="lab">千葉の失点/試合（8/11、リーグ最少）</div></div>
+      <ul>
+        <li>入られても決定機・枠内へ変えさせない（被決定機0.78、千葉9試合）</li>
+        <li>狙い目は左CB Onuma（現在能力101）。低クロスはその側へ寄せる</li>
+        <li>予想：保持で守る時間を減らすことが主因。自信度 中（65%）</li>
+      </ul>
+    </div>
+    <div class="figwrap">
+      <img class="fig" style="width:110mm; height:112mm;" src="assets-light/jef-onuma-zone-light.svg" alt="Onuma側を狙うゾーン図">
+      <div class="figcap">※模式図。攻撃方向右</div>
+    </div>
+  </div>
+  <footer><span class="pg">7 / 19</span></footer>
+</section>
+
+<!-- 8 比較型：ポジトラ -->
+<section class="slide">
+  <div class="kicker">ポジトラ <span class="y">／ 千葉が奪った直後</span></div>
+  <h2 class="title">個人運搬と裏抜けが脅威</h2>
+  <div class="rule"></div>
+  <div class="split">
+    <div class="figwrap" style="width:196mm;">
+      <img class="fig" style="width:100%;" src="assets-light/jef-postrans-chart-light.svg" alt="最終3rd到達率とドリブル・決定機の図表">
+    </div>
+    <div style="flex:1; padding-top:2mm;">
+      <ul>
+        <li>最終3rd到達率は千葉22.4% 対 ノジマ40.5%（前回2戦）</li>
+        <li>脅威は到達率より、到達した際の個人の質（決定力2/12位）</li>
+        <li>運搬はLekven、交代のKokubo投入直後が最も危険</li>
+      </ul>
+    </div>
+  </div>
+  <div class="impl">含意：攻めているときほど両インサイドハーフを寄り切らせない</div>
+  <footer><span class="pg">8 / 19</span></footer>
+</section>
+
+<!-- 9 結論型：キープレイヤー（弱いページ修正：CAと代表スタッツを大きく、バーなし） -->
+<section class="slide">
+  <div class="kicker">キープレイヤー</div>
+  <h2 class="title">千葉の軸はNielsen、Ogawa、Murphy</h2>
+  <div class="rule"></div>
+  <div class="cards" style="margin-top:1mm;">
+    <div class="card gold" style="padding:7mm 5mm 6mm;"><div class="num" style="font-size:104px;">121</div><div style="font-size:24px; font-weight:900; margin-top:2mm;">Nielsen <span style="font-size:18px;">ST</span></div><div class="lab" style="font-size:19px;">全大会8得点</div><div class="lab" style="font-size:17px;">仕留め役</div></div>
+    <div class="card gold" style="padding:7mm 5mm 6mm;"><div class="num" style="font-size:104px;">128</div><div style="font-size:24px; font-weight:900; margin-top:2mm;">Ogawa <span style="font-size:18px;">AMC</span></div><div class="lab" style="font-size:19px;">全大会5得点2アシスト</div><div class="lab" style="font-size:17px;">供給と仕留め</div></div>
+    <div class="card gold" style="padding:7mm 5mm 6mm;"><div class="num" style="font-size:104px;">125</div><div style="font-size:24px; font-weight:900; margin-top:2mm;">Murphy <span style="font-size:18px;">DM</span></div><div class="lab" style="font-size:19px;">キーパス1.34/90</div><div class="lab" style="font-size:17px;">保持の起点</div></div>
+  </div>
+  <ul style="margin-top:5mm;">
+    <li>3人で千葉の得点の過半を占める。止めるべきはNielsenとOgawaの仕留め</li>
+    <li class="sky">ノジマ側の軸はSasai（現在能力131、両チーム最高）</li>
+  </ul>
+  <footer><span class="pg">9 / 19</span></footer>
+</section>
+
+<!-- 10 局面型：予想陣形（弱いページ修正：陣形図を大きく、チップ3つ） -->
+<section class="slide">
+  <div class="kicker" style="margin-bottom:2mm;">千葉の予想陣形・予想メンバー</div>
+  <h2 class="title" style="font-size:44px;">本命は4-2-3-1系、Nielsenが仕留め役</h2>
+  <div style="text-align:center; margin-top:1.5mm;">
+    <img class="fig" style="width:184mm; height:115mm; display:inline-block;" src="assets/jef-predicted-formation.svg" alt="千葉の予想陣形">
+  </div>
+  <div class="chips" style="margin-top:2.5mm;">
+    <div class="chip"><b>本命 75%</b>　4-2-3-1系</div>
+    <div class="chip"><b>GK交代 35%</b>　Adachi</div>
+    <div class="chip"><b>試合中の変化 70%</b>　Kokuboら投入</div>
+  </div>
+  <p style="text-align:center; font-size:16px; color:#41597A; margin-top:2mm;">反証条件：Nielsen／Murphyが不在、または2トップなら対象を組み替える　※攻撃方向右、自陣左・敵陣右</p>
+  <footer><span class="pg">10 / 19</span></footer>
+</section>
+
+<!-- 11 局面型：マッチアップ1（弱いページ修正：ゾーン切り取り、タイトル1行） -->
+<section class="slide">
+  <div class="kicker">マッチアップ1</div>
+  <h2 class="title" style="font-size:44px; white-space:nowrap;">Tomoeの裏抜けで、Tsukijiの背後を取る</h2>
+  <div class="rule"></div>
+  <div class="split">
+    <div style="flex:1; padding-top:2mm;">
+      <ul>
+        <li>争う局面：千葉左サイドの裏と、低クロス／カットバックの供給路</li>
+        <li>低＋カットバックは試行17本で完了5本（29.4%）、高クロスは試行17本で完了0本（0.0%）</li>
+        <li>勝ち筋：Tsukijiを引き出し、近いCBであるOnumaが外へ寄せ切る前に折り返す</li>
+      </ul>
+      <p style="font-size:17px; color:#41597A; margin-top:3mm;">自信度 中（60%）。Tomoeの後ろの受け渡しを先に決める</p>
+    </div>
+    <div class="figwrap">
+      <img class="fig" style="width:131mm; height:110mm;" src="inputs/jef-matchup1-zone.svg" alt="右サイド最終3rdのゾーン図">
+      <div class="figcap">※右サイド最終3rdのゾーン図、攻撃方向右</div>
+    </div>
+  </div>
+  <footer><span class="pg">11 / 19</span></footer>
+</section>
+
+<!-- 12 局面型：マッチアップ2（弱いページ修正：ゾーン切り取り、縦横比維持、タイトル1行） -->
+<section class="slide">
+  <div class="kicker">マッチアップ2</div>
+  <h2 class="title" style="font-size:44px; white-space:nowrap;">Ogawaに前を向かせない</h2>
+  <div class="rule"></div>
+  <div class="split" style="align-items:center;">
+    <div style="width:112mm; padding-top:2mm;">
+      <ul>
+        <li>争う局面：千葉の保持から決定機への変換点</li>
+        <li>対抗軸はSasai（現在能力131）。ダブルピボットは典型9〜13mで中央を閉じる</li>
+        <li>勝ち筋：Ogawaを背負わせ、保持をサイドへ逃がしてクロスの質を落とす</li>
+      </ul>
+      <p style="font-size:17px; color:#41597A; margin-top:3mm;">自信度 中（65%）</p>
+    </div>
+    <div class="figwrap" style="flex:1;">
+      <img class="fig" style="width:100%;" src="inputs/jef-matchup2-zone.svg" alt="中央ゾーンの図">
+      <div class="figcap">※中央ゾーンの図、攻撃方向右</div>
+    </div>
+  </div>
+  <footer><span class="pg">12 / 19</span></footer>
+</section>
+
+<!-- 13 表型：勝ち筋・負け筋 -->
+<section class="slide">
+  <div class="kicker">勝ち筋・負け筋</div>
+  <h2 class="title">千葉は1-0逃げ切り、ノジマは決定機の量で崩す</h2>
+  <div class="rule"></div>
+  <div class="md">
+    <div class="col" style="background:#FBF3D5; border-top:1.6mm solid #E6B800;"><h3 style="color:#8A6D00;">勝ち筋（千葉）</h3><p>保持で支配 → 質の高いクロスで1点 → 1-0で逃げ切る</p></div>
+    <div class="col" style="background:#EFF8FE; border-top:1.6mm solid #38BDF8;"><h3 style="color:#1479A8;">負け筋（千葉）</h3><p>決定機を作られ続ける → 低クロスの連続で最終ラインがずれる</p></div>
+  </div>
+  <table class="tbl" style="margin-top:5mm;">
+    <thead><tr><th style="width:38%;">比較</th><th style="width:20%;">千葉</th><th style="width:20%;">ノジマ</th><th>読み</th></tr></thead>
+    <tbody>
+      <tr><td style="font-weight:900;">決定機/試合（リーグ10試合）</td><td class="chg" style="background:#FFF3B0;">2.0</td><td style="background:#E1F4FE; font-weight:900;">3.6</td><td style="font-weight:900;">量はノジマ</td></tr>
+      <tr><td class="dim">失点/試合（リーグ11試合）</td><td class="dim">0.73（8/11）</td><td class="dim">1.00（11/11）</td><td class="dim">固さは千葉</td></tr>
+      <tr><td class="dim">直近5試合（リーグ）</td><td class="dim">4勝1敗・8得点4失点</td><td class="dim">2勝3敗・7得点6失点</td><td class="dim">調子は千葉</td></tr>
+    </tbody>
+  </table>
+  <div class="impl">判断材料：先制側が逃げ切りやすい。最初の決定機の質が分岐</div>
+  <footer><span class="pg">13 / 19</span></footer>
+</section>
+
+<!-- 14 指示型：クロス -->
+<section class="slide">
+  <div class="kicker">戦術指示提案1 <span class="y">／ クロス</span></div>
+  <h2 class="title">クロスは低クロス／カットバック優先</h2>
+  <div class="rule"></div>
+  <div class="arrowband">
+    <div class="val cur"><div class="cap">現在値</div><div class="v">バランス重視</div></div>
+    <div class="arrow">▶</div>
+    <div class="val new"><div class="cap">変更後</div><div class="v">低く速いクロス</div></div>
+  </div>
+  <p style="font-size:16px; color:#41597A; margin-bottom:3mm;">クロススタイル（アタッキングサード）・チーム全体・開始から</p>
+  <div class="md">
+    <div class="col merit"><h3>メリット</h3><p>完了率29.4%の供給路（試行17本中5本完了）を再現できる</p></div>
+    <div class="col demerit"><h3>デメリット</h3><p>折り返し先の人数が足りないと決定機にならない</p></div>
+  </div>
+  <p class="cond"><b>戻す条件：</b>低クロスが3本続けて手前で切られたら「バランス重視」へ戻す</p>
+  <p class="cond"><b>根拠：</b>前回2戦クロス成功7/60本（11.7%）。高さ勝負は当たらない</p>
+  <footer><span class="pg">14 / 19</span></footer>
+</section>
+
+<!-- 15 指示型：中央圧縮 -->
+<section class="slide">
+  <div class="kicker">戦術指示提案2 <span class="y">／ 千葉保持時</span></div>
+  <h2 class="title">千葉保持時は中央圧縮、サイドへ誘導</h2>
+  <div class="rule"></div>
+  <div class="arrowband">
+    <div class="val cur"><div class="cap">現在値</div><div class="v">ハイプレス</div></div>
+    <div class="arrow">▶</div>
+    <div class="val new"><div class="cap">変更後</div><div class="v">ミドルブロック</div></div>
+  </div>
+  <p style="font-size:16px; color:#41597A; margin-bottom:3mm;">プレスライン・中盤ユニット・開始から</p>
+  <div class="md">
+    <div class="col merit"><h3>メリット</h3><p>千葉の保持を決定機に変えさせない</p></div>
+    <div class="col demerit"><h3>デメリット</h3><p>持たれる時間が長く、終盤の1点で落とす形になる</p></div>
+  </div>
+  <p class="cond"><b>維持：</b>守備ライン「下げる」、プレス「頻度を大きく上げる」、Ogawaへの相手指示</p>
+  <p class="cond"><b>戻す条件：</b>最終3rdへ入り続けたら「ハイプレス」へ戻す</p>
+  <footer><span class="pg">15 / 19</span></footer>
+</section>
+
+<!-- 16 結論型：自チームの負け筋 -->
+<section class="slide">
+  <div class="kicker">自チームの負け筋</div>
+  <h2 class="title">持たせ過ぎて、終盤の1点で落ちる</h2>
+  <div class="rule"></div>
+  <div class="cards" style="margin-top:1mm;">
+    <div class="card" style="background:#fff; border-top:2.2mm solid #38BDF8; box-shadow:0 1.2mm 3mm rgba(11,36,64,.14);"><div style="font-size:26px; font-weight:900; color:#1479A8;">兆候</div><div class="lab" style="font-size:19px; color:#0B2440;">前半の決定機が千葉を下回る</div></div>
+    <div class="card" style="background:#fff; border-top:2.2mm solid #38BDF8; box-shadow:0 1.2mm 3mm rgba(11,36,64,.14);"><div style="font-size:26px; font-weight:900; color:#1479A8;">予防</div><div class="lab" style="font-size:19px; color:#0B2440;">奪った直後の縦運搬と低クロスの質で決定機の量を確保する</div></div>
+    <div class="card" style="background:#fff; border-top:2.2mm solid #38BDF8; box-shadow:0 1.2mm 3mm rgba(11,36,64,.14);"><div style="font-size:26px; font-weight:900; color:#1479A8;">対処</div><div class="lab" style="font-size:19px; color:#0B2440;">60分時点で無得点なら「ハイプレス」へ戻して止めにいく</div></div>
+  </div>
+  <p style="margin-top:5mm; font-size:19px;"><span style="color:#D64541; font-weight:900;">もう1つ：</span>喪失直後に寄り切り、千葉の運搬で中央を割られる形</p>
+  <div style="margin-top:5mm; font-size:16.5px; line-height:1.6; color:#41597A;">
+    <p><b style="color:#1479A8;">自チーム予想先発：</b>Iwasaki／Shimabukuro・Tsutsui・Sokołowska・Nagao／Barreiros／Hazekawa・Sasai／Tomoe・Viklund／Otake</p>
+    <p><b style="color:#1479A8;">交代候補：</b>Kamogawa、Hamada、Nakao、Kiryu、Shinbori、Ohashi、Ikeda</p>
+  </div>
+  <footer><span class="pg">16 / 19</span></footer>
+</section>
+
+<!-- 17 表型：判定ゾーン -->
+<section class="slide">
+  <div class="kicker">検証ポイント <span class="y">／ 序盤15分</span></div>
+  <h2 class="title">序盤15分の判定ゾーン</h2>
+  <div class="rule"></div>
+  <p class="premise">前提：千葉の保持率が50〜60%程度の展開。得点・退場で展開が変わった場合は割合と質で判定する。</p>
+  <table class="tbl">
+    <thead><tr><th style="width:26%;">項目</th><th class="dim" style="width:15%;">正常</th><th class="dim" style="width:19%;">様子見</th><th class="chg" style="width:24%;">変更</th><th class="dim" style="width:16%;">最低観測数</th></tr></thead>
+    <tbody>
+      <tr><td>千葉プログレッシブパス（15分）</td><td class="dim">6本以下</td><td class="dim">7〜10本</td><td class="chg">11本以上</td><td class="dim">千葉保持が続く展開で判定</td></tr>
+      <tr><td>ノジマ最終3rdパス（15分）</td><td class="dim">18本以上</td><td class="dim">12〜17本</td><td class="chg">11本以下</td><td class="dim">保持率30%以上で判定</td></tr>
+      <tr><td>低＋カットバック</td><td class="dim">完了1本以上、高クロス1本以下</td><td class="dim">完了0本だが手前で切れていない</td><td class="chg">3本連続で手前で切れる、または高クロス3本以上</td><td class="dim">低＋カットバック3本以上で判定</td></tr>
+      <tr><td>千葉決定機（15分）</td><td class="dim">0回</td><td class="dim">1回（質が低い）</td><td class="chg">xG0.3級が1回、または2回以上</td><td class="dim">質で判定</td></tr>
+      <tr><td>千葉の喪失後5秒再奪取</td><td class="dim">0〜1回</td><td class="dim">2回</td><td class="chg">3回以上</td><td class="dim">千葉の喪失10回以上で判定</td></tr>
+      <tr><td>Ogawaの前向き受け</td><td class="dim">0〜1回</td><td class="dim">2回</td><td class="chg">3回以上</td><td class="dim">Murphyからの縦パスで判定</td></tr>
+    </tbody>
+  </table>
+  <div class="impl">変更が2項目以上なら形を変える。記録はベンチ用1枚に残す</div>
+  <footer><span class="pg">17 / 19</span></footer>
+</section>
+
+<!-- 18 結論型：まとめ -->
+<section class="slide">
+  <div class="kicker">まとめ</div>
+  <h2 class="title">見るべきは決定機の差と、Ogawaの向き</h2>
+  <div class="rule"></div>
+  <div class="cards" style="margin-top:1mm;">
+    <div class="card" style="background:#F5F8FB; color:#0B2440; border-top:2.4mm solid #8296AC;"><div style="font-size:34px; font-weight:900; line-height:1.25;">決定機の差</div><div class="lab" style="color:#41597A; font-size:18px;">変わっていなければ持たせてよい</div></div>
+    <div class="card" style="background:#F5F8FB; color:#0B2440; border-top:2.4mm solid #E6B800;"><div style="font-size:34px; font-weight:900; line-height:1.25;">Ogawaの向き</div><div class="lab" style="color:#41597A; font-size:18px;">前を向いていれば中央圧縮を強める</div></div>
+    <div class="card" style="background:#F5F8FB; color:#0B2440; border-top:2.4mm solid #29A8E0;"><div style="font-size:34px; font-weight:900; line-height:1.25;">低クロス完了</div><div class="lab" style="color:#41597A; font-size:18px;">していなければ供給を変える</div></div>
+  </div>
+  <ul style="margin-top:5mm;">
+    <li>交代直後5分の受け渡しを再確認する</li>
+    <li>60分時点で同点・無得点ならプレスラインを上げる</li>
+  </ul>
+  <div style="margin-top:4mm; font-size:16.5px; line-height:1.6; color:#41597A;">
+    <p><b style="color:#1479A8;">自チーム予想先発：</b>Iwasaki／Shimabukuro・Tsutsui・Sokołowska・Nagao／Barreiros／Hazekawa・Sasai／Tomoe・Viklund／Otake</p>
+    <p><b style="color:#1479A8;">交代の切り札：</b>Kamogawa（仕留め）、Hamada（運搬）、Shinbori（高さ）</p>
+  </div>
+  <footer><span class="pg">18 / 19</span></footer>
+</section>
+
+<!-- 19 締め -->
+<section class="slide closing">
+  <img class="bg" src="assets/jef-closing-generated.webp" alt="締め画">
+  <div class="shade"></div>
+  <div class="txt">
+    <div class="l1">ぼくたちは、回される試合を怖がらない。</div>
+    <p>千葉の保持は量の圧力であって、決定機の圧力ではない。中央を閉じて、低く速い供給で仕留める。</p>
+    <p>今季未勝利の相手に、皇后杯の舞台で答えを出す。</p>
+  </div>
+  <footer><span class="pg">19 / 19</span></footer>
+</section>
+
+</body>
+</html>
