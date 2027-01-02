@@ -1,12 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700"><rect width="100%" height="100%" fill="#0b2535"/>
-<line x1="700" y1="40" x2="700" y2="660" stroke="#fff" stroke-width="5"/>
-<text x="30" y="110" font-size="40" fill="#fff" font-family="sans-serif">最終3rd到達%</text>
-<rect x="700" y="70" width="194" height="52" fill="#8597b2"/>
-<text x="914" y="112" font-size="40" fill="#fff" font-family="sans-serif">22.4</text>
-<text x="30" y="260" font-size="40" fill="#fff" font-family="sans-serif">ドリブル成功</text>
-<rect x="700" y="220" width="453" height="52" fill="#8597b2"/>
-<text x="1173" y="262" font-size="40" fill="#fff" font-family="sans-serif">13.0</text>
-<text x="30" y="410" font-size="40" fill="#fff" font-family="sans-serif">決定機</text>
-<rect x="700" y="370" width="299" height="52" fill="#8597b2"/>
-<text x="1019" y="412" font-size="40" fill="#fff" font-family="sans-serif">2.0</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="100%" height="100%" fill="#0b2535"/>
+<text x="50" y="80" font-size="44" fill="#ffffff" font-family="sans-serif" font-weight="bold">最終3rd到達率（前回2戦）</text>
+<text x="600" y="80" font-size="44" fill="#ffffff" font-family="sans-serif" font-weight="bold">ドリブル成功/試合</text>
+<text x="1120" y="80" font-size="44" fill="#ffffff" font-family="sans-serif" font-weight="bold">決定機/試合</text>
+<line x1="150" y1="760" x2="520" y2="760" stroke="#3a5a73" stroke-width="2"/>
+<text x="138" y="773" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">0%</text>
+<line x1="150" y1="480" x2="520" y2="480" stroke="#3a5a73" stroke-width="2"/>
+<text x="138" y="493" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">25%</text>
+<line x1="150" y1="200" x2="520" y2="200" stroke="#3a5a73" stroke-width="2"/>
+<text x="138" y="213" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">50%</text>
+<rect x="188" y="509" width="110" height="251" fill="#f8e000"/>
+<text x="242" y="493" font-size="42" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">22.4</text>
+<text x="242" y="825" font-size="40" fill="#ffffff" font-family="sans-serif" text-anchor="middle">千葉</text>
+<rect x="372" y="306" width="110" height="454" fill="#38bdf8"/>
+<text x="428" y="290" font-size="42" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">40.5</text>
+<text x="428" y="825" font-size="40" fill="#ffffff" font-family="sans-serif" text-anchor="middle">ノジマ</text>
+<line x1="680" y1="760" x2="1040" y2="760" stroke="#3a5a73" stroke-width="2"/>
+<text x="668" y="773" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">0</text>
+<line x1="680" y1="480" x2="1040" y2="480" stroke="#3a5a73" stroke-width="2"/>
+<text x="668" y="493" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">8</text>
+<line x1="680" y1="200" x2="1040" y2="200" stroke="#3a5a73" stroke-width="2"/>
+<text x="668" y="213" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">16</text>
+<rect x="805" y="305" width="110" height="455" fill="#f8e000"/>
+<text x="860" y="289" font-size="42" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">13.0</text>
+<text x="860" y="825" font-size="40" fill="#ffffff" font-family="sans-serif" text-anchor="middle">千葉</text>
+<line x1="680" y1="409" x2="1040" y2="409" stroke="#d64541" stroke-width="6" stroke-dasharray="18 12"/>
+<text x="680" y="393" font-size="34" fill="#fca5a5" font-family="sans-serif" font-weight="bold" text-anchor="start">リーグ平均 10.04（基準線）</text>
+<line x1="1200" y1="760" x2="1540" y2="760" stroke="#3a5a73" stroke-width="2"/>
+<text x="1188" y="773" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">0</text>
+<line x1="1200" y1="480" x2="1540" y2="480" stroke="#3a5a73" stroke-width="2"/>
+<text x="1188" y="493" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">2</text>
+<line x1="1200" y1="200" x2="1540" y2="200" stroke="#3a5a73" stroke-width="2"/>
+<text x="1188" y="213" font-size="34" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">4</text>
+<rect x="1315" y="480" width="110" height="280" fill="#f8e000"/>
+<text x="1370" y="464" font-size="42" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">2.0</text>
+<text x="1370" y="825" font-size="40" fill="#ffffff" font-family="sans-serif" text-anchor="middle">千葉</text>
+<line x1="1200" y1="432" x2="1540" y2="432" stroke="#d64541" stroke-width="6" stroke-dasharray="18 12"/>
+<text x="1200" y="416" font-size="34" fill="#fca5a5" font-family="sans-serif" font-weight="bold" text-anchor="start">リーグ平均 2.34（基準線）</text>
 </svg>

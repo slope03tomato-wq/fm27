@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>ジェフ千葉戦 試合前プレゼン</title>
+<style>
+@page { size: 320mm 180mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Noto Sans CJK JP", sans-serif; }
+.slide { width: 320mm; height: 180mm; page-break-after: always; position: relative; overflow: hidden;
+  background: #0B2535; color: #E8EEF4; padding: 9mm 13mm 13mm 13mm; }
+.slide:last-child { page-break-after: auto; }
+footer { position: absolute; left: 13mm; right: 13mm; bottom: 4.5mm; display: flex; justify-content: flex-end; align-items: center; }
+.pg { color: #8597B2; font-size: 9pt; }
+.kicker { color: #C49363; font-size: 10pt; font-weight: 700; letter-spacing: .12em; margin-bottom: 1.5mm; }
+h2.title { font-size: 17pt; font-weight: 700; line-height: 1.3; border-bottom: 0.6mm solid #C49363; padding-bottom: 2.2mm; margin-bottom: 4mm; }
+ul { list-style: none; }
+ul li { font-size: 11pt; line-height: 1.5; padding-left: 5mm; position: relative; margin-bottom: 1.8mm; }
+ul li::before { content: "▸"; position: absolute; left: 0; color: #C49363; }
+ul li b, p b { color: #FFFFFF; }
+.small { font-size: 9.5pt; color: #B9C7D6; line-height: 1.5; }
+table { border-collapse: collapse; width: 100%; font-size: 10pt; }
+th, td { border: 0.25mm solid #8597B2; padding: 1.1mm 2mm; text-align: left; }
+th { background: #12344A; color: #FFFFFF; }
+td.num, th.num { text-align: right; }
+.box { background: #12344A; border-left: 1.2mm solid #C49363; padding: 3mm 4mm; margin-top: 3mm; }
+.box .lbl { color: #C49363; font-weight: 700; font-size: 10pt; letter-spacing: .08em; }
+.warn { border-left-color: #D64541; }
+.warn .lbl { color: #D64541; }
+.cols { display: flex; gap: 6mm; }
+.figcap { font-size: 9pt; color: #8597B2; margin-top: 1.5mm; }
+img.fig { width: 100%; display: block; }
+.figcenter { margin: 0 auto; display: block; }
+.dense ul li { font-size: 10pt; margin-bottom: 1.3mm; }
+.s9b ul li { font-size: 9.5pt; line-height: 1.45; margin-bottom: 1.1mm; }
+.dense table { font-size: 9.5pt; }
+/* cover */
+.cover { display: flex; flex-direction: column; justify-content: center; }
+.cover .rule { width: 34mm; height: 1.4mm; background: #C49363; margin: 6mm 0; }
+.cover h1 { font-size: 29pt; line-height: 1.35; font-weight: 700; }
+.cover .match { font-size: 16pt; color: #FFFFFF; font-weight: 700; }
+.cover .meta { font-size: 13pt; color: #B9C7D6; line-height: 1.7; }
+/* slide 9 cards */
+.cards { display: flex; gap: 5mm; }
+.card { flex: 1; background: #12344A; border: 0.25mm solid #8597B2; }
+.card .band { background: #F8E000; color: #68B888; font-weight: 700; font-size: 11.5pt; padding: 2mm 3mm; }
+.card .band .pos { font-size: 9.5pt; }
+.card .body { padding: 2.5mm 3mm; font-size: 9.2pt; line-height: 1.45; }
+.card .ca { color: #C49363; font-weight: 700; font-size: 10.5pt; }
+.card .abfig { padding: 0 3mm 2.5mm; }
+.card .abfig img { display: block; margin: 0 auto; }
+.axis { margin-top: 3.5mm; background: #12344A; border: 0.4mm solid #C49363; padding: 3mm 4mm; font-size: 9.8pt; line-height: 1.5; }
+.axis .lbl { color: #C49363; font-weight: 700; }
+tr.hl-jef td { background: #4A3E14; }
+tr.hl-noj td { background: #6E1010; }
+/* slide 13 fill */
+.s13 th, .s13 td { padding: 1.7mm 2mm; }
+/* slide 10 tightening */
+.s10 table { font-size: 9.2pt; }
+.s10 th, .s10 td { padding: 0.9mm 1.8mm; }
+/* slide 17 tables */
+.s17 { padding-top: 7mm; }
+.s17 h2.title { margin-bottom: 2.5mm; }
+.s17 table { font-size: 9.2pt; }
+.s17 th, .s17 td { padding: 1.05mm 1.6mm; line-height: 1.4; }
+.s17 .thd { color: #C49363; font-weight: 700; font-size: 9.5pt; letter-spacing: .06em; margin: 3mm 0 1.8mm; }
+.s17 td.blank { height: 10mm; }
+/* closing */
+.closing { padding: 0; background-image: linear-gradient(90deg, rgba(11,37,53,0.88) 0%, rgba(11,37,53,0.72) 42%, rgba(11,37,53,0) 68%), url("assets/jef-closing-generated.webp"); background-size: cover; background-position: center; }
+.closing .ctext { position: relative; z-index: 2; width: 57%; padding: 16mm 0 0 13mm; }
+.closing footer .pg { background: rgba(11,37,53,0.7); padding: 0.6mm 2mm; }
+</style>
+</head>
+<body>
+
+<!-- 1 表紙 -->
+<section class="slide cover">
+  <div class="match">ノジマステラ × ジェフ千葉レディース</div>
+  <div class="rule"></div>
+  <h1>ジェフ千葉戦、保持の量で支配する相手をどう崩すか</h1>
+  <div class="meta" style="margin-top:6mm;">
+    2029-12-15 皇后杯5回戦・中立地<br>
+    論点：持たれる時間を、決定機の差へ変えられるか
+  </div>
+  <footer><span class="pg">1 / 19</span></footer>
+</section>
+
+<!-- 2 結論先出し -->
+<section class="slide">
+  <div class="kicker">結論先出し</div>
+  <h2 class="title">千葉に持たれても、決定機は作れる</h2>
+  <ul>
+    <li>千葉はパス試行<b>713.9/試合（リーグ1/12位、平均599.3）</b>・成功率<b>91.68%（成功654.5/試行713.9、2/12位）</b>で保持の量はリーグ随一（リーグ10試合）</li>
+    <li>しかし千葉の決定機創出は<b>2.0/試合（8/12位、平均2.34）</b>、xG<b>1.0（7/12位）</b>。保持がそのまま決定機になっていない（リーグ10試合）</li>
+    <li>ノジマは決定機<b>3.6/試合（2/12位）</b>、xG<b>1.35（3/12位）</b>。前回2戦もxGで上回った（1.87-1.05、1.33-1.14）</li>
+    <li>選手総量（全大会）：ノジマは<b>xG25.34・決定機創出66回</b>、千葉は<b>xG17.17・35回</b>。ただし現在能力上位11人の平均は千葉<b>118.9</b>、ノジマ<b>113.8</b>で、個の質では千葉が上。量と決定機はノジマ、個の上限は千葉という対比</li>
+  </ul>
+  <div class="box">
+    <span class="lbl">予想</span>
+    <p style="font-size:11pt; line-height:1.5;">低得点の接戦。自信度 中（55%）。千葉の失点0.73/試合（8/11、リーグ11試合で最少）が最大の反する材料</p>
+  </div>
+  <div class="box">
+    <span class="lbl">決めてほしいこと</span>
+    <p style="font-size:11pt; line-height:1.5;">止めにいくか、持たせて崩すか</p>
+  </div>
+  <p class="small" style="margin-top:3mm;">不確実性：千葉の最終先発と試合中の修正は試合前に確定できない。先発にMurphy／Ogawaがいない、または千葉が序盤からロングボール主体なら、中央圧縮の前提を緩めて前線圧力を上げる。</p>
+  <footer><span class="pg">2 / 19</span></footer>
+</section>
+
+<!-- 3 前提・順位表 -->
+<section class="slide dense">
+  <div class="kicker">前提・順位表</div>
+  <h2 class="title">リーグ2位の千葉、4位のノジマが追う</h2>
+  <div class="cols">
+    <div style="width:52%;">
+      <table>
+        <tr><th class="num">順位</th><th>チーム</th><th class="num">試合</th><th>勝-分-敗</th><th>得点-失点</th><th class="num">勝点</th></tr>
+        <tr><td class="num">1</td><td>INAC神戸</td><td class="num">11</td><td>9-0-2</td><td>21-11</td><td class="num">27</td></tr>
+        <tr class="hl-jef"><td class="num">2</td><td>ジェフ千葉</td><td class="num">11</td><td>8-1-2</td><td>15-8</td><td class="num">25</td></tr>
+        <tr><td class="num">3</td><td>ベレーザ</td><td class="num">11</td><td>7-3-1</td><td>21-8</td><td class="num">24</td></tr>
+        <tr class="hl-noj"><td class="num">4</td><td>ノジマステラ</td><td class="num">11</td><td>7-0-4</td><td>19-11</td><td class="num">21</td></tr>
+        <tr><td class="num">5</td><td>マイナビ仙台</td><td class="num">11</td><td>5-3-3</td><td>15-11</td><td class="num">18</td></tr>
+        <tr><td class="num">6</td><td>RB大宮</td><td class="num">11</td><td>4-3-4</td><td>18-17</td><td class="num">15</td></tr>
+        <tr><td class="num">7</td><td>サンフレッチェ広島</td><td class="num">11</td><td>4-2-5</td><td>12-15</td><td class="num">14</td></tr>
+        <tr><td class="num">8</td><td>セレッソ大阪</td><td class="num">11</td><td>3-2-6</td><td>7-14</td><td class="num">11</td></tr>
+        <tr><td class="num">9</td><td>ちふれASエルフェン</td><td class="num">11</td><td>2-3-6</td><td>9-16</td><td class="num">9</td></tr>
+        <tr><td class="num">10</td><td>AC長野</td><td class="num">11</td><td>2-2-7</td><td>12-20</td><td class="num">8</td></tr>
+        <tr><td class="num">11</td><td>三菱重工浦和</td><td class="num">11</td><td>1-3-7</td><td>6-15</td><td class="num">6</td></tr>
+        <tr><td class="num">12</td><td>アルビレックス新潟</td><td class="num">11</td><td>0-6-5</td><td>6-15</td><td class="num">6</td></tr>
+      </table>
+    </div>
+    <div style="width:48%;">
+      <ul>
+        <li>第11節終了時点。千葉とは4点差</li>
+        <li>千葉の直近5試合（リーグ）：浦和2-1勝、仙台1-0勝、ベレーザ0-1敗、セレッソ3-1勝、長野2-1勝＝<b>4勝1敗、8得点4失点</b></li>
+        <li>ノジマの直近5試合（リーグ）：千葉1-2敗、セレッソ2-0勝、大宮1-3敗、INAC0-1敗、エルフェン3-0勝＝<b>2勝3敗、7得点6失点</b></li>
+        <li>千葉の負けはリーグ11試合で広島・ベレーザへのアウェイ0-1のみ。崩れにくい相手</li>
+        <li>含意：皇后杯は一発勝負。リーグの順位差より「先に決定機を仕留めるか」が重い</li>
+      </ul>
+    </div>
+  </div>
+  <table style="margin-top:3.5mm;">
+    <tr><th>比較（リーグ11試合）</th><th>千葉</th><th>ノジマ</th><th>読み</th></tr>
+    <tr><td>得点/試合</td><td>1.36（15/11）</td><td>1.73（19/11）</td><td>得点力はノジマ</td></tr>
+    <tr><td>失点/試合</td><td>0.73（8/11）</td><td>1.00（11/11）</td><td>固さは千葉</td></tr>
+    <tr><td>直近5試合</td><td>4勝1敗・8得点4失点</td><td>2勝3敗・7得点6失点</td><td>調子は千葉</td></tr>
+    <tr><td>1点差の勝ち</td><td>直近4勝すべて1点差</td><td>直近2勝は2点差・3点差</td><td>千葉は接戦を拾う</td></tr>
+  </table>
+  <footer><span class="pg">3 / 19</span></footer>
+</section>
+
+<!-- 4 前回対戦と知見 -->
+<section class="slide dense">
+  <div class="kicker">前回対戦と知見</div>
+  <h2 class="title">内容で上回り、結果で取りこぼした</h2>
+  <div class="cols">
+    <div style="width:57%;">
+      <table>
+        <tr><th>試合</th><th>保持率（ノジマ-千葉）</th><th class="num">xG</th><th class="num">決定機</th><th>クロス成功/試行</th><th class="num">前進パス</th><th class="num">最終3rdパス</th></tr>
+        <tr><td>2029-10-13 カップ 1-1</td><td>44%-56%</td><td class="num">1.87-1.05</td><td class="num">2-0</td><td>2/30 - 3/20</td><td class="num">56-39</td><td class="num">118-71</td></tr>
+        <tr><td>2029-10-31 リーグ 1-2</td><td>42%-58%</td><td class="num">1.33-1.14</td><td class="num">1-2</td><td>5/30 - 3/17</td><td class="num">44-54</td><td class="num">145-102</td></tr>
+      </table>
+      <ul style="margin-top:3mm;">
+        <li>知見1：千葉に持たれても最終3rdパスはノジマが多い（118-71、145-102）。持たせて崩す形は実際に機能した</li>
+        <li>知見2：クロスは量が多いのに成功が少ない（2/30、5/30）。高さで勝負する供給は効率が悪い</li>
+        <li>知見3：ノジマ得点はTomoe、Viklund（アシストOtake）。サイドからの低く速い供給が得点に結び付いた</li>
+        <li>失点はNielsen 38:06（xG0.30）とOgawa 80:24（xG0.49）。リード約26分は被シュート2本・被xG0.055</li>
+        <li>千葉の自陣開始は27/61局面（44.3%）が最終3rd到達。ハイプレスでMurphyへの供給は止まらなかった</li>
+        <li>交代直後の窓：62分の2枚替え直後5分は6/8局面が最終3rd到達。60〜75分が最劣勢（保持率34.4%）</li>
+        <li>今も有効か：千葉の保持量・クロスの少なさはリーグ10試合の数値と一致し、形は変わっていないと予想。自信度 高（75%）</li>
+      </ul>
+    </div>
+    <div style="width:43%;">
+      <img class="figcenter" style="width:76%;" src="assets/jef-goal-scenes.svg" alt="失点の仕組み図">
+      <p class="figcap" style="text-align:center;">失点の仕組み図</p>
+      <img class="figcenter" style="width:76%; margin-top:3mm;" src="assets/avg-positions-2029-10-31.svg" alt="実測平均位置">
+      <p class="figcap" style="text-align:center;">実測平均位置（2029-10-31）</p>
+    </div>
+  </div>
+  <footer><span class="pg">4 / 19</span></footer>
+</section>
+
+<!-- 5 攻撃（千葉の保持） -->
+<section class="slide">
+  <div class="kicker">攻撃（千葉の保持）</div>
+  <h2 class="title">量で支配し、少ないクロスを当てる</h2>
+  <div class="cols">
+    <div style="width:55%;">
+      <ul>
+        <li>パス試行<b>713.9（1/12位、平均599.3の+19%）</b>、成功<b>654.5（1/12位）</b>、成功率<b>91.68%（2/12位、平均90.07%）</b>（リーグ10試合）</li>
+        <li>前進もする：プログレッシブパス<b>52.6/試合（4/12位、平均48.0）</b>。ただ回すだけの保持ではない</li>
+        <li>終わり方は絞られている：クロス試行<b>17.5（11/12位、平均21.6）</b>と少ないが成功率<b>18.86%（成功3.3/試行17.5、3/12位、平均16.56%）</b></li>
+        <li>決定機<b>2.0（8/12位）</b>、シュート<b>9.9（8/12位）</b>。保持の量に対して最後の場面は多くない</li>
+        <li>仕組み：後ろ重心で回し、相手を引き出してから質の高いクロスと個人運搬で仕留める</li>
+        <li>前進の担い手はMurphyだけではない（全大会プログレッシブパス）：<b>Tsukiji143本、Shiragaki134本、Murphy121本</b>。サイドバック2人が前進の入口で、中央だけ閉じても外から運ばれる</li>
+        <li>ノジマへの含意：保持を奪いに行くより、中央を閉じてクロスの質を落とす方が失点リスクが小さい</li>
+      </ul>
+    </div>
+    <div style="width:45%;">
+      <img class="fig" src="assets/jef-pitch-2-chiba-possession.svg" alt="千葉保持の模式図">
+      <p class="figcap">模式図。攻撃方向右</p>
+    </div>
+  </div>
+  <footer><span class="pg">5 / 19</span></footer>
+</section>
+
+<!-- 6 ネガトラ -->
+<section class="slide">
+  <div class="kicker">ネガトラ（千葉が失った直後）</div>
+  <h2 class="title">再奪取は速いが、プレス成功は低い</h2>
+  <div class="cols">
+    <div style="width:45%;">
+      <img class="fig" src="assets/jef-negtrans-chart.svg" alt="ネガトラ局面図表">
+      <p class="figcap">局面図表（左：千葉とノジマの再奪取率、右：プレス成功率とリーグ平均の基準線）</p>
+    </div>
+    <div style="width:55%;">
+      <ul>
+        <li>再奪取：千葉<b>33/193回（17.1%、5秒）・59/193回（30.6%、10秒）</b>、ノジマ<b>21/195回（10.8%）・39/195回（20.0%）</b>（前回2戦）</li>
+        <li>プレス成功率：千葉<b>19.88%（10/12位）</b>、リーグ平均<b>22.54%</b>（リーグ10試合）。プレス成功の低さと再奪取の速さは別物</li>
+        <li>インターセプト<b>24.6（平均24.38）</b>は差0.22で小さいため特徴としない</li>
+        <li>予想：ノジマが奪った直後は、千葉がブロックへ戻る前に縦へ運べる場面がある。自信度 中（60%）</li>
+        <li>反証条件：序盤に千葉が喪失直後5秒で繰り返し奪い返したら、この予想は外れ。前線の受け手の位置を下げる</li>
+        <li>ノジマへの含意：奪ったらまず前を向く。戻る前の千葉の背後、特にサイドの裏が狙い目</li>
+        <li>読み取り：再奪取自体は千葉が速い。奪った直後の縦運搬は千葉の再圧縮より先に実行する必要がある</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span class="pg">6 / 19</span></footer>
+</section>
+
+<!-- 7 守備（千葉の非保持） -->
+<section class="slide dense">
+  <div class="kicker">守備（千葉の非保持）</div>
+  <h2 class="title">奪いに来ないのに失点最少、その仕組み</h2>
+  <div class="cols">
+    <div style="width:56%;">
+      <ul>
+        <li>失点<b>0.73/試合（8/11、リーグ最少、平均1.22）</b>。直近5試合でも4失点（リーグ11試合）</li>
+        <li>一方で守備能力値は下位（千葉FP24人平均）：ポジショニング<b>9.5（12/12位、平均10.66）</b>、タックル<b>9.25（12/12位）</b>、マーキング<b>9.17（11/12位）</b></li>
+        <li>被シュート<b>9.9/試合（WE平均10.4）</b>、被枠内<b>3.7（平均4.8）</b>、被xG<b>1.07（平均1.11、12チーム中6番目に少ない）</b>、被決定機<b>0.78（平均1.03）</b>（千葉9試合）</li>
+        <li>被最終3rdパス<b>130.4（平均127.9、差2.5は特徴としない）</b>。被クロス完了<b>2.7（平均3.4）</b>と質は落としている（千葉9試合）</li>
+        <li>GK Shimizu（リーグ11試合全先発）：被枠内42本で8失点、クリーンシート4試合。最終ラインのHasuwa（現在能力130）・Onuma・Shiragakiが全大会でほぼ全試合先発</li>
+        <li>狙い目はOnuma：現在能力101は予想先発で最低、パス7・集中力9とHasuwa（130）との差が大きい。低クロス／カットバックは左CB Onuma側（Tsukijiの内側）へ寄せる。Shimizuは全大会パス成功97.1%（340/350）で、GKへのプレスでは崩れにくい</li>
+        <li>予想：失点の少なさの主因は「保持で守る時間を減らす＋入られても決定機・枠内へ変えさせない」こと。自信度 中（65%）</li>
+        <li>根拠：前回2戦でノジマは決定機2-0、1-2と作れている。千葉の守備が決定機を封じているわけではない</li>
+        <li>反する材料：被xG1.07はリーグ最少級（ベレーザ・INAC0.60）ではなく、失点0.73/試合は被xGを下回る。仕留め切れば崩れる余地はある</li>
+        <li>反証条件：序盤15分でノジマが最終3rdへ入れなければ、千葉のブロックは想定より強い。供給方法を変える</li>
+      </ul>
+    </div>
+    <div style="width:44%;">
+      <img class="fig" src="assets/jef-pitch-1-nojima-possession.svg" alt="ノジマ保持の模式図">
+      <p class="figcap">模式図。攻撃方向右</p>
+    </div>
+  </div>
+  <footer><span class="pg">7 / 19</span></footer>
+</section>
+
+<!-- 8 ポジトラ -->
+<section class="slide">
+  <div class="kicker">ポジトラ（千葉が奪った直後）</div>
+  <h2 class="title">個人運搬と裏抜けが脅威</h2>
+  <div class="cols">
+    <div style="width:45%;">
+      <img class="fig" src="assets/jef-postrans-chart.svg" alt="ポジトラ局面図表">
+      <p class="figcap">局面図表（左：千葉とノジマの最終3rd到達率、右：ドリブル成功・決定機とリーグ平均の基準線）</p>
+    </div>
+    <div style="width:55%;">
+      <ul>
+        <li>到達率：千葉<b>37/165回（22.4%）</b>、ノジマ<b>68/168回（40.5%）</b>（前回2戦、奪取後15秒以内）</li>
+        <li>ドリブル成功<b>13.0/試合（2/12位、平均10.04）</b>、決定機<b>2.0/試合（8/12位、平均2.34）</b>（リーグ10試合）</li>
+        <li>能力値（千葉FP24人平均）：オフザボール<b>11.92（1/12位）</b>、ひらめき<b>10.62（1/12位）</b>、決定力<b>9.88（2/12位）</b></li>
+        <li>千葉は奪った後、パスで回す前に個人で運んで局面を変える力がある</li>
+        <li>運搬の中心はLekven（全大会ドリブル88回、90分換算6.12回）とKojima（44回、3.92回）。ただしLekvenのクロス能力は7で完了10/72本。運ばせても最後のクロスの質は落とせる。交代のKokuboは90分換算ドリブル7.02回・xA0.90と両チーム最高水準で、投入直後が最も危険</li>
+        <li>オフザボール1位＋決定力2位。裏へ抜ける動きと仕留める質が揃い、仕留め役Nielsenは全大会8得点</li>
+        <li>予想：ノジマの喪失直後、千葉の最初の選択は運搬か裏へのパス。自信度 中（65%）</li>
+        <li>反証条件：千葉が奪取後に後ろへ戻して保持し直す場面が続けば脅威は下がる。圧力を強めてよい</li>
+        <li>ノジマへの含意：攻めているときほど、両インサイドハーフがボール側へ寄り切らない形を保つ</li>
+        <li>読み取り：千葉のポジトラは運搬能力の割に最終3rd到達へ直結しておらず、脅威は到達率より到達した際の個人の質（決定力2位）に置く</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span class="pg">8 / 19</span></footer>
+</section>
+
+<!-- 9 キープレイヤー -->
+<section class="slide dense">
+  <div class="kicker">キープレイヤー</div>
+  <h2 class="title" style="margin-bottom:2.5mm;">千葉の軸はNielsen、Ogawa、Murphy</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="band">Agnete Nielsen <span class="pos">ST</span></div>
+      <div class="body">
+        <div class="ca">現在能力 121</div>
+        16試合先発・1,420分、8得点1アシスト、xG6.87、平均評価6.87。WE全体の得点5位で、千葉の全22得点中8得点（36.4%）を占める。前回対戦の同点弾（xG0.30）もこの選手
+      </div>
+      <div class="abfig"><img style="width:42mm; height:30.2mm;" src="assets/jef-ability-nielsen.svg" alt="Nielsen能力値内訳図"></div>
+    </div>
+    <div class="card">
+      <div class="band">Yuki Ogawa <span class="pos">AMC</span></div>
+      <div class="body">
+        <div class="ca">現在能力 128</div>
+        16試合先発・1,440分、5得点2アシスト、xG3.45／xA2.47、平均評価7.15。前回対戦の決勝点（xG0.49）
+      </div>
+      <div class="abfig"><img style="width:42mm; height:30.2mm;" src="assets/jef-ability-ogawa.svg" alt="Ogawa能力値内訳図"></div>
+    </div>
+    <div class="card">
+      <div class="band">Alana Murphy <span class="pos">DM</span></div>
+      <div class="body">
+        <div class="ca">現在能力 125</div>
+        16試合先発・1,406分、1得点2アシスト、xG1.35／xA1.92、平均評価7.08。保持の起点
+      </div>
+      <div class="abfig"><img style="width:42mm; height:30.2mm;" src="assets/jef-ability-murphy.svg" alt="Murphy能力値内訳図"></div>
+    </div>
+  </div>
+  <div class="cols s9b" style="margin-top:2.5mm;">
+    <div style="width:50%;">
+      <ul>
+        <li>90分換算（全大会）：Nielsen 得点0.51・xG0.44、Ogawa 得点0.31・xG0.22・xA0.15・キーパス1.44、Murphy xA0.12・キーパス1.34。仕留めはNielsen、供給と仕留めの両立はOgawa、起点はMurphyと役割が分かれる</li>
+        <li>直近対戦（2029-10-31）：Nielsen同点弾（xG0.30）、Ogawa決勝点（xG0.49）。2人とも直近の直接対決で結果を出している</li>
+        <li>Nielsen＋Ogawaで千葉の全得点の<b>59.1%（13/22）</b>。止めるべきはこの2人の仕留めで、供給源はMurphy</li>
+      </ul>
+    </div>
+    <div style="width:50%;">
+      <ul>
+        <li>能力値はWEリーグ299人の分布で中央値109。3人とも上回る</li>
+        <li>交代の脅威はMai Kokubo（全大会372分で4アシスト、xA3.70、平均評価7.16）。途中出場で試合を動かす型であり、投入後は右サイドの受け渡しを再確認する</li>
+        <li>対策：Murphyへの供給を中央で遮り、Ogawaには前を向かせず、Nielsenにはエリア内で前を向かせない。Hasuwaとの高さ勝負は避け、低く速い供給でずらす</li>
+      </ul>
+    </div>
+  </div>
+  <div class="axis" style="margin-top:2.5mm; padding:2.5mm 4mm; font-size:9.5pt;">
+    <span class="lbl">ノジマ側の軸（全大会）</span><br>
+    Sasai（現在能力131は両チーム最高、視野17・決定力16、5得点2アシスト・xG3.30／xA3.75）、Viklund（6得点5アシスト）、Otake（7得点4アシスト）。千葉の個に対抗できるのはSasaiで、Ogawaとの中央の主導権争いが鍵。交代ではKamogawa（347分で3得点）、Hamada（決定機創出90分換算1.05回）が切り札
+  </div>
+  <footer><span class="pg">9 / 19</span></footer>
+</section>
+
+<!-- 10 予想陣形・予想メンバー -->
+<section class="slide dense s10">
+  <div class="kicker">千葉の予想陣形・予想メンバー</div>
+  <h2 class="title" style="margin-bottom:2mm;">4-2-3-1系、Nielsenが仕留め役</h2>
+  <img class="figcenter" style="width:88mm;" src="assets/jef-predicted-formation.svg" alt="予想陣形図">
+  <p class="figcap" style="text-align:center; margin-top:1mm;">攻撃方向右、自陣左・敵陣右。本命11人</p>
+  <ul style="margin-top:1.5mm;">
+    <li>本命：Shimizu／Shiragaki・Hasuwa・Onuma・Tsukiji／Ochiai・Murphy／Kojima・Ogawa・Lekven／Nielsen（4-2-3-1系）</li>
+    <li>根拠：全大会の先発実績（Hasuwa17先発、Lekven17、Nielsen16、Ogawa16、Murphy16、Onuma16、Kojima16、Tsukiji16、Shiragaki17、Ochiai8先発＋8途中出場）と2029-10-31先発・交代実績</li>
+  </ul>
+  <table style="margin-top:1.5mm;">
+    <tr><th style="width:13%;">区分</th><th style="width:24%;">候補</th><th>使用実績（先発回数・直近使用）</th><th class="num" style="width:10%;">可能性</th></tr>
+    <tr><td>陣形候補</td><td>4-2-3-1系（本命）</td><td>Hasuwa17・Shiragaki17・Lekven17・Nielsen16・Ogawa16・Murphy16・Onuma16・Kojima16・Tsukiji16先発、直近2029-10-31</td><td class="num">75%</td></tr>
+    <tr><td>陣形候補</td><td>2トップ化</td><td>前回2戦とも1トップ</td><td class="num">10%</td></tr>
+    <tr><td>陣形候補</td><td>その他の形（4-1-4-1系など）</td><td>先発実績の組み替えで起こり得る範囲</td><td class="num">15%</td></tr>
+    <tr><td>GK交代</td><td>Adachi</td><td>カップ4試合先発、リーグはShimizuが11試合全先発</td><td class="num">35%</td></tr>
+    <tr><td>試合中の変化</td><td>Nedu／Kokubo／Onishi／Morcillo／Vélez投入</td><td>前回62分・74分・84分に投入、Kokuboは372分4アシスト</td><td class="num">70%</td></tr>
+  </table>
+  <ul style="margin-top:1.5mm;">
+    <li>反証条件：先発発表でNielsen／Murphyが不在、または2トップなら保持の起点と仕留め役が変わる。中央圧縮の対象を組み替える</li>
+  </ul>
+  <footer><span class="pg">10 / 19</span></footer>
+</section>
+
+<!-- 11 マッチアップ1 -->
+<section class="slide">
+  <div class="kicker">マッチアップ1</div>
+  <h2 class="title">右WG Tomoe vs 千葉左サイドバック Tsukiji、裏のスペース</h2>
+  <div class="cols">
+    <div style="width:50%;">
+      <img class="fig" src="assets/jef-matchup1-closeup.svg" alt="マッチアップ1クローズアップ図">
+      <p class="figcap">右サイド最終3rdのクローズアップ模式図、攻撃方向右</p>
+    </div>
+    <div style="width:50%;">
+      <ul>
+        <li>争う局面：千葉左サイドの裏と、低クロス／カットバックの供給路</li>
+        <li>Tomoeはカップ前回対戦で得点（評価8.1）。Tsukijiは前回先発、平均位置は幅広く自陣寄り</li>
+        <li>Tomoeは全大会キーパス28回・決定機創出12回・xA4.03と供給量は両チーム上位だが、ボール喪失196回（90分換算15.54回）も最多水準。仕掛けの裏返しでカウンターの起点にもなるため、Tomoeの後ろの受け渡しを先に決める。Tsukijiはプログレッシブパス143本と千葉最多で、守るだけでなく前進の起点でもある</li>
+        <li>クロスの種類別（エルフェン戦1試合）：低＋カットバックは試行17本で完了5本（29.4%）、高クロスは試行17本で完了0本（0.0%）。全クロス34本の内訳で、1試合のみのため主根拠ではなく補助。前回2戦クロス成功7/60本（11.7%）が主根拠</li>
+        <li>Onuma側の攻め方は本スライドとスライド14で扱う（スライド12は中央専用）</li>
+        <li>勝ち筋：Tsukijiを引き出して裏を取り、近いCBであるOnumaが外へ寄せ切る前に、OnumaとTsukijiの間へ折り返す。自信度 中（60%）</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span class="pg">11 / 19</span></footer>
+</section>
+
+<!-- 12 マッチアップ2 -->
+<section class="slide">
+  <div class="kicker">マッチアップ2</div>
+  <h2 class="title">中央の2枚 vs 千葉AMC Ogawa、前向きの受け</h2>
+  <div class="cols">
+    <div style="width:50%;">
+      <img class="fig" src="assets/jef-matchup2-closeup.svg" alt="マッチアップ2クローズアップ図">
+      <p class="figcap">中央ゾーンのクローズアップ模式図、攻撃方向右</p>
+    </div>
+    <div style="width:50%;">
+      <ul>
+        <li>争う局面：千葉の保持から決定機への変換点。Ogawaに前を向かせないこと</li>
+        <li>Ogawa現在能力128、平均位置は相手陣寄り。Murphy（125）からの縦パスが入口</li>
+        <li>対抗軸はSasai（131、視野17）。Hazekawa（タックル15・予測14）とBarreiros（タックル14・加速15）で挟めるが、2人とも強さは1〜2と空中・競り合いに弱く、Nielsen（ヘディング14・強さ14）へのロングボールは別途Sokołowska（ヘディング15・現在能力126）で受ける</li>
+        <li>ノジマのダブルピボットは典型9〜13mのコンパクトな距離感で中央を閉じられる（実測）</li>
+        <li>勝ち筋：Ogawaを背負わせ、千葉の保持をサイドへ逃がす。クロスの質はそこで落とす。自信度 中（65%）</li>
+      </ul>
+    </div>
+  </div>
+  <footer><span class="pg">12 / 19</span></footer>
+</section>
+
+<!-- 13 千葉の勝ち筋・負け筋 -->
+<section class="slide s13">
+  <h2 class="title">千葉の勝ち筋・負け筋</h2>
+  <div class="box" style="padding:4mm 5mm;">
+    <span class="lbl">勝ち筋</span>
+    <p style="font-size:12pt; line-height:1.6;">条件＝保持で試合を支配し続ける → 仕組み＝決定機は少なくても、質の高いクロス（成功率3/12位）と決定力2/12位で1点を仕留める → 展開＝1-0で逃げ切る形。直近5試合の勝ちは全て1点差</p>
+  </div>
+  <div class="box warn" style="padding:4mm 5mm; margin-top:4mm;">
+    <span class="lbl">負け筋</span>
+    <p style="font-size:12pt; line-height:1.6;">条件＝ノジマが決定機を作り続ける → 仕組み＝守備能力値下位の最終ラインが、低クロス／カットバックの連続でずれる → 展開＝失点が跳ね、保持で追う形になる。千葉の得点は1.36/試合（15/11、リーグ5位タイ）で、追う展開の得点力は突出していない</p>
+  </div>
+  <ul style="margin-top:5mm;">
+    <li style="font-size:11.5pt;">どちらも前段の数値に根拠：保持量1位、決定機8位、失点最少、守備能力値下位</li>
+  </ul>
+  <table style="margin-top:4mm; font-size:11pt;">
+    <tr><th>比較</th><th>千葉</th><th>ノジマ</th><th>読み</th></tr>
+    <tr><td>決定機/試合（リーグ10試合）</td><td>2.0</td><td>3.6</td><td>量はノジマ</td></tr>
+    <tr><td>得点/試合（リーグ11試合）</td><td>1.36（15/11）</td><td>1.73（19/11）</td><td>得点力はノジマ</td></tr>
+    <tr><td>失点/試合（リーグ11試合）</td><td>0.73（8/11）</td><td>1.00（11/11）</td><td>固さは千葉</td></tr>
+    <tr><td>直近5試合（リーグ）</td><td>4勝1敗・8得点4失点</td><td>2勝3敗・7得点6失点</td><td>調子は千葉</td></tr>
+    <tr><td>接戦の拾い方</td><td>直近4勝すべて1点差</td><td>直近2勝は2点差・3点差</td><td>先制の重みは千葉寄り</td></tr>
+  </table>
+  <p style="font-size:12pt; line-height:1.5; margin-top:5mm;">判断材料：先制側が逃げ切りやすい。最初の決定機の質が分岐。</p>
+  <footer><span class="pg">13 / 19</span></footer>
+</section>
+
+<!-- 14 戦術指示提案1 -->
+<section class="slide dense">
+  <div class="kicker">戦術指示提案1</div>
+  <h2 class="title">クロスは低クロス／カットバック優先</h2>
+  <ul>
+    <li>相手の特徴：千葉の最終ラインは高さ・ポジショニング下位（スライド7）。前回クロス成功2/30、5/30</li>
+    <li>変更なしのデメリット：高クロスの量を増やしても成功率が上がらず、千葉の保持に戻る</li>
+    <li>提案：クロススタイル（アタッキングサード）を現在値「バランス重視」から「低く速いクロス」へ変更（対象＝チーム全体、適用は開始から）</li>
+    <li>メリット：完了率29.4%の供給路（エルフェン戦、種類別試行17本中5本完了）を再現できる</li>
+    <li>デメリット／リスク：折り返し先の人数が足りないと決定機にならない</li>
+    <li>戻す条件：低クロスが3本続けて手前で切られたら、現在値「バランス重視」へ戻す</li>
+  </ul>
+  <table style="margin-top:3mm;">
+    <tr><th style="width:14%;">項目</th><th>内容</th></tr>
+    <tr><td>種別</td><td>チーム指示（保持時）</td></tr>
+    <tr><td>正式名</td><td>クロススタイル（アタッキングサード）</td></tr>
+    <tr><td>対象</td><td>チーム全体（両WG・両SB）</td></tr>
+    <tr><td>現在値</td><td>バランス重視</td></tr>
+    <tr><td>変更後</td><td>低く速いクロス</td></tr>
+    <tr><td>適用</td><td>開始から。3本連続で手前で切れたらバランス重視へ戻す</td></tr>
+  </table>
+  <table style="margin-top:3mm;">
+    <tr><th>供給路の比較</th><th>数値</th><th>読み</th></tr>
+    <tr><td>前回2戦クロス成功</td><td>7/60本（11.7%）</td><td>量だけでは当たらない</td></tr>
+    <tr><td>千葉の被クロス完了</td><td>2.7/試合（平均3.4、千葉9試合）</td><td>質を落とされる</td></tr>
+    <tr><td>低＋カットバック（エルフェン戦）</td><td>試行17本で完了5本（29.4%）</td><td>低く速い供給が当たる</td></tr>
+    <tr><td>高クロス（エルフェン戦）</td><td>試行17本で完了0本（0.0%）</td><td>高さ勝負は当たらない</td></tr>
+    <tr><td>折り返し先</td><td>Otake中央、Sasaiその後ろ、逆サイドViklund</td><td>3点に人数を置く</td></tr>
+  </table>
+  <footer><span class="pg">14 / 19</span></footer>
+</section>
+
+<!-- 15 戦術指示提案2 -->
+<section class="slide dense">
+  <div class="kicker">戦術指示提案2</div>
+  <h2 class="title">千葉保持時は中央圧縮、サイドへ誘導</h2>
+  <ul>
+    <li>相手の特徴：保持量1位だが決定機8位（スライド5）。中央のOgawaが変換点（スライド12）</li>
+    <li>変更なしのデメリット：前から奪いに行くと、ドリブル成功2/12位の運搬で中央を割られる</li>
+    <li>提案：プレスラインを現在値「ハイプレス」から1段下げて「ミドルブロック」にし、中盤圧縮・サイド誘導へ変更。守備ライン「下げる」、プレス「頻度を大きく上げる」、Ogawa（AMC）への相手指示（マーク「常に」・プレス「常に」・タックル「普通」・誘導「逆足」）は維持する</li>
+    <li>メリット：千葉の保持を決定機に変えさせない。前回2戦のxG優位を再現する形</li>
+    <li>デメリット／リスク：持たれる時間が長くなり、終盤の1点で落とす形</li>
+    <li>戻す条件：千葉が序盤から最終3rdへ入り続けたら、プレスラインを「ハイプレス」へ戻す</li>
+  </ul>
+  <table style="margin-top:3mm;">
+    <tr><th style="width:14%;">項目</th><th>内容</th></tr>
+    <tr><td>種別</td><td>チーム指示（非保持時）＋対戦相手指示</td></tr>
+    <tr><td>正式名</td><td>プレスライン／守備ライン／プレス。相手指示はAMC（Ogawa想定）へのマーク・プレス・タックル・誘導方向</td></tr>
+    <tr><td>対象</td><td>中盤ユニット／Ogawa</td></tr>
+    <tr><td>現在値</td><td>プレスライン＝ハイプレス、守備ライン＝下げる、プレス＝頻度を大きく上げる。AMC相手指示＝マーク常に・プレス常に・タックル普通・誘導逆足</td></tr>
+    <tr><td>変更後</td><td>プレスライン＝ミドルブロック。守備ライン「下げる」、プレス「頻度を大きく上げる」、AMC相手指示は維持して中央圧縮・サイド誘導</td></tr>
+    <tr><td>適用</td><td>開始から。最終3rdへ入り続けたらハイプレスへ戻す</td></tr>
+  </table>
+  <table style="margin-top:3mm;">
+    <tr><th>指示同士の整合</th><th>役割</th><th>中央圧縮との関係</th></tr>
+    <tr><td>プレスラインを下げる</td><td>寄せ始める位置を下げる</td><td>中央の人数を保つ</td></tr>
+    <tr><td>プレス頻度を維持</td><td>寄せる速さ・強さは落とさない</td><td>位置は低く、寄せは速い</td></tr>
+    <tr><td>守備ライン「下げる」を維持</td><td>背後のスペースを管理</td><td>Nielsenの裏抜けを抑える</td></tr>
+    <tr><td>Ogawaへの相手指示を維持</td><td>中央の受け手を封じる</td><td>サイドへ逃がす出口を作る</td></tr>
+    <tr><td>誘導先</td><td>Lekven側は運搬が強いがクロス完了10/72本</td><td>運ばせても最後の質を落とす</td></tr>
+  </table>
+  <footer><span class="pg">15 / 19</span></footer>
+</section>
+
+<!-- 16 自チームの負け筋 -->
+<section class="slide dense">
+  <div class="kicker">自チームの負け筋</div>
+  <h2 class="title" style="border-bottom-color:#D64541;">持たせ過ぎて、終盤の1点で落ちる</h2>
+  <ul>
+    <li>シナリオ：中央圧縮が効いても得点できず、千葉の質の高いクロス1本で失点する</li>
+    <li>兆候：前半の決定機が千葉を下回る、最終3rdパスが前回（118、145）を大きく下回る</li>
+    <li>予防：奪った直後の縦への運び（スライド6）と低クロスの質（スライド14）で決定機の量を確保する</li>
+    <li>対処：60分時点で無得点ならプレスラインを「ハイプレス」へ戻し、保持を止めにいく形へ切り替える</li>
+    <li>もう1つの負け筋：喪失直後に両インサイドハーフが寄り切り、千葉の運搬と裏抜け（スライド8）で中央を割られる。兆候は千葉の奪取後シュート。対処は喪失時のポジション規律を戻す</li>
+  </ul>
+  <p style="font-size:10.5pt; line-height:1.55; margin-top:2.5mm;"><b>自チーム予想先発：</b>Iwasaki／Shimabukuro・Tsutsui・Sokołowska・Nagao／Barreiros／Hazekawa・Sasai／Tomoe・Viklund／Otake</p>
+  <p style="font-size:10.5pt; line-height:1.55; margin-top:1.5mm;"><b>交代候補：</b>Kamogawa（347分3得点、中央の仕留め）、Hamada（運搬と決定機創出）、Nakao（中盤の運動量）、Kiryu（右サイド）、Shinbori（前線の高さ）、Ohashi（CB）、Ikeda（GK）</p>
+  <table style="margin-top:3mm;">
+    <tr><th style="width:16%;">スコア状況</th><th>対応</th></tr>
+    <tr><td>先制</td><td>中央圧縮維持、交代直後5分の受け渡し再確認</td></tr>
+    <tr><td>同点60分</td><td>プレスラインをハイプレスへ戻す</td></tr>
+    <tr><td>ビハインド</td><td>Shinbori投入で2トップ化、低クロスの量を増やす</td></tr>
+    <tr><td>リード終盤</td><td>Nakao・Kiryuで中盤とサイドの運動量を足す</td></tr>
+    <tr><td>延長</td><td>GKはIwasaki継続、交代枠は脚の止まった選手から</td></tr>
+    <tr><td>PK戦</td><td>GK Iwasaki。キッカー順はOtake→Viklund→Sasai→Tomoe→Kamogawa（未出場ならHamada）</td></tr>
+  </table>
+  <p style="font-size:10.5pt; line-height:1.55; margin-top:3mm;">セットプレー：守備はNielsen（ヘディング14）とHasuwa（ヘディング11）への供給を切り、Sokołowska（ヘディング15）で受ける。攻撃はコーナーをViklund／Kamogawa、フリーキックをTomoe／Kamogawaが蹴り、狙いはSokołowskaとOtake（ヘディング13）。</p>
+  <footer><span class="pg">16 / 19</span></footer>
+</section>
+
+<!-- 17 検証ポイント -->
+<section class="slide s17">
+  <div class="kicker">検証ポイント</div>
+  <h2 class="title">序盤15分の判定ゾーン</h2>
+  <p class="small" style="font-size:9pt;">前提：千葉の保持率が50〜60%程度の展開。保持率が大きく外れる場合と、得点・退場で展開が変わった場合は、本数ではなく割合と質で判定する。</p>
+  <table style="margin-top:2mm;">
+    <tr><th style="width:24%;">項目</th><th style="width:17%;">正常</th><th style="width:19%;">様子見</th><th style="width:22%;">変更</th><th>最低観測数</th></tr>
+    <tr><td>千葉プログレッシブパス（15分）</td><td>6本以下</td><td>7〜10本</td><td>11本以上</td><td>千葉保持が続く展開で判定</td></tr>
+    <tr><td>ノジマ最終3rdパス（15分）</td><td>18本以上</td><td>12〜17本</td><td>11本以下</td><td>保持率30%以上で判定</td></tr>
+    <tr><td>低＋カットバック</td><td>完了1本以上、高クロス1本以下</td><td>完了0本だが手前で切れていない</td><td>3本連続で手前で切れる、または高クロス3本以上</td><td>低＋カットバック3本以上で判定</td></tr>
+    <tr><td>千葉決定機（15分）</td><td>0回</td><td>1回（質が低い）</td><td>xG0.3級が1回、または2回以上</td><td>質で判定</td></tr>
+    <tr><td>千葉の喪失後5秒再奪取</td><td>0〜1回</td><td>2回</td><td>3回以上</td><td>千葉の喪失10回以上で判定</td></tr>
+    <tr><td>Ogawaの前向き受け</td><td>0〜1回</td><td>2回</td><td>3回以上</td><td>Murphyからの縦パスで判定</td></tr>
+  </table>
+  <div class="cols" style="gap:5mm;">
+    <div style="width:56%;">
+      <div class="thd">15分時点の観測記録表</div>
+      <table>
+        <tr><th style="width:40%;">項目</th><th style="width:20%;">実測</th><th style="width:20%;">判定（正常／様子見／変更）</th><th>対応</th></tr>
+        <tr><td>千葉プログレッシブパス</td><td>　本</td><td class="blank"></td><td class="blank"></td></tr>
+        <tr><td>ノジマ最終3rdパス</td><td>　本</td><td class="blank"></td><td class="blank"></td></tr>
+        <tr><td>低＋カットバック（試行／完了）</td><td>　／　本</td><td class="blank"></td><td class="blank"></td></tr>
+        <tr><td>高クロス試行</td><td>　本</td><td class="blank"></td><td class="blank"></td></tr>
+        <tr><td>千葉決定機（回数と質）</td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr>
+        <tr><td>千葉の喪失後5秒再奪取</td><td>　回</td><td class="blank"></td><td class="blank"></td></tr>
+        <tr><td>Ogawaの前向き受け</td><td>　回</td><td class="blank"></td><td class="blank"></td></tr>
+      </table>
+    </div>
+    <div style="width:44%;">
+      <div class="thd">時間帯ごとの確認表</div>
+      <table>
+        <tr><th style="width:20%;">時間帯</th><th style="width:40%;">見ること</th><th>変更の合図</th></tr>
+        <tr><td>0〜15分</td><td>上表の判定ゾーン</td><td>変更が2項目以上なら形を変える</td></tr>
+        <tr><td>15〜30分</td><td>Ogawaの受け方、Tomoeの裏</td><td>前向き受けが続くなら中央圧縮を強める</td></tr>
+        <tr><td>30〜45分</td><td>低クロスの完了、決定機の差</td><td>完了が無いなら供給先を変える</td></tr>
+        <tr><td>45〜60分</td><td>交代直後の受け渡し</td><td>千葉の交代直後5分を警戒</td></tr>
+        <tr><td>60〜75分</td><td>スコアと脚の止まり</td><td>同点ならプレスラインを上げる</td></tr>
+        <tr><td>75〜90分</td><td>リード／ビハインドの形</td><td>スライド16のスコア別対応へ</td></tr>
+      </table>
+    </div>
+  </div>
+  <footer><span class="pg">17 / 19</span></footer>
+</section>
+
+<!-- 18 まとめ -->
+<section class="slide">
+  <div class="kicker">まとめ</div>
+  <h2 class="title">見るべきは決定機の差と、Ogawaの向き</h2>
+  <ul>
+    <li style="font-size:11.5pt; line-height:1.6; margin-bottom:2.6mm;">判断の分かれ目1：千葉の保持が決定機に変わっているか（変わっていなければ持たせてよい）</li>
+    <li style="font-size:11.5pt; line-height:1.6; margin-bottom:2.6mm;">判断の分かれ目2：Ogawaが前を向いて受け、Nielsenへ入っているか（入っていれば中央圧縮を強める）</li>
+    <li style="font-size:11.5pt; line-height:1.6; margin-bottom:2.6mm;">判断の分かれ目3：低クロス／カットバックが完了しているか（していなければ供給を変える）</li>
+  </ul>
+  <table style="margin-top:4mm; font-size:11pt;">
+    <tr><th style="width:16%; padding:1.7mm 2mm;">分かれ目</th><th style="width:36%; padding:1.7mm 2mm;">観測</th><th style="padding:1.7mm 2mm;">対応</th></tr>
+    <tr><td style="padding:1.7mm 2mm;">決定機差</td><td style="padding:1.7mm 2mm;">15分判定ゾーン（スライド17）</td><td style="padding:1.7mm 2mm;">持たせる／止めにいく</td></tr>
+    <tr><td style="padding:1.7mm 2mm;">Ogawaの向き</td><td style="padding:1.7mm 2mm;">前向き受けの回数</td><td style="padding:1.7mm 2mm;">中央圧縮を強める</td></tr>
+    <tr><td style="padding:1.7mm 2mm;">低クロス完了</td><td style="padding:1.7mm 2mm;">完了本数</td><td style="padding:1.7mm 2mm;">供給を変える／維持</td></tr>
+    <tr><td style="padding:1.7mm 2mm;">交代直後</td><td style="padding:1.7mm 2mm;">千葉の交代後5分の最終3rd到達</td><td style="padding:1.7mm 2mm;">受け渡しを再確認</td></tr>
+    <tr><td style="padding:1.7mm 2mm;">60分時点</td><td style="padding:1.7mm 2mm;">スコアと決定機の差</td><td style="padding:1.7mm 2mm;">同点・無得点ならプレスラインを上げる</td></tr>
+    <tr><td style="padding:1.7mm 2mm;">終盤</td><td style="padding:1.7mm 2mm;">リード／ビハインド</td><td style="padding:1.7mm 2mm;">スライド16のスコア別対応</td></tr>
+  </table>
+  <p style="font-size:11.5pt; line-height:1.6; margin-top:5mm;"><b>自チーム予想先発：</b>Iwasaki／Shimabukuro・Tsutsui・Sokołowska・Nagao／Barreiros／Hazekawa・Sasai／Tomoe・Viklund／Otake</p>
+  <p style="font-size:11.5pt; line-height:1.6; margin-top:2.5mm;"><b>交代の切り札：</b>Kamogawa（仕留め）、Hamada（運搬）、Shinbori（高さ）。PK戦はGK Iwasaki、キッカー順Otake→Viklund→Sasai→Tomoe→Kamogawa。</p>
+  <footer><span class="pg">18 / 19</span></footer>
+</section>
+
+<!-- 19 締め -->
+<section class="slide closing">
+  <div class="ctext">
+    <div class="kicker">締め</div>
+    <p style="font-size:16pt; line-height:1.9; font-weight:700;">
+      ぼくたちは、回される試合を怖がらない。<br>
+      千葉の保持は量の圧力であって、決定機の圧力ではない。中央を閉じて、低く速い供給で仕留める。<br>
+      今季未勝利の相手に、皇后杯の舞台で答えを出す。
+    </p>
+  </div>
+  <footer><span class="pg">19 / 19</span></footer>
+</section>
+
+</body>
+</html>

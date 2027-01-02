@@ -1,12 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700"><rect width="100%" height="100%" fill="#0b2535"/>
-<line x1="700" y1="40" x2="700" y2="660" stroke="#fff" stroke-width="5"/>
-<text x="30" y="110" font-size="40" fill="#fff" font-family="sans-serif">プレス成功率%</text>
-<rect x="700" y="70" width="309" height="52" fill="#8597b2"/>
-<text x="1029" y="112" font-size="40" fill="#fff" font-family="sans-serif">19.88</text>
-<text x="30" y="260" font-size="40" fill="#fff" font-family="sans-serif">再奪取5秒%</text>
-<rect x="700" y="220" width="554" height="52" fill="#8597b2"/>
-<text x="1274" y="262" font-size="40" fill="#fff" font-family="sans-serif">17.1</text>
-<text x="30" y="410" font-size="40" fill="#fff" font-family="sans-serif">再奪取10秒%</text>
-<rect x="700" y="370" width="536" height="52" fill="#8597b2"/>
-<text x="1256" y="412" font-size="40" fill="#fff" font-family="sans-serif">30.6</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="100%" height="100%" fill="#0b2535"/>
+<text x="60" y="80" font-size="46" fill="#ffffff" font-family="sans-serif" font-weight="bold">再奪取率（前回2戦）</text>
+<text x="880" y="80" font-size="46" fill="#ffffff" font-family="sans-serif" font-weight="bold">プレス成功率（リーグ10試合）</text>
+<line x1="140" y1="760" x2="760" y2="760" stroke="#3a5a73" stroke-width="2"/>
+<text x="125" y="774" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">0%</text>
+<line x1="140" y1="620" x2="760" y2="620" stroke="#3a5a73" stroke-width="2"/>
+<text x="125" y="634" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">10%</text>
+<line x1="140" y1="480" x2="760" y2="480" stroke="#3a5a73" stroke-width="2"/>
+<text x="125" y="494" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">20%</text>
+<line x1="140" y1="340" x2="760" y2="340" stroke="#3a5a73" stroke-width="2"/>
+<text x="125" y="354" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">30%</text>
+<line x1="140" y1="200" x2="760" y2="200" stroke="#3a5a73" stroke-width="2"/>
+<text x="125" y="214" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">40%</text>
+<rect x="145" y="521" width="80" height="239" fill="#f8e000"/>
+<text x="185" y="505" font-size="40" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">17.1</text>
+<rect x="255" y="609" width="80" height="151" fill="#38bdf8"/>
+<text x="295" y="593" font-size="40" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">10.8</text>
+<text x="240" y="825" font-size="42" fill="#ffffff" font-family="sans-serif" text-anchor="middle">5秒</text>
+<rect x="425" y="332" width="80" height="428" fill="#f8e000"/>
+<text x="465" y="316" font-size="40" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">30.6</text>
+<rect x="535" y="480" width="80" height="280" fill="#38bdf8"/>
+<text x="575" y="464" font-size="40" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">20.0</text>
+<text x="520" y="825" font-size="42" fill="#ffffff" font-family="sans-serif" text-anchor="middle">10秒</text>
+<rect x="200" y="110" width="44" height="30" fill="#f8e000"/><text x="258" y="138" font-size="38" fill="#ffffff" font-family="sans-serif">千葉</text>
+<rect x="380" y="110" width="44" height="30" fill="#38bdf8"/><text x="438" y="138" font-size="38" fill="#ffffff" font-family="sans-serif">ノジマ</text>
+<line x1="960" y1="760" x2="1520" y2="760" stroke="#3a5a73" stroke-width="2"/>
+<text x="945" y="774" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">0%</text>
+<line x1="960" y1="573" x2="1520" y2="573" stroke="#3a5a73" stroke-width="2"/>
+<text x="945" y="587" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">10%</text>
+<line x1="960" y1="387" x2="1520" y2="387" stroke="#3a5a73" stroke-width="2"/>
+<text x="945" y="401" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">20%</text>
+<line x1="960" y1="200" x2="1520" y2="200" stroke="#3a5a73" stroke-width="2"/>
+<text x="945" y="214" font-size="36" fill="#cbd5e1" font-family="sans-serif" text-anchor="end">30%</text>
+<rect x="1080" y="389" width="150" height="371" fill="#f8e000"/>
+<text x="1155" y="373" font-size="42" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">19.88</text>
+<text x="1155" y="825" font-size="42" fill="#ffffff" font-family="sans-serif" text-anchor="middle">千葉</text>
+<line x1="960" y1="339" x2="1520" y2="339" stroke="#d64541" stroke-width="6" stroke-dasharray="18 12"/>
+<text x="1510" y="321" font-size="38" fill="#fca5a5" font-family="sans-serif" font-weight="bold" text-anchor="end">リーグ平均 22.54（基準線）</text>
 </svg>

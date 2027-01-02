@@ -1,53 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
 <rect width="100%" height="100%" fill="#14532d"/>
-<rect x="40" y="40" width="1520" height="920" fill="none" stroke="#fff" stroke-width="6"/>
-<line x1="800.0" y1="40" x2="800.0" y2="960" stroke="#fff" stroke-width="5"/>
-<circle cx="800.0" cy="500.0" r="130" fill="none" stroke="#fff" stroke-width="5"/>
-<rect x="40" y="280.0" width="240" height="440" fill="none" stroke="#fff" stroke-width="5"/>
-<rect x="1320" y="280.0" width="240" height="440" fill="none" stroke="#fff" stroke-width="5"/>
-<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#facc15"/></marker></defs>
-<circle cx="108" cy="499" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="108" y="571" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Shimizu</text>
-<circle cx="512" cy="585" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="512" y="657" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Hasuwa</text>
-<circle cx="514" cy="405" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="514" y="477" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Onuma</text>
-<circle cx="598" cy="255" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="598" y="327" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Tsukiji</text>
-<circle cx="622" cy="666" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="622" y="738" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Shiragaki</text>
-<circle cx="630" cy="511" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="630" y="583" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Ochiai</text>
-<circle cx="701" cy="418" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="701" y="490" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Murphy</text>
-<circle cx="810" cy="755" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="810" y="827" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Kojima</text>
-<circle cx="815" cy="259" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="815" y="331" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Lekven</text>
-<circle cx="838" cy="519" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="838" y="591" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Ogawa</text>
-<circle cx="949" cy="491" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
-<text x="949" y="563" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Nielsen</text>
-<circle cx="133" cy="504" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="133" y="576" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Iwasaki</text>
-<circle cx="595" cy="582" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="595" y="654" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Sokołowska</text>
-<circle cx="598" cy="427" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="598" y="499" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Tsutsui</text>
-<circle cx="671" cy="739" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="671" y="811" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Shimabukuro</text>
-<circle cx="698" cy="271" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="698" y="343" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Nagao</text>
-<circle cx="758" cy="500" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="758" y="572" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Barreiros</text>
-<circle cx="851" cy="433" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="851" y="505" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Hazekawa</text>
-<circle cx="878" cy="577" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="878" y="649" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Sasai</text>
-<circle cx="921" cy="724" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="921" y="796" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Tomoe</text>
-<circle cx="960" cy="334" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="960" y="406" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Viklund</text>
-<circle cx="968" cy="503" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
-<text x="968" y="575" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Otake</text>
+<text x="400" y="65" font-size="46" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">千葉 平均位置</text>
+<text x="1200" y="65" font-size="46" fill="#ffffff" font-family="sans-serif" font-weight="bold" text-anchor="middle">ノジマ 平均位置</text>
+<rect x="40" y="100" width="720" height="760" fill="none" stroke="#fff" stroke-width="5"/>
+<line x1="400" y1="100" x2="400" y2="860" stroke="#fff" stroke-width="4"/>
+<circle cx="400" cy="480" r="95" fill="none" stroke="#fff" stroke-width="4"/>
+<rect x="40" y="300" width="120" height="360" fill="none" stroke="#fff" stroke-width="4"/>
+<rect x="640" y="300" width="120" height="360" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="115" cy="449" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="115" y="401" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Shimizu</text>
+<circle cx="382" cy="535" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="340" y="547" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Hasuwa</text>
+<circle cx="383" cy="355" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="341" y="367" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Onuma</text>
+<circle cx="438" cy="205" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="398" y="157" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Tsukiji</text>
+<circle cx="454" cy="616" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="454" y="688" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Shiragaki</text>
+<circle cx="459" cy="461" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="417" y="441" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Ochiai</text>
+<circle cx="506" cy="368" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="506" y="320" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Murphy</text>
+<circle cx="578" cy="705" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="578" y="777" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Kojima</text>
+<circle cx="582" cy="209" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="582" y="161" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Lekven</text>
+<circle cx="597" cy="469" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="597" y="541" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Ogawa</text>
+<circle cx="670" cy="441" r="28" fill="#f8e000" stroke="#fff" stroke-width="4"/>
+<text x="670" y="393" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Nielsen</text>
+<rect x="840" y="100" width="720" height="760" fill="none" stroke="#fff" stroke-width="5"/>
+<line x1="1200" y1="100" x2="1200" y2="860" stroke="#fff" stroke-width="4"/>
+<circle cx="1200" cy="480" r="95" fill="none" stroke="#fff" stroke-width="4"/>
+<rect x="840" y="300" width="120" height="360" fill="none" stroke="#fff" stroke-width="4"/>
+<rect x="1440" y="300" width="120" height="360" fill="none" stroke="#fff" stroke-width="4"/>
+<circle cx="931" cy="454" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="931" y="406" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Iwasaki</text>
+<circle cx="1236" cy="532" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1236" y="604" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Sokołowska</text>
+<circle cx="1238" cy="377" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1196" y="389" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Tsutsui</text>
+<circle cx="1286" cy="689" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1266" y="761" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Shimabukuro</text>
+<circle cx="1304" cy="221" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1304" y="173" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Nagao</text>
+<circle cx="1344" cy="450" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1302" y="490" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Barreiros</text>
+<circle cx="1405" cy="383" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1405" y="335" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Hazekawa</text>
+<circle cx="1423" cy="527" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1423" y="599" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Sasai</text>
+<circle cx="1451" cy="674" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1493" y="746" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Tomoe</text>
+<circle cx="1477" cy="284" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1519" y="236" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="end">Viklund</text>
+<circle cx="1482" cy="453" r="28" fill="#2563eb" stroke="#fff" stroke-width="4"/>
+<text x="1482" y="368" font-size="36" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Otake</text>
 </svg>
