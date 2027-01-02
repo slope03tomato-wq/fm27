@@ -64,7 +64,7 @@
       "files": 26
     },
     {
-      "path": "seasons/2029-30/templates/",
+      "path": "seasons/2029-30/game-model/",
       "role": "今季のゲームモデル文書と移転案内スタブ",
       "files": 4
     },
@@ -120,7 +120,7 @@
     },
     {
       "role": "ゲームモデル",
-      "path": "seasons/2029-30/templates/game-model.md"
+      "path": "seasons/2029-30/game-model/game-model.md"
     },
     {
       "role": "共通サッカー言語",

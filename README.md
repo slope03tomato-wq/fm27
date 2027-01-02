@@ -34,7 +34,7 @@ Football Manager 27でノジマステラ神奈川相模原（WEリーグ）を�
 
 - テンプレート類は `common/templates/` の1か所にだけ置く。シーズン側に複製を作らない。
 - ゲームモデル文書（game-model.md 等）はテンプレートではなく今季の文書で、
-  `seasons/2029-30/templates/` に置いてある（索引で読み分ける）。
+  `seasons/2029-30/game-model/` に置いてある（索引で読み分ける）。
 - 大きなJSONの明細は gzip＋base64 のテキストで置くことがある。戻し方は
   [seasons/2029-30/records/2026-12/large-json-transfer-2026-12-12.md](seasons/2029-30/records/2026-12/large-json-transfer-2026-12-12.md)。
 - ファイルの置き場は [INDEX.md](INDEX.md) の配置規則と、`common/REPO-RULES.md` と `common/tools/repo-check.py` の機械判定が正本。

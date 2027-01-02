@@ -22,7 +22,7 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 | `seasons/2029-30/matches/` | 試合ごとのフォルダ（試合シート、試合前・試合後の資料） |
 | `seasons/2029-30/data/` | 元データ（CSV、画像、.fmlens のマニフェスト） |
 | `seasons/2029-30/meetings/` | 参謀会議の議事録 |
-| `seasons/2029-30/templates/` | 今季のゲームモデル文書3件と、サッカー言語の移転案内スタブだけ（テンプレート本体は common 側） |
+| `seasons/2029-30/game-model/` | 今季のゲームモデル文書3件と、サッカー言語の移転案内スタブだけ（テンプレート本体は common 側） |
 | `seasons/2029-30/unresolved-reports-2026-12-10/` | 未解決項目ごとの詳しい検証レポート |
 | `seasons/2029-30/voronoi-all-matches/` | ボロノイ集計一式 |
 | `seasons/2029-30/q147-logs/` | Q-147再実行ログ（検算証跡） |
@@ -36,7 +36,7 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 | 保留中の項目 | `seasons/2029-30/records/2026-12/on-hold-sheet-2026-12-12.md` |
 | 項目ごとの詳しい検証 | `seasons/2029-30/unresolved-reports-2026-12-10/` の各レポート |
 | 項目→明細データの索引 | `seasons/2029-30/analysis-data-index.md`（機械可読版 `.json`） |
-| ゲームモデル | `seasons/2029-30/templates/game-model.md`（＋game-model-analysis／game-model-verification） |
+| ゲームモデル | `seasons/2029-30/game-model/game-model.md`（＋game-model-analysis／game-model-verification） |
 | 共通サッカー言語・用語 | `common/templates/football-language.md`、用語集 `common/templates/football-language-terms.md`（`.json` がAI正本） |
 | サッカー技術マップ | `common/football-technique-map/` |
 | 集計の定義・物差し | `common/FORMAT.md`（第9節）と `seasons/2029-30/fmlens_metrics.py`（共有実装） |
