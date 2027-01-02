@@ -1,5 +1,7 @@
 # 分析レポート作成ルールと提出前チェックリスト
 
+> 【2027-01-02改訂】試合前レポートについては、新正本4点（`prematch-presentation-format.md`、`prematch-script-format.md`、`prematch-presentation-checklist.md`、`prematch-script-checklist.md`、いずれも common/templates/）を優先する。本書は試合後レポートと全体の作成ルールに適用する。
+
 対象：試合前・試合後の分析レポート（台本＋プレゼン）。根拠は共有フォーマット
 `matchday-routine-SKILL.md`（入口シート）と `fm27-analysis-presentation.md`
 （Analysis and Presentation Standards）。本書は過去の是正事項を再発させないための
