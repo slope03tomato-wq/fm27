@@ -17,12 +17,15 @@ from pathlib import Path
 
 
 def collect(root: Path) -> dict:
-    files = [p for p in root.rglob("*")
-             if p.is_file() and ".git" not in p.parts]
+    # git ls-files ベース: 疎チェックアウトでも追跡ファイルだけを正しく数える
+    out = subprocess.run(["git", "-C", str(root), "-c", "core.quotepath=false",
+                          "ls-files"], capture_output=True, text=True, timeout=60)
+    names = [n for n in out.stdout.splitlines() if n]
     by_top = {}
-    for p in files:
-        top = p.relative_to(root).parts[0] if len(p.relative_to(root).parts) > 1 else "(root)"
+    for n in names:
+        top = n.split("/")[0] if "/" in n else "(root)"
         by_top[top] = by_top.get(top, 0) + 1
+    files = names
     try:
         head = subprocess.run(["git", "-C", str(root), "rev-parse", "HEAD"],
                               capture_output=True, text=True, timeout=10).stdout.strip()
@@ -34,6 +37,7 @@ def collect(root: Path) -> dict:
         "head": head,
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "generator": "common/tools/build-index.py",
+        "_generated": "GENERATED: この generated 配下は build-index.py が生成する。手で編集しない",
     }
 
 
@@ -60,6 +64,15 @@ def main(argv):
         print("index.json 生成部分: ずれなし")
         return 0
     current["generated"] = generated
+    current["tracked_files_total"] = generated["tracked_files_total"]
+    # folders の files 件数だけ生成値で更新（role 説明は手書きとして保持）
+    import subprocess as _sp
+    _names = _sp.run(["git", "-C", str(root), "-c", "core.quotepath=false", "ls-files"],
+                     capture_output=True, text=True, timeout=60).stdout.splitlines()
+    for _f in current.get("folders", []):
+        _p = _f.get("path", "")
+        if _p:
+            _f["files"] = sum(1 for _n in _names if _n.startswith(_p))
     index_path.write_text(json.dumps(current, ensure_ascii=False, indent=2) + "\n",
                           encoding="utf-8")
     print(f"index.json 更新: 追跡 {generated['tracked_files_total']} 件")
