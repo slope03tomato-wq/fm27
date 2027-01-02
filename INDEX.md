@@ -14,7 +14,7 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 | `common/` | シーズンをまたぐ共通資料。運用ルール（ROUTINE、FORMAT）、テンプレート、技術マップ、ツール、運用台帳 |
 | `common/templates/` | **テンプレートと参謀シートの唯一の置き場**。共通サッカー言語、ゲームモデルの雛形、各シート雛形、エージェント別やり方シート、ナレッジシート、読み込み分類表 |
 | `common/tools/` | fmlens リプレイ等の共通ツール |
-| `common/continuous-background/` | バックグラウンド運用の台帳と道具（キュー、配置規則 push_plan.py、大きなJSON復元） |
+| `common/continuous-background/` | バックグラウンド運用の台帳と道具（キュー、大きなJSON復元） |
 | `seasons/2029-30/` | 2029-30シーズンの全資料。直下は玄関の正本だけ（下記） |
 | `seasons/2029-30/analysis/` | 項目・テーマ別の測定一式（同名の md／py／json／html／b64 のセット）と図フォルダ `*-visuals/` |
 | `seasons/2029-30/records/` | ルーティンと運用の実施記録（`night-*`／`daytime-*`／`nightly-*`、承認束、実行記録、取り込み記録） |
@@ -52,7 +52,7 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 | 定点観測の台帳 | `seasons/2029-30/fixed-observation-backlog-2026-12-11.md` |
 | スタッツの信頼できる時間 | `seasons/2029-30/stats-reliability-table-2026-12-11.md` |
 | 大きなJSONの戻し方 | `seasons/2029-30/large-json-transfer-2026-12-12.md` と `common/continuous-background/large-json-restore.py` |
-| 配置規則（どこへ置くかの機械判定） | `common/continuous-background/push_plan.py` の冒頭 |
+| 配置規則（どこへ置くかの機械判定） | `common/REPO-RULES.md`（旧 push_plan.py は seasons/2029-30/records/2027-01/ へ記録として移行） |
 | 作業キュー | `common/continuous-background/queue.json`（操作は queue.py） |
 
 ## 索引どうしの役割分担
@@ -72,17 +72,17 @@ Football Manager 27 でノジマステラ神奈川相模原（WEリーグ）を�
 
 ## 配置規則（どこに何を置くか）
 
-機械判定の正本は `common/continuous-background/push_plan.py`。要点だけ書くと:
+機械判定の正本は `common/REPO-RULES.md`＋`common/tools/repo-check.py`（旧 push_plan.py は記録として seasons/2029-30/records/2027-01/ に保存）。要点だけ書くと:
 
 - テンプレート類は `common/templates/` のみ。シーズン側に複製を作らない。
 - シーズンの新しい測定一式は `seasons/<シーズン>/analysis/` へ、実施記録は `records/` へ。
-- 玄関の正本（未解決シート等の据え置きリスト）は push_plan.py の KEEP_ROOT が正本。据え置き以外を直下に増やさない。
+- 玄関の正本（未解決シート等の据え置きリスト）は REPO-RULES.md 付表Aが正本。据え置き以外を直下に増やさない。
 - 大きな明細JSONは gzip→base64 の `.json.gz.b64` で収載し、原典はローカル正本。画像・PDF・mp4・.fmlens 等のバイナリもローカル正本（GitHubには載せない）。
 - 統合済み・旧版の文書は消さずに `archive/` へ移す。削除は「他と完全一致の重複」など理由が1件ずつ書ける場合だけ。
 
 ## 索引の更新手順
 
-1. 新しいファイルを作ったら、まず push_plan.py の分類で置き場が決まる（迷ったら未分類として承認束で決める。推測で置かない）。
+1. 新しいファイルを作ったら、まず REPO-RULES.md の分類で置き場が決まる（迷ったら未分類として承認束で決める。推測で置かない）。
 2. 玄関の正本・フォルダ構成・命名規則に触る変更をしたら、この INDEX.md と index.json も同じ変更で更新する。
 3. 項目の明細が増えたら analysis-data-index へ登録する（INDEX には登録しない。役割分担どおり）。
 4. 整理や移動をしたら、リンクの機械修正と検証（リンク切れ・件数・ハッシュ照合）を必ずセットで行い、記録を残す。

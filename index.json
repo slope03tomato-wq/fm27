@@ -200,7 +200,7 @@
     },
     {
       "role": "配置規則の機械判定",
-      "path": "common/continuous-background/push_plan.py"
+      "path": "common/REPO-RULES.md"
     },
     {
       "role": "作業キュー",
@@ -234,13 +234,13 @@
   "placement_rules": [
     "テンプレートは common/templates/ のみ。シーズン側に複製を作らない",
     "シーズンの測定一式は seasons/<season>/analysis/、実施記録は records/",
-    "玄関の据え置きリストは push_plan.py の KEEP_ROOT が正本",
+    "玄関の据え置きリストは REPO-RULES.md 付表Aが正本",
     "大きな明細JSONは .json.gz.b64 で収載、原典はローカル正本。バイナリもローカル正本",
     "統合済み・旧版は archive/ へ。削除は理由が1件ずつ書ける場合だけ",
-    "機械判定の正本は common/continuous-background/push_plan.py"
+    "機械判定の正本は common/REPO-RULES.md＋common/tools/repo-check.py"
   ],
   "update_procedure": [
-    "新規ファイルは push_plan.py の分類で置き場を決める（推測で置かず、迷ったら未分類として承認束で決める）",
+    "新規ファイルは REPO-RULES.md の分類で置き場を決める（推測で置かず、迷ったら未分類として承認束で決める）",
     "玄関の正本・フォルダ構成・命名規則に触る変更では INDEX.md と index.json も同じ変更で更新する",
     "項目の明細が増えたら analysis-data-index へ登録する（INDEXには登録しない）",
     "移動・整理ではリンク機械修正と検証（リンク切れ・件数・ハッシュ照合）をセットで行い記録を残す"
