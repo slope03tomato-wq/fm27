@@ -6,7 +6,7 @@
     "INDEX.md",
     "index.json"
   ],
-  "tracked_files_total": 1823,
+  "tracked_files_total": 1824,
   "folders": [
     {
       "path": "common/",
@@ -31,17 +31,17 @@
     {
       "path": "seasons/2029-30/",
       "role": "2029-30シーズンの全資料",
-      "files": 1661
+      "files": 1662
     },
     {
       "path": "seasons/2029-30/analysis/",
       "role": "項目・テーマ別の測定一式と図フォルダ",
-      "files": 816
+      "files": 817
     },
     {
       "path": "seasons/2029-30/records/",
       "role": "ルーティンと運用の実施記録",
-      "files": 302
+      "files": 291
     },
     {
       "path": "seasons/2029-30/teams/",
@@ -246,7 +246,7 @@
     "移動・整理ではリンク機械修正と検証（リンク切れ・件数・ハッシュ照合）をセットで行い記録を残す"
   ],
   "generated": {
-    "tracked_files_total": 1819,
+    "tracked_files_total": 1824,
     "files_by_top_dir": {
       "(root)": 5,
       "archive": 34,
