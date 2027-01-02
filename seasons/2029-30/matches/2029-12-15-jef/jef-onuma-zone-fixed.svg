@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="600 0 1000 1000" width="1000" height="1000">
+<rect x="-400" y="-400" width="2400" height="1800" fill="#14532d"/>
+<rect x="1290" y="250" width="272" height="240" fill="#facc15" opacity="0.16"/>
+<rect x="40" y="40" width="1520" height="920" fill="none" stroke="#fff" stroke-width="6"/>
+<line x1="800.0" y1="40" x2="800.0" y2="960" stroke="#fff" stroke-width="5"/>
+<circle cx="800.0" cy="500.0" r="130" fill="none" stroke="#fff" stroke-width="5"/>
+<rect x="40" y="280.0" width="240" height="440" fill="none" stroke="#fff" stroke-width="5"/>
+<rect x="1320" y="280.0" width="240" height="440" fill="none" stroke="#fff" stroke-width="5"/>
+<defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#facc15"/></marker></defs>
+<line x1="1134" y1="831" x2="1347" y2="684" stroke="#facc15" stroke-width="10" marker-end="url(#a)"/>
+<line x1="1134" y1="169" x2="1347" y2="353" stroke="#facc15" stroke-width="10" marker-end="url(#a)"/>
+<circle cx="1134" cy="831" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
+<text x="1134" y="903" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Tomoe</text>
+<circle cx="1134" cy="169" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
+<text x="1134" y="241" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Viklund</text>
+<circle cx="1286" cy="500" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
+<text x="1286" y="572" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Otake</text>
+<circle cx="922" cy="592" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
+<text x="922" y="664" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Sasai</text>
+<circle cx="739" cy="426" r="34" fill="#2563eb" stroke="#fff" stroke-width="5"/>
+<text x="739" y="498" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Hazekawa</text>
+<circle cx="1317" cy="169" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
+<text x="1317" y="241" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Tsukiji</text>
+<circle cx="1378" cy="371" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
+<text x="1378" y="443" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Onuma</text>
+<circle cx="1378" cy="371" r="52" fill="none" stroke="#facc15" stroke-width="5" stroke-dasharray="14 10"/>
+<circle cx="1378" cy="629" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
+<text x="1378" y="701" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Hasuwa</text>
+<circle cx="1317" cy="831" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
+<text x="1317" y="903" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Shiragaki</text>
+<circle cx="1195" cy="555" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
+<text x="1195" y="627" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Murphy</text>
+<circle cx="1074" cy="500" r="34" fill="#f8e000" stroke="#fff" stroke-width="5"/>
+<text x="1074" y="572" font-size="42" font-family="sans-serif" font-weight="bold" fill="#fff" text-anchor="middle">Ogawa</text>
+</svg>
