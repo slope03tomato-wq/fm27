@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" width="1400" height="700"><rect width="100%" height="100%" fill="#0b2535"/>
+<line x1="700" y1="40" x2="700" y2="660" stroke="#fff" stroke-width="5"/>
+<text x="30" y="110" font-size="40" fill="#fff" font-family="sans-serif">プレス成功率%</text>
+<rect x="700" y="70" width="309" height="52" fill="#8597b2"/>
+<text x="1029" y="112" font-size="40" fill="#fff" font-family="sans-serif">19.88</text>
+<text x="30" y="260" font-size="40" fill="#fff" font-family="sans-serif">再奪取5秒%</text>
+<rect x="700" y="220" width="554" height="52" fill="#8597b2"/>
+<text x="1274" y="262" font-size="40" fill="#fff" font-family="sans-serif">17.1</text>
+<text x="30" y="410" font-size="40" fill="#fff" font-family="sans-serif">再奪取10秒%</text>
+<rect x="700" y="370" width="536" height="52" fill="#8597b2"/>
+<text x="1256" y="412" font-size="40" fill="#fff" font-family="sans-serif">30.6</text>
+</svg>
