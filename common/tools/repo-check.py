@@ -26,9 +26,9 @@ APPENDIX_A_PATTERNS = [
     r"current-tactics-settings\.md", r"fmlens_metrics\.py",
     r"large-json-transfer-.*\.md",
 ]
-SEASON_ROOT_OK_FILES = ["README.md", "analysis-data-index.md", "analysis-data-index.json"]
+SEASON_ROOT_OK_FILES = ["README.md", "analysis-data-index.md", "analysis-data-index.json", "analysis-data-index-items.md"]
 PERMANENT_CATEGORIES = {"analysis", "data", "records", "matches", "teams",
-                        "meetings", "inference-items", "clips-library", "work", "archive"}
+                        "meetings", "inference-items", "clips-library", "work", "archive", "game-model"}
 EXCLUDED_SUFFIXES = {".pyc", ".mp4", ".fmlens", ".pptx"}
 SIZE_LIMITS = {".png": 5, ".jpg": 5, ".jpeg": 5, ".webp": 5, ".pdf": 10}  # MB
 KNOWN_CODE_PREFIXES = {"Q", "F", "T", "C", "S", "G", "U", "TI", "V"}
