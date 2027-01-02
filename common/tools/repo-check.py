@@ -140,6 +140,17 @@ def check_index_sizes(root: Path, rep: Report):
             rep.warn(f"索引サイズ上限超: {path.relative_to(root)}")
 
 
+def check_generated(root: Path, rep: Report, strict: bool):
+    """Phase3/ルール5: html/pdfのあるフォルダにREADME（再生成/deliverable記録）がなければ判定。"""
+    seen = set()
+    for f in root.rglob("*"):
+        if f.suffix.lower() in (".html", ".pdf") and f.parent not in seen:
+            seen.add(f.parent)
+            if not (f.parent / "README.md").exists() and not any(f.parent.glob("*.md")):
+                (rep.block if strict else rep.warn)(
+                    f"生成物の再生成記録なし: {f.parent.relative_to(root)}")
+
+
 def main(argv):
     strict = "--strict" in argv
     args = [a for a in argv[1:] if not a.startswith("--")]
@@ -163,13 +174,3 @@ def main(argv):
 if __name__ == "__main__":
     sys.exit(main(sys.argv))
 
-
-def check_generated(root: Path, rep: Report, strict: bool):
-    """Phase3/ルール5: html/pdfのあるフォルダにREADME（再生成/deliverable記録）がなければ判定。"""
-    seen = set()
-    for f in root.rglob("*"):
-        if f.suffix.lower() in (".html", ".pdf") and f.parent not in seen:
-            seen.add(f.parent)
-            if not (f.parent / "README.md").exists() and not any(f.parent.glob("*.md")):
-                (rep.block if strict else rep.warn)(
-                    f"生成物の再生成記録なし: {f.parent.relative_to(root)}")
