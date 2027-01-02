@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#0B2535"/>
+<text x="40" y="42" fill="white" font-size="28" font-family="sans-serif" font-weight="bold">図1 ノジマ保持 vs 千葉非保持</text>
+<text x="40" y="72" fill="#C49363" font-size="17" font-family="sans-serif">模式図（平均位置の実測ではない）／青=ノジマ 赤=千葉／攻撃方向→右</text>
+<rect x="60" y="100" width="880" height="440" fill="#1d6b45" stroke="white" stroke-width="3"/>
+<line x1="500" y1="100" x2="500" y2="540" stroke="white" stroke-width="2"/>
+<circle cx="500" cy="320" r="65" fill="none" stroke="white" stroke-width="2"/>
+<rect x="60" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
+<rect x="810" y="215" width="130" height="210" fill="none" stroke="white" stroke-width="2"/>
+<text x="70" y="92" fill="white" font-size="15" font-family="sans-serif">自陣（左）</text>
+<text x="850" y="92" fill="white" font-size="15" font-family="sans-serif">敵陣（右）→ 攻撃方向</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#FFD166"/></marker></defs>
+<line x1="605.6" y1="452.0" x2="816.8000000000001" y2="399.20000000000005" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
+<line x1="816.8000000000001" y1="399.20000000000005" x2="728.8000000000001" y2="328.8" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
+<line x1="605.6" y1="188.0" x2="816.8000000000001" y2="240.8" stroke="#FFD166" stroke-width="4" marker-end="url(#a)"/>
+<circle cx="130.4" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="130.4" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
+<circle cx="306.40000000000003" cy="179.2" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="184.2" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
+<circle cx="271.20000000000005" cy="267.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="272.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
+<circle cx="271.20000000000005" cy="372.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="271.20000000000005" y="377.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">CB</text>
+<circle cx="306.40000000000003" cy="460.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="306.40000000000003" y="465.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">SB</text>
+<circle cx="456.00000000000006" cy="284.8" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="289.8" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
+<circle cx="456.00000000000006" cy="355.20000000000005" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="456.00000000000006" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DM</text>
+<circle cx="605.6" cy="188.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="605.6" y="193.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
+<circle cx="588.0" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="588.0" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">IH</text>
+<circle cx="605.6" cy="452.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="605.6" y="457.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">WG</text>
+<circle cx="746.4000000000001" cy="320.0" r="17" fill="#2E86DE" stroke="white" stroke-width="2"/><text x="746.4000000000001" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">ST</text>
+<circle cx="869.6" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="869.6" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">GK</text>
+<circle cx="781.6" cy="210.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="781.6" y="215.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
+<circle cx="799.2" cy="298.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="799.2" y="303.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
+<circle cx="799.2" cy="355.20000000000005" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="799.2" y="360.20000000000005" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
+<circle cx="781.6" cy="430.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="781.6" y="435.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">DF</text>
+<circle cx="658.4000000000001" cy="254.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="658.4000000000001" y="259.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
+<circle cx="658.4000000000001" cy="386.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="658.4000000000001" y="391.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
+<circle cx="570.4000000000001" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="570.4000000000001" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">MF</text>
+<circle cx="482.40000000000003" cy="210.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="482.40000000000003" y="215.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
+<circle cx="482.40000000000003" cy="430.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="482.40000000000003" y="435.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
+<circle cx="429.6" cy="320.0" r="17" fill="#D64541" stroke="white" stroke-width="2"/><text x="429.6" y="325.0" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif">FW</text>
+<text x="40" y="575" fill="white" font-size="16" font-family="sans-serif">狙い：高クロスでなく低クロス／カットバック（V2：低+カットバック29.4% vs 高0.0%）</text>
+<text x="40" y="597" fill="white" font-size="16" font-family="sans-serif">千葉：プレス成功率19.882%（10/12位）、守備能力値下位だが失点0.7/試合で最少</text>
+</svg>

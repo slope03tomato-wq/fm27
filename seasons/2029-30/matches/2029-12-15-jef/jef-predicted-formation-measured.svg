@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 772" font-family="Noto Sans CJK JP, sans-serif">
+<rect width="1050" height="772" fill="#0B2535"/>
+<text x="525.0" y="30" fill="#E8EEF4" font-size="21" font-weight="bold" text-anchor="middle">ジェフ千葉 予想布陣（実測平均位置ベース）</text>
+<rect x="40" y="54" width="970" height="526" fill="#12344A" stroke="#8597B2" stroke-width="2"/>
+<line x1="525.0" y1="54" x2="525.0" y2="580" stroke="#8597B2" stroke-width="1.5"/>
+<circle cx="525.0" cy="317.0" r="60" fill="none" stroke="#8597B2" stroke-width="1.5"/>
+<circle cx="104" cy="317" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="104" y="347" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Shimizu</text>
+<text x="104" y="321" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">GK</text>
+<circle cx="350" cy="368" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="350" y="398" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Hasuwa</text>
+<text x="350" y="372" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DC</text>
+<circle cx="351" cy="260" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="351" y="290" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Onuma</text>
+<text x="351" y="264" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DC</text>
+<circle cx="402" cy="170" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="402" y="200" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Tsukiji</text>
+<text x="402" y="174" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DL</text>
+<circle cx="417" cy="416" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="417" y="446" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Shiragaki</text>
+<text x="417" y="420" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DC</text>
+<circle cx="422" cy="323" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="422" y="353" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Ochiai</text>
+<text x="422" y="327" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DR</text>
+<circle cx="465" cy="268" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="465" y="298" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Murphy</text>
+<text x="465" y="272" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">DM</text>
+<circle cx="531" cy="470" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="531" y="500" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Kojima</text>
+<text x="531" y="474" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">MR</text>
+<circle cx="534" cy="172" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="534" y="202" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Lekven</text>
+<text x="534" y="176" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">AML</text>
+<circle cx="548" cy="328" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="548" y="358" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Ogawa</text>
+<text x="548" y="332" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">AMC</text>
+<circle cx="615" cy="311" r="13" fill="#C49363" stroke="#0B2535" stroke-width="2"/>
+<text x="615" y="341" fill="#E8EEF4" font-size="14.5" text-anchor="middle">Nielsen</text>
+<text x="615" y="315" fill="#0B2535" font-size="10.5" font-weight="bold" text-anchor="middle">ST</text>
+<text x="40" y="714" fill="#B9C7D6" font-size="13.5">根拠: 2029-10-31リーグ戦の実測平均位置（先発11人、全フレーム平均）。形は3-5-2（守備時はWBが下がり5-3-2</text>
+<text x="40" y="736" fill="#B9C7D6" font-size="13.5">）。GKはカップ戦でAdachiが先発した実績があり、入れ替わる可能性あり。先発・布陣は未確定の予想。</text>
+</svg>
